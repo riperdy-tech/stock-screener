@@ -6,22 +6,21 @@
   "accepted": "2026-10-30T17:43:33.000Z",
   "accepted_utc": "2026-10-30T21:43:33Z",
   "accession": "0001292814-26-005070",
-  "decision_time": "2026-11-20T00:04:41Z",
+  "decision_time": "2026-11-28T22:53:33Z",
   "form": "6-K",
   "period": "2026-09-30"
  },
- "claims": 69,
- "claims_supported": 64,
- "date": "2026-11-20T00:04:41Z",
+ "claims": 77,
+ "claims_supported": 59,
+ "date": "2026-11-28T22:53:33Z",
  "family": "commodity",
  "flags": [
-  "For the fiscal year ended Dec. 31, 2025, Vale recorded net impairment and disposal losses on non-current assets of (4,599) (table in USD millions).",
-  "During the fiscal year ended Dec. 31, 2025, Vale recorded cash outflows for payments related to the Samarco dam failure of (2,298) (table in USD millions).",
-  "During the fiscal year ended Dec. 31, 2025, Vale recorded cash outflows for partial repurchase and remuneration of participative shareholder's debentures of (945) (table in USD millions)."
+  "The FY2025 income statement shows a net charge of (4,599) (table in millions) for impairment and result on disposals of non-current assets, compared with 301 in 2024. Operating income fell to 5,897 from 10,788.",
+  "Vale announced it will partially resume operations at the Viga mine in Congonhas, Minas Gerais, with court authorization, and said the resumption does not affect its current iron ore production guidance. A press report says the site had been suspended because of flooding and water spills."
  ],
  "in_code_book": false,
  "ke": null,
- "model": "gemini-4-hydrogen-high",
+ "model": "claude-sonnet-5-5",
  "news": [
   {
    "day": "2026-11-25",
@@ -78,582 +77,514 @@
    "why": "Vale management remarks on payouts and China steel left 2027 dividends unclear, heightening concern over cash-return capacity alongside heavy capex, debt, and remediation obligations."
   }
  ],
+ "news_read": {
+  "evidence_file": "VALE_20261128T225333Z.json",
+  "in_value": {
+   "inputs": [],
+   "runs": 2,
+   "runs_citing": 0,
+   "value_before": null
+  },
+  "rows": 2,
+  "rows_left_out": 0,
+  "text_from": [
+   "article",
+   "article"
+  ],
+  "warnings": [
+   "afafcbd10ecb",
+   "3c7e9b31c339"
+  ]
+ },
  "no_value_reason": "some filed figures are years older than the latest annual report",
  "pending_offer": null,
  "qwen_book": null,
  "release_truncated": [],
- "screener_commit": "36df9bfc9d4903cf63c14e67a378c67723080252",
- "source": "screener list refresh",
+ "screener_commit": "3ebbc76b4d9fe42482cdca2ea6cf41b29e6517dc",
+ "source": "news warning (news:2026-11-25:afafcbd10ecb:6-K:0001292814-26-005390)",
  "tasks": {
   "business_model": [
    {
-    "basis": "stated in S0 and P2",
-    "claim": "Vale S.A. is a Brazil-based company in the Basic Materials sector and Other Industrial Metals & Mining industry, operating especially in Brazil and Canada.",
+    "basis": "Product names come from the secondary press report N2 and the company 6-K P3. The industry label comes from the screener row S0. The SEC business section was not found, so this is a partial picture.",
+    "claim": "Vale sells mined and processed bulk commodities. The evidence names iron ore and iron ore pellets as products, and the screener classes the company as Other Industrial Metals & Mining in Basic Materials. Iron ore is the only product the evidence quantifies.",
     "facts": [
      "S0",
-     "P2"
+     "N2",
+     "P3"
     ],
     "quotes": [
-     "country: Brazil",
-     "sector: Basic Materials",
-     "industry: Other Industrial Metals & Mining",
-     "These risks and uncertainties include factors related to the following: (a) the countries where we operate, especially Brazil and Canada; (b) the global economy; (c) the capital markets; (d) the mining and metals prices and their dependence on global industrial production, which is cyclical by nature; and (e) global competition in the markets in which Vale operates."
+     "Iron ore pellet production in July\u2013September reached 8.6 million tonnes (+7% y/y)."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P5",
-    "claim": "Vale organizes its business into two reportable operating segments, Iron Ore Solutions and Vale Base Metals, evaluated by management using adjusted EBITDA.",
-    "facts": [
-     "P5"
-    ],
-    "quotes": [
-     "The Company\u2019s business is organized into two operating segments: \u201cIron Ore Solutions\u201d and \u201cVale Base Metals\u201d (note 3).",
-     "The boards responsible for making operational decisions, allocating resources, and evaluating performance, which include the Executive Committee and the Board of Directors, use adjusted EBITDA as the performance measure by business segment."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P5",
-    "claim": "The Iron Ore Solutions segment extracts and produces iron ore, iron ore pellets, and other ferrous products, and provides related logistics services.",
-    "facts": [
-     "P5"
-    ],
-    "quotes": [
-     "Comprises the extraction and production of iron ore, iron ore pellets, other ferrous products, and its logistic related services."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P5",
-    "claim": "The Vale Base Metals segment extracts and produces nickel, copper, and by-products including gold, silver, and cobalt.",
-    "facts": [
-     "P5"
-    ],
-    "quotes": [
-     "Includes the extraction and production of nickel and its by-products (gold, silver, cobalt, and other metals), and copper, as well as its by-products (gold and silver)."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F2",
-    "claim": "In its annual income statement (table in USD millions), Vale reported net operating revenue of $ 38,403, $ 38,056, and $ 41,784 alongside cost of goods sold and services rendered of (24,947), (24,265), and (24,089) across the three reported annual periods.",
+    "basis": "Figures are stated in the 20-F income statement. The mechanism is inferred from the company's risk language.",
+    "claim": "Net operating revenue was 38,403 in the latest annual period (table in millions USD), against 38,056 in the prior year and 41,784 two years earlier. Revenue was flat year on year and well below the earlier level.",
     "facts": [
      "F2"
     ],
-    "quotes": [
-     "Net operating revenue | $ 38,403 | $ 38,056 | $ 41,784",
-     "Cost of goods sold and services rendered | (24,947) | (24,265) | (24,089)"
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in P2",
-    "claim": "Mining and metals prices, cyclical global industrial production, global economic conditions, and global competition drive Vale's financial results.",
+    "basis": "Stated in the standard risk paragraph of the company's 6-K press releases.",
+    "claim": "Vale's revenue drivers include commodity prices tied to the industrial cycle. The company's own forward-looking language says mining and metals prices depend on global industrial production, which is cyclical, and that it operates especially in Brazil and Canada.",
     "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "These risks and uncertainties include factors related to the following: (a) the countries where we operate, especially Brazil and Canada; (b) the global economy; (c) the capital markets; (d) the mining and metals prices and their dependence on global industrial production, which is cyclical by nature; and (e) global competition in the markets in which Vale operates."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P4",
-    "claim": "Quarterly sales volumes reflect production performance, project ramp-ups, and planned maintenance, with third-quarter iron ore sales rising 0.3% despite a 6% production decline, copper sales falling 4% due to a planned Sossego SAG mill rebuild, and nickel sales rising 16.1% on stronger production.",
-    "facts": [
+     "P2",
+     "P3",
      "P4"
     ],
     "quotes": [
-     "Iron ore sales increased by 0.3% (0.3 Mt) y/y, despite a 6% (6 Mt) decline in production over the same period.",
-     "Copper sales declined 4%, as expected, reflecting the planned Sossego SAG mill rebuild.",
-     "Nickel sales increased 16.1% (6.9 kt) y/ y, supported by stronger production."
+     "the mining and metals prices and their dependence on global industrial production, which is cyclical by nature",
+     "the countries where we operate, especially Brazil and Canada"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P4",
-    "claim": "Management uses portfolio flexibility, an affreightment strategy, and a hedging program to protect margins and support cash flow generation.",
+    "basis": "Stated in a secondary press report (gmk.center). Not verified against a company filing in this packet.",
+    "claim": "Production volume is a second revenue driver. Iron ore output in the third quarter fell 6% year on year to 88.4 million tonnes, mainly from lower output at the Serra Norte mine. Full-year iron ore guidance is 335\u2013345 million tonnes.",
     "facts": [
-     "P4"
+     "N2"
     ],
     "quotes": [
-     "In a dynamic market environment, our portfolio flexibility, affreightment strategy, and hedging program helped protect margins and support solid cash flow generation, further strengthening our balance sheet."
+     "in the third quarter of 2026 Vale cut its iron ore production by 6% y/y \u2013 to 88.4 million tonnes",
+     "which remains at 335\u2013345 million tonnes"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in F2",
-    "claim": "Beyond cost of goods sold and services rendered, operating income is affected by selling and administrative expenses, research and development, pre-operating and operational stoppage costs, other net operating expenses, and net impairment and asset disposal results.",
+    "basis": "The resumption is stated in the company 6-K P3. The cause of the suspension comes from the secondary report N2.",
+    "claim": "Operating disruptions affect output. Water spills and flooding suspended the Viga mine, and Vale announced a partial resumption authorized by the Minas Gerais judiciary. The company said this does not affect its iron ore production guidance.",
+    "facts": [
+     "P3",
+     "N2"
+    ],
+    "quotes": [
+     "The partial resumption does not affect the Company\u2019s current iron ore production guidance."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated. The fixed-cost mechanism is inferred from the pattern.",
+    "claim": "Cost of goods sold and services rendered was 24,947 in the latest year (table in millions USD), against 24,265 the year before and 24,089 two years before. Gross profit was 13,456, against 13,791 and 17,695. Costs stayed nearly constant while revenue fell, so gross profit shrank.",
     "facts": [
      "F2"
     ],
-    "quotes": [
-     "Selling and administrative | (641) | (622) | (553)",
-     "Pre-operating and operational stoppage | (268) | (403) | (450)",
-     "Impairment and result on disposals of non-current assets, net | (4,599) | 301 | (266)"
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in P5 and F3",
-    "claim": "Unallocated corporate items and ongoing cash outflows include corporate expenses, greenfield exploration research and development, asset retirement obligations, de-characterization of dams, and payments related to the Brumadinho and Samarco dam events.",
+    "basis": "Stated in the 20-F income statement.",
+    "claim": "Below gross profit, the main operating cost lines in the latest year were selling and administrative 641, research and development 693, pre-operating and operational stoppage 268, and other operating expenses net 1,358 (table in millions USD). Operational stoppage is a separate expense line.",
     "facts": [
-     "P5",
+     "F2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated. The non-cash characterization is inferred from the line name.",
+    "claim": "A large non-cash charge drove the fall in profit. Impairment and result on disposals of non-current assets was (4,599) in the latest year, against 301 the year before. Operating income fell to 5,897 from 10,788, and net income attributable to Vale shareholders was 2,352 against 6,166 (table in millions USD).",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated in the balance sheet and cash flow statement. The reading of capital intensity is inferred.",
+    "claim": "The business is capital-intensive. Property, plant and equipment is 43,625 of total assets of 86,525 (table in millions USD). Acquisition of property, plant and equipment and intangible assets was 6,006 in cash outflow, against net cash generated by operating activities of 8,801.",
+    "facts": [
+     "F1",
      "F3"
     ],
-    "quotes": [
-     "In addition, unallocated items to the operating segment include corporate expenses, research and development of greenfield exploration projects, as well as expenses related to the Brumadinho event and de-characterization of dams and asset retirement obligations.",
-     "Payments related to the Brumadinho event | (874) | (909) | (1,330)",
-     "Payments related to the Samarco dam failure | (2,298) | (808) | (553)"
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cash flow statement.",
+    "claim": "Vale carries legacy dam-related obligations that draw on cash. In the latest year it paid 874 related to the Brumadinho event, 2,298 related to the Samarco dam failure and 378 related to de-characterization of dams (table in millions USD).",
+    "facts": [
+     "F3"
     ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "The liabilities and payment are stated in the statements. The link to ore logistics is inferred from the railway concession lines and a photo caption.",
+    "claim": "Vale holds railway concessions, with railway concession liabilities of 570 current and 1,824 non-current, and an advance payment of 656 for renegotiating railway concession contracts (table in millions USD). A press photo caption mentions an iron ore train on the Vit\u00f3ria-Minas railway. The evidence suggests Vale runs its own rail logistics, whose concession costs form part of its cost base.",
+    "facts": [
+     "F1",
+     "F3",
+     "N1"
+    ],
+    "quotes": [
+     "A Vale iron ore train on the Vit\u00f3ria-Minas railway beside the BR-381 highway near Tim\u00f3teo, Minas Gerais."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated in the statements.",
+    "claim": "Funding and shareholder returns affect the cash cost of the business. Non-current loans and borrowings are 17,616 and interest paid was 1,000. Dividends and interest on capital paid to Vale shareholders were 3,561, with dividends payable of 2,651 at year end (table in millions USD).",
+    "facts": [
+     "F1",
+     "F3"
+    ],
+    "quotes": [],
     "support": "supported"
    }
   ],
   "competitive_position": [
    {
-    "basis": "Stated in the screener record and the 3Q26 IFRS interim financial statements segment note.",
-    "claim": "Vale S.A. is a Brazil-based industrial metals and mining company organized into Iron Ore Solutions (iron ore, pellets, other ferrous products, and logistic related services) and Vale Base Metals (nickel, copper, and by-product metals).",
-    "facts": [
-     "S0",
-     "P5"
-    ],
-    "quotes": [
-     "industry: Other Industrial Metals & Mining",
-     "country: Brazil",
-     "The Company\u2019s business is organized into two operating segments: \u201cIron Ore Solutions\u201d and \u201cVale Base Metals\u201d (note 3).",
-     "Comprises the extraction and production of iron ore, iron ore pellets, other ferrous products, and its logistic related services.",
-     "Includes the extraction and production of nickel and its by-products (gold, silver, cobalt, and other metals), and copper, as well as its by-products (gold and silver)."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in management commentary in the 3Q26 quarterly results Form 6-K.",
-    "claim": "Management states that portfolio flexibility, its affreightment strategy, and its hedging program helped protect margins and support cash flow generation in a dynamic market environment.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "In a dynamic market environment, our portfolio flexibility, affreightment strategy, and hedging program helped protect margins and support solid cash flow generation, further strengthening our balance sheet."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 3Q26 quarterly results Form 6-K.",
-    "claim": "In iron ore, Vale is building a more flexible operating platform through the start-up of the Serra Sul +20 project and commissioning of the Compact Crushing project to enhance S11D's performance as a world-class asset and support performance from 2027.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "In iron ore, we are building a more flexible and competitive operating platform.",
-     "The start-up of the Serra Sul +20 project, together with the commissioning of the Compact Crushing project, will further enhance S11D's performance and reinforce its position as a world-class asset.",
-     "The Compact Crushing project started operation in Q3.",
-     "Together with the ramp-up of the Serra Sul +20 project, it is expected to enhance operational flexibility and support performance from 2027."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 3Q26 quarterly results Form 6-K.",
-    "claim": "In the third quarter, iron ore sales rose 0.3% (0.3 Mt) year-over-year despite a 6% (6 Mt) production decline to 88.4 Mt caused by lower run-of-mine availability at Serra Norte, as a quarterly record at Serra Sul and incremental volumes from Capanema and VGR1 partly offset the drop.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "Iron ore sales increased by 0.3% (0.3 Mt) y/y, despite a 6% (6 Mt) decline in production over the same period.",
-     "Iron ore production totaled 88.4 Mt (-6% y/y), mainly reflecting lower run-of-mine availability at Serra Norte.",
-     "A new quarterly record at Serra Sul and incremental volumes from the Capanema and VGR1 projects partly offset the decline, demonstrating the successful ramp-up of key growth projects."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 3Q26 quarterly results Form 6-K.",
-    "claim": "Vale reaffirmed all 2026 production guidances, expressing confidence in delivering the lower end of 335-345 Mt for iron ore and the midpoint of 30-34 Mt for pellets, while nickel sales rose 16.1% (6.9 kt) year-over-year and copper and nickel pointed to the upper half of their ranges despite a 4% copper sales decline during a planned Sossego SAG mill rebuild.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "Copper sales declined 4%, as expected, reflecting the planned Sossego SAG mill rebuild.",
-     "Nickel sales increased 16.1% (6.9 kt) y/ y, supported by stronger production.",
-     "All 2026 production guidances reaffirmed, with copper and nickel pointing to the upper half of the ranges.",
-     "Pellet production totaled 8.6 Mt (+7% y/y).",
-     "Based on year-to-date performance and expected operational improvements, Vale remains confident in delivering the lower end of its iron ore production guidance (335-345 Mt) and the midpoint of its pellet production guidance (30-34 Mt) for 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 3Q26 quarterly results Form 6-K.",
-    "claim": "In the third quarter of 2026, Vale generated US$ 1.4 billion of Recurring Free Cash Flow and US$ 2.2 billion of Total Free Cash Flow, kept capital expenditures at US$ 1.3 billion with full-year investments expected at the lower end of US$ 5.4-5.7 billion, and lowered expanded net debt by US$ 0.2 billion quarter-over-quarter to US$ 16.4 billion.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "Capital expenditures of US$ 1.3 billion, flat y/y, with full-year investments expected to be at the lower end of the US$ 5.4-5.7 billion guidance range.",
-     "Recurring Free Cash Flow of US$ 1.4 billion, US$ 0.2 billion lower y/y, as successful hedging and working capital management partly offset lower Proforma EBITDA.",
-     "Total Free Cash Flow reached US$ 2.2 billion.",
-     "Expanded net debt of US$ 16.4 billion, US$ 0.2 billion lower q/q, driven by cash flow generation."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 2025 Form 20-F Consolidated Statement of Financial Position and Consolidated Statement of Cash Flows.",
-    "claim": "Vale operates a capital-intensive asset base with Property, plant, and equipment of 43,625 (table in millions) at year-end 2025 and generated Cash generated from operations of $ 13,401 (table in millions) in 2025, $ 13,767 (table in millions) in 2024, and $ 17,252 (table in millions) in 2023.",
+    "basis": "Stated in the 20-F income statement and balance sheet. That scale confers an advantage is inferred; the packet has no market-share or cost-curve data.",
+    "claim": "Vale is a large-scale, asset-heavy miner. Latest fiscal year net operating revenue was 38,403, total assets 86,525 and property, plant and equipment 43,625 (all table in millions of USD).",
     "facts": [
      "F1",
-     "F3"
+     "F2"
     ],
-    "quotes": [
-     "Property, plant, and equipment | 43,625 | 39,984",
-     "Cash generated from operations | $ 13,401 | $ 13,767 | $ 17,252"
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Stated in the cautionary risk disclosure of the November 13, 2026 Form 6-K.",
-    "claim": "Vale explicitly identifies global competition in its operating markets, mining and metals price cyclicality tied to global industrial production, country risks especially in Brazil and Canada, the global economy, and capital markets as risks to its expected results.",
+    "basis": "Stated in the screener row. Currency and time zone are not stated; the price is stamped 2026-11-27 15:09.",
+    "claim": "The screener classes Vale as Basic Materials, Other Industrial Metals & Mining, based in Brazil, with a market capitalisation of 41749041211 and a price of 9.81.",
     "facts": [
-     "P2"
+     "S0"
     ],
-    "quotes": [
-     "These risks and uncertainties include factors related to the following: (a) the countries where we operate, especially Brazil and Canada; (b) the global economy; (c) the capital markets; (d) the mining and metals prices and their dependence on global industrial production, which is cyclical by nature; and (e) global competition in the markets in which Vale operates."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 2025 Form 20-F Consolidated Income Statement.",
-    "claim": "Annual operating income declined from 14,205 (table in millions) in 2023 to 10,788 (table in millions) in 2024 and 5,897 (table in millions) in 2025, weighed down by lower net operating revenue than in 2023, higher cost of goods sold, and a 2025 net impairment and disposal charge of (4,599) (table in millions).",
+    "basis": "Figures are stated in the income statement. The reason for the margin erosion is not given in the packet.",
+    "claim": "Profitability weakened over three years while revenue stayed in a similar range. Gross profit was 13,456, 13,791 and 17,695 in the three years from latest to earliest, against revenue of 38,403, 38,056 and 41,784. Cost of goods sold and services rendered rose to 24,947 from 24,089. All figures are from tables in millions of USD.",
     "facts": [
      "F2"
     ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the income statement. The interpretation of the impairment is inferred.",
+    "claim": "Operating income fell to 5,897 from 10,788 and 14,205 in the two earlier years. A net charge of (4,599) for impairment and result on disposals of non-current assets contributed in the latest year, against a gain of 301 the year before (table in millions of USD).",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cash flow statement and balance sheet. The pressure on free cash is inferred from the lines shown.",
+    "claim": "Operating cash generation remains substantial but is absorbed by heavy investment and legacy payments. Net cash generated by operating activities was 8,801, against (6,006) for property, plant, equipment and intangibles. Samarco-related payments were (2,298) and dividends to Vale shareholders were (3,561). Cash and cash equivalents ended at 7,372 (tables in millions of USD).",
+    "facts": [
+     "F3",
+     "F1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Balance sheet figures are stated. Their effect on competitive position is inferred.",
+    "claim": "Debt and dam-related liabilities are a financial constraint. Non-current loans and borrowings were 17,616, against 13,772 a year earlier. Liabilities related to Brumadinho were 758 current and 1,153 non-current (table in millions of USD).",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the forward-looking-statement text of the 6-K press releases. The full Risk Factors section is not in the packet.",
+    "claim": "Vale itself names cyclical commodity prices and global competition as risks to its business.",
+    "facts": [
+     "P3",
+     "P2",
+     "P4"
+    ],
     "quotes": [
-     "Net operating revenue | $ 38,403 | $ 38,056 | $ 41,784",
-     "Cost of goods sold and services rendered | (24,947) | (24,265) | (24,089)",
-     "Impairment and result on disposals of non-current assets, net | (4,599) | 301 | (266)",
-     "Operating income | 5,897 | 10,788 | 14,205"
+     "the mining and metals prices and their dependence on global industrial production, which is cyclical by nature",
+     "global competition in the markets in which Vale operates"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 3Q26 IFRS interim financial statements Form 6-K.",
-    "claim": "In the third quarter of 2026, net operating revenue of 10,599 (table unit omitted in excerpt) edged above 10,420 in the prior-year quarter, while gross profit fell from 3,788 to 2,659 and operating income fell from 2,791 to 1,593 as cost of goods sold and services rendered increased from (6,632) to (7,940).",
+    "basis": "Stated in the 6-K releases. The link to competitive position is inferred.",
+    "claim": "Vale names the countries where it operates, especially Brazil and Canada, as a risk factor. Regulatory and judicial approvals in Brazil also directly gate its mine operations.",
     "facts": [
-     "P5"
+     "P3"
     ],
     "quotes": [
-     "Net operating revenue | 3(b) | 10,599 | 10,420 | 30,355 | 27,343",
-     "Cost of goods sold and services rendered | 4(a) | (7,940) | (6,632) | (21,407) | (18,168)",
-     "Gross profit | 2,659 | 3,788 | 8,948 | 9,175",
-     "Operating income | 1,593 | 2,791 | 6,123 | 6,594"
+     "the countries where we operate, especially Brazil and Canada",
+     "The resumption was authorized by the Judiciary of the State of Minas Gerais"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 2025 Form 20-F Consolidated Statement of Cash Flows and Consolidated Statement of Financial Position.",
-    "claim": "Vale faces ongoing non-operational cash drains from remediation and concession commitments, recording 2025 cash outflows of (2,298) for the Samarco dam failure, (874) for the Brumadinho event, (378) for dam de-characterization, and (656) as an advanced payment for railway concession renegotiation (all table in millions).",
+    "basis": "The resumption and the guidance statement come from the company 6-K. The suspension cause and the guidance range come from the secondary outlet N2, which cites Mining.com.",
+    "claim": "A named operational threat is disruption at Minas Gerais mines. The Viga mine had been suspended for months by flooding and water spills, and Vale says it will resume partially. Vale says this does not affect its iron ore production guidance, which the secondary report gives as 335\u2013345 million tonnes.",
     "facts": [
-     "F1",
-     "F3"
+     "P3",
+     "N2"
     ],
     "quotes": [
-     "Payments related to the Brumadinho event | (874) | (909) | (1,330)",
-     "Payments related to de-characterization of dams | (378) | (533) | (458)",
-     "Payments related to the Samarco dam failure | (2,298) | (808) | (553)",
-     "Advanced payment related to renegotiation of railway concession contracts | (656)",
-     "De-characterization of dams and asset retirement obligations | 5,294 | 4,930"
+     "The partial resumption does not affect the Company\u2019s current iron ore production guidance.",
+     "The site had been suspended since January 2026 due to flooding and water spills."
     ],
     "support": "supported"
+   },
+   {
+    "basis": "Reported by a secondary outlet (GMK Center). The company's own quarterly release is not in the packet.",
+    "claim": "Iron ore output weakened in the latest reported quarter. Vale cut iron ore production by 6% y/y to 88.4 million tonnes, mainly on lower Serra Norte output. Pellet production was 8.6 million tonnes, up 7% y/y.",
+    "facts": [
+     "N2"
+    ],
+    "quotes": [
+     "Vale cut its iron ore production by 6% y/y \u2013 to 88.4 million tonnes"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Reported by a secondary press outlet (the article text is truncated). The meeting date is stated in the company 6-K.",
+    "claim": "Market sentiment recently weakened. Vale shares closed 5.51% lower in S\u00e3o Paulo at R$55.19, a tenth straight daily loss, with the 2027 dividend described as unclear ahead of the company's 1 December meeting with capital-market participants.",
+    "facts": [
+     "N1",
+     "P2"
+    ],
+    "quotes": [
+     "its tenth straight daily loss"
+    ],
+    "support": "number_not_listed"
    }
   ],
   "financial_health": [
    {
-    "basis": "Stated in the 2025 Form 20-F Consolidated Statement of Financial Position.",
-    "claim": "At Dec. 31, 2025, Vale's total current assets of 18,291 exceeded total current liabilities of 15,870, supported by cash and cash equivalents of $ 7,372 and short-term investments of 194 (table in USD millions).",
+    "basis": "Stated in the balance sheet; the coverage reading is inferred from the line items.",
+    "claim": "Liquidity at the annual balance-sheet date improved: cash and cash equivalents rose to 7,372 from 4,953, and total current assets of 18,291 exceeded total current liabilities of 15,870 (table in millions of USD).",
     "facts": [
      "F1"
     ],
     "quotes": [
      "Cash and cash equivalents | $ 7,372 | $ 4,953",
-     "Short-term investments | 194 | 53",
      "Total current assets | 18,291 | 13,481",
      "Total current liabilities | 15,870 | 13,090"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 2025 Form 20-F Consolidated Statement of Financial Position.",
-    "claim": "At Dec. 31, 2025, Vale carried current loans and borrowings of 518 and non-current loans and borrowings of 17,616 within total liabilities of 52,175 against total equity of 34,350 (table in USD millions).",
+    "basis": "Figures stated in the balance sheet; timing of payment is inferred from the current classification.",
+    "claim": "Current liabilities include dividends payable of 2,651, up from 330 a year earlier. This is a near-term cash call that largely accounts for the rise in current liabilities (table in millions of USD).",
     "facts": [
      "F1"
     ],
     "quotes": [
-     "Loans and borrowings | 518 | 1,020",
-     "Loans and borrowings | 17,616 | 13,772",
+     "Dividends payable | 2,651 | 330"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the balance sheet; the causal link to borrowings is inferred.",
+    "claim": "Leverage: total liabilities of 52,175 compare with total equity of 34,350 and total assets of 86,525 (table in millions of USD). Total liabilities were 45,624 a year earlier, so liabilities grew while total equity fell slightly.",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
      "Total liabilities | 52,175 | 45,624",
      "Total equity | 34,350 | 34,528"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 3Q26 Quarterly Results Form 6-K.",
-    "claim": "In 3Q26, Vale reported expanded net debt of US$ 16.4 billion, which was US$ 0.2 billion lower quarter-over-quarter due to cash flow generation.",
+    "basis": "Balance-sheet classification is stated; the coverage comparison is inferred.",
+    "claim": "Debt due soon is small relative to total debt: current loans and borrowings are 518 (down from 1,020), while non-current loans and borrowings rose to 17,616 from 13,772 (table in millions of USD). Most debt is classified as falling due after twelve months.",
     "facts": [
-     "P4"
+     "F1"
     ],
     "quotes": [
-     "Expanded net debt of US$ 16.4 billion, US$ 0.2 billion lower q/q, driven by cash flow generation."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "Stated in the 2025 Form 20-F Consolidated Income Statement and Consolidated Statement of Cash Flows.",
-    "claim": "In 2025, Vale recorded financial expenses of (1,647) against financial income of 501 and operating income of 5,897, while paying (1,000) in cash interest on loans, financing, and other financial liabilities (tables in USD millions).",
-    "facts": [
-     "F2",
-     "F3"
-    ],
-    "quotes": [
-     "Operating income | 5,897 | 10,788 | 14,205",
-     "Financial income | 501 | 422 | 432",
-     "Financial expenses | (1,647) | (1,473) | (1,459)",
-     "Payment of interest on loans, financing and other financial liabilities | (1,000) | (868) | (743)"
+     "Loans and borrowings | 518 | 1,020",
+     "Loans and borrowings | 17,616 | 13,772"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 2025 Form 20-F Consolidated Statement of Cash Flows.",
-    "claim": "Vale generated 8,801 in net operating cash flow in 2025, compared with 9,366 in 2024 and 13,165 in 2023, while spending (6,006) on property, plant, equipment, and intangible assets in 2025 (table in USD millions).",
+    "basis": "Balance-sheet figures stated; the competition for cash is inferred.",
+    "claim": "Other large obligations sit alongside financial debt: Brumadinho liabilities of 758 current and 1,153 non-current, and dam de-characterization and asset retirement obligations of 868 current and 5,294 non-current (table in millions of USD).",
     "facts": [
-     "F3"
+     "F1"
     ],
     "quotes": [
-     "Net cash generated by operating activities | 8,801 | 9,366 | 13,165",
-     "Acquisition of property, plant and equipment and intangible assets | (6,006) | (6,447) | (5,920)"
+     "Liabilities related to Brumadinho | 758 | 714",
+     "De-characterization of dams and asset retirement obligations | 5,294 | 4,930"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 3Q26 Quarterly Results Form 6-K.",
-    "claim": "In 3Q26, Vale produced Total Free Cash Flow of US$ 2.2 billion and Recurring Free Cash Flow of US$ 1.4 billion after capital expenditures of US$ 1.3 billion, with full-year investments expected at the lower end of US$ 5.4-5.7 billion.",
+    "basis": "Stated in the cash flow statement.",
+    "claim": "Cash generation stayed large but fell for a second year: net cash generated by operating activities was 8,801, against 9,366 and 13,165 in the two earlier years (table in millions of USD).",
     "facts": [
-     "P4"
+     "F3"
     ],
     "quotes": [
-     "Capital expenditures of US$ 1.3 billion, flat y/y, with full-year investments expected to be at the lower end of the US$ 5.4-5.7 billion guidance range.",
-     "Recurring Free Cash Flow of US$ 1.4 billion, US$ 0.2 billion lower y/y, as successful hedging and working capital management partly offset lower Proforma EBITDA.",
-     "Total Free Cash Flow reached US$ 2.2 billion."
+     "Net cash generated by operating activities | 8,801 | 9,366 | 13,165"
     ],
-    "support": "number_not_listed"
+    "support": "supported"
    },
    {
-    "basis": "Stated in the 2025 Form 20-F Consolidated Income Statement and Consolidated Statement of Cash Flows.",
-    "claim": "In 2025, cash generated from operations of $ 13,401 far exceeded net income of 1,983 due to (4,599) in net impairment and disposal charges, but taxes, interest, Brumadinho, dam de-characterization, and participative debenture outlays reduced net operating cash flow to 8,801 (tables in USD millions).",
+    "basis": "Figures stated; the claim that little surplus remains is inferred from the line items, not computed in the filing.",
+    "claim": "Operating cash of 8,801 exceeded capital spending of 6,006, but it also had to fund Samarco dam failure payments of 2,298 (up from 808) and dividends of 3,561 paid to Vale shareholders (table in millions of USD).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Acquisition of property, plant and equipment and intangible assets | (6,006) | (6,447) | (5,920)",
+     "Payments related to the Samarco dam failure | (2,298) | (808) | (553)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures stated; the non-cash interpretation of the impairment is inferred.",
+    "claim": "Quality of cash generation: net income was only 1,983 against operating cash of 8,801, because the income statement carries an impairment and disposal result of (4,599) and income taxes of (2,670). Operating income fell to 5,897 from 10,788 (table in millions of USD).",
     "facts": [
      "F2",
      "F3"
     ],
     "quotes": [
      "Impairment and result on disposals of non-current assets, net | (4,599) | 301 | (266)",
-     "Net income | 1,983 | 5,975 | 8,105",
-     "Cash generated from operations | $ 13,401 | $ 13,767 | $ 17,252",
-     "Payments related to the Brumadinho event | (874) | (909) | (1,330)",
-     "Payments related to de-characterization of dams | (378) | (533) | (458)",
-     "Payments related to participative shareholder's debentures partially repurchased and remuneration | (945) | (243) | (233)",
-     "Payments of income taxes (including refinancing programs) | (1,982) | (1,859) | (1,890)",
-     "Net cash generated by operating activities | 8,801 | 9,366 | 13,165"
+     "Net income | 1,983 | 5,975 | 8,105"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 2025 Form 20-F Consolidated Statement of Cash Flows and 3Q26 Quarterly Results Form 6-K.",
-    "claim": "Cash generation quality includes non-operating and timing support: 2025 operating cash flow benefited from 579 in net derivative settlements (table in USD millions), and 3Q26 Recurring Free Cash Flow of US$ 1.4 billion relied on hedging and working capital management to partly offset lower Proforma EBITDA.",
-    "facts": [
-     "F3",
-     "P4"
-    ],
-    "quotes": [
-     "Receipts from the settlement of derivatives, net | 579 | 11 | 567",
-     "Recurring Free Cash Flow of US$ 1.4 billion, US$ 0.2 billion lower y/y, as successful hedging and working capital management partly offset lower Proforma EBITDA."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "Stated in the 2025 Form 20-F Consolidated Statement of Cash Flows.",
-    "claim": "In 2025, Vale paid (3,561) in dividends and interest on capital to shareholders and (2,298) for the Samarco dam failure while raising 4,718 in third-party loans and borrowings and repaying (1,454) (table in USD millions).",
+    "basis": "Stated in the cash flow statement; the funding-gap reading is inferred.",
+    "claim": "Financing in the latest year was net positive at 270: new loans and borrowings of 4,718 outweighed repayments of 1,454 and dividends of 3,561, and cash and cash equivalents rose by 2,207 (table in millions of USD). New borrowing is therefore how part of the funding gap was met.",
     "facts": [
      "F3"
     ],
     "quotes": [
-     "Payments related to the Samarco dam failure | (2,298) | (808) | (553)",
      "Loans and borrowings from third parties | 4,718 | 4,855 | 1,950",
-     "Payments of loans and borrowings to third parties | (1,454) | (2,605) | (658)",
-     "Dividends and interest on capital paid to Vale S.A.\u2019s shareholders | (3,561) | (3,914) | (5,513)"
+     "Net cash generated (used) in financing activities | 270 | (2,275) | (7,339)"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 2025 Form 20-F Consolidated Statement of Financial Position.",
-    "claim": "At Dec. 31, 2025, current debt and financial obligations falling due included loans and borrowings of 518, leases of 160, railway concession liabilities of 570, other financial liabilities of 655, and REFIS settlement obligations of 423 (table in USD millions).",
+    "basis": "Stated in the cash flow statement; the link to higher debt is inferred.",
+    "claim": "Interest paid on loans and other financial liabilities rose to 1,000 from 868 and 743 in the two earlier years, inside operating cash flow (table in millions of USD).",
     "facts": [
-     "F1"
+     "F3"
     ],
     "quotes": [
-     "Loans and borrowings | 518 | 1,020",
-     "Leases | 160 | 147",
-     "Railway concession | 570 | 467",
-     "Other financial liabilities | 655 | 1,076",
-     "Settlement programs (\"REFIS\") | 423 | 353"
+     "Payment of interest on loans, financing and other financial liabilities | (1,000) | (868) | (743)"
     ],
     "support": "supported"
    },
    {
-    "basis": "Inferred from cash balances and borrowing activity in the 2025 Form 20-F and the November 13, 2026 Form 6-K notice.",
-    "claim": "Near-term maturities and scheduled debt-service items, including the R$ 214,228,183.24 interest payment on 11th issue incentive debentures on November 16th, 2026, can be met through cash and cash equivalents of $ 7,372, operating cash generation of 8,801 in 2025, and demonstrated third-party borrowing access of 4,718 in 2025 (tables in USD millions).",
+    "basis": "Stated in the 6-K.",
+    "claim": "Debt service continued after year-end: a 6-K dated 13 November reports interest payment on the 11th issue incentive debentures totalling R$ 214,228,183.24, due on 16 November.",
     "facts": [
-     "F1",
-     "F3",
-     "P2"
+     "P4"
     ],
     "quotes": [
-     "Cash and cash equivalents | $ 7,372 | $ 4,953",
-     "Net cash generated by operating activities | 8,801 | 9,366 | 13,165",
-     "Loans and borrowings from third parties | 4,718 | 4,855 | 1,950",
-     "Vale S.A. informs that it will pay the interest remuneration of simple, non-convertible debentures, unsecured, of the 11th issue, series 1, 2 and 3 (\"incentive debentures\") on November 16th, 2026, in the total amount of R$ 214,228,183.24, to holders with positions in custody at B3 S.A. - Brasil, Bolsa, Balc\u00e3o ('B3') and/or at Banco Ita\u00fa Unibanco S.A., the registrar and clearing bank for the incentive debentures, in the closing of November 13th, 2026."
+     "in the total amount of R$ 214,228,183.24"
     ],
-    "support": "supported"
+    "support": "number_not_listed"
    }
   ],
   "growth_thesis": [
    {
-    "basis": "Stated directly in the 3Q26 quarterly results release [P4].",
-    "claim": "Vale is adding iron ore growth capacity through the Capanema and VGR1 project ramp-ups, a quarterly record at Serra Sul, the start-up of Serra Sul +20, and the Q3 commissioning of the Compact Crushing project at S11D.",
+    "basis": "Figures are stated in the cited statements; the link from capex to growth is inferred.",
+    "claim": "Reinvestment in the asset base is the main growth input the filings show. Capex was 6,006 (table in millions) in the latest year, against 6,447 and 5,920 in the two prior years, and property, plant and equipment rose to 43,625 from 39,984. For this to keep driving growth, operating cash flow must keep covering capex, and the added assets must convert into volume.",
     "facts": [
-     "P4"
+     "F1",
+     "F3"
     ],
-    "quotes": [
-     "A new quarterly record at Serra Sul and incremental volumes from the Capanema and VGR1 projects partly offset the decline, demonstrating the successful ramp-up of key growth projects.",
-     "The start-up of the Serra Sul +20 project, together with the commissioning of the Compact Crushing project, will further enhance S11D's performance and reinforce its position as a world-class asset."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Stated in [P4] regarding Serra Norte's impact on Q3 production and expectations for 2026 guidance and 2027 performance.",
-    "claim": "For iron ore volume growth to continue, the Serra Sul +20 ramp-up and Compact Crushing operation must deliver expected operational improvements and offset lower run-of-mine availability at Serra Norte.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "Iron ore production totaled 88.4 Mt (-6% y/y), mainly reflecting lower run-of-mine availability at Serra Norte.",
-     "Together with the ramp-up of the Serra Sul +20 project, it is expected to enhance operational flexibility and support performance from 2027.",
-     "Based on year-to-date performance and expected operational improvements, Vale remains confident in delivering the lower end of its iron ore production guidance (335-345 Mt) and the midpoint of its pellet production guidance (30-34 Mt) for 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in [P4] and the segment description in [P5].",
-    "claim": "Vale Base Metals recorded 16.1% y/y growth in nickel sales in Q3, supported by stronger production, with full-year copper and nickel output pointing to the upper half of 2026 guidance ranges.",
-    "facts": [
-     "P4",
-     "P5"
-    ],
-    "quotes": [
-     "Nickel sales increased 16.1% (6.9 kt) y/ y, supported by stronger production.",
-     "All 2026 production guidances reaffirmed, with copper and nickel pointing to the upper half of the ranges.",
-     "Vale Base Metals | Includes the extraction and production of nickel and its by-products (gold, silver, cobalt, and other metals), and copper, as well as its by-products (gold and silver)."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Inferred from the direct link between production performance and sales volumes stated for nickel and copper in [P4].",
-    "claim": "For Base Metals growth to continue, Vale must sustain stronger nickel output and complete scheduled maintenance such as the Sossego SAG mill rebuild without additional unplanned outages.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "Copper sales declined 4%, as expected, reflecting the planned Sossego SAG mill rebuild.",
-     "Nickel sales increased 16.1% (6.9 kt) y/ y, supported by stronger production."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in [P4].",
-    "claim": "Portfolio flexibility, affreightment strategy, and hedging helped Vale grow Q3 iron ore sales by 0.3% y/y and protect margins and cash flow even as production declined 6% y/y.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "In a dynamic market environment, our portfolio flexibility, affreightment strategy, and hedging program helped protect margins and support solid cash flow generation, further strengthening our balance sheet.",
-     "Iron ore sales increased by 0.3% (0.3 Mt) y/y, despite a 6% (6 Mt) decline in production over the same period."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Inferred from [P4], which notes hedging and working capital management only partly offset lower Proforma EBITDA.",
-    "claim": "For commercial and hedging execution to continue supporting cash flow, hedging gains and working capital releases must be backed by underlying EBITDA rather than relying on temporary working capital timing.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "Recurring Free Cash Flow of US$ 1.4 billion, US$ 0.2 billion lower y/y, as successful hedging and working capital management partly offset lower Proforma EBITDA."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in [F3] and [P4].",
-    "claim": "Vale continues to reinvest in its asset base, reporting Q3 capital expenditures of US$ 1.3 billion and guiding full-year 2026 investments to the lower end of US$ 5.4-5.7 billion after (6,006) (table in millions) in 2025.",
-    "facts": [
-     "F3",
-     "P4"
-    ],
-    "quotes": [
-     "Capital expenditures of US$ 1.3 billion, flat y/y, with full-year investments expected to be at the lower end of the US$ 5.4-5.7 billion guidance range.",
-     "Acquisition of property, plant and equipment and intangible assets | (6,006) | (6,447) | (5,920)"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Inferred from the 2023-2025 cash flow statement lines in [F3].",
-    "claim": "For capital investment to sustain growth, operating cash flow must remain sufficient to cover capex alongside ongoing Brumadinho, dam de-characterization, and Samarco cash obligations.",
+    "basis": "Figures are stated in the cash flow statement; the condition is inferred.",
+    "claim": "Internal cash generation is what funds that reinvestment, and it has fallen. Net cash generated by operating activities was 8,801 (table in millions), against 9,366 and 13,165 in the two prior years. For growth to continue, operating cash flow must stay above capex of 6,006 plus other commitments.",
     "facts": [
      "F3"
     ],
-    "quotes": [
-     "Net cash generated by operating activities | 8,801 | 9,366 | 13,165",
-     "Payments related to the Samarco dam failure | (2,298) | (808) | (553)",
-     "Payments related to the Brumadinho event | (874) | (909) | (1,330)"
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in [P5] and [F2].",
-    "claim": "Nine-month net operating revenue in 2026 was 30,355 compared with 27,343 in the nine-month period of 2025 (currency/scale not stated in excerpt), following annual net operating revenue of $ 38,403 in 2025 versus $ 38,056 in 2024 and $ 41,784 in 2023 (table in millions).",
+    "basis": "Figures are stated in the income statement; the interpretation is inferred.",
+    "claim": "Top-line growth is not yet visible. Net operating revenue was 38,403 (table in millions) against 38,056 the year before and 41,784 two years before. Gross profit was 13,456 against 13,791 and 17,695. Growth requires revenue and gross profit to turn up from this flat-to-lower base.",
     "facts": [
-     "P5",
      "F2"
     ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated in the income statement; the cause of the swing is not given, so the reading is inferred.",
+    "claim": "Earnings depend on no repeat of large non-cash charges. Operating income was 5,897 (table in millions) against 10,788, after an impairment and disposal charge of 4,599 (the prior year had a gain of 301). Net income attributable to shareholders was 2,352 against 6,166. A rebound in earnings requires that such charges do not recur.",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company release [P3] and a secondary report [N2]; the volume effect is inferred.",
+    "claim": "Restarting the Viga mine supports iron ore volumes. Vale will partially resume operations there with judicial, MPF, ANM and SEMAD authorizations, and says the restart does not change its iron ore production guidance. For this to help, operations must stay compliant with the remaining conditions and the restart must hold.",
+    "facts": [
+     "P3",
+     "N2"
+    ],
     "quotes": [
-     "Net operating revenue | 3(b) | 10,599 | 10,420 | 30,355 | 27,343",
-     "Net operating revenue | $ 38,403 | $ 38,056 | $ 41,784"
+     "The partial resumption does not affect the Company\u2019s current iron ore production guidance.",
+     "Operations will resume in compliance with the other applicable conditions."
     ],
     "support": "supported"
    },
    {
-    "basis": "Macro risk factors stated in [P2] and margin compression observed in [P5].",
-    "claim": "For revenue growth to translate into earnings growth and continue, mining and metals prices driven by cyclical global industrial production, global competition, and operating costs must remain favorable.",
+    "basis": "Stated in a secondary press report that cites Mining.com and GMK Center earlier reporting; not confirmed by a primary filing in this packet.",
+    "claim": "The company's guided iron ore output range is a volume anchor. Guidance for the year is 335\u2013345 million tonnes. Third-quarter iron ore output was down 6% y/y at 88.4 million tonnes, mainly from lower ore at Serra Norte. Pellet output was 8.6 million tonnes, +7% y/y. Volume growth requires iron ore output to recover to the guided range while pellets keep rising.",
     "facts": [
-     "P2",
-     "P5"
+     "N2"
     ],
     "quotes": [
-     "These risks and uncertainties include factors related to the following: (a) the countries where we operate, especially Brazil and Canada; (b) the global economy; (c) the capital markets; (d) the mining and metals prices and their dependence on global industrial production, which is cyclical by nature; and (e) global competition in the markets in which Vale operates.",
-     "Gross profit | 2,659 | 3,788 | 8,948 | 9,175",
-     "Net income | 1,275 | 2,695 | 4,629 | 6,226"
+     "As GMK Center reported earlier, in the third quarter of 2026 Vale cut its iron ore production by 6% y/y \u2013 to 88.4 million tonnes.",
+     "Iron ore pellet production in July\u2013September reached 8.6 million tonnes (+7% y/y)."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated in the statements; the financing purpose is inferred.",
+    "claim": "Growth spending is partly financed with debt. Loans and borrowings raised were 4,718 (table in millions), against 1,454 repaid. Non-current loans and borrowings rose to 17,616 from 13,772, and interest paid was 1,000. Continuing this requires cash flow to service the debt and lenders to stay willing.",
+    "facts": [
+     "F1",
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated in the statements; the link to growth capacity is inferred.",
+    "claim": "Liquidity gives room to keep investing. Cash and cash equivalents were 7,372 (table in millions), against 4,953 the year before. For this to support growth, cash must not be consumed by legacy obligations. Payments related to the Samarco dam failure were 2,298 (against 808), and Brumadinho payments were 874.",
+    "facts": [
+     "F1",
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's forward-looking statement language.",
+    "claim": "Mining and metals prices are the outside condition for growth. The company itself describes them as cyclical and dependent on global industrial production, so volume gains lift earnings only if prices hold.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "the mining and metals prices and their dependence on global industrial production, which is cyclical by nature"
     ],
     "support": "supported"
    }
   ],
   "material_events": [
    {
-    "basis": "stated in the cited item (20-F Consolidated Income Statement line item for the 12 months ended Dec. 31, 2025)",
-    "claim": "For the fiscal year ended Dec. 31, 2025, Vale recorded net impairment and disposal losses on non-current assets of (4,599) (table in USD millions).",
+    "basis": "Stated in the 20-F income statement; the split and the assets involved are inferred as not disclosed in this packet.",
+    "claim": "The FY2025 income statement shows a net charge of (4,599) (table in millions) for impairment and result on disposals of non-current assets, compared with 301 in 2024. Operating income fell to 5,897 from 10,788.",
     "facts": [
      "F2"
     ],
@@ -663,368 +594,346 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (Form 6-K interim income statement for the three-month and nine-month periods ended September 30, 2026)",
-    "claim": "For the three-month and nine-month periods ended September 30, 2026, Vale recorded impairment and other results related to non-current assets, net of (242) and (346), respectively (table scale not printed in the excerpt).",
+    "basis": "The resumption announcement is stated in the 6-K (P3). The earlier suspension and its flooding cause come from a press report (N2), not a company filing.",
+    "claim": "Vale announced it will partially resume operations at the Viga mine in Congonhas, Minas Gerais, with court authorization, and said the resumption does not affect its current iron ore production guidance. A press report says the site had been suspended because of flooding and water spills.",
     "facts": [
-     "P5"
+     "P3",
+     "N2"
     ],
     "quotes": [
-     "Impairment and other results related to non-current assets, net | 11, 13 and 27 | (242) | (370) | (346) | (755)"
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "stated in the cited item (20-F Consolidated Statement of Cash Flows for the 12 months ended Dec. 31, 2025)",
-    "claim": "During the fiscal year ended Dec. 31, 2025, Vale recorded cash outflows for payments related to the Samarco dam failure of (2,298) (table in USD millions).",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [
-     "Payments related to the Samarco dam failure | (2,298) | (808) | (553)"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (20-F Consolidated Statement of Cash Flows for the 12 months ended Dec. 31, 2025)",
-    "claim": "During the fiscal year ended Dec. 31, 2025, Vale recorded cash outflows for partial repurchase and remuneration of participative shareholder's debentures of (945) (table in USD millions).",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [
-     "Payments related to participative shareholder's debentures partially repurchased and remuneration | (945) | (243) | (233)"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (20-F Consolidated Statement of Cash Flows for the 12 months ended Dec. 31, 2025)",
-    "claim": "During the fiscal year ended Dec. 31, 2025, Vale made an advanced payment related to renegotiation of railway concession contracts of (656) (table in USD millions).",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [
-     "Advanced payment related to renegotiation of railway concession contracts | (656)"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (Form 6-K 3Q26 Quarterly Results dated October 29th, 2026)",
-    "claim": "In its third-quarter report dated October 29th, 2026, Vale reported the start-up of the Serra Sul +20 project and that the Compact Crushing project started operation in Q3.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "The start-up of the Serra Sul +20 project, together with the commissioning of the Compact Crushing project, will further enhance S11D's performance and reinforce its position as a world-class asset.",
-     "The Compact Crushing project started operation in Q3."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "stated in the cited item (Form 6-K Notice to Debentureholders dated November 13th, 2026)",
-    "claim": "On November 13th, 2026, Vale announced it will pay interest remuneration on its incentive debentures on November 16th, 2026, in the total amount of R$ 214,228,183.24.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Notice to Debentureholders Vale pays interest on 11th issue incentive debentures Rio de Janeiro, November 13th, 2026 \u2013 Vale S.A. informs that it will pay the interest remuneration of simple, non-convertible debentures, unsecured, of the 11th issue, series 1, 2 and 3 (\"incentive debentures\") on November 16th, 2026, in the total amount of R$ 214,228,183.24, to holders with positions in custody at B3 S.A. - Brasil, Bolsa, Balc\u00e3o ('B3') and/or at Banco Ita\u00fa Unibanco S.A., the registrar and clearing bank for the incentive debentures, in the closing of November 13th, 2026."
+     "informs that it will partially resume operations at the Viga Mine, in Congonhas, Minas Gerais",
+     "The site had been suspended since January 2026 due to flooding and water spills."
     ],
     "support": "supported"
    }
   ],
   "risks": [
    {
-    "basis": "stated in P2 and S0 for the risk factors and operating country/industry, and in P4 for operational and hedging mitigants",
-    "claim": "Vale faces risks from cyclical mining and metals prices tied to global industrial production, global economic and capital market conditions, global competition, and operating jurisdictions, especially Brazil and Canada.",
+    "basis": "stated in the income statement; the mechanism is inferred.",
+    "claim": "FY2025 profit fell sharply, driven by a large impairment and disposal charge of 4,599 (table in millions); net income attributable to Vale shareholders was 2,352 against 6,166 a year earlier.",
     "facts": [
-     "P2",
-     "S0",
-     "P4"
+     "F2"
     ],
     "quotes": [
-     "These risks and uncertainties include factors related to the following: (a) the countries where we operate, especially Brazil and Canada; (b) the global economy; (c) the capital markets; (d) the mining and metals prices and their dependence on global industrial production, which is cyclical by nature; and (e) global competition in the markets in which Vale operates."
+     "Impairment and result on disposals of non-current assets, net | (4,599) | 301 | (266)"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in F2 and P5 for historical earnings and impairments; ongoing thesis-break risk inferred from the multi-year operating income decline and 3Q 2026 margin compression",
-    "claim": "Operating income fell from 14,205 in 2023 to 10,788 in 2024 and 5,897 in 2025 (table in USD millions), alongside (4,599) in 2025 asset impairments and disposals and lower 2026 third-quarter gross profit of 2,659 versus 3,788 in 2025.",
-    "facts": [
-     "F2",
-     "P4",
-     "P5"
-    ],
-    "quotes": [
-     "Operating income | 5,897 | 10,788 | 14,205",
-     "Impairment and result on disposals of non-current assets, net | (4,599) | 301 | (266)",
-     "Gross profit | 2,659 | 3,788 | 8,948 | 9,175"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F1, F3, and P5 for liability balances, cash outflows, and unallocated expenses; ongoing cash-drain risk inferred from large non-current obligations and higher Samarco payments",
-    "claim": "Vale carries 758 in current and 1,153 in non-current Brumadinho liabilities plus 868 in current and 5,294 in non-current dam de-characterization and asset retirement obligations as of 2025 (table in USD millions), and paid (2,298) for Samarco, (874) for Brumadinho, and (378) for dam de-characterization in 2025.",
-    "facts": [
-     "F1",
-     "F3",
-     "P4",
-     "P5"
-    ],
-    "quotes": [
-     "Liabilities related to Brumadinho | 758 | 714",
-     "De-characterization of dams and asset retirement obligations | 5,294 | 4,930",
-     "Payments related to the Samarco dam failure | (2,298) | (808) | (553)",
-     "In addition, unallocated items to the operating segment include corporate expenses, research and development of greenfield exploration projects, as well as expenses related to the Brumadinho event and de-characterization of dams and asset retirement obligations."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F1, F2, F3, and P2 for debt, dividend payable, interest, and cash flow figures; liquidity risk inferred because debt maturity schedules and credit lines are not in the packet",
-    "claim": "Non-current loans and borrowings increased from 13,772 in 2024 to 17,616 in 2025 and current dividends payable jumped from 330 to 2,651 (table in USD millions), while financial expenses rose to (1,647) in 2025 and net operating cash flow fell from 13,165 in 2023 to 8,801 in 2025.",
-    "facts": [
-     "F1",
-     "F2",
-     "F3",
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "Loans and borrowings | 17,616 | 13,772",
-     "Dividends payable | 2,651 | 330",
-     "Financial expenses | (1,647) | (1,473) | (1,459)",
-     "Net cash generated by operating activities | 8,801 | 9,366 | 13,165"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F1, F2, and F3 for tax, REFIS, litigation, and concession balances and payments; risk of adverse regulatory or tax impact inferred from the 2025 jump in tax expense and lower deferred tax assets",
-    "claim": "Vale faces tax, litigation, and concession obligations including 2025 income tax expense of (2,670) on 4,653 pre-tax income, taxes payable of 687, REFIS settlement liabilities of 423 current and 784 non-current, litigation provisions of 144 current and 899 non-current, and railway concession liabilities of 570 current and 1,824 non-current (tables in USD millions).",
-    "facts": [
-     "F1",
-     "F2",
-     "F3"
-    ],
-    "quotes": [
-     "Income taxes | (2,670) | (721) | (3,046)",
-     "Settlement programs (\"REFIS\") | 423 | 353",
-     "Provisions for litigation | 899 | 894",
-     "Railway concession | 1,824 | 1,887"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P4 for production, sales, project ramp-up, and guidance details; operational execution risk inferred from reliance on project ramp-ups and operational improvements",
-    "claim": "In the 2026 third quarter, iron ore production declined -6% y/y to 88.4 Mt due to lower run-of-mine availability at Serra Norte and copper sales fell 4% during the Sossego SAG mill rebuild, with full-year iron ore production expected at the lower end of the 335-345 Mt guidance.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "Iron ore production totaled 88.4 Mt (-6% y/y), mainly reflecting lower run-of-mine availability at Serra Norte.",
-     "Copper sales declined 4%, as expected, reflecting the planned Sossego SAG mill rebuild.",
-     "Based on year-to-date performance and expected operational improvements, Vale remains confident in delivering the lower end of its iron ore production guidance (335-345 Mt) and the midpoint of its pellet production guidance (30-34 Mt) for 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F2, F3, and P5 for historical financial item and FX swings; ongoing volatility risk inferred from the size of historical reversals",
-    "claim": "Vale's results show sharp swings in other financial items, net from (919) in 2023 and (2,772) in 2024 to 120 in 2025, and in foreign exchange cash effects from 69 in 2023 and (454) in 2024 to 212 in 2025 (tables in USD millions).",
-    "facts": [
-     "F2",
-     "F3",
-     "P2",
-     "P4",
-     "P5"
-    ],
-    "quotes": [
-     "Other financial items, net | 120 | (2,772) | (919)",
-     "Effect of exchange rate changes on cash and cash equivalents | 212 | (454) | 69",
-     "Other financial items, net | 15 | 462 | (91) | 600 | 819"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F1, F2, F3, and P5 for equity results, liabilities, and dividends; ongoing risk inferred from recurring losses including the 2026 third-quarter loss",
-    "claim": "Associates and joint ventures generated losses of (1,108) in 2023, (269) in 2024, and (218) in 2025 (table in USD millions) plus (197) in the 2026 third quarter, while Vale carried 1,082 in current and 1,531 in non-current liabilities related to associates and joint ventures at year-end 2025.",
-    "facts": [
-     "F1",
-     "F2",
-     "F3",
-     "P5"
-    ],
-    "quotes": [
-     "Equity results and other results in associates and joint ventures | (218) | (269) | (1,108)",
-     "Liabilities related to associates and joint ventures | 1,082 | 1,844",
-     "Liabilities related to associates and joint ventures | 1,531 | 1,819",
-     "Equity results and other results in associates and joint ventures | 23 and 26 | (197) | 160 | (61) | 151"
-    ],
-    "support": "supported"
-   }
-  ],
-  "thesis_change": [],
-  "unresolved_questions": [
-   {
-    "basis": "stated in F2 that impairment and result on disposals of non-current assets, net was (4,599) in 2025 versus 301 in 2024 (table in millions), and in F1 that intangibles declined from 10,514 to 8,953 while the underlying asset breakdown and causes are omitted",
-    "claim": "What assets and events caused Vale's impairment and result on disposals of non-current assets, net to swing from 301 (table in millions) in 2024 to (4,599) (table in millions) in 2025?",
-    "facts": [
-     "F2",
-     "F1"
-    ],
-    "quotes": [
-     "Impairment and result on disposals of non-current assets, net | (4,599) | 301 | (266)",
-     "Intangibles | 8,953 | 10,514"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P5 that Note 4(a) and Note 3(c) cover costs of goods sold and services rendered by segment, while their contents are omitted from the packet",
-    "claim": "What drove cost of goods sold and services rendered to increase from (6,632) in the three-month period ended September 30, 2025 to (7,940) in the three-month period ended September 30, 2026 while net operating revenue moved from 10,420 to 10,599?",
-    "facts": [
-     "P5"
-    ],
-    "quotes": [
-     "Cost of goods sold and services rendered | 4(a) | (7,940) | (6,632) | (21,407) | (18,168)",
-     "Net operating revenue | 3(b) | 10,599 | 10,420 | 30,355 | 27,343"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P4 as summary figures while the 3Q26 balance sheet, cash flow statement, and reconciliations are omitted from P4 and P5",
-    "claim": "What are Vale's cash, debt, working capital, and liability balances as of September 30, 2026, and how does the balance sheet reconcile to expanded net debt of US$ 16.4 billion and Total Free Cash Flow of US$ 2.2 billion?",
-    "facts": [
-     "P4",
-     "P5"
-    ],
-    "quotes": [
-     "\u2022 Expanded net debt of US$ 16.4 billion, US$ 0.2 billion lower q/q, driven by cash flow generation.-1- Iron Ore Solutions Business Highlights \u2022 Iron ore production totaled 88.4 Mt (-6% y/y), mainly reflecting lower run-of-mine availability at Serra Norte.",
-     "Total Free Cash Flow reached US$ 2.2 billion."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F1 that non-current loans and borrowings rose from 13,772 to 17,616 (table in millions) and in P2 that Vale paid R$ 214,228,183.24 on 11th issue incentive debentures, while debt terms and maturities are omitted",
-    "claim": "What are the maturity schedule, interest rates, currency mix, and covenant terms of Vale's non-current loans and borrowings of 17,616 (table in millions) as of Dec. 31, 2025, and how do the 11th issue incentive debentures paying R$ 214,228,183.24 in interest fit into total debt?",
-    "facts": [
-     "F1",
-     "F3",
-     "P2"
-    ],
-    "quotes": [
-     "Loans and borrowings | 17,616 | 13,772",
-     "Loans and borrowings from third parties | 4,718 | 4,855 | 1,950",
-     "Notice to Debentureholders Vale pays interest on 11th issue incentive debentures Rio de Janeiro, November 13th, 2026 \u2013 Vale S.A. informs that it will pay the interest remuneration of simple, non-convertible debentures, unsecured, of the 11th issue, series 1, 2 and 3 (\"incentive debentures\") on November 16th, 2026, in the total amount of R$ 214,228,183.24, to holders with positions in custody at B3 S.A. - Brasil, Bolsa, Balc\u00e3o ('B3') and/or at Banco Ita\u00fa Unibanco S.A., the registrar and clearing bank for the incentive debentures, in the closing of November 13th, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F1 and F3 as balance sheet liabilities and 2025 cash outflows, while payment timelines, discount assumptions, and settlement caps are omitted",
-    "claim": "What are the remaining cash outflow schedules, discount rates, and legal contingencies behind the liabilities related to Brumadinho of 758 current and 1,153 non-current, dam de-characterization and asset retirement obligations of 868 current and 5,294 non-current (table in millions), and the 2025 Samarco dam failure payments of (2,298) (table in millions)?",
+    "basis": "figures stated in the balance sheet; the risk reading is inferred from the debt increase.",
+    "claim": "Non-current loans and borrowings rose to 17,616 (table in millions) from 13,772, and current liabilities were 15,870, so debt service and near-term obligations are a pressure point.",
     "facts": [
      "F1",
      "F3"
     ],
     "quotes": [
-     "Liabilities related to Brumadinho | 758 | 714",
-     "De-characterization of dams and asset retirement obligations | 5,294 | 4,930",
+     "Loans and borrowings | 17,616 | 13,772"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred from the cash flow statement; the figures are stated.",
+    "claim": "Operating cash flow of 8,801 (table in millions) was largely absorbed by capex of 6,006, Samarco dam failure payments of 2,298 and shareholder dividends of 3,561, which limits the cash buffer.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
      "Payments related to the Samarco dam failure | (2,298) | (808) | (553)"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in F2 and F1, while the statutory-to-effective tax rate reconciliation and deferred tax movements are omitted",
-    "claim": "Why did income taxes increase from (721) on income before income taxes of 6,696 in 2024 to (2,670) on income before income taxes of 4,653 in 2025, while non-current deferred income tax assets fell from 8,244 to 6,318 (tables in millions)?",
+    "basis": "the resumption terms are stated in the company 6-K; the suspension history and output figures come from a secondary press report.",
+    "claim": "The Viga mine was suspended from January 2026 after flooding and water spills, and Vale's iron ore output fell 6% year on year in the third quarter to 88.4 million tonnes. Resumption is only partial and depends on court, prosecutor and regulator authorizations.",
     "facts": [
-     "F1",
-     "F2"
+     "P3",
+     "N2"
     ],
     "quotes": [
-     "Income before income taxes | 4,653 | 6,696 | 11,151",
-     "Income taxes | (2,670) | (721) | (3,046)",
-     "Deferred income taxes | 6,318 | 8,244"
+     "The resumption was authorized by the Judiciary of the State of Minas Gerais, with the consent of the Federal Public Prosecutor\u2019s Office (MPF) and based on the authorizations granted by the National Mining Agency (ANM) and the Minas Gerais State Secretariat for Environment and Sustainable Development (SEMAD)."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P5 that Note 3 reports segment revenue and cost of goods sold (omitted from the packet) and in P4 that iron ore production fell at Serra Norte while segment tables are omitted",
-    "claim": "What were the segment revenues, costs, and adjusted EBITDA for Iron Ore Solutions and Vale Base Metals in the three-month period ended September 30, 2026, and what caused the lower run-of-mine availability at Serra Norte?",
+    "basis": "the price move and the 'unclear dividend' framing are from a secondary news item; the meeting date is stated in the company 6-K.",
+    "claim": "The share price fell 5.51% on 24 November 2026, the tenth straight daily loss, with the 2027 dividend described as unclear ahead of the company's investor meeting. A payout disappointment is a risk to the shareholder-return case.",
     "facts": [
-     "P4",
-     "P5"
+     "N1",
+     "P2",
+     "F3"
     ],
     "quotes": [
-     "The Company\u2019s business is organized into two operating segments: \u201cIron Ore Solutions\u201d and \u201cVale Base Metals\u201d (note 3).",
-     "A new quarterly record at Serra Sul and incremental volumes from the Capanema and VGR1 projects partly offset the decline, demonstrating the successful ramp-up of key growth projects."
+     "Vale shares fell 5.51% on 24 November with 2027 dividends unclear."
     ],
     "support": "supported"
+   }
+  ],
+  "thesis_change": [
+   {
+    "basis": "Inferred: none of P2, P3, N1 or N2 mentions these projects.",
+    "claim": "The newer items do not address the Capanema, VGR1, Serra Sul +20 or Compact Crushing ramp-ups.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
    },
    {
-    "basis": "stated in F1 that dividends payable increased to 2,651 and in F3 that share buybacks totaled (409) in 2025 (tables in millions), while dividend declarations, exact share count, and buyback authorization are omitted",
-    "claim": "Why did dividends payable rise from 330 as of Dec. 31, 2024 to 2,651 as of Dec. 31, 2025 (table in millions), and what is Vale's current common share count and remaining share buyback authorization?",
+    "basis": "Press report (gmk.center), secondary source; the Serra Norte statement is stated in the item, while the offset by Serra Sul +20 and Compact Crushing is not covered.",
+    "claim": "A press report again attributes the Q3 iron ore production decline mainly to lower ore output at Serra Norte, which is the constraint the point says must be offset. The newer items do not say whether Serra Sul +20 or Compact Crushing are delivering.",
     "facts": [
-     "F1",
-     "F3",
+     "N2"
+    ],
+    "quotes": [
+     "This was mainly due to lower ore output at the Serra Norte mine."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Inferred: no newer item covers base metals.",
+    "claim": "The newer items say nothing about Vale Base Metals nickel or copper sales or guidance.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Inferred: no newer item covers base metals maintenance.",
+    "claim": "The newer items do not address nickel output or the Sossego SAG mill rebuild.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Press report (gmk.center), secondary source; only the production decline is covered.",
+    "claim": "A press report confirms the 6% y/y fall in Q3 iron ore production. The newer items do not address the 0.3% sales growth, affreightment or hedging.",
+    "facts": [
+     "N2"
+    ],
+    "quotes": [
+     "in the third quarter of 2026 Vale cut its iron ore production by 6% y/y \u2013 to 88.4 million tonnes"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Inferred: no newer item covers cash flow quality.",
+    "claim": "The newer items do not address hedging gains, working capital releases or EBITDA backing.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Inferred: no newer item mentions capex.",
+    "claim": "The newer items do not address Q3 capex or full-year 2026 investment guidance.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Inferred: no newer item covers these cash obligations.",
+    "claim": "The newer items do not address operating cash flow against capex or the Brumadinho, de-characterization and Samarco cash obligations.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Inferred: no newer item reports revenue.",
+    "claim": "The newer items give no revenue figures, so nine-month or annual revenue is not updated.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Stated in the cited filing's forward-looking boilerplate; it is generic and not new information on prices or costs.",
+    "claim": "The November 24 press release repeats the same risk language on cyclical mining and metals prices and global competition. No newer item shows whether prices or costs have moved.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "(d) the mining and metals prices and their dependence on global industrial production, which is cyclical by nature"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the cited filings' boilerplate (P2 and P3 carry the same text).",
+    "claim": "The newer 6-K repeats the same risk factors: operating countries, especially Brazil and Canada, the global economy, capital markets, cyclical metals prices and competition.",
+    "facts": [
+     "P2",
      "P3"
     ],
     "quotes": [
-     "Dividends payable | 2,651 | 330",
-     "Shares buyback program | (409) | (2,714)"
+     "(d) the mining and metals prices and their dependence on global industrial production, which is cyclical by nature"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in F1 and F3 as balance sheet and cash flow line items, while underlying contract terms and repurchase details are omitted",
-    "claim": "What are the contractual terms, asset coverage, and future payment formulas for streaming transactions liabilities of 1,968 as of Dec. 31, 2025 and participative shareholder's debentures payments of (945) in 2025 versus (243) in 2024 (tables in millions)?",
+    "basis": "Inferred: no newer item contains earnings data.",
+    "claim": "The newer items do not update operating income, impairments or Q3 gross profit.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Inferred: no newer item mentions these obligations.",
+    "claim": "The newer items do not update the Brumadinho, dam de-characterization or Samarco liabilities and payments.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Press report (Rio Times), secondary source; only the headline is visible and it does not address the balance sheet figures in the point.",
+    "claim": "The newer items do not update debt, dividends payable, financial expenses or operating cash flow. A press headline says the 2027 dividend is unclear, but the excerpt gives no detail.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [
+     "Vale Shares Fall 5.5%, 2027 Dividend Unclear."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: no newer item covers these liabilities.",
+    "claim": "The newer items do not address tax, litigation, REFIS or railway concession obligations.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "The guidance statement is in the company 6-K (P3); the Q3 production figures come from a press report (gmk.center), a secondary source.",
+    "claim": "A press report repeats the Q3 iron ore production fall of 6% y/y to 88.4 million tonnes, attributed mainly to Serra Norte. It says the partial Viga restart leaves the 335\u2013345 million tonnes guidance unchanged. The report does not say whether production is expected at the lower end of that range and does not address copper sales.",
+    "facts": [
+     "N2",
+     "P3"
+    ],
+    "quotes": [
+     "The partial resumption does not affect the Company\u2019s current iron ore production guidance.",
+     "in the third quarter of 2026 Vale cut its iron ore production by 6% y/y \u2013 to 88.4 million tonnes"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: no newer item contains financial statement data.",
+    "claim": "The newer items do not address other financial items or foreign exchange cash effects.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Inferred: no newer item covers associates and joint ventures.",
+    "claim": "The newer items do not address losses from associates and joint ventures or the related liabilities.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   }
+  ],
+  "unresolved_questions": [
+   {
+    "basis": "Stated in the headline of the press report [N1]. The meeting is announced in the company's 6-K [P2].",
+    "claim": "What dividend will Vale pay for 2027? A press report calls it unclear and points to the investor meeting for clues.",
+    "facts": [
+     "N1",
+     "P2"
+    ],
+    "quotes": [
+     "Vale Shares Fall 5.5%, 2027 Dividend Unclear"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The fall is stated in a secondary press report [N1]. The cause is absent from the excerpt, which is truncated.",
+    "claim": "What drove the tenth straight daily fall in Vale's S\u00e3o Paulo shares, which closed 5.51% lower on one day? The excerpt does not say.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [
+     "closed 5.51% lower in S\u00e3o Paulo on Tuesday 24 November 2026"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The charge is stated in the income statement [F2]. Its composition and recurrence are not in the packet.",
+    "claim": "Which assets or businesses caused the 2025 impairment and disposal charge of (4,599) (table in millions), and will it recur? It turned a prior-year gain into a large loss and sits beside lower intangibles.",
+    "facts": [
+     "F2",
+     "F1"
+    ],
+    "quotes": [
+     "Impairment and result on disposals of non-current assets, net | (4,599) | 301 | (266)"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Inferred from the two income statement lines [F2]. The reconciliation is not in the packet.",
+    "claim": "Why were income taxes of 2,670 (table in millions) so large against income before income taxes of 4,653 in 2025, and how much of this is one-off or deferred tax?",
+    "facts": [
+     "F2",
+     "F1"
+    ],
+    "quotes": [
+     "Income taxes | (2,670) | (721) | (3,046)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The payment figures are stated in the cash flow statement [F3]. The remaining obligation and timing are not in the packet.",
+    "claim": "How large are the remaining Samarco-related obligations and the payment schedule? Samarco payments rose to 2,298 (table in millions) in 2025 from 808 in 2024.",
+    "facts": [
+     "F3",
+     "F1"
+    ],
+    "quotes": [
+     "Payments related to the Samarco dam failure | (2,298) | (808) | (553)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the balance sheet [F1] and cash flow statement [F3]. The payment timing is not in the packet.",
+    "claim": "When was the year-end dividends payable of 2,651 (table in millions) paid, and how does it compare with the 330 a year earlier?",
     "facts": [
      "F1",
      "F3"
     ],
     "quotes": [
-     "Streaming transactions | 1,968 | 1,882",
-     "Payments related to participative shareholder's debentures partially repurchased and remuneration | (945) | (243) | (233)"
+     "Dividends payable | 2,651 | 330"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P2 that readers should consult Risk Factors in Vale's annual report on Form 20-F, while the business, risk_factors, and mdna sections were not found in the packet",
-    "claim": "What specific operational, regulatory, and commodity-market risks in Brazil and Canada, and what business-segment and capital-allocation details, are disclosed in the Business, Risk Factors, and MD&A sections of Vale's Form 20-F that are absent from this packet?",
+    "basis": "Inferred from the 6-K [P1] carrying no financial content. The packet header lists no 10-Q or earnings release.",
+    "claim": "What do the nine-month 2026 results show for earnings, cash, and debt? The only interim filing in the packet is a cover page, and the quarterly report and earnings release were not found.",
     "facts": [
-     "P2"
+     "P1",
+     "F1"
     ],
     "quotes": [
-     "These risks and uncertainties include factors related to the following: (a) the countries where we operate, especially Brazil and Canada; (b) the global economy; (c) the capital markets; (d) the mining and metals prices and their dependence on global industrial production, which is cyclical by nature; and (e) global competition in the markets in which Vale operates."
+     "Date: October 30, 2026 | Director of Investor Relations"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P4 that Serra Sul +20 and Compact Crushing will support performance from 2027, while project capex schedules and capacity targets are omitted",
-    "claim": "What are the capacity additions, remaining capital expenditures, and unit-cost impacts of Vale's iron ore growth and crushing projects expected to support performance from 2027?",
+    "basis": "The statement on guidance is made in the company's 6-K [P3]. The ramp-up detail is not in the packet.",
+    "claim": "How much output will return at the Viga mine, and when? The company says the partial resumption does not affect guidance, but the packet gives no volume or timeline.",
     "facts": [
-     "P4"
+     "P3",
+     "N2"
     ],
     "quotes": [
-     "Based on year-to-date performance and expected operational improvements, Vale remains confident in delivering the lower end of its iron ore production guidance (335-345 Mt) and the midpoint of its pellet production guidance (30-34 Mt) for 2026.",
-     "Together with the ramp-up of the Serra Sul +20 project, it is expected to enhance operational flexibility and support performance from 2027."
+     "The partial resumption does not affect the Company\u2019s current iron ore production guidance."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P5 that Notes 11, 13, 23, 26, and 27 govern these lines, while those notes are omitted from the packet",
-    "claim": "Which non-current assets and associates or joint ventures accounted for the (242) impairment and other results related to non-current assets, net and (197) equity results and other results in associates and joint ventures during the three-month period ended September 30, 2026?",
+    "basis": "Stated by a secondary press report [N2]. No Vale filing in the packet confirms it.",
+    "claim": "Is the 6% year-on-year fall in third-quarter iron ore production to 88.4 million tonnes, attributed to Serra Norte, confirmed by Vale?",
     "facts": [
-     "P5"
+     "N2"
     ],
     "quotes": [
-     "Impairment and other results related to non-current assets, net | 11, 13 and 27 | (242) | (370) | (346) | (755)",
-     "Equity results and other results in associates and joint ventures | 23 and 26 | (197) | 160 | (61) | 151"
+     "in the third quarter of 2026 Vale cut its iron ore production by 6% y/y \u2013 to 88.4 million tonnes"
     ],
     "support": "supported"
    }
   ]
  },
  "ticker": "VALE",
- "under_review": {
-  "headline": "Vale Shares Fall 5.5%, 2027 Dividend Unclear",
-  "id": "afafcbd10ecb",
-  "since": "2026-11-25",
-  "why": "Vale management remarks on payouts and China steel left 2027 dividends unclear, heightening concern over cash-return capacity alongside heavy capex, debt, and remediation obligations."
- },
+ "under_review": null,
  "valuation": null,
  "valued": false,
  "verdict": "NO_CALL",
