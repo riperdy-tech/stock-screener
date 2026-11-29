@@ -2,18 +2,26 @@
  "alpha_pts": null,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
- "claims": 96,
- "claims_supported": 93,
- "date": "2026-11-16T11:50:18Z",
+ "based_on": {
+  "accepted": "2026-08-28T10:03:34.000Z",
+  "accepted_utc": "2026-08-28T14:03:34Z",
+  "accession": "0001140361-26-034767",
+  "decision_time": "2026-11-29T03:41:18Z",
+  "form": "6-K",
+  "period": "2026-06-30"
+ },
+ "claims": 98,
+ "claims_supported": 80,
+ "date": "2026-11-29T03:41:18Z",
  "family": "operating",
  "flags": [
-  "Hafnia announced that it will release its Q3 financial results and hold an online investor presentation.",
-  "Chief Financial Officer Perry Van Echtelt sold 50,000 shares in Hafnia on Oslo B\u00f8rs at an average price of NOK 101.5203 per share, leaving him with 563,544 shares and options.",
-  "Hafnia issued 35,488,875 new ordinary shares to the settlement agent for redelivery of shares borrowed from BW Group Limited, bringing ordinary shares outstanding (including treasury shares) to 535,331,154."
+  "Hafnia completed its purchase of 14,156,061 TORM plc Class A shares, about 13.97% of TORM's issued share capital, for $311.4 million in aggregate consideration, held for investment purposes.",
+  "A press report says Hafnia completed the acquisition of an additional 4.4% minority stake in TORM plc. The year is not printed in the snippet.",
+  "TORM's board unanimously rejected Hafnia's conditional stock-only merger proposals, and press reports say the TORM-Hafnia combination was dropped."
  ],
  "in_code_book": false,
  "ke": null,
- "model": "gemini-4-hydrogen-high",
+ "model": "claude-sonnet-5-5",
  "news": [
   {
    "day": "2026-11-28",
@@ -144,29 +152,223 @@
    "why": "After the analysis date, Hafnia acquired an additional 4.4% minority stake in TORM plc, increasing both its strategic exposure to a potential combination and its exposure to TORM share-price and transaction uncertainty."
   }
  ],
- "no_value_reason": "the latest annual report's figures are not in SEC's company facts yet",
+ "news_read": {
+  "evidence_file": "HAFN_20261129T034118Z.json",
+  "in_value": {
+   "inputs": [],
+   "runs": 2,
+   "runs_citing": 0,
+   "value_before": null
+  },
+  "rows": 4,
+  "rows_left_out": 0,
+  "text_from": [
+   "article",
+   "headline_and_snippet",
+   "article",
+   "headline_and_snippet"
+  ],
+  "warnings": [
+   "57243906ac2a",
+   "e86323b7b45c",
+   "110982cabbcd",
+   "f84b4360e037"
+  ]
+ },
+ "no_value_reason": "debt is filed but interest expense is not",
  "pending_offer": null,
  "qwen_book": null,
- "screener_commit": "5e8517207b333bd8f05baee491e5c60da4d801cb",
- "source": "screener list refresh",
+ "release_truncated": [
+  "0001140361-26-034767"
+ ],
+ "screener_commit": "3ebbc76b4d9fe42482cdca2ea6cf41b29e6517dc",
+ "source": "news warning (news:2026-11-26:e86323b7b45c:6-K:0001140361-26-045564)",
  "tasks": {
   "business_model": [
    {
-    "basis": "stated in P1 and P3",
-    "claim": "Hafnia generates revenue by providing seaborne transportation of refined oil, other petroleum products, and certain chemical products to international and national oil companies, major chemical companies, and trading and utility companies.",
+    "basis": "Stated in the 20-F Items 4 and 5.",
+    "claim": "Hafnia sells seaborne transport of refined oil, other petroleum products and chemicals, mainly to oil companies, chemical companies, traders and utilities.",
     "facts": [
      "P1",
      "P3"
     ],
     "quotes": [
-     "We are one of the world\u2019s largest operators of chemical and product tankers and provide transportation of oil and oil products to leading international oil companies and national oil companies, major chemical companies, as well as trading and utility companies.",
-     "We generate revenue by charging our customers for the transportation of their refined oil products, other petroleum products, and chemical products using our Hafnia Vessels and TC Vessels."
+     "We are an international shipping company providing seaborne transportation of refined oil, other petroleum products and certain chemical products.",
+     "provide transportation of oil and oil products to leading international oil companies and national oil companies, major chemical companies, as well as trading and utility companies"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P2",
-    "claim": "The company relies on its top five customers for a significant share of its revenue.",
+    "basis": "Stated in the 20-F Item 4.",
+    "claim": "The operated fleet is much larger than the owned fleet. The company operated a Combined Fleet of 187 vessels at year-end: 99 Hafnia Vessels, 9 TC Vessels, 16 JV Vessels and 61 third-party Pool Vessels.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "we operated a Combined Fleet of 187 vessels",
+     "we operated 61 Pool Vessels owned by third parties through our Pools"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 20-F Item 5. The segment list is shown as bullets: LR2, LR1, MR and Handy tankers.",
+    "claim": "The company reports four segments by vessel size: LR2, LR1, MR and Handy. Chemical-MR and Chemical-Handy vessels are grouped into MR and Handy.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "We manage our business through the following operating and reporting segments:"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated in the cited statements. The netting is stated in Item 5.",
+    "claim": "Revenue is booked gross under the disponent-owner pool model, so reported revenue overstates the company's own earnings. Revenue was 2,281,909 (table in thousands), of which 1,421,831 came from Hafnia and TC vessels and 860,078 from external pool vessels. TCE income, which strips out voyage costs and pool distributions, was 955,874.",
+    "facts": [
+     "F2",
+     "P3"
+    ],
+    "quotes": [
+     "Revenue, voyage expenses and pool distributions in relation to External Vessels in Disponent-Owner Pools nets to zero"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 20-F.",
+    "claim": "Earnings are heavily exposed to the spot market. 74% of Hafnia Fleet vessels traded spot on short contracts, and 85 vessels traded in the pools or spot versus 23 on time charter-out.",
+    "facts": [
+     "P2",
+     "P3"
+    ],
+    "quotes": [
+     "As at December 31, 2025, 74% of the vessels in our Hafnia Fleet were operated in the spot market on short-term contracts that normally do not extend beyond three months.",
+     "85 of our Hafnia Vessels and TC Vessels were operating in the Pools or on spot charters outside the Pools and 23 were operating on time charter-out agreements outside of the Pools"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in Item 5 tables.",
+    "claim": "Revenue moves with hire/freight rates and operating days. In the latest year TCE income per operating day was $25,205 versus $33,000 the prior year, operating days were 37,924 versus 42,160, and utilisation was 93.6% versus 97.7%.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Revenue is affected by hire/freight rates and the number of operating days a vessel operates."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in Items 4 and 5.",
+    "claim": "Revenue is seasonal. It has historically been weaker in the second and third quarters and stronger in the first and fourth quarters, because northern-hemisphere winter oil consumption and refinery maintenance cycles drive demand.",
+    "facts": [
+     "P1",
+     "P3"
+    ],
+    "quotes": [
+     "revenues generated by our Hafnia Vessels and TC Vessels have historically been weaker during the quarters ended June 30 and September 30, and stronger in the quarters ended March 31 and December 31"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Cost structure is stated in Item 5. Amounts are from the income statement.",
+    "claim": "Costs split into variable voyage costs and largely fixed vessel running costs. Under spot charters the owner pays bunkers and port costs plus vessel operating expenses. Vessel operating expenses were 282,123 versus 278,041 the prior year (table in thousands) even as revenue fell, and voyage expenses on Hafnia and TC vessels were 465,957.",
+    "facts": [
+     "F2",
+     "P3"
+    ],
+    "quotes": [
+     "Under a spot market voyage charter, the vessel owner pays for the voyage expenses (less specified amounts covered by the contract), including bunker and port costs, and the vessel operating expenses.",
+     "The three largest components of our vessel operating expenses are crewing, repairs and maintenance and insurance expenses."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the financial statements.",
+    "claim": "Capital costs are a further fixed burden: depreciation was 201,702 and interest expense 49,768 (table in thousands). Borrowings at year-end were 910,402 non-current and 212,574 current.",
+    "facts": [
+     "F1",
+     "F2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated. The causal link is inferred from the cost structure and TCE figures.",
+    "claim": "Operating leverage is visible in the results. Profit for the year fell to 339,682 from 774,035 and Adjusted EBITDA to 559,479 from 992,318 (table in thousands), as TCE income fell with rates and operating days.",
+    "facts": [
+     "F2",
+     "P3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited items.",
+    "claim": "A smaller fee-based line sits alongside shipping. Pool management fees on external vessels are booked as other operating income (31,101, table in thousands). The company also holds a bunker-procurement joint venture, Seascale Energy, and reported fee-based earnings of USD 8.8 million in the second quarter of 2026.",
+    "facts": [
+     "P3",
+     "F2",
+     "P1",
+     "P5"
+    ],
+    "quotes": [
+     "We account for the management fees we receive on External Vessels (Pool Vessels and JV Vessels employed in the Pools) as other operating income."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in Items 4 and 5.",
+    "claim": "Joint ventures are equity-accounted, so their earnings appear as a single profit line (17,190, table in thousands) rather than as revenue. The vessel JVs are Vista, Andromeda and Ecomar, each 50% owned, plus Seascale Energy.",
+    "facts": [
+     "P3",
+     "P1",
+     "F2"
+    ],
+    "quotes": [
+     "We account for investments in the JV Vessels using equity method of accounting.",
+     "We and CSSC have joint control over the Vista Joint Venture and each have 50% ownership interest."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the interim report and Item 5.",
+    "claim": "Spot exposure paid off in a strong 2026 market. In the first half, voyage-charter revenue was 811,568 versus time-charter revenue of 107,015 (table in USD'000). In the second quarter, spot TCE was 49,986 per operating day versus 25,283 for time-charter-out.",
+    "facts": [
+     "P5",
+     "P3"
+    ],
+    "quotes": [
+     "Revenue from vessels in pools and on voyage charter is more volatile than revenue from vessels on long-term time charters"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the interim report.",
+    "claim": "The second quarter of 2026 was strong. Net profit was USD 277.8 million and average fleet TCE was USD 44,093 per day. For the third quarter, 80% of earning days were covered at USD 30,716 per day. Management ties the market to the Persian Gulf conflict and Strait of Hormuz disruption.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Six months after the conflict in the Persian Gulf began, the market has not yet normalized."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited items.",
+    "claim": "The company renews its fleet by selling vessels, which adds disposal gains to income. Gains were 12,236 in the latest year (table in thousands) and 71,838 in the first half of 2026 (table in USD'000). It intends to wind down the Handy and LR2 pool operations and exit Handy once its vessels are sold.",
+    "facts": [
+     "F2",
+     "P1",
+     "P5"
+    ],
+    "quotes": [
+     "We intend to wind down our Handy and LR2 pool operations in the upcoming financial year."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the risk-factor summary. Customer names and shares are not given.",
+    "claim": "Revenue is concentrated in a few customers. The company says it derives a significant portion of revenue from its top five customers.",
     "facts": [
      "P2"
     ],
@@ -176,546 +378,544 @@
     "support": "supported"
    },
    {
-    "basis": "stated in F2, P1, P3, and P5",
-    "claim": "Alongside vessel transport, Hafnia earns management fees on external vessels in its pools (recorded in other operating income of 31,101 in 2025, table in thousands; fee-based earnings of USD 16.6 million in the first half of 2026) and operates a 50% bunker procurement joint venture with Cargill that serviced approximately 2,400 vessels in 2025.",
-    "facts": [
-     "F2",
-     "P1",
-     "P3",
-     "P5"
-    ],
-    "quotes": [
-     "We account for the management fees we receive on External Vessels (Pool Vessels and JV Vessels employed in the Pools) as other operating income.",
-     "We and Cargill each have 50% of the outstanding equity in the Seascale Energy Joint Venture.",
-     "Since commencing operations in May 2025, the Seascale Energy Joint Venture serviced approximately 2,400 vessels during the year.",
-     "The fee-based businesses generated earnings of USD 16.6 million2 (H1 2025: USD 15.8 million)."
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "stated in P3",
-    "claim": "Revenue comes primarily from single-voyage spot charters, where Hafnia pays voyage and vessel operating expenses, and fixed-period time charters of six months or more, where the charterer pays voyage expenses.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Revenue primarily consists of revenue from voyage charters and time charters.",
-     "Under a spot market voyage charter, the vessel owner pays for the voyage expenses (less specified amounts covered by the contract), including bunker and port costs, and the vessel operating expenses.",
-     "Under a time charter, vessels are chartered to customers for a fixed period of time at rates that are generally fixed, but may contain a variable component based on inflation, interest rates or changes in current market rates."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F2 and P3",
-    "claim": "Most Hafnia and time-chartered-in vessels trade through nine commercial pools with profit sharing among participants; in 2025, gross revenue was $ 1,421,831 for Hafnia and TC vessels and 860,078 for external vessels in Disponent-Owner Pools, totaling $ 2,281,909 (table in thousands).",
-    "facts": [
-     "F2",
-     "P3"
-    ],
-    "quotes": [
-     "The majority of our Hafnia Vessels and TC Vessels are employed on voyage charters and time charters through our Pools, whereby earnings are subject to profit sharing with other pool participants.",
-     "We recognise gross revenue for all vessels employed in such Pools, in Revenue (Hafnia Vessels and TC Vessels) for our Hafnia Vessels and TC Vessels, and Revenue (External Vessels in Disponent-Owner Pools) for the External Vessels.",
-     "Revenue, voyage expenses and pool distributions in relation to External Vessels in Disponent-Owner Pools nets to zero, and therefore the calculation of TCE income is unaffected by these items:"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1, P2, and P3",
-    "claim": "As at December 31, 2025, Hafnia operated a Combined Fleet of 187 vessels (99 Hafnia Vessels, 9 TC Vessels, 16 JV Vessels, and 61 third-party Pool Vessels, plus other commercially managed vessels), with 74% of the Hafnia Fleet in the short-term spot market and 85 Hafnia and TC vessels in pools or spot charters versus 23 on time charters.",
+    "basis": "Stake and price are in the 20-F. The later holding and the distribution plan come from a secondary report of a company release.",
+    "claim": "Hafnia bought a stake in TORM plc for investment purposes, about 13.97% for $311.4 million, and is evaluating strategic options. A secondary press report says it now holds 20,356,061 TORM Class A shares and prefers to distribute them to its shareholders. This is a non-shipping-operations asset.",
     "facts": [
      "P1",
-     "P2",
-     "P3"
+     "N3",
+     "F1"
     ],
     "quotes": [
-     "As at December 31, 2025, we operated a Combined Fleet of 187 vessels (including the Hafnia Fleet (Hafnia Vessels, TC Vessels and JV Vessels), Pool Vessels and other commercially managed third-party vessels) of which 99 are Hafnia Vessels; 9 are TC Vessels and 16 are JV Vessels (including one newbuild in our Ecomar Joint Venture).",
-     "In addition to our Hafnia Fleet, as at December 31, 2025, we operated 61 Pool Vessels owned by third parties through our Pools and from time to time commercially manage additional vessels for third parties.",
-     "As at December 31, 2025, 74% of the vessels in our Hafnia Fleet were operated in the spot market on short-term contracts that normally do not extend beyond three months.",
-     "As at December 31, 2025, 85 of our Hafnia Vessels and TC Vessels were operating in the Pools or on spot charters outside the Pools and 23 were operating on time charter-out agreements outside of the Pools."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1, P3, and P5",
-    "claim": "Hafnia manages and reports its business across four vessel-size segments\u2014LR2, LR1, MR (including Chemical-MR), and Handy (including Chemical-Handy)\u2014and plans to wind down its Handy and LR2 pools, exiting the Handy segment after vessel sales while placing most owned LR2 vessels on time charters.",
-    "facts": [
-     "P1",
-     "P3",
-     "P5"
-    ],
-    "quotes": [
-     "Previously, we reported on \u201cChemical-MR\u201d vessels and \u201cChemical-Handy\u201d vessels as separate segments, however we have now grouped \u201cChemical-MR\u201d and \u201cChemical-Handy\u201d vessels under the MR segment and the Handy segment, respectively.",
-     "The Group\u2019s revenue is generated from the following operating segments: LR2 Product Tankers, LR1 Product Tankers, MR Product Tankers (inclusive of IMO II vessels) and Handy Product Tankers (inclusive of IMO II vessels).",
-     "We intend to wind down our Handy and LR2 pool operations in the upcoming financial year.",
-     "We will exit the Handy segment upon the completion of the sale of our Handy vessels, while the majority of its owned LR2 vessels will be employed via time charters."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3 and P5",
-    "claim": "Revenue is driven by hire or freight rates and operating days, with fleet utilisation (93.6% in 2025 versus 97.7% in 2024) reduced by technical off-hire from drydockings and repairs, including approximately 392 scheduled drydocking off-hire days in the second quarter of 2026.",
-    "facts": [
-     "P3",
-     "P5"
-    ],
-    "quotes": [
-     "Revenue is affected by hire/freight rates and the number of operating days a vessel operates.",
-     "Our utilisation rates are therefore primarily affected by planned and unplanned drydocking and other repairs, surveys, and maintenance.",
-     "Results for the quarter were impacted by approximately 392 off-hire vessel days related to scheduled drydockings, and we anticipate approximately 225 off-hire days in Q3."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2, P3, and P5",
-    "claim": "With high spot exposure, TCE revenue fluctuates with winter-stronger and summer-weaker seasonality, global tanker supply (a product tanker newbuild orderbook equal to approximately 18% of the world fleet at the end of 2025), and route disruptions such as Strait of Hormuz closures and Red Sea attacks that lengthened voyages and lifted average fleet TCE from $25,205 per day in 2025 to USD 44,093 per day in the second quarter of 2026.",
-    "facts": [
-     "P2",
-     "P3",
-     "P5"
-    ],
-    "quotes": [
-     "The product tanker newbuild orderbook equalled approximately 18% of the existing world product tanker fleet in tonnage terms at the end of 2025.",
-     "Tanker markets are typically stronger in the winter months as a result of increased oil consumption and weather delays in the northern hemisphere but weaker in the summer months as a result of lower oil consumption in the northern hemisphere and refinery maintenance that is typically conducted in the summer months.",
-     "For the product tanker market, this has led to sustained fragmentation of global trade, with volumes East of Suez remaining constrained and alternative routings adding substantial voyage distance.",
-     "Our average fleet TCE for Q2 was USD 44,093 per day."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F2 and P3",
-    "claim": "Under spot voyage charters and Disponent-Owner Pools, Hafnia incurs voyage expenses\u2014primarily bunker fuel, port costs, canal tolls, cargo handling, brokerage commissions, and pool adjustments\u2014of (465,957) for Hafnia and TC vessels and (329,566) for external pool vessels in 2025, alongside pool distributions of $ (530,512) to external vessel owners (table in thousands).",
-    "facts": [
-     "F2",
-     "P3"
-    ],
-    "quotes": [
-     "Voyage expenses primarily include bunker and port expenses, as well as other voyage expenses such as canal tolls, cargo handling operations, brokerage commissions and the pool-allocated profit-sharing adjustment (pool allocation).",
-     "Importantly, our pool employment strategy will also allow us to directly benefit from the anticipated fuel savings of our newbuild vessels, as under spot market voyage charters we are responsible for all voyage expenses, including bunker fuel costs, which are generally the largest expense.",
-     "Pool distributions are distributed to the owners of External Vessels in the Disponent-Owner Pools."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F2 and P3",
-    "claim": "For owned and bareboat-leased Hafnia Vessels, the company bears vessel operating expenses of (282,123) in 2025\u2014driven mainly by crewing, repairs and maintenance, and insurance\u2014plus charter hire expenses of (33,415) for short-term chartered-in tonnage and depreciation of (201,702) including capitalised drydockings conducted every 30 to 60 months (table in thousands).",
-    "facts": [
-     "F2",
-     "P3"
-    ],
-    "quotes": [
-     "The three largest components of our vessel operating expenses are crewing, repairs and maintenance and insurance expenses.",
-     "We expect these expenses to increase as our fleet matures and to the extent that it expands.",
-     "Generally, each vessel is drydocked every 30 months to 60 months.",
-     "For TC Vessels, the owner is responsible for vessel operating expenses."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F1, F2, and P2",
-    "claim": "Additional recurring cost drivers include technical management expenses of (27,082), other expenses of (84,876), and interest expense of (49,768) in 2025 (table in thousands), alongside borrowings of 910,402 non-current and 212,574 current at Dec. 31, 2025 (table in thousands).",
-    "facts": [
-     "F1",
-     "F2",
-     "P2"
-    ],
-    "quotes": [
-     "Technical management expenses | (27,082) | (28,173) | (25,692)",
-     "Interest expense | (49,768) | (52,375) | (77,385)",
-     "Borrowings | 910,402 | 785,954",
-     "Borrowings | 212,574 | 336,295",
-     "We have a significant amount of financial debt and servicing our current or future indebtedness limits funds available for other purposes and if we cannot service our debt, we may lose the vessels in our Hafnia Fleet."
+     "our preference is to pay the Special Dividend by distributing all 20,356,061 Class A shares of TORM plc held by Hafnia to its shareholders"
     ],
     "support": "supported"
    }
   ],
   "competitive_position": [
    {
-    "basis": "Stated directly in the 2025 Form 20-F Item 4 Business Overview.",
-    "claim": "Hafnia Limited is one of the world\u2019s largest operators of chemical and product tankers, transporting oil, oil products, and chemicals for leading oil, chemical, trading, and utility companies.",
+    "basis": "Stated in the 20-F (company self-description). No peer comparison is in the evidence.",
+    "claim": "Hafnia describes itself as one of the world's largest operators of chemical and product tankers. At year-end it operated a Combined Fleet of 187 vessels, of which 99 were Hafnia Vessels.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "We are one of the world\u2019s largest operators of chemical and product tankers and provide transportation of oil and oil products to leading international oil companies and national oil companies, major chemical companies, as well as trading and utility companies."
+     "We are one of the world\u2019s largest operators of chemical and product tankers",
+     "As at December 31, 2025, we operated a Combined Fleet of 187 vessels"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 2025 Form 20-F Item 4 Business Overview.",
-    "claim": "Hafnia operated a Combined Fleet of 187 vessels, comprising 99 Hafnia Vessels, 9 TC Vessels, 16 JV Vessels, and 61 third-party Pool Vessels plus other commercially managed third-party vessels.",
+    "basis": "Stated by the company in the 20-F and the interim report (self-assessment).",
+    "claim": "The company says its pool-based employment model is a competitive advantage. It also manages third-party vessels in its pools, 61 as of year-end, and earns management fees from them. Q2 2026 fee-based earnings were USD 8.8 million.",
     "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "As at December 31, 2025, we operated a Combined Fleet of 187 vessels (including the Hafnia Fleet (Hafnia Vessels, TC Vessels and JV Vessels), Pool Vessels and other commercially managed third-party vessels) of which 99 are Hafnia Vessels; 9 are TC Vessels and 16 are JV Vessels (including one newbuild in our Ecomar Joint Venture).",
-     "In addition to our Hafnia Fleet, as at December 31, 2025, we operated 61 Pool Vessels owned by third parties through our Pools and from time to time commercially manage additional vessels for third parties."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F Item 4 and October 2026 Form 6-K.",
-    "claim": "Hafnia operates a fully integrated shipping platform with in-house commercial management across its Combined Fleet apart from Andromeda Joint Venture vessels, and in-house technical management for 57 of its Hafnia Vessels and JV Vessels while third-party managers handle the remaining 57.",
-    "facts": [
+     "P3",
      "P1",
-     "P8"
+     "P5"
     ],
     "quotes": [
-     "As owners and operators of around 180 vessels, we offer a fully integrated shipping platform, including technical management, commercial and chartering services, pool management, and a large-scale bunker procurement desk.",
-     "We provide in-house commercial management to all of the vessels in our Combined Fleet apart from the vessels in the Andromeda Joint Venture and, as at December 31, 2025, provided in-house technical management for 57 of our Hafnia Vessels and JV Vessels with the remaining 57 Hafnia Vessels and JV Vessels being managed by third-party technical managers."
+     "We believe that our pool employment strategy provides us with a competitive advantage in optimising the earnings of our Hafnia Vessels and TC Vessels."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 2025 Form 20-F Item 5 Operating and Financial Review and Prospects.",
-    "claim": "Management views its commercial pool strategy as a competitive advantage that improves utilisation and limits idle time relative to non-pooled spot-market peers, achieving a 93.6% utilisation rate and $25,205 TCE income per operating day versus 97.7% and $33,000 in the prior year.",
+    "basis": "Taken directly from the 20-F income statement and the TCE reconciliation in Item 5.",
+    "claim": "Earnings are highly cyclical. In the latest annual report year, revenue fell from 2,868,647 to 2,281,909 and profit for the year fell from 774,035 to 339,682 (table in thousands of USD). TCE income per operating day fell from $33,000 to $25,205.",
     "facts": [
+     "F2",
      "P3"
     ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Q2 and H1 2026 interim report (6-K).",
+    "claim": "Earnings recovered strongly in the first half of 2026. Q2 net profit was USD 277.8 million, described as the strongest quarterly result since Q3 2022, and average TCE was USD 44,093 per day. The company links the market to the conflict in the Persian Gulf.",
+    "facts": [
+     "P5"
+    ],
     "quotes": [
-     "We believe that our pool employment strategy provides us with a competitive advantage in optimising the earnings of our Hafnia Vessels and TC Vessels.",
-     "In addition, our strategy allows us to more efficiently deploy our vessels to limit idle time and provide more stable earnings relative to our non-pooled peers participating in the spot market."
+     "Against this backdrop, Hafnia delivered the strongest quarterly result since Q3 2022."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 2025 Form 20-F Item 4.",
-    "claim": "Through its 50%-owned Seascale Energy Joint Venture with Cargill, Hafnia participates in one of the ten largest bunker procurement companies, which serviced approximately 2,400 vessels after commencing operations.",
+    "basis": "Stated in the interim report. The comparison is an inference from two printed figures.",
+    "claim": "Forward cover points to lower rates than Q2. Cover for the third quarter was 80% of earning days at USD 30,716 per day, against Q2 average TCE of USD 44,093 per day.",
     "facts": [
-     "P1"
+     "P5"
     ],
     "quotes": [
-     "By combining the businesses of the Hafnia Bunkers Alliance and Cargill\u2019s Pure Marine Fuels, the Seascale Energy Joint Venture significantly improves such economies of scale and transparency and is now one of the ten largest bunker procurement companies.",
-     "Since commencing operations in May 2025, the Seascale Energy Joint Venture serviced approximately 2,400 vessels during the year."
+     "As of 17 August 2026, 80% of our Q3 earning days are covered at an average of USD 30,716 per day"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 2025 Form 20-F Item 4 Competitive Landscape.",
-    "claim": "Hafnia competes in a highly fragmented market against other publicly listed companies, major oil companies, state-controlled entities, and private shipowners on price, vessel location, size, age, condition, and operator reputation.",
+    "basis": "Stated in the risk factors of the 20-F.",
+    "claim": "Spot exposure is a named threat. At year-end 74% of Hafnia Fleet vessels traded on short-term spot contracts, so adverse rate moves hit revenue quickly.",
     "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "We compete against other owners and operators of chemical and product tankers in a market where ownership is highly fragmented and our competitors include other publicly listed companies, major oil companies, state-controlled entities and private shipowners.",
-     "We compete for charters on the basis of price, vessel location, size, age and condition of the product tankers as well as our reputation as an operator."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F Item 4 and Item 3.D.",
-    "claim": "Hafnia acquired 14,156,061 Class A shares of TORM plc, representing approximately 13.97% of TORM's issued share capital, for $311.4 million in aggregate consideration to evaluate strategic opportunities including a potential business combination.",
-    "facts": [
-     "P1",
      "P2"
     ],
     "quotes": [
-     "On September 11, 2025, we entered into a sale and purchase agreement with OCM Njord Holdings S.ar.l. to purchase 14,156,061 Class A Shares of TORM plc (the \u201cTORM Class A Shares\u201d) corresponding to, as of the date of this Annual Report, approximately 13.97% of TORM plc\u2019s issued share capital (the \u201cInvestment in TORM\u201d), at a price of $22.0 per share, representing $311.4 million in aggregate consideration.",
-     "We believe consolidation is positive for the tanker industry generally and are evaluating potential strategic opportunities involving the Investment in TORM, including a range of potential options for a combination of the two businesses.",
-     "There can be no assurance that TORM plc and we will pursue, enter or consummate a potential transaction and there are several risks associated with the negotiation, completion and timing of any potential transaction."
+     "We are particularly exposed to the short-term spot market."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 2025 Form 20-F Item 4 Recent Developments.",
-    "claim": "Hafnia is reshaping its fleet by contracting eight MR newbuild product tankers for approximately US$405 million while selling vessels and planning to wind down its Handy and LR2 pools and exit the Handy segment.",
+    "basis": "Stated in the interim report and the 20-F notes.",
+    "claim": "The balance sheet strengthened during 2026. Net loan-to-value fell from 20.2% to 13.0% and the equity ratio was 66.9%. The company reports compliance with all externally imposed capital requirements, which are lender covenants.",
+    "facts": [
+     "P5",
+     "P4"
+    ],
+    "quotes": [
+     "Our net Loan-to-Value (LTV) ratio further decreased from 20.2% in the first quarter to 13.0%, primarily due to strong cash flow generation from both operations and vessel sales.",
+     "During the financial years ended 31 December 2025, 2024 and 2023, the Group is in compliance with all externally imposed capital requirements."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 20-F Recent Developments.",
+    "claim": "Fleet renewal is ongoing. The company sold several vessels in 2026 and signed for eight MR newbuilds at about US$405 million, with delivery from the third quarter of 2028 to the second quarter of 2029. It plans to exit the Handy segment and wind down its Handy and LR2 pools.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "On April 3, 2026, we announced that we had signed a contract for the construction of eight MR newbuild product tankers from a South Korean shipyard, with a total purchase price of approximately US$405 million, with deliveries expected between the third quarter of 2028 and the second quarter of 2029.",
-     "We intend to wind down our Handy and LR2 pool operations in the upcoming financial year.",
-     "We will exit the Handy segment upon the completion of the sale of our Handy vessels, while the majority of its owned LR2 vessels will be employed via time charters."
+     "We intend to wind down our Handy and LR2 pool operations in the upcoming financial year."
     ],
-    "support": "supported"
+    "support": "number_not_found"
    },
    {
-    "basis": "Stated directly in the 2025 Form 20-F Item 3.D and Item 5.",
-    "claim": "Lack of diversification outside the cyclical tanker industry and heavy spot-market exposure\u2014with 74% of the Hafnia Fleet on short-term contracts not normally extending beyond three months\u2014leave earnings vulnerable to freight rate downturns.",
+    "basis": "Stated by the company in the 20-F.",
+    "claim": "Joint ventures broaden the platform. The Seascale Energy bunker JV with Cargill (50% each) combines two businesses, and the company says it is among the ten largest bunker procurement companies. Other JVs operate vessels chartered to Total, Equinor and Clearlake.",
     "facts": [
-     "P2",
-     "P3"
+     "P1"
     ],
     "quotes": [
-     "Due to our lack of diversification, adverse developments in the tanker industry have a significantly greater impact on our financial condition and results of operations than if we maintained more diverse assets or lines of business.",
-     "As at December 31, 2025, 74% of the vessels in our Hafnia Fleet were operated in the spot market on short-term contracts that normally do not extend beyond three months."
+     "is now one of the ten largest bunker procurement companies"
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Share-distribution intent is from a press copy of a company release (N3). The rejection and the dropped merger are from secondary press (N1, N2). The initial stake and strategy are from the 20-F.",
+    "claim": "Hafnia's attempt to build scale through TORM has not led to a combination. TORM's board reportedly rejected its stock-only merger proposals. Hafnia now holds 20,356,061 TORM Class A shares and prefers to distribute them to its own shareholders.",
+    "facts": [
+     "P1",
+     "P2",
+     "N1",
+     "N3",
+     "N2"
+    ],
+    "quotes": [
+     "our preference is to pay the Special Dividend by distributing all 20,356,061 Class A shares of TORM plc held by Hafnia to its shareholders",
+     "Torm's board had already unanimously rejected Hafnia's conditional merger proposals"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 2025 Form 20-F Item 3.D and Q2/H1 2026 Form 6-K.",
-    "claim": "Potential tanker capacity oversupply is a threat, with the product tanker newbuild orderbook equal to approximately 18% of the existing world product tanker fleet in tonnage terms and LR2 vessels able to switch from dirty back to clean trades.",
+    "basis": "Orderbook figure and risk wording are stated in the 20-F. The demand and supply view is stated in the interim report.",
+    "claim": "Supply and demand are named threats. Newbuild orders were about 18% of the existing product tanker fleet at the end of 2025, and the IEA is cited as forecasting a 2026 oil demand contraction. The company calls its outlook highly uncertain.",
     "facts": [
      "P2",
      "P5"
     ],
     "quotes": [
      "The product tanker newbuild orderbook equalled approximately 18% of the existing world product tanker fleet in tonnage terms at the end of 2025.",
-     "Should these vessels return to \u2018clean\u2019 trades, the increase in available product tanker tonnage may affect the supply and demand balance for our product tankers.",
-     "While newbuild deliveries remain elevated in 2026, the overall supply outlook is more balanced than headline orderbook figures suggest."
+     "The outlook remains highly uncertain and depends heavily on the durability of any reopening of the Strait of Hormuz and the pace at which Gulf and Asian refining capacity returns."
     ],
-    "support": "supported"
+    "support": "number_not_listed"
    },
    {
-    "basis": "Stated directly in the 2025 Form 20-F Item 3.D and Q2/H1 2026 Form 6-K.",
-    "claim": "Geopolitical conflicts and shipping disruptions in the Red Sea, Arabian Gulf, Bab el-Mandeb Strait, and Strait of Hormuz, together with an IEA-forecast 1.6 mb/d global oil demand contraction, threaten trading routes and demand.",
-    "facts": [
-     "P2",
-     "P5"
-    ],
-    "quotes": [
-     "Disruptions to shipping in the Red Sea, Arabian Gulf, and Strait of Hormuz in connection with the conflict between Israel and Hamas and the conflict between the United States, Israel, and Iran or other disruptions to commonly used trading routes could have a negative effect on our operations, business, cash flows, financial condition, and results of operation.",
-     "The IEA now forecasts global oil demand contracting by 1.6 mb/d in 2026 to 103.3 mb/d, compared with the 0.4 mb/d decline projected in May."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F Item 3.D.",
-    "claim": "Tariffs, sanctions, and maritime fees\u2014including suspended U.S. and Chinese port fees on linked vessels and U.S. proposals for universal import fees on cargo carried by non-U.S.-built vessels\u2014threaten vessel supply, charter rates, and compliance exposure.",
+    "basis": "Stated in the risk factor summary of the 20-F. The share of revenue is not given in the excerpt.",
+    "claim": "Customer concentration and the controlling shareholder are listed risks. The company derives a significant portion of revenue from its top five customers, and BW Group Limited, its major shareholder, may have differing interests.",
     "facts": [
      "P2"
     ],
     "quotes": [
-     "In November 2025, both the United States and China suspended the respective port fees for a one-year period.",
-     "In February 2026, the United States announced America\u2019s Maritime Action Plan according to which universal fees of between 1 to 25 cents per kilogram of cargo imported into the United States by non- U.S.-built vessels could be imposed.",
-     "If port fees, import fees or other fees, including fees specifically affecting vessels with links to certain jurisdictions, are imposed in the United States, China or elsewhere, the supply of vessels may be affected, which could affect the available charter rates and which could have an effect on our results of operations."
+     "We derive a significant portion of our revenue from our top five customers, and the loss or default of any such customers could result in a significant loss of revenue and adversely affect our business.",
+     "Our major shareholder, currently BW Group Limited, may have interests that are different from our interests and the interests of our other shareholders."
     ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F Item 3.D.",
-    "claim": "Hafnia derives a significant portion of its revenue from its top five customers, creating exposure to revenue loss if any of them default or depart.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "We derive a significant portion of our revenue from our top five customers, and the loss or default of any such customers could result in a significant loss of revenue and adversely affect our business."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F Item 3.D.",
-    "claim": "Long-term shifts toward renewable energy and electric vehicles, potential 'peak oil' demand decline, and possible reductions in capital allocation by lenders and investors to fossil-fuel transporters threaten long-term demand and financing access.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "A shift in or disruption of the consumer demand from oil towards other energy resources such as wind, solar energy and other renewable energy sources, electricity, natural gas, liquefied natural gas, or hydrogen as well as a shift in governmental commitments and support for energy transition programs will potentially negatively affect the demand for our product tankers.",
-     "Further, there is a risk that financial institutions and investors will reduce capital allocation to businesses involved in transporting fossil fuels."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F Item 3.D, Item 18/Notes capital risk disclosure, and Q2/H1 2026 Form 6-K.",
-    "claim": "Substantial ongoing capital expenditure needs for fleet maintenance and replacement, significant debt service obligations, and financing covenants threaten financial flexibility and vessel ownership if earnings deteriorate.",
-    "facts": [
-     "P2",
-     "P4",
-     "P5"
-    ],
-    "quotes": [
-     "We have a significant amount of financial debt and servicing our current or future indebtedness limits funds available for other purposes and if we cannot service our debt, we may lose the vessels in our Hafnia Fleet.",
-     "Our credit facilities and lease financing agreements contain covenants that may limit our ability to conduct certain activities, and further, we may be unable to comply with such covenants, which could result in an event of default under the terms of such agreements.",
-     "During the financial years ended 31 December 2025, 2024 and 2023, the Group is in compliance with all externally imposed capital requirements.",
-     "Our net Loan-to-Value (LTV) ratio further decreased from 20.2% in the first quarter to 13.0%, primarily due to strong cash flow generation from both operations and vessel sales."
-    ],
-    "support": "supported"
+    "support": "number_not_found"
    }
   ],
   "financial_health": [
    {
-    "basis": "Stated in the 20-F consolidated balance sheet [F1].",
-    "claim": "As of Dec. 31, 2025, Hafnia held 843,948 in total current assets (including 103,609 of cash at bank and on hand and 88,966 of cash retained in the commercial pools) compared with 571,907 in total current liabilities (table in thousands of USD), down from 900,079 in current assets and 653,830 in current liabilities at Dec. 31, 2024.",
+    "basis": "Stated in the unaudited 30 June 2026 balance sheet and cash flow statement. The point about pool cash is inferred from its separate label.",
+    "claim": "Reported liquidity at 30 June 2026 was solid. Cash at bank and on hand was 270,983 and cash retained in the commercial pools was 82,177, together 353,160 of cash and cash equivalents (table in USD'000). Current assets of 1,092,307 exceeded current liabilities of 659,927.",
     "facts": [
-     "F1"
+     "P5"
     ],
-    "quotes": [
-     "Cash at bank and on hand | 103,609 | 195,271",
-     "Cash retained in the commercial pools | 88,966 | 88,297",
-     "Total current assets | 843,948 | 900,079",
-     "Total current liabilities | 571,907 | 653,830"
-    ],
-    "support": "supported"
+    "quotes": [],
+    "support": "number_not_listed"
    },
    {
-    "basis": "Stated in the 20-F Recent Developments section [P1].",
-    "claim": "On February 27, 2026, Hafnia entered into a US$100 million unsecured revolving credit facility with China Merchants Bank (maturing February 27, 2029) and a US$100 million unsecured revolving credit facility with ICBC Bank (maturing March 5, 2027), and on March 31, 2026 it cancelled its US$473 million facility and fully repaid the outstanding term loan.",
+    "basis": "Stated in the 20-F cash flow statement and the H1 2026 interim cash flow statement.",
+    "claim": "Cash and cash equivalents fell during 2025, from 283,568 to 192,575 (table in USD thousands). By mid-2026 they had risen to 353,160 (table in USD'000).",
     "facts": [
-     "P1"
+     "F3",
+     "P5"
     ],
-    "quotes": [
-     "On February 27, 2026, we entered into a US$100 million unsecured revolving credit facility with China Merchants Bank, with a final maturity date of February 27, 2029.",
-     "On February 27, 2026, we entered into a US$100 million unsecured revolving credit facility with ICBC Bank, with a final maturity date of March 5, 2027.",
-     "On March 31, 2026, we cancelled our US$473 million facility and fully repaid the outstanding term loan."
-    ],
-    "support": "supported"
+    "quotes": [],
+    "support": "number_not_listed"
    },
    {
-    "basis": "Stated in the 6-K share capital increase announcement [P8].",
-    "claim": "On 24 September 2026, Hafnia completed and priced an offering of 35,488,875 ordinary shares raising gross proceeds of approximately USD 300 million in NOK equivalent, bringing total ordinary shares outstanding (including treasury shares) to 535,331,154 by 5 October 2026.",
+    "basis": "Stated in Note 7, the balance sheet and the key figures table of the H1 2026 report.",
+    "claim": "Borrowings were cut sharply in H1 2026. Total borrowings were 885,363 at 30 June 2026 against 1,122,976 at 31 December 2025 (table in USD'000). Total liabilities were 1,313,789 against total shareholders' equity of 2,649,968, and the equity ratio was 66.9%.",
     "facts": [
-     "P8"
+     "P5"
     ],
-    "quotes": [
-     "Reference is made to the stock exchange announcement published by Hafnia Limited (\"Hafnia\" or the \u201cCompany\u201d, OSE: HAFNI, NYSE: HAFN) on 24 September 2026 regarding the successful completion and pricing of an offering of 35,488,875 ordinary shares in the Company, raising gross proceeds of the NOK equivalent of approximately USD 300 million (the \u201cOffering\u201d).",
-     "Following the issuance of the New Shares, the Company has 535,331,154 ordinary shares outstanding (including treasury shares), all of which have been validly and legally issued and fully paid."
-    ],
-    "support": "supported"
+    "quotes": [],
+    "support": "number_not_listed"
    },
    {
-    "basis": "Stated in the 20-F balance sheet [F1], capital risk note [P4], and risk factors [P2].",
-    "claim": "At Dec. 31, 2025, Hafnia carried 910,402 in non-current borrowings and 212,574 in current borrowings within 1,482,309 of total liabilities against 2,329,587 of total shareholders' equity (table in thousands of USD), and remained in compliance with all externally imposed lender covenants.",
-    "facts": [
-     "F1",
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "Borrowings | 910,402 | 785,954",
-     "Borrowings | 212,574 | 336,295",
-     "Total liabilities | 1,482,309 | 1,439,784",
-     "Total shareholders' equity | 2,329,587 | 2,262,506",
-     "During the financial years ended 31 December 2025, 2024 and 2023, the Group is in compliance with all externally imposed capital requirements.",
-     "Our credit facilities and lease financing agreements contain covenants that may limit our ability to conduct certain activities, and further, we may be unable to comply with such covenants, which could result in an event of default under the terms of such agreements."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the Q2 and H1 2026 6-K interim report [P5].",
-    "claim": "By the end of Q2 2026, Hafnia's net Loan-to-Value (LTV) ratio fell from 20.2% in Q1 2026 to 13.0% while net asset value rose by USD 0.4 billion to approximately USD 4.4 billion.",
+    "basis": "Stated in the H1 2026 report. The definition is not shown.",
+    "claim": "The company's own net loan-to-value ratio fell from 20.2% in Q1 2026 to 13.0% in Q2 2026. Management attributes this mainly to cash generation from operations and vessel sales.",
     "facts": [
      "P5"
     ],
     "quotes": [
-     "Our net Loan-to-Value (LTV) ratio further decreased from 20.2% in the first quarter to 13.0%, primarily due to strong cash flow generation from both operations and vessel sales.",
-     "At the end of the second quarter, our net asset value (NAV1) rose to approximately USD 4.4 billion, up USD 0.4 billion from Q1 2026.",
+     "Our net Loan-to-Value (LTV) ratio further decreased from 20.2% in the first quarter to 13.0%, primarily due to strong cash flow generation from both operations and vessel sales."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 20-F cash flow statement and the TCE reconciliation in Item 5.",
+    "claim": "Cash generation fell in 2025. Net cash provided by operating activities was 602,889, against 1,030,364 in 2024 and 1,060,806 in 2023 (table in USD thousands). Revenue and TCE income also fell, with TCE income at 955,874 against 1,391,279.",
+    "facts": [
+     "F2",
+     "F3",
+     "P3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the H1 2026 interim report.",
+    "claim": "Operating cash flow rebounded in H1 2026. It was 425,834 against 325,039 a year earlier, with 298,072 coming in Q2 (table in USD'000). Q2 average TCE was 44,093 per day, and management called Q2 the strongest quarterly result since Q3 2022.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Hafnia delivered the strongest quarterly result since Q3 2022."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the H1 2026 cash flow statement. The causal reading is inferred from the line items.",
+    "claim": "Operating cash flow in H1 2026 was below reported profit. Profit was 457,533 and net operating cash was 425,834 (table in USD'000). Profit includes a gain on disposal of assets of 71,838, which is removed from operating cash. Sale proceeds of 281,331 appear in investing activities. Working capital absorbed cash through receivables (95,204) and inventories (40,727), partly offset by payables of 59,298.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the 20-F cash flow statement. The quality judgement is inferred from it.",
+    "claim": "In 2025 operating cash was well above profit. Net cash from operating activities was 602,889 against profit of 339,682, largely because 202,129 of depreciation and amortisation is non-cash (table in USD thousands). Working-capital changes were comparatively small, so cash earnings were reasonably backed by cash.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 20-F risk factors and the H1 2026 coverage table.",
+    "claim": "Forward cash generation is rate-dependent, and the covered rates are below the Q2 level. The company says 74% of its fleet traded in the spot market at the 2025 year-end. For Q3 2026, 80% of earning days were covered at 30,716 per day against Q2 TCE of 44,093. For H2 2026, 53% were covered at 28,917 per day.",
+    "facts": [
+     "P2",
+     "P5"
+    ],
+    "quotes": [
+     "As at December 31, 2025, 74% of the vessels in our Hafnia Fleet were operated in the spot market on short-term contracts that normally do not extend beyond three months."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the H1 2026 report.",
+    "claim": "Shareholder payouts claim a large share of cash. Dividends paid in H1 2026 were 231,838 (table in USD'000). A Q2 dividend of USD 250.0 million, or USD 0.5003 per share, was announced at a 90% payout ratio. Management says that with net LTV below 20% the highest payout tier under the dividend policy applies.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "With our net LTV below 20%, we have reached the highest payout threshold under our dividend policy."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in Note 7 of the H1 2026 report.",
+    "claim": "Debt due within one year at 30 June 2026 was 231,501 (table in USD'000). It comprised bank borrowings of 197,949, sale and leaseback liabilities of 5,774 and other lease liabilities of 27,778. Non-current borrowings were 653,862.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Maturities are stated in the debt table. Matching them to the ICBC facility is inferred.",
+    "claim": "The nearest named maturity is a USD 100 million revolving credit facility due in 2027 with 100.0 outstanding and a 100,000 repayment shown for 2027. It appears to be the ICBC facility with a final maturity of March 5, 2027. The USD 84 million facility amortises 4,317 in 2026 and 8,633 in 2027. Other drawn facilities mature in 2029 (66.7 and 100.0) and 2032 (357.0 and 100.0).",
+    "facts": [
+     "P1",
+     "P5"
+    ],
+    "quotes": [
+     "On February 27, 2026, we entered into a US$100 million unsecured revolving credit facility with ICBC Bank, with a final maturity date of March 5, 2027."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cash flow statements and the Item 4 Recent Developments list.",
+    "claim": "The company has recently refinanced and repaid debt. In 2025 it drew 900,000 and repaid 422,774 of bank borrowings (table in USD thousands). In H1 2026 it drew 200,000 and repaid 441,221 (table in USD'000). It cancelled a US$473 million facility and fully repaid that term loan on March 31, 2026. In February 2026 it added two US$100 million unsecured revolving credit facilities.",
+    "facts": [
+     "F3",
+     "P1",
+     "P5"
+    ],
+    "quotes": [
+     "On March 31, 2026, we cancelled our US$473 million facility and fully repaid the outstanding term loan."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "The pledged amounts are stated in the Note 5 text. The unpledged-fleet reading is inferred.",
+    "claim": "Vessels pledged as security for bank borrowings were carried at 1,179.4 million at 30 June 2026, against 1,982.2 million at 31 December 2025. This suggests more of the fleet is now unpledged.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 20-F Item 4 Recent Developments.",
+    "claim": "A large capital commitment lies ahead. In April 2026 the company contracted eight MR newbuild tankers at a total price of about US$405 million, with deliveries between the third quarter of 2028 and the second quarter of 2029.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "with a total purchase price of approximately US$405 million"
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Stated in the 20-F capital risk note.",
+    "claim": "Covenant compliance is confirmed only through the 2025 year-end. The group states that it complied with all externally imposed capital requirements, which are financial covenants on its borrowing facilities, in 2025, 2024 and 2023.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "During the financial years ended 31 December 2025, 2024 and 2023, the Group is in compliance with all externally imposed capital requirements."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The balance sheet values are stated in the H1 2026 report. The intention and timing are stated in a company release carried by a news site.",
+    "claim": "The TORM shareholding affects both liquidity and distributions. Other investments were 381,872 at 30 June 2026, of which 369,272 was level 1 fair value (table in USD'000). Hafnia now holds 20,356,061 TORM Class A shares and prefers to pay a special dividend by distributing them rather than selling them. It extended the date to announce the record date and the dividend form to no later than 9 December 2026.",
+    "facts": [
+     "P5",
+     "N3"
+    ],
+    "quotes": [
+     "our preference is to pay the Special Dividend by distributing all 20,356,061 Class A shares of TORM plc held by Hafnia to its shareholders"
+    ],
+    "support": "number_not_listed"
+   }
+  ],
+  "growth_thesis": [
+   {
+    "basis": "Stated in the company's interim report; the link between the conflict and rates is the company's own explanation.",
+    "claim": "Earnings growth in 2026 comes mainly from much higher tanker rates. Second-quarter net profit was USD 277.8 million against USD 75.3 million a year earlier, on average fleet TCE of USD 44,093 per day.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Our average fleet TCE for Q2 was USD 44,093 per day."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the interim report (coverage and outlook); the conclusion that covered rates are below the second-quarter average is read from the cited figures.",
+    "claim": "For this rate-driven growth to continue, rates must stay far above 2025 levels. Forward cover is already below the second-quarter average: 80% of third-quarter earning days are covered at USD 30,716 per day and 53% of second-half days at USD 28,917 per day, against USD 44,093 earned in the second quarter.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "As of 17 August 2026, 80% of our Q3 earning days are covered at an average of USD 30,716 per day, and 53% of our H2 2026 earning days are covered at an average rate of USD 28,917 per day.",
+     "The outlook remains highly uncertain and depends heavily on the durability of any reopening of the Strait of Hormuz and the pace at which Gulf and Asian refining capacity returns."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the 20-F risk factors, the Item 5 TCE table and the income statement.",
+    "claim": "Earnings follow rates in both directions because of heavy spot exposure: 74% of the Hafnia Fleet traded spot at the end of 2025. In 2025, TCE income per operating day fell from $33,000 to $25,205 and profit for the year fell from 774,035 to 339,682 (table in thousands).",
+    "facts": [
+     "P2",
+     "P3",
+     "F2"
+    ],
+    "quotes": [
+     "We are particularly exposed to the short-term spot market."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 20-F and interim report; the shrinking-fleet reading is inferred from the cited counts.",
+    "claim": "Fleet renewal and vessel sales add gains and cash. The second quarter booked a gain on disposal of 39,312 and first-half proceeds from disposal of property, plant and equipment were 281,331 (tables in thousands). Continued benefit requires vessel values to stay firm and buyers to remain available.",
+    "facts": [
+     "P5",
+     "P1"
+    ],
+    "quotes": [
+     "We are committed to a strategy of continuous fleet renewal and therefore complete divestments and acquisitions of vessels from time to time to ensure that our Hafnia Fleet is optimally structured."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 20-F; the funding condition is inferred from the change in the LTV definition.",
+    "claim": "A newbuild order is the stated route to future fleet capacity: a contract for MR product tankers at approximately US$405 million, with deliveries in 2028 and 2029. Condition: the company must fund it, and from 2027 net LTV will be calculated including newbuild commitments.",
+    "facts": [
+     "P1",
+     "P5"
+    ],
+    "quotes": [
+     "On April 3, 2026, we announced that we had signed a contract for the construction of eight MR newbuild product tankers from a South Korean shipyard, with a total purchase price of approximately US$405 million, with deliveries expected between the third quarter of 2028 and the second quarter of 2029.",
      "From 2027, we will calculate net LTV on a fully committed basis, incorporating outstanding newbuild commitments and the corresponding vessel values."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 20-F income statement [F2] and cash flow statement [F3].",
-    "claim": "Hafnia generated 602,889 in net cash provided by operating activities in 2025 (table in thousands of USD), down from 1,030,364 in 2024 and 1,060,806 in 2023 as profit for the financial year declined from 793,275 in 2023 and 774,035 in 2024 to 339,682 in 2025.",
-    "facts": [
-     "F2",
-     "F3"
-    ],
-    "quotes": [
-     "Net cash provided by operating activities | 602,889 | 1,030,364 | 1,060,806",
-     "Profit for the financial year | 339,682 | 774,035 | 793,275"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the Q2 and H1 2026 6-K interim report [P5].",
-    "claim": "Earnings and operating proxy cash flow rebounded in H1 2026, with Adjusted EBITDA rising to USD 486.0 million (from USD 259.3 million in H1 2025) and net profit reaching USD 457.5 million (including USD 277.8 million in Q2 2026).",
+    "basis": "Stated in the interim report; the borrowings comparison is read from Note 7.",
+    "claim": "Balance-sheet capacity supports payouts and flexibility. Net LTV fell from 20.2% to 13.0% and the company moved to a 90% payout ratio, USD 250.0 million for the second quarter. This continues only while net LTV stays under 20% and cash generation holds.",
     "facts": [
      "P5"
     ],
     "quotes": [
-     "Adjusted EBITDA3 was USD 486.0 million in H1 2026 (H1 2025: USD 259.3 million).",
-     "In H1 2026, Hafnia recorded a net profit of USD 457.5 million, equivalent to a profit of USD 0.92 per share1 (H1 2025: USD 138.5 million, equivalent to a profit of USD 0.28 per share).",
-     "In Q2 2026, Hafnia recorded a net profit of USD 277.8 million, equivalent to a profit of USD 0.56 per share1 (Q2 2025: USD 75.3 million, equivalent to a profit of USD 0.15 per share)."
+     "With our net LTV below 20%, we have reached the highest payout threshold under our dividend policy."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 20-F cash flow statement [F3].",
-    "claim": "In 2025, operating cash flows before working capital changes were 562,684 (table in thousands of USD), supported by 202,129 of non-cash depreciation and amortisation charges and minimal income tax paid of (159), while reported operating cash flow excluded (57,496) of interest paid to external financial institutions classified in financing activities.",
+    "basis": "Stated in the 20-F for the original intent; the later developments come from secondary press reports and a Business Wire release reproduced by a news site, so they are weaker evidence.",
+    "claim": "The TORM stake was presented as a consolidation route, but the evidence now points away from a combination. The company bought 13.97% for $311.4 million and said it was evaluating a combination. Later press reports say TORM's board rejected the proposals and the merger was dropped, and Hafnia now prefers to distribute its 20,356,061 TORM shares to its own shareholders.",
     "facts": [
-     "F3"
+     "P1",
+     "N1",
+     "N2",
+     "N3"
     ],
     "quotes": [
-     "Operating cash flows before working capital changes | 562,684 | 995,278 | 1,015,710",
-     "depreciation and amortisation charges | 202,129 | 215,111 | 211,027",
-     "Income tax paid | (159) | (9,514) | (3,628)",
-     "Interest paid to external financial institutions | [1] | (57,496) | (71,727) | (109,006)"
+     "We believe consolidation is positive for the tanker industry generally and are evaluating potential strategic opportunities involving the Investment in TORM, including a range of potential options for a combination of the two businesses.",
+     "our preference is to pay the Special Dividend by distributing all 20,356,061 Class A shares of TORM plc held by Hafnia to its shareholders",
+     "Torm's board had already unanimously rejected Hafnia's conditional merger proposals"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 20-F risk factors [P2] and Q2 and H1 2026 6-K interim report [P5].",
-    "claim": "Cash generation quality is cyclical and sensitive to spot freight swings and asset sales: 74% of Hafnia Fleet vessels operated in the short-term spot market at December 31, 2025, Q2 2026 net profit included USD 39.3 million in vessel sale gains, and Q3 2026 rate coverage moderated to USD 30,716 per day (at 80% covered) versus USD 44,093 per day in Q2 2026.",
+    "basis": "Stated in the interim report; the dependence on employment is inferred.",
+    "claim": "Joint ventures and fee-based activities add a smaller earnings stream. Share of profit of equity-accounted investees was 20,937 in the first half against 5,993 a year earlier (table in thousands), and fee-based businesses earned USD 8.8 million in the second quarter. Continuation depends on JV vessels staying employed, and the company has sold its stake in two JV MR vessels.",
     "facts": [
-     "P2",
      "P5"
     ],
     "quotes": [
-     "As at December 31, 2025, 74% of the vessels in our Hafnia Fleet were operated in the spot market on short-term contracts that normally do not extend beyond three months.",
-     "This included USD 39.3 million in gains on vessel sales, and our fee-based business generated USD 8.8 million.",
-     "Our average fleet TCE for Q2 was USD 44,093 per day.",
-     "As of 17 August 2026, 80% of our Q3 earning days are covered at an average of USD 30,716 per day, and 53% of our H2 2026 earning days are covered at an average rate of USD 28,917 per day."
+     "In Q3, we sold our 50% stake in two MR vessels within the H&A Shipping joint venture, resulting in a USD 13.3 million profit for Hafnia."
+    ],
+    "support": "supported"
+   }
+  ],
+  "material_events": [
+   {
+    "basis": "Stated in the 20-F Item 4 passage.",
+    "claim": "Hafnia completed its purchase of 14,156,061 TORM plc Class A shares, about 13.97% of TORM's issued share capital, for $311.4 million in aggregate consideration, held for investment purposes.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "The purchase was completed on December 22, 2025."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 20-F cash flow statement [F3], capital risk note [P4], and Q2 and H1 2026 6-K interim report [P5].",
-    "claim": "In 2025, Hafnia recorded a net decrease in cash and cash equivalents of (90,993) amid (311,433) for acquisition of other investments, (146,199) for property, plant and equipment purchases, and (198,639) in dividends paid (table in thousands of USD), and for Q2 2026 it declared a 90% dividend payout ratio of USD 250.0 million.",
+    "basis": "Press report (secondary source, marketscreener.com), not a company filing. The snippet is truncated and the year is not printed.",
+    "claim": "A press report says Hafnia completed the acquisition of an additional 4.4% minority stake in TORM plc. The year is not printed in the snippet.",
     "facts": [
-     "F3",
-     "P4",
+     "N4"
+    ],
+    "quotes": [
+     "Nov. 17 Hafnia Limited (OB:HAFNI) completed the acquisition of an additional 4.4% minority stake in TORM plc (CPSE:TRMD A)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Press reports (secondary sources: ad-hoc-news.de and avisendanmark.dk). No company filing in the packet confirms the rejection, and the rejection date is not given.",
+    "claim": "TORM's board unanimously rejected Hafnia's conditional stock-only merger proposals, and press reports say the TORM-Hafnia combination was dropped.",
+    "facts": [
+     "N1",
+     "N2"
+    ],
+    "quotes": [
+     "Torm's board had already unanimously rejected Hafnia's conditional merger proposals, which offered stock-only consideration and, in the directors' view, substantially undervalued the company.",
+     "Torm-sammenl\u00e6gning med Hafnia-rederi droppes"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Press report (stocktitan.net) reproducing a Business Wire release. The 18 November date is as stated in that release text.",
+    "claim": "Hafnia announced with its third-quarter 2026 results an intention to pay a special interim dividend, preferably by distributing all 20,356,061 TORM Class A shares it holds to its shareholders. The date for announcing the record date and the dividend form was extended to no later than 9 December 2026.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [
+     "our preference is to pay the Special Dividend by distributing all 20,356,061 Class A shares of TORM plc held by Hafnia to its shareholders"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 6-K interim report. The payment date is not shown in the excerpt.",
+    "claim": "Hafnia announced a Q2 2026 dividend of USD 250.0 million, or USD 0.5003 per share, at a 90% payout ratio.",
+    "facts": [
      "P5"
     ],
     "quotes": [
-     "Net (decrease)/increase in cash and cash equivalents | (90,993) | 61,047 | (57,804)",
-     "Acquisition of other investments | (311,433) | (861) | (10,408)",
-     "Purchase of property, plant and equipment | (146,199) | (49,600) | (184,392)",
-     "Dividends paid | (198,639) | (699,883) | (544,136)",
-     "I am therefore pleased to announce a 90% payout ratio for the second quarter.",
      "Accordingly, we will distribute a total of USD 250.0 million in dividends, or USD 0.5003 per share."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 20-F balance sheet [F1] and Recent Developments [P1].",
-    "claim": "Debt falling due includes 212,574 in current borrowings as of Dec. 31, 2025 (table in thousands of USD) and the US$100 million ICBC Bank unsecured revolving credit facility maturing March 5, 2027 (with the China Merchants Bank US$100 million facility maturing February 27, 2029), alongside approximately US$405 million in newbuild vessel commitments for deliveries between the third quarter of 2028 and the second quarter of 2029.",
+    "basis": "Stated in the 20-F Recent Developments.",
+    "claim": "Hafnia announced it signed a contract for the construction of eight MR newbuild product tankers at a total purchase price of about US$405 million, with deliveries expected from Q3 2028 to Q2 2029.",
     "facts": [
-     "F1",
      "P1"
     ],
     "quotes": [
-     "Borrowings | 212,574 | 336,295",
-     "On February 27, 2026, we entered into a US$100 million unsecured revolving credit facility with ICBC Bank, with a final maturity date of March 5, 2027.",
-     "On February 27, 2026, we entered into a US$100 million unsecured revolving credit facility with China Merchants Bank, with a final maturity date of February 27, 2029.",
      "On April 3, 2026, we announced that we had signed a contract for the construction of eight MR newbuild product tankers from a South Korean shipyard, with a total purchase price of approximately US$405 million, with deliveries expected between the third quarter of 2028 and the second quarter of 2029."
     ],
     "support": "supported"
    },
    {
-    "basis": "Inferred from 2025 cash balances and operating cash flows [F3], capital risk policy [P4], 2026 vessel sales and credit facilities [P1, P5], and the September 2026 equity offering [P8].",
-    "claim": "Hafnia can meet maturing debt and refinancing needs through cash and cash equivalents (192,575 at Dec. 31, 2025, table in thousands of USD), operating cash generation (602,889 in 2025), approximately USD 300 million in gross proceeds from its September 2026 share offering, vessel sales, new borrowings, and adjusting dividends.",
+    "basis": "Stated in the 20-F Recent Developments. This is a voluntary repayment, not a default.",
+    "claim": "Hafnia cancelled its US$473 million facility and fully repaid the outstanding term loan.",
     "facts": [
-     "F3",
-     "P1",
-     "P4",
-     "P5",
-     "P8"
+     "P1"
     ],
     "quotes": [
-     "Cash and cash equivalents at end of the financial year | 192,575 | 283,568 | 222,521",
-     "Net cash provided by operating activities | 602,889 | 1,030,364 | 1,060,806",
-     "In order to maintain or achieve an optimal capital structure, the Group may adjust the amount of dividends paid, return capital to shareholders, obtain new borrowings or sell assets to reduce borrowings.",
-     "Reference is made to the stock exchange announcement published by Hafnia Limited (\"Hafnia\" or the \u201cCompany\u201d, OSE: HAFNI, NYSE: HAFN) on 24 September 2026 regarding the successful completion and pricing of an offering of 35,488,875 ordinary shares in the Company, raising gross proceeds of the NOK equivalent of approximately USD 300 million (the \u201cOffering\u201d)."
+     "On March 31, 2026, we cancelled our US$473 million facility and fully repaid the outstanding term loan."
     ],
     "support": "supported"
    }
   ],
-  "growth_thesis": [
+  "risks": [
    {
-    "basis": "Stated in P5 (Q2 and H1 2026 interim report); prior-year annual comparison stated in F2.",
-    "claim": "Conflict in the Persian Gulf and attacks on Red Sea bypass routes fragmented product trade and added voyage distance, lifting half-year TCE earnings to USD 655.4 million from USD 449.9 million in the prior-year period.",
+    "basis": "The spot share and the profit figures are stated in the cited items. The mechanism is the company's own risk-factor reasoning.",
+    "claim": "Earnings depend heavily on the spot market: 74% of the Hafnia Fleet traded spot at year-end, and profit for the financial year fell from 774,035 to 339,682 (table in thousands of USD) in the latest annual report.",
     "facts": [
-     "P5",
-     "F2"
+     "F2",
+     "P2"
     ],
     "quotes": [
-     "For the product tanker market, this has led to sustained fragmentation of global trade, with volumes East of Suez remaining constrained and alternative routings adding substantial voyage distance.",
-     "Time Charter Equivalent (TCE)3 earnings were USD 655.4 million in H1 2026 (H1 2025: USD 449.9 million), resulting in an average TCE3 of USD 36,887 per day4."
+     "As at December 31, 2025, 74% of the vessels in our Hafnia Fleet were operated in the spot market on short-term contracts that normally do not extend beyond three months."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in P5.",
-    "claim": "Continued rate strength from trade rerouting depends on the durability of any reopening of the Strait of Hormuz and the pace at which Gulf and Asian refining capacity returns.",
+    "basis": "Stated in the interim report; the link to future earnings is inferred.",
+    "claim": "The company says the outlook is highly uncertain and depends on the Strait of Hormuz; the IEA forecast it cites shows global oil demand contracting by 1.6 mb/d in 2026.",
     "facts": [
      "P5"
     ],
@@ -725,745 +925,392 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in P5 and P2.",
-    "claim": "Tanker demand growth requires global oil demand to recover after an IEA forecast of a 1.6 mb/d contraction, with an expansion of 2.4 mb/d expected the following year.",
+    "basis": "The figures are stated in the cited items. The earnings-quality reading is inferred from comparing them.",
+    "claim": "Forward earnings visibility is lower than Q2. Q2 average fleet TCE was USD 44,093 per day, while 80% of Q3 earning days were covered at USD 30,716 per day. Q2 net profit of USD 277.8 million included USD 39.3 million of vessel-sale gains, and the company plans to wind down Handy and LR2 pool operations.",
     "facts": [
      "P5",
-     "P2"
+     "P1"
     ],
     "quotes": [
-     "The IEA now forecasts global oil demand contracting by 1.6 mb/d in 2026 to 103.3 mb/d, compared with the 0.4 mb/d decline projected in May.",
-     "Global demand is expected to expand by 2.4 mb/d in 2027."
+     "Our average fleet TCE for Q2 was USD 44,093 per day.",
+     "We intend to wind down our Handy and LR2 pool operations in the upcoming financial year."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in P5 and P2.",
-    "claim": "Freight rate growth requires effective clean tanker supply to stay balanced by vessel scrapping, expansion of the sanctioned fleet, and LR2 vessels trading in crude despite an orderbook equal to 18% of the existing fleet.",
-    "facts": [
-     "P5",
-     "P2"
-    ],
-    "quotes": [
-     "While newbuild deliveries remain elevated in 2026, the overall supply outlook is more balanced than headline orderbook figures suggest.",
-     "Scrapping potential is increasing as the global fleet ages, and the sanctioned fleet continues to expand, with much of that tonnage unlikely to return to mainstream trading.",
-     "A significant share of the product tanker orderbook comprises LR2 vessels, many of which trade in the crude segment, further tightening effective supply within the clean market.",
-     "The product tanker newbuild orderbook equalled approximately 18% of the existing world product tanker fleet in tonnage terms at the end of 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P2 and P3.",
-    "claim": "Hafnia operates 74% of its Hafnia Fleet in the spot market and commercial pools to capture rising freight rates and retain fuel savings on voyage charters.",
-    "facts": [
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "As at December 31, 2025, 74% of the vessels in our Hafnia Fleet were operated in the spot market on short-term contracts that normally do not extend beyond three months.",
-     "We strategically employ our Hafnia Vessels and TC Vessels in pools that are primarily focused on spot market voyage charters, which we believe positions us to capitalise on improving rates in the product tanker market.",
-     "Importantly, our pool employment strategy will also allow us to directly benefit from the anticipated fuel savings of our newbuild vessels, as under spot market voyage charters we are responsible for all voyage expenses, including bunker fuel costs, which are generally the largest expense."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P2.",
-    "claim": "Sustaining earnings from spot-oriented pool deployment requires spot freight rates to stay remunerative and vessel supply and charter rates not to be disrupted by new port or import fees.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Therefore, any adverse changes in the spot market hire or freight rates may significantly impact our revenue and financial condition.",
-     "If port fees, import fees or other fees, including fees specifically affecting vessels with links to certain jurisdictions, are imposed in the United States, China or elsewhere, the supply of vessels may be affected, which could affect the available charter rates and which could have an effect on our results of operations."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P1 and P5.",
-    "claim": "Hafnia is renewing and expanding its MR capacity by ordering eight MR newbuild product tankers for approximately US$405 million and completing four long-term chartered MR vessels in its Ecomar joint venture.",
-    "facts": [
-     "P1",
-     "P5"
-    ],
-    "quotes": [
-     "On April 3, 2026, we announced that we had signed a contract for the construction of eight MR newbuild product tankers from a South Korean shipyard, with a total purchase price of approximately US$405 million, with deliveries expected between the third quarter of 2028 and the second quarter of 2029.",
-     "The Ecomar Joint Venture fleet consists of four MR vessels, with the final vessel delivered in January 2026.",
-     "Each of the four vessels in the Ecomar Joint Venture are to be time chartered to Total on long-term time charters."
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "Stated in P2 and P3.",
-    "claim": "Delivering growth from newbuild fleet expansion requires timely shipyard construction without non-deliveries and continued access to capital and borrowing to fund capital expenditures.",
-    "facts": [
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "We will be required to make substantial additional capital expenditures in order to maintain the quality and operating capacity of our Hafnia Vessels, to acquire new vessels to replace our existing vessels before or at the end of their useful lives and in the event that we should decide to expand the number of vessels in our Hafnia Fleet.",
-     "If we do not set aside funds or are unable to borrow or raise funds in the future or if we are unable to correctly time our capital expenditures, it may adversely affect our revenue, business, results of operations, financial condition and available cash."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P1 and P5; 2025 vs. 2024 other operating income stated in F2.",
-    "claim": "Hafnia is growing its fee-based platform, lifting half-year fee-based earnings to USD 16.6 million from USD 15.8 million a year earlier and servicing approximately 2,400 vessels through its Seascale Energy bunker procurement joint venture with Cargill.",
+    "basis": "The purchase and holding are stated in the filings. The merger-rejection and exit reports come from secondary press (N1) and a release carried by press (N3) and are not verified against primary filings.",
+    "claim": "The TORM stake is a concentrated investment whose merger rationale appears to have failed. Hafnia says it holds the shares for investment, press reports say its merger proposals were rejected and it wants out, and other investments were carried at 381,872 (table in thousands of USD) at 30 June 2026.",
     "facts": [
      "P1",
      "P5",
-     "F2"
+     "N1",
+     "N3"
     ],
     "quotes": [
-     "The fee-based businesses generated earnings of USD 16.6 million2 (H1 2025: USD 15.8 million).",
-     "By combining the businesses of the Hafnia Bunkers Alliance and Cargill\u2019s Pure Marine Fuels, the Seascale Energy Joint Venture significantly improves such economies of scale and transparency and is now one of the ten largest bunker procurement companies.",
-     "Since commencing operations in May 2025, the Seascale Energy Joint Venture serviced approximately 2,400 vessels during the year."
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "Inferred from P1's pool wind-down disclosure and P2's counterparty risk disclosure.",
-    "claim": "Continued growth in fee-based earnings requires retaining external vessel and bunker customers and counterparty performance while Hafnia winds down its Handy and LR2 pools.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "We intend to wind down our Handy and LR2 pool operations in the upcoming financial year.",
-     "We are subject to certain risks with respect to our counterparties on contracts, and failure of such counterparties to meet their obligations could cause us to suffer losses or negatively impact our results of operations, financial condition, and cash flows."
+     "We acquired and hold the TORM Class A Shares for investment purposes.",
+     "Hafnia Limited, for its part, wants out."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in P1 and P2; FVOCI fair-value change stated in F2.",
-    "claim": "Hafnia acquired approximately 13.97% of TORM plc for $311.4 million and is evaluating strategic options, including a business combination, as a potential industry consolidation driver.",
+    "basis": "Stated in the release as reproduced by a press source; the consequences are inferred.",
+    "claim": "The planned special dividend in TORM shares depends on third parties. The company extended its announcement date to no later than 9 December 2026 and may fall back to its cash dividend policy.",
     "facts": [
-     "P1",
-     "P2"
+     "N3"
     ],
     "quotes": [
-     "On September 11, 2025, we entered into a sale and purchase agreement with OCM Njord Holdings S.ar.l. to purchase 14,156,061 Class A Shares of TORM plc (the \u201cTORM Class A Shares\u201d) corresponding to, as of the date of this Annual Report, approximately 13.97% of TORM plc\u2019s issued share capital (the \u201cInvestment in TORM\u201d), at a price of $22.0 per share, representing $311.4 million in aggregate consideration.",
-     "We believe consolidation is positive for the tanker industry generally and are evaluating potential strategic opportunities involving the Investment in TORM, including a range of potential options for a combination of the two businesses."
+     "However, as also stated, the completion of a Share Distribution requires cooperation and coordination with third parties beyond our control."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in P1 and P2.",
-    "claim": "Realizing consolidation growth from the TORM stake requires Hafnia and TORM plc to pursue, agree upon, and complete a strategic transaction, which carries no assurance of occurring.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "There can be no assurance as to whether any such actions will occur, or as to the timing or outcome of any such actions.",
-     "There can be no assurance that TORM plc and we will pursue, enter or consummate a potential transaction and there are several risks associated with the negotiation, completion and timing of any potential transaction."
-    ],
-    "support": "supported"
-   }
-  ],
-  "material_events": [
-   {
-    "basis": "stated in the cited item",
-    "claim": "Hafnia announced that it will release its Q3 financial results and hold an online investor presentation.",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "Hafnia Limited (\u201cHafnia\u201d, the \u201cCompany\u201d, OSE ticker code: \u201cHAFNI\u201d, NYSE ticker code \u201cHAFN\u201d) will release its Q3 2026 results at approximately 07:30 CET on the 18th of November 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Chief Financial Officer Perry Van Echtelt sold 50,000 shares in Hafnia on Oslo B\u00f8rs at an average price of NOK 101.5203 per share, leaving him with 563,544 shares and options.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "Perry Van Echtelt, Chief Financial Officer of Hafnia Limited (\"Hafnia\", the \"Company\", OSE ticker code: \"HAFNI\", NYSE ticker code: \"HAFN\"), has on 9 October 2026 sold 50,000 shares in Hafnia at an average price of NOK 101.5203 per share on Oslo B\u00f8rs.",
-     "Following the share sale, Perry van Echtelt has a significant financial interest in the Company, holding a total of 563,544 shares and options."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Hafnia issued 35,488,875 new ordinary shares to the settlement agent for redelivery of shares borrowed from BW Group Limited, bringing ordinary shares outstanding (including treasury shares) to 535,331,154.",
-    "facts": [
-     "P8"
-    ],
-    "quotes": [
-     "The Company has today issued 35,488,875 new ordinary shares in the Company (the \u201cNew Shares\u201d) to the settlement agent for the redelivery of shares to BW Group Limited that were borrowed pursuant to a share lending agreement entered into between the Company, BW Group Limited and the Managers for the purpose of facilitating delivery-versus-payment (DvP) settlement in the Offering.",
-     "Following the issuance of the New Shares, the Company has 535,331,154 ordinary shares outstanding (including treasury shares), all of which have been validly and legally issued and fully paid."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Hafnia completed and priced an offering of 35,488,875 ordinary shares, raising gross proceeds of the NOK equivalent of approximately USD 300 million, and filed a related prospectus supplement on Form F-3.",
-    "facts": [
-     "P9"
-    ],
-    "quotes": [
-     "Reference is made to the stock exchange announcement published by Hafnia Limited (\"Hafnia\" or the \"Company\u201d, OSE: HAFNI, NYSE: HAFN) on 24 September 2026 regarding the successful completion and pricing of an offering of 35,488,875 ordinary shares in the Company, raising gross proceeds of the NOK equivalent of approximately USD 300 million (the \u201cOffering\u201d).",
-     "The Company has today filed a prospectus supplement pursuant to the Company\u2019s effective shelf registration statement on Form F-3 with the U.S. Securities and Exchange Commission (\"SEC\") for the Offering."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Hafnia announced a 90% dividend payout ratio for the second quarter and that it will distribute USD 250.0 million in dividends, or USD 0.5003 per share, after its net LTV fell below 20%.",
-    "facts": [
-     "P5"
-    ],
-    "quotes": [
-     "With our net LTV below 20%, we have reached the highest payout threshold under our dividend policy.",
-     "I am therefore pleased to announce a 90% payout ratio for the second quarter.",
-     "Accordingly, we will distribute a total of USD 250.0 million in dividends, or USD 0.5003 per share."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Hafnia announced that from 2027 it will calculate net LTV on a fully committed basis incorporating outstanding newbuild commitments and corresponding vessel values.",
-    "facts": [
-     "P5"
-    ],
-    "quotes": [
-     "From 2027, we will calculate net LTV on a fully committed basis, incorporating outstanding newbuild commitments and the corresponding vessel values."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "In Q3, Hafnia sold its 50% stake in two MR vessels within the H&A Shipping joint venture, resulting in a USD 13.3 million profit for Hafnia.",
-    "facts": [
-     "P5"
-    ],
-    "quotes": [
-     "In Q3, we sold our 50% stake in two MR vessels within the H&A Shipping joint venture, resulting in a USD 13.3 million profit for Hafnia."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Following a short-lived partial reopening after a June ceasefire memorandum, the Strait of Hormuz effectively closed again in early July, and attacks extended to the Bab el-Mandeb Strait and Saudi infrastructure, diverting Saudi oil exports northward.",
-    "facts": [
-     "P5"
-    ],
-    "quotes": [
-     "The partial reopening of the Strait of Hormuz after the ceasefire memorandum was signed in June proved short-lived, as the passageway was effectively closed again in early July.",
-     "Amid rising tensions between the Houthis and Saudi Arabia, attacks extended to the Bab el-Mandeb Strait and to infrastructure at Jazan and Yanbu, diverting Saudi oil exports northward toward the Suez Canal and the SUMED pipeline."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "In Q2, Hafnia completed the sale of one LR1 vessel, two MR vessels, and three Handy vessels, and recorded USD 39.3 million in gains on vessel sales.",
-    "facts": [
-     "P5"
-    ],
-    "quotes": [
-     "In Q2, we completed the sale of one LR1 vessel, two MR vessels, and three Handy vessels.",
-     "This included USD 39.3 million in gains on vessel sales, and our fee-based business generated USD 8.8 million."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Hafnia announced a signed contract with a South Korean shipyard to construct eight MR newbuild product tankers for a total purchase price of approximately US$405 million.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "On April 3, 2026, we announced that we had signed a contract for the construction of eight MR newbuild product tankers from a South Korean shipyard, with a total purchase price of approximately US$405 million, with deliveries expected between the third quarter of 2028 and the second quarter of 2029."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Hafnia announced plans to wind down its Handy and LR2 pool operations in the upcoming financial year and exit the Handy segment upon completing the sale of its Handy vessels.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "We intend to wind down our Handy and LR2 pool operations in the upcoming financial year.",
-     "We will exit the Handy segment upon the completion of the sale of our Handy vessels, while the majority of its owned LR2 vessels will be employed via time charters."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Prior to the date of the annual report, Hafnia divested three LR1 vessels, two MR vessels, and one Handy vessel, and committed to the sale of one LR1, two MR, and three Handy vessels pending delivery.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "In the period from January 1, 2026 until the date of this Annual Report, we divested three LR1 vessels, two MR vessels, and one Handy vessel, and further committed to the sale of one LR1, two MRs, and three Handy vessels, all to external parties and pending delivery to the buyers."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Hafnia cancelled its US$473 million facility and fully repaid the outstanding term loan.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "On March 31, 2026, we cancelled our US$473 million facility and fully repaid the outstanding term loan."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Hafnia cancelled 12,721,253 treasury shares.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "On March 27, 2026, the Company cancelled 12,721,253 treasury shares."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Hafnia granted 2,489,948 share options to key management and senior employees under its share option program.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "On March 17, 2026, the Company granted a total of 2,489,948 share options to key management and senior employees under the LTIP 2026 share option program."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Hafnia entered into a US$100 million unsecured revolving credit facility with China Merchants Bank.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "On February 27, 2026, we entered into a US$100 million unsecured revolving credit facility with China Merchants Bank, with a final maturity date of February 27, 2029."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Hafnia entered into a US$100 million unsecured revolving credit facility with ICBC Bank.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "On February 27, 2026, we entered into a US$100 million unsecured revolving credit facility with ICBC Bank, with a final maturity date of March 5, 2027."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Hafnia completed the purchase of 14,156,061 Class A Shares of TORM plc, representing approximately 13.97% of TORM plc's issued share capital, at $22.0 per share for $311.4 million in aggregate consideration.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "On September 11, 2025, we entered into a sale and purchase agreement with OCM Njord Holdings S.ar.l. to purchase 14,156,061 Class A Shares of TORM plc (the \u201cTORM Class A Shares\u201d) corresponding to, as of the date of this Annual Report, approximately 13.97% of TORM plc\u2019s issued share capital (the \u201cInvestment in TORM\u201d), at a price of $22.0 per share, representing $311.4 million in aggregate consideration.",
-     "The purchase was completed on December 22, 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "The Seascale Energy Joint Venture between Hafnia and Cargill, in which each holds 50% equity, combined Hafnia Bunkers Alliance with Cargill's Pure Marine Fuels business and commenced operations.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "We are joint venture partners with Cargill in Seascale Energy Pte. Ltd. (the \u201cSeascale Energy Joint Venture\u201d), which combined the business of the Hafnia Bunkers Alliance with Cargill\u2019s Pure Marine Fuels business and commenced operations in May 2025.",
-     "We and Cargill each have 50% of the outstanding equity in the Seascale Energy Joint Venture."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Hafnia redomiciled from Bermuda to Singapore by way of discontinuance from Bermuda and continuance into Singapore.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "We redomiciled from Bermuda to Singapore with effect from October 1, 2024 by way of a discontinuance from Bermuda and continuance into Singapore pursuant to Section 132G of the Bermuda Companies Act."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Hafnia's shares ceased trading on the OTCQX Best Market and were listed on the NYSE under the ticker symbol HAFN.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "On April 9, 2024, our shares ceased trading on the OTCQX\u00ae Best Market and were listed on the NYSE under the ticker symbol \u201cHAFN\u201d."
-    ],
-    "support": "supported"
-   }
-  ],
-  "risks": [
-   {
-    "basis": "Stated in [P2] for spot exposure and rate volatility, [F2] and [P3] for 2024\u20132025 earnings contraction, and [P5] for Q2 2026 performance and H2 2026 coverage.",
-    "claim": "Hafnia has high spot-market exposure, with 74% of the Hafnia Fleet operating on short-term spot contracts, leaving revenue and liquidity vulnerable to cyclical freight-rate declines.",
-    "facts": [
-     "F2",
-     "P2",
-     "P3",
-     "P5"
-    ],
-    "quotes": [
-     "As at December 31, 2025, 74% of the vessels in our Hafnia Fleet were operated in the spot market on short-term contracts that normally do not extend beyond three months.",
-     "The tanker industry is both cyclical and volatile in terms of charter rates and profitability.",
-     "As of 17 August 2026, 80% of our Q3 earning days are covered at an average of USD 30,716 per day, and 53% of our H2 2026 earning days are covered at an average rate of USD 28,917 per day."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [P2] as a material risk factor and updated with 2026 operational and market effects in [P5].",
-    "claim": "Armed conflicts and the closure of the Strait of Hormuz alongside Red Sea attacks disrupt trading routes, constrain Gulf exports, and risk harming operations and demand.",
+    "basis": "The figures are stated in the cited items. The liquidity-squeeze scenario is inferred and is not stated by the company as likely.",
+    "claim": "The company carries a significant debt load. Total borrowings were 885,363 (table in thousands of USD) at 30 June 2026, including 231,501 current, and it plans a large newbuild programme of about US$405 million alongside dividends of USD 250.0 million for Q2.",
     "facts": [
      "P2",
-     "P5"
-    ],
-    "quotes": [
-     "Disruptions to shipping in the Red Sea, Arabian Gulf, and Strait of Hormuz in connection with the conflict between Israel and Hamas and the conflict between the United States, Israel, and Iran or other disruptions to commonly used trading routes could have a negative effect on our operations, business, cash flows, financial condition, and results of operation.",
-     "The partial reopening of the Strait of Hormuz after the ceasefire memorandum was signed in June proved short-lived, as the passageway was effectively closed again in early July.",
-     "For the product tanker market, this has led to sustained fragmentation of global trade, with volumes East of Suez remaining constrained and alternative routings adding substantial voyage distance."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [P2] and referenced in forward-looking risk factors in [P5].",
-    "claim": "Suspended U.S. and Chinese port fees and proposed U.S. universal import fees on non-U.S.-built vessels could increase costs and disrupt vessel supply and charter rates.",
-    "facts": [
-     "P2",
-     "P5"
-    ],
-    "quotes": [
-     "In April 2025, the U.S. Trade Representative (\u201cUSTR\u201d) introduced port fees to be charged in respect of U.S. port calls by vessels with links to China, including Chinese-built vessels and vessels owned or operated by Chinese entities.",
-     "In November 2025, both the United States and China suspended the respective port fees for a one-year period.",
-     "In February 2026, the United States announced America\u2019s Maritime Action Plan according to which universal fees of between 1 to 25 cents per kilogram of cargo imported into the United States by non- U.S.-built vessels could be imposed."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [P2] for regulatory risk factors and [P5] for sanctioned fleet market impact.",
-    "claim": "Sanctions, embargoes, environmental mandates, anti-corruption statutes, and shipping tax changes expose Hafnia to compliance costs, penalties, and reputational damage.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "If vessels in our Combined Fleet call on ports located in countries or territories that are subject to sanctions or embargoes imposed by the United States, the European Union, the United Kingdom, or other governments or our operations are otherwise deemed in conflict with sanctions or embargoes, monetary fines or other penalties could be imposed on us and our reputation may suffer harm.",
-     "We are subject to complex laws and regulations, including environmental laws and regulations, that can increase our liability and adversely affect our business, results of operations, cash flows and financial condition, and our available cash."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [P2] for peak oil and OPEC forecasts, and in [P5] for 2026\u20132027 IEA demand forecasts.",
-    "claim": "Contracting or peaking oil demand from macro disruptions or energy transition toward alternative fuels threatens long-term product tanker utilisation, rates, and asset values.",
-    "facts": [
-     "P2",
-     "P5"
-    ],
-    "quotes": [
-     "A reduction in the demand for oil, including as a result of a shift in consumer demand towards other energy sources, and the occurrence of \u2018peak oil\u2019 may have a material adverse effect on our future performance, results of operations, cash flows, and financial position.",
-     "The International Energy Agency forecasts under their current policies scenario that global oil demand will peak in 2050, but that in a stated policies scenario, the demand for oil will flatten around 2030.",
-     "The IEA now forecasts global oil demand contracting by 1.6 mb/d in 2026 to 103.3 mb/d, compared with the 0.4 mb/d decline projected in May."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [P2] for orderbook proportion and dirty-to-clean switching, and in [P5] for offsetting supply dynamics.",
-    "claim": "An elevated product tanker newbuild orderbook of approximately 18% of the world fleet and potential dirty-to-clean vessel switching could cause tonnage oversupply.",
-    "facts": [
-     "P2",
-     "P5"
-    ],
-    "quotes": [
-     "The product tanker newbuild orderbook equalled approximately 18% of the existing world product tanker fleet in tonnage terms at the end of 2025.",
-     "Should these vessels return to \u2018clean\u2019 trades, the increase in available product tanker tonnage may affect the supply and demand balance for our product tankers.",
-     "While newbuild deliveries remain elevated in 2026, the overall supply outlook is more balanced than headline orderbook figures suggest."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [P2] for debt and covenant risks, [F1] and [F3] for 2025 debt and cash flow figures, [P1] for 2026 credit facilities and newbuild order, [P4] for covenant compliance, [P5] for Q2 2026 LTV and EBITDA, and [P8] for equity proceeds.",
-    "claim": "Substantial financial debt, lease financing covenants, and an approximately US$405 million newbuild contract create debt-service, capex, and default risks if cash flows weaken.",
-    "facts": [
-     "F1",
-     "F3",
-     "P1",
-     "P2",
-     "P4",
      "P5",
-     "P8"
+     "P1",
+     "P4"
     ],
     "quotes": [
      "We have a significant amount of financial debt and servicing our current or future indebtedness limits funds available for other purposes and if we cannot service our debt, we may lose the vessels in our Hafnia Fleet.",
-     "Our credit facilities and lease financing agreements contain covenants that may limit our ability to conduct certain activities, and further, we may be unable to comply with such covenants, which could result in an event of default under the terms of such agreements.",
-     "During the financial years ended 31 December 2025, 2024 and 2023, the Group is in compliance with all externally imposed capital requirements.",
-     "Our net Loan-to-Value (LTV) ratio further decreased from 20.2% in the first quarter to 13.0%, primarily due to strong cash flow generation from both operations and vessel sales."
+     "with a total purchase price of approximately US$405 million"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in [P2] for customer concentration and counterparty risk, [F1] for receivables balance, and [P1] for customer and JV charter profile.",
-    "claim": "Revenue concentration among Hafnia's largest customers and counterparty default risk on charters and contracts could cause material revenue and cash flow losses.",
+    "basis": "Stated in the risk factor; any effect on Hafnia is the company's own qualitative assessment.",
+    "claim": "Port fees and import fees on vessels linked to China or non-U.S. builders could change vessel supply and charter rates, and the U.S. fee plan has no announced timeline.",
     "facts": [
-     "F1",
-     "P1",
      "P2"
     ],
     "quotes": [
-     "We derive a significant portion of our revenue from our top five customers, and the loss or default of any such customers could result in a significant loss of revenue and adversely affect our business.",
-     "We are subject to certain risks with respect to our counterparties on contracts, and failure of such counterparties to meet their obligations could cause us to suffer losses or negatively impact our results of operations, financial condition, and cash flows."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [P1], [P2], and [P5] for the TORM stake and transaction risks, and [F2] and [F3] for 2025 equity investment cash outflow and FVOCI fair-value loss.",
-    "claim": "Hafnia's 13.97% equity stake in TORM plc carries strategic transaction uncertainty, potential business relationship disruptions, and share-price or fair-value volatility.",
-    "facts": [
-     "F2",
-     "F3",
-     "P1",
-     "P2",
-     "P5"
-    ],
-    "quotes": [
-     "There can be no assurance that TORM plc and we will pursue, enter or consummate a potential transaction and there are several risks associated with the negotiation, completion and timing of any potential transaction.",
-     "We acquired and hold the TORM Class A Shares for investment purposes.",
-     "with respect to a potential transaction with TORM, uncertainty as to whether Hafnia or TORM will pursue, enter into or complete a potential transaction; potential adverse reactions or changes to business relationships resulting from pursuit or completion of a potential transaction; uncertainties as to the timing of a potential transaction; and adverse effects on Hafnia\u2019s share price resulting from pursuit, completion of, or failure to complete a potential transaction"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [P2] for vessel value risk, [F1] and [F2] for balance sheet asset value and 2025 disposal gains, and [P5] for Q2 2026 NAV and vessel sale gains.",
-    "claim": "Fluctuating vessel market values could trigger impairment charges, losses on vessel sales, or pressure on loan-to-value financing covenants.",
-    "facts": [
-     "F1",
-     "F2",
-     "P2",
-     "P5"
-    ],
-    "quotes": [
-     "The market values of our Hafnia Vessels and JV Vessels may fluctuate substantially potentially leading to impairment charges, losses upon the sale of a vessel or other material adverse effects on our business, financing agreements, or financial condition.",
-     "At the end of the second quarter, our net asset value (NAV1) rose to approximately USD 4.4 billion, up USD 0.4 billion from Q1 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [P2] for dividend, governance, and dilution risks, [F3] for historical dividends, [P5] for Q2 2026 dividend, [P7] for insider sale, and [P8] and [P9] for the equity offering.",
-    "claim": "Shareholders face dividend uncertainty, equity dilution from new share issuances, potential divergence of interests with major shareholder BW Group Limited, and share-price volatility.",
-    "facts": [
-     "F3",
-     "P2",
-     "P5",
-     "P7",
-     "P8",
-     "P9"
-    ],
-    "quotes": [
-     "We cannot assure you that we will pay dividends on our ordinary shares.",
-     "Our major shareholder, currently BW Group Limited, may have interests that are different from our interests and the interests of our other shareholders.",
-     "For Q2 2026, Hafnia will distribute a total of USD 250.0 million or USD 0.5003 per share in dividends, corresponding to a payout ratio of 90%.",
-     "Following the issuance of the New Shares, the Company has 535,331,154 ordinary shares outstanding (including treasury shares), all of which have been validly and legally issued and fully paid."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [P2] for operational and IT/cyber risks, [P3] for historical utilisation, [P5] for 2026 drydocking off-hire days, and [P1] for Handy/LR2 pool wind-down.",
-    "claim": "Fleet operations face inherent maritime, drydocking off-hire, and IT/cybersecurity breakdown risks that can interrupt service and raise costs.",
-    "facts": [
-     "P1",
-     "P2",
-     "P3",
-     "P5"
-    ],
-    "quotes": [
-     "Breakdowns in our information technology, including as a result of cyberattacks, disruptions, failures, or security breaches may negatively impact our business, including our ability to service customers, and may have a material adverse effect on our future performance, results of operations, cash flows and financial position.",
-     "Results for the quarter were impacted by approximately 392 off-hire vessel days related to scheduled drydockings, and we anticipate approximately 225 off-hire days in Q3."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [F3] footnote [1] and [P2].",
-    "claim": "Hafnia revised prior-year cash flow comparatives to present derivative settlements on a gross basis and warns that an internal control failure could impair accurate financial reporting.",
-    "facts": [
-     "F3",
-     "P2"
-    ],
-    "quotes": [
-     "If we fail to maintain an effective system of internal control over financial reporting, we may not be able to accurately report our financial results or prevent fraud.",
-     "The revision in comparatives had been assessed by the Group to be immaterial."
+     "No plans for the timeline of implementing such universal import fees have been announced."
     ],
     "support": "supported"
    }
   ],
-  "thesis_change": [],
+  "thesis_change": [
+   {
+    "basis": "No newer item addresses the point.",
+    "claim": "The newer items are about TORM and the dividend. They say nothing on Gulf conflict effects or half-year TCE earnings.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "No newer item addresses the point.",
+    "claim": "The newer items do not address the Strait of Hormuz reopening or refining capacity recovery.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "No newer item addresses the point.",
+    "claim": "The newer items give no information on global oil demand or the IEA forecast.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "No newer item addresses the point.",
+    "claim": "The newer items give no information on clean tanker supply, scrapping, the sanctioned fleet or the orderbook.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "No newer item addresses the point.",
+    "claim": "The newer items do not address the share of the fleet in the spot market or pools.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "No newer item addresses the point.",
+    "claim": "The newer items do not address spot freight rates or port and import fees.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "No newer item addresses the point.",
+    "claim": "The newer items do not address newbuild delivery or capital access.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "No newer item addresses the point.",
+    "claim": "The newer items do not address fee-based earnings, customer retention or the Handy and LR2 pool wind-down.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "N3 is a company release carried by a press site. N1, N2 and N4 are press reports (secondary sources).",
+    "claim": "The TORM position has grown and the stance has shifted from evaluating a combination to exiting. A press report says Hafnia completed an additional stake purchase, and the company's own release refers to 20,356,061 TORM Class A shares held. Press reports say the merger attempt was dropped and Hafnia now wants to distribute the shares to its shareholders.",
+    "facts": [
+     "N1",
+     "N2",
+     "N3",
+     "N4"
+    ],
+    "quotes": [
+     "completed the acquisition of an additional 4.4% minority stake in TORM plc",
+     "our preference is to pay the Special Dividend by distributing all 20,356,061 Class A shares of TORM plc held by Hafnia to its shareholders",
+     "Torm-sammenl\u00e6gning med Hafnia-rederi droppes"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in press reports (secondary sources), not in company filings.",
+    "claim": "The requirement that Hafnia and TORM agree a transaction has not been met. A press report says TORM's board unanimously rejected Hafnia's conditional merger proposals, and a Danish headline says the combination is dropped.",
+    "facts": [
+     "N1",
+     "N2"
+    ],
+    "quotes": [
+     "Torm's board had already unanimously rejected Hafnia's conditional merger proposals",
+     "Torm-sammenl\u00e6gning med Hafnia-rederi droppes"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "No newer item addresses the point.",
+    "claim": "The newer items do not address spot exposure or freight-rate cyclicality.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "No newer item addresses the point.",
+    "claim": "The newer items do not address conflict or trade-route disruption.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "No newer item addresses the point.",
+    "claim": "The newer items do not address port fees or import fees.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "No newer item addresses the point.",
+    "claim": "The newer items do not address sanctions, environmental, anti-corruption or tax compliance risk.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "No newer item addresses the point.",
+    "claim": "The newer items do not address oil demand or the energy transition.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "No newer item addresses the point.",
+    "claim": "The newer items do not address the newbuild orderbook or tonnage oversupply.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "No newer item addresses the point.",
+    "claim": "The newer items do not address debt, covenants or capex commitments.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "No newer item addresses the point.",
+    "claim": "The newer items do not address customer concentration or counterparty default risk.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "N3 is a company release carried by a press site. N1 is a press report (secondary source).",
+    "claim": "The TORM stake risk has moved from deal uncertainty on a smaller holding to a larger holding that Hafnia plans to distribute. A release refers to 20,356,061 TORM Class A shares held, the merger proposals were reportedly rejected, and completion of the share distribution depends on third parties.",
+    "facts": [
+     "N1",
+     "N3"
+    ],
+    "quotes": [
+     "our preference is to pay the Special Dividend by distributing all 20,356,061 Class A shares of TORM plc held by Hafnia to its shareholders",
+     "Torm's board had already unanimously rejected Hafnia's conditional merger proposals"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "No newer item addresses the point.",
+    "claim": "The newer items do not address vessel values, impairment or loan-to-value covenants.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in a company release carried by a press site (stocktitan.net).",
+    "claim": "Dividend uncertainty is still present. Hafnia extended the date for announcing the dividend record date and whether the special dividend will be paid as a share distribution or under the existing cash dividend policy. The newer items say nothing on dilution, BW Group or share-price volatility.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [
+     "the Company has decided to extend from 25 November 2026 to no later than 9 December 2026 the date by which it expects to announce the dividend record date"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "No newer item addresses the point.",
+    "claim": "The newer items do not address operational, drydocking or IT risks.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "No newer item addresses the point.",
+    "claim": "The newer items do not address cash flow restatements or internal control.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   }
+  ],
   "unresolved_questions": [
    {
-    "basis": "stated in the cited item: P6 schedules the Q3 2026 results release for 18 November 2026 and P5 provides coverage and anticipated off-hire figures as of 17 August 2026",
-    "claim": "What were Hafnia's actual third-quarter financial results, realized fleet TCE rate, and drydocking off-hire days after 80% of earning days were covered at USD 30,716 per day and approximately 225 off-hire days were anticipated?",
+    "basis": "Inferred from comparing the 20-F figures with the press figures. The press items are secondary sources.",
+    "claim": "How did Hafnia's TORM holding grow from 14,156,061 Class A shares (about 13.97%) in the 20-F to 20,356,061 shares, and what is the exact final stake, given press reports of roughly 19.8% and an additional 4.4% purchase?",
+    "facts": [
+     "P1",
+     "N1",
+     "N3",
+     "N4"
+    ],
+    "quotes": [
+     "to purchase 14,156,061 Class A Shares of TORM plc",
+     "distributing all 20,356,061 Class A shares of TORM plc held by Hafnia to its shareholders",
+     "completed the acquisition of an additional 4.4% minority stake in TORM plc"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited press item, which reproduces the company release. The 18 November third-quarter release itself is not in the packet.",
+    "claim": "Will the special dividend be paid by distributing the TORM shares or in cash under the existing dividend policy, and what will the record date be? Hafnia has pushed this announcement to no later than 9 December 2026.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [
+     "no later than 9 December 2026"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in secondary press items. The proposal terms and the company's own account are not in the evidence.",
+    "claim": "Why was the combination with TORM dropped, and what were the terms of the proposals TORM's board rejected? The press says the proposals were conditional and stock-only, and that Scorpio Tankers passed on buying Hafnia's stake.",
+    "facts": [
+     "N1",
+     "N2"
+    ],
+    "quotes": [
+     "Torm's board had already unanimously rejected Hafnia's conditional merger proposals",
+     "Torm-sammenl\u00e6gning med Hafnia-rederi droppes"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred. The Q3 results are referenced in the press item but are not in the packet, and the trimmed 6-Ks were not provided.",
+    "claim": "Did Q3 2026 earnings and leverage match what was set out at the Q2 report? That report showed Q3 coverage of 80% at USD 30,716 per day, a net LTV of 13.0% and a 90% payout ratio.",
     "facts": [
      "P5",
-     "P6"
+     "N3"
     ],
     "quotes": [
-     "Hafnia Limited (\u201cHafnia\u201d, the \u201cCompany\u201d, OSE ticker code: \u201cHAFNI\u201d, NYSE ticker code \u201cHAFN\u201d) will release its Q3 2026 results at approximately 07:30 CET on the 18th of November 2026.",
-     "As of 17 August 2026, 80% of our Q3 earning days are covered at an average of USD 30,716 per day, and 53% of our H2 2026 earning days are covered at an average rate of USD 28,917 per day.",
-     "Results for the quarter were impacted by approximately 392 off-hire vessel days related to scheduled drydockings, and we anticipate approximately 225 off-hire days in Q3."
+     "As of 17 August 2026, 80% of our Q3 earning days are covered at an average of USD 30,716 per day"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item: P1, P2, and P5 explicitly state that strategic options including a combination are being evaluated with no assurance of occurrence, timing, or outcome",
-    "claim": "Will Hafnia pursue or consummate a business combination or other strategic transaction involving its approximately 13.97% stake in TORM plc?",
-    "facts": [
-     "P1",
-     "P2",
-     "P5"
-    ],
-    "quotes": [
-     "We believe consolidation is positive for the tanker industry generally and are evaluating potential strategic opportunities involving the Investment in TORM, including a range of potential options for a combination of the two businesses.",
-     "There can be no assurance as to whether any such actions will occur, or as to the timing or outcome of any such actions.",
-     "We have purchased approximately 13.97% of TORM plc for investment purposes and are evaluating potential strategic purposes.",
-     "uncertainty as to whether Hafnia or TORM will pursue, enter into or complete a potential transaction"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item: P8 and P9 report the share count and approximate gross proceeds and reference the Form F-3 prospectus supplement, which is not included in the packet",
-    "claim": "What were the intended use of proceeds, offering price per share, and net proceeds from the equity offering of 35,488,875 ordinary shares raising gross proceeds of approximately USD 300 million?",
-    "facts": [
-     "P8",
-     "P9"
-    ],
-    "quotes": [
-     "Reference is made to the stock exchange announcement published by Hafnia Limited (\"Hafnia\" or the \u201cCompany\u201d, OSE: HAFNI, NYSE: HAFN) on 24 September 2026 regarding the successful completion and pricing of an offering of 35,488,875 ordinary shares in the Company, raising gross proceeds of the NOK equivalent of approximately USD 300 million (the \u201cOffering\u201d).",
-     "The Company has today filed a prospectus supplement pursuant to the Company\u2019s effective shelf registration statement on Form F-3 with the U.S. Securities and Exchange Commission (\"SEC\") for the Offering."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item: P5 states that the outlook remains highly uncertain and identifies both the Strait of Hormuz reopening durability and the IEA oil demand contraction forecast",
-    "claim": "How long will shipping disruptions in the Strait of Hormuz and Red Sea persist, and will rerouting voyage distances offset the IEA-forecast 1.6 mb/d global oil demand contraction in sustaining fleet TCE rates?",
+    "basis": "Stated in the cited item as management's own uncertainty. Later market data is not in the evidence.",
+    "claim": "How durable is the elevated tanker market that drove the strongest quarter since Q3 2022? The Strait of Hormuz was effectively closed again in early July, and management calls the outlook highly uncertain.",
     "facts": [
      "P5"
     ],
     "quotes": [
-     "The outlook remains highly uncertain and depends heavily on the durability of any reopening of the Strait of Hormuz and the pace at which Gulf and Asian refining capacity returns.",
-     "The IEA now forecasts global oil demand contracting by 1.6 mb/d in 2026 to 103.3 mb/d, compared with the 0.4 mb/d decline projected in May."
+     "The outlook remains highly uncertain and depends heavily on the durability of any reopening of the Strait of Hormuz"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item: P2 reports the one-year suspension enacted in November 2025 and states that no implementation timeline has been announced for the proposed universal import fees",
-    "claim": "Will the United States and China reinstate their suspended port fees after the one-year suspension, and will the United States announce an implementation timeline for universal cargo import fees on non-U.S.-built vessels?",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "In November 2025, both the United States and China suspended the respective port fees for a one-year period.",
-     "In February 2026, the United States announced America\u2019s Maritime Action Plan according to which universal fees of between 1 to 25 cents per kilogram of cargo imported into the United States by non- U.S.-built vessels could be imposed.",
-     "No plans for the timeline of implementing such universal import fees have been announced."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item: P1 states the intention to wind down the Handy and LR2 pools and exit the Handy segment, while P5 only reports Q2 vessel sales without confirming completion of the segment exit or LR2 time-charter contracts",
-    "claim": "Has Hafnia completed the wind-down of its Handy and LR2 pool operations and its exit from the Handy segment, and on what time-charter terms will the majority of its owned LR2 vessels be employed?",
+    "basis": "Stated in the 20-F. The vessel counts come from the Q2 2026 key figures and fleet overview tables.",
+    "claim": "When will the Handy and LR2 pool wind-down finish, and how will it change reported revenue and the segment mix? The 20-F says the company will exit the Handy segment, yet the Q2 2026 report still shows 20 Handy and 6 LR2 vessels.",
     "facts": [
      "P1",
      "P5"
     ],
     "quotes": [
-     "We intend to wind down our Handy and LR2 pool operations in the upcoming financial year.",
-     "We will exit the Handy segment upon the completion of the sale of our Handy vessels, while the majority of its owned LR2 vessels will be employed via time charters.",
-     "In Q2, we completed the sale of one LR1 vessel, two MR vessels, and three Handy vessels."
+     "We intend to wind down our Handy and LR2 pool operations in the upcoming financial year."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item: P1 reports the US$405 million newbuild contract and P5 states the 2027 change in net LTV methodology while omitting Note 8 (Commitments)",
-    "claim": "What are the installment payment schedule and financing plan for the eight MR newbuild product tankers totaling approximately US$405 million, and will incorporating newbuild commitments into fully committed net LTV keep the ratio below the 20% dividend payout threshold?",
+    "basis": "Inferred. The packet shows the FVOCI treatment at 30 June 2026 and a larger stake later, but no accounting conclusion for the larger stake.",
+    "claim": "How will the TORM holding be accounted for at the larger stake, given it was carried as an FVOCI equity investment? Other investments stood at 381,872 (table in USD'000) at 30 June 2026, and fair value moves ran through other comprehensive income. Any move to significant-influence accounting would alter reported profit and equity.",
     "facts": [
-     "P1",
-     "P5"
+     "P5",
+     "N1",
+     "N3"
     ],
     "quotes": [
-     "On April 3, 2026, we announced that we had signed a contract for the construction of eight MR newbuild product tankers from a South Korean shipyard, with a total purchase price of approximately US$405 million, with deliveries expected between the third quarter of 2028 and the second quarter of 2029.",
-     "With our net LTV below 20%, we have reached the highest payout threshold under our dividend policy.",
-     "From 2027, we will calculate net LTV on a fully committed basis, incorporating outstanding newbuild commitments and the corresponding vessel values."
+     "Equity investments at FVOCI \u2013 net change in fair value"
     ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item: P1 reports the new revolvers and facility cancellation, P4 notes lender financial covenants, and P5 cites net LTV while omitting Note 7 (Borrowings) and the interim balance sheet",
-    "claim": "What are Hafnia's current debt balances, undrawn availability under the two US$100 million unsecured revolving credit facilities, and financial covenant headroom following cancellation of the US$473 million facility?",
-    "facts": [
-     "P1",
-     "P4",
-     "P5"
-    ],
-    "quotes": [
-     "On February 27, 2026, we entered into a US$100 million unsecured revolving credit facility with China Merchants Bank, with a final maturity date of February 27, 2029.",
-     "On February 27, 2026, we entered into a US$100 million unsecured revolving credit facility with ICBC Bank, with a final maturity date of March 5, 2027.",
-     "On March 31, 2026, we cancelled our US$473 million facility and fully repaid the outstanding term loan.",
-     "The Group is subject to capital requirements imposed by its external lenders in the form of financial covenants attached to its borrowing facilities.",
-     "Our net Loan-to-Value (LTV) ratio further decreased from 20.2% in the first quarter to 13.0%, primarily due to strong cash flow generation from both operations and vessel sales."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item: P2 identifies BW Group Limited as major shareholder and P8 reports the post-offering share count and share lending redelivery without stating BW Group Limited's shareholding percentage",
-    "claim": "What percentage of Hafnia's 535,331,154 ordinary shares does BW Group Limited hold following the issuance and redelivery of 35,488,875 new ordinary shares?",
-    "facts": [
-     "P2",
-     "P8"
-    ],
-    "quotes": [
-     "Our major shareholder, currently BW Group Limited, may have interests that are different from our interests and the interests of our other shareholders.",
-     "The Company has today issued 35,488,875 new ordinary shares in the Company (the \u201cNew Shares\u201d) to the settlement agent for the redelivery of shares to BW Group Limited that were borrowed pursuant to a share lending agreement entered into between the Company, BW Group Limited and the Managers for the purpose of facilitating delivery-versus-payment (DvP) settlement in the Offering.",
-     "Following the issuance of the New Shares, the Company has 535,331,154 ordinary shares outstanding (including treasury shares), all of which have been validly and legally issued and fully paid."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item: P5 discloses the excluded downward adjustments in footnote 4 and omits the interim financial statements and accompanying notes listed in its Table of Contents",
-    "claim": "What drove the downward TCE adjustments of USD 1.7 million and USD 2.3 million relating to operating segments exited in prior financial years, and what were the complete line-item interim financial statements omitted from the interim report?",
-    "facts": [
-     "P5"
-    ],
-    "quotes": [
-     "4 TCE per day presented here excludes downward adjustments of USD 1.7 million and USD 2.3 million for Q2 and H1 2026, respectively, relating to operating segments that Hafnia exited in prior financial years."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item: P2 highlights revenue concentration in the top five customers without identifying them or quantifying their revenue share in the provided excerpts",
-    "claim": "Which customers make up Hafnia's top five customers and what share of total revenue does each represent?",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "We derive a significant portion of our revenue from our top five customers, and the loss or default of any such customers could result in a significant loss of revenue and adversely affect our business."
-    ],
-    "support": "supported"
+    "support": "number_not_listed"
    }
   ]
  },
  "ticker": "HAFN",
- "under_review": {
-  "headline": "Torm Earns OMX Copenhagen 25 Slot as Scorpio Rules Out Hafnia Stake Purchase",
-  "id": "57243906ac2a",
-  "since": "2026-11-28",
-  "why": "Scorpio Tankers has ruled out buying Hafnia's TORM stake, removing one possible exit for the $311.4 million-plus holding and weakening the consolidation case."
- },
+ "under_review": null,
  "valuation": null,
  "valued": false,
  "verdict": "NO_CALL",
- "verdict_reason": "the latest annual report's figures are not in SEC's company facts yet"
+ "verdict_reason": "debt is filed but interest expense is not"
 }
