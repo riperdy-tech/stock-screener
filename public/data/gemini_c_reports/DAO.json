@@ -2,18 +2,25 @@
  "alpha_pts": null,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
- "claims": 76,
- "claims_supported": 76,
- "date": "2026-11-19T09:06:18Z",
+ "based_on": {
+  "accepted": "2026-04-15T11:01:13.000Z",
+  "accepted_utc": "2026-04-15T15:01:13Z",
+  "accession": "0001193125-26-155933",
+  "decision_time": "2026-11-29T04:04:18Z",
+  "form": "20-F",
+  "period": "2025-12-31"
+ },
+ "claims": 78,
+ "claims_supported": 68,
+ "date": "2026-11-29T04:04:18Z",
  "family": "operating",
  "flags": [
-  "Youdao and NetEase Group approved extending the maturity date of their US$300.0 million revolving loan facility, including already-drawn loans, to March 31, 2030.",
-  "Youdao recorded an impairment of long-term investments of 25,730,000 in CNY (3,679 in USD, table in thousands) for the twelve months ended Dec. 31, 2025.",
-  "Youdao recorded an impairment of long-term investments of 43,740,000 in CNY for the twelve months ended Dec. 31, 2023."
+  "The Group and NetEase Group have both approved extending the maturity of the NetEase revolving loan facility, including the loans already drawn, to March 31, 2030. The 20-F gives no approval date.",
+  "The FY2025 cash flow statement shows a non-cash impairment of long-term investments in the CNY column (printed in full units), against zero in 2024."
  ],
  "in_code_book": false,
  "ke": null,
- "model": "gemini-4-hydrogen-high",
+ "model": "claude-sonnet-5-5",
  "news": [
   {
    "day": "2026-11-26",
@@ -51,33 +58,37 @@
    "why": "Youdao's third-quarter 2026 revenue fell 12.3% year over year to CNY 1,428.8 million, reversing prior top-line growth, even as non-GAAP net income rose sharply and cash flow improved."
   }
  ],
+ "news_read": {
+  "evidence_file": "DAO_20261129T040418Z.json",
+  "in_value": {
+   "inputs": [],
+   "runs": 2,
+   "runs_citing": 0,
+   "value_before": null
+  },
+  "rows": 1,
+  "rows_left_out": 0,
+  "text_from": [
+   "article"
+  ],
+  "warnings": [
+   "946a4a72991a"
+  ]
+ },
  "no_value_reason": "debt_unavailable",
  "pending_offer": null,
  "qwen_book": null,
- "screener_commit": "715f77db58067c61fe551c9ad36633555af55470",
- "source": "screener list refresh",
+ "release_truncated": [],
+ "screener_commit": "3ebbc76b4d9fe42482cdca2ea6cf41b29e6517dc",
+ "source": "news warning (news:2026-11-26:946a4a72991a:6-K:0000950103-26-017824)",
  "tasks": {
   "business_model": [
    {
-    "basis": "stated in S0, P3, and P5",
-    "claim": "Youdao, Inc. operates in China's intelligent learning industry as an AI solutions provider specializing in learning and advertising.",
+    "basis": "stated in the cited items",
+    "claim": "Youdao reports three segments: learning services, smart devices and online marketing services. It describes itself as an AI solutions provider specializing in learning and advertising.",
     "facts": [
-     "S0",
      "P3",
      "P5"
-    ],
-    "quotes": [
-     "Youdao, Inc. (\u201cYoudao\u201d or the \u201cCompany\u201d) (NYSE: DAO), an AI solutions provider specializing in learning and advertising, today announced its unaudited financial results for the second quarter ended June 30, 2026.",
-     "We operate in China\u2019s intelligent learning industry, and our financial condition and results of operations are influenced by a number of macroeconomic factors affecting this industry."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F2 and P3",
-    "claim": "Youdao reports revenue across three segments\u2014learning services, smart devices, and online marketing services\u2014generating total net revenues of \u00a5 5,909,019 ($ 844,979) (table in thousands) in 2025, up from \u00a5 5,625,919 in 2024 and \u00a5 5,389,208 in 2023.",
-    "facts": [
-     "F2",
-     "P3"
     ],
     "quotes": [
      "We have three reportable segments: (i) learning services, (ii) smart devices, and (iii) online marketing services."
@@ -85,1016 +96,937 @@
     "support": "supported"
    },
    {
-    "basis": "stated in P3",
-    "claim": "Learning services, the largest segment at 2,630,571 in RMB and 376,167 in US$ (table in thousands) in 2025, generates the majority of its revenue from tutoring services consisting of digital learning contents and online courses, including STEAM courses and adult courses.",
+    "basis": "stated in the income statement and the Item 5 revenue table",
+    "claim": "In 2025 the segment revenue split was learning services 2,630,571, online marketing services 2,538,804 and smart devices 739,644, out of total net revenues of 5,909,019 (table in thousands of RMB). Learning and online marketing are therefore nearly equal in size, and smart devices is the smallest segment.",
     "facts": [
+     "F2",
+     "P3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "Learning services revenue has declined from 3,148,114 in 2023 to 2,747,290 in 2024 and 2,630,571 in 2025 (table in thousands of RMB). Most of it comes from tutoring services (digital learning content and online courses), which brought in RMB2,086.3 million in 2025, or 35.3% of total net revenues. The remainder is fee-based premium services such as subscriptions and technology licensing to business customers.",
+    "facts": [
+     "F2",
      "P3"
     ],
     "quotes": [
      "We generate the majority of the net revenues of learning services from our tutoring services.",
-     "After we disposed of the Academic AST Business, we shifted our focus to tutoring services strategically centered on digital learning contents and STEAM courses."
+     "(b) the licensing of technologies and solutions, including through Youdao Smart Cloud, to business customers."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P1 and P3",
-    "claim": "Beyond tutoring, learning services sells fee-based premium services, including AI-driven subscription packages for users of apps such as Youdao Dictionary and technology licensing through Youdao Smart Cloud to business customers.",
+    "basis": "stated in the cited items; the link between the balance and future revenue is inferred",
+    "claim": "Tutoring fees are generally collected in advance and recognized over the learning period. Contract liabilities were 847,707 at the end of 2025, down from 961,024 at the end of 2024 (table in thousands of RMB). Revenue timing in learning services therefore follows prepaid course sales.",
     "facts": [
-     "P1",
-     "P3"
-    ],
-    "quotes": [
-     "In addition to tutoring services, we also generate net revenues from other learning services which are primarily fee-based premium services.",
-     "These services mainly include: (a) sales of subscription packages to users of our AI-driven subscription services, such as Youdao Dictionary, that allow them to access additional functions, content and privileges and (b) the licensing of technologies and solutions, including through Youdao Smart Cloud, to business customers."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3",
-    "claim": "Tuition fees and digital learning content proceeds are collected in advance as deferred revenue\u2014leaving RMB593.0 million (US$84.8 million) in tutoring deferred revenue as of December 31, 2025\u2014with digital content recognized upon delivery and online courses recognized ratably over an estimated weighted average learning period of five months.",
-    "facts": [
+     "F1",
      "P3"
     ],
     "quotes": [
      "The estimated weighted average duration of learning periods of our online courses was five months for the periods presented in this annual report.",
-     "As of December 31, 2024 and 2025, we had deferred revenue of RMB638.3 million and RMB593.0 million (US$84.8 million), respectively, from our tutoring services."
+     "The transaction price is generally collected in advance and allocated to each performance obligation in the contract based on the relevant standalone selling prices."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P3",
-    "claim": "Smart devices sells intelligent learning hardware\u2014mainly Youdao Dictionary Pen and Youdao Tutoring Pen, alongside Youdao Smart Learning Terminal\u2014through retailers or distributors, generating RMB739.6 million (US$105.8 million), or 12.5%, of total net revenues in 2025, down from RMB903.7 million (16.1%) in 2024 and RMB909.2 million (16.9%) in 2023.",
+    "basis": "stated in the cited items",
+    "claim": "Online marketing services sells advertising, mainly per-click performance advertising plus fixed-fee global marketing and promotion. Revenue has grown from 1,331,902 in 2023 to 1,974,960 in 2024 and 2,538,804 in 2025 (table in thousands of RMB). The company attributes the 2025 increase to demand from the NetEase group and overseas markets, supported by AI investment.",
     "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "We sell smart devices such as Youdao Dictionary Pen and Youdao Tutoring Pen to customers through retailers or distributors.",
-     "In 2023, 2024 and 2025, our net revenues generated from smart devices were RMB909.2 million, RMB903.7 million and RMB739.6 million (US$105.8 million), representing approximately 16.9%, 16.1% and 12.5%, respectively, of our total net revenues."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3",
-    "claim": "Online marketing services sells advertising in formats such as banners, text links, videos, logos, buttons, and rich media\u2014mainly via per-click performance-based ads and fixed-fee global promotion\u2014growing from RMB1,331.9 million (24.7% of total net revenues) in 2023 to RMB2,538.8 million (US$363.0 million) (43.0%) in 2025.",
-    "facts": [
+     "F2",
      "P3"
     ],
     "quotes": [
      "We primarily offer performance-based advertising solutions which mainly charged on a per-click basis, as well as global marketing and promotion services, which typically charged as fixed advertising fees.",
-     "In 2023, 2024 and 2025, our net revenues generated from online marketing services were RMB1,331.9 million, RMB1,975.0 million and RMB2,538.8 million (US$363.0 million), representing approximately 24.7%, 35.1% and 43.0%, respectively, of our total net revenues."
+     "The year over year increase in 2025 was driven by the increased demand for the NetEase group and overseas markets, which was further driven by our continued investments in AI technology."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in F2, P3, and P5",
-    "claim": "Online marketing growth in 2025 was driven by demand from the NetEase group and overseas markets alongside AI technology investments, with related-party net revenues rising from RMB182,586 in 2024 to RMB920,917 in 2025 (tables in thousands), though online marketing revenue declined 7.7% year-over-year in the second quarter of 2026 while learning services rose 20.9%.",
+    "basis": "stated figures; segment attribution not stated",
+    "claim": "Net revenues include related-party transactions that rose sharply in 2025: the 2025 figure is 920,917, against 182,586 in 2024 (table in thousands of RMB). The packet does not say which segment these relate to. The company says NetEase group demand helped drive online marketing growth.",
     "facts": [
      "F2",
-     "P3",
-     "P5"
+     "P3"
     ],
     "quotes": [
-     "The year over year increase in 2025 was driven by the increased demand for the NetEase group and overseas markets, which was further driven by our continued investments in AI technology.",
-     "Net revenues from online marketing services were RMB584.4 million (US$86.1 million), representing a 7.7% decrease from the same period in 2025."
+     "include transactions with related parties of RMB67,844, RMB182,586 and RMB920,917 for the years ended December 31, 2023, 2024 and 2025, respectively"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P3",
-    "claim": "Overall gross margin fell from 51.4% in 2023 to 48.9% in 2024 and 44.3% in 2025 as lower-margin online marketing services\u2014whose gross margin was 27.1% in 2025 versus 60.2% for learning services and 46.4% for smart devices\u2014expanded to 56.2 (table % of total cost of revenues column) of total cost of revenues.",
+    "basis": "stated in the cited items",
+    "claim": "Smart devices (the Youdao Dictionary Pen and Tutoring Pen) are sold through retailers or distributors. Revenue is recognized when control passes on delivery. Revenue fell from 909,192 in 2023 to 903,669 in 2024 and 739,644 in 2025 (table in thousands of RMB). Management says future growth depends on integrating technologies and upgrading products.",
+    "facts": [
+     "F2",
+     "P3"
+    ],
+    "quotes": [
+     "We sell smart devices such as Youdao Dictionary Pen and Youdao Tutoring Pen to customers through retailers or distributors."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "margins and cost composition stated; mix effect inferred",
+    "claim": "Cost drivers differ by segment. Online marketing cost of revenues is mainly traffic acquisition payments to third parties plus operations payroll. Learning services costs are mainly teaching and service staff, payment channel fees, course materials and technical support. Smart devices costs are mainly device costs and operations staff. In 2025 online marketing had the lowest gross margin at 27.1%, against 60.2% for learning services and 46.4% for smart devices. Overall gross margin fell from 51.4% in 2023 to 44.3% in 2025.",
     "facts": [
      "P3"
     ],
     "quotes": [
+     "traffic acquisition costs, which consist primarily of payments to third parties",
      "In 2023, 2024 and 2025, our overall gross margin was 51.4%, 48.9% and 44.3%, respectively.",
      "During the same periods, the gross margin of learning services was 63.2%, 61.4% and 60.2%, respectively, the gross margin of smart devices was 39.2%, 38.7% and 46.4%, respectively, and the gross margin of online marketing services was 31.7%, 36.0% and 27.1%, respectively."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P3",
-    "claim": "Direct cost drivers vary by segment: teaching staff salaries, instructor revenue sharing, payment channel fees, course materials, and technical support in learning services; hardware unit and operations staff costs in smart devices; and third-party traffic acquisition payments and operations payroll in online marketing.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Our cost of revenues of smart devices consists primarily of (i) costs relating to the sales of our smart devices and (ii) costs associated with our operation staff related to smart devices.",
-     "Our cost of revenues of online marketing services consists primarily of (i) traffic acquisition costs, which consist primarily of payments to third parties that distribute our advertisers\u2019 advertisements through such third parties\u2019 internet properties; and (ii) payroll-related expenses, which consist primarily of the salaries and other benefits paid to our operation personnel that support our online marketing services."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3",
-    "claim": "Operating expenses are dominated by sales and marketing\u2014comprising online traffic acquisition, branding, sales payroll, and outsourced providers\u2014at 70.3 (table % of total operating expenses column) in 2025, while total operating expenses declined from 60.1 (table % of total net revenues column) in 2023 to 40.6 in 2025 alongside lower R&D spending as a share of revenue.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "We expect to further enhance the efficiency of our sales and marketing expenses to decrease its percentage of revenue over time in the long run.",
-     "We expect to increase the investment in the use of leading technologies such as AI, aiming to lower our research and development related labor costs by leveraging these advanced technologies."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1 and P2",
-    "claim": "To comply with PRC foreign-ownership restrictions on value-added telecommunications and 2021 tutoring regulations, Youdao disposed of its Academic AST Business in 2021 and conducts a large portion of its operations through consolidated VIEs, which generated 3,939,199 (table in RMB thousands) of third-party net revenues in 2025.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "We ceased to offer the Academic AST Business in the fourth quarter of 2021, in order to fully comply with applicable PRC regulatory requirements adopted by the PRC government in the second half of 2021."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F2 and P4",
-    "claim": "NetEase Group provides business cooperation and financing support, including a US$300.0 million revolving loan facility extended to March 31, 2030 with approximately US$132.1 million (RMB926.6 million) drawn at December 31, 2025, and related-party interest expense of RMB62,972 (table in thousands) in 2025.",
+    "basis": "stated in the cited items",
+    "claim": "Operating costs are dominated by sales and marketing, which was 1,684,323 of total operating expenses of 2,395,519 in 2025 (table in thousands of RMB). Sales and marketing fell from 42.2 to 28.6 as a percentage of net revenues between 2023 and 2025, and income from operations was 221,309 against 148,821 in 2024.",
     "facts": [
      "F2",
+     "P3"
+    ],
+    "quotes": [
+     "expenses relating to our marketing and branding activities, including expenses relating to our online traffic acquisition channels"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "The business depends on NetEase for funding. At the end of 2025 it carried a short-term loan of 878,000 and long-term loans of 926,588 from NetEase Group (table in thousands of RMB). It reported a net current liability position of RMB1,212.4 million. Management relies on NetEase's support letter and loan facility to meet cash needs.",
+    "facts": [
+     "F1",
      "P4"
     ],
     "quotes": [
      "Historically, the Group has relied principally on both operational sources of cash and non-operational sources of financing from NetEase Group and investors to fund its operations and business development.",
-     "In September 2023, the Group renewed the US$300.0 million revolving loan facility (the \u201cFacility\u201d) agreement initially signed with NetEase in April 2021, extending the maturity date from March 31, 2024 to March 31, 2027."
+     "As of December 31, 2025, the Group was in a net current liability position of RMB1,212.4 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the consolidating schedule",
+    "claim": "Most revenue is earned inside the VIE structure. The VIEs and their subsidiaries booked 3,939,199 of the 5,909,019 third-party net revenues in 2025 (table in thousands of RMB). The company consolidates them as primary beneficiary through contractual arrangements.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "through such contractual arrangements we are regarded as the primary beneficiary of each of the VIEs for accounting purposes"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "In the third quarter of 2026 total net revenues fell 12.3% year over year, to RMB1.4 billion, with all three segments down: learning services 5.2%, smart devices 40.9% and online marketing 8.8%. Gross margin was 43.6%, against 42.2% in the same period of 2025.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Total net revenues were RMB1.4 billion (US$213.1 million), representing a 12.3% decrease from the same period in 2025.",
+     "Net revenues from smart devices were RMB145.2 million (US$21.7 million), representing a 40.9% decrease from the same period in 2025."
     ],
     "support": "supported"
    }
   ],
   "competitive_position": [
    {
-    "basis": "stated in P1; no independent market share metrics are provided in the evidence",
-    "claim": "Youdao launched its flagship Youdao Dictionary in 2007 and describes it as China's leading language app.",
+    "basis": "stated in the cited items",
+    "claim": "Youdao began as part of NetEase and has relied on NetEase Group for non-operational financing, so its position is tied to its parent.",
     "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "In 2007, we launched our flagship Youdao Dictionary, China\u2019s leading language app."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1 and P2",
-    "claim": "Youdao states that Confucius, launched in 2023, was China's first LLM specifically for the education sector, and in 2025 it embedded Confucius across learning services, online marketing services, and smart devices.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "For example, we launched our large language model (LLM), Confucius, in 2023, which is China\u2019s first LLM specifically for education sector.",
-     "In 2025, we advanced our AI-native strategy by expanding our Confucius LLM portfolio and embedding it across our learning services, online marketing services and smart devices, launching new AI offerings such as Scholar AI, the AI Ad Placement Optimizer and Youdao iMagicBox, and expanding our smart device portfolio with the launch of brand-new tutoring pens Youdao SpaceOne and Youdao Space X."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3",
-    "claim": "Online marketing services net revenues increased from RMB1,331.9 million (24.7% of total net revenues) in 2023 to RMB2,538.8 million (43.0%) in 2025, while tutoring services declined from RMB2,914.1 million (54.1%) to RMB2,086.3 million (35.3%).",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "In 2023, 2024 and 2025, our net revenues generated from online marketing services were RMB1,331.9 million, RMB1,975.0 million and RMB2,538.8 million (US$363.0 million), representing approximately 24.7%, 35.1% and 43.0%, respectively, of our total net revenues.",
-     "In 2023, 2024 and 2025, our net revenues generated from tutoring services were RMB2,914.1 million, RMB2,384.7 million and RMB2,086.3 million (US$298.3 million), representing approximately 54.1%, 42.4% and 35.3%, respectively, of our total net revenues."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3",
-    "claim": "In 2025, learning services had a 60.2% gross margin and smart devices reached a 46.4% gross margin, whereas online marketing services had a 27.1% gross margin and overall gross margin fell from 51.4% in 2023 to 44.3% in 2025.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "In 2023, 2024 and 2025, our overall gross margin was 51.4%, 48.9% and 44.3%, respectively.",
-     "During the same periods, the gross margin of learning services was 63.2%, 61.4% and 60.2%, respectively, the gross margin of smart devices was 39.2%, 38.7% and 46.4%, respectively, and the gross margin of online marketing services was 31.7%, 36.0% and 27.1%, respectively."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F2 and P5",
-    "claim": "Income from operations moved from a loss of (466,326) in 2023 to 148,821 in 2024 and 221,309 in 2025 (table in thousands of RMB), while second-quarter 2026 income from operations reached RMB111.5 million (nearly 2.9 times the prior-year period).",
-    "facts": [
-     "F2",
-     "P5"
-    ],
-    "quotes": [
-     "(Loss)/Income from operations | 221,309 | 31,647 | 148,821 | (466,326)",
-     "Income from operations was RMB111.5 million (US$16.4 million), increasing by nearly 2.9 times from the same period in 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3",
-    "claim": "Sales and marketing expenses declined from 42.2 of total net revenues in 2023 to 28.6 in 2025, and research and development expenses declined from 13.8 to 8.7 over the same period (table in percentages).",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Sales and marketing expenses | 2,268,428 | 70.1 | 42.2 | 1,872,586 | 72.0 | 33.4 | 1,684,323 | 240,855 | 70.3 | 28.6",
-     "Research and development expenses | 743,364 | 23.0 | 13.8 | 539,998 | 20.8 | 9.6 | 514,232 | 73,535 | 21.5 | 8.7"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P5",
-    "claim": "In the second quarter of 2026, total net revenues rose 3.5% year over year to RMB1.5 billion and gross margin expanded to 48.9% from 43.0%, as a 20.9% increase in learning services to RMB795.6 million offset declines in online marketing services (7.7%) and smart devices (31.5%).",
-    "facts": [
-     "P5"
-    ],
-    "quotes": [
-     "Total net revenues were RMB1.5 billion (US$216.2 million), representing a 3.5% increase from the same period in 2025.",
-     "Net revenues from learning services were RMB795.6 million (US$117.3 million), representing a 20.9% increase from the same period in 2025.",
-     "Net revenues from online marketing services were RMB584.4 million (US$86.1 million), representing a 7.7% decrease from the same period in 2025.",
-     "Gross margin was 48.9%, compared with 43.0% for the same period in 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3 and P5",
-    "claim": "Management describes Youdao as a leader in intelligent learning smart devices, yet smart devices net revenues declined from RMB909.2 million in 2023 to RMB739.6 million in 2025 and fell 31.5% year over year to RMB86.8 million in the second quarter of 2026.",
-    "facts": [
-     "P3",
-     "P5"
-    ],
-    "quotes": [
-     "As a leader in intelligent learning, we have invested significantly in our smart devices to stay at the forefront of technology.",
-     "In 2023, 2024 and 2025, our net revenues generated from smart devices were RMB909.2 million, RMB903.7 million and RMB739.6 million (US$105.8 million), representing approximately 16.9%, 16.1% and 12.5%, respectively, of our total net revenues.",
-     "Net revenues from smart devices were RMB86.8 million (US$12.8 million), representing a 31.5% decrease from the same period in 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F2, P2, and P3",
-    "claim": "Youdao's 2025 online marketing growth relied in part on NetEase group demand, with related-party net revenues increasing from RMB67,844 in 2023 to RMB920,917 in 2025 (table in thousands), exposing the business to any disruption in cooperation or NetEase's position.",
-    "facts": [
-     "F2",
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "The year over year increase in 2025 was driven by the increased demand for the NetEase group and overseas markets, which was further driven by our continued investments in AI technology.",
-     "Net revenues: (include transactions with related parties of RMB67,844, RMB182,586 and RMB920,917 for the years ended December 31, 2023, 2024 and 2025, respectively)",
-     "If we are no longer able to benefit from our business cooperation with NetEase, our business may be adversely affected"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2 and P4",
-    "claim": "Youdao ended 2025 in a net current liability position of RMB1,212.4 million and relies on NetEase Group's US$300.0 million revolving loan facility (with US$132.1 million drawn at year-end 2025) and financial support letter for liquidity.",
-    "facts": [
-     "P2",
+     "P5",
      "P4"
     ],
     "quotes": [
-     "As of December 31, 2025, the Group was in a net current liability position of RMB1,212.4 million.",
-     "In September 2023, the Group renewed the US$300.0 million revolving loan facility (the \u201cFacility\u201d) agreement initially signed with NetEase in April 2021, extending the maturity date from March 31, 2024 to March 31, 2027.",
-     "As of December 31, 2025, the Group had drawn down approximately US$132.1 million (equivalent approximately RMB926.6 million) under the Facility."
+     "Youdao was founded in 2006 as part of NetEase, Inc.",
+     "Historically, the Group has relied principally on both operational sources of cash and non-operational sources of financing from NetEase Group and investors to fund its operations and business development."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P2",
-    "claim": "Rapid technological change in AI and intelligent learning poses a competitive threat that new technologies or solutions from competitors could render Youdao's offerings less attractive or obsolete.",
+    "basis": "stated in F2 heading and P3; the link of related-party revenue to online marketing is inferred",
+    "claim": "Net revenues from transactions with related parties rose to RMB920,917 in 2025 from RMB182,586 in 2024 (table in thousands). The company attributes the 2025 growth in online marketing to demand from the NetEase group and overseas markets.",
     "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "New technologies and solutions developed and introduced by our competitors could render our offerings less attractive or obsolete thus materially affecting our business and prospects.",
-     "If we fail to continue to develop, innovate and utilize our technologies or if our competitors develop or apply more advanced technologies, our business, financial condition and results of operations could be materially and adversely affected."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2",
-    "claim": "New 2025 offerings such as Youdao Dictionary Pen X7 Pro and Youdao Space X have limited operating histories and have not generated significant revenues, while broadening monetization requires staying ahead of competitors in product quality and marketing efficiency.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "These new product and service offerings are still in their initial stages of development and have not generated significant revenues and there is no guarantee that they may become key growth drivers of our company in the future.",
-     "Specifically, in order to increase the number of our users and their levels of engagement and spending, we will need to address a number of challenges, including providing consistently high-quality and effective learning content, products and services; continuing to innovate and stay ahead of our competitors; and improving the effectiveness and efficiency of our sales and marketing efforts."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1, P2, and P3",
-    "claim": "PRC regulatory changes, including the 2021 Alleviating Burden Opinion that led Youdao to dispose of its Academic AST Business (approximately 25.0% of 2021 net revenues), and evolving AI laws create ongoing compliance, cost, and potential infringement risks.",
-    "facts": [
-     "P1",
-     "P2",
+     "F2",
      "P3"
     ],
     "quotes": [
-     "In 2021, the net revenues from our Academic AST Business accounted for approximately 25.0% of our net revenues.",
-     "Our compliance with the Opinions on Further Alleviating the Burden of Homework and After-School Tutoring for Students in Compulsory Education and the implementation measures issued by the relevant PRC government authorities has materially and adversely affected and may continue to affect our and the VIEs\u2019 business, financial condition, results of operations and prospect.",
-     "Integrating AI into our products and service offerings could lead to potential infringement claims and higher costs for regulatory compliance"
+     "The year over year increase in 2025 was driven by the increased demand for the NetEase group and overseas markets, which was further driven by our continued investments in AI technology."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P2",
-    "claim": "Youdao faces operational risk from potential interruptions or disputes at its smart device suppliers and from any failure to maintain recognition of the Youdao brand.",
+    "basis": "stated in P3 and F2",
+    "claim": "The revenue mix has shifted from learning services to online marketing. Online marketing grew from RMB1,331.9 million (24.7% of net revenues) in 2023 to RMB2,538.8 million (43.0%) in 2025.",
     "facts": [
-     "P2"
+     "P3",
+     "F2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3; the mix-shift mechanism is inferred",
+    "claim": "Margins are under pressure from the mix shift. Overall gross margin fell to 44.3% in 2025 from 48.9% in 2024, and online marketing gross margin fell to 27.1% from 36.0%.",
+    "facts": [
+     "P3"
     ],
     "quotes": [
-     "A significant interruption in the operations of our suppliers for smart devices could potentially affect our operations and any material misconduct or disputes against our suppliers could potentially harm our business and reputation",
-     "Our business depends on the continued success of our brand, and if we fail to maintain and enhance recognition of our brand, our reputation and operating results may be harmed"
+     "In 2023, 2024 and 2025, our overall gross margin was 51.4%, 48.9% and 44.3%, respectively."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3, P6 and P7",
+    "claim": "Smart devices are weakening. Segment revenue fell to RMB739.6 million in 2025 from RMB903.7 million in 2024, and the Q3 2026 decline was 40.9%.",
+    "facts": [
+     "P3",
+     "P6",
+     "P7"
+    ],
+    "quotes": [
+     "Net revenues from smart devices were RMB145.2 million (US$21.7 million), representing a 40.9% decrease from the same period in 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3, P6 and P7",
+    "claim": "Tutoring services, the core of learning services, have shrunk from RMB2,914.1 million in 2023 to RMB2,086.3 million in 2025, or 35.3% of net revenues. The company still expects tutoring to remain a major portion of revenue.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "We expect tutoring services to continue to represent a major portion of our total net revenues."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P6 and P7",
+    "claim": "The latest quarter shows lower revenue but better profitability. Q3 2026 net revenues fell 12.3%, while gross margin was 43.6% against 42.2% a year earlier and income from operations was RMB33.7 million, up 19.2%.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Total net revenues were RMB1.4 billion (US$213.1 million), representing a 12.3% decrease from the same period in 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F2 and P4",
+    "claim": "Operating profitability has recovered but is thin. Income from operations was 221,309 in 2025 and 148,821 in 2024 (table in RMB thousands).",
+    "facts": [
+     "F2",
+     "P4"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P4; F1 shows the NetEase loans on the balance sheet",
+    "claim": "Financial position depends on NetEase. The company had a net current liability position of RMB1,212.4 million at year end 2025 and relies on a NetEase support letter and loan facility.",
+    "facts": [
+     "P4",
+     "F1"
+    ],
+    "quotes": [
+     "As of December 31, 2025, the Group was in a net current liability position of RMB1,212.4 million.",
+     "NetEase Group intends to provide financial support to the Group in the period no less than twelve months from the date of issuance of these financial statements."
     ],
     "support": "supported"
    },
    {
     "basis": "stated in P1 and P2",
-    "claim": "Operations rely on contractual arrangements with VIEs in China and face risks of PRC government intervention, VIE contract enforceability, restrictions on offshore funding transfers, and potential U.S. trading prohibition under the HFCAA.",
+    "claim": "A named threat is regulation of after-school tutoring. The company exited its Academic AST Business because of 2021 rules, and that business had been about 25.0% of 2021 net revenues.",
     "facts": [
      "P1",
      "P2"
     ],
     "quotes": [
-     "We rely on contractual arrangements with the VIEs and their shareholders for a large portion of our business operations which may not be as effective as equity ownership in providing operational control",
-     "The PRC government may intervene or influence our and the VIEs\u2019 operations at any time, or may exert more control over our future overseas offerings or foreign investments in us, which could result in a material change in our and the VIEs\u2019 operation and the value of our ADSs"
+     "In 2021, the net revenues from our Academic AST Business accounted for approximately 25.0% of our net revenues.",
+     "We ceased to offer the Academic AST Business in the fourth quarter of 2021"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1 and P2; any advantage over rivals is not shown in the evidence",
+    "claim": "The company positions itself as an AI-native learning and advertising provider built on its own Confucius LLM. It also says its new products have not yet generated significant revenue.",
+    "facts": [
+     "P1",
+     "P2",
+     "P5"
+    ],
+    "quotes": [
+     "we launched our large language model (LLM), Confucius, in 2023",
+     "These new product and service offerings are still in their initial stages of development and have not generated significant revenues"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2 risk factors",
+    "claim": "Rapid change in AI technology is a named competitive threat.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "If we fail to keep up with the latest technological development and industry trends, we may suffer a decline in demand for our products and services as well as our competitive position."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2; the revenue and financing links come from F2 and P4",
+    "claim": "The risk factors name dependence on the NetEase business relationship as a threat.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "If we are no longer able to benefit from our business cooperation with NetEase, our business may be adversely affected"
     ],
     "support": "supported"
    }
   ],
   "financial_health": [
    {
-    "basis": "stated in [P4] and [F1]",
-    "claim": "As of December 31, 2025, Youdao was in a net current liability position of RMB1,212.4 million, with total current assets of 1,722,506 against total current liabilities of 2,934,912 (table in \u00a5 in Thousands).",
-    "facts": [
-     "P4",
-     "F1"
-    ],
-    "quotes": [
-     "As of December 31, 2025, the Group was in a net current liability position of RMB1,212.4 million.",
-     "Total current assets | 1,722,506 | 246,315 | 1,486,768",
-     "Total current liabilities | 2,934,912 | 419,687 | 2,946,952"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in [F1] and [P5]",
-    "claim": "Liquid balances included cash and cash equivalents of \u00a5 439,731 and short-term investments of 298,290 as of December 31, 2025 (table in \u00a5 in Thousands), and cash and cash equivalents rose to 568,568 with short-term investments of 275,904 as of June 30, 2026 (table in RMB and USD in thousands).",
-    "facts": [
-     "F1",
-     "P5"
-    ],
-    "quotes": [
-     "Cash and cash equivalents | \u00a5 439,731 | $ 62,881 | \u00a5 592,721",
-     "Short-term investments | 298,290 | 42,655 | 63,064",
-     "Cash and cash equivalents | 439,731 | 568,568 | 83,797",
-     "Short-term investments | 298,290 | 275,904 | 40,663"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in [F1] and [P5]",
-    "claim": "Contract liabilities were the largest non-debt current liability at 847,707 as of December 31, 2025 (table in \u00a5 in Thousands) and 835,112 as of June 30, 2026 (table in RMB and USD in thousands).",
-    "facts": [
-     "F1",
-     "P5"
-    ],
-    "quotes": [
-     "Contract liabilities (including amounts of the consolidated VIEs without recourse to the primary beneficiaries of RMB856,003 and RMB748,455 as of December 31, 2024 and 2025, respectively) | 847,707 | 121,220 | 961,024",
-     "Contract liabilities | 847,707 | 835,112 | 123,080"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in [P1] and [P2]",
-    "claim": "As of December 31, 2025, cash and cash equivalents were held mainly in VIEs and their subsidiaries at 260,044 and other subsidiaries at 136,393 while the Cayman holding company held 4,542 (table in RMB in thousands), subjecting parent-level liquidity to PRC dividend and currency-conversion restrictions.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "Cash and cash equivalents | 4,542 | 136,393 | 38,752 | 260,044 | \u2014 | 439,731",
-     "We may rely on dividends and other distributions on equity paid by our PRC subsidiaries to fund any cash and financing requirements we may have, and any limitation on the ability of our PRC subsidiaries to make payments to us could have a material and adverse effect on our ability to conduct our business"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in [F1] and [P4]",
-    "claim": "As of December 31, 2025, total liabilities of 3,909,142 exceeded total assets of 1,975,045, resulting in a total shareholders' deficit of (1,934,097) (table in \u00a5 in Thousands) driven by an accumulated deficit of RMB5,761.7 million.",
+    "basis": "stated in the cited items (balance sheet and going concern note)",
+    "claim": "Current liabilities exceeded current assets at the latest annual balance sheet: total current assets were 1,722,506 against total current liabilities of 2,934,912 (table in thousands, RMB). The filing states a net current liability position of RMB1,212.4 million.",
     "facts": [
      "F1",
      "P4"
     ],
     "quotes": [
-     "Total liabilities | 3,909,142 | 559,000 | 3,903,707",
-     "Total assets | 1,975,045 | 282,428 | 1,814,395",
-     "Total shareholders' deficit | (1,934,097) | (276,572) | (2,089,312)",
-     "Accumulated deficit was RMB5,867.0 million and RMB5,761.7 million as of December 31, 2024 and 2025, respectively."
+     "As of December 31, 2025, the Group was in a net current liability position of RMB1,212.4 million."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in [F1]",
-    "claim": "Debt on the balance sheet as of December 31, 2025 consisted of a short-term loan from NetEase Group of 878,000 and long-term loans from NetEase Group of 926,588, alongside long-term lease liabilities of 18,840 (table in \u00a5 in Thousands), with no separate bank debt line reported.",
+    "basis": "stated in the cited balance sheet",
+    "claim": "Cash and cash equivalents fell to 439,731 from 592,721, while short-term investments rose to 298,290 from 63,064 (table in thousands, RMB). Part of the liquidity moved from cash into short-term investments.",
     "facts": [
      "F1"
     ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited balance sheets; total current liabilities at September 30, 2026 are cut from the excerpt",
+    "claim": "Liquid resources were lower at the latest interim balance sheet: cash and cash equivalents were 350,928, time deposits 67,351 and short-term investments 177,129 (table in thousands, RMB). Total current assets were 1,449,157, against 1,722,506 at the prior year-end.",
+    "facts": [
+     "P6",
+     "F1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited balance sheet",
+    "claim": "Leverage is high and equity is negative: total liabilities of 3,909,142 exceed total assets of 1,975,045, and total shareholders' deficit is (1,934,097) (table in thousands, RMB). The accumulated deficit is (5,761,700).",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited statements; the full-amount attribution is inferred from the matching 62,972 figure",
+    "claim": "Borrowings come from the NetEase Group: a short-term loan of 878,000 and long-term loans of 926,588 (table in thousands, RMB). Interest expense was (62,972), of which the filing attributes the full amount to related parties.",
+    "facts": [
+     "F1",
+     "F2"
+    ],
     "quotes": [
-     "Short-term loan from NetEase Group | 878,000 | 125,552 | 878,000",
-     "Long-term loans from NetEase Group | 926,588 | 132,500 | 913,000",
-     "Long-term lease liabilities (including amounts of the consolidated VIEs without recourse to the primary beneficiaries of RMB14,555 and RMB16,320 as of December 31, 2024 and 2025, respectively) | 18,840 | 2,694 | 25,566"
+     "Interest expense (include interest expense charged by related parties of RMB69,472, RMB73,090 and RMB62,972 for the years ended December 31, 2023, 2024 and 2025, respectively)"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in [F2] and [F3]",
-    "claim": "In the year ended December 31, 2025, interest expense was (62,972)\u2014entirely charged by related parties\u2014against operating income of 221,309 (table in \u00a5 in Thousands), and cash paid for interest expense was 61,981,000 in CNY (table heading $ in Thousands).",
+    "basis": "stated in the cited cash flow statement and note",
+    "claim": "Cash generation turned positive but is small: net cash from operating activities was 55,186,000, against (67,912,000) the prior year and (438,145,000) two years earlier (CNY, printed in full units). It was lower than net income of 97,042,000.",
     "facts": [
+     "F3",
+     "P4"
+    ],
+    "quotes": [
+     "Net cash used in operating activities was RMB438.1 million, RMB67.9 million and net cash provided by operating activities was RMB55.2 million for the years ended December 31, 2023, 2024 and 2025, respectively."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cash flow statement; the interpretation is inferred",
+    "claim": "The quality of operating cash flow is mixed. Net income of 97,042,000 included non-cash items such as share-based compensation of 34,690,000 and impairment of long-term investments of 25,730,000. Operating cash was held back by a build in amounts due from NetEase Group of (244,399,000) and a contract liabilities outflow of (113,317,000).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items; the dependence link is inferred",
+    "claim": "Amounts due from NetEase Group rose to 321,359 from 79,700 (table in thousands, RMB). Related-party revenues were RMB920,917 (in thousands) in the latest year, and the filing says online marketing growth was driven by NetEase group demand.",
+    "facts": [
+     "F1",
      "F2",
-     "F3"
+     "P3"
     ],
     "quotes": [
-     "Interest expense (include interest expense charged by related parties of RMB69,472, RMB73,090 and RMB62,972 for the years ended December 31, 2023, 2024 and 2025, respectively) | (62,972) | (9,005) | (73,090) | (69,472)",
-     "(Loss)/Income from operations | 221,309 | 31,647 | 148,821 | (466,326)",
-     "Cash paid for interest expense | 61,981,000 | 8,863 | 94,197,000 | 63,358,000"
+     "The year over year increase in 2025 was driven by the increased demand for the NetEase group and overseas markets, which was further driven by our continued investments in AI technology."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "stated in the cited cash flow statement",
+    "claim": "Investing activities used cash of (253,363,000), mainly purchases of short-term investments of (337,000,000), partly offset by maturities of 103,246,000. Capital spending on property, equipment and software was (25,593,000). Total cash, cash equivalents and restricted cash fell to 444,926,000 from 599,489,000.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited note",
+    "claim": "Financing is supported by a US$300.0 million revolving facility from NetEase. Its maturity was extended from March 31, 2027, and both parties have approved a further extension to March 31, 2030, including loans already drawn. Drawings were approximately US$132.1 million (about RMB926.6 million).",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "As of the date of this report, the Group and the NetEase Group have both approved an extension of the maturity date of the Facility, including the loans already drawn under it, to March 31, 2030.",
+     "As of December 31, 2025, the Group had drawn down approximately US$132.1 million (equivalent approximately RMB926.6 million) under the Facility."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in [P4] and [F3]",
-    "claim": "Operating cash flow turned positive to RMB55.2 million in the year ended December 31, 2025, reversing operating cash outflows of RMB438.1 million in 2023 and RMB67.9 million in 2024, while purchases of property, equipment and software were (25,593,000) in CNY (table heading $ in Thousands).",
+    "basis": "stated in the cited balance sheets and note; the repayment link is inferred",
+    "claim": "The short-term NetEase loan was 748,000 at the latest interim balance sheet, down from 878,000 at the prior year-end (table in thousands, RMB). The company repaid US$15.0 million under the facility up to March 31, 2026.",
     "facts": [
+     "P6",
      "P4",
-     "F3"
+     "F1"
     ],
     "quotes": [
-     "Net cash used in operating activities was RMB438.1 million, RMB67.9 million and net cash provided by operating activities was RMB55.2 million for the years ended December 31, 2023, 2024 and 2025, respectively.",
-     "Purchases of property, equipment and software | (25,593,000) | (3,660) | (11,789,000) | (17,850,000)"
+     "The Group had repaid US$15.0 million under the Facility up to March 31, 2026."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in [F3]",
-    "claim": "In the year ended December 31, 2025, operating cash flow of 55,186,000 trailed net income of \u00a5 97,042,000 (CNY values in table headed $ in Thousands) because working capital outflows from amounts due from NetEase Group of (244,399,000) and contract liabilities of (113,317,000) outweighed non-cash charges such as share-based compensation of 34,690,000 and an accrued liabilities inflow of 98,252,000.",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [
-     "Net (loss)/income | \u00a5 97,042,000 | $ 13,877 | \u00a5 75,226,000 | \u00a5 (550,117,000)",
-     "Net cash (used in)/provided by operating activities | 55,186,000 | 7,891 | (67,912,000) | (438,145,000)",
-     "Amounts due from NetEase Group | (244,399,000) | (34,949) | (53,394,000) | (18,229,000)",
-     "Contract liabilities | (113,317,000) | (16,204) | (91,598,000) | (14,663,000)",
-     "Share-based compensation (Note 15) | 34,690,000 | 4,961 | 22,596,000 | 30,797,000",
-     "Accrued liabilities and other payables | 98,252,000 | 14,048 | 57,190,000 | 35,864,000"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in [P1]",
-    "claim": "At the entity-group level in the year ended December 31, 2025, consolidated operating cash inflow of 55,186 reflected 237,931 generated by VIEs and their subsidiaries, offset by operating cash outflows at Youdao, Inc. of (33,431), other subsidiaries of (133,874), and primary beneficiaries of VIEs of (15,440) (table in RMB in thousands).",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "Net cash (used in)/provided by operating activities | (33,431) | (133,874) | (15,440) | 237,931 | \u2014 | 55,186"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in [P5]",
-    "claim": "In the second quarter ended June 30, 2026, gross margin improved to 48.9% from 43.0% in the prior-year period and income from operations reached RMB111.5 million, increasing by nearly 2.9 times year over year.",
-    "facts": [
-     "P5"
-    ],
-    "quotes": [
-     "Gross margin was 48.9%, compared with 43.0% for the same period in 2025.",
-     "Income from operations was RMB111.5 million (US$16.4 million), increasing by nearly 2.9 times from the same period in 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in [F1] and [P4]",
-    "claim": "As of December 31, 2025, a short-term loan from NetEase Group of 878,000 (table in \u00a5 in Thousands) was classified in current liabilities, whereas the US$132.1 million (RMB926.6 million) drawn under the NetEase revolving loan facility had its maturity extended to March 31, 2030.",
-    "facts": [
-     "F1",
-     "P4"
-    ],
-    "quotes": [
-     "Short-term loan from NetEase Group | 878,000 | 125,552 | 878,000",
-     "As of December 31, 2025, the Group had drawn down approximately US$132.1 million (equivalent approximately RMB926.6 million) under the Facility.",
-     "As of the date of this report, the Group and the NetEase Group have both approved an extension of the maturity date of the Facility, including the loans already drawn under it, to March 31, 2030."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in [P4]",
-    "claim": "The Group repaid US$15.0 million under the US$300.0 million NetEase Facility by March 31, 2026, and relies on undrawn facility capacity, a NetEase Group financial support letter, operational cash flows, and expense controls to meet cash needs for at least twelve months.",
+    "basis": "stated in the going concern note",
+    "claim": "Meeting debt that falls due depends on NetEase support. The financial statements are prepared on a going concern basis, and the filing says the ability to continue depends on increasing revenues, controlling expenses, generating operating cash and continued support from NetEase.",
     "facts": [
      "P4"
     ],
     "quotes": [
-     "In September 2023, the Group renewed the US$300.0 million revolving loan facility (the \u201cFacility\u201d) agreement initially signed with NetEase in April 2021, extending the maturity date from March 31, 2024 to March 31, 2027.",
-     "The Group had repaid US$15.0 million under the Facility up to March 31, 2026.",
-     "Based on the above considerations, the Group believes that available loan facility and financial support from NetEase Group, will be sufficient to support the Group to meet the cash requirements to fund planned operations and other commitments for at least the next twelve months."
+     "NetEase Group intends to provide financial support to the Group in the period no less than twelve months from the date of issuance of these financial statements."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited releases",
+    "claim": "Recent operating trend: third quarter 2026 net revenues fell 12.3% year on year, but income from operations rose 19.2% to RMB33.7 million. Second quarter 2026 income from operations was RMB111.5 million.",
+    "facts": [
+     "P6",
+     "P7"
+    ],
+    "quotes": [
+     "Income from operations was RMB33.7 million (US$5.0 million), representing a 19.2% increase from the same period in 2025."
     ],
     "support": "supported"
    }
   ],
   "growth_thesis": [
    {
-    "basis": "stated in the cited items, from the Item 5 net revenues table in [P3] and Second Quarter 2026 Financial Highlights in [P5]",
-    "claim": "Total net revenues increased from 5,389,208 in 2023 to 5,625,919 in 2024 and 5,909,019 in 2025 (table in thousands, RMB), and grew 3.5% to RMB1.5 billion in Second Quarter 2026 compared with the same period in 2025.",
+    "basis": "Cause stated in the 20-F Item 5 text; the 2026 declines are stated in the quarterly releases.",
+    "claim": "Online marketing services is the main source of recent revenue growth: it rose to 2,538,804 in 2025 from 1,974,960 in 2024 (RMB thousands, table in thousands) and reached 43.0% of net revenues. Management attributes the 2025 increase to NetEase group and overseas demand, supported by AI investment.",
     "facts": [
-     "P3",
-     "P5"
-    ],
-    "quotes": [
-     "Total net revenues | 5,389,208 | 100.0 | 5,625,919 | 100.0 | 5,909,019 | 844,979 | 100.0",
-     "Total net revenues were RMB1.5 billion (US$216.2 million), representing a 3.5% increase from the same period in 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items, from Item 5 in [P3] and Second Quarter 2026 Financial Highlights in [P5]",
-    "claim": "Online marketing services net revenues grew from RMB1,331.9 million in 2023 to RMB1,975.0 million in 2024 and RMB2,538.8 million in 2025, rising from 24.7% to 43.0% of total net revenues.",
-    "facts": [
-     "P3",
-     "P5"
-    ],
-    "quotes": [
-     "In 2023, 2024 and 2025, our net revenues generated from online marketing services were RMB1,331.9 million, RMB1,975.0 million and RMB2,538.8 million (US$363.0 million), representing approximately 24.7%, 35.1% and 43.0%, respectively, of our total net revenues.",
-     "The year over year increase in 2025 was driven by the increased demand for the NetEase group and overseas markets, which was further driven by our continued investments in AI technology.",
-     "Net revenues from online marketing services were RMB584.4 million (US$86.1 million), representing a 7.7% decrease from the same period in 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items, from Item 5 in [P3] and Risk Factors in [P2]",
-    "claim": "For online marketing services growth to continue, the company must tap into additional high-potential markets, diversify its customer base across vertical industries, and retain business cooperation with NetEase.",
-    "facts": [
-     "P2",
+     "F2",
      "P3"
     ],
     "quotes": [
-     "To drive the continued growth of our online marketing business, we expect to tap into additional markets with significant growth potentials, and diversify our customer base to encompass a broader range of vertical industries.",
-     "In addition, as we generate a significant portion of our net revenues from online marketing services, our results of operations are also affected by the general factors affecting our advertisers and their advertising budgets.",
-     "If we are no longer able to benefit from our business cooperation with NetEase, our business may be adversely affected"
+     "The year over year increase in 2025 was driven by the increased demand for the NetEase group and overseas markets, which was further driven by our continued investments in AI technology."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items, from Item 4 business milestones in [P1] and Item 5 overview in [P3]",
-    "claim": "In 2025, the company expanded its Confucius LLM portfolio across learning services, online marketing services, and smart devices, while promoting digital content services and AI-driven subscription services.",
+    "basis": "Inferred from the related-party disclosure in the income statement heading together with the Item 5 sentence naming NetEase group demand.",
+    "claim": "For online marketing to keep growing, demand from related parties and the NetEase group must hold up. Revenue from related-party transactions in the statements rose from RMB182,586 in 2024 to RMB920,917 in 2025 (RMB thousands), and the filing's own explanation names NetEase group demand.",
+    "facts": [
+     "F2",
+     "P3"
+    ],
+    "quotes": [
+     "transactions with related parties of RMB67,844, RMB182,586 and RMB920,917 for the years ended December 31, 2023, 2024 and 2025, respectively"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Expectation stated by management in Item 5; the quarterly swings come from the 6-K releases.",
+    "claim": "Learning services is the largest but shrinking segment: it fell to 2,630,571 in 2025 from 2,747,290 in 2024 (RMB thousands, table in thousands), with a 60.2% gross margin. Management expects digital content services to take a growing share, and Q2 2026 learning revenue rose 20.9% before falling 5.2% in Q3 2026. Growth requires digital content and subscription offerings to offset declining tutoring revenue.",
+    "facts": [
+     "F2",
+     "P3",
+     "P6",
+     "P7"
+    ],
+    "quotes": [
+     "As a result, we expect the revenue contribution from our digital content services to increase time over time."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures come from the statements and releases; the efficiency intent is stated in Item 5.",
+    "claim": "Operating leverage has lifted profit despite modest revenue growth: operating income rose to 221,309 in 2025 from 148,821 (RMB thousands) as total operating expenses fell to 2,395,519 from 2,599,670. Q3 2026 operating income was RMB33.7 million, up 19.2%, with gross margin of 43.6% against 42.2%. Continuing this requires further efficiency in sales and marketing spend.",
+    "facts": [
+     "F2",
+     "P3",
+     "P6"
+    ],
+    "quotes": [
+     "We expect to further enhance the efficiency of our sales and marketing expenses to decrease its percentage of revenue over time in the long run."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in Item 5 and the Q3 2026 release.",
+    "claim": "Smart devices is currently a drag, not a driver: revenue fell to 739,644 in 2025 from 903,669 in 2024 (RMB thousands, table in thousands) and fell 40.9% in Q3 2026. Growth from this segment requires the product upgrades and technology integration that management says it depends on. The segment's 2025 gross margin rose to 46.4%.",
+    "facts": [
+     "F2",
+     "P3",
+     "P6"
+    ],
+    "quotes": [
+     "The future growth of our smart device business will depend on a variety of factors, including but not limited to, our ability to integrate industry-leading technologies with our flagship smart devices and our ability to continuously upgrade our product offerings to adapt to users\u2019 evolving needs."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in Item 4 and in the risk factors.",
+    "claim": "The AI-native product push is the stated strategy for future growth. The company has embedded its Confucius LLM across its three segments and launched new AI offerings. The filing says these have not yet generated significant revenue, so growth depends on them becoming monetised.",
     "facts": [
      "P1",
-     "P3"
-    ],
-    "quotes": [
-     "In 2025, we advanced our AI-native strategy by expanding our Confucius LLM portfolio and embedding it across our learning services, online marketing services and smart devices, launching new AI offerings such as Scholar AI, the AI Ad Placement Optimizer and Youdao iMagicBox, and expanding our smart device portfolio with the launch of brand-new tutoring pens Youdao SpaceOne and Youdao Space X.",
-     "In addition, to better meet the evolving needs of our customers, we strategically expanded our digital content services while making targeted adjustments to our STEAM courses and adult courses since 2024.",
-     "For example, we strategically focus on promoting our flagship products and digital content services within Youdao Lingshi which shows a robust growth potential."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item, from Item 3.D Risk Factors in [P2]",
-    "claim": "For AI-driven offerings, digital content, and new products to drive continued growth, the company must keep pace with rapid AI technological changes, deliver content matching user preferences, and convert users into higher spending.",
-    "facts": [
      "P2"
     ],
     "quotes": [
-     "However, the technology development activities, especially the AI-related technologies, are inherently uncertain, and there is no assurance that we will continue to achieve technological breakthroughs, deliver advanced technologies and functions, and successfully apply these outcomes into our products and service offerings.",
-     "If we fail to address any of these challenges, especially if we fail to offer high-quality learning content, products and services to meet user preferences and demands, we may not be successful in increasing the number of our users and increasing their spending, which could have a material adverse impact on our business, financial condition and results of operations.",
+     "In 2025, we advanced our AI-native strategy by expanding our Confucius LLM portfolio and embedding it across our learning services, online marketing services and smart devices, launching new AI offerings such as Scholar AI, the AI Ad Placement Optimizer and Youdao iMagicBox, and expanding our smart device portfolio with the launch of brand-new tutoring pens Youdao SpaceOne and Youdao Space X.",
      "These new product and service offerings are still in their initial stages of development and have not generated significant revenues and there is no guarantee that they may become key growth drivers of our company in the future."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items, from Item 5 in [P3] and Second Quarter 2026 Financial Highlights in [P5]",
-    "claim": "Net revenues from learning services increased 20.9% to RMB795.6 million in Second Quarter 2026 compared with the same period in 2025, reversing the segment's annual decline from 2023 to 2025.",
+    "basis": "Stated in the going-concern passage of the 20-F.",
+    "claim": "Continued funding from NetEase is a condition for all of the above. The company had a net current liability position of RMB1,212.4 million at end-2025 and drew US$132.1 million under the NetEase loan facility. It says NetEase support and the facility, whose maturity has been approved for extension, are sufficient for at least the next twelve months.",
     "facts": [
-     "P3",
-     "P5"
+     "P4",
+     "F1"
     ],
     "quotes": [
-     "Net revenues from learning services were RMB795.6 million (US$117.3 million), representing a 20.9% increase from the same period in 2025.",
-     "Learning services | 3,148,114 | 58.4 | 2,747,290 | 48.8 | 2,630,571 | 376,167 | 44.5"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items, from Item 5 in [P3], Risk Factors in [P2], and Second Quarter 2026 Financial Highlights in [P5]",
-    "claim": "For the smart devices segment to achieve future growth, the company must integrate industry-leading technologies into flagship devices and continuously upgrade offerings to match user needs.",
-    "facts": [
-     "P2",
-     "P3",
-     "P5"
-    ],
-    "quotes": [
-     "The future growth of our smart device business will depend on a variety of factors, including but not limited to, our ability to integrate industry-leading technologies with our flagship smart devices and our ability to continuously upgrade our product offerings to adapt to users\u2019 evolving needs.",
-     "Net revenues from smart devices were RMB86.8 million (US$12.8 million), representing a 31.5% decrease from the same period in 2025.",
-     "A significant interruption in the operations of our suppliers for smart devices could potentially affect our operations and any material misconduct or disputes against our suppliers could potentially harm our business and reputation"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items, from the going concern note in [P4] and Risk Factors in [P2]",
-    "claim": "For the company to sustain operations and fund business opportunities, it must generate operational cash flows, control operating expenses, and continue receiving external financing support including from NetEase Group.",
-    "facts": [
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "The Group\u2019s ability to continue as a going concern is dependent on management\u2019s ability to successfully execute its business plan, which includes increasing revenues while controlling operating expenses, as well as, generating operational cash flows and continuing to gain support from outside sources of financing, including NetEase Group.",
-     "As of December 31, 2025, the Group was in a net current liability position of RMB1,212.4 million.",
-     "If we cannot obtain sufficient capital on acceptable terms, or at all, our business, financial condition and results of operations may be materially and adversely affected"
+     "NetEase Group intends to provide financial support to the Group in the period no less than twelve months from the date of issuance of these financial statements."
     ],
     "support": "supported"
    }
   ],
   "material_events": [
    {
-    "basis": "stated in [P4] (20-F going concern and liquidity passages, effective 2026-04-16T13:30:00Z)",
-    "claim": "Youdao and NetEase Group approved extending the maturity date of their US$300.0 million revolving loan facility, including already-drawn loans, to March 31, 2030.",
+    "basis": "Stated in the 20-F going concern and liquidity passage (P4).",
+    "claim": "The Group and NetEase Group have both approved extending the maturity of the NetEase revolving loan facility, including the loans already drawn, to March 31, 2030. The 20-F gives no approval date.",
     "facts": [
      "P4"
     ],
     "quotes": [
-     "In September 2023, the Group renewed the US$300.0 million revolving loan facility (the \u201cFacility\u201d) agreement initially signed with NetEase in April 2021, extending the maturity date from March 31, 2024 to March 31, 2027.",
      "As of the date of this report, the Group and the NetEase Group have both approved an extension of the maturity date of the Facility, including the loans already drawn under it, to March 31, 2030."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in [F3] (20-F consolidated statement of cash flows for the 12 months ended Dec. 31, 2025)",
-    "claim": "Youdao recorded an impairment of long-term investments of 25,730,000 in CNY (3,679 in USD, table in thousands) for the twelve months ended Dec. 31, 2025.",
+    "basis": "Inferred from comparing two printed balance sheet figures in the Q3 2026 6-K.",
+    "claim": "The balance of the short-term loan from NetEase Group in the unaudited balance sheet was lower at September 30, 2026 than at December 31, 2025. The cause is not stated.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Short-term loan from NetEase Group | 878,000 | 748,000 | 111,567"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated as a line item in the 20-F cash flow statement (F3).",
+    "claim": "The FY2025 cash flow statement shows a non-cash impairment of long-term investments in the CNY column (printed in full units), against zero in 2024.",
     "facts": [
      "F3"
     ],
     "quotes": [
      "Impairment of long-term investments (Note 14) | 25,730,000 | 3,679 | 0 | 43,740,000"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in [F3] (20-F consolidated statement of cash flows for the 12 months ended Dec. 31, 2023)",
-    "claim": "Youdao recorded an impairment of long-term investments of 43,740,000 in CNY for the twelve months ended Dec. 31, 2023.",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [
-     "Impairment of long-term investments (Note 14) | 25,730,000 | 3,679 | 0 | 43,740,000"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in [P1] and [P2] (20-F Item 4 and Item 3.D)",
-    "claim": "Youdao ceased offering and disposed of its Academic AST Business in the fourth quarter of 2021 to comply with PRC regulatory requirements, after that business accounted for approximately 25.0% of net revenues in 2021.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "We ceased to offer the Academic AST Business in the fourth quarter of 2021, in order to fully comply with applicable PRC regulatory requirements adopted by the PRC government in the second half of 2021.",
-     "In 2021, the net revenues from our Academic AST Business accounted for approximately 25.0% of our net revenues."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in [P5] (Form 6-K Exhibit 99.1 dated August 20, 2026, effective 2026-08-21T13:30:00Z)",
-    "claim": "Youdao announced unaudited second quarter 2026 financial results showing a 3.5% year-over-year increase in total net revenues to RMB1.5 billion (US$216.2 million) and a swing to basic net income per ADS of RMB0.62 (US$0.09).",
-    "facts": [
-     "P5"
-    ],
-    "quotes": [
-     "Hangzhou, China \u2013 August 20, 2026 \u2013 Youdao, Inc. (\u201cYoudao\u201d or the \u201cCompany\u201d) (NYSE: DAO), an AI solutions provider specializing in learning and advertising, today announced its unaudited financial results for the second quarter ended June 30, 2026.",
-     "Total net revenues were RMB1.5 billion (US$216.2 million), representing a 3.5% increase from the same period in 2025.",
-     "Basic and diluted net income per American depositary share (\u201cADS\u201d) attributable to ordinary shareholders were RMB0.62 (US$0.09) and RMB0.61 (US$0.09), respectively, compared with basic and diluted net loss per ADS attributable to ordinary shareholders of RMB0.15 for the same period of 2025."
     ],
     "support": "supported"
    }
   ],
   "risks": [
    {
-    "basis": "Stated in the 20-F going-concern note (P4), consolidated balance sheet (F1), cash flow statement (F3), and Q2 2026 6-K balance sheet (P5).",
-    "claim": "Youdao had a net current liability position of RMB1,212.4 million and an accumulated deficit of RMB5,761.7 million, making going-concern liquidity dependent on operating execution and NetEase Group financing.",
-    "facts": [
-     "F1",
-     "F3",
-     "P4",
-     "P5"
-    ],
-    "quotes": [
-     "As of December 31, 2025, the Group was in a net current liability position of RMB1,212.4 million.",
-     "The Group\u2019s ability to continue as a going concern is dependent on management\u2019s ability to successfully execute its business plan, which includes increasing revenues while controlling operating expenses, as well as, generating operational cash flows and continuing to gain support from outside sources of financing, including NetEase Group."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 20-F Item 3.D risk factor summary (P2) and Item 4 condensed consolidating schedule (P1).",
-    "claim": "Youdao relies on VIE contractual arrangements for a large portion of operations, which could be invalidated by PRC regulators or breached by VIE shareholders.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "Uncertainties regarding the interpretation and application of current and future PRC laws, regulations, and rules relating to the agreements that establish the VIE structure for our operations in China.",
-     "Risks associated with failure by the VIEs or their shareholders to perform their obligations under our contractual arrangements with them.",
-     "Risks associated with our reliance on contractual arrangements with the VIEs and their shareholders for a large portion of our business operations."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in 20-F Item 3.D (P2), Item 4 (P1), and Item 5 (P3).",
-    "claim": "PRC regulatory actions on after-school tutoring, AI technologies, currency controls, and overseas listings could restrict operations, increase compliance costs, or disrupt capital flows.",
-    "facts": [
-     "P1",
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "The PRC private education industry, especially the after-school tutoring sector, has experienced intense scrutiny and has been subject to significant regulatory changes recently that had materially and adversely impacted businesses in such industry.",
-     "Our compliance with the Opinions on Further Alleviating the Burden of Homework and After-School Tutoring for Students in Compulsory Education and the implementation measures issued by the relevant PRC government authorities has materially and adversely affected and may continue to affect our and the VIEs\u2019 business, financial condition, results of operations and prospect.",
-     "Risk associated with the uncertainties accompanying the AI technologies and advancements.",
-     "Risks associated with the PRC government intervening or influencing our and the VIEs\u2019 operations at any time, or exerting more control over our future overseas offerings or foreign investments in us."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in 20-F Item 3.D (P2), Item 4 (P1), and the screener record (S0).",
-    "claim": "Youdao's ADSs face potential U.S. trading prohibition and delisting under the HFCAA if the PCAOB becomes unable to inspect or completely investigate its China-based auditor.",
-    "facts": [
-     "S0",
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "Risks associated with the inability of PCAOB to conduct inspections over our auditor.",
-     "Risks associated with the potential prohibition from trading in the United States of our ADSs under the Holding Foreign Companies Accountable Act."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in 20-F Item 3.D (P2), Item 5 (P3), income statement (F2), and Q2 2026 6-K (P5).",
-    "claim": "Core tutoring and smart device revenues have contracted alongside gross margin compression from 51.4% in 2023 to 44.3% in 2025, while newer AI offerings have limited operating history and have not generated significant revenues.",
-    "facts": [
-     "F2",
-     "P2",
-     "P3",
-     "P5"
-    ],
-    "quotes": [
-     "These new product and service offerings are still in their initial stages of development and have not generated significant revenues and there is no guarantee that they may become key growth drivers of our company in the future.",
-     "In 2023, 2024 and 2025, our overall gross margin was 51.4%, 48.9% and 44.3%, respectively.",
-     "Net revenues from smart devices were RMB86.8 million (US$12.8 million), representing a 31.5% decrease from the same period in 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in 20-F financial statements (F1, F2, F3), Item 3.D (P2), Item 5 (P3), and Q2 2026 6-K (P5).",
-    "claim": "Youdao is exposed to business and financial concentration with NetEase Group, with related-party net revenues rising to RMB920,917 and amounts due from NetEase Group reaching 321,359 (tables in thousands of RMB).",
-    "facts": [
-     "F1",
-     "F2",
-     "F3",
-     "P2",
-     "P3",
-     "P5"
-    ],
-    "quotes": [
-     "Risks associated with our ability to benefit from our business cooperation with NetEase.",
-     "Risks associated with any negative development in NetEase\u2019s market position, brand recognition or financial condition.",
-     "The year over year increase in 2025 was driven by the increased demand for the NetEase group and overseas markets, which was further driven by our continued investments in AI technology."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in 20-F Item 3.D (P2), balance sheet (F1), cash flow statement (F3), and Q2 2026 6-K (P5).",
-    "claim": "Long-term investments declined from 72,380 to 19,811 (table in thousands of RMB) alongside investment impairments and losses, while short-term investments rose to 298,290 (table in thousands of RMB).",
-    "facts": [
-     "F1",
-     "F3",
-     "P2",
-     "P5"
-    ],
-    "quotes": [
-     "Risks associated with our long-term and short-term investments."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in 20-F Item 3.D (P2) and Item 5 Taxation discussion (P3).",
-    "claim": "Youdao faces PRC tax and repatriation risks if entities lose the 15% preferential HNTE rate, offshore entities are deemed resident enterprises taxed at 25%, or Youdao HK fails beneficial-owner tests for the 5% dividend withholding rate.",
-    "facts": [
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "Entities qualifying as High and New Technology Enterprises (\u201cHNTE\u201d) qualify for a preferential tax rate of 15% subject to a requirement that they re-apply for HNTE status every three years.",
-     "However, Youdao HK will not be able to enjoy the 5% withholding tax rate if it is not regarded as a \u201cbeneficial owner.\u201d",
-     "As of December 31, 2025, the entities mentioned above were all in accumulative deficit position."
-    ],
-    "support": "supported"
-   }
-  ],
-  "thesis_change": [],
-  "unresolved_questions": [
-   {
-    "basis": "stated in P5 and S0, combined with the packet's list of missing subsequent 6-K, 10-Q, and 8-K filings",
-    "claim": "What were Youdao's financial results, segment revenues, and cash flows after the most recently reported quarterly period?",
-    "facts": [
-     "P5",
-     "S0"
-    ],
-    "quotes": [
-     "Youdao, Inc. (\u201cYoudao\u201d or the \u201cCompany\u201d) (NYSE: DAO), an AI solutions provider specializing in learning and advertising, today announced its unaudited financial results for the second quarter ended June 30, 2026.",
-     "last_listed: 2026-11-19"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P5 and P3, with the Net Revenues commentary in P5 omitted",
-    "claim": "What caused online marketing services revenue to decrease 7.7% and smart devices revenue to decrease 31.5% year over year in the most recently reported quarter?",
-    "facts": [
-     "P5",
-     "P3"
-    ],
-    "quotes": [
-     "Net revenues from online marketing services were RMB584.4 million (US$86.1 million), representing a 7.7% decrease from the same period in 2025.",
-     "Net revenues from smart devices were RMB86.8 million (US$12.8 million), representing a 31.5% decrease from the same period in 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P5, where the balance sheet and release cut off after Taxes payable",
-    "claim": "What were Youdao's full operating expenses, cash flows, NetEase loan balances, and shareholders' deficit at the end of the most recently reported quarter?",
-    "facts": [
-     "P5",
-     "F1"
-    ],
-    "quotes": [
-     "Basic and diluted net income per American depositary share (\u201cADS\u201d) attributable to ordinary shareholders were RMB0.62 (US$0.09) and RMB0.61 (US$0.09), respectively, compared with basic and diluted net loss per ADS attributable to ordinary shareholders of RMB0.15 for the same period of 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F1 and P4, with Note 19 omitted from the packet",
-    "claim": "What are the interest rate, maturity, and refinancing terms of the 878,000 (table in thousands CNY) short-term loan from NetEase Group, and is NetEase Group's financial support legally binding?",
+    "basis": "Stated in the 20-F going-concern passage and the balance sheet; the horizon is stated in the passage.",
+    "claim": "The group has a net current liability position of RMB1,212.4 million and depends on NetEase Group loans and support to fund operations. Its NetEase borrowings remain large.",
     "facts": [
      "F1",
      "P4"
     ],
     "quotes": [
-     "Short-term loan from NetEase Group | 878,000 | 125,552 | 878,000",
-     "Refer to Note 19 for details of the Group\u2019s relationship with NetEase Group for financing activities.",
-     "The Group has been continuously receiving financial support from NetEase Group and according to the support letter issued by NetEase Group in May 2024, NetEase Group intends to provide financial support to the Group in the period no less than twelve months from the date of issuance of these financial statements."
+     "As of December 31, 2025, the Group was in a net current liability position of RMB1,212.4 million.",
+     "NetEase Group intends to provide financial support to the Group in the period no less than twelve months from the date of issuance of these financial statements."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in F1, F2, F3, and P3, with Note 19 omitted",
-    "claim": "Which segments generated the RMB920,917 (table in thousands) in related-party net revenues, on what pricing and payment terms, and why did Amounts due from NetEase Group increase from 79,700 to 321,359 (table in thousands CNY)?",
+    "basis": "Related-party figures and the driver quote are stated in the filing; the risk mechanism is inferred.",
+    "claim": "Revenue and funding are tied to NetEase, so a weaker relationship would hurt the business. Related-party revenue rose sharply in 2025 and online marketing growth was attributed to NetEase group demand.",
     "facts": [
-     "F1",
      "F2",
-     "F3",
+     "P2",
      "P3"
     ],
     "quotes": [
-     "Net revenues: (include transactions with related parties of RMB67,844, RMB182,586 and RMB920,917 for the years ended December 31, 2023, 2024 and 2025, respectively)",
-     "Amounts due from NetEase Group | 321,359 | 45,954 | 79,700",
-     "The year over year increase in 2025 was driven by the increased demand for the NetEase group and overseas markets, which was further driven by our continued investments in AI technology."
+     "The year over year increase in 2025 was driven by the increased demand for the NetEase group and overseas markets, which was further driven by our continued investments in AI technology.",
+     "Risks associated with our ability to benefit from our business cooperation with NetEase."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in F2, F3, and P2, with Note 14 and Risk Factors page 20 omitted",
-    "claim": "Which investees or non-operating items caused the (47,134) (table in thousands CNY) loss in Others, net and the 19,391,000 loss and 25,730,000 impairment on long-term investments (table column in CNY)?",
+    "basis": "Stated in the 6-K release and 20-F; the thesis-break reading is inferred.",
+    "claim": "Revenue is softening in the latest reported quarter, led by smart devices, and 2025 gross margin was lower than in 2023. This could undercut a profitability-led narrative.",
     "facts": [
-     "F2",
-     "F3",
-     "P2"
+     "P6",
+     "P3"
     ],
     "quotes": [
-     "Others, net (Note 14) | (47,134) | (6,740) | 1,585 | (11,578)",
-     "Loss from long-term investments (Note 14) | 19,391,000 | 2,774 | 11,170,000 | 3,130,000",
-     "Impairment of long-term investments (Note 14) | 25,730,000 | 3,679 | 0 | 43,740,000",
-     "Risks associated with our long-term and short-term investments."
+     "Total net revenues were RMB1.4 billion (US$213.1 million), representing a 12.3% decrease from the same period in 2025.",
+     "In 2023, 2024 and 2025, our overall gross margin was 51.4%, 48.9% and 44.3%, respectively."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P3 and F2, with the period-over-period discussion in Item 5.A omitted",
-    "claim": "What drove the online marketing services gross margin drop from 36.0% to 27.1% and the smart devices gross margin rise from 38.7% to 46.4%, and are these shifts structural?",
-    "facts": [
-     "P3",
-     "F2"
-    ],
-    "quotes": [
-     "During the same periods, the gross margin of learning services was 63.2%, 61.4% and 60.2%, respectively, the gross margin of smart devices was 39.2%, 38.7% and 46.4%, respectively, and the gross margin of online marketing services was 31.7%, 36.0% and 27.1%, respectively."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1 and P2, with Item 4.C and full Item 3.D risk discussions omitted",
-    "claim": "What are the exact contractual terms, enforceability, and cash-transfer restrictions of the VIE structure, given that VIEs and their subsidiaries held 260,044 in cash and 298,290 in short-term investments (table in RMB in thousands)?",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "For more details and risks related to the VIE structure, please see \u201c\u20144.C. Organizational Structure\u2014Contractual Arrangements with the VIEs and the VIEs\u2019 Respective Shareholders\u201d and \u201cItem 3. Key Information\u20143.D. Risk Factors\u2014Risks Related to Our Corporate Structure.\u201d",
-     "Uncertainties regarding the interpretation and application of current and future PRC laws, regulations, and rules relating to the agreements that establish the VIE structure for our operations in China."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3, with the income tax footnote omitted",
-    "claim": "Did Youdao Hangzhou lose its 15% HNTE preferential tax rate in the latest fiscal year, what tax loss carryforwards exist at deficit entities, and does Youdao HK qualify for the 5% dividend withholding tax rate?",
-    "facts": [
-     "P3",
-     "F2"
-    ],
-    "quotes": [
-     "Youdao Hangzhou was qualified as an HNTE and enjoyed a preferential tax rate of 15% in 2023 and 2024.",
-     "As of December 31, 2025, the entities mentioned above were all in accumulative deficit position.",
-     "However, Youdao HK will not be able to enjoy the 5% withholding tax rate if it is not regarded as a \u201cbeneficial owner.\u201d"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3 and P5, with Item 4.B and the Q2 2026 revenue commentary omitted",
-    "claim": "What are Youdao's historical tutoring refund rates, and what drove the 20.9% year-over-year increase in learning services revenue to RMB795.6 million while contract liabilities were 835,112 (table in thousands RMB)?",
-    "facts": [
-     "P3",
-     "P5",
-     "F1"
-    ],
-    "quotes": [
-     "See \u201cItem 4. Information for the Company\u20144.B. Business Overview\u2014How We Generate Revenues\u2014Tuition fees\u201d for more information about our refund policy.",
-     "Net revenues from learning services were RMB795.6 million (US$117.3 million), representing a 20.9% increase from the same period in 2025.",
-     "Contract liabilities | 847,707 | 835,112 | 123,080"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1, P2, and P5",
-    "claim": "Can newly launched AI and smart-device offerings offset the 31.5% year-over-year decline in smart devices revenue to RMB86.8 million, and what are their unit economics?",
-    "facts": [
-     "P1",
-     "P2",
-     "P5"
-    ],
-    "quotes": [
-     "These new product and service offerings are still in their initial stages of development and have not generated significant revenues and there is no guarantee that they may become key growth drivers of our company in the future.",
-     "Net revenues from smart devices were RMB86.8 million (US$12.8 million), representing a 31.5% decrease from the same period in 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2, where the detailed regulatory and HFCAA sections are omitted",
-    "claim": "What specific PRC regulatory rules govern Youdao's digital learning, AI offerings, and overseas ADS listing status under CSRC and HFCAA requirements?",
+    "basis": "Stated in the 20-F risk factors and operating review; the continuing exposure is inferred.",
+    "claim": "PRC tutoring regulation has already materially hurt the business and could continue to. Tutoring services remain a major part of revenue.",
     "facts": [
      "P2",
      "P3"
     ],
     "quotes": [
-     "Our compliance with the Opinions on Further Alleviating the Burden of Homework and After-School Tutoring for Students in Compulsory Education and the implementation measures issued by the relevant PRC government authorities has materially and adversely affected and may continue to affect our and the VIEs\u2019 business, financial condition, results of operations and prospect.",
+     "The PRC private education industry, especially the after-school tutoring sector, has experienced intense scrutiny and has been subject to significant regulatory changes recently that had materially and adversely impacted businesses in such industry."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the risk-factor summary; the current status is not in the evidence.",
+    "claim": "The company discloses a risk that its ADSs could be prohibited from trading in the United States under the Holding Foreign Companies Accountable Act if the PCAOB cannot inspect its China-based auditor.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
      "Risks associated with the potential prohibition from trading in the United States of our ADSs under the Holding Foreign Companies Accountable Act."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in F1, F2, and F3, with Notes 13 and 15 and equity disclosures omitted",
-    "claim": "What are the exact Class A and Class B share counts, voting rights, unvested equity-award dilution, and active ADS repurchase authorizations?",
+    "basis": "Risk and balance figures are stated in the 20-F; the link between them is inferred.",
+    "claim": "The business relies on VIE contractual arrangements whose enforceability under PRC law is uncertain. The VIEs hold most of the contract liabilities.",
     "facts": [
-     "F1",
-     "F2",
-     "F3",
-     "S0"
+     "P2",
+     "F1"
     ],
     "quotes": [
-     "Treasury stock (Note 13) | (175,998) | (25,167) | (210,787)",
-     "Weighted average number of ordinary shares/ADSs outstanding, basic | shares | 118,084,439 | 118,084,439 | 117,426,938 | 121,381,857",
-     "Share-based compensation (Note 15) | 34,690,000 | 4,961 | 22,596,000 | 30,797,000"
+     "Uncertainties regarding the interpretation and application of current and future PRC laws, regulations, and rules relating to the agreements that establish the VIE structure for our operations in China."
+    ],
+    "support": "supported"
+   }
+  ],
+  "thesis_change": [
+   {
+    "basis": "Stated in the company's Q3 2026 results release (P6); the press report N1 gives a consistent but secondary revenue comparison.",
+    "claim": "The annual 2023-2025 revenue figures are not revisited, but Q3 2026 total net revenues fell year on year, which breaks the Q2 2026 growth that the earlier point cited.",
+    "facts": [
+     "P6",
+     "N1"
+    ],
+    "quotes": [
+     "Total net revenues were RMB1.4 billion (US$213.1 million), representing a 12.3% decrease from the same period in 2025."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the company's Q3 2026 results release.",
+    "claim": "Online marketing revenue declined year on year in Q3 2026, so the growth trend described by the earlier point did not continue into that quarter. The 2023-2025 history itself is not contradicted.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Net revenues from online marketing services were RMB674.3 million (US$100.6 million), representing an 8.8% decrease from the same period in 2025."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Inferred from the absence of discussion of these conditions in the available excerpts.",
+    "claim": "The newer items do not address the conditions for continued online marketing growth, namely new markets, customer diversification and the NetEase cooperation. They only show that the segment's Q3 2026 revenue fell.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of any discussion of this point in the newer items' available text.",
+    "claim": "The newer items do not address the 2025 expansion of the Confucius LLM portfolio or the promotion of digital content and AI-driven subscription services.",
+    "facts": [
+     "P5",
+     "P6",
+     "N1"
+    ],
+    "quotes": [],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Inferred from the absence of discussion of these conditions in the newer items.",
+    "claim": "The newer items do not address the conditions the earlier point lists for AI-driven offerings and new products to drive growth.",
+    "facts": [
+     "P6",
+     "N1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's Q3 2026 results release.",
+    "claim": "Learning services revenue fell year on year in Q3 2026, so the Q2 2026 increase that the earlier point treated as a reversal of the annual decline did not persist.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Net revenues from learning services were RMB609.4 million (US$90.9 million), representing a 5.2% decrease from the same period in 2025."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in F1, with Note 18 omitted from the packet",
-    "claim": "What off-balance-sheet commitments, lease obligations, or legal contingencies exist under Commitments and contingencies?",
+    "basis": "The decline is stated in the Q3 2026 release; the conclusion that the conditions are not addressed is inferred.",
+    "claim": "The newer items do not address the technology-integration and product-upgrade conditions for smart devices growth. They show that smart devices revenue fell sharply in Q3 2026.",
     "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Net revenues from smart devices were RMB145.2 million (US$21.7 million), representing a 40.9% decrease from the same period in 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Balance sheet figures are printed in P6; the conclusion that financing support is not addressed is inferred.",
+    "claim": "The newer items do not state whether operating cash generation or NetEase Group financing support has changed. The Sep 30, 2026 balance sheet shows the NetEase short-term loan at 748,000 (table in thousands of RMB) versus 878,000 at Dec 31, 2025, but it does not describe the support arrangements.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Short-term loan from NetEase Group | 878,000 | 748,000 | 111,567"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Inferred from the cut-off balance sheet excerpt in P6.",
+    "claim": "The newer items do not give the net current liability position or the accumulated deficit as of a date after Dec 31, 2025. The excerpted Sep 30, 2026 balance sheet omits total current liabilities and the equity section, so the earlier figures cannot be updated.",
+    "facts": [
+     "P6",
+     "N1"
+    ],
+    "quotes": [],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Inferred from the absence of any VIE discussion in the newer items.",
+    "claim": "The newer items do not address the VIE contractual-arrangement risk.",
+    "facts": [
+     "P5",
+     "P6",
+     "N1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of regulatory discussion in the newer items.",
+    "claim": "The newer items do not address PRC regulatory actions on tutoring, AI, currency controls or overseas listings.",
+    "facts": [
+     "P5",
+     "P6",
+     "N1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of any such discussion in the newer items.",
+    "claim": "The newer items do not address the HFCAA or PCAOB inspection risk to the ADSs.",
+    "facts": [
+     "P5",
+     "P6",
+     "N1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's Q3 2026 results release.",
+    "claim": "Smart devices and learning services revenue kept falling year on year in Q3 2026, but gross margin was 43.6% against 42.2% a year earlier. The year-on-year margin compression described by the earlier point therefore did not continue in that quarter.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Gross margin was 43.6%, compared with 42.2% for the same period in 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Balance sheet figures printed in P6; the related-party revenue part is unknown from the newer items.",
+    "claim": "Amounts due from NetEase Group were lower at Sep 30, 2026 (248,173, table in thousands of RMB) than the 321,359 at Dec 31, 2025. Related-party revenue is not updated in the newer items.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Amounts due from NetEase Group | 321,359 | 248,173 | 37,016"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Balance sheet figures printed in P6.",
+    "claim": "At Sep 30, 2026 long-term investments were 45,015 (table in thousands of RMB), up from 19,811 at Dec 31, 2025. Short-term investments were 177,129, down from 298,290, so both directions in the earlier point reversed.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Long-term investments | 19,811 | 45,015 | 6,714",
+     "Short-term investments | 298,290 | 177,129 | 26,419"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Inferred from the absence of tax discussion in the newer items.",
+    "claim": "The newer items do not address PRC tax and repatriation risks such as the HNTE rate, resident-enterprise status or beneficial-owner tests.",
+    "facts": [
+     "P5",
+     "P6",
+     "N1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   }
+  ],
+  "unresolved_questions": [
+   {
+    "basis": "stated in P4; the open question is inferred from the filing's reliance on NetEase",
+    "claim": "Will NetEase Group's financial support keep covering the Group, given a net current liability position of RMB1,212.4 million and a support letter that predates the filing?",
+    "facts": [
+     "P4",
      "F1"
     ],
     "quotes": [
-     "Commitments and contingencies (Note 18)"
+     "As of December 31, 2025, the Group was in a net current liability position of RMB1,212.4 million.",
+     "The Group has been continuously receiving financial support from NetEase Group and according to the support letter issued by NetEase Group in May 2024, NetEase Group intends to provide financial support to the Group in the period no less than twelve months from the date of issuance of these financial statements."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P6 and P7; the nine-month comparison comes only from the secondary article N1 and is not verified in a filing",
+    "claim": "Is the Q3 2026 revenue decline of 12.3%, with smart devices down 40.9%, a lasting trend or a one-quarter swing, given that nine-month revenue stayed close to the prior year per a secondary press report?",
+    "facts": [
+     "P6",
+     "P7",
+     "N1"
+    ],
+    "quotes": [
+     "Total net revenues were RMB1.4 billion (US$213.1 million), representing a 12.3% decrease from the same period in 2025.",
+     "Net revenues from smart devices were RMB145.2 million (US$21.7 million), representing a 40.9% decrease from the same period in 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred from the related-party revenue line in F2 and the management statement in P3; the split by segment is not given",
+    "claim": "How much of the online marketing growth depends on NetEase Group demand, given related-party revenue of RMB920,917 versus RMB182,586 a year earlier, and will that demand persist?",
+    "facts": [
+     "F2",
+     "P3"
+    ],
+    "quotes": [
+     "include transactions with related parties of RMB67,844, RMB182,586 and RMB920,917 for the years ended December 31, 2023, 2024 and 2025, respectively",
+     "The year over year increase in 2025 was driven by the increased demand for the NetEase group and overseas markets, which was further driven by our continued investments in AI technology."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred from balance sheet movements in F1 and P6; the terms are not stated in the cited items",
+    "claim": "What are the settlement terms and collectibility of the amounts due from NetEase Group, which rose to 321,359 from 79,700 at year end (RMB table in thousands) and stood at 248,173 in the latest quarter?",
+    "facts": [
+     "F1",
+     "F3",
+     "P6"
+    ],
+    "quotes": [
+     "Amounts due from NetEase Group | 321,359 | 45,954 | 79,700",
+     "Amounts due from NetEase Group | 321,359 | 248,173 | 37,016"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the balance sheet rows; the reason for the change is inferred and not disclosed in the cited items",
+    "claim": "Was the short-term loan from NetEase Group of 878,000 partly repaid to 748,000, and how did long-term loans and the extended facility change?",
+    "facts": [
+     "F1",
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "Short-term loan from NetEase Group | 878,000 | 125,552 | 878,000",
+     "Short-term loan from NetEase Group | 878,000 | 748,000 | 111,567",
+     "As of the date of this report, the Group and the NetEase Group have both approved an extension of the maturity date of the Facility, including the loans already drawn under it, to March 31, 2030."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated balance sheet figures (RMB table in thousands); the cause is not stated",
+    "claim": "What drove the fall in cash and cash equivalents to 350,928 from 568,568 between the last two quarter ends, alongside a new time deposits line of 67,351?",
+    "facts": [
+     "P6",
+     "P7"
+    ],
+    "quotes": [
+     "Cash and cash equivalents | 439,731 | 568,568 | 83,797",
+     "Cash and cash equivalents | 439,731 | 350,928 | 52,342",
+     "Time deposits | \u2014 | 67,351 | 10,046"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated balances; the link to future revenue is inferred from the revenue recognition policy in P3",
+    "claim": "Does the decline in contract liabilities signal weaker learning-services bookings, given contract liabilities of 847,707 at year end, 835,112 in June and 771,834 in the latest quarter (RMB table in thousands)?",
+    "facts": [
+     "F1",
+     "P3",
+     "P6",
+     "P7"
+    ],
+    "quotes": [
+     "Contract liabilities | 847,707 | 771,834 | 115,122",
+     "Contract liabilities | 847,707 | 835,112 | 123,080",
+     "As of December 31, 2024 and 2025, we had deferred revenue of RMB638.3 million and RMB593.0 million (US$84.8 million), respectively, from our tutoring services."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated balance sheet figures (RMB table in thousands); the cause is not stated",
+    "claim": "What caused long-term investments to rise to 45,015 from 15,025 in one quarter, after an impairment of long-term investments in 2025?",
+    "facts": [
+     "P6",
+     "P7",
+     "F3"
+    ],
+    "quotes": [
+     "Long-term investments | 19,811 | 45,015 | 6,714",
+     "Long-term investments | 19,811 | 15,025 | 2,214"
     ],
     "support": "supported"
    }
   ]
  },
  "ticker": "DAO",
- "under_review": {
-  "headline": "Learn Why The Bull Case For Youdao Stock Could Change Following Earnings Results",
-  "id": "946a4a72991a",
-  "since": "2026-11-26",
-  "why": "Youdao's third-quarter 2026 revenue fell 12.3% year over year to CNY 1,428.8 million, reversing prior top-line growth, even as non-GAAP net income rose sharply and cash flow improved."
- },
+ "under_review": null,
  "valuation": null,
  "valued": false,
  "verdict": "NO_CALL",
