@@ -1,241 +1,101 @@
 {
- "alpha_pts": 1.5859467219177414,
+ "alpha_pts": 17.0500823736807,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
- "claims": 95,
- "claims_supported": 90,
- "date": "2026-11-16T08:47:22Z",
+ "based_on": {
+  "accepted": "2026-11-04T22:44:26.000Z",
+  "accepted_utc": "2026-11-05T03:44:26Z",
+  "accession": "0001662991-26-000171",
+  "decision_time": "2026-11-29T22:57:17Z",
+  "form": "10-Q",
+  "period": "2026-09-30"
+ },
+ "claims": 99,
+ "claims_supported": 77,
+ "date": "2026-11-29T22:57:17Z",
  "decided": {
   "flags": [
-   "situation_unclear",
    "run 1000: base_year_not_representative",
    "run 1000: confidence_low",
-   "run 1000: quotes_verified: 7 of 8",
+   "run 1000: quotes_verified: 11 of 11",
+   "run 1000: press_reports_cited: N1 for fade_years",
    "run 3000: base_year_not_representative",
    "run 3000: confidence_low",
    "run 3000: quotes_verified: 11 of 11"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "roe 0.8026, growth 0.0375, r 0.0936, F 10",
+  "old_defaults_inputs": "roe 0.8026, growth 0.0375, r 0.0906, F 10",
   "route": "financial",
-  "run_gap": 0.09345944251082047,
+  "run_gap": 0.5098340618853676,
   "runs": {
    "1000": {
     "confidence": "low",
     "diagnostics": {
-     "equity_value": 3621997243.3576517,
-     "implied_pb": 23.0701855650277,
-     "seam_ratio": 1.1690740740740722,
-     "tv_share": 0.5461948994743033
+     "equity_value": 4208007034.2615776,
+     "implied_pb": 26.81984775822618,
+     "seam_ratio": 1.1687500000000004,
+     "tv_share": 0.5302034379590193
     },
     "flags": [
      "base_year_not_representative",
      "confidence_low",
-     "quotes_verified: 7 of 8"
+     "quotes_verified: 11 of 11",
+     "press_reports_cited: N1 for fade_years"
     ],
     "inputs": {
      "book_growth": [
-      0.84,
-      0.52,
-      0.34,
-      0.24,
-      0.18
+      0.88,
+      0.5,
+      0.365,
+      0.27,
+      0.19
      ],
      "fade_years": 12,
      "long_run_roe": 0.2,
      "roe": [
-      0.98,
-      0.72,
-      0.55,
-      0.43,
-      0.36
+      0.99,
+      0.73,
+      0.57,
+      0.47,
+      0.4
      ],
-     "terminal_growth": 0.04
+     "terminal_growth": 0.035
     },
-    "old_defaults_inputs": "roe 0.8026, growth 0.0375, r 0.0936, F 10",
+    "news": {
+     "cause": [
+      "2026-11-26: On November 18, after the analysis date, Sezzle and WebBank amended their bank program agreements again and raised the initial retention threshold, changing a condition the growth case relies on. (press report: Sezzle Shareholders Approve Proposals at Annual Meeting)",
+      "2026-11-25: Sezzle rolled out its Sezzle Anywhere virtual Visa card in Canada, extending open-loop subscription utility in one of its two core markets. (press report: Sezzle launches open-loop BNPL card Sezzle Anywhere in Canada)"
+     ],
+     "cited": [
+      "N1"
+     ],
+     "inputs": [
+      "fade_years"
+     ],
+     "items": [
+      "N1",
+      "N2"
+     ],
+     "left_out_for_length": [],
+     "version": "decided.news.v1 2026-11-28"
+    },
+    "old_defaults_inputs": "roe 0.8026, growth 0.0375, r 0.0906, F 10",
     "prior_read_claims": {
-     "dropped_unsupported": 5,
-     "kept": 90
+     "dropped_unsupported": 22,
+     "kept": 77
     },
     "ranges": {
      "book_growth_y3": [
-      0.2,
+      0.25,
       0.45
      ],
      "long_run_roe": [
-      0.14,
+      0.12,
       0.28
      ],
      "terminal_growth": [
-      0.03,
-      0.045
-     ]
-    },
-    "reasons": {
-     "book_growth": {
-      "quotes": [
-       {
-        "id": "F3",
-        "quote": "Repurchase of common stock | (39,360) | (34,630)"
-       },
-       {
-        "id": "P3",
-        "quote": "We primarily rely on revolving credit facilities to fund our receivables over time, and do not currently require additional equity contributions to directly fund product growth."
-       }
-      ],
-      "quotes_given": 2,
-      "why": "Year 1 growth is high because 2026 earnings are large relative to the opening $169.8M of equity, partly offset by buybacks of $39.4M in nine months. Later growth falls as the base grows and the company keeps returning excess earnings through buybacks, so growth stays below ROE."
-     },
-     "fade_years": {
-      "quotes": [
-       {
-        "id": "P5",
-        "quote": "Establishing and operating the Bank will require us to contribute significant capital to the Bank"
-       }
-      ],
-      "quotes_given": 1,
-      "why": "The return must fall from a very high 2030 level to a mature level. The uncertainty about a bank charter and the strength of the moat argue for a long fade of about 12 years."
-     },
-     "long_run_roe": {
-      "quotes": [
-       {
-        "id": "REC",
-        "quote": "Cost of equity r 0.0936; long-run nominal growth anchor g_anchor 0.0375."
-       }
-      ],
-      "quotes_given": 2,
-      "why": "Low barriers to entry, larger rivals and regulatory risk should compress returns over time toward a still-above-cost-of-equity level. The capital-light, credit-line-funded model supports a long-run return well above the 9.36% cost of equity. A bank charter would add capital and lower ROE but could also cut funding costs."
-     },
-     "roe": {
-      "quotes": [
-       {
-        "id": "F2",
-        "quote": "Net Income | 47,825 | 26,671 | 139,893 | 90,439"
-       },
-       {
-        "id": "P7",
-        "quote": "$190.0 million of Adjusted Net Income (48.8% YoY growth)2"
-       }
-      ],
-      "quotes_given": 2,
-      "why": "Nine-month 2026 net income is $139.9M and FY2026 adjusted net income guidance is $190M, which on the $169.8M opening equity implies a year-1 return a little above 1.0. I cap year 1 at 0.98 to stay inside the allowed range. FY2027 EPS guidance of $7.20 implies roughly $240M, or about 0.72 on a much larger opening base. I haircut later years for credit-cycle, regulatory and competition risk and for the denominator growing."
-     },
-     "terminal_growth": {
-      "quotes": [
-       {
-        "id": "REC",
-        "quote": "Cost of equity r 0.0936; long-run nominal growth anchor g_anchor 0.0375."
-       }
-      ],
-      "quotes_given": 1,
-      "why": "I set it near the long-run nominal growth anchor, slightly above, given a consumer-credit business with some continuing volume growth."
-     }
-    },
-    "risks": [
-     {
-      "bear_value": 0.3,
-      "input_hit": "roe",
-      "risk": "Credit-cycle downturn, or regulatory or state BNPL action on late fees, hits provisions and fees, since earnings have limited history through a downturn and late fees reached $74.0M in 2025."
-     },
-     {
-      "bear_value": 0.13,
-      "input_hit": "long_run_roe",
-      "risk": "Bank charter approval or covenant demands force heavy capital retention and add compliance costs, lowering sustainable ROE."
-     },
-     {
-      "bear_value": 0.15,
-      "input_hit": "book_growth",
-      "risk": "Credit facility maturing April 19, 2027 is not renewed on good terms, forcing equity raises or slowing receivables growth."
-     }
-    ],
-    "route": "financial",
-    "scenarios": {
-     "bear": {
-      "book_growth": [
-       0.7,
-       0.38,
-       0.2,
-       0.09999999999999998,
-       0.03999999999999998
-      ],
-      "long_run_roe": 0.14,
-      "terminal_growth": 0.03
-     },
-     "bull": {
-      "book_growth": [
-       0.95,
-       0.63,
-       0.45,
-       0.35,
-       0.29
-      ],
-      "long_run_roe": 0.28,
-      "terminal_growth": 0.045
-     }
-    },
-    "situation": {
-     "base_year_representative": "no",
-     "capital_constrained": "no",
-     "institution": "other",
-     "roe_position": "Sezzle is a buy-now-pay-later platform with a small equity base, so return on equity is extreme. Equity was only $22.1M at end-2023 and $169.8M at end-2025, while income to common was $133.1M in 2025. Returns are high because short-term receivables are funded mostly by a revolving credit line rather than equity, and because fee, late-fee and subscription yield is rising. The 2025 ratio of 1.5157 is also inflated by a very low opening equity base. 2026 earnings are running well ahead of 2025, but the ratio falls as retained equity builds. Credit losses were 19.8% of 2025 revenue, with no downturn tested yet.",
-     "why": "The 2025 return on opening equity is an artefact of a tiny equity base, so it will not repeat as equity compounds. Equity is not limited by regulatory capital today: the company funds receivables with a credit line and buys back stock. The raised WebBank tangible net worth covenant ($100M) is far below current equity of $277.7M. A de novo bank charter would later require capital, but it is only an application and not approved."
-    },
-    "value_at_old_defaults": 70.07948640430817,
-    "values": {
-     "base": 109.60080799526965,
-     "bear": 42.158291532003496,
-     "bull": 334.57851892338397
-    }
-   },
-   "3000": {
-    "confidence": "low",
-    "diagnostics": {
-     "equity_value": 3298599678.288096,
-     "implied_pb": 21.010316013466017,
-     "seam_ratio": 1.1439473684210517,
-     "tv_share": 0.5756560869230776
-    },
-    "flags": [
-     "base_year_not_representative",
-     "confidence_low",
-     "quotes_verified: 11 of 11"
-    ],
-    "inputs": {
-     "book_growth": [
-      0.85,
-      0.55,
-      0.35,
-      0.22,
-      0.15
-     ],
-     "fade_years": 10,
-     "long_run_roe": 0.22,
-     "roe": [
-      0.99,
-      0.75,
-      0.55,
-      0.42,
-      0.34
-     ],
-     "terminal_growth": 0.04
-    },
-    "old_defaults_inputs": "roe 0.8026, growth 0.0375, r 0.0936, F 10",
-    "prior_read_claims": {
-     "dropped_unsupported": 5,
-     "kept": 90
-    },
-    "ranges": {
-     "book_growth_y3": [
-      0.2,
-      0.5
-     ],
-     "long_run_roe": [
-      0.14,
-      0.32
-     ],
-     "terminal_growth": [
       0.025,
-      0.05
+      0.045
      ]
     },
     "reasons": {
@@ -255,53 +115,53 @@
        }
       ],
       "quotes_given": 3,
-      "why": "Equity rose from $169.8M to $277.7M in nine months, so 2026 growth is about 85% after Q4 earnings and buybacks. Later growth slows because large buybacks and capital for the bank charter or covenants take a growing share of earnings. Growth stays well below ROE, so the company is paying out cash."
+      "why": "Equity rose from $169.8M to $277.7M in nine months. Year 1 growth is therefore large, about 0.88 once Q4 earnings are added. Growth then slows as buybacks, which were $39.4M in nine months and likely to rise, absorb more of earnings. The bank charter may require retained capital, which could keep growth higher."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P10",
-        "quote": "increasing the minimum tangible net worth the Company is required to maintain from $12.0 million to $100.0 million"
+        "id": "N1",
+        "quote": "increased the initial retention threshold for SezzleCash and Sezzle Send loans retained by WebBank from $30.0 million to $150.0 million"
+       },
+       {
+        "id": "P7",
+        "quote": "The Provision for Credit Losses eased to 2.7% of TTV from 3.1% in 3Q25"
        }
       ],
-      "quotes_given": 1,
-      "why": "Returns are now extreme, with 2025 ROE of 1.52, and need a long glide to a normal level as the base compounds and competitors respond. Ten years is a middle choice given a young, fast-changing business."
+      "quotes_given": 2,
+      "why": "Moving from about 0.40 ROE in year 5 down to 0.20 is a large step, and the business is young and still growing fast with new products. A longer fade of about 12 years reflects that, though competition and regulation could shorten it."
      },
      "long_run_roe": {
       "quotes": [
        {
         "id": "P2",
-        "quote": "We operate in a highly competitive and dynamic industry with a low barrier to entry"
+        "quote": "We operate in a highly competitive industry, and our inability to compete successfully would materially and adversely affect our business"
        },
        {
-        "id": "P2",
-        "quote": "The BNPL industry has become subject to increased regulatory scrutiny"
-       },
-       {
-        "id": "P3",
-        "quote": "do not currently require additional equity contributions to directly fund product growth"
+        "id": "REC",
+        "quote": "Cost of equity r 0.0906"
        }
       ],
-      "quotes_given": 3,
-      "why": "Competition in a low-barrier industry, regulatory scrutiny and merchant fee pressure should push returns toward a level still above the 9.4% cost of equity. The business is capital-light and fee-rich, which supports that. A bank charter would add capital and lower returns. I fade to about 22% with a wide range."
+      "quotes_given": 2,
+      "why": "Competition, merchant fee pressure and BNPL regulation should erode today's very high returns over time. A possible bank charter would also require more capital. A fade to about 0.20 is still well above the 9.06% cost of equity, because the model is capital-light and short-duration."
      },
      "roe": {
       "quotes": [
        {
+        "id": "F2",
+        "quote": "Net Income | 47,825 | 26,671 | 139,893 | 90,439"
+       },
+       {
         "id": "P7",
-        "quote": "Raised FY2026 guidance to approximately 42.5% Total Revenue growth"
+        "quote": "Raised FY2026 guidance to approximately 42.5% Total Revenue growth, $190.0 million of Adjusted Net Income"
        },
        {
         "id": "P7",
         "quote": "Introduced preliminary FY2027 guidance for Adjusted Net Income2 per Diluted Share of $7.20"
-       },
-       {
-        "id": "REC",
-        "quote": "return on opening common equity 1.5157"
        }
       ],
       "quotes_given": 3,
-      "why": "Year 1 (2026) net income should be near the raised guidance of about $190M, which is about 1.1x opening equity of $169.8M. I enter 0.99 to stay inside the allowed range, which is slightly conservative. FY2027 guidance of $7.20 per share implies about $245M, but on a base that has nearly doubled, so ROE falls to about 0.75. It keeps declining as retained earnings pile up and as competition and regulation compress margins."
+      "why": "Year 1 (FY2026) is nearly known: nine-month net income is $139.9M, and Q4 is seasonally strongest, so full-year income of about $190-195M on $169.8M of opening equity would give roughly 1.1. The allowed range for roe is below 1, so year 1 is set at 0.99, slightly below my own estimate. Later years use the FY2027 EPS guidance of $7.20, which implies about $240M of income. ROE then falls as equity rises faster than income, and I assume some normalisation in credit costs and competition."
      },
      "terminal_growth": {
       "quotes": [
@@ -311,84 +171,281 @@
        }
       ],
       "quotes_given": 1,
-      "why": "A mature consumer-credit and payments platform should grow roughly with the nominal economy. The anchor is 3.75%, and I use 4% because of the product and subscription runway."
+      "why": "After the fade the company is a mature consumer-finance platform growing roughly with nominal GDP, slightly below the anchor of 0.0375 because of the saturation and regulatory risks."
      }
     },
     "risks": [
      {
-      "bear_value": 0.4,
+      "bear_value": 0.3,
       "input_hit": "roe",
-      "risk": "Credit losses rise or underwriting tightens in a consumer downturn, or regulators and states restrict late fees and BNPL practices that drove the revenue yield."
+      "risk": "Credit losses rise in a weaker consumer environment or the fee model is curbed by regulators (state BNPL scrutiny, late-fee limits), compressing margins quickly."
      },
      {
-      "bear_value": 0.1,
+      "bear_value": 0.12,
       "input_hit": "long_run_roe",
-      "risk": "Competition and regulation push long-run returns down to a normal consumer-finance level, or bank-charter capital requirements dilute them."
+      "risk": "Bank charter approval forces large retained capital and higher compliance costs, or the WebBank relationship or credit facility funding is disrupted, lowering long-run returns."
      },
      {
-      "bear_value": 0.025,
-      "input_hit": "terminal_growth",
-      "risk": "Facility maturity (April 2027), covenant breach or bank-charter capital needs force retention of capital and a slower payout of earnings."
+      "bear_value": 0.2,
+      "input_hit": "book_growth",
+      "risk": "Subscriber growth bought with marketing stalls, so volume and revenue growth fall short of FY2027 guidance."
      }
     ],
     "route": "financial",
     "scenarios": {
      "bear": {
       "book_growth": [
-       0.7,
-       0.4000000000000001,
-       0.2,
-       0.07000000000000003,
-       2.7755575615628914e-17
+       0.765,
+       0.385,
+       0.25,
+       0.15500000000000003,
+       0.07500000000000001
       ],
-      "long_run_roe": 0.14,
+      "long_run_roe": 0.12,
       "terminal_growth": 0.025
      },
      "bull": {
       "book_growth": [
-       1.0,
-       0.7000000000000001,
-       0.5,
-       0.37,
-       0.30000000000000004
+       0.9650000000000001,
+       0.585,
+       0.45,
+       0.35500000000000004,
+       0.275
       ],
-      "long_run_roe": 0.32,
-      "terminal_growth": 0.05
+      "long_run_roe": 0.28,
+      "terminal_growth": 0.045
      }
     },
     "situation": {
      "base_year_representative": "no",
-     "capital_constrained": "unclear",
+     "capital_constrained": "no",
      "institution": "other",
-     "roe_position": "Sezzle is a BNPL and payments platform with a very high return on a small equity base. It has been profitable only since 2023 and its equity was just $8.8M at end-2022. Return on opening equity was 1.52 in 2025. For 2026 it is near 1.1 on the guidance, but I cap it just under 1 for the input, since the return is limited to a value below 1. Equity is expanding fast, so the ratio falls mechanically even as profit keeps rising. Credit losses are absorbed on its own books and are seasonally high in Q4.",
-     "why": "The 2025 return of 1.52 sits on opening equity of only $169.8M, so it overstates a sustainable level. Equity reached $277.7M by September 2026 and is likely to roughly double within two years. Regulatory capital does not bind today, because management says no new equity is needed and the WebBank minimum tangible net worth is $100M against about $278M of equity. A pending bank charter and the higher WebBank covenant could absorb capital, and the evidence does not say how much."
+     "roe_position": "Sezzle is a buy-now-pay-later platform that earns fees and subscriptions on short-term consumer credit. Its return on equity is very high, 1.52 in 2025, because equity was tiny after the 2021-22 losses and is still being rebuilt from retained earnings. Margins are at a cyclical high: credit losses are easing as a share of volume and fee yield per dollar of volume is rising. As equity compounds, ROE should fall mechanically toward a more normal level.",
+     "why": "Funding comes mainly from a revolving credit line and from bank partners, not from regulatory capital, and the company is repurchasing stock, so payout is not limited. The pending national bank charter would add a capital requirement if approved, but it is not yet approved. The 2025 ROE of 1.52 rests on a thin opening equity base and is not a sustainable level."
     },
-    "value_at_old_defaults": 70.07948640430817,
+    "value_at_old_defaults": 74.15785201521527,
     "values": {
-     "base": 99.81487165853507,
-     "bear": 37.183996087505896,
-     "bull": 414.6193329192481
+     "base": 127.41453580103362,
+     "bear": 50.13790174063452,
+     "bull": 347.6913860010624
+    }
+   },
+   "3000": {
+    "confidence": "low",
+    "diagnostics": {
+     "equity_value": 7087398199.830876,
+     "implied_pb": 45.171725991362614,
+     "seam_ratio": 1.295138888888888,
+     "tv_share": 0.6309351707347972
+    },
+    "flags": [
+     "base_year_not_representative",
+     "confidence_low",
+     "quotes_verified: 11 of 11"
+    ],
+    "inputs": {
+     "book_growth": [
+      0.85,
+      0.55,
+      0.42,
+      0.32,
+      0.25
+     ],
+     "fade_years": 12,
+     "long_run_roe": 0.25,
+     "roe": [
+      0.98,
+      0.78,
+      0.6,
+      0.48,
+      0.4
+     ],
+     "terminal_growth": 0.035
+    },
+    "news": {
+     "cause": [
+      "2026-11-26: On November 18, after the analysis date, Sezzle and WebBank amended their bank program agreements again and raised the initial retention threshold, changing a condition the growth case relies on. (press report: Sezzle Shareholders Approve Proposals at Annual Meeting)",
+      "2026-11-25: Sezzle rolled out its Sezzle Anywhere virtual Visa card in Canada, extending open-loop subscription utility in one of its two core markets. (press report: Sezzle launches open-loop BNPL card Sezzle Anywhere in Canada)"
+     ],
+     "cited": [],
+     "inputs": [],
+     "items": [
+      "N1",
+      "N2"
+     ],
+     "left_out_for_length": [],
+     "version": "decided.news.v1 2026-11-28"
+    },
+    "old_defaults_inputs": "roe 0.8026, growth 0.0375, r 0.0906, F 10",
+    "prior_read_claims": {
+     "dropped_unsupported": 22,
+     "kept": 77
+    },
+    "ranges": {
+     "book_growth_y3": [
+      0.28,
+      0.52
+     ],
+     "long_run_roe": [
+      0.15,
+      0.35
+     ],
+     "terminal_growth": [
+      0.025,
+      0.045
+     ]
+    },
+    "reasons": {
+     "book_growth": {
+      "quotes": [
+       {
+        "id": "F1",
+        "quote": "Total Stockholders' Equity | 277,679 | 169,811"
+       },
+       {
+        "id": "F3",
+        "quote": "Repurchase of common stock | (39,360)"
+       },
+       {
+        "id": "P5",
+        "quote": "Establishing and operating the Bank will require us to contribute significant capital to the Bank"
+       }
+      ],
+      "quotes_given": 3,
+      "why": "Equity was already $277.7 million at 30 September 2026 against $169.8 million at year-end, so year 1 is about +85%. Growth then slows as buybacks of $39.4 million over nine months and an assumed larger payout take a bigger share of earnings. Charter capital needs or WebBank retention terms could change this."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "P7",
+        "quote": "The Provision for Credit Losses eased to 2.7% of TTV from 3.1% in 3Q25"
+       }
+      ],
+      "quotes_given": 1,
+      "why": "The return starts very high on a small base and the product set is still widening. A 12-year fade reflects a gradual decline as competition and regulation catch up. The credit and funding evidence is only about one cycle long, so I keep it moderate."
+     },
+     "long_run_roe": {
+      "quotes": [
+       {
+        "id": "P2",
+        "quote": "We operate in a highly competitive and dynamic industry with a low barrier to entry"
+       },
+       {
+        "id": "P2",
+        "quote": "Prior to 2023, we incurred substantial net losses."
+       },
+       {
+        "id": "P4",
+        "quote": "state regulators and attorneys general have increased, and may continue to increase, their focus on BNPL providers"
+       }
+      ],
+      "quotes_given": 3,
+      "why": "The company has limited moat. It operates in a low-barrier, intensely competitive industry, faces regulatory scrutiny of BNPL fees, and carries all consumer credit losses. Its history includes large losses before 2023. A bank charter would add capital and lower returns. I fade to 25%, still well above the cost of equity because the business is capital-light."
+     },
+     "roe": {
+      "quotes": [
+       {
+        "id": "P7",
+        "quote": "$190.0 million of Adjusted Net Income"
+       },
+       {
+        "id": "P7",
+        "quote": "per Diluted Share of $7.20"
+       },
+       {
+        "id": "REC",
+        "quote": "common equity at its end, which opens year 1, $169.8 million"
+       }
+      ],
+      "quotes_given": 3,
+      "why": "Year 1 is FY2026 on the $169.8 million opening base. Raised guidance of about $190 million of adjusted net income implies a return of about 1.1, which the allowed range (-1, 1) rules out. I set year 1 at 0.98, the top of the range, so it is slightly understated. Preliminary FY2027 guidance of $7.20 per diluted share implies roughly $245 million, about 0.78 on a much larger equity base. After that, earnings growth slows while equity compounds, so the return falls toward 0.4 by year 5."
+     },
+     "terminal_growth": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "long-run nominal growth anchor g_anchor 0.0375"
+       }
+      ],
+      "quotes_given": 1,
+      "why": "A mature BNPL and payments business should grow book equity roughly with nominal GDP plus some share gains. I set it slightly below the 0.0375 anchor, at 3.5%."
+     }
+    },
+    "risks": [
+     {
+      "bear_value": 0.12,
+      "input_hit": "long_run_roe",
+      "risk": "Credit losses rise in the seasonally strong fourth quarter or in a weaker consumer environment, or fee rules tighten, so earnings fall short of guidance and fade faster"
+     },
+     {
+      "bear_value": 0.35,
+      "input_hit": "roe",
+      "risk": "Bank charter approval or conditions require large capital contributions, or WebBank retention terms worsen, slowing returns and raising capital needs"
+     },
+     {
+      "bear_value": 0.25,
+      "input_hit": "book_growth",
+      "risk": "Credit facility maturity or refinancing problems, or reduced buybacks and heavier retention, change how equity builds"
+     }
+    ],
+    "route": "financial",
+    "scenarios": {
+     "bear": {
+      "book_growth": [
+       0.71,
+       0.4100000000000001,
+       0.28,
+       0.18000000000000005,
+       0.11000000000000004
+      ],
+      "long_run_roe": 0.15,
+      "terminal_growth": 0.025
+     },
+     "bull": {
+      "book_growth": [
+       0.95,
+       0.6500000000000001,
+       0.52,
+       0.42000000000000004,
+       0.35000000000000003
+      ],
+      "long_run_roe": 0.35,
+      "terminal_growth": 0.045
+     }
+    },
+    "situation": {
+     "base_year_representative": "no",
+     "capital_constrained": "no",
+     "institution": "other",
+     "roe_position": "Return on equity is extremely high because Sezzle is a profitable, fast-growing consumer-credit payments platform on a very small equity base. The equity base was rebuilt only recently, from a deficit-era low of $8.8 million in 2022 to $169.8 million in 2025. Profit has risen on subscription growth, fee standardization and falling credit and funding costs as a share of volume. The funding is mostly a revolving credit line, not equity. The 2025 return of 1.5157 is flattered by a small opening equity base and cannot persist as equity builds.",
+     "why": "Today the equity build is limited by earnings and buybacks, not by regulatory capital. Management says it does not need equity to fund product growth, and the credit line is only partly drawn. The pending national bank charter would require significant capital contributions, which could constrain payout and lower returns later. Growth in book equity is therefore high now and should slow as the base grows."
+    },
+    "value_at_old_defaults": 74.15785201521527,
+    "values": {
+     "base": 214.59981989478726,
+     "bear": 61.64372592286631,
+     "bull": 703.6298987654409
     }
    }
   },
-  "situation_unclear": true,
-  "value_at_old_defaults": 70.07948640430817,
-  "value_at_old_defaults_quoted": 70.07948640430817,
+  "situation_unclear": false,
+  "value_at_old_defaults": 74.15785201521527,
+  "value_at_old_defaults_quoted": 74.15785201521527,
   "version": "decided.fin.v1 2026-11-18 WO_NC9b"
  },
- "equity_value": 3742677026.772798,
+ "equity_value": 6112480564.99571,
  "family": "financial",
  "far_from_price": false,
  "filed_shares": 35744000.0,
  "flags": [
-  "Sezzle submitted applications to the OCC to charter a de novo national bank, Sezzle Bank, N.A., and to the FDIC for deposit insurance, and expects to apply to the Federal Reserve to become a bank holding company.",
-  "Sezzle and WebBank entered into Second Amended Bank Program Agreements expanding their program to SezzleCash and Sezzle Send (with a $30.0 million initial loan-retention threshold, expandable to $150.0 million) and increasing Sezzle's minimum tangible net worth covenant from $12.0 million to $100.0 million.",
-  "Sezzle raised its FY2026 guidance to approximately 42.5% Total Revenue growth, $190.0 million of Adjusted Net Income (48.8% YoY growth), and $5.45\u2013$5.50 of Adjusted Net Income per Diluted Share, and introduced preliminary FY2027 guidance of $7.20 Adjusted Net Income per Diluted Share."
+  "Sezzle submitted an application to the OCC to charter a de novo national bank, Sezzle Bank, N.A., and a separate application to the FDIC for deposit insurance. Neither has been approved, and the bank will not open until all approvals are received.",
+  "Sezzle and WebBank amended their bank partnership agreements. The initial retention threshold for SezzleCash and Sezzle Send loans held by WebBank rose from $30.0 million to $150.0 million, and the maximum it may be raised to rose from $150.0 million to $500.0 million.",
+  "With its third quarter 2026 results, Sezzle raised its FY2026 guidance to approximately 42.5% total revenue growth and $190.0 million of adjusted net income. It also introduced preliminary FY2027 guidance."
  ],
  "in_code_book": false,
- "ke": 0.09360305732783658,
+ "ke": 0.09055143990563294,
  "market_cap_at_publish": 5044875326,
- "model": "gemini-4-hydrogen-high",
+ "model": "claude-sonnet-5-5",
  "news": [
   {
    "day": "2026-11-26",
@@ -453,385 +510,308 @@
    "why": "Sezzle rolled out its Sezzle Anywhere virtual Visa card in Canada, extending open-loop subscription utility in one of its two core markets."
   }
  ],
+ "news_read": {
+  "evidence_file": "SEZL_20261129T225717Z.json",
+  "in_value": {
+   "inputs": [
+    "fade_years"
+   ],
+   "runs": 2,
+   "runs_citing": 1,
+   "value_before": 104.70783982690236
+  },
+  "rows": 2,
+  "rows_left_out": 0,
+  "text_from": [
+   "article",
+   "article"
+  ],
+  "warnings": [
+   "c92ef2a0d1ec",
+   "da62cd0de260"
+  ]
+ },
  "no_value_reason": null,
  "pending_offer": null,
  "price_at_publish": 149.33,
  "qwen_book": null,
- "screener_commit": "5e8517207b333bd8f05baee491e5c60da4d801cb",
+ "release_truncated": [],
+ "screener_commit": "3ebbc76b4d9fe42482cdca2ea6cf41b29e6517dc",
  "seed_base": {
-  "1000": 109.60080799526965,
-  "3000": 99.81487165853507
+  "1000": 127.41453580103362,
+  "3000": 214.59981989478726
  },
- "seeds_agree": false,
+ "seeds_agree": true,
  "share_unit_note": null,
- "source": "valuation inputs decided by claude-sonnet-5-5 (new valuation method, 2026-11-18)",
+ "source": "news warning (news:2026-11-26:c92ef2a0d1ec:8-K:0001662991-26-000194)",
  "tasks": {
   "business_model": [
    {
-    "basis": "Stated directly in the Business and MD&A sections of the FY2025 Form 10-K.",
-    "claim": "Sezzle operates a digital shopping and payments platform primarily in the United States and Canada while winding down and exiting operations in India and certain European countries.",
-    "facts": [
-     "P1",
-     "P3"
-    ],
-    "quotes": [
-     "We operate in the United States and Canada, and are currently winding down and exiting operations in India and certain countries in Europe."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Item 1 Business of the FY2025 Form 10-K based on internal order data.",
-    "claim": "Approximately 81% of Sezzle's consumers who placed orders during 2025 were Gen Z and Millennial consumers, who use credit cards less frequently than older generations or lack access to traditional credit.",
+    "basis": "stated in the 10-K Item 1 text",
+    "claim": "Sezzle runs a buy-now-pay-later payments platform. It extends credit to consumers at the merchant's point of sale and collects repayment in installments. A substantial majority of its short-term credit products are originated by its bank partner WebBank.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "We focus on a young consumer base that is tech-savvy; approximately 81% of our consumers who placed orders during the year ended December 31, 2025 were comprised of the Gen Z and Millennial generations (ages 18\u201348)."
+     "The Sezzle Platform offers a payments solution for consumers that instantly extends credit at the point-of-sale",
+     "A substantial majority of the short-term credit products available on the Sezzle Platform are originated by our originating bank partner, WebBank"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the Products descriptions in Item 1 of the FY2025 Form 10-K.",
-    "claim": "Sezzle provides consumers with point-of-sale short-term installment credit products\u2014including pay-in-four, pay-in-two, a pay-in-five beta, and customized merchant installment terms\u2014alongside an upfront pay-in-full checkout option.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "The Sezzle Platform offers a payments solution for consumers that instantly extends credit at the point-of-sale, allowing consumers to purchase and receive the ordered merchandise at the time of sale while paying in installments over time."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Item 1 and Item 7 of the FY2025 Form 10-K.",
-    "claim": "Sezzle offers optional recurring-fee subscriptions (Sezzle Premium and Sezzle Anywhere) and per-order Sezzle On-Demand financing using the Sezzle Virtual Card at non-integrated merchants, and refers consumers to third-party lenders for monthly fixed-rate installment loans up to $15,000.",
-    "facts": [
-     "P1",
-     "P3"
-    ],
-    "quotes": [
-     "Sezzle Anywhere is a paid subscription service that allows consumers to use their Sezzle Virtual Card at any merchant online or in-store, subject to certain merchant, product, goods, and service restrictions, for a recurring fee.",
-     "Through collaboration with third-party lenders, we enable our consumers at participating merchants access to interest-bearing monthly fixed-rate installment-loan products for larger-ticket items (up to $15,000), which extend up to 60 months."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Item 1 of the FY2025 Form 10-K and Part I Item 2 of the Q3 2026 Form 10-Q.",
-    "claim": "Sezzle expanded its consumer product suite with the stored-value wallet Sezzle Balance in 2025 and launched Sezzle Mobile, SezzleCash, and Sezzle Send in 2026.",
+    "basis": "stated in the 10-K Item 1 and the 10-Q MD&A key metrics table (in thousands)",
+    "claim": "Its customers are consumers, mainly younger shoppers, and the merchants they buy from. About 81% of consumers who placed orders in the latest full year were Gen Z or Millennials. Active Consumers were 3,169 thousand at the latest quarter end, against 3,049 thousand at the prior year-end.",
     "facts": [
      "P1",
      "P4"
     ],
     "quotes": [
-     "In 2025, we launched a stored-value product that allows consumers to maintain funds within their Sezzle account for use toward eligible purchases or make payments on the Sezzle Platform (\u201cSezzle Balance\u201d).",
-     "In 2026, we launched Sezzle Mobile, SezzleCash, and Sezzle Send."
+     "We focus on a young consumer base that is tech-savvy"
     ],
-    "support": "supported"
+    "support": "number_not_listed"
    },
    {
-    "basis": "Stated directly in Item 1 and Item 7 of the FY2025 Form 10-K.",
-    "claim": "Sezzle serves SMB and enterprise merchants across numerous verticals by paying merchants upfront net of a merchant processing fee while assuming consumer payment processing, fraud, and payment default costs and offering marketing and Sezzle Capital tools.",
+    "basis": "stated in the 10-K MD&A",
+    "claim": "Merchants pay a processing fee, set as a percentage of volume plus a fixed fee per transaction. Sezzle pays merchants the full transaction value up front, net of that fee. It then bears the payment-processing, fraud and payment-default costs.",
     "facts": [
-     "P1",
      "P3"
     ],
     "quotes": [
-     "Our directly-integrated merchant segments are small-to-medium\u2013sized businesses (\u201cSMB\u201d) and enterprise merchants, each spanning numerous verticals.",
      "We generally pay our merchants the full transaction value upfront, net of the merchant processing fee owed to us, and assume all costs associated with consumer payment processing, fraud, and payment default."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in Item 1 of the FY2025 Form 10-K and Item 1.01 of the August 2026 Form 8-K.",
-    "claim": "A substantial majority of short-term credit products on the Sezzle Platform are originated by WebBank, which retains SezzleCash and Sezzle Send loans on its balance sheet up to an initial $30.0 million threshold while Sezzle services all Program loans.",
-    "facts": [
-     "P1",
-     "P10"
-    ],
-    "quotes": [
-     "A substantial majority of the short-term credit products available on the Sezzle Platform are originated by our originating bank partner, WebBank, a Federal Deposit Insurance Company (\u201cFDIC\u201d)-insured Utah state-chartered industrial bank (\u201cWebBank\u201d).",
-     "WebBank will originate and fund the loans for both products and, in contrast to the sale structure applicable to the Company\u2019s existing products, will retain those loans on its balance sheet to maturity, up to an aggregate retention threshold initially set at $30.0 million, and certain other exceptions."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the Results of Operations table in Item 7 of the FY2025 Form 10-K.",
-    "claim": "In 2025, Sezzle reported total revenue of $450,279 (table in thousands) across three categories: transaction income of $234,117 (table in thousands), income from other sources of 116,762 (table in thousands), and subscription revenue of 99,400 (table in thousands).",
+    "basis": "stated in the 10-K results table",
+    "claim": "Revenue in the latest annual report came from three buckets. Transaction income was $234,117 (table in thousands), subscription revenue was 99,400 and income from other sources was 116,762, for total revenue of $450,279. Transaction income covers merchant, partner and consumer fees. 'Other sources' is largely consumer fees such as late payment fees.",
     "facts": [
      "P3"
     ],
     "quotes": [
-     "Our total revenue is classified into three categories: transaction income, subscription revenue, and income from other sources."
+     "Transaction income is comprised of all income earned from merchants, consumers, and other third parties that relate to placing and processing orders on the Sezzle Platform."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in Components of Results of Operations in Item 7 of the FY2025 Form 10-K and Item 2 of the Q3 2026 Form 10-Q.",
-    "claim": "Transaction income comprises merchant processing fees (predominantly a percentage of volume plus a fixed per-transaction fee), partner interchange and promotional incentives, and consumer fees for card payments, failed payments, and Sezzle On-Demand finance charges.",
-    "facts": [
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "Transaction income is comprised of all income earned from merchants, consumers, and other third parties that relate to placing and processing orders on the Sezzle Platform.",
-     "Such fees are assessed when consumers makes a scheduled payment using a card, when a payment method fails when attempting to make an installment payment, or when consumers pay a finance charge to use Sezzle On-Demand."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Item 1A and Item 7 of the FY2025 Form 10-K and Item 2 of the Q3 2026 Form 10-Q.",
-    "claim": "Paid subscriptions accounted for 22% of Sezzle's 2025 revenue, with subscription revenue driven by growth in Active Subscribers\u2014reaching 955 in the third quarter of 2026 (table in thousands)\u2014alongside pricing and subscriber retention.",
+    "basis": "stated in the 10-K risk factors and the 10-Q MD&A (in thousands)",
+    "claim": "Consumers pay Sezzle directly through paid subscriptions (Sezzle Premium and Sezzle Anywhere), fees and finance charges. Subscriptions were 22% of revenue in the latest full year. Active Subscribers reached 955 thousand at the latest quarter end, up from 670 thousand at the prior year-end.",
     "facts": [
      "P2",
-     "P3",
      "P4"
     ],
     "quotes": [
-     "For the year ended December 31, 2025, we derived 22% of our revenue from paid subscriptions and we expect subscription revenue to represent a key component of our total revenue in the future.",
-     "The increase in subscription revenue was primarily driven by the overall growth in our Active Subscribers.",
-     "The increase in Active Consumers and Active Subscribers is attributed to increased marketing and advertising initiatives, as well as new product releases."
+     "we derived 22% of our revenue from paid subscriptions"
     ],
-    "support": "supported"
+    "support": "number_not_listed"
    },
    {
-    "basis": "Stated directly in Results of Operations in Item 7 of the FY2025 Form 10-K.",
-    "claim": "Income from other sources consists of late payment fees, gateway fees, and affiliate marketing revenue, with consumer late payment fees increasing to $74.0 million in 2025 from $25.2 million in 2024 due to fee standardization and higher past-due order volumes.",
+    "basis": "stated in the 10-K MD&A",
+    "claim": "Consumer late-payment fees are a large and growing revenue source. They were $74.0 million in the latest full year, against $25.2 million the year before. Management attributes the rise to standardizing fees and to more orders becoming past due as volume grew.",
     "facts": [
      "P3"
     ],
     "quotes": [
-     "Consumer late payment fees totaled $74.0 million and $25.2 million for the years ended December 31, 2025 and 2024, respectively.",
-     "The increase in late payment fees was primarily driven by the standardizing of late payment fees along with a higher number of orders becoming past due as a result of GMV growth."
+     "Consumer late payment fees totaled $74.0 million and $25.2 million for the years ended December 31, 2025 and 2024, respectively."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in Item 1A and Item 7 of the FY2025 Form 10-K and Item 2 of the Q3 2026 Form 10-Q.",
-    "claim": "Total revenue is driven by platform transaction volume\u2014measured starting in the third quarter of 2026 as TTV, which reached $1,398,249 (table in thousands) in that quarter\u2014alongside active consumer engagement, new product adoption, and fourth-quarter holiday seasonality.",
+    "basis": "stated in the 10-K Item 1",
+    "claim": "The company also earns fees on long-term loans it refers to third-party lenders, without holding those loans or taking their credit risk.",
     "facts": [
-     "P2",
-     "P3",
+     "P1"
+    ],
+    "quotes": [
+     "We earn a fee from our lending collaborators for marketing and referring the potential consumers to them and processing applications using our proprietary underwriting analysis"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-Q MD&A",
+    "claim": "Transaction volume is the key volume driver. Total Transaction Volume was $1,398,249 (table in thousands), up 34.9% in the quarter. Management attributes the rise to more use of Anywhere and Premium subscriptions and to the launch of SezzleCash. The metric replaced GMV and now includes SezzleCash and Sezzle Send volume.",
+    "facts": [
      "P4"
     ],
     "quotes": [
-     "The increase in TTV was driven by increased usage of our Sezzle Anywhere and Sezzle Premium subscription products, as well as the launch of SezzleCash.",
+     "The increase in TTV was driven by increased usage of our Sezzle Anywhere and Sezzle Premium subscription products, as well as the launch of SezzleCash."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the earnings release, consistent with the income statement",
+    "claim": "Revenue is growing faster than volume. Total revenue was 42.6% higher at $166.5 million, and revenue as a share of TTV rose 60 basis points to 11.9% from 11.3%.",
+    "facts": [
+     "P7",
+     "F2"
+    ],
+    "quotes": [
+     "Total Revenue as a percentage of TTV expanded 60 basis points to 11.9% from 11.3% in 3Q25."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the income statement and 10-K MD&A",
+    "claim": "Credit losses are the largest single operating cost. The provision for credit losses was 37,666 (table in thousands) of total operating expenses of 102,252 in the quarter. Sezzle absorbs the losses on credit it extends.",
+    "facts": [
+     "F2",
+     "P3"
+    ],
+    "quotes": [
+     "as we absorb the costs of all credit losses on the credit we extend to our consumers"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the earnings release",
+    "claim": "The provision for credit losses fell to 2.7% of TTV from 3.1% a year earlier. Management's full-year target is now approximately 2.5% of TTV.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "The Provision for Credit Losses eased to 2.7% of TTV from 3.1% in 3Q25"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-Q MD&A",
+    "claim": "Revenue and costs are seasonal. The fourth quarter is historically the strongest for revenue and volume, and it brings higher charge-offs.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
      "Total revenue and TTV in the fourth quarter have historically been strongest for us, in line with consumers generally spending more during the holiday shopping season."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the Consolidated Statements of Operations in the Q3 2026 Form 10-Q and Form 8-K earnings release.",
-    "claim": "For the first nine months of 2026, total revenue reached $451,725 (table in thousands) compared with $320,410 (table in thousands) in the prior-year period.",
+    "basis": "stated in the income statement and MD&A",
+    "claim": "Other operating costs are payment processing and related transaction expense, personnel, technology and data, and marketing. Quarterly marketing was 15,893 (table in thousands) against 8,775 a year earlier. Management links marketing to acquiring consumers and to growth in Active Consumers and Subscribers.",
     "facts": [
      "F2",
-     "P7"
-    ],
-    "quotes": [
-     "Total revenue | $166,503 | $116,796 | $451,725 | $320,410"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the Q3 2026 income statement and Item 7 of the FY2025 Form 10-K.",
-    "claim": "The provision for credit losses\u201481,949 in the first nine months of 2026 (table in thousands) and $89,298 in 2025 (table in thousands)\u2014is a major operating expense driven by transaction volume, underwriting adjustments, holiday seasonality, and macroeconomic conditions.",
-    "facts": [
-     "F2",
-     "P2",
      "P3",
      "P4"
     ],
     "quotes": [
-     "The provision for credit losses is a significant component of our operating expenses, and excessive exposure to consumer repayment failure may impact our results of operations.",
-     "Of the $34.3 million increase when comparing the years ended December 31, 2025 and 2024, approximately $30.3 million was attributable to the increase in GMV."
+     "The increase in marketing, advertising, and tradeshow costs was from expanding initiatives to promote consumer acquisition and co-market the Sezzle brand."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the Q3 2026 income statement and Item 7 of the FY2025 Form 10-K.",
-    "claim": "Transaction expense\u201457,600 in the first nine months of 2026 (table in thousands) and $65,961 in 2025 (table in thousands)\u2014consists primarily of third-party payment processing fees moved by transaction volume and processing efficiency, plus affiliate fees and consumer communications.",
+    "basis": "stated in the income statement",
+    "claim": "Revenue is outgrowing operating costs, which widens margins. Quarterly operating income was 64,251 (table in thousands) on revenue of 166,503, and net income was 47,825.",
     "facts": [
-     "F2",
-     "P3"
+     "F2"
     ],
-    "quotes": [
-     "Transaction expense primarily comprises processing fees paid to third parties to process debit, credit and ACH payments received from consumers, merchant affiliate program and partnership fees, and consumer communication costs.",
-     "GMV growth outpaced the increase in payment processing expenses as a result of more efficient processing strategies in place in the current year."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the Q3 2026 income statement and Item 7 of the FY2025 Form 10-K.",
-    "claim": "Remaining operating expenses in the first nine months of 2026 (table in thousands) comprised marketing, advertising, and tradeshows of 46,535, personnel of 46,196, third-party technology and data of 15,818, and general and administrative of 15,379, driven by consumer acquisition, platform scaling, and strategic projects.",
+    "basis": "stated in the MD&A and earnings release",
+    "claim": "Receivables are funded mainly by a revolving credit facility, not by equity. The company had $104.0 million outstanding on a $300.0 million facility at quarter end. Net interest expense was 2,781 (table in thousands) in the quarter.",
     "facts": [
-     "F2",
-     "P3"
-    ],
-    "quotes": [
-     "The increase in marketing, advertising, and tradeshow costs was from expanding initiatives to promote consumer acquisition and co-market the Sezzle brand.",
-     "The increase was primarily from higher professional service fees related to corporate strategic projects, consisting of costs related to the ongoing support for the antitrust litigation, our evaluation of a potential bank charter, and general capital markets exploration."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the Q3 2026 balance sheet and income statement, Item 1A, and Item 7 of the FY2025 Form 10-K.",
-    "claim": "Because Sezzle pays merchants upfront before collecting consumer installments, it funds receivables through a SOFR-based revolving line of credit (102,178 net in the 2026 third-quarter balance sheet, table in thousands) and a fixed-rate Delayed Settlement Incentive Program, driving net interest expense of (9,046) in the first nine months of 2026 (table in thousands).",
-    "facts": [
-     "F1",
-     "F2",
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "Our business model involves paying merchants for goods upon a consumer\u2019s purchase (less merchant processing fees) before we have received the full payment of the goods from a consumer utilizing the Sezzle Platform.",
-     "We incur interest expense on a continuous basis as a result of draws on our revolving line of credit to fund consumer notes receivable as well as our Delayed Settlement Incentive Program, whereby merchants may delay their payments owed by us in exchange for daily incentive payments."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Item 1A of the FY2025 Form 10-K and Item 2 and Part II Item 1A of the Q3 2026 Form 10-Q.",
-    "claim": "Competitive pressure for large merchants can compress merchant fees or require merchant incentives, while changing BNPL regulations and potential operation of Sezzle Bank, N.A. (applied for in October 2026) could increase compliance, operational, and capital costs.",
-    "facts": [
-     "P2",
      "P4",
+     "P7",
+     "F2"
+    ],
+    "quotes": [
+     "We primarily rely on revolving credit facilities to fund our receivables over time, and do not currently require additional equity contributions to directly fund product growth.",
+     "The Company had $104.0 million outstanding on its $300.0 million credit facility as of quarter end."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the earnings release and 10-Q; amendment detail from a secondary news report",
+    "claim": "The product set is widening. SezzleCash (cash advances) and Sezzle Send (peer-to-peer transfers) are new. WebBank originates and holds eligible SezzleCash and Sezzle Send loans off Sezzle's balance sheet, and a press report says amendments raised the initial retention threshold from $30.0 million to $150.0 million.",
+    "facts": [
+     "P4",
+     "P7",
+     "N1"
+    ],
+    "quotes": [
+     "WebBank originates and holds eligible SezzleCash and Sezzle Send loans off the Company's balance sheet",
+     "The amendments increased the initial retention threshold for SezzleCash and Sezzle Send loans retained by WebBank from $30.0 million to $150.0 million"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-Q risk factors",
+    "claim": "Sezzle has applied for a national bank charter and deposit insurance. The bank cannot operate until approved, and until then Sezzle relies on its existing bank partners. The application could change the funding and origination model but also adds cost and regulatory burden.",
+    "facts": [
      "P5"
     ],
     "quotes": [
-     "Competition, particularly for large or high-volume merchants, may require us to reduce merchant fees, increase incentives or otherwise modify our pricing.",
-     "Establishing and operating the Bank will require us to contribute significant capital to the Bank and is likely to result in other new costs, which may be significant and could reduce or offset some or all of the anticipated benefits of the bank charter."
+     "The Bank will not commence operations unless and until all required approvals are received and any conditions are satisfied, and until then we will continue to rely on our existing bank partner relationships."
     ],
     "support": "supported"
    }
   ],
   "competitive_position": [
    {
-    "basis": "stated in the cited item (10-K Item 1 citing internal order data)",
-    "claim": "Sezzle targets tech-savvy Gen Z and Millennial consumers (ages 18\u201348), who accounted for approximately 81% of ordering consumers in 2025.",
+    "basis": "Stated in the earnings release; revenue also matches the 10-Q income statement.",
+    "claim": "Growth is running ahead of volume: third-quarter total revenue rose 42.6% to $166.5 million, while total transaction volume grew 34.9%.",
     "facts": [
-     "P1"
+     "P7",
+     "F2"
     ],
     "quotes": [
-     "We focus on a young consumer base that is tech-savvy; approximately 81% of our consumers who placed orders during the year ended December 31, 2025 were comprised of the Gen Z and Millennial generations (ages 18\u201348)."
+     "Total Revenue grew 42.6% YoY to a record $166.5 million, outpacing TTV growth by 7.7 percentage points"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items (10-K Item 1 and Item 7)",
-    "claim": "Sezzle focuses on the United States and Canada while winding down and exiting operations in India and certain European countries.",
+    "basis": "Stated in the earnings release; consistent with the 10-Q income statement.",
+    "claim": "The company's economics are strong. Third-quarter operating income grew 80.7% to $64.3 million, an operating margin of 38.6%.",
     "facts": [
-     "P1",
-     "P3"
+     "P7",
+     "F2"
     ],
     "quotes": [
-     "We operate in the United States and Canada, and are currently winding down and exiting operations in India and certain countries in Europe."
+     "Operating Income grew 80.7% YoY to $64.3 million, nearly twice the rate of Total Revenue growth."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (10-K Item 1)",
-    "claim": "Sezzle views its Delaware public benefit corporation status as a competitive differentiator in a crowded industry.",
+    "basis": "Stated in the 10-Q MD&A, the earnings release and the 10-K risk factors.",
+    "claim": "The subscription base is a core differentiator. Active Subscribers reached 955 thousand, up from 670 thousand at year-end (table in thousands), and the company says subscription products drove the transaction volume increase.",
     "facts": [
-     "P1"
+     "P4",
+     "P7",
+     "P2"
     ],
     "quotes": [
-     "public benefit corporation status is a clear differentiator in an increasingly growing, and sometimes crowded, industry;"
+     "The increase in TTV was driven by increased usage of our Sezzle Anywhere and Sezzle Premium subscription products, as well as the launch of SezzleCash."
     ],
-    "support": "supported"
+    "support": "number_not_listed"
    },
    {
-    "basis": "stated in the cited items (10-K Item 1 and Item 7)",
-    "claim": "Through the Visa-licensed Sezzle Virtual Card, paid subscriptions, and Sezzle On-Demand, consumers can use Sezzle online and in-store even at non-integrated merchants.",
+    "basis": "Stated in the earnings release and the balance sheet; the seasonality caveat is stated in the 10-Q.",
+    "claim": "Credit performance has improved on the company's own measure. The provision for credit losses eased to 2.7% of transaction volume from 3.1%. The allowance on notes receivable still grew as the book grew.",
     "facts": [
-     "P1",
-     "P3"
-    ],
-    "quotes": [
-     "The Sezzle Virtual Card, issued by WebBank pursuant to a license from Visa U.S.A Inc., allows consumers to use the Sezzle Platform with merchants in-store and online, including merchants that are not directly-integrated with Sezzle."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items (10-K Item 1, 10-K Item 7, and 10-Q Item 2)",
-    "claim": "Sezzle attracts merchants by paying transaction values upfront net of processing fees while assuming all consumer payment processing, fraud, and default costs.",
-    "facts": [
-     "P1",
-     "P3",
+     "P7",
+     "F1",
      "P4"
     ],
     "quotes": [
-     "We generally pay our merchants the full transaction value upfront, net of the merchant processing fee owed to us, and assume all costs associated with consumer payment processing, fraud, and payment default."
+     "The Provision for Credit Losses eased to 2.7% of TTV from 3.1% in 3Q25"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items (10-K Item 1, 10-Q Item 2, and August 2026 Form 8-K)",
-    "claim": "Sezzle broadened its ecosystem in 2025 and 2026 beyond point-of-sale installments into a stored-value wallet, mobile phone service, cash advances, and peer-to-peer transfers.",
-    "facts": [
-     "P1",
-     "P4",
-     "P10"
-    ],
-    "quotes": [
-     "In 2025, we launched price comparison, the Rewards tab, and Sezzle Balance.",
-     "In 2026, we launched Sezzle Mobile, SezzleCash, and Sezzle Send."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items (10-K Item 1 and August 2026 Form 8-K)",
-    "claim": "WebBank acts as exclusive originator of Sezzle's consumer installment loans and cash advances and retains SezzleCash and Sezzle Send loans on its balance sheet up to an initial $30.0 million threshold.",
-    "facts": [
-     "P1",
-     "P10"
-    ],
-    "quotes": [
-     "WebBank remains the exclusive originator of the consumer installment loans offered in connection with the Company\u2019s products and will serve as the exclusive originator of the cash advance products marketed and serviced by the Company, in each case subject to limited exceptions.",
-     "WebBank will originate and fund the loans for both products and, in contrast to the sale structure applicable to the Company\u2019s existing products, will retain those loans on its balance sheet to maturity, up to an aggregate retention threshold initially set at $30.0 million, and certain other exceptions."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items (10-K Item 7, 10-Q Item 2, and Q3 2026 earnings release)",
-    "claim": "Platform transaction volume grew 55.1% in 2025 to $3,940,422 (table in thousands) in GMV and rose 34.9% YoY in the third quarter of 2026 to $1,398,249 (table in thousands) in TTV, with quarterly transaction frequency reaching 7.8x.",
-    "facts": [
-     "P3",
-     "P4",
-     "P7"
-    ],
-    "quotes": [
-     "The increase in TTV was driven by increased usage of our Sezzle Anywhere and Sezzle Premium subscription products, as well as the launch of SezzleCash.",
-     "Average quarterly transaction3 frequency rose to a Company high of 7.8x from 6.5x in the prior comparable period."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items (10-K Item 1A, 10-Q Item 2, and Q3 2026 earnings release)",
-    "claim": "Active Subscribers grew 68.1% YoY to 955,000 in 2026, while paid subscriptions accounted for 22% of total revenue in 2025.",
-    "facts": [
-     "P2",
-     "P4",
-     "P7"
-    ],
-    "quotes": [
-     "Active Subscribers4 grew 68.1% YoY to 955,000 (rounded to the nearest thousand).",
-     "For the year ended December 31, 2025, we derived 22% of our revenue from paid subscriptions and we expect subscription revenue to represent a key component of our total revenue in the future."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items (10-Q income statement and Q3 2026 earnings release)",
-    "claim": "Total revenue increased 42.6% YoY to $166,503 (table in thousands) in the third quarter of 2026, with operating income margin reaching 38.6% and total revenue as a percentage of TTV expanding to 11.9%.",
+    "basis": "Stated in the income statement and the 10-Q MD&A.",
+    "claim": "The company spends heavily on marketing to acquire consumers. Third-quarter marketing, advertising and tradeshows expense was 15,893 against 8,775 a year earlier (table in thousands), and the company says acquiring consumers is costly.",
     "facts": [
      "F2",
+     "P4",
      "P7"
     ],
     "quotes": [
-     "Total Revenue increased 42.6% YoY to a record $166.5 million, exceeding TTV growth by 7.7 percentage points.",
-     "Total Revenue as a percentage of TTV expanded 60 basis points to 11.9% from 11.3% in 3Q25."
+     "It is costly for us to acquire consumers"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (10-K Item 1A Risk Factors)",
-    "claim": "Sezzle faces intense competition in an industry with low barriers to entry against substantially larger banks, card networks, technology firms, and fintech lenders.",
+    "basis": "Stated in the 10-K risk factors.",
+    "claim": "Competition is a named threat. The company describes a low-barrier industry in which some rivals are much larger and better resourced.",
     "facts": [
      "P2"
     ],
@@ -842,938 +822,850 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (10-K Item 1A Risk Factors)",
-    "claim": "Competition for large or high-volume merchants pressures Sezzle to cut merchant fees or offer upfront cash payments, rebates, and marketing incentives under multi-year contracts.",
+    "basis": "Stated in the 10-K risk factors.",
+    "claim": "Merchant fee pressure is a named threat, especially from larger merchants. The company may have to give incentives or adjust pricing to keep them.",
     "facts": [
      "P2"
     ],
     "quotes": [
-     "Competition, particularly for large or high-volume merchants, may require us to reduce merchant fees, increase incentives or otherwise modify our pricing.",
-     "These merchant partnership cost structures may not be cost-effective for us and we cannot assure you that the revenue we generate from the merchants we acquire will ultimately exceed the cost of adding them to our platform."
+     "We face intense competitive pressure on the fees we charge our merchants, particularly our larger merchants."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items (10-K Item 1A and Item 7)",
-    "claim": "Competitors could replicate or undercut Sezzle's paid subscription benefits, while costly consumer acquisition and high turnover could raise overhead expenses.",
+    "basis": "Stated in the 10-Q risk factor update, the 10-K and the earnings release.",
+    "claim": "The business depends on bank partners and a credit facility. The company is applying for a national bank charter and has said it will rely on existing bank partners until any bank opens.",
     "facts": [
+     "P5",
+     "P1",
+     "P7"
+    ],
+    "quotes": [
+     "The Bank will not commence operations unless and until all required approvals are received and any conditions are satisfied, and until then we will continue to rely on our existing bank partner relationships.",
+     "A substantial majority of the short-term credit products available on the Sezzle Platform are originated by our originating bank partner, WebBank"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Retention arrangement stated in the earnings release; the amendment figures come from a secondary press report.",
+    "claim": "WebBank's role in newer products is growing. A secondary press report says amendments raised the initial amount of SezzleCash and Sezzle Send loans WebBank retains from $30.0 million to $150.0 million.",
+    "facts": [
+     "N1",
+     "P7"
+    ],
+    "quotes": [
+     "The amendments increased the initial retention threshold for SezzleCash and Sezzle Send loans retained by WebBank from $30.0 million to $150.0 million, and raised the maximum to which WebBank may increase it from $150.0 million to $500.0 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Maturity and size from the 10-K; the later size is stated in the release. That the facility was amended is inferred from the differing figures.",
+    "claim": "The company has a funding dependency. It had $104.0 million outstanding on a $300.0 million credit facility, and the 10-K flagged refinancing risk.",
+    "facts": [
+     "P7",
      "P2",
-     "P3"
+     "F1"
     ],
     "quotes": [
-     "In addition, we operate in a highly competitive environment in which competitors may introduce similar subscription products at lower prices, bundle comparable benefits with other services, or offer more extensive or differentiated benefits that consumers find more attractive.",
-     "The acquisition of new consumers is costly and high turnover in our consumer base could result in higher than anticipated overhead costs."
+     "Our current lending facility matures on April 19, 2027."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items (10-Q income statement, 10-K Item 1A, and 10-K Item 7)",
-    "claim": "Because Sezzle's loans are unsecured and uncollateralized, weaker economic conditions or looser underwriting can raise credit losses, with provision for credit losses reaching 81,949 (table in thousands) in the first nine months of 2026.",
+    "basis": "Stated in the cash flow statement; the link to funding capacity is inferred.",
+    "claim": "Internal cash generation supports the position. Nine-month operating cash flow was 227,930 against 139,274, and the company repurchased 39,360 of stock (table in thousands).",
     "facts": [
-     "F2",
-     "P2",
-     "P3"
+     "F3",
+     "F1"
     ],
-    "quotes": [
-     "Personal loans facilitated through our platform are not secured by any collateral, not guaranteed or insured by any third party, and not backed by any governmental authority in any way.",
-     "In weaker economic environments, consumers may have less disposable income to spend and so may be less likely to purchase merchandise by utilizing our services."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items (10-K Item 1A and 10-Q balance sheet)",
-    "claim": "Paying merchants upfront makes Sezzle reliant on its $225.0 million revolving credit facility, whose borrowing capacity fluctuates with pledged consumer notes receivable.",
+    "basis": "Stated in the 10-Q, the release and a secondary press article.",
+    "claim": "The company is broadening its product set to defend and extend its position. It launched Sezzle Mobile, SezzleCash and Sezzle Send, and a soft launch of Sezzle Anywhere in Canada has drawn more than 18,000 shoppers.",
     "facts": [
-     "F1",
-     "P2"
+     "P4",
+     "P7",
+     "N2"
     ],
     "quotes": [
-     "Our existing $225.0 million revolving credit facility is secured by our consumer notes receivable we choose to pledge and is subject to certain operating covenants.",
-     "Thus, a significant portion of our funding capacity is in part dependent on our accounts receivable, which can be volatile and, at times, at levels low enough to result in our inability to draw down on a portion of our credit facility."
+     "In 2026, we launched Sezzle Mobile, SezzleCash, and Sezzle Send.",
+     "Since a soft launch in October 2026, more than 18,000 Canadian shoppers have joined Sezzle Anywhere, according to the company, and subscribers have made purchases at more than 10,000 merchants."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items (10-K Item 1A and 10-Q Item 2)",
-    "claim": "Increasing BNPL scrutiny by U.S. state regulators and attorneys general, alongside potential federal policy shifts, could raise compliance costs, restrict operations, or encourage new entrants via deregulation.",
+    "basis": "Stated in the 10-K risk factors and the 10-Q MD&A.",
+    "claim": "Regulatory change is a named threat. The BNPL industry faces increased regulatory scrutiny, and state regulators are increasing their focus on BNPL providers.",
     "facts": [
      "P2",
      "P4"
     ],
     "quotes": [
-     "The BNPL industry has become subject to increased regulatory scrutiny, and our failure to manage our business to comply with new regulations would materially and adversely affect our business, results of operations and financial condition.",
-     "In addition, deregulation of our industry, including as a result of policies adopted by the new administration, may encourage additional market entrants."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (10-Q Part II Item 1A Risk Factors)",
-    "claim": "Sezzle's 2026 applications for a de novo national bank charter and FDIC deposit insurance may be denied, delayed, or conditioned, and would add significant capital and compliance costs if approved.",
-    "facts": [
-     "P5"
-    ],
-    "quotes": [
-     "On October 22, 2026, we submitted an application to the Office of the Comptroller of the Currency (the \u201cOCC\u201d) to charter a de novo national bank, Sezzle Bank, N.A. (the \u201cBank\u201d), and an application to the Federal Deposit Insurance Corporation (the \u201cFDIC\u201d) for deposit insurance.",
-     "Our applications may be denied, regulatory approval may be delayed or subject to conditions that we are unable or unwilling to satisfy, and there may be changes in applicable laws, regulatory policy, or supervisory expectations, including as a result of changes in agency priorities, that affect the review of our applications or the Bank\u2019s operations."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (10-K Item 1A Risk Factors)",
-    "claim": "Viral social media complaints, boycotts, or negative publicity at partner merchants could rapidly damage Sezzle's brand and reduce platform usage.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "The use of social media by us and our consumers accelerates and amplifies our reputational risks in ways we may not be able to directly control or effectively manage, including by giving users the ability to more effectively organize collective actions such as boycotts, coordinated complaint campaigns and other brand-damaging behaviors.",
-     "Moreover, because our brand is directly associated with the brands of so many other companies by virtue of our business model and the integration of our platform with those of our partner merchants, there is a risk that we could be adversely affected by negative publicity that our partner merchants experience which is beyond our control."
+     "while state regulators and attorneys general have increased, and may continue to increase, their focus on BNPL providers",
+     "The BNPL industry has become subject to increased regulatory scrutiny, and our failure to manage our business to comply with new regulations would materially and adversely affect our business, results of operations and financial condition."
     ],
     "support": "supported"
    }
   ],
   "financial_health": [
    {
-    "basis": "Stated directly in the unaudited Consolidated Balance Sheets in [F1].",
-    "claim": "As of Sep. 30, 2026, Sezzle held $ 70,142 in cash and cash equivalents (including $19,610 held by its VIE), 4,348 in current restricted cash (including $4,305 held by its VIE), and 33,374 in non-current restricted cash (table in thousands), compared with $ 64,054, 8,413, and 30,134 (table in thousands) as of Dec. 31, 2025.",
+    "basis": "stated in the balance sheet",
+    "claim": "Unrestricted cash and equivalents were 70,142 (table in thousands) at the latest balance sheet date, up from 64,054 at year-end 2025. Restricted cash adds 4,348 current and 33,374 non-current.",
     "facts": [
      "F1"
     ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cash flow statement and the earnings release",
+    "claim": "Total cash, cash equivalents and restricted cash was 107,864 (table in thousands), of which the company says 37.7 million was restricted. It was 134,656 a year earlier.",
+    "facts": [
+     "F3",
+     "P7"
+    ],
     "quotes": [
-     "Cash and cash equivalents, including amounts held by variable interest entity (\u201cVIE\u201d) of $19,610 and $25,921, respectively | $ 70,142 | $ 64,054",
-     "Restricted cash, current, including amounts held by VIE of $4,305 and $8,245, respectively | 4,348 | 8,413",
-     "Restricted cash, non-current | 33,374 | 30,134"
+     "As of September 30, 2026, Sezzle had $107.9 million of cash, cash equivalents, and restricted cash, $37.7 million of which was restricted."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the unaudited Consolidated Balance Sheets in [F1].",
-    "claim": "As of Sep. 30, 2026, total current assets were 427,740\u2014dominated by net notes receivable of 315,918 (including $286,275 held by the VIE) after an allowance for credit losses of (39,611)\u2014compared with total current liabilities of 101,500 (table in thousands).",
+    "basis": "stated in the balance sheet; the receivable-to-liquidity link is inferred",
+    "claim": "Short-term liquidity looks ample on the balance sheet. Total current assets were 427,740 against total current liabilities of 101,500 (table in thousands). Merchant accounts payable of 56,277 is the largest current liability.",
     "facts": [
      "F1"
     ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the balance sheet; that the line is the only debt is inferred from the balance sheet lines shown",
+    "claim": "Leverage is modest and falling. The line of credit was 102,178 (table in thousands), down from 139,991 at year-end 2025. Total liabilities fell to 203,949 from 230,418 while stockholders' equity rose to 277,679 from 169,811.",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the earnings release and the 10-K; the two figures come from different dates",
+    "claim": "The company reports $104.0 million outstanding on a $300.0 million credit facility at quarter end. The 10-K described an existing $225.0 million revolving facility.",
+    "facts": [
+     "P7",
+     "P2"
+    ],
     "quotes": [
-     "Allowance for credit losses | (39,611) | (28,505)",
-     "Notes receivable, net, including amounts held by VIE of $286,275 and $237,062, respectively | 315,918 | 254,895",
-     "Total current assets | 427,740 | 351,864",
-     "Total current liabilities | 101,500 | 89,766"
+     "The Company had $104.0 million outstanding on its $300.0 million credit facility as of quarter end.",
+     "Our existing $225.0 million revolving credit facility is secured by our consumer notes receivable we choose to pledge and is subject to certain operating covenants."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in [P2], [P5], and [P10].",
-    "claim": "Sezzle pays merchants upfront before collecting consumer installments, creating ongoing working-capital needs, while its August 2026 amended WebBank agreements raised its minimum tangible net worth covenant from $12.0 million to $100.0 million and its October 2026 national bank charter application will require significant capital contributions if approved.",
+    "basis": "stated in the cash flow statement",
+    "claim": "Operating cash flow was 227,930 over nine months (table in thousands), up from 139,274 a year earlier. That is well above net income of 139,893.",
+    "facts": [
+     "F3",
+     "F2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred from the cash flow statement classification and balance sheet; seasonality is stated in the filings",
+    "claim": "The quality of cash generation depends on credit losses and receivable funding. Purchases and originations of notes receivable, net of repayments, took 142,332 in investing cash flow. The receivable balance grew to 355,529 and the allowance rose to 39,611 from 28,505.",
+    "facts": [
+     "F3",
+     "F1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cash flow statement; the funding link is inferred",
+    "claim": "Financing cash flow was a net outflow of 76,720. The company paid down the line by 172,260 against drawings of 135,000 and repurchased stock for 39,360. Cash and restricted cash rose by only 5,619.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the supplementary cash flow disclosures and the income statement",
+    "claim": "Cash interest paid was 11,828 and cash income taxes paid were 47,282 over nine months. Net interest expense in the income statement was 9,046.",
+    "facts": [
+     "F3",
+     "F2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "maturity date stated in the 10-K; the possible extension is inferred from the balance sheet classification and the issuance costs",
+    "claim": "The 10-K says the current lending facility matures on April 19, 2027. The 10-Q balance sheet shows the line of credit as non-current. Debt issuance costs paid rose to 1,163 from 10, which may point to an amendment or extension, but the evidence does not state a new maturity.",
     "facts": [
      "P2",
-     "P5",
-     "P10"
-    ],
-    "quotes": [
-     "Our business model involves paying merchants for goods upon a consumer\u2019s purchase (less merchant processing fees) before we have received the full payment of the goods from a consumer utilizing the Sezzle Platform.",
-     "In addition to the foregoing, the Second Amended Bank Program Agreements, among other things, amend certain of the Company\u2019s covenants, including increasing the minimum tangible net worth the Company is required to maintain from $12.0 million to $100.0 million, and add termination events for judgments, fines or penalties against the Company in excess of a specified threshold and for breaches of the Program\u2019s financial covenants.",
-     "Establishing and operating the Bank will require us to contribute significant capital to the Bank and is likely to result in other new costs, which may be significant and could reduce or offset some or all of the anticipated benefits of the bank charter."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the unaudited Consolidated Balance Sheets in [F1].",
-    "claim": "As of Sep. 30, 2026, Sezzle's debt consisted of its VIE-held line of credit of 102,178 (net of unamortized debt issuance costs of $1,822) and non-current operating lease liabilities of 271, down from 139,991 and 661 as of Dec. 31, 2025, while total stockholders' equity rose from 169,811 to 277,679 and total liabilities declined from 230,418 to 203,949 (table in thousands).",
-    "facts": [
-     "F1"
-    ],
-    "quotes": [
-     "Operating lease liabilities | 271 | 661",
-     "Line of credit, net of unamortized debt issuance costs of $1,822 and $1,268, respectively, held by VIE | 102,178 | 139,991",
-     "Total Liabilities | 203,949 | 230,418",
-     "Total Stockholders' Equity | 277,679 | 169,811"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the Consolidated Statements of Operations in [F2] and MD&A in [P3].",
-    "claim": "For the nine months ended Sep. 30, 2026, net interest expense was (9,046) against operating income of 188,248 (compared with (10,338) against 121,542 in the prior-year period, table in thousands), reflecting SOFR-based line-of-credit borrowings and fixed-rate daily incentives under the Delayed Settlement Incentive Program.",
-    "facts": [
-     "F2",
-     "P3"
-    ],
-    "quotes": [
-     "Operating Income | 64,251 | 35,561 | 188,248 | 121,542",
-     "Net interest expense | (2,781) | (3,923) | (9,046) | (10,338)",
-     "The interest paid on borrowings under our line of credit is based on SOFR.",
-     "Daily incentives paid to merchants under the Delayed Settlement Incentive Program are based on a fixed interest rate."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the unaudited Consolidated Statements of Cash Flows in [F3].",
-    "claim": "Sezzle generated 227,930 in net cash provided from operating activities during the nine months ended Sep. 30, 2026, up from 139,274 in the nine months ended Sep. 30, 2025, alongside net income of $ 139,893 versus $ 90,439 (table in thousands).",
-    "facts": [
+     "F1",
      "F3"
     ],
     "quotes": [
-     "Net income | $ 139,893 | $ 90,439",
-     "Net Cash Provided from Operating Activities | 227,930 | 139,274"
+     "Our current lending facility matures on April 19, 2027."
     ],
     "support": "supported"
    },
    {
-    "basis": "Inferred from the reconciliation and investing line items directly reported in [F3].",
-    "claim": "Operating cash flow of 227,930 exceeded net income of $ 139,893 in the nine months ended Sep. 30, 2026 primarily because the non-cash provision for credit losses of 81,949 is added back in operating activities, while net cash outflows to fund consumer receivables of (142,332) (versus (83,656) a year earlier) are classified inside net cash used for investing activities of (145,591) (table in thousands).",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [
-     "Provision for credit losses | 81,949 | 65,624",
-     "Purchases and originations of notes receivable, net of proceeds from repayments | (142,332) | (83,656)",
-     "Net Cash Used for Investing Activities | (145,591) | (85,759)"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the unaudited Consolidated Statements of Cash Flows in [F3].",
-    "claim": "During the nine months ended Sep. 30, 2026, Sezzle used (76,720) in financing activities\u2014making (172,260) in payments to its line of credit against 135,000 in proceeds and spending (39,360) to repurchase common stock\u2014producing a 5,619 net increase in cash, cash equivalents, and restricted cash to 107,864 (table in thousands).",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [
-     "Proceeds from line of credit | 135,000 | 105,800",
-     "Payments to line of credit | (172,260) | (92,800)",
-     "Repurchase of common stock | (39,360) | (34,630)",
-     "Net Cash Used for Financing Activities | (76,720) | (17,978)",
-     "Net increase in cash, cash equivalents, and restricted cash | 5,619 | 35,537",
-     "Cash, cash equivalents, and restricted cash, end of period | 107,864 | 134,656"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [F2], [P2], and [P3].",
-    "claim": "Sezzle's cash-generation profile relies substantially on consumer fees and subscriptions\u2014with 22% of revenue from paid subscriptions, $74.0 million in consumer late payment fees, and $131.9 million in transaction-income consumer fees in the year ended December 31, 2025\u2014alongside a credit-loss provision of 81,949 (table in thousands) in the nine months ended Sep. 30, 2026 (19.8% of total revenue in the year ended December 31, 2025).",
-    "facts": [
-     "F2",
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "For the year ended December 31, 2025, we derived 22% of our revenue from paid subscriptions and we expect subscription revenue to represent a key component of our total revenue in the future.",
-     "Transaction income also increased as a result of consumer fees, which totaled $131.9 million and $60.3 million for the years ended December 31, 2025 and 2024, respectively.",
-     "Consumer late payment fees totaled $74.0 million and $25.2 million for the years ended December 31, 2025 and 2024, respectively.",
-     "As a percentage of total revenue, the provision for credit losses was 19.8% and 20.3% for the years ended December 31, 2025 and 2024, respectively.",
-     "Provision for credit losses | 37,666 | 32,177 | 81,949 | 65,624"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Item 1A Risk Factors of the 2025 Form 10-K in [P2].",
-    "claim": "Per its 2025 Form 10-K, Sezzle's $225.0 million revolving credit facility matures on April 19, 2027, is secured by pledged consumer notes receivable, and is subject to operating covenants whose breach could trigger accelerated repayment or facility termination.",
+    "basis": "stated in the 10-K risk factors",
+    "claim": "The facility is secured by pledged consumer notes receivable and carries operating covenants. The company warns that borrowing capacity depends on receivable levels. It also has a shelf registration that can be used to issue equity or debt.",
     "facts": [
      "P2"
     ],
     "quotes": [
-     "Our current lending facility matures on April 19, 2027.",
-     "Our existing $225.0 million revolving credit facility is secured by our consumer notes receivable we choose to pledge and is subject to certain operating covenants.",
-     "If an event of default were to occur, we may be required to make repayments under our credit facility in advance of the relevant maturity dates and/or termination of the credit facility, which would limit our ability to utilize credit issuable under such facility and likely have an adverse impact on our business, results of operations and financial condition."
+     "Thus, a significant portion of our funding capacity is in part dependent on our accounts receivable, which can be volatile and, at times, at levels low enough to result in our inability to draw down on a portion of our credit facility."
     ],
-    "support": "number_not_listed"
+    "support": "supported"
    },
    {
-    "basis": "Inferred from combining balance-sheet and cash-paydown data in [F1] with funding disclosures in [P2], [P3], and [P10].",
-    "claim": "Sezzle can address its April 19, 2027 credit facility maturity through cash and short-term receivable recycling\u2014having reduced its net line of credit from 139,991 to 102,178 while holding $ 70,142 in cash and cash equivalents as of Sep. 30, 2026 (table in thousands)\u2014as well as facility extension or replacement, WebBank balance-sheet retention of SezzleCash and Sezzle Send loans (initially up to $30.0 million, expandable to $150.0 million), or equity or debt issuance under its November 13, 2024 Form S-3 shelf registration.",
+    "basis": "stated in the 10-Q risk factor; the capital amount is not given",
+    "claim": "A national bank charter application was filed, and the company says establishing the bank will require significant capital contributions. This is a possible future call on cash, with no amount given.",
     "facts": [
-     "F1",
-     "P2",
-     "P3",
-     "P10"
+     "P5",
+     "P7"
     ],
     "quotes": [
-     "Cash and cash equivalents, including amounts held by variable interest entity (\u201cVIE\u201d) of $19,610 and $25,921, respectively | $ 70,142 | $ 64,054",
-     "Line of credit, net of unamortized debt issuance costs of $1,822 and $1,268, respectively, held by VIE | 102,178 | 139,991",
-     "Due to the short-term nature of our products, we are able to recycle capital quickly and create a multiplier effect on our committed capital.",
-     "WebBank will originate and fund the loans for both products and, in contrast to the sale structure applicable to the Company\u2019s existing products, will retain those loans on its balance sheet to maturity, up to an aggregate retention threshold initially set at $30.0 million, and certain other exceptions.",
-     "WebBank may increase the retention threshold in its discretion, up to $150.0 million.",
-     "In addition, on November 13, 2024, we filed a shelf registration on Form S-3 (Registration No. 333-283206), which, subject to applicable SEC rules, can be utilized to issue equity or debt securities."
+     "Establishing and operating the Bank will require us to contribute significant capital to the Bank"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the earnings release; the amendment detail comes from a secondary press report",
+    "claim": "Newer products are partly funded off balance sheet. WebBank originates and holds eligible SezzleCash and Sezzle Send loans, and a press report says the retention threshold was raised from $30.0 million to $150.0 million.",
+    "facts": [
+     "P7",
+     "N1"
+    ],
+    "quotes": [
+     "WebBank originates and holds eligible SezzleCash and Sezzle Send loans off the Company's balance sheet"
     ],
     "support": "supported"
    }
   ],
   "growth_thesis": [
    {
-    "basis": "Stated directly in the Q3 2026 10-Q MD&A and earnings release.",
-    "claim": "Growth in transaction volume and revenue has been driven by paid subscription adoption, with Active Subscribers reaching 955,000 (up 68.1% YoY in the third quarter of 2026) and quarterly transaction frequency rising to 7.8x.",
+    "basis": "Stated in P4; the driver attribution is the company's own.",
+    "claim": "Transaction volume growth of 34.9% in the quarter is attributed to subscription product usage and the SezzleCash launch. It continues only if subscribers keep using Anywhere and Premium at checkout and SezzleCash keeps adding volume.",
     "facts": [
      "P4",
      "P7"
     ],
     "quotes": [
-     "Active Subscribers up 68.1% YoY to 955,000",
-     "Average quarterly transaction3 frequency rose to a Company high of 7.8x from 6.5x in the prior comparable period.",
      "The increase in TTV was driven by increased usage of our Sezzle Anywhere and Sezzle Premium subscription products, as well as the launch of SezzleCash."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 2025 10-K Risk Factors.",
-    "claim": "Continued subscription-driven growth requires retaining existing subscribers and attracting new ones by maintaining compelling subscription benefits and competitive pricing, as paid subscriptions generated 22% of 2025 revenue.",
+    "basis": "Stated in P7 and P4.",
+    "claim": "The subscriber base is the core growth engine. Active Subscribers reached 955,000, up 68.1% year on year.",
+    "facts": [
+     "P7",
+     "P4"
+    ],
+    "quotes": [
+     "Active Subscribers up 68.1% YoY to 955,000"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated as a risk in P2; the link to the current growth rate is inferred.",
+    "claim": "For subscriber growth to continue, retention and pricing must hold. The 10-K says subscription revenue growth depends on retaining and attracting subscribers, and that subscriptions were 22% of revenue in the prior fiscal year.",
     "facts": [
      "P2"
     ],
     "quotes": [
-     "For the year ended December 31, 2025, we derived 22% of our revenue from paid subscriptions and we expect subscription revenue to represent a key component of our total revenue in the future.",
-     "Subscriber growth and retention depends on the attractiveness, functionality, and relative value of the benefits included in our subscription products.",
-     "Increased competition could lead consumers to switch to competing subscription offerings or pressure us to modify our pricing or benefits structure."
+     "ability to grow subscription revenue depends on our ability to retain existing subscribers and attract new subscribers",
+     "we derived 22% of our revenue from paid subscriptions"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the Q3 2026 10-Q MD&A and earnings release.",
-    "claim": "New product launches in 2026\u2014specifically Sezzle Mobile, SezzleCash, and Sezzle Send\u2014alongside 2025 platform additions are expanding Total Transaction Volume, which reached $1.4 billion in the third quarter of 2026 (up 34.9% YoY).",
+    "basis": "The ratio is stated in P7. The mechanism comes from P3 for the prior year and is inferred for the current quarter.",
+    "claim": "Revenue is growing faster than volume. Revenue grew 42.6% against TTV growth of 34.9%, and revenue as a share of TTV rose to 11.9% from 11.3%. For this to continue, the higher fee and subscription yield per dollar of volume must persist.",
     "facts": [
-     "P4",
-     "P7"
+     "P7",
+     "F2"
     ],
     "quotes": [
-     "In 2026, we launched Sezzle Mobile, SezzleCash, and Sezzle Send.",
-     "Total Transaction Volume1 (TTV) reached $1.4 billion, representing 34.9% YoY growth",
-     "SezzleCash is showing encouraging results, bringing new Subscribers onto the platform, many of whom subsequently shop with Anywhere at checkout."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "Stated directly in the 2025 10-K Risk Factors and August 12, 2026 Form 8-K.",
-    "claim": "Continued growth from new products requires upfront expenditures to achieve timely adoption and revenue, and for SezzleCash and Sezzle Send depends on WebBank retaining loans up to an initial $30.0 million threshold (expandable up to $150.0 million) and Sezzle maintaining $100.0 million in minimum tangible net worth.",
-    "facts": [
-     "P2",
-     "P10"
-    ],
-    "quotes": [
-     "These investments may increase our technology, regulatory, compliance, capital, and marketing costs, and may not generate the corresponding revenue, transaction volume, consumer adoption, or funding efficiencies at the levels or within the timeframes we anticipate, which could adversely affect our profitability.",
-     "WebBank will originate and fund the loans for both products and, in contrast to the sale structure applicable to the Company\u2019s existing products, will retain those loans on its balance sheet to maturity, up to an aggregate retention threshold initially set at $30.0 million, and certain other exceptions.",
-     "WebBank may increase the retention threshold in its discretion, up to $150.0 million.",
-     "In addition to the foregoing, the Second Amended Bank Program Agreements, among other things, amend certain of the Company\u2019s covenants, including increasing the minimum tangible net worth the Company is required to maintain from $12.0 million to $100.0 million, and add termination events for judgments, fines or penalties against the Company in excess of a specified threshold and for breaches of the Program\u2019s financial covenants."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 2025 10-K MD&A, Q3 2026 10-Q MD&A, and Q3 2026 income statement.",
-    "claim": "Expanded marketing and advertising spending\u2014up 230.5% in 2025 to $32,191 (table in thousands) and reaching 46,535 (table in thousands) in the nine months ended September 30, 2026\u2014has driven Active Consumers up 3.9% from year-end 2025 to 3,169 (table in thousands).",
-    "facts": [
-     "F2",
-     "P3",
-     "P4",
-     "P7"
-    ],
-    "quotes": [
-     "The increase in marketing, advertising, and tradeshow costs was from expanding initiatives to promote consumer acquisition and co-market the Sezzle brand.",
-     "The increase in Active Consumers and Active Subscribers is attributed to increased marketing and advertising initiatives, as well as new product releases."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the Q3 2026 10-Q MD&A and 2025 10-K Risk Factors.",
-    "claim": "For consumer-driven growth to continue, Sezzle must acquire and retain consumers cost-effectively while monetizing engaged users, because consumer acquisition is costly and high turnover raises overhead.",
-    "facts": [
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "It is costly for us to acquire consumers; therefore, we aim to provide offerings to our consumers that keep them engaged within our ecosystem, such as our in-app product marketplace, price comparison feature, Payment Streaks, Earn tab, and Sezzle Up.",
-     "High turnover in our consumer base could result in higher than anticipated overhead costs.",
-     "There is a risk that we may be unable to successfully monetize consumers who actively engage with the Sezzle Platform, which could adversely impact our results of operations."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the Q3 2026 earnings release and 2025 10-K MD&A.",
-    "claim": "Revenue growth has outpaced transaction volume growth through higher monetization, with Total Revenue as a share of TTV rising from 11.3% to 11.9% YoY and Total Revenue growing 42.6% YoY to $166.5 million in the third quarter of 2026.",
-    "facts": [
-     "P3",
-     "P7"
-    ],
-    "quotes": [
-     "Total Revenue increased 42.6% YoY to a record $166.5 million, exceeding TTV growth by 7.7 percentage points.",
      "Total Revenue as a percentage of TTV expanded 60 basis points to 11.9% from 11.3% in 3Q25."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 2025 10-K Risk Factors and Q3 2026 10-Q MD&A.",
-    "claim": "Sustaining fee and take-rate monetization requires avoiding restrictive BNPL or consumer-credit regulations and state enforcement actions, as well as avoiding competitive pressure that forces fee reductions or merchant incentives.",
+    "basis": "Amount and attribution stated in P3; its continuation is inferred.",
+    "claim": "Fee standardization under the bank partnership was a driver of the prior year's consumer fee growth. It is sustainable only if regulators and the competitive environment allow current fee levels.",
     "facts": [
-     "P2",
+     "P3",
+     "P2"
+    ],
+    "quotes": [
+     "the standardization of consumer fees stemming from our strategic bank partnership",
+     "Regulators in various jurisdictions in which we operate are showing increasing attention and scrutiny of BNPL arrangements."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated in F2 and P7; the leverage reading is inferred.",
+    "claim": "Operating leverage, helped by lower credit and transaction costs, lifted profit. Operating income rose to 64,251 from 35,561 (table in thousands), and the provision for credit losses eased to 2.7% of TTV from 3.1%. Margins hold only if credit performance holds.",
+    "facts": [
+     "F2",
+     "P7"
+    ],
+    "quotes": [
+     "The Provision for Credit Losses eased to 2.7% of TTV from 3.1% in 3Q25"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P4 and F1; the link between receivables growth and risk is inferred.",
+    "claim": "Credit quality is a condition for continued growth. The company bears all credit losses on the credit it extends, and the fourth quarter typically brings higher charge-offs.",
+    "facts": [
+     "P4",
+     "F1"
+    ],
+    "quotes": [
+     "as we absorb the costs of all credit losses on the credit we extend to our consumers",
+     "These seasonal volumes have typically been accompanied by increased charge-offs when compared to the prior three quarters."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures and attribution are stated; the efficiency concern is inferred.",
+    "claim": "Marketing spend is a driver of user growth. Nine-month marketing expense was 46,535 against 22,893 a year earlier (table in thousands), yet Active Consumers rose only 3.9% to 3,169 (in thousands). The spend must keep converting into consumers and subscribers at acceptable cost.",
+    "facts": [
+     "F2",
+     "P4",
+     "P7"
+    ],
+    "quotes": [
+     "The increase in Active Consumers and Active Subscribers is attributed to increased marketing and advertising initiatives, as well as new product releases."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P7 and N2, which is secondary; scalability is not shown.",
+    "claim": "New products and markets are early-stage drivers: SezzleCash, Sezzle Send and Sezzle Anywhere in Canada. Their contribution must scale beyond the early signs reported.",
+    "facts": [
+     "P7",
+     "N2",
      "P4"
     ],
     "quotes": [
-     "There is a risk that additional or changed legal, regulatory and industry compliance standards may impose significant additional compliance costs, restrict our ability to expand in accordance with our current strategy, restrict some or all of our current business activities in certain jurisdictions, or even make it economically unfeasible for us to continue to operate our business as contemplated or at all.",
-     "In addition, the political and policy goals of elected and appointed officials may change over time, including as a result of the U.S. midterm elections in November 2026, which could affect the legislative, rulemaking, supervisory, and enforcement priorities applicable to consumer financial services, and the federal regulatory approach that has prevailed since 2025 may not continue or may be reversed, while state regulators and attorneys general have increased, and may continue to increase, their focus on BNPL providers.",
-     "Competition, particularly for large or high-volume merchants, may require us to reduce merchant fees, increase incentives or otherwise modify our pricing."
+     "More than 15% of SezzleCash-eligible new Anywhere Subscribers made their first transaction through SezzleCash",
+     "more than 18,000 Canadian shoppers have joined Sezzle Anywhere"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 2025 10-K Risk Factors.",
-    "claim": "Platform scale and merchant processing income also depend on retaining existing merchants and winning larger, brand-recognized enterprise merchants that broaden consumer checkout choice.",
+    "basis": "Balances are stated; the facility's terms in force are not shown.",
+    "claim": "Funding capacity is a condition for growth. Receivables must be financed, and the company reports borrowing 104.0 million of a 300.0 million credit facility at quarter end (million as printed in P7).",
     "facts": [
+     "P7",
+     "F1",
      "P2"
     ],
     "quotes": [
-     "We believe that growth of our business depends, in part, on our ability to continue to cost-effectively grow our GMV by retaining our existing merchants and attracting new merchants.",
-     "In particular, our partnerships with larger merchants and merchants with a high degree of brand recognition are a key component of our strategy to provide a wide and attractive selection for consumers."
+     "The Company had $104.0 million outstanding on its $300.0 million credit facility as of quarter end."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 2025 10-K Risk Factors.",
-    "claim": "Merchant-led growth requires continuing to deliver conversion and average-order-value gains while fulfilling obligations under merchant agreements (typically one to three years) without incentives and rebates exceeding merchant revenue.",
+    "basis": "Arrangement stated in P7; amendment terms come from a secondary press report.",
+    "claim": "SezzleCash and Sezzle Send growth depends on WebBank retention capacity. WebBank holds eligible loans off Sezzle's balance sheet, and a press report says the initial retention threshold was raised from $30.0 million to $150.0 million.",
     "facts": [
-     "P2"
+     "P7",
+     "N1"
     ],
     "quotes": [
-     "These merchant partnership cost structures may not be cost-effective for us and we cannot assure you that the revenue we generate from the merchants we acquire will ultimately exceed the cost of adding them to our platform.",
-     "We have entered into merchant agreements that require us to make marketing, incentive or other payments to these merchants over the terms of the agreement, which are typically one to three years."
+     "under which WebBank originates and holds eligible SezzleCash and Sezzle Send loans off the Company's balance sheet",
+     "The amendments increased the initial retention threshold for SezzleCash and Sezzle Send loans retained by WebBank from $30.0 million to $150.0 million"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 2025 10-K MD&A, Q3 2026 income statement, and Q3 2026 earnings release.",
-    "claim": "Volume and earnings growth have been supported by consumer underwriting adjustments and operating leverage, with nine-month 2026 operating income rising to 188,248 from 121,542 (table in thousands) and third-quarter 2026 operating expenses dropping to 61.4% of Total Revenue.",
+    "basis": "Application and risks are stated in P5; the benefit is the company's expectation and no timing is given.",
+    "claim": "The pending national bank charter application is a possible future funding and capability driver, but its outcome is uncertain. Approval would have to come without conditions the company cannot meet.",
     "facts": [
-     "F2",
-     "P3",
+     "P5",
      "P7"
     ],
     "quotes": [
-     "The increase in GMV was driven by increased usage of our subscription products and On-Demand; our focus on consumer acquisition, engagement, and retention through increased marketing and advertising initiatives; as well as changes to consumer underwriting.",
-     "Total Operating Expenses increased 25.9% YoY to $102.3 million, well below Total Revenue growth of 42.6%.",
-     "Operating Expenses decreased 8.2 percentage points YoY to 61.4% of Total Revenue and 0.5 percentage points to 7.3% of TTV."
+     "Our applications may be denied, regulatory approval may be delayed or subject to conditions that we are unable or unwilling to satisfy"
     ],
-    "support": "number_not_listed"
+    "support": "supported"
    },
    {
-    "basis": "Stated in the Q3 2026 income statement, 2025 10-K Risk Factors, and Q3 2026 10-Q MD&A.",
-    "claim": "Sustaining operating leverage and profitability requires revenue growth to keep outpacing growth investments while containing credit losses\u2014which reached 81,949 (table in thousands) in the nine months ended September 30, 2026\u2014amid macroeconomic sensitivity.",
+    "basis": "Figures are stated; the buyback link is inferred.",
+    "claim": "Per-share growth is outpacing net income growth because the share count is falling. Diluted weighted shares were 34,753 against 35,675 a year earlier (table in thousands), and the company spent 39,360 on repurchases in nine months. Continued buybacks depend on cash generation.",
     "facts": [
      "F2",
-     "P2",
-     "P4",
+     "F3",
+     "P7"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P7 as management expectation.",
+    "claim": "Management expects growth to continue and has raised its guidance, but this is a company statement, not an outcome. It says it will raise FY2026 revenue growth guidance to approximately 42.5% and has given a preliminary adjusted earnings per share figure for the next fiscal year.",
+    "facts": [
      "P7"
     ],
     "quotes": [
-     "Our ability to sustain profitability will depend on our ability to generate sufficient revenue growth and operating leverage to offset these expenditures.",
-     "Additionally, in weaker economic environments, consumers may have less disposable income to spend, and may be less likely to purchase products by utilizing our services.",
-     "This could also cause our credit losses to increase due to consumers\u2019 failure to repay the loans originated on the Sezzle Platform."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 10-K Risk Factors, Q3 2026 10-Q MD&A, and Q3 2026 10-Q Risk Factors.",
-    "claim": "Sezzle scales receivables without equity dilution by recycling short-term capital through its $225.0 million revolving credit facility and applied on October 22, 2026 to charter a national bank, Sezzle Bank, N.A., seeking funding advantages and cost reductions.",
-    "facts": [
-     "P2",
-     "P4",
-     "P5"
-    ],
-    "quotes": [
-     "Due to the short-term nature of our products, we are able to recycle capital quickly and create a multiplier effect on our committed capital.",
-     "We primarily rely on revolving credit facilities to fund our receivables over time, and do not currently require additional equity contributions to directly fund product growth.",
-     "On October 22, 2026, we submitted an application to the Office of the Comptroller of the Currency (the \u201cOCC\u201d) to charter a de novo national bank, Sezzle Bank, N.A. (the \u201cBank\u201d), and an application to the Federal Deposit Insurance Corporation (the \u201cFDIC\u201d) for deposit insurance."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 10-K Risk Factors and Q3 2026 10-Q Risk Factors.",
-    "claim": "Capital-funded growth requires maintaining sufficient pledged receivables, meeting credit covenants, and extending or replacing the revolving facility maturing April 19, 2027, while bank charter benefits depend on regulatory approvals, significant capital contributions, and new banking infrastructure.",
-    "facts": [
-     "P2",
-     "P5"
-    ],
-    "quotes": [
-     "Our current lending facility matures on April 19, 2027.",
-     "In addition, it is possible that our transaction volume will outpace our ability to finance transactions if we do not have sufficient borrowing capacity under our credit facility, which in turn could result in a material adverse effect on our results of operations and financial condition.",
-     "Establishing and operating the Bank will require us to contribute significant capital to the Bank and is likely to result in other new costs, which may be significant and could reduce or offset some or all of the anticipated benefits of the bank charter."
+     "We are also introducing preliminary FY2027 guidance of $7.20 in Adjusted Net Income per Diluted Share."
     ],
     "support": "supported"
    }
   ],
   "material_events": [
    {
-    "basis": "Stated directly in [P5] (10-Q Part II Item 1A Risk Factors).",
-    "claim": "Sezzle submitted applications to the OCC to charter a de novo national bank, Sezzle Bank, N.A., and to the FDIC for deposit insurance, and expects to apply to the Federal Reserve to become a bank holding company.",
+    "basis": "stated in the cited items (10-Q risk factor and earnings release)",
+    "claim": "Sezzle submitted an application to the OCC to charter a de novo national bank, Sezzle Bank, N.A., and a separate application to the FDIC for deposit insurance. Neither has been approved, and the bank will not open until all approvals are received.",
     "facts": [
-     "P5"
+     "P5",
+     "P7"
     ],
     "quotes": [
-     "On October 22, 2026, we submitted an application to the Office of the Comptroller of the Currency (the \u201cOCC\u201d) to charter a de novo national bank, Sezzle Bank, N.A. (the \u201cBank\u201d), and an application to the Federal Deposit Insurance Corporation (the \u201cFDIC\u201d) for deposit insurance.",
-     "We also expect to apply to the Board of Governors of the Federal Reserve System for approval for Sezzle Inc. to become a bank holding company."
+     "On October 22, 2026, we submitted an application to the Office of the Comptroller of the Currency",
+     "The Bank will not commence operations unless and until all required approvals are received and any conditions are satisfied"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in [P10] (8-K Items 1.01 and 2.03).",
-    "claim": "Sezzle and WebBank entered into Second Amended Bank Program Agreements expanding their program to SezzleCash and Sezzle Send (with a $30.0 million initial loan-retention threshold, expandable to $150.0 million) and increasing Sezzle's minimum tangible net worth covenant from $12.0 million to $100.0 million.",
+    "basis": "press report (TipRanks via The Globe and Mail), secondary source, not the company filing",
+    "claim": "Sezzle and WebBank amended their bank partnership agreements. The initial retention threshold for SezzleCash and Sezzle Send loans held by WebBank rose from $30.0 million to $150.0 million, and the maximum it may be raised to rose from $150.0 million to $500.0 million.",
     "facts": [
-     "P10"
+     "N1"
     ],
     "quotes": [
-     "On August 12, 2026, Sezzle Inc. (\u201cSezzle\u201d or the \u201cCompany\u201d) and WebBank, a Utah-chartered industrial bank (\u201cWebBank\u201d), entered into a Second Amended and Restated Loan and Receivables Sale Agreement (the \u201cReceivables Sale Agreement\u201d) and a Second Amended and Restated Marketing and Servicing Agreement (the \u201cServicing Agreement\u201d and, together with the Receivables Sale Agreement, the \u201cSecond Amended Bank Program Agreements\u201d).",
-     "WebBank will originate and fund the loans for both products and, in contrast to the sale structure applicable to the Company\u2019s existing products, will retain those loans on its balance sheet to maturity, up to an aggregate retention threshold initially set at $30.0 million, and certain other exceptions.",
-     "WebBank may increase the retention threshold in its discretion, up to $150.0 million.",
-     "In addition to the foregoing, the Second Amended Bank Program Agreements, among other things, amend certain of the Company\u2019s covenants, including increasing the minimum tangible net worth the Company is required to maintain from $12.0 million to $100.0 million, and add termination events for judgments, fines or penalties against the Company in excess of a specified threshold and for breaches of the Program\u2019s financial covenants."
+     "The amendments increased the initial retention threshold for SezzleCash and Sezzle Send loans retained by WebBank from $30.0 million to $150.0 million, and raised the maximum to which WebBank may increase it from $150.0 million to $500.0 million."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in [P7] (8-K Item 2.02 earnings release).",
-    "claim": "Sezzle raised its FY2026 guidance to approximately 42.5% Total Revenue growth, $190.0 million of Adjusted Net Income (48.8% YoY growth), and $5.45\u2013$5.50 of Adjusted Net Income per Diluted Share, and introduced preliminary FY2027 guidance of $7.20 Adjusted Net Income per Diluted Share.",
+    "basis": "stated in the cited earnings release",
+    "claim": "With its third quarter 2026 results, Sezzle raised its FY2026 guidance to approximately 42.5% total revenue growth and $190.0 million of adjusted net income. It also introduced preliminary FY2027 guidance.",
     "facts": [
      "P7"
     ],
     "quotes": [
-     "Raised FY2026 guidance to approximately 42.5% Total Revenue growth, $190.0 million of Adjusted Net Income (48.8% YoY growth)2, and $5.45\u2013$5.50 of Adjusted Net Income per Diluted Share",
-     "Introduced preliminary FY2027 guidance for Adjusted Net Income2 per Diluted Share of $7.20, representing 30.9%\u201332.1% growth over FY2026 guidance"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Observed directly in the cash flow statement header of [P7] (8-K Item 2.02 earnings release).",
-    "claim": "Sezzle's third-quarter earnings release labels the consolidated statement of cash flows for the nine months ended September 30 as restated.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "(As restated)"
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "Stated directly in [P4] (10-Q Part I Item 2 MD&A) and [P7] (8-K Item 2.02 earnings release).",
-    "claim": "Beginning in 3Q26, Sezzle replaced Gross Merchandise Volume with Total Transaction Volume to include SezzleCash and Sezzle Send volume, and recast prior periods.",
-    "facts": [
-     "P4",
-     "P7"
-    ],
-    "quotes": [
-     "Beginning this quarter, TTV replaces Gross Merchandise Volume (\u201cGMV\u201d).",
-     "Beginning in 3Q26, TTV replaces GMV.",
-     "Prior periods have been recast to reflect the expanded scope of TTV and adjustments to purchase-volume measurement."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in [P4] (10-Q Part I Item 2 MD&A).",
-    "claim": "Sezzle launched Sezzle Mobile, SezzleCash, and Sezzle Send, and partnered with a new long-term lending provider to expand fixed-rate installment-loan offerings.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "In 2026, we launched Sezzle Mobile, SezzleCash, and Sezzle Send.",
-     "We also partnered with a new long-term lending provider to expand and further integrate interest-bearing monthly fixed-rate installment-loan products into the Sezzle Platform."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in [P9] (8-K Item 8.01).",
-    "claim": "Sezzle announced that its 2026 Annual Meeting of Stockholders will be held exclusively online via live webcast on Thursday, November 19, 2026.",
-    "facts": [
-     "P9"
-    ],
-    "quotes": [
-     "On August 28, 2026, Sezzle Inc. (the \u201cCompany\u201d) announced that its 2026 Annual Meeting of Stockholders (the \u201cAnnual Meeting\u201d) will be held on Thursday, November 19, 2026.",
-     "The Annual Meeting will be conducted exclusively online via live webcast."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in [P6] (10-K/A Part III Item 10).",
-    "claim": "Lee Brading began serving as Sezzle's Chief Financial Officer.",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "Mr. Brading has served as our Chief Financial Officer since February 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in footnote [1] of [F2] (10-Q Consolidated Statements of Operations and Comprehensive Income).",
-    "claim": "Sezzle performed a 6-for-1 stock split of its common stock, effected through a stock dividend.",
-    "facts": [
-     "F2"
-    ],
-    "quotes": [
-     "Effective March 28, 2025, we performed a 6-for-1 stock split of the Company\u2019s common stock, effected through a stock dividend."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in [P1] (10-K Item 1 Business) and [P3] (10-K Item 7 MD&A).",
-    "claim": "Sezzle is winding down and exiting operations in India and certain countries in Europe.",
-    "facts": [
-     "P1",
-     "P3"
-    ],
-    "quotes": [
-     "We operate in the United States and Canada, and are currently winding down and exiting operations in India and certain countries in Europe.",
-     "We primarily operate in the United States and Canada, and are currently winding down and exiting operations in India and certain countries in Europe."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in [P2] (10-K Item 1A Risk Factors).",
-    "claim": "Sezzle filed a shelf registration statement on Form S-3 to enable potential issuances of equity or debt securities.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "In addition, on November 13, 2024, we filed a shelf registration on Form S-3 (Registration No. 333-283206), which, subject to applicable SEC rules, can be utilized to issue equity or debt securities."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in [F3] (10-Q Consolidated Statements of Cash Flows).",
-    "claim": "Sezzle recorded cash outflows for common stock repurchases of (39,360) (table in thousands) in the nine months ended September 30, 2026 and (34,630) (table in thousands) in the nine months ended September 30, 2025.",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [
-     "Repurchase of common stock | (39,360) | (34,630)"
+     "Raised FY2026 guidance to approximately 42.5% Total Revenue growth"
     ],
     "support": "supported"
    }
   ],
   "risks": [
    {
-    "basis": "Stated directly in P2 and P4.",
-    "claim": "Increased regulatory scrutiny and potential changes in federal or state BNPL and consumer finance laws or enforcement could restrict Sezzle's operations or make them unfeasible.",
-    "facts": [
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "The BNPL industry has become subject to increased regulatory scrutiny, and our failure to manage our business to comply with new regulations would materially and adversely affect our business, results of operations and financial condition.",
-     "U.S. state regulators also have broad discretionary power and may impose new licensing requirements, interpret or enforce existing regulatory requirements in different ways or issue new administrative rules that could adversely impact our business or require us to terminate or modify our operations in a particular state.",
-     "In addition, the political and policy goals of elected and appointed officials may change over time, including as a result of the U.S. midterm elections in November 2026, which could affect the legislative, rulemaking, supervisory, and enforcement priorities applicable to consumer financial services, and the federal regulatory approach that has prevailed since 2025 may not continue or may be reversed, while state regulators and attorneys general have increased, and may continue to increase, their focus on BNPL providers."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in P5 and P10.",
-    "claim": "Sezzle's applications to the OCC to charter a de novo national bank and to the FDIC for deposit insurance may be delayed, denied, or conditioned, and pursuing or operating a bank entails significant capital and compliance costs.",
+    "basis": "stated in P5; P7 confirms the filing and lists a charter-approval risk in its forward-looking statements.",
+    "claim": "Sezzle has applied to the OCC for a de novo national bank charter and to the FDIC for deposit insurance. The company says the applications may be denied, delayed or approved with conditions, and the costs of pursuing the charter may not be recovered.",
     "facts": [
      "P5",
-     "P10"
+     "P7"
     ],
     "quotes": [
-     "On October 22, 2026, we submitted an application to the Office of the Comptroller of the Currency (the \u201cOCC\u201d) to charter a de novo national bank, Sezzle Bank, N.A. (the \u201cBank\u201d), and an application to the Federal Deposit Insurance Corporation (the \u201cFDIC\u201d) for deposit insurance.",
-     "Our applications may be denied, regulatory approval may be delayed or subject to conditions that we are unable or unwilling to satisfy, and there may be changes in applicable laws, regulatory policy, or supervisory expectations, including as a result of changes in agency priorities, that affect the review of our applications or the Bank\u2019s operations.",
-     "Establishing and operating the Bank will require us to contribute significant capital to the Bank and is likely to result in other new costs, which may be significant and could reduce or offset some or all of the anticipated benefits of the bank charter."
+     "Our applications may be denied, regulatory approval may be delayed or subject to conditions that we are unable or unwilling to satisfy, and there may be changes in applicable laws, regulatory policy, or supervisory expectations, including as a result of changes in agency priorities, that affect the review of our applications or the Bank\u2019s operations."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in P2, with liquidity, debt reduction, cash flow, and loan-retention offsets stated in F1, F3, and P10.",
-    "claim": "Sezzle's $225.0 million revolving credit facility is secured by pledged consumer notes receivable, faces borrowing-base and covenant constraints, and matures without assurance of extension.",
+    "basis": "The maturity and dependence on receivables are stated in P2. The facility-size difference is read from P2 against P7; whether the facility was amended is inferred and unconfirmed.",
+    "claim": "The 10-K says the current lending facility matures on April 19, 2027, and funding depends on pledged receivables. The earnings release says $104.0 million was outstanding on a $300.0 million credit facility, against the $225.0 million facility described in the 10-K. The packet does not show the current maturity.",
     "facts": [
      "P2",
-     "F1",
-     "F3",
-     "P10"
+     "P7"
     ],
     "quotes": [
      "Our current lending facility matures on April 19, 2027.",
-     "There can be no assurance that such financing will be extended on favorable terms or at all, or will be sufficient to finance our future capital needs.",
-     "Our existing $225.0 million revolving credit facility is secured by our consumer notes receivable we choose to pledge and is subject to certain operating covenants."
+     "The Company had $104.0 million outstanding on its $300.0 million credit facility as of quarter end."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in P10, with balance sheet equity in F1 and bank charter application in P5.",
-    "claim": "Sezzle relies on WebBank as exclusive loan originator under amended program agreements that raised its minimum tangible net worth covenant from $12.0 million to $100.0 million and added new termination events.",
+    "basis": "The concentration is stated in P1. The amendments come from N1, a secondary source. The reading that terms may shift is inferred.",
+    "claim": "A substantial majority of Sezzle's short-term credit products are originated by one bank partner, WebBank. In November 2026 the WebBank program agreements were amended to raise the retention threshold from $30.0 million to $150.0 million and to revise certain economic terms, so the economics of this single relationship are changing.",
     "facts": [
-     "P10",
      "P1",
+     "N1",
+     "P7"
+    ],
+    "quotes": [
+     "A substantial majority of the short-term credit products available on the Sezzle Platform are originated by our originating bank partner, WebBank, a Federal Deposit Insurance Company (\u201cFDIC\u201d)-insured Utah state-chartered industrial bank (\u201cWebBank\u201d).",
+     "The amendments also revised certain economic terms for retained loans and made other changes to the program."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The figures are stated in F1, F2 and P7. The seasonal link is stated in P3. The ongoing exposure is inferred from the balance sheet and the provision trend.",
+    "claim": "Credit losses are rising in absolute terms. The nine-month provision for credit losses was 81,949 against 65,624 a year earlier, and the allowance for credit losses was 39,611 against 28,505 at December 31, 2025 (tables in thousands). The company states that fourth-quarter seasonality brings higher charge-offs.",
+    "facts": [
      "F1",
-     "P5"
-    ],
-    "quotes": [
-     "WebBank remains the exclusive originator of the consumer installment loans offered in connection with the Company\u2019s products and will serve as the exclusive originator of the cash advance products marketed and serviced by the Company, in each case subject to limited exceptions.",
-     "In addition to the foregoing, the Second Amended Bank Program Agreements, among other things, amend certain of the Company\u2019s covenants, including increasing the minimum tangible net worth the Company is required to maintain from $12.0 million to $100.0 million, and add termination events for judgments, fines or penalties against the Company in excess of a specified threshold and for breaches of the Program\u2019s financial covenants."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P2, P3, and P4; Q3 2026 operating performance is stated in F2.",
-    "claim": "Sezzle absorbs all credit losses on unsecured, unguaranteed consumer installment loans, leaving results sensitive to macroeconomic downturns, underwriting changes, and fourth-quarter charge-off seasonality.",
-    "facts": [
-     "P2",
-     "P3",
-     "P4",
-     "F2"
-    ],
-    "quotes": [
-     "Personal loans facilitated through our platform are not secured by any collateral, not guaranteed or insured by any third party, and not backed by any governmental authority in any way.",
-     "A critical component of our business model is the ability to effectively manage the repayment risk inherent in allowing consumers to pay over time, as we absorb the costs of all credit losses on the credit we extend to our consumers.",
-     "Increased charge-offs accompanying higher seasonal volumes typically result in an increase in the provision for credit losses on an absolute basis and as a percentage of TTV."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P2, with Q3 2026 revenue take-rate and margin expansion stated in P7.",
-    "claim": "Intense competition from larger financial, card-network, and technology firms in a low-barrier market could compress merchant fees, increase incentives, and slow growth.",
-    "facts": [
-     "P2",
-     "P7"
-    ],
-    "quotes": [
-     "We operate in a highly competitive and dynamic industry with a low barrier to entry, which makes increased competition more likely.",
-     "Competition, particularly for large or high-volume merchants, may require us to reduce merchant fees, increase incentives or otherwise modify our pricing.",
-     "In addition, deregulation of our industry, including as a result of policies adopted by the new administration, may encourage additional market entrants."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P2, with subscriber growth in P4 and P7 and marketing expense in F2.",
-    "claim": "Paid subscriptions accounted for 22% of revenue in 2025, exposing Sezzle to churn, pricing pushback, and high consumer acquisition costs if subscriber benefits lose appeal.",
-    "facts": [
-     "P2",
-     "P4",
-     "P7",
-     "F2"
-    ],
-    "quotes": [
-     "For the year ended December 31, 2025, we derived 22% of our revenue from paid subscriptions and we expect subscription revenue to represent a key component of our total revenue in the future.",
-     "If we are unable to maintain, enhance, or expand the benefits offered through our subscription products, we may fail to attract new subscribers and/or existing subscribers may fail to renew their subscription, resulting in declines in our revenue and financial performance.",
-     "The acquisition of new consumers is costly and high turnover in our consumer base could result in higher than anticipated overhead costs."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P2, with new product launches in P4 and recent profitability and guidance in F2 and P7.",
-    "claim": "Sezzle had substantial net losses prior to 2023 and warns it may not sustain revenue growth rates or profitability as it invests in new products, marketing, and infrastructure.",
-    "facts": [
-     "P2",
-     "P4",
      "F2",
-     "P7"
-    ],
-    "quotes": [
-     "Prior to 2023, we incurred substantial net losses.",
-     "Although we achieved profitability in 2023 and subsequent periods, we may not be able to maintain profitability on a quarterly or annual basis, particularly as we continue to invest in growth initiatives.",
-     "You should not rely on our total revenue or key operating metrics for any prior quarterly or annual period as an indication of our future performance."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P2, with engagement metrics stated in P7.",
-    "claim": "Negative publicity, viral social media campaigns, or partner-merchant controversies could rapidly damage Sezzle's brand and reduce platform usage and repayments.",
-    "facts": [
-     "P2",
-     "P7"
-    ],
-    "quotes": [
-     "Negative publicity about us or our industry could adversely affect our reputation and the confidence in, and the use of, our platform.",
-     "The use of social media by us and our consumers accelerates and amplifies our reputational risks in ways we may not be able to directly control or effectively manage, including by giving users the ability to more effectively organize collective actions such as boycotts, coordinated complaint campaigns and other brand-damaging behaviors."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P3 and P7; F1 also references Note 8 Commitments and Contingencies.",
-    "claim": "Sezzle is incurring ongoing costs for antitrust litigation alongside other corporate strategic projects, which increased general and administrative expenses.",
-    "facts": [
      "P3",
-     "P7",
-     "F1"
+     "P7"
     ],
     "quotes": [
-     "The increase was primarily from higher professional service fees related to corporate strategic projects, consisting of costs related to the ongoing support for the antitrust litigation, our evaluation of a potential bank charter, and general capital markets exploration.",
-     "Corporate strategic project costs totaled $3.1 million and $0.3 million for the years ended December 31, 2025 and 2024, respectively."
+     "These seasonal volumes have typically been accompanied by increased charge-offs when compared to the prior three quarters.",
+     "The Provision for Credit Losses eased to 2.7% of TTV from 3.1% in 3Q25"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The figures are stated in F2, P4 and P7. The dependence on marketing is inferred from the 10-Q's attribution of consumer and subscriber growth to marketing initiatives.",
+    "claim": "Growth has been supported by sharply higher marketing spend. Nine-month marketing, advertising and tradeshows expense was 46,535 against 22,893 a year earlier (table in thousands). Active Consumers rose only 3.9% in the nine months to 3,169 (in thousands) while Active Subscribers rose 42.6% to 955 (in thousands).",
+    "facts": [
+     "F2",
+     "P4",
+     "P7"
+    ],
+    "quotes": [
+     "Marketing expenses moderated sequentially to $15.9 million from $19.4 million in 2Q26, while remaining above the $8.8 million reported in 3Q25."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The scrutiny language and the fee figures are stated in P4 and P3. The link between scrutiny and fee revenue is inferred.",
+    "claim": "Regulatory scrutiny of BNPL is rising, and a sizeable part of revenue comes from consumer fees. The 10-Q notes growing focus by state regulators, and the 10-K shows consumer late payment fees of $74.0 million in 2025, which grew mainly through fee standardization. The 10-K also refers to ongoing antitrust litigation, but the packet does not say whether Sezzle is plaintiff or defendant.",
+    "facts": [
+     "P4",
+     "P3",
+     "P2"
+    ],
+    "quotes": [
+     "while state regulators and attorneys general have increased, and may continue to increase, their focus on BNPL providers.",
+     "The increase in late payment fees was primarily driven by the standardizing of late payment fees along with a higher number of orders becoming past due as a result of GMV growth."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The label is stated in P7. Its significance is unknown and inferred only from the wording; four 8-K filings were trimmed from the packet and may explain it.",
+    "claim": "The cash flow statement in the Q3 2026 earnings release is labelled \"As restated\" for both nine-month columns. The packet does not say what was restated or why. The 10-Q cash flow figures match the release, but the 10-Q statement shown carries no such label.",
+    "facts": [
+     "P7",
+     "F3"
+    ],
+    "quotes": [
+     "(As restated)"
     ],
     "support": "supported"
    }
   ],
-  "thesis_change": [],
+  "thesis_change": [
+   {
+    "basis": "Stated in a press report (The Paypers), not a company filing; the company is cited as the source of the figure.",
+    "claim": "The newer item is consistent with subscription-led growth: a press report says more than 18,000 Canadian shoppers joined Sezzle Anywhere after the October soft launch. The earlier Active Subscribers and frequency figures are neither updated nor contradicted.",
+    "facts": [
+     "N2"
+    ],
+    "quotes": [
+     "Since a soft launch in October 2026, more than 18,000 Canadian shoppers have joined Sezzle Anywhere, according to the company, and subscribers have made purchases at more than 10,000 merchants."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in N1 and N2.",
+    "claim": "The newer items say nothing on subscriber retention, subscription pricing or the 2025 revenue share of subscriptions.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Stated in a press report (TipRanks via The Globe and Mail) summarising a company disclosure; not a filing.",
+    "claim": "A press report says the WebBank amendments raised the initial retention threshold for SezzleCash and Sezzle Send loans from $30.0 million to $150.0 million, and the maximum from $150.0 million to $500.0 million. The earlier point's threshold figures are therefore outdated. The newer items do not address the minimum tangible net worth requirement.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [
+     "The amendments increased the initial retention threshold for SezzleCash and Sezzle Send loans retained by WebBank from $30.0 million to $150.0 million, and raised the maximum to which WebBank may increase it from $150.0 million to $500.0 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in N1 and N2.",
+    "claim": "The newer items do not update marketing spend or Active Consumers.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in N1 and N2.",
+    "claim": "The newer items do not address consumer acquisition cost or turnover.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in N1 and N2.",
+    "claim": "The newer items give no revenue or take-rate data.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in N1 and N2.",
+    "claim": "The newer items do not address BNPL regulation, state enforcement or fee competition.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in N1 and N2.",
+    "claim": "The newer items do not address merchant retention or enterprise merchant wins. N2 mentions purchases at more than 10,000 merchants only for Canadian Anywhere subscribers.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in N1 and N2.",
+    "claim": "The newer items do not address merchant agreement terms, incentives or rebates.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in N1 and N2.",
+    "claim": "The newer items give no operating leverage, credit loss or macroeconomic data.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in N1 and N2.",
+    "claim": "The newer items do not mention the revolving credit facility or the bank charter application.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in N1 and N2.",
+    "claim": "The newer items do not address facility maturity, covenants, pledged receivables or charter approval status.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in N1 and N2.",
+    "claim": "The newer items do not address regulatory scrutiny or enforcement.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in N1 and N2.",
+    "claim": "The newer items do not report any decision or development on the OCC or FDIC applications.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in N1 and N2.",
+    "claim": "The newer items do not address the credit facility's security, covenants or maturity.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Stated in a press report (TipRanks via The Globe and Mail); covenant details are not given, so the effect on this point is not known.",
+    "claim": "A press report says the WebBank program agreements were amended again, with revised economic terms for retained loans and other changes. It does not say whether the tangible net worth covenant, the termination events or WebBank's role as exclusive originator changed.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [
+     "The amendments also revised certain economic terms for retained loans and made other changes to the program."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in N1 and N2.",
+    "claim": "The newer items do not address credit losses, underwriting or seasonality.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in N1 and N2.",
+    "claim": "The newer items do not address competitive pressure on fees.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Inferred from the absence of churn or pricing data in N1 and N2.",
+    "claim": "The newer items do not address subscriber churn or pricing. N2 only notes that the Canadian Anywhere subscription renews automatically and can be cancelled at any time.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in N1 and N2.",
+    "claim": "The newer items give no profitability or growth-rate data.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in N1 and N2.",
+    "claim": "The newer items do not address negative publicity or brand risk.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in N1 and N2.",
+    "claim": "The newer items do not mention antitrust litigation costs.",
+    "facts": [],
+    "quotes": [],
+    "support": "no_citation"
+   }
+  ],
   "unresolved_questions": [
    {
-    "basis": "Stated in P5, which discloses the pending OCC and FDIC applications, the expected Federal Reserve application, and uncertainty over regulatory approval, conditions, and capital requirements.",
-    "claim": "Will the OCC, FDIC, and Federal Reserve approve Sezzle's applications for a de novo national bank charter (Sezzle Bank, N.A.), federal deposit insurance, and bank holding company status, and what capital contributions, conditions, or incremental operating costs will result?",
+    "basis": "stated in the 10-Q risk factor (P5) that the applications may be denied or delayed; the evidence gives no review timetable.",
+    "claim": "Will the national bank charter and federal deposit insurance applications be approved, and on what conditions and timing?",
     "facts": [
-     "P5"
-    ],
-    "quotes": [
-     "On October 22, 2026, we submitted an application to the Office of the Comptroller of the Currency (the \u201cOCC\u201d) to charter a de novo national bank, Sezzle Bank, N.A. (the \u201cBank\u201d), and an application to the Federal Deposit Insurance Corporation (the \u201cFDIC\u201d) for deposit insurance.",
-     "We also expect to apply to the Board of Governors of the Federal Reserve System for approval for Sezzle Inc. to become a bank holding company.",
-     "Establishing and operating the Bank will require us to contribute significant capital to the Bank and is likely to result in other new costs, which may be significant and could reduce or offset some or all of the anticipated benefits of the bank charter."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P10, which summarizes the agreements without the full exhibits and leaves the specified judgment threshold, financial covenants, and discretionary retention increase unresolved.",
-    "claim": "What are the undisclosed termination thresholds and financial covenants in the Second Amended Bank Program Agreements with WebBank, and will WebBank raise its loan retention threshold for SezzleCash and Sezzle Send from $30.0 million up to $150.0 million?",
-    "facts": [
-     "P10"
-    ],
-    "quotes": [
-     "WebBank will originate and fund the loans for both products and, in contrast to the sale structure applicable to the Company\u2019s existing products, will retain those loans on its balance sheet to maturity, up to an aggregate retention threshold initially set at $30.0 million, and certain other exceptions.",
-     "WebBank may increase the retention threshold in its discretion, up to $150.0 million.",
-     "In addition to the foregoing, the Second Amended Bank Program Agreements, among other things, amend certain of the Company\u2019s covenants, including increasing the minimum tangible net worth the Company is required to maintain from $12.0 million to $100.0 million, and add termination events for judgments, fines or penalties against the Company in excess of a specified threshold and for breaches of the Program\u2019s financial covenants."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in F1 and P2, which report the carrying balance, facility size, and maturity date while the Q3 2026 debt footnote and refinancing status are not in the packet.",
-    "claim": "What are the current borrowing terms, remaining availability, covenant compliance headroom, and refinancing or extension plans for the $225.0 million revolving credit facility that carries a net balance of 102,178 (table in thousands)?",
-    "facts": [
-     "F1",
-     "P2"
-    ],
-    "quotes": [
-     "Line of credit, net of unamortized debt issuance costs of $1,822 and $1,268, respectively, held by VIE | 102,178 | 139,991",
-     "Our current lending facility matures on April 19, 2027.",
-     "Our existing $225.0 million revolving credit facility is secured by our consumer notes receivable we choose to pledge and is subject to certain operating covenants."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in F1, P3, and P7, which cite Note 8 and ongoing antitrust litigation costs without providing Note 8 or Legal Proceedings disclosures.",
-    "claim": "What are the nature, legal status, and potential financial exposure of Sezzle's commitments, contingencies, and ongoing antitrust litigation?",
-    "facts": [
-     "F1",
-     "P3",
+     "P5",
      "P7"
     ],
     "quotes": [
-     "Commitments and Contingencies (see Note 8)",
-     "The increase was primarily from higher professional service fees related to corporate strategic projects, consisting of costs related to the ongoing support for the antitrust litigation, our evaluation of a potential bank charter, and general capital markets exploration.",
-     "Corporate strategic projects | 2,446 | 1,284"
+     "The Bank will not commence operations unless and until all required approvals are received and any conditions are satisfied"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in F1, F2, and P4, which report the allowance and provision figures while the notes receivable footnote and quarterly credit-loss analysis are omitted from the packet.",
-    "claim": "What are the delinquency aging, net charge-offs, and credit loss drivers behind the 39,611 (table in thousands) allowance on 355,529 (table in thousands) of notes receivable and the 81,949 (table in thousands) nine-month provision for credit losses?",
+    "basis": "stated in a secondary press report (N1) and the earnings release (P7); the economic terms are not disclosed in the evidence.",
+    "claim": "How much SezzleCash and Sezzle Send lending will WebBank hold off Sezzle's balance sheet after the retention threshold rose from $30.0 million to $150.0 million (maximum from $150.0 million to $500.0 million), and what are the revised economic terms?",
     "facts": [
-     "F1",
-     "F2",
-     "P4"
+     "N1",
+     "P7"
     ],
     "quotes": [
-     "Notes receivable | 355,529 | 283,400",
-     "Allowance for credit losses | (39,611) | (28,505)",
-     "Provision for credit losses | 37,666 | 32,177 | 81,949 | 65,624",
-     "Increased charge-offs accompanying higher seasonal volumes typically result in an increase in the provision for credit losses on an absolute basis and as a percentage of TTV."
+     "The amendments also revised certain economic terms for retained loans and made other changes to the program."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in P4 and P7, where the revenue classification and detailed results sections in P4 are truncated and the TTV measurement adjustments are not specified.",
-    "claim": "How does nine-month total revenue of $451,725 (table in thousands) disaggregate across transaction, subscription, and new products such as SezzleCash, Sezzle Send, and Sezzle Mobile, and what specific measurement adjustments were made in recasting Total Transaction Volume?",
+    "basis": "stated guidance in P7 and the seasonality discussion in P4; the final-quarter outcome is not in the evidence.",
+    "claim": "Will full-year results land at the raised guidance of about 42.5% revenue growth and $190.0 million adjusted net income, given that the final quarter is seasonally strongest and carries higher charge-offs?",
     "facts": [
+     "P7",
      "P4",
+     "F2"
+    ],
+    "quotes": [
+     "Total Revenue growth now expected to reach approximately 42.5%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated figures in P7 and seasonality text in P4; the evidence has no delinquency or charge-off data to test it.",
+    "claim": "Can the provision for credit losses stay near the 2.7% of TTV seen in the third quarter, and meet the roughly 2.5% full-year target, once seasonal charge-offs arrive?",
+    "facts": [
+     "P7",
+     "P4",
+     "F1",
+     "F2"
+    ],
+    "quotes": [
+     "The Provision for Credit Losses eased to 2.7% of TTV from 3.1% in 3Q25"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred from the statements and the guidance footnotes (P7); the tax note itself is not in the packet.",
+    "claim": "What explains the higher income tax expense this year (13,591 against 4,961 a year earlier, table in thousands) and the \"income tax adjustment\" that guidance now reflects?",
+    "facts": [
+     "F2",
      "P7"
     ],
     "quotes": [
-     "Total revenue | $166,503 | $116,796 | $451,725 | $320,410",
-     "In 2026, we launched Sezzle Mobile, SezzleCash, and Sezzle Send.",
-     "Beginning this quarter, TTV replaces Gross Merchandise Volume (\u201cGMV\u201d).",
-     "Prior periods have been recast to reflect the expanded scope of TTV and adjustments to purchase-volume measurement."
+     "Current FY2026 and Preliminary 2027 guidance reflect impact of income tax adjustment."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in P7, which provides non-GAAP guidance and notes tax-effect and strategic-project adjustments without disclosing the underlying GAAP components.",
-    "claim": "What projected GAAP net income, diluted share count, effective tax rate, and Corporate Strategic Projects expenses underlie management's raised Adjusted Net Income guidance of $190.0 million and $5.45\u2013$5.50 per diluted share, as well as preliminary Adjusted Net Income per Diluted Share guidance of $7.20?",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "Raised FY2026 guidance to approximately 42.5% Total Revenue growth, $190.0 million of Adjusted Net Income (48.8% YoY growth)2, and $5.45\u2013$5.50 of Adjusted Net Income per Diluted Share",
-     "We are also introducing preliminary FY2027 guidance of $7.20 in Adjusted Net Income per Diluted Share.",
-     "Current FY2026 guidance reflects these income tax effects.",
-     "Adjusted Net Income | Not provided | $170.0M | $180.0M | $185.0M | $190.0M"
-    ],
-    "support": "quote_not_found"
-   },
-   {
-    "basis": "Stated in P9, which announces the meeting date while the definitive proxy statement and post-meeting voting results are absent from the packet.",
-    "claim": "What director nominees, executive compensation items, and stockholder proposals are up for vote at the upcoming Annual Meeting, and what will the voting outcomes be?",
-    "facts": [
-     "P9"
-    ],
-    "quotes": [
-     "On August 28, 2026, Sezzle Inc. (the \u201cCompany\u201d) announced that its 2026 Annual Meeting of Stockholders (the \u201cAnnual Meeting\u201d) will be held on Thursday, November 19, 2026.",
-     "Additional details regarding the Annual Meeting, including instructions for attending and voting, will be included in the Company\u2019s definitive proxy statement for the Annual Meeting, to be filed with the Securities and Exchange Commission (the \u201cSEC\u201d)."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in F3 and P2, which show repurchase cash outflows and the shelf registration without disclosing remaining buyback capacity or issuance plans.",
-    "claim": "How much share repurchase authorization remains following nine-month common stock repurchases of (39,360) (table in thousands), and does Sezzle plan to issue equity or debt under its existing shelf registration?",
-    "facts": [
-     "F3",
-     "P2"
-    ],
-    "quotes": [
-     "Repurchase of common stock | (39,360) | (34,630)",
-     "In addition, on November 13, 2024, we filed a shelf registration on Form S-3 (Registration No. 333-283206), which, subject to applicable SEC rules, can be utilized to issue equity or debt securities."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P2 and P4, which describe federal and state regulatory uncertainty without specifying future rules or financial impacts.",
-    "claim": "How will potential shifts in federal consumer-finance enforcement and increased state-level BNPL scrutiny affect Sezzle's licensing obligations, consumer fee structure, and compliance costs?",
+    "basis": "inferred from the mismatch between facility sizes in two items; no item states an amendment or new maturity.",
+    "claim": "Was the credit facility amended or extended, given the 10-K described a $225.0 million facility maturing April 19, 2027 and the earnings release cites $104.0 million drawn on a $300.0 million facility?",
     "facts": [
      "P2",
-     "P4"
+     "P7",
+     "F1"
     ],
     "quotes": [
-     "U.S. state regulators also have broad discretionary power and may impose new licensing requirements, interpret or enforce existing regulatory requirements in different ways or issue new administrative rules that could adversely impact our business or require us to terminate or modify our operations in a particular state.",
-     "In addition, the political and policy goals of elected and appointed officials may change over time, including as a result of the U.S. midterm elections in November 2026, which could affect the legislative, rulemaking, supervisory, and enforcement priorities applicable to consumer financial services, and the federal regulatory approach that has prevailed since 2025 may not continue or may be reversed, while state regulators and attorneys general have increased, and may continue to increase, their focus on BNPL providers."
+     "Our current lending facility matures on April 19, 2027.",
+     "The Company had $104.0 million outstanding on its $300.0 million credit facility as of quarter end."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in P1 and P3, while later quarterly disclosures in the packet do not state whether the wind-down has been completed.",
-    "claim": "Has Sezzle completed winding down and exiting operations in India and certain European countries, and do any residual exit costs or obligations remain?",
+    "basis": "inferred from a label difference between two items; no item explains it.",
+    "claim": "What was restated in the cash flow statement, given that the earnings release labels it \"(As restated)\" while the 10-Q statement carries no such label?",
     "facts": [
-     "P1",
+     "P7",
+     "F3"
+    ],
+    "quotes": [
+     "(As restated)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated metrics and management attribution (P4, P7); churn or retention data is not in the evidence.",
+    "claim": "How durable is subscriber growth, given that Active Subscribers rose to 955 from 670 (thousands) since year-end while Active Consumers rose only to 3,169 from 3,049, and the growth is attributed to higher marketing spend?",
+    "facts": [
+     "P4",
+     "P7",
+     "F2"
+    ],
+    "quotes": [
+     "The increase in Active Consumers and Active Subscribers is attributed to increased marketing and advertising initiatives, as well as new product releases."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the release (P7) and the 10-K MD&A (P3); the litigation itself is not described in the evidence.",
+    "claim": "What is the status, expected cost and potential financial exposure of the antitrust litigation that is driving corporate strategic project costs of $2.4 million this quarter?",
+    "facts": [
+     "P7",
      "P3"
     ],
     "quotes": [
-     "We operate in the United States and Canada, and are currently winding down and exiting operations in India and certain countries in Europe."
+     "reflecting professional services for the antitrust suit and national bank charter application"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in P1 and P4, which cite different maximum durations without naming the new lending partner or disclosing referral fee economics.",
-    "claim": "Who is Sezzle's new long-term lending provider, what are the fee economics of its third-party installment-loan program, and why do filings state maximum loan terms of both 48 months and 60 months?",
+    "basis": "stated guidance in P7; the assumptions are not provided.",
+    "claim": "What assumptions underlie the preliminary adjusted net income per diluted share guidance of $7.20 for next year, including bank charter, SezzleCash and tax treatment?",
     "facts": [
-     "P1",
-     "P4"
+     "P7"
     ],
     "quotes": [
-     "Through collaboration with third-party lenders, we enable our consumers at participating merchants access to interest-bearing monthly fixed-rate installment-loan products for larger-ticket items (up to $15,000), which extend up to 60 months.",
-     "Additionally, through collaboration with third-party partners we enable our consumers access to interest-bearing monthly fixed-rate installment-loan products at participating merchants for larger-ticket items (up to $15,000), which extend up to 48 months.",
-     "We also partnered with a new long-term lending provider to expand and further integrate interest-bearing monthly fixed-rate installment-loan products into the Sezzle Platform."
+     "We are also introducing preliminary FY2027 guidance of $7.20 in Adjusted Net Income per Diluted Share."
     ],
     "support": "supported"
    }
   ]
  },
  "ticker": "SEZL",
- "under_review": {
-  "headline": "Sezzle Shareholders Approve Proposals at Annual Meeting",
-  "id": "c92ef2a0d1ec",
-  "since": "2026-11-26",
-  "why": "On November 18, after the analysis date, Sezzle and WebBank amended their bank program agreements again and raised the initial retention threshold, changing a condition the growth case relies on."
- },
- "upside": -0.2581229891878605,
+ "under_review": null,
+ "upside": 0.21162172898377585,
  "valuation": null,
- "value_base": 104.70783982690236,
- "value_bear": 39.671143809754696,
- "value_bull": 374.59892592131604,
+ "value_base": 171.00717784791044,
+ "value_bear": 55.890813831750414,
+ "value_bull": 525.6606423832517,
  "value_per_filed_share": {
-  "base": 104.70783982690236,
-  "bear": 39.671143809754696,
-  "bull": 374.59892592131604
+  "base": 171.00717784791044,
+  "bear": 55.890813831750414,
+  "bull": 525.6606423832517
  },
  "valued": true,
  "verdict": "WATCH",
- "verdict_reason": "expected return +1.6 points a year against the required return over 3 years (BUY needs 4 or more)"
+ "verdict_reason": "expected return +17.1 points a year against the required return over 3 years; the two runs do not both reach BUY"
 }
