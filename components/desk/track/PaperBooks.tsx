@@ -1,6 +1,7 @@
 'use client';
 
-// The paper books: the AI book (ai_book, when present), the old AI book (rn_depth, stopped), Equal + risk dial (equal_dial, paper only, when present), Control (equal) and My book. Returns come after the
+// The paper books: the AI book (ai_book, when present), the code baseline (rn_v4, when present), Control (equal) and My book.
+// Operator 2026-11-30: the old AI book (rn_depth), the Claude watch list (rn_opus_watch) and Equal + risk dial (equal_dial) are not shown. Returns come after the
 // scoreboard on purpose. CAGR and Sharpe stay hidden until a book has MIN_OBS_FOR_RATIOS observations.
 
 import React from 'react';
@@ -10,7 +11,7 @@ import { useLanguage } from '@/components/LanguageContext';
 import { recentErrorAlerts } from '@/lib/desk/health';
 import { fill } from '@/lib/desk/text';
 import {
-    bookStart, bookStats, cashSince, dialNow, fmtPlainPct, fmtPt, fmtRet, ratiosMeaningful, toneClass,
+    bookStart, bookStats, fmtPlainPct, fmtPt, fmtRet, ratiosMeaningful, toneClass,
     type BookStats, type LedgerBook,
 } from '@/lib/desk/trackBooks';
 
@@ -73,51 +74,24 @@ export function PaperBooks({ ledgers, loggedIn }: {
 }) {
     const { t } = useLanguage();
     const books = ledgers.ledgers ?? {};
-    const ai = books.rn_depth;
     const aiBook = bookStats(books.ai_book);     // operator 2026-11-27: every BUY stock, equal weight; absent until its first run
     const control = bookStats(books.equal);
-    const aiStats = bookStats(ai);
     const mine = bookStats(books.mine);
-    const opusWatch = bookStats(books.rn_opus_watch);   // paper-only: the same run's WATCH names; absent until its first run
     const v4 = bookStats(books.rn_v4);           // engine v2.1, paper-only, experimental and unpromoted (failed gate 2b); absent until its first run
-    const dialBook = bookStats(books.equal_dial);   // paper only; absent until its first run
-    const dial = dialNow(books.equal_dial);
-    const cash = cashSince(ai);
     // Newest first; error-severity alerts from the last 7 days only (older ones are history).
     const alerts = recentErrorAlerts(ledgers.alerts, Date.now()).sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''));
 
     return (
         <TrackSection title={t('trkBooksTitle')}>
-            <div className={clsx('mt-5 grid grid-cols-1 gap-x-8 gap-y-8', (opusWatch || v4 || aiBook || dialBook) ? 'md:grid-cols-2 xl:grid-cols-4' : 'md:grid-cols-3')}>
+            <div className={clsx('mt-5 grid grid-cols-1 gap-x-8 gap-y-8', (v4 || aiBook) ? 'md:grid-cols-2 xl:grid-cols-4' : 'md:grid-cols-3')}>
                 {aiBook && (
                     <Column title={t('trkAiBookTitle')} note={t('trkAiBookNote')} since={bookStart(books.ai_book)}>
                         <StatGrid s={aiBook} />
                     </Column>
                 )}
-                <Column title={t('trkAiBook')} note={t('trkAiNote')} since={bookStart(books.rn_depth)}>
-                    {aiStats ? <StatGrid s={aiStats} /> : <p className="mt-4 text-[12px] text-ink-3">—</p>}
-                    {cash && <p className="mt-3 font-mono text-[11px] text-ink-2">{fill(t('trkCashSince'), { date: cash })}</p>}
-                </Column>
-                {opusWatch && (
-                    <Column title={t('trkOpusWatchBook')} note={t('trkOpusWatchNote')} since={bookStart(books.rn_opus_watch)}>
-                        <StatGrid s={opusWatch} />
-                    </Column>
-                )}
                 {v4 && (
                     <Column title={t('trkV4Book')} note={t('trkV4Note')} since={bookStart(books.rn_v4)}>
                         <StatGrid s={v4} />
-                    </Column>
-                )}
-                {dialBook && (
-                    <Column title={t('trkDialBook')} note={t('trkDialNote')} since={bookStart(books.equal_dial)}>
-                        <StatGrid s={dialBook} />
-                        {dial && (
-                            <p className="mt-3 font-mono text-[11px] text-ink-2">
-                                {dial.month && dial.dial
-                                    ? fill(t('trkDialNow'), { pct: dial.grossPct, month: dial.month, dial: t(dial.dial === 'full' ? 'trkDialFull' : 'trkDialHalf') })
-                                    : fill(t('trkDialNoDecision'), { pct: dial.grossPct })}
-                            </p>
-                        )}
                     </Column>
                 )}
                 <Column title={t('trkControl')} note={t('trkControlNote')} since={bookStart(books.equal)}>

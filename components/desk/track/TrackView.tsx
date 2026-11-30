@@ -51,7 +51,7 @@ export function TrackView({ ledgers, outcomes, outcomesLoaded, loggedIn, loading
     const [tradeQuery, setTradeQuery] = useState('');
     // Opens on the AI book against the yardsticks the operator reads it by (2026-11-27): 60/40, QQQ, SPY, IWM, DRAM, SOXL. SOXX sits behind "+ more".
     const [visible, setVisible] = useState<Record<string, boolean>>({
-        ai_book: true, rn_depth: false, equal: false, equal_dial: false, QQQ: true, SPY: true, IWM: true, '60/40': true, DRAM: true, SOXL: true,
+        ai_book: true, equal: false, QQQ: true, SPY: true, IWM: true, '60/40': true, DRAM: true, SOXL: true,
     });
 
     useEffect(() => {

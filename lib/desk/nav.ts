@@ -29,15 +29,11 @@ export const BENCHMARKS = ['QQQ', 'SPY', 'IWM', SIXTY_FORTY, 'DRAM', 'SOXL', 'SO
 
 /** Strategy books, in the order they appear in the chart legend. */
 export const BOOKS: { key: string; color: string; width: number; dash?: string }[] = [
-    // rn_depth is the AI book, drawn from its own inception only (no splice of the retired equal_llm
-    // history). Its history so far is the old analyst's; the page says so, the line does not hide it.
     // Strong solid lines for the two books; labels come from i18n (see NavChart).
-    // ai_book (operator 2026-11-27): every stock the AI analyst rates BUY, equal weight; the old AI book stays, stopped since 09-24.
+    // ai_book (operator 2026-11-27): every stock the AI analyst rates BUY, equal weight.
     { key: 'ai_book', color: 'var(--pos)', width: 2.4 },
-    { key: 'rn_depth', color: 'var(--ink)', width: 1.6 },
     { key: 'equal', color: 'var(--accent)', width: 2 },
-    // equal_dial (operator 2026-11-13): paper only, Equal's rule at the MRI risk dial's gross
-    { key: 'equal_dial', color: 'var(--accent)', width: 1.6, dash: '3 3' },
+    // Operator 2026-11-30: the old AI book (rn_depth) and Equal + risk dial (equal_dial) are no longer drawn.
     { key: 'mine', color: 'var(--ink-3)', width: 1.6, dash: '12 3' },
 ];
 
