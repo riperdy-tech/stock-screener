@@ -2,10 +2,10 @@
  "count": 251,
  "effort": "high",
  "fill_complete": true,
- "generated_at": "2026-11-30T15:36:48Z",
+ "generated_at": "2026-11-30T15:47:07Z",
  "list_covered": 161,
  "list_names": 161,
- "model": "gemini-4-hydrogen-high",
+ "model": "claude-sonnet-5-5",
  "note": "Gemini reading of SEC filings in the place of the local model; values per share from code using Gemini's choices, where both seeds agree. Paper only, not investment advice.",
  "schema": "gemini_c_site_v1",
  "tickers": {
@@ -2632,63 +2632,66 @@
    "verdict_reason": "expected return +20.5 points a year against the required return over 3 years"
   },
   "CENTA": {
-   "alpha_pts": 27.62407540365379,
+   "alpha_pts": 28.136814828689044,
    "analysis": "complete",
    "based_on": {
-    "accepted": "2026-08-06T18:30:42.000Z",
-    "accepted_utc": "2026-08-06T22:30:42Z",
-    "accession": "0000887733-26-000022",
-    "decision_time": "2026-11-26T23:20:13Z",
-    "form": "10-Q",
-    "period": "2026-06-27"
+    "accepted": "2026-11-25T18:40:03.000Z",
+    "accepted_utc": "2026-11-25T23:40:03Z",
+    "accession": "0000887733-26-000027",
+    "decision_time": "2026-11-30T15:37:40Z",
+    "form": "10-K",
+    "period": "2026-09-26"
    },
-   "claims": 99,
-   "claims_supported": 98,
-   "date": "2026-11-26T23:20:13Z",
+   "claims": 84,
+   "claims_supported": 81,
+   "date": "2026-11-30T15:37:40Z",
    "decided": {
     "method": "decided.v1",
     "version": "decided.v3.1 2026-11-20 WO_NC10a"
    },
-   "equity_value": 3977384729.739307,
+   "equity_value": 3933182839.3824496,
    "family": "operating",
    "far_from_price": false,
-   "filed_shares": 63815000.0,
+   "filed_shares": 61971000.0,
    "flags": [
-    "Central contributed its pet distribution business to a new partnership with Phillips Pet Food & Supplies. It received cash proceeds of about $31 million and a 20% ownership interest, and recognized a small pre-tax gain.",
-    "Central announced an agreement to acquire 80% of TRIXIE, a European pet supplies company, for total consideration of up to \u20ac400 million. Closing needs regulatory approval and is expected in the second quarter of fiscal 2027.",
-    "Central completed its acquisition of W. Atlee Burpee Company, a packet seed and young plant brand, after fiscal year end."
+    "Central divested its pet distribution business into a new partnership with Phillips Pet Food & Supplies. It received about $31 million in cash and kept a 20% stake.",
+    "Central announced an agreement to acquire 80% of TRIXIE, a European pet supplies company, for up to \u20ac400 million. Closing is expected in the second quarter of fiscal 2027.",
+    "After fiscal year end, Central acquired W. Atlee Burpee Company for approximately $129 million."
    ],
    "in_code_book": false,
-   "ke": 0.07571223854887288,
+   "ke": 0.07511223854887289,
    "market_cap_at_publish": 2013264416,
    "model": "claude-sonnet-5-5",
    "news_count": 1,
    "no_value_reason": null,
-   "pending_offer": null,
+   "pending_offer": {
+    "claim": "Central announced an agreement to acquire 80% of TRIXIE, a European pet supplies company, for up to \u20ac400 million. Closing is expected in the second quarter of fiscal 2027.",
+    "date": "July 27, 2026"
+   },
    "price_at_publish": 32.1,
    "qwen_book": null,
    "release_truncated": [],
-   "screener_commit": "6e1ae39647d91b93fdd83ac4d160ef14b62b0d6c",
+   "screener_commit": "3ebbc76b4d9fe42482cdca2ea6cf41b29e6517dc",
    "seed_base": {
-    "1000": 62.6606393273072,
-    "3000": 61.992960288435384
+    "1000": 63.379773439824824,
+    "3000": 63.556465748906994
    },
    "seeds_agree": true,
    "share_unit_note": null,
-   "source": "on request (method_changed)",
+   "source": "new filing (new_filing:10-K:0000887733-26-000027)",
    "under_review": null,
-   "upside": 0.9755898421140659,
-   "value_base": 62.326799807871296,
-   "value_bear": 47.247635693316894,
-   "value_bull": 82.99385421506372,
+   "upside": 0.9536345092697698,
+   "value_base": 63.46811959436591,
+   "value_bear": 53.019346060442146,
+   "value_bull": 77.94015149210739,
    "value_per_filed_share": {
-    "base": 62.326799807871296,
-    "bear": 47.247635693316894,
-    "bull": 82.99385421506372
+    "base": 63.46811959436591,
+    "bear": 53.019346060442146,
+    "bull": 77.94015149210739
    },
    "valued": true,
-   "verdict": "BUY",
-   "verdict_reason": "expected return +27.6 points a year against the required return over 3 years"
+   "verdict": "NO_CALL",
+   "verdict_reason": "an offer to acquire the company is announced and pending: the price follows the offer's terms, not the company's standalone value (on the value alone: BUY, expected return +28.1 points a year against the required return over 3 years)"
   },
   "CF": {
    "alpha_pts": 13.669456329024765,
@@ -14139,8 +14142,8 @@
  "valued_count": 176,
  "verdict_counts": {
   "AVOID": 80,
-  "BUY": 64,
-  "NO_CALL": 85,
+  "BUY": 63,
+  "NO_CALL": 86,
   "WATCH": 22
  },
  "verdict_rule": "Expected value = the bear, base and bull values weighted by the valuation's probabilities. BUY: its return over 3 years is 4 points a year or more above the required return, in both runs. WATCH: above zero. AVOID: zero or less. NO_CALL: not valued."
