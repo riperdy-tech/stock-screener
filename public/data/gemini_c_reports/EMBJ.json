@@ -2,18 +2,26 @@
  "alpha_pts": null,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
- "claims": 119,
- "claims_supported": 100,
- "date": "2026-11-19T09:17:20Z",
+ "based_on": {
+  "accepted": "2026-11-10T11:12:40.000Z",
+  "accepted_utc": "2026-11-10T16:12:40Z",
+  "accession": "0001292814-26-005209",
+  "decision_time": "2026-11-30T03:54:30Z",
+  "form": "6-K",
+  "period": "2026-09-30"
+ },
+ "claims": 111,
+ "claims_supported": 86,
+ "date": "2026-11-30T03:54:30Z",
  "family": "operating",
  "flags": [
-  "The Hellenic Ministry of National Defense signed a contract through a government-to-government agreement between Greece and Portugal to acquire three KC-390 Millennium aircraft with options for an additional three aircraft, with the first delivery scheduled in 2027.",
-  "As a subsequent event following a corporate restructuring, Embraer transferred its interest in the Tempest Group to Cybersecurity and holds a 28.7% equity interest.",
-  "Embraer held an Extraordinary General Meeting electronically with shareholders representing 68.91% of the Company's capital stock present."
+  "The USTR has proposed ending the exemption for finished aircraft from the 25% tariff on Brazilian goods and charging them 10% instead. Embraer is described as the most exposed company, and it responded by defending the zero-tariff regime for civil aircraft.",
+  "The Brazilian NGO Educafro filed a collective lawsuit against Embraer in a labour court in Campinas over alleged institutional racial discrimination, seeking R$209.4 million (about US$36 million).",
+  "After a corporate restructuring, Embraer transferred its interest in the Tempest Group (cybersecurity) to Cybersecurity and now holds a 28.7% equity interest. The release reports this as a subsequent event."
  ],
  "in_code_book": false,
  "ke": null,
- "model": "gemini-4-hydrogen-high",
+ "model": "claude-sonnet-5-5",
  "news": [
   {
    "day": "2026-11-27",
@@ -215,31 +223,248 @@
    "why": "The first of three C-390 Millennium aircraft ordered by South Korea arrived at Seoul Air Base, marking routine delivery execution on an existing Defense & Security contract."
   }
  ],
+ "news_read": {
+  "evidence_file": "EMBJ_20261130T035430Z.json",
+  "in_value": {
+   "inputs": [],
+   "runs": 2,
+   "runs_citing": 0,
+   "value_before": null
+  },
+  "rows": 5,
+  "rows_left_out": 1,
+  "text_from": [
+   "headline_and_snippet",
+   "article",
+   "article",
+   "article",
+   "article",
+   "article"
+  ],
+  "warnings": [
+   "8e8b06c8162e",
+   "265a30d69d1b",
+   "7112d22bf9be",
+   "2c29842c5607",
+   "5209d382db55",
+   "75cf439a4b76"
+  ]
+ },
  "no_value_reason": "debt_unavailable",
  "pending_offer": null,
  "qwen_book": null,
- "screener_commit": "715f77db58067c61fe551c9ad36633555af55470",
- "source": "screener list refresh",
+ "release_truncated": [],
+ "screener_commit": "3ebbc76b4d9fe42482cdca2ea6cf41b29e6517dc",
+ "source": "news warning (news:2026-11-25:8e8b06c8162e)",
  "tasks": {
   "business_model": [
    {
-    "basis": "Stated in Item 5 (Revenue) and Item 4 of the 2025 Form 20-F [P1, P3].",
-    "claim": "Embraer generates revenue by manufacturing and selling commercial, executive, defense, and agricultural aircraft, along with spare parts, maintenance, training, and other support services.",
+    "basis": "stated in the 20-F Item 4 business description",
+    "claim": "Embraer makes money by building and selling aircraft for commercial airlines, executive jet buyers and defense customers, and by selling related services.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "into a publicly held company that produces aircraft for commercial and executive aviation and for defense and security purposes and related services"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the segment results table in Item 5 and the income statement",
+    "claim": "Revenue in 2025 (table in US$ millions) came from five reporting segments: Commercial Aviation 2,369.8, Executive Aviation 2,205.1, Services & Support 1,925.6, Defense & Security 983.9 and Other Segments 93.1, for a total of 7,577.5.",
+    "facts": [
+     "P3",
+     "F2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the segment profit table; the comparison between segments is read directly from the table",
+    "claim": "Services & Support earned the most gross profit of any segment in 2025 (table in US$ millions) at 519.1, ahead of Executive Aviation at 423.8, Commercial Aviation at 195.6 and Defense & Security at 163.4. It also earned the most operating profit before financial result at 298.3, against 265.4 for Executive Aviation, 62.9 for Commercial Aviation and 77.5 for Defense & Security.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in Item 5; the balance figures come from the balance sheet",
+    "claim": "Customers pay deposits and progress payments before delivery. These advances sit as contract liabilities (2,563.4 current and 871.7 non-current at year-end 2025, table in millions) and become revenue when the aircraft is delivered.",
+    "facts": [
+     "P3",
+     "F1"
+    ],
+    "quotes": [
+     "Payments in advance of delivery are recorded under contract liabilities as a liability on our statement of financial position and, when we deliver the aircraft, these payments are recognized as revenue."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in Item 5",
+    "claim": "In Defense & Security, much of the revenue is recognised as work progresses (percentage of completion) rather than at delivery. This is why the segment's revenue follows program execution, such as the KC-390.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "A significant part of our Defense & Security segment contracts, including the contracted research and development for specific programs, meets the criteria for revenue recognition by percentage of completion."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "stated in the 20-F Item 3.D risk factors and Item 4",
+    "claim": "Revenue is almost entirely in U.S. dollars and comes mostly from outside Brazil. No single customer reached 10% of net revenue, although the company depends on a limited number of key customers.",
+    "facts": [
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "In 2025, we generated revenue of US$7.6 billion, of which 96.6% was U.S. dollar denominated.",
+     "a significant portion of our revenues derive from customers located outside Brazil, representing 91.7% of our revenues in 2025",
+     "no individual customer accounted for 10% or more of our net revenues in 2025, 2024 or 2023"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the Item 5 revenue discussion and delivery table",
+    "claim": "Revenue rose 18.5% in 2025 to 7,577.5 from 6,394.7 (table in US$ millions). The filing attributes this mainly to more Commercial and Executive deliveries, plus higher Services & Support and Defense & Security revenue.",
+    "facts": [
+     "P3",
+     "F2"
+    ],
+    "quotes": [
+     "This was primarily due to the increase in deliveries in Commercial and Executive Aviation, despite the supply chain shortage which has been affecting the aeronautical industry; and higher revenues in Services & Support and Defense & Security."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in Item 5",
+    "claim": "Revenue growth also reflected price and mix. Commercial revenue grew faster than deliveries because of higher average selling prices, and Executive revenue grew faster than deliveries because of more of the higher-priced Praetors. Contracts carry escalation or inflation adjustments.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "primarily reflecting higher average selling prices per aircraft",
+     "Our sales contracts with our Commercial Aviation and generally Defense & Security segment customers include adjustments to the purchase price of the aircraft based on an escalation formula, which is based on a mix of indexes related to raw material, transportation equipment and labor costs."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the Item 5 backlog table and the 3Q26 earnings release",
+    "claim": "Firm order backlog was US$31.6 billion at year-end 2025 (31,642.3 in US$ millions, 1,001 aircraft), and it was US$35.7 billion at the end of the third quarter of 2026. The backlog is the pipeline that turns into future deliveries.",
+    "facts": [
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "With a firm order backlog of US$31.6 billion as of December 31, 2025"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in Items 4 and 5",
+    "claim": "Services & Support sells aftermarket solutions for Embraer aircraft: materials, pay-by-hour programs, maintenance, training and more. It includes OGMA, a Portuguese maintenance, repair and overhaul subsidiary. It was 25.4% of 2025 revenue, and its backlog reached US$4.9 billion.",
     "facts": [
      "P1",
      "P3"
     ],
     "quotes": [
-     "We generate revenue from the sale of aircraft and spare parts as well as from providing maintenance and repair, training and other product support services.",
-     "In 2025, we presented revenues from Commercial Aviation, Executive Aviation, Defense & Security, Services & Support, and Other segments."
+     "Our Services & Support segment is focused on providing a complete portfolio of solutions for the operations of Embraer aircraft and products in the Commercial Aviation, Executive Aviation and Defense & Security segments."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in Item 4.B (Business Overview) of the 2025 Form 20-F [P1] citing Cirium Fleet Analyzer.",
-    "claim": "Embraer is the leading manufacturer of jets with up to 150 seats worldwide, holding a 30% market share in accumulated deliveries since 2004.",
+    "basis": "stated in Items 3.D and 5",
+    "claim": "Defense & Security revenue is driven mostly by the KC-390 and A-29 Super Tucano. Its customer base has shifted abroad, with about 89% of segment revenue from non-Brazilian customers.",
     "facts": [
-     "P1"
+     "P2",
+     "P3"
+    ],
+    "quotes": [
+     "Our main revenue drivers are the KC-390 Millennium and the A-29 Super Tucano.",
+     "11% of the revenue of our Defense & Security segment is derived from the contracts with the Brazilian Air Force, while the remaining 89% is derived from non-Brazilian customers"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "cost shares and the labor currency are stated; the exchange-rate link is inferred from the currency mix of revenue and labor cost",
+    "claim": "The main cost is bought-in materials and equipment, with labor paid mainly in reais. Cost of sales and services was 6,248.8 against revenue of 7,577.5 (table in US$ millions), leaving gross profit of 1,328.7.",
+    "facts": [
+     "P2",
+     "P3",
+     "F2"
+    ],
+    "quotes": [
+     "In 2025, 73.7% of our consolidated production costs in our Commercial Aviation, Executive Aviation and Defense & Security segments consisted of materials and equipment purchased from our suppliers, including our risk-sharing partners.",
+     "Labor. These costs comprise salaries and related charges primarily in Brazilian reais."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "read directly from the income statement",
+    "claim": "Below operating income of 607.6 (table in US$ millions), financial expenses of 615.0 exceeded financial income of 316.1, and the income tax line of 91.4 is shown as positive. Together these left net profit of 359.0.",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "read directly from the cash flow statement",
+    "claim": "Customer advances are an important source of operating cash, offsetting heavy inventory build. In 2025 (table in millions) contract liabilities added 150.7 to operating cash flow (748.1 in 2024) and inventories absorbed (382.2), with net cash from operations of 870.0.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 20-F and the 3Q26 release",
+    "claim": "Embraer owns 72.7% of Eve, its eVTOL (electric air taxi) unit, which currently consumes cash. Eve's adjusted free cash flow was US$(55.0) million in 3Q26, and the company reports Eve separately from its core results.",
+    "facts": [
+     "P2",
+     "P4"
+    ],
+    "quotes": [
+     "we own 72.7% of Eve UAM, LLC, or EVE",
+     "Eve US$(55.0) million"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "from a secondary press report, not company filings; the 20-F risk factors separately flag tariff risk",
+    "claim": "Trade policy is a live driver of revenue. Secondary press reports a U.S. proposal to charge 10% on finished Brazilian aircraft, ending their current exemption. The same report says North America produced 58.6% of Embraer's January-September net revenue. The evidence shows a proposal, not an enacted tariff.",
+    "facts": [
+     "N3",
+     "P2"
+    ],
+    "quotes": [
+     "North America generated 58.6% of Embraer's net revenue in January-September"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 3Q26 earnings release and the material fact",
+    "claim": "Recent quarterly results show broad growth. 3Q26 revenue was US$2,347 million, and every segment grew year over year. The company raised its 2026 revenue guidance to US$8.4 to US$8.6 billion.",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "Revenues totaled US$2,347 million in 3Q26",
+     "For instance, Services & Support revenues increased +30% yoy, Defense & Security +22%, Commercial Aviation +13% and Executive Aviation +12% yoy.",
+     "the company now forecasts revenues in the US$8.4 to US$8.6 billion range (up from US$8.2 to US$8.5 billion)"
+    ],
+    "support": "number_not_listed"
+   }
+  ],
+  "competitive_position": [
+   {
+    "basis": "stated in the cited items",
+    "claim": "Embraer states it is the leading maker of jets with up to 150 seats, holding a 30% share of accumulated deliveries since 2004.",
+    "facts": [
+     "P1",
+     "P3"
     ],
     "quotes": [
      "We are the leading manufacturer of jets with up to 150 seats in the world, based on the number of aircraft delivered over the last decade, holding a 30% market share in terms of accumulated deliveries since 2004, according to a Cirium Fleet Analyzer data report dated December 31, 2025."
@@ -247,8 +472,8 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the Consolidated Statements of Profit or Loss [F2] and Item 5.A (Operating Results) of the 2025 Form 20-F [P3].",
-    "claim": "Consolidated revenue rose 18.5% in 2025 to US$7,577.5 million from US$6,394.7 million in 2024.",
+    "basis": "stated in the cited items",
+    "claim": "Revenue grew 18.5% to US$7,577.5 million in 2025 from US$6,394.7 million in 2024, driven by Commercial and Executive deliveries plus higher Services & Support and Defense & Security revenue.",
     "facts": [
      "F2",
      "P3"
@@ -259,760 +484,575 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in Item 4.A and Item 5.A of the 2025 Form 20-F [P1, P3].",
-    "claim": "The Commercial Aviation segment develops, produces, and sells commercial jets including E-Jets E1 and E-Jets E2 to regional and mainline airlines, generating 31.3% of revenue (US$2,369.8 million) in 2025.",
-    "facts": [
-     "P1",
-     "P3"
-    ],
-    "quotes": [
-     "This segment focuses on the development, production, and sale of commercial jets, including the E-Jets 175 E1 (70 to 90 seats) and E-Jets E2 (88 to 146 seats).",
-     "Our Commercial Aviation segment accounted for 31.3%, 34.5% and 35.1% of our revenue for the years ended December 31, 2025, 2024 and 2023, respectively.",
-     "Revenues from our Commercial Aviation segment increased US$161.2 million, or 7.3%, to US$2,369.8 million in 2025 from US$2,208.6 million in 2024."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in Item 3.D (Risk Factors) of the 2025 Form 20-F [P2].",
-    "claim": "Commercial Aviation backlog is concentrated among a small group of customers, with 93.7% of EMBRAER 175 firm orders from 3 operators and 77.1% of E-Jets E2 orders from 7 airlines and 3 leasing companies.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "In our Commercial Aviation segment, as of December 31, 2025, 93.7% of our firm orders in backlog for the EMBRAER 175s originated from a group of 3 operators.",
-     "Likewise, 77.1% of our E-Jets E2 jet family orders are concentrated in 7 airlines and 3 leasing companies."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in Item 4, Item 3.D, and Item 5.A of the 2025 Form 20-F [P1, P2, P3].",
-    "claim": "The Executive Aviation segment produces and sells Phenom and Praetor business jets to high-net-worth individuals, corporate owners, flight departments, and charter and fractional operators, generating 29.1% of revenue (US$2,205.1 million) in 2025.",
-    "facts": [
-     "P1",
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "This segment encompasses the development, production, and sale of executive jets, including the Phenom and Praetor models.",
-     "For Executive Aviation, we, through our vision of delivering the ultimate experience in business aviation, serve the worldwide base of High Net Worth Individual or HNWI, corporate owners and flight department, charter and fractional operators.",
-     "Our Executive Aviation segment accounted for 29.1%, 27.6% and 26.7% of our revenue for the years ended December 31, 2025, 2024 and 2023, respectively.",
-     "Revenue from our Executive Aviation segment increased US$442.4 million, or 25.1%, to US$2,205.1 million in 2025 from US$1,762.7 million in 2024."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in Item 4.A and Item 5.A of the 2025 Form 20-F [P1, P3].",
-    "claim": "The Services & Support segment provides maintenance, MRO, spare parts, pay-by-hour programs, modifications, and training for Embraer and third-party aircraft operators, generating 25.4% of revenue (1,925.6, table in US$ millions) in 2025.",
-    "facts": [
-     "P1",
-     "P3"
-    ],
-    "quotes": [
-     "This segment provides a comprehensive portfolio of solutions for operators of Embraer aircraft in the Commercial Aviation, Executive Aviation, and Defense & Security segments.",
-     "Our Services & Support segment accounted for 25.4%, 25.6% and 26.9% of our revenue for the years ended December 31, 2025, 2024 and 2023, respectively.",
-     "Services & Support | 1,925.6 | 1,636.5 | 1,417.6"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in Item 4.A and Item 5.A of the 2025 Form 20-F [P1, P3].",
-    "claim": "The Defense & Security segment develops and sells military aircraft (including the KC-390 Millennium and A-29 Super Tucano), radars, command-and-control systems, satellites, and cybersecurity solutions to governments and armed forces, generating 13.0% of revenue (983.9, table in US$ millions) in 2025.",
-    "facts": [
-     "P1",
-     "P3"
-    ],
-    "quotes": [
-     "This segment is dedicated to the development and production of military solutions.",
-     "Our main revenue drivers are the KC-390 Millennium and the A-29 Super Tucano.",
-     "Our Defense & Security segment accounted for 13.0%, 11.3% and 9.8% of our revenue for the years ended December 31, 2025, 2024 and 2023, respectively.",
-     "Defense & Security | 983.9 | 720.9 | 515.4"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in Item 4.A, Item 3.D of the 2025 Form 20-F [P1, P2], and the November 2026 Form 6-K [P7].",
-    "claim": "In Defense & Security, 89% of segment revenue in 2025 came from non-Brazilian customers while sales to the Brazilian government accounted for 11.2%, down from 23.0% in 2024.",
-    "facts": [
-     "P1",
-     "P2",
-     "P7"
-    ],
-    "quotes": [
-     "For example: as of December 31, 2025, 11% of the revenue of our Defense & Security segment is derived from the contracts with the Brazilian Air Force, while the remaining 89% is derived from non-Brazilian customers (primarily Portugal, the Netherlands, Austria, the Czech Republic, Sweden and South Korea).",
-     "Revenues from sales to the Brazilian government accounted for 11.2%, 23.0% and 23.8% of this segment\u2019s revenue for the years ended December 31, 2025, 2024 and 2023, respectively."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in Item 4.A, Item 3.D, and Item 5.A of the 2025 Form 20-F [P1, P2, P3] and the 3Q26 Form 6-K [P4].",
-    "claim": "Other Segments generated 1.2% of revenue (93.1, table in US$ millions) in 2025 and posted an operating loss before financial result of (64.6) (table in US$ millions), covering Ipanema agricultural aircraft, parts supply, eVTOL development via Eve, and cybersecurity.",
-    "facts": [
-     "P1",
-     "P2",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "Our Other segments accounted for 1.2%, 1.0% and 1.5% of our revenue for the years ended December 31, 2025, 2024 and 2023, respectively.",
-     "Other Segments | 93.1 | 66.0 | 80.5",
-     "Other | (64.6) | (56.4) | (32.6)",
-     "As a subsequent event, following a corporate restructuring, the Company transferred its interest in the Tempest Group to Cybersecurity and now holds a 28.7% equity interest."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the segment results table in Item 5.A of the 2025 Form 20-F [P3].",
-    "claim": "Services & Support and Executive Aviation generated the largest operating profits before financial result in 2025 at 298.3 and 265.4 (table in US$ millions), respectively, compared with 77.5 in Defense & Security and 62.9 in Commercial Aviation.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Services & Support | 298.3 | 270.0 | 215.2",
-     "Executive Aviation | 265.4 | 206.0 | 126.8",
-     "Defense & Security | 77.5 | 44.6 | 28.3",
-     "Commercial Aviation | 62.9 | 55.2 | 23.9"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in Item 3.D and Item 4.B of the 2025 Form 20-F [P1, P2].",
-    "claim": "In 2025, 91.7% of Embraer's revenue came from customers outside Brazil and 96.6% was U.S. dollar denominated, while no individual customer accounted for 10% or more of net revenues.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "Additionally, a significant portion of our revenues derive from customers located outside Brazil, representing 91.7% of our revenues in 2025, and we expect sales to foreign customers will continue to account for a significant portion of our revenue in the foreseeable future.",
-     "In 2025, we generated revenue of US$7.6 billion, of which 96.6% was U.S. dollar denominated.",
-     "While we depend on a limited number of key customers across our business segments, no individual customer accounted for 10% or more of our net revenues in 2025, 2024 or 2023."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the Consolidated Statement of Financial Position [F1] and Item 5.A (Revenue) of the 2025 Form 20-F [P3].",
-    "claim": "Embraer collects initial deposits and pre-delivery progress payments recorded as contract liabilities (2,563.4 current and 871.7 non-current at year-end 2025, table in millions) and recognizes aircraft revenue upon delivery or milestone, while using percentage-of-completion accounting for eligible Defense & Security contracts.",
-    "facts": [
-     "F1",
-     "P3"
-    ],
-    "quotes": [
-     "For the sales of our aircraft, we receive an initial deposit upon the execution of the purchase agreement, progress payments prior to the delivery of each aircraft and a final payment upon delivery.",
-     "Payments in advance of delivery are recorded under contract liabilities as a liability on our statement of financial position and, when we deliver the aircraft, these payments are recognized as revenue.",
-     "A significant part of our Defense & Security segment contracts, including the contracted research and development for specific programs, meets the criteria for revenue recognition by percentage of completion.",
-     "Contract liabilities | 2,563.4 | 2,563.4",
-     "Contract liabilities | 871.7 | 721.2"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in Item 3.D and Item 5.A of the 2025 Form 20-F [P2, P3].",
-    "claim": "Multi-year sales contracts generally adjust prices for U.S. inflation or cost-index escalation formulas, while 42.3% of Commercial Aviation deliveries in 2025 were supported by the Brazilian export financing program.",
-    "facts": [
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "Our sales contracts with our Commercial Aviation and generally Defense & Security segment customers include adjustments to the purchase price of the aircraft based on an escalation formula, which is based on a mix of indexes related to raw material, transportation equipment and labor costs.",
-     "In the years ended December 31, 2025, 2024 and 2023, 42.3%, 42.5% and 29.7%, respectively, of our Commercial Aviation deliveries were supported by the Brazilian export financing program."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in Item 5.A (Operating Results) of the 2025 Form 20-F [P3].",
-    "claim": "Revenue growth in 2025 was driven by higher total deliveries (294 aircraft versus 271 in 2024), higher average selling prices, and a richer Executive Aviation mix as Praetor mid-size deliveries rose 25.5% to 69 jets.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "This was primarily due to the increase in deliveries in Commercial and Executive Aviation, despite the supply chain shortage which has been affecting the aeronautical industry; and higher revenues in Services & Support and Defense & Security.",
-     "The increase in revenues was higher than the increase in the number of deliveries, as deliveries of executive mid-size jets (Praetors) increased 25.5%, to 69 aircraft in 2025, from 55 in 2024, while deliveries of executive light jets (Phenoms) increased 14.7%, to 86 aircraft in 2025 from 75 aircraft in 2024 (Praetors tend to carry higher average selling prices compared to Phenoms).",
-     "Total | 294 | 271 | 247"
-    ],
-    "support": "quote_not_found"
-   },
-   {
-    "basis": "Stated in Item 5.A of the 2025 Form 20-F [P3] and the 3Q26 Form 6-K [P4].",
-    "claim": "Growth momentum is supported by firm backlog reaching US$35.7 billion in 3Q26 (up from 31,642.3, table in US$ millions, at year-end 2025), Services & Support achieving a 10.7% CAGR over 6 years, and 2026 revenue guidance raised to US$8.4 to US$8.6 billion.",
+    "basis": "stated in the cited items",
+    "claim": "Firm order backlog was US$31.6 billion at the end of 2025 and reached US$35.7 billion in 3Q26, up 14% year over year.",
     "facts": [
      "P3",
      "P4"
     ],
     "quotes": [
-     "The company-wide backlog reached US$35.7 billion in 3Q26, up 3% from the previous all-time high registered in the prior quarter.",
-     "Total backlog (in US$ millions) | 31,642.3 | 26,312.1 | 18,723.1",
-     "In 2025, revenue from Services & Support constituted 25.4% of our revenues, with a 10.7% CAGR over the past 6 years.",
-     "However, from a financial point of view, the company now forecasts revenues in the US$8.4 to US$8.6 billion range (up from US$8.2 to US$8.5 billion), Adjusted EBIT margin between 10.0% and 10.6% (unchanged), and Adjusted free cash flow w/o Eve of US$700 million or higher (up from US$400 million or higher) for the year."
+     "Firm order backlog of US$35.7 billion in 3Q26 \u2013 an all-time high and up 14% yoy."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in Item 3.D and Item 5.A of the 2025 Form 20-F [P2, P3].",
-    "claim": "Global aerospace supply chain disruptions are the primary constraint on delivery capacity, while customer order cancellations and rescheduling can reduce future revenue despite generating US$39.9 million in net cancellation fine gains in 2025.",
+    "basis": "inferred from the segment gross profit and revenue table",
+    "claim": "The profit pool is skewed away from the largest segment: in 2025 (table in millions) Services & Support earned gross profit of 519.1 and Executive Aviation 423.8, against 195.6 for Commercial Aviation, which had the largest revenue at 2,369.8 and gross profit of 199.7 in 2024.",
     "facts": [
-     "P2",
+     "P3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Executive Aviation is a growth engine: deliveries rose 19.2% to 155 in 2025, Praetor deliveries rose 25.5% to 69, and segment revenue rose 25.1% to US$2,205.1 million.",
+    "facts": [
      "P3"
     ],
     "quotes": [
-     "The primary constraint in our mission to meet our delivery guidance continues to be the supply chain disruptions that have affected the aerospace industry over the past several years, requiring significant operational efforts to secure the timely delivery of parts and materials from our suppliers.",
-     "In 2025, we had a net gain of US$39.9 million related to contractual fines paid by customers due to contract cancellations compared to contractual fine net gain of US$11.3 million in 2024 and US$8.7 million in 2023."
+     "In 2025, our executive aircraft deliveries achieved a 19.2% increase compared to 2024, reaching 155 units, for the year and in line with our original deliveries estimate for 2025."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the income statement [F2], Item 3.D [P2], and Item 5.A [P3] of the 2025 Form 20-F.",
-    "claim": "Cost of sales and services represented 82.5% of revenue in 2025, with 73.7% of consolidated production costs in the three aircraft manufacturing segments consisting of materials and equipment purchased from suppliers and risk-sharing partners.",
+    "basis": "stated in the cited items",
+    "claim": "Services & Support is a recurring-revenue franchise: it was 25.4% of 2025 revenue, its backlog reached US$4.9 billion against US$4.6 billion, and 3Q26 revenue rose +30% year over year.",
     "facts": [
-     "F2",
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "Cost of sales and services | (6,248.8) | 82.5% | (5,241.6) | 82.0% | (4,358.9) | 82.7%",
-     "In 2025, 73.7% of our consolidated production costs in our Commercial Aviation, Executive Aviation and Defense & Security segments consisted of materials and equipment purchased from our suppliers, including our risk-sharing partners."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in Item 3.D (Risk Factors) of the 2025 Form 20-F [P2].",
-    "claim": "Risk-sharing partners contributed US$1,435.8 million in cash through 2025 toward jet development programs, while multi-year or fixed-price contracts compress margins if production costs outpace contractual price escalation formulas.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "We have arrangements with our risk-sharing partners, pursuant to which they have contributed to us, in cash, through December 31, 2025, a total of US$1,435.8 million since the beginning of the development of the EMBRAER 170/190, Phenom 100/300 and Legacy 450/500 (rebranded as Praetors) jet families and the E2 jet family.",
-     "If our production costs increase faster than the applicable adjustment rates, or if we experience inefficiencies, out-of-sequence work or rework, our margins on affected programs could decline and we could incur losses."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in Item 4.B and Item 5.A of the 2025 Form 20-F [P1, P3].",
-    "claim": "Because labor costs are primarily in Brazilian reais while 96.6% of 2025 revenue was U.S. dollar denominated, depreciation of the U.S. dollar relative to the real negatively affects operating results.",
-    "facts": [
-     "P1",
-     "P3"
-    ],
-    "quotes": [
-     "These costs comprise salaries and related charges primarily in Brazilian reais.",
-     "The depreciation of the U.S. dollar relative to the Brazilian real and other currencies in 2025 had a negative effect on our results of operations in that year.",
-     "In 2025, we generated revenue of US$7.6 billion, of which 96.6% was U.S. dollar denominated."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in Item 3.D and Item 5.A of the 2025 Form 20-F [P2, P3] and the 3Q26 Form 6-K [P4].",
-    "claim": "Margins and tax costs are also affected by U.S. import tariffs (such as US$15 million in Executive Aviation and US$2 million in Services & Support in 3Q25, versus none in 3Q26) and Brazilian tax incentives like Lei do Bem (allowing an additional 60% to 80% R&D deduction) and RECOF export tax exemptions.",
-    "facts": [
-     "P2",
      "P3",
      "P4"
     ],
     "quotes": [
-     "Gross margin increased from +18.7% a year ago to +22.2%, reflecting improved prices, product mix and no U.S. import tariffs (US$15 million a year ago) in 3Q26.",
-     "Gross margin increased from +24.9% to +27.0% yoy, reflecting operating leverage and no U.S. import tariffs (US$2 million a year ago) recorded in 3Q26.",
-     "These benefits allow us to deduct from our taxable net income an additional amount between 60% to 80% of our expenditures related to research and development activities for technological innovation during a fiscal year.",
-     "When exporting the finished good, the Company is exempted from federal tax payments."
+     "Services & Support revenues increased +30% yoy"
     ],
     "support": "supported"
-   }
-  ],
-  "competitive_position": [
+   },
    {
-    "basis": "Stated in [P1] and [P3], citing Cirium Fleet Analyzer data dated December 31, 2025.",
-    "claim": "Embraer is the world's leading manufacturer of jets with up to 150 seats, holding a 30% market share in accumulated deliveries since 2004.",
+    "basis": "stated in the cited items for share and revenue; the backlog comparison is read from the P3 table",
+    "claim": "Defense & Security has grown in weight, from 9.8% of revenue in 2023 to 13.0% in 2025 (segment revenue 983.9 against 515.4, table in millions), and its aircraft backlog rose to 82 from 40.",
     "facts": [
      "P1",
      "P3"
     ],
     "quotes": [
-     "We are the world\u2019s leading manufacturer of jets with up to 150 seats, with a 30% market share in accumulated deliveries since 2004, according to Cirium Fleet Analyzer data."
+     "Our Defense & Security segment accounted for 13.0%, 11.3% and 9.8% of our revenue for the years ended December 31, 2025, 2024 and 2023, respectively."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in [P4] and [P5].",
-    "claim": "Embraer's firm order backlog reached an all-time high of US$35.7 billion in 3Q26, up 14% year-over-year, with gains of +56% in Defense & Security, +14% in Services & Support, +12% in Executive Aviation, and +4% in Commercial Aviation.",
+    "basis": "stated in P1 for the revenue shares; the KC-390 list is from a secondary press report",
+    "claim": "Defense & Security is becoming less dependent on Brazil: Brazilian government sales were 11.2% of segment revenue in 2025 against 23.0% in 2024, and press reports list many air forces that have selected the KC-390.",
+    "facts": [
+     "P1",
+     "P2",
+     "N5"
+    ],
+    "quotes": [
+     "The KC-390 Millennium has already been selected by the air forces of Portugal, Hungary, South Korea, the Netherlands, Austria, the Czech Republic, Uzbekistan, Sweden, the United Arab Emirates, Slovakia, Colombia, Lithuania and Greece."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Recent operating momentum is strong: in 3Q26 revenue was 2,347.2 against 2,003.5 in 3Q25 (table in millions), and Adjusted EBIT reached US$254.8 million, a +10.9% margin against +8.6%.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Adjusted EBIT reached US$254.8 million with a +10.9% margin in 3Q26, compared to +8.6% in 3Q25 (+9.4% excluding U.S. import tariffs)."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "Management raised 2026 revenue guidance to US$8.4 to US$8.6 billion from US$8.2 to US$8.5 billion and free cash flow guidance to US$700 million or higher from US$400 million or higher, keeping the Adjusted EBIT margin range of 10.0% to 10.6%.",
     "facts": [
      "P4",
-     "P5"
+     "P6"
     ],
     "quotes": [
-     "Firm order backlog of US$35.7 billion in 3Q26 \u2013 an all-time high and up 14% yoy.",
-     "For instance, the backlog for Defense & Security increased +56%, Services & Support +14%, Executive Aviation +12% and Commercial Aviation +4% yoy."
+     "Management believes prior guidance no longer represents evenly balanced opportunities and risks for full-year operations."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in [P3] and [P4].",
-    "claim": "Consolidated revenue grew 18.5% to US$7,577.5 million in 2025 and reached US$2,347 million in 3Q26, up +17% year-over-year to an all-time third-quarter high.",
+    "basis": "inferred from the income statement and the margin table",
+    "claim": "Growth has not lifted 2025 profitability on every line: gross margin was 17.5% against 18.0%, operating income before financial result was 607.6 against 667.5, and net profit of 359.0 was helped by an income tax line of 91.4 on profit before taxes of 267.6 (table in millions).",
     "facts": [
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "Our revenue increased US$1,182.8 million, or 18.5%, to US$7,577.5 million in 2025 from US$6,394.7 million in 2024.",
-     "Revenues totaled US$2,347 million in 3Q26 \u2013 all-time high 3rd quarter \u2013 and +17% year-over-year (yoy)."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in [P4].",
-    "claim": "Segment profitability in 3Q26 was led by Adjusted EBIT margins of +17.0% in Services & Support, +16.0% in Executive Aviation, and +15.7% in Defense & Security, versus +2.4% in Commercial Aviation.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "Adjusted EBIT margin increased from +13.7% (+14.1% excluding U.S. import tariff) to +17.0% yoy.",
-     "Adjusted EBIT margin increased from +12.1% (+14.7% excluding U.S. import tariffs) in 3Q25 to +16.0% during the quarter, reflecting a stronger gross margin.",
-     "As a result, gross margin increased from +20.3% to +23.4% yoy, while Adjusted EBIT margin rose from +12.9% to +15.7% yoy.",
-     "Gross margin remained broadly stable from +7.1% to +7.0% yoy, while Adjusted EBIT margin increased from +1.3% to +2.4% yoy mainly supported by supplier compensation."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [P1] and [P7].",
-    "claim": "Embraer remains the leading supplier of defense aircraft to the Brazilian Air Force and has expanded selection of the KC-390 Millennium to seven European nations, including Greece.",
-    "facts": [
-     "P1",
-     "P7"
-    ],
-    "quotes": [
-     "As of the date of this annual report, we believe we remain the leading supplier of defense aircraft to the Brazilian Air Force.",
-     "Greece becomes the seventh European nation to select the aircraft, joining Portugal, Hungary, the Netherlands, Austria, the Czech Republic and Sweden."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "Stated directly in [P1] and [P3].",
-    "claim": "Embraer's Services & Support network spans more than 80 owned and authorized service centers and more than 4,000 employees supporting more than 4,391 Embraer aircraft, generating a US$4.9 billion segment backlog in 2025.",
-    "facts": [
-     "P1",
+     "F2",
      "P3"
     ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred from the balance sheet and the cash flow narrative; the release defines contract liabilities as advance payments",
+    "claim": "Customer advances help fund the business: contract liabilities were 2,563.4 current and 871.7 non-current at end-2025, against loans and financing of 105.3 current and 2,488.5 non-current (table in millions), and 3Q26 free cash flow was driven by pre-delivery payments.",
+    "facts": [
+     "F1",
+     "P4"
+    ],
     "quotes": [
-     "Finally, this segment has a network of more than 80 owned and authorized service centers spread across the world, customer service centers dedicated to each market and a team of more than 4,000 employees responsible for supporting more than 4,391 Embraer aircraft, as well as other original manufacturer aircraft, engines and radars.",
-     "In 2025, our Services & Support segment backlog reached US$4.9 billion, as compared to US$4.6 billion in 2024, driven by renewed contracts of integrated logistical support services and comprehensive airframe maintenance programs, such as the Flight Hour Pool Program for Commercial Aviation and Embraer Executive Care for Executive Aviation.",
-     "Also, OGMA provides multi-brand diversification with MRO and repair services for both Embraer and non-Embraer customers, which we believe further strengthens our competitive position."
+     "Adjusted free cash flow was US$627.7 million in 3Q26, primarily driven by stronger sales-related pre-delivery payment inflows (i.e. associated contract liabilities) and operating performance."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in [P2].",
-    "claim": "Embraer operates in a highly competitive global commercial aircraft market with a very limited number of OEMs and suppliers, and cannot assure that it will maintain its market share.",
+    "basis": "stated in the cited item",
+    "claim": "Liquidity strengthened in 3Q26: Embraer stand-alone net cash was 430.0 against (439.3) in 3Q25 (table in millions), consolidated cash was US$2,763.8 million, and a US$1.0 billion revolving credit facility was undrawn.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P4; the link to Embraer's stake is from P2",
+    "claim": "Eve, the eVTOL subsidiary, is a cash drain: Eve free cash flow was US$(55.0) million in 3Q26, its net cash fell to 29.9 from 242.5 in 3Q25 (table in millions), and its gross debt was 326.0.",
+    "facts": [
+     "P4",
+     "P2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Customer concentration is a named threat: 93.7% of firm EMBRAER 175 backlog came from a group of 3 operators.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "In our Commercial Aviation segment, as of December 31, 2025, 93.7% of our firm orders in backlog for the EMBRAER 175s originated from a group of 3 operators."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "press report for the proposal; the filing's risk factor text and the 3Q26 release are primary",
+    "claim": "US tariffs are the sharpest external threat in the evidence: a press-reported USTR proposal would end the exemption for finished aircraft from the 25% tariff on Brazilian goods and charge 10% instead, and North America generated 58.6% of Embraer's net revenue in January-September.",
+    "facts": [
+     "N3",
+     "N1",
+     "P2"
+    ],
+    "quotes": [
+     "North America generated 58.6% of Embraer's net revenue in January-September.",
+     "Manufacturer advocates to maintain the zero-tariff rule for global aerospace industry in place since 1980s.",
+     "We cannot assure you that current exemptions will remain in place or that additional tariffs, restrictions or other trade measures will not be adopted in the future."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "The supply chain is a named operating constraint: management calls supply chain disruption the primary constraint on meeting delivery guidance, and 73.7% of 2025 production costs in the Commercial, Executive and Defense segments were purchased materials and equipment.",
+    "facts": [
+     "P3",
+     "P2"
+    ],
+    "quotes": [
+     "The primary constraint in our mission to meet our delivery guidance continues to be the supply chain disruptions that have affected the aerospace industry over the past several years"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item; no competitor is named in the evidence",
+    "claim": "Competition is intense in both main aircraft lines: the commercial aircraft industry has very few OEMs, and in executive jets Embraer calls itself a relatively new entrant facing longer-established rivals.",
     "facts": [
      "P2"
     ],
     "quotes": [
      "The worldwide commercial aircraft manufacturing industry is highly competitive, with a very limited number of OEMs and suppliers.",
-     "Although we have attained a significant market share for our commercial aircraft products, we cannot ensure that we will be able to maintain it."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in [P2], with delivery figures stated in [P3].",
-    "claim": "In Executive Aviation, high customer repurchase loyalty acts as an entry barrier and Embraer faces significant competition from rivals with longer operating histories and established reputations.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "The executive aviation industry has a noticeable high loyalty index, with customers that tend to repurchase aircraft from the same OEM, which is an entry barrier to uprising competitors.",
      "As a relatively new entrant to the executive jets market, we face significant competition from companies with longer operating histories and established reputations in the industry."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in [P2].",
-    "claim": "Embraer depends on a concentrated group of customers, with 93.7% of EMBRAER 175 backlog from 3 operators and 77.1% of E-Jets E2 orders from 7 airlines and 3 leasing companies as of year-end 2025.",
+    "basis": "stated in the cited item",
+    "claim": "Commercial sales rely on Brazilian export financing: 42.3% of Commercial Aviation deliveries in 2025 were supported by the Brazilian export financing program (42.5% in 2024).",
     "facts": [
      "P2"
     ],
     "quotes": [
-     "In our Commercial Aviation segment, as of December 31, 2025, 93.7% of our firm orders in backlog for the EMBRAER 175s originated from a group of 3 operators.",
-     "Likewise, 77.1% of our E-Jets E2 jet family orders are concentrated in 7 airlines and 3 leasing companies.",
-     "Fleet deliveries account for a significant part of our deliveries plan, which is mostly destined to two large clients.",
-     "While we depend on a limited number of key customers across our business segments, no individual customer accounted for 10% or more of our net revenues in 2025, 2024 or 2023."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in [P2] and [P3].",
-    "claim": "Persistent aerospace supply chain disruptions constrain delivery capacity, while purchased materials and equipment from a limited set of key suppliers accounted for 73.7% of production costs in Embraer's three aircraft segments in 2025.",
-    "facts": [
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "The primary constraint in our mission to meet our delivery guidance continues to be the supply chain disruptions that have affected the aerospace industry over the past several years, requiring significant operational efforts to secure the timely delivery of parts and materials from our suppliers.",
-     "In 2025, 73.7% of our consolidated production costs in our Commercial Aviation, Executive Aviation and Defense & Security segments consisted of materials and equipment purchased from our suppliers, including our risk-sharing partners.",
-     "In some cases, the aircraft are designed specifically to integrate a particular component, which cannot be substituted without significant investments."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in [P2].",
-    "claim": "Commercial Aviation cost-competitiveness could decline if Brazilian government export financing\u2014which supported 42.3% of segment deliveries in 2025\u2014is curtailed, or if competitors outside the ASU receive attractive financing or subsidies.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "In the years ended December 31, 2025, 2024 and 2023, 42.3%, 42.5% and 29.7%, respectively, of our Commercial Aviation deliveries were supported by the Brazilian export financing program.",
-     "Any reduction or restriction to the Brazilian export financing program, and any increase in our customers\u2019 financing costs for participation in this program, above those provided in the ASU\u2019s base financial agreement, may cause the cost-competitiveness of our aircraft to decline."
-    ],
-    "support": "quote_not_found"
-   },
-   {
-    "basis": "Stated directly in [P2], with 3Q26 tariff comparison stated in [P4].",
-    "claim": "With 91.7% of 2025 revenue generated outside Brazil, Embraer faces competitive and cost threats from U.S. and foreign tariffs, quotas, local content rules, and defense export controls.",
-    "facts": [
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "Additionally, a significant portion of our revenues derive from customers located outside Brazil, representing 91.7% of our revenues in 2025, and we expect sales to foreign customers will continue to account for a significant portion of our revenue in the foreseeable future.",
-     "Furthermore, limitations on international trade, including quotas, tariffs, subsidies or local content requirements could increase our production costs and impair our ability to compete with other industry participants on comparable terms."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in [P2].",
-    "claim": "Rapid technological shifts toward unmanned systems, AI, and private space entrants threaten defense demand, while Embraer's 72.7%-owned EVE eVTOL subsidiary faces market adoption and certification hurdles.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Over the past decade, the defense and security industry has experienced significant technological change, including increased use of unmanned systems, artificial intelligence and the expanding role of private-sector participants in space-related activities.",
-     "For instance, as of the date of this annual report, we own 72.7% of Eve UAM, LLC, or EVE, which is responsible for the development of EVE\u2019s urban air mobility solution, or UAM solution, through design and production of eVTOL, service and support, fleet operations and UATM."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in [P2].",
-    "claim": "Embraer's program margins and cost structure are threatened by inflation or cost overruns exceeding contractual escalation formulas and by potential suspension or changes to Brazilian tax and export incentives.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "If our production costs increase faster than the applicable adjustment rates, or if we experience inefficiencies, out-of-sequence work or rework, our margins on affected programs could decline and we could incur losses.",
-     "In addition, we benefit from certain tax and other government-granted benefits, and the suspension, cancellation or non-renewal of those benefits would have a material adverse effect on us."
+     "In the years ended December 31, 2025, 2024 and 2023, 42.3%, 42.5% and 29.7%, respectively, of our Commercial Aviation deliveries were supported by the Brazilian export financing program."
     ],
     "support": "supported"
    }
   ],
   "financial_health": [
    {
-    "basis": "stated in F1 (20-F balance sheet) and P4 (unaudited 3Q26 6-K indicators)",
-    "claim": "At Dec. 31, 2025, Embraer held $ 1,949.8 in cash and cash equivalents and 676.1 in current financial investments against 4,761.7 in current liabilities (table in millions), and reported 430.0 in net cash excluding Eve in 3Q26 (table in millions).",
+    "basis": "Stated in the 3Q26 earnings release (P4).",
+    "claim": "Liquidity at the end of 3Q26 was large: the consolidated cash position was US$2,763.8 million, and an undrawn US$1.0 billion revolving credit facility sits on top of it.",
     "facts": [
-     "F1",
      "P4"
     ],
     "quotes": [
-     "Cash and cash equivalents | $ 1,949.8 | $ 1,563.0",
-     "Total current | 4,761.7 | 4,416.3",
-     "Net cash w/o Eve* | 430.0 | (214.5) | (439.3) | 430.0 | (439.3)",
-     "* Net cash w/o Eve represents cash and cash equivalents, plus financial investments, minus short-term and long-term loans and financing, less Eve\u2019s net cash."
-    ],
-    "support": "quote_not_found"
-   },
-   {
-    "basis": "stated in F1 (20-F balance sheet) and P4 (unaudited 3Q26 6-K indicators)",
-    "claim": "At Dec. 31, 2025, Embraer carried 105.3 in current and 2,488.5 in non-current loans and financing, plus 20.7 in current and 97.4 in non-current lease liabilities, against 3,812.0 in total equity (table in millions), while net cash excluding Eve shifted from (439.3) in 3Q25 to 430.0 in 3Q26 (table in millions).",
-    "facts": [
-     "F1",
-     "P4"
-    ],
-    "quotes": [
-     "Loans and financing | 105.3 | 113.8",
-     "Loans and financing | 2,488.5 | 2,377.3",
-     "Total Equity | 3,812.0 | 3,344.6",
-     "Net cash w/o Eve* | 430.0 | (214.5) | (439.3) | 430.0 | (439.3)"
-    ],
-    "support": "quote_not_found"
-   },
-   {
-    "basis": "stated in F3 (20-F cash flow statement), P4 (3Q26 6-K), and P6 (2026 guidance Material Fact)",
-    "claim": "Embraer generated 870.0 in net cash provided by operating activities in 2025 and 871.2 in 2024 (table in millions), reported US$627.7 million in adjusted free cash flow excluding Eve in 3Q26 (581.6 in 9M26, table in millions), and raised full-year 2026 guidance to US$700 million or higher.",
-    "facts": [
-     "F3",
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "Net cash provided by operating activities | 870.0 | 871.2 | 617.0",
-     "Adjusted free cash flow w/o Eve was US$627.7 million during the period, reflecting stronger operating performance and solid sales-related pre-delivery payment inflows.",
-     "Adjusted free cash flow w/o Eve | 627.7 | 401.0 | 300.3 | 581.6 | (247.1)",
-     "However, from a financial point of view, the company now forecasts revenues in the US$8.4 to US$8.6 billion range (up from US$8.2 to US$8.5 billion), Adjusted EBIT margin between 10.0% and 10.6% (unchanged), and Adjusted free cash flow w/o Eve of US$700 million or higher (up from US$400 million or higher) for the year.",
-     "2Free Cash Flow: refers to net cash generated from operating activities, less net additions to property, plant and equipment (PP&E) and additions to intangible assets."
-    ],
-    "support": "quote_not_found"
-   },
-   {
-    "basis": "stated in F3, P3, P4, and P6",
-    "claim": "In 2025, operating cash flow of 870.0 exceeded net profit of $ 359.0 with inflows of 406.3 from other payables and 150.7 from contract liabilities offsetting a (382.2) inventory outflow (table in millions), while 3Q26 free cash flow excluding Eve was boosted by a US$(654.9) million working capital improvement led by US$451.1 million in contract liabilities and excludes US$69.3 million invested by Eve.",
-    "facts": [
-     "F3",
-     "P3",
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "Net profit for the year | $ 359.0 | $ 354.6 | $ 164.3",
-     "Contract liabilities | 150.7 | 748.1 | 576.8",
-     "Payments in advance of delivery are recorded under contract liabilities as a liability on our statement of financial position and, when we deliver the aircraft, these payments are recognized as revenue.",
-     "Working capital improved by US$(654.9) million during 3Q26, primarily driven by sales-related pre-delivery payment.",
-     "On the assets side, the main variance was in a) Inventories (US$88.5 million) while on the liability side, the main variance was in b) Contract liabilities (US$451.1 million - mainly Defense & Security and Executive Aviation related), and c) Other payables (US$240.9 million; mainly payroll related).",
-     "Meanwhile, Eve invested a total of US$69.3 million during the quarter (US$54.8 million a year ago), of which US$2.0 million were capital expenditures, US$57.3 million net add to intangibles and US$10.0 million research."
+     "its cash position on a consolidated basis reached US$2,763.8 million at the end of 3Q26"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in F1 and F3 for Dec. 31, 2025 obligations, liquidity, and 2025 refinancing flows, and in P4 for 2026 free cash flow guidance; ability to meet obligations is inferred from reported liquidity and cash flow",
-    "claim": "At Dec. 31, 2025, current debt obligations comprised 105.3 in loans and financing and 20.7 in lease liabilities versus 2,488.5 in non-current loans and financing (table in millions), after 2025 debt proceeds of 2,957.2 and repayments of (2,814.4) (table in millions), alongside $ 1,949.8 in cash and cash equivalents, 676.1 in current financial investments (table in millions), and 2026 free cash flow excluding Eve guidance of US$700 million or higher.",
+    "basis": "Stated in the audited 20-F balance sheet (F1).",
+    "claim": "At 31 December 2025 the audited balance sheet showed cash and cash equivalents of 1,949.8 and current financial investments of 676.1 (table in millions). Current assets were 7,150.1 against current liabilities of 4,761.7.",
     "facts": [
-     "F1",
-     "F3",
+     "F1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 3Q26 release table (P4), unaudited.",
+    "claim": "Leverage is low on a net basis. Embraer stand-alone had net cash of 430.0 at 3Q26 against gross debt of 1,977.9 (US$ million), versus a net debt position of (439.3) at 3Q25. Eve, the eVTOL subsidiary, had gross debt of 326.0 and net cash of 29.9.",
+    "facts": [
      "P4"
     ],
     "quotes": [
-     "Loans and financing | 105.3 | 113.8",
-     "Loans and financing | 2,488.5 | 2,377.3",
-     "Proceeds from loans and financing | 2,957.2 | 775.2 | 2,000.7",
-     "Repayment of loans and financing | (2,814.4) | (1,155.3) | (2,331.9)",
-     "Cash and cash equivalents | $ 1,949.8 | $ 1,563.0"
+     "Embraer\u2019s stand-alone net cash position improved sequentially by US$644.5 million to US$430.0 million in 3Q26"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the layout of the chart text in P4.",
+    "claim": "The release's deleveraging chart shows net cash w/o Eve to adjusted LTM EBITDA of 0.4x at 3Q26 versus (0.5)x at 3Q25. Adjusted LTM EBITDA was 1,115 at 3Q26 versus 918 at 3Q25 (US$ million).",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Net cash w/o Eve / Adj. EBITDA"
     ],
     "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the balance sheets (F1 audited, P4 unaudited).",
+    "claim": "Gross debt on the 3Q26 balance sheet was mostly long-term: current loans and financing were 106.9 and non-current loans and financing were 2,197.0 (US$ million). At 31 December 2025 the corresponding figures were 105.3 and 2,488.5.",
+    "facts": [
+     "P4",
+     "F1"
+    ],
+    "quotes": [],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the audited cash flow statement (F3).",
+    "claim": "In 2025 net cash provided by operating activities was 870.0, essentially flat on 871.2 in 2024 and up from 617.0 in 2023 (table in millions). Investing outflows included acquisition of property, plant and equipment of (187.2) and additions to intangible assets of (296.7).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the audited statements (F2, F3). The reading of its drivers is inferred from the line items.",
+    "claim": "The quality of 2025 operating cash flow depended on working capital and customer advances. Other payables added 406.3 and contract liabilities added 150.7, while inventories absorbed (382.2). Net profit of 359.0 included an income tax credit of 91.4, against pre-tax profit of 267.6.",
+    "facts": [
+     "F3",
+     "F2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 3Q26 release (P4), unaudited.",
+    "claim": "Cash generation improved sharply in 2026. 9M26 net cash provided by operating activities was 483.5 versus 13.0 in 9M25, and adjusted free cash flow w/o Eve was 581.6 versus (247.1) (US$ million).",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Quote and amounts are stated in P4. The reversal risk is inferred from the accounting description.",
+    "claim": "3Q26 free cash flow was driven largely by customer advances. Adjusted free cash flow w/o Eve was 627.7, and contract liabilities contributed 453.0 in the quarter's cash flow statement. These inflows are tied to future deliveries and could reverse as aircraft are delivered.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "primarily driven by stronger sales-related pre-delivery payment inflows (i.e. associated contract liabilities) and operating performance"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the reconciliation table in P4.",
+    "claim": "The adjusted cash flow measure is higher than reported operating cash flow. For 3Q26, reported net cash provided by operating activities was 424.5, a financial investments adjustment of 343.2 was added, and adjusted operating cash flow was 767.7 (US$ million).",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in P4 and in the Material Fact (P6).",
+    "claim": "Management raised the 2026 free cash flow guidance to US$700 million or higher from US$400 million or higher. The measure excludes Eve. Revenue guidance was raised to the US$8.4 to US$8.6 billion range.",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "Adjusted free cash flow w/o Eve of US$700 million or higher (up from US$400 million or higher) for the year."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in P4.",
+    "claim": "Refinancing pressure looks limited. The debt maturity structure was 95% long-term and only 5% short-term. Average loan maturity for Embraer w/o Eve shortened to 8.7 years from 9.2 years, and the cost of US dollar loans eased to 5.09% from 5.14%.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "The debt maturity structure consisted of 95% in long-term contracts and only 5% in short term ones."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P4.",
+    "claim": "Eve has a small separate maturity profile. Eve's cash and financial investments were US$356 million, against US$240 million of debt maturing through 2031 and US$86 million maturing from 2031 onwards. Eve's gross debt rose to 326.0 as it financed R&D, and its free cash flow was negative at (55.0) in 3Q26.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Debt maturing through 2031: US$240 million / Debt maturing from 2031 onwards: US$86 million"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Amounts are stated in F3. The refinancing reading is inferred.",
+    "claim": "In 2025 Embraer raised and repaid large amounts of debt: proceeds from loans and financing were 2,957.2 and repayments were (2,814.4). It also spent (186.8) on share repurchases, and net financing cash flow was 146.1 (table in millions).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Amounts are stated in F2 and P4. The non-cash characterisation is inferred from the release wording.",
+    "claim": "Financing costs weigh on earnings. 2025 financial expenses were (615.0) against financial income of 316.1. In 3Q26 financial expense was (218.9) versus (62.9) in 2Q26, and the release attributes weaker adjusted net income partly to a mark-to-market effect on long-term incentive (LTI) shares.",
+    "facts": [
+     "F2",
+     "P4"
+    ],
+    "quotes": [
+     "The year-over-year decrease was mainly driven by higher net financial expenses (i.e. LTI shares mark-to market) and tax expenses during the period."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in P4.",
+    "claim": "Shareholder payouts are deferred. Interest on equity of R$200.0 million and R$154.0 million was declared for 2Q26 and 3Q26 and is payable in a single payment in May 2027. There were no dividend payments or share repurchases in 3Q26.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "The company will pay these monies in a single annual payment",
+     "there were no dividend payments or share repurchased in the period"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in a secondary news item (N3). Whether it is reflected in guidance is inferred from timing: guidance was issued on 10 November and the proposal was reported on 25 November.",
+    "claim": "A press report says a US trade proposal could end the exemption for finished aircraft from the 25% tariff on Brazilian goods and charge 10% instead. The report calls Embraer the most exposed company, with North America at 58.6% of January-September net revenue. This is a risk to future cash generation that is not reflected in the November guidance.",
+    "facts": [
+     "N3",
+     "P4"
+    ],
+    "quotes": [
+     "Planemaker Embraer (B3: EMBJ3 / NYSE: EMBJ) is the most exposed company."
+    ],
+    "support": "supported"
    }
   ],
   "growth_thesis": [
    {
-    "basis": "Stated directly in the 2025 Form 20-F Item 5 segment results and the 3Q26 Form 6-K earnings release.",
-    "claim": "Commercial Aviation revenue grew 7.3% in 2025 to US$2,369.8 million on higher deliveries and higher average selling prices, and rose +13% year-over-year to US$696 million in 3Q26.",
+    "basis": "Stated in the 20-F Item 5 discussion and matched by the income statement.",
+    "claim": "Base growth: revenue rose 18.5% to US$7,577.5 million from US$6,394.7 million, mainly because Commercial and Executive Aviation delivered more aircraft, and Services & Support and Defense & Security also grew.",
     "facts": [
      "P3",
-     "P4"
+     "F2"
     ],
     "quotes": [
-     "Revenues from our Commercial Aviation segment increased US$161.2 million, or 7.3%, to US$2,369.8 million in 2025 from US$2,208.6 million in 2024.",
-     "Commercial Aviation Revenues were US$696 million during the quarter, +13% higher yoy, underpinned by higher volumes and prices."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F Item 3.D Risk Factors.",
-    "claim": "For Commercial Aviation growth to continue, Embraer must retain its concentrated customer base\u2014where 93.7% of EMBRAER 175s backlog comes from 3 operators and 77.1% of E-Jets E2 orders come from 7 airlines and 3 leasing companies\u2014and preserve Brazilian export financing, which supported 42.3% of 2025 segment deliveries.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "In our Commercial Aviation segment, as of December 31, 2025, 93.7% of our firm orders in backlog for the EMBRAER 175s originated from a group of 3 operators.",
-     "Likewise, 77.1% of our E-Jets E2 jet family orders are concentrated in 7 airlines and 3 leasing companies.",
-     "In the years ended December 31, 2025, 2024 and 2023, 42.3%, 42.5% and 29.7%, respectively, of our Commercial Aviation deliveries were supported by the Brazilian export financing program."
+     "Our revenue increased US$1,182.8 million, or 18.5%, to US$7,577.5 million in 2025 from US$6,394.7 million in 2024."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 2025 Form 20-F Item 5 discussion of significant factors affecting operations.",
-    "claim": "For Commercial and Executive Aviation delivery growth to continue, Embraer must overcome ongoing industry supply chain disruptions to secure timely parts and materials.",
+    "basis": "Stated in the 20-F segment table and discussion.",
+    "claim": "Executive Aviation is a driver: deliveries rose to 155 from 130 and segment revenue to 2,205.1 from 1,762.7 (table in millions). Higher-priced Praetors grew faster than Phenoms.",
     "facts": [
      "P3"
     ],
     "quotes": [
-     "The primary constraint in our mission to meet our delivery guidance continues to be the supply chain disruptions that have affected the aerospace industry over the past several years, requiring significant operational efforts to secure the timely delivery of parts and materials from our suppliers."
+     "Praetors tend to carry higher average selling prices compared to Phenoms"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 2025 Form 20-F Item 5 and 3Q26 Form 6-K.",
-    "claim": "Executive Aviation revenue rose 25.1% in 2025 to US$2,205.1 million as deliveries increased 19.2% to 155 jets, and grew +12% year-over-year to US$655 million in 3Q26 on higher prices and product mix.",
+    "basis": "Stated in the Q3 earnings release; the flat-deliveries point is read from the release's own comparison.",
+    "claim": "For Executive Aviation to keep growing, price and mix must carry it: third-quarter segment revenue rose +12% to US$655 million while deliveries were flat. Full-year deliveries must also reach the reiterated range of 160 to 170 aircraft.",
     "facts": [
-     "P3",
      "P4"
     ],
     "quotes": [
-     "Revenue from our Executive Aviation segment increased US$442.4 million, or 25.1%, to US$2,205.1 million in 2025 from US$1,762.7 million in 2024.",
-     "This was primarily due to a 19.2% increase in executive jet deliveries, to 155 in 2025 from 130 jets in 2024.",
-     "Executive Aviation Revenues totaled US$655 million in the quarter, +12% higher yoy, supported by higher prices and product mix."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "Stated directly across Form 20-F Item 3.D, Item 5, and the 3Q26 Form 6-K.",
-    "claim": "For Executive Aviation growth to continue, supply chain parts availability must keep improving, fleet demand from major clients must hold, and macroeconomic downturns or U.S. import tariffs must not depress demand or margins.",
-    "facts": [
-     "P2",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "Although significant constraints persist across the aerospace industry, affecting the ability to expand capacity and ensure the availability of parts for fleet maintenance, conditions have been gradually improving as we strengthen the monitoring of supply chain risks and continue implementing measures aimed at enhancing future parts availability and predictability.",
-     "Fleet deliveries account for a significant part of our deliveries plan, which is mostly destined to two large clients.",
-     "Gross margin increased from +18.7% a year ago to +22.2%, reflecting improved prices, product mix and no U.S. import tariffs (US$15 million a year ago) in 3Q26."
+     "Revenues totaled US$655 million in the quarter, +12% higher yoy, supported by higher prices and product mix.",
+     "Executive Aviation deliveries between 160 and 170 aircraft (unchanged)"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 2025 Form 20-F Item 5 segment table and narrative, 3Q26 Form 6-K, and November 2026 Form 6-K release.",
-    "claim": "Defense & Security revenue rose from 515.4 (table in US$ millions) in 2023 to 983.9 (table in US$ millions) in 2025 and +22% year-over-year to US$341 million in 3Q26, propelled by higher global defense spending and KC-390 Millennium orders in Europe including Sweden, Portugal, and Greece.",
+    "basis": "Stated in the 20-F segment tables and discussion.",
+    "claim": "Commercial Aviation is a driver: deliveries rose to 78 from 73 and revenue to 2,369.8 from 2,208.6 (table in millions). Aircraft backlog was 449 versus 343, and revenue grew faster than deliveries on pricing, escalations and customer mix.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "The increase in revenues was higher than the increase in the number of deliveries, primarily reflecting higher average selling prices per aircraft, driven by pricing adjustments, contractual escalations and a customer mix with higher average pricing."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 20-F risk factors.",
+    "claim": "Commercial growth depends on a concentrated customer base: 93.7% of the EMBRAER 175 firm-order backlog came from 3 operators, so those orders must be honored and delivered.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "93.7% of our firm orders in backlog for the EMBRAER 175s originated from a group of 3 operators"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 20-F and the Q3 release; the counter is from the 20-F risk factors.",
+    "claim": "Defense & Security is a driver: revenue rose to 983.9 from 720.9 (table in millions) and aircraft backlog to 82 from 65. The third-quarter segment backlog was up +56% year over year.",
     "facts": [
      "P3",
-     "P4",
-     "P7"
+     "P4"
     ],
     "quotes": [
      "The Defense & Security segment has benefited from the current geopolitical landscape, which has driven an increase in global defense spending.",
-     "In 2025, our KC-390 Millennium program capitalized on these opportunities by securing contracts with Sweden and Portugal \u2013 both contracts also included options for additional aircraft to serve allied nations.",
-     "Defense & Security Revenues reached US$341 million during the quarter, +22% higher yoy, because of stronger KC-390 revenue recognition related to higher volumes, customer mix and product stage (in accordance with the percentage of completion calculation method).",
-     "Athens, November 02, 2026 \u2013 The Hellenic Ministry of National Defense today signed a contract to acquire three KC-390 Millennium with options for an additional three aircraft, produced by Embraer (NYSE: EMBJ/B3: EMBJ3) through a government-to-government agreement between Greece and Portugal."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F Item 3.D Risk Factors.",
-    "claim": "For Defense & Security growth to continue, geopolitical alignments and government budgets must stay favorable, North American and European export controls must permit sales, and government contracts must avoid funding delays, modifications, or termination.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "The global geopolitical environment has undergone significant change, and, by its nature, the defense and security industry is highly influenced by geopolitical alignments.",
-     "Our defense and security products are mainly affected by North American and European rules and regulations on trade compliance and export controls.",
-     "Certain government contracts are subject to extensive procurement regulations and oversight, including cost accounting, audit and reporting requirements, and may be modified, curtailed or terminated, in some cases without prior notice (including for convenience) or for default based on performance."
+     "the backlog for Defense & Security increased +56%"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 2025 Form 20-F Item 5 and 3Q26 Form 6-K.",
-    "claim": "Services & Support revenue grew at a 10.7% CAGR over the past 6 years to 1,925.6 (table in US$ millions) in 2025 and rose +30% year-over-year to US$638 million in 3Q26, driven by fleet expansion, aging aircraft, and multi-year maintenance and pool agreements.",
+    "basis": "Management belief stated in the 20-F; the counter is from the risk factors.",
+    "claim": "Services & Support is a driver: revenue rose to 1,925.6 from 1,636.5 (table in millions) and segment backlog to US$4.9 billion from US$4.6 billion. Management ties further profit growth to rising service demand as the fleet ages.",
     "facts": [
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "In 2025, revenue from Services & Support constituted 25.4% of our revenues, with a 10.7% CAGR over the past 6 years.",
-     "Given our business expansion and the diversification of our fleet, which reaches various customer profiles, we believe the Services & Support segment is well-positioned to increase profitability over the next several years, especially considering the increasing demand for services as the fleet ages.",
-     "Services & Support Revenues totaled US$638 million in the quarter, +30% higher yoy, driven by higher volumes across all segments."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F Item 3.D and Item 5.",
-    "claim": "For Services & Support growth to continue, customers must renew long-term service contracts without early termination and spare parts availability must support maintenance volumes.",
-    "facts": [
-     "P2",
      "P3"
     ],
     "quotes": [
-     "Factors like the renewal rate of contracts, favorable margin, and stable non-backlog revenue from maintenance and training enhance sustained profitability.",
-     "As a result, customers may cancel or terminate service agreements prior to completion, which could reduce expected revenue and backlog."
+     "our Services & Support segment backlog reached US$4.9 billion, as compared to US$4.6 billion in 2024",
+     "the Services & Support segment is well-positioned to increase profitability over the next several years"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 2025 Form 20-F Item 5 backlog table and 3Q26 Form 6-K.",
-    "claim": "Total firm order backlog expanded from 18,723.1 (table in US$ millions) in 2023 to 31,642.3 (table in US$ millions) in 2025 and reached US$35.7 billion in 3Q26, up 14% year-over-year across all segments.",
+    "basis": "Figures stated in the 20-F and the Q3 release; the cancellation risk is stated in the 20-F.",
+    "claim": "The growth pipeline is the firm order backlog. It was 31,642.3 (table in US$ millions) against 26,312.1 a year earlier, and US$35.7 billion at the latest quarter. For it to turn into revenue, orders must not be cancelled or rescheduled.",
     "facts": [
      "P3",
+     "P4",
+     "P2"
+    ],
+    "quotes": [
+     "Firm order backlog of US$35.7 billion in 3Q26 \u2013 an all-time high and up 14% yoy.",
+     "Our customers may also reschedule deliveries or cancel orders, particularly during an economic downturn."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Q3 release; the counter is inferred from the nature of advance payments.",
+    "claim": "Customer advance payments help fund growth: third-quarter adjusted free cash flow was US$627.7 million, mainly from pre-delivery payment inflows. For this to persist, sales must keep generating such advances and operating performance must hold.",
+    "facts": [
      "P4"
     ],
     "quotes": [
-     "With a firm order backlog of US$31.6 billion as of December 31, 2025, we continue to position ourselves as a leader in sustainable aviation and social responsibility.",
-     "The company-wide backlog reached US$35.7 billion in 3Q26, up 3% from the previous all-time high registered in the prior quarter.",
-     "Compared to a year ago, the backlog increased 14% with strength across all business units."
+     "Adjusted free cash flow was US$627.7 million in 3Q26, primarily driven by stronger sales-related pre-delivery payment inflows (i.e. associated contract liabilities) and operating performance."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 2025 Form 20-F Item 3.D Risk Factors.",
-    "claim": "For backlog growth to convert into revenue and profitability, customers must not cancel or reschedule firm orders and Embraer must avoid cost overruns on fixed-price contracts.",
+    "basis": "Stated in the Q3 release and the material fact; the comparison to 2025 revenue is from the income statement.",
+    "claim": "Management's updated 2026 view expects growth to continue: revenue guidance was raised to US$8.4 to US$8.6 billion, above the prior year's reported 7,577.5 (table in millions). Adjusted EBIT margin guidance is unchanged at 10.0% to 10.6%.",
     "facts": [
-     "P2"
+     "P4",
+     "P6",
+     "F2"
     ],
     "quotes": [
-     "Material cancellations, delays or decreases in the number of aircraft delivered in any year would reduce our sales and revenue, and, consequently, our profitability, cash flow and backlog.",
-     "Our customers may also reschedule deliveries or cancel orders, particularly during an economic downturn.",
-     "If our costs exceed our estimates, we may be required to recognize losses on such contracts, which could materially adversely affect our results of operations and cash flows."
+     "the company now forecasts revenues in the US$8.4 to US$8.6 billion range (up from US$8.2 to US$8.5 billion)"
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Stated in the 20-F.",
+    "claim": "Growth must be deliverable through the supply chain: management calls supply chain disruption the primary constraint on meeting delivery guidance.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "The primary constraint in our mission to meet our delivery guidance continues to be the supply chain disruptions that have affected the aerospace industry over the past several years"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 2025 Form 20-F Item 4 and Item 3.D.",
-    "claim": "International demand and direct product replacement drive expansion, with customers outside Brazil generating 91.7% of 2025 revenue and key opportunities targeted in North America, Europe, India, Brazil, Turkey, and Saudi Arabia.",
+    "basis": "Figures are stated in the income statement; the linkage is inferred from the line items.",
+    "claim": "Revenue growth has not yet reached the bottom line: 2025 net profit was 359.0 versus 354.6 (table in millions), while financial expenses rose to 615.0 from 415.6. Profit growth therefore requires operating gains to outpace financial costs.",
     "facts": [
-     "P1",
-     "P2"
+     "F2"
     ],
-    "quotes": [
-     "One of our main market opportunities lies in direct product replacement, particularly in regions where our products are well perceived, such as North America and Europe.",
-     "Additionally, we believe there is significant potential in specific markets like India, Brazil, Turkey, and Saudi Arabia.",
-     "Additionally, a significant portion of our revenues derive from customers located outside Brazil, representing 91.7% of our revenues in 2025, and we expect sales to foreign customers will continue to account for a significant portion of our revenue in the foreseeable future."
-    ],
-    "support": "supported"
+    "quotes": [],
+    "support": "number_not_listed"
    },
    {
-    "basis": "Stated directly in the 2025 Form 20-F Item 3.D Risk Factors.",
-    "claim": "For international expansion to continue, protectionist trade measures, tariffs, quotas, subsidies, or local content requirements must not raise production costs or impair competitiveness.",
+    "basis": "Secondary press report relayed from the USTR proposal and company figures; not confirmed by a filing.",
+    "claim": "A proposed US tariff is a condition on growth: a press report says the USTR proposal would end the exemption for finished aircraft from the 25% tariff and charge 10% instead. North America was 58.6% of net revenue in the first nine months.",
     "facts": [
-     "P2"
+     "N3"
     ],
     "quotes": [
-     "Furthermore, limitations on international trade, including quotas, tariffs, subsidies or local content requirements could increase our production costs and impair our ability to compete with other industry participants on comparable terms."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F Item 4 and Item 3.D (with counter context from Item 4 and 3Q26 Form 6-K).",
-    "claim": "New-business initiatives seek to expand addressable markets via a 72.7% stake in Eve UAM, LLC for eVTOL aircraft, the Nidec Aerospace electric propulsion joint venture, and the Embraer Equipment Division formed in 2025.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "For instance, as of the date of this annual report, we own 72.7% of Eve UAM, LLC, or EVE, which is responsible for the development of EVE\u2019s urban air mobility solution, or UAM solution, through design and production of eVTOL, service and support, fleet operations and UATM.",
-     "The objective of this partnership is the joint development and manufacture of electric propulsion systems for aeronautical usage, including for vertical take-off and landing vehicles, and for fixed-wing aircraft.",
-     "Additionally, in 2025, we set up the Embraer Equipment Division (EDE), a business unit dedicated to supplying parts and equipment to external customers."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F Item 3.D Risk Factors.",
-    "claim": "For eVTOL and new-product growth to materialize, the urban air mobility market must gain consumer adoption and Eve must achieve product certification, licensing, and government authorization without prohibitive cost overruns or delays.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "The expected long-term results from this operation are subject to risks, such as the establishment of the UAM market, the adoption by consumers of an entirely new form of mobility offered by eVTOL aircraft and the UAM market, possible underperformance of the UAM solutions developed by Eve Holding, Inc., or Eve Holding, including the eVTOL aircraft, difficulties related to product certification, licensing and governmental authorization, among others.",
-     "Finally, cost overruns and delays in the development and delivery of new products would adversely affect us."
+     "The proposal from the Office of the US Trade Representative (USTR) would end the exemption for finished aircraft from the 25% tariff imposed on Brazilian goods in July and charge them 10% instead"
     ],
     "support": "supported"
    }
   ],
   "material_events": [
    {
-    "basis": "stated in the cited Form 6-K Material Fact and 3Q26 earnings release",
-    "claim": "Embraer formally revised its 2026 financial guidance upward, raising forecasted revenues to US$8.4 to US$8.6 billion (from US$8.2 to US$8.5 billion) and Adjusted free cash flow w/o Eve to US$700 million or higher (from US$400 million or higher), while keeping Adjusted EBIT margin at 10.0% to 10.6%.",
+    "basis": "Stated in the cited items: a material fact and the earnings release, both filed on 6-K.",
+    "claim": "Embraer revised its full-year guidance upward: revenue to US$8.4 to US$8.6 billion (from US$8.2 to US$8.5 billion) and adjusted free cash flow without Eve to US$700 million or higher (from US$400 million or higher). Delivery and EBIT margin guidance was unchanged.",
     "facts": [
      "P6",
      "P4"
     ],
     "quotes": [
-     "Embraer S.A. (the \u201cCompany\u201d) in attention to Resolution CVM n\u00ba 44/2021, informs its shareholders and the market in general that it has revised its 2026 guidance.",
-     "However, from a financial point of view, the company now forecasts revenues in the US$8.4 to US$8.6 billion range (up from US$8.2 to US$8.5 billion), Adjusted EBIT margin between 10.0% and 10.6% (unchanged), and Adjusted free cash flow w/o Eve of US$700 million or higher (up from US$400 million or higher) for the year."
+     "informs its shareholders and the market in general that it has revised its 2026 guidance.",
+     "the company now forecasts revenues in the US$8.4 to US$8.6 billion range (up from US$8.2 to US$8.5 billion)"
     ],
     "support": "number_not_found"
    },
    {
-    "basis": "stated in the cited Form 6-K press release",
-    "claim": "The Hellenic Ministry of National Defense signed a contract through a government-to-government agreement between Greece and Portugal to acquire three KC-390 Millennium aircraft with options for an additional three aircraft, with the first delivery scheduled in 2027.",
+    "basis": "Press reports (secondary sources), not company filings. The proposal is reported but the evidence does not show it adopted.",
+    "claim": "The USTR has proposed ending the exemption for finished aircraft from the 25% tariff on Brazilian goods and charging them 10% instead. Embraer is described as the most exposed company, and it responded by defending the zero-tariff regime for civil aircraft.",
     "facts": [
-     "P7"
+     "N3",
+     "N1"
     ],
     "quotes": [
-     "Athens, November 02, 2026 \u2013 The Hellenic Ministry of National Defense today signed a contract to acquire three KC-390 Millennium with options for an additional three aircraft, produced by Embraer (NYSE: EMBJ/B3: EMBJ3) through a government-to-government agreement between Greece and Portugal.",
-     "As part of this landmark agreement, the Hellenic Air Force will receive its first KC-390 Millennium in 2027, enhancing its airlift and air-to-air refueling capabilities while strengthening interoperability with NATO (North Atlantic Treaty Organization) and allied forces."
+     "would end the exemption for finished aircraft from the 25% tariff imposed on Brazilian goods in July and charge them 10% instead",
+     "Embraer responds to proposed 10% duty on Brazilian aircraft."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited Form 6-K 3Q26 earnings release",
-    "claim": "As a subsequent event following a corporate restructuring, Embraer transferred its interest in the Tempest Group to Cybersecurity and holds a 28.7% equity interest.",
+    "basis": "Press report (secondary source), not a company filing.",
+    "claim": "The Brazilian NGO Educafro filed a collective lawsuit against Embraer in a labour court in Campinas over alleged institutional racial discrimination, seeking R$209.4 million (about US$36 million).",
+    "facts": [
+     "N2"
+    ],
+    "quotes": [
+     "Educafro, a Brazilian non-profit that promotes university access for Black and low-income students, is suing aircraft maker Embraer for R$209.4 million (about US$36 million) over what it calls institutional racial discrimination."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited third-quarter earnings release, which gives no transaction date.",
+    "claim": "After a corporate restructuring, Embraer transferred its interest in the Tempest Group (cybersecurity) to Cybersecurity and now holds a 28.7% equity interest. The release reports this as a subsequent event.",
     "facts": [
      "P4"
     ],
@@ -1022,818 +1062,459 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the cited Form 6-K 3Q26 earnings release",
-    "claim": "In 3Q26, Embraer recorded US$42 million in net additions to intangibles related to the EZAir acquisition.",
+    "basis": "Stated in the cited release. The evidence does not confirm that the change took effect.",
+    "claim": "Embraer announced a change in its ADS ratio from 4 common shares to 1 common share per ADS, effective on the stated date.",
     "facts": [
      "P4"
     ],
     "quotes": [
-     "Capital expenditures amounted to US$51.5 million (US$38.7 million a year ago), net additions to the pool program (spare parts) another US$18.2 million (US$9.8 million a year ago), net add to intangibles US$68.8 million [US$42 million EZAir acquisition related; (US$37.4 million a year ago)] and research US$11.2 million (US$12.7 million a year ago)."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "stated in the cited Form 6-K meeting minutes",
-    "claim": "Embraer held an Extraordinary General Meeting electronically with shareholders representing 68.91% of the Company's capital stock present.",
-    "facts": [
-     "P8"
-    ],
-    "quotes": [
-     "Date, Time and Place: On October 30, 2026, at 10:00 am, (\u201cCompany\u201d or \u201cEmbraer\u201d), exclusively by digital means, through the Microsoft Teams electronic platform, pursuant to CVM Resolution No. 81/2022 (\u201cRCVM 81\u201d).",
-     "Attendance: Shareholders representing 68.91% of the Company\u2019s capital stock were present, as evidenced (i) by the attendances registered by means of the electronic platform made available by the Company, pursuant to RCVM 81, and (ii) by the valid distance voting ballots received directly by the Company and through service providers capable of providing voting instruction collection and transmission services, in accordance with Comiss\u00e3o de Valores Mobili\u00e1rios (\u201cCVM\u201d) regulations."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited Form 6-K 3Q26 earnings release and presentation",
-    "claim": "Embraer released 3Q26 results reporting all-time high third-quarter revenues of US$2,347 million (+17% year-over-year) and an all-time high firm order backlog of US$35.7 billion (up 14% year-over-year).",
-    "facts": [
-     "P4",
-     "P5"
-    ],
-    "quotes": [
-     "Revenues totaled US$2,347 million in 3Q26 \u2013 all-time high 3rd quarter \u2013 and +17% year-over-year (yoy).",
-     "Firm order backlog of US$35.7 billion in 3Q26 \u2013 an all-time high and up 14% yoy."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited Form 6-K 3Q26 earnings release",
-    "claim": "In 2026, Embraer decided to no longer classify deferred taxes as an extraordinary item in Adjusted net income and adjusted the presented 2025 comparative figures.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "The company decided to no longer classify deferred taxes as an extraordinary item in 2026 because its impact in the long run is close to zero, and consequently, adjusted the presented 2025 comps for an apples-to-apples comparison."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited Form 20-F Item 5",
-    "claim": "In 2025, Embraer's KC-390 Millennium program secured contracts with Sweden and Portugal, both including options for additional aircraft to serve allied nations.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "In 2025, our KC-390 Millennium program capitalized on these opportunities by securing contracts with Sweden and Portugal \u2013 both contracts also included options for additional aircraft to serve allied nations."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited Form 20-F Item 4",
-    "claim": "In 2025, Embraer set up the Embraer Equipment Division (EDE) to supply parts and equipment to external customers and develop landing gear and flight control computer solutions for EVE.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "Additionally, in 2025, we set up the Embraer Equipment Division (EDE), a business unit dedicated to supplying parts and equipment to external customers.",
-     "Beyond the supply of parts and equipment, the division is also responsible for the technological development of two solutions for EVE: the landing gear and the flight control computer."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited Form 20-F Item 3.D",
-    "claim": "In 2025, customer contract cancellations produced a net gain of US$39.9 million from contractual fines, compared with US$11.3 million in 2024 and US$8.7 million in 2023.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "In 2025, we had a net gain of US$39.9 million related to contractual fines paid by customers due to contract cancellations compared to contractual fine net gain of US$11.3 million in 2024 and US$8.7 million in 2023."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited Form 20-F Item 3.D",
-    "claim": "In November 2025, Brazil enacted dividend taxation legislation, effective in 2026, establishing a 10% withholding income tax on profits or dividends paid, credited, delivered, employed, or remitted abroad.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "In November 2025, Brazil enacted Law No. 15.270/2025, which implemented significant changes to the taxation of dividends and corporate profit distributions, establishing a new minimum taxation mechanism applicable to high-income individuals.",
-     "This law became effective on January 1, 2026.",
-     "Additionally, Law No. 15.270/2025 also established that profits or dividends paid, credited, delivered, employed, or remitted abroad are subject to a 10% withholding income tax."
-    ],
-    "support": "quote_not_found"
-   },
-   {
-    "basis": "stated in the cited Form 20-F Item 3.D and Form 6-K 3Q26 earnings release",
-    "claim": "Beginning in April 2025, the U.S. administration announced and implemented import tariff measures affecting Brazilian exports, with U.S. import tariffs recorded in 3Q25 (US$15 million in Executive Aviation and US$2 million in Services & Support) and no U.S. import tariffs recorded in 3Q26.",
-    "facts": [
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "Following his inauguration, President Trump has announced and implemented tariff measures affecting imports into the United States, including a generally applicable additional tariff announced in April 2025 and a subsequently announced increase in country-specific tariffs applicable to a broad range of Brazilian exports to the United States.",
-     "Gross margin increased from +18.7% a year ago to +22.2%, reflecting improved prices, product mix and no U.S. import tariffs (US$15 million a year ago) in 3Q26.",
-     "Gross margin increased from +24.9% to +27.0% yoy, reflecting operating leverage and no U.S. import tariffs (US$2 million a year ago) recorded in 3Q26."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited Form 20-F Consolidated Statement of Cash Flows",
-    "claim": "In 2025, Embraer reported cash outflows of (186.8) (USD table in millions) for repurchases of common shares and cash inflows of 210.0 (USD table in millions) from the offering of subsidiary shares.",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [
-     "Repurchases of common shares | (186.8) | 0.0 | 0.0",
-     "Receipt in the offering of subsidiary shares | 210.0 | 65.6 | 0.0"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited Form 20-F Item 4",
-    "claim": "In 2024, Embraer Defesa e Seguran\u00e7a Participa\u00e7\u00f5es S.A. indirectly acquired the remaining 39% of Tempest to own 100% of Tempest and its subsidiaries.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "In 2024, Embraer Defesa e Seguran\u00e7a Participa\u00e7\u00f5es S.A. indirectly acquired 100% of Tempest and its subsidiaries.",
-     "We also develop and manufacture electric propulsion systems for aeronautical use, including vertical take\u2011off and landing vehicles and fixed\u2011wing aircraft, and have invested in cybersecurity solutions through our subsidiary Embraer Defesa e Seguran\u00e7a Participa\u00e7\u00f5es S.A., which, in 2020, acquired 61% of Tempest, the largest cybersecurity company in Brazil, and in 2024, we indirectly acquired the remaining 39% of the company."
+     "Effective November 16, 2026, Embraer will change its ADS ratio from 4 common shares to 1 common share."
     ],
     "support": "supported"
    }
   ],
   "risks": [
    {
-    "basis": "Stated in P2 and P3 (2025 20-F); counter-evidence stated in P3 and P4 (3Q26 6-K).",
-    "claim": "Embraer relies on a limited number of key suppliers, with 73.7% of consolidated production costs in Commercial Aviation, Executive Aviation, and Defense & Security consisting of purchased materials and equipment.",
+    "basis": "stated in secondary press reports (N3, N1). The financial impact is not quantified in the evidence.",
+    "claim": "A US Trade Representative proposal would end the exemption for finished aircraft from the 25% tariff on Brazilian goods and charge 10% instead. North America generated 58.6% of Embraer's net revenue in January-September, so the company is described as the most exposed.",
     "facts": [
-     "P2",
+     "N3",
+     "N1"
+    ],
+    "quotes": [
+     "would end the exemption for finished aircraft from the 25% tariff imposed on Brazilian goods in July and charge them 10% instead",
+     "North America generated 58.6% of Embraer's net revenue in January-September."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred from the timing of the guidance release (P6, P4) against the later tariff news (N3).",
+    "claim": "The 2026 guidance was last revised on November 10, before the tariff proposal reported on November 25. The evidence does not say whether it reflects the proposed aircraft duty, so it could be revised again. Guidance has already been revised more than once this year.",
+    "facts": [
+     "P6",
+     "P4",
+     "N3"
+    ],
+    "quotes": [
+     "that it has revised its 2026 guidance"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "stated in P4 for the driver. The risk of reversal is inferred.",
+    "claim": "The strong 3Q26 adjusted free cash flow came largely from pre-delivery payment inflows recorded as contract liabilities. These are timing-dependent and may not repeat. The raised free cash flow guidance of US$700 million or higher rests partly on them.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Adjusted free cash flow was US$627.7 million in 3Q26, primarily driven by stronger sales-related pre-delivery payment inflows (i.e. associated contract liabilities) and operating performance."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P4 and P2.",
+    "claim": "Eve, the eVTOL subsidiary, is consuming cash and adding debt. Its net cash fell to US$29.9 million in 3Q26 on negative free cash flow of US$(55.0) million. This weighs on consolidated results, and Eve is excluded from guidance.",
+    "facts": [
+     "P4",
+     "P2"
+    ],
+    "quotes": [
+     "Furthermore, Eve\u2019s gross debt increased by US$13.7 million qoq to US$326.0 million, as the company continued to finance its research and development efforts."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "stated in the 20-F risk factors (P2). Backlog growth is from P4.",
+    "claim": "Backlog and customers are concentrated. 93.7% of the EMBRAER 175 firm backlog comes from 3 operators. Losing or delaying a key customer would hit sales.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "In our Commercial Aviation segment, as of December 31, 2025, 93.7% of our firm orders in backlog for the EMBRAER 175s originated from a group of 3 operators."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3. The 3Q26 delivery data is from P4.",
+    "claim": "Management names supply chain disruption as the main constraint on meeting delivery guidance. Parts shortages could cause deliveries to miss guided ranges.",
+    "facts": [
      "P3",
      "P4"
     ],
     "quotes": [
-     "In 2025, 73.7% of our consolidated production costs in our Commercial Aviation, Executive Aviation and Defense & Security segments consisted of materials and equipment purchased from our suppliers, including our risk-sharing partners.",
      "The primary constraint in our mission to meet our delivery guidance continues to be the supply chain disruptions that have affected the aerospace industry over the past several years, requiring significant operational efforts to secure the timely delivery of parts and materials from our suppliers."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in P2 (2025 20-F); counter-evidence stated in P2, P3, F1, and P4.",
-    "claim": "Aircraft sales and service contracts are exposed to customer cancellations, terminations, and rescheduled deliveries that could reduce revenue, backlog, and cash flow.",
+    "basis": "stated in P4.",
+    "claim": "Net income attributable to Embraer shareholders fell in 3Q26 year over year because of higher net financial expenses (including mark-to-market of long-term incentive shares) and higher tax expenses. Earnings are therefore sensitive to non-operating items.",
     "facts": [
-     "P2",
-     "P3",
-     "P4",
-     "F1"
-    ],
-    "quotes": [
-     "Our aircraft sales are subject to cancellation and rescheduled delivery provisions that may reduce our future income, profitability, backlog and cash flow.",
-     "Some of our sales contracts may be terminated, or a portion or the entirety of a particular firm order may be canceled, for different reasons, including (i) extended delays in delivering aircraft or failure to obtain certification of the aircraft or otherwise meet performance milestones and other requirements, (ii) the failure of a customer to honor its aircraft purchases or (iii) production rate shortfalls."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P2 (2025 20-F); counter-evidence stated in P2, P1, and P7.",
-    "claim": "Embraer depends on a limited number of key customers across Commercial Aviation, Executive Aviation, and Defense & Security.",
-    "facts": [
-     "P2",
-     "P1",
-     "P7"
-    ],
-    "quotes": [
-     "In our Commercial Aviation segment, as of December 31, 2025, 93.7% of our firm orders in backlog for the EMBRAER 175s originated from a group of 3 operators.",
-     "Likewise, 77.1% of our E-Jets E2 jet family orders are concentrated in 7 airlines and 3 leasing companies.",
-     "While we depend on a limited number of key customers across our business segments, no individual customer accounted for 10% or more of our net revenues in 2025, 2024 or 2023."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P2 (2025 20-F); counter-evidence stated in P1, P2, P4, and P7.",
-    "claim": "Defense government contracts can be audited, modified, or terminated for convenience, while Commercial Aviation competitiveness relies heavily on Brazilian government-sponsored export financing that supported 42.3% of recent annual deliveries.",
-    "facts": [
-     "P2",
-     "P1",
-     "P4",
-     "P7"
-    ],
-    "quotes": [
-     "Certain government contracts are subject to extensive procurement regulations and oversight, including cost accounting, audit and reporting requirements, and may be modified, curtailed or terminated, in some cases without prior notice (including for convenience) or for default based on performance.",
-     "Any decrease in Brazilian government-sponsored customer financing or increases in government-sponsored financing that benefits our competitors, may decrease the competitiveness of our aircraft.",
-     "In the years ended December 31, 2025, 2024 and 2023, 42.3%, 42.5% and 29.7%, respectively, of our Commercial Aviation deliveries were supported by the Brazilian export financing program."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P2 (2025 20-F) and P4 (3Q26 6-K).",
-    "claim": "Tariffs, protectionist trade measures, and export control restrictions threaten sales and margins because 91.7% of revenue comes from customers outside Brazil.",
-    "facts": [
-     "P2",
      "P4"
     ],
     "quotes": [
-     "Additionally, a significant portion of our revenues derive from customers located outside Brazil, representing 91.7% of our revenues in 2025, and we expect sales to foreign customers will continue to account for a significant portion of our revenue in the foreseeable future.",
-     "We cannot assure you that current exemptions will remain in place or that additional tariffs, restrictions or other trade measures will not be adopted in the future.",
-     "Gross margin increased from +18.7% a year ago to +22.2%, reflecting improved prices, product mix and no U.S. import tariffs (US$15 million a year ago) in 3Q26."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P2 and P3 (2025 20-F).",
-    "claim": "Brazilian tax policy changes, including a new 10% withholding tax on dividends remitted abroad and consumption tax reform, could increase tax burdens or erode fiscal incentives.",
-    "facts": [
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "Additionally, Law No. 15.270/2025 also established that profits or dividends paid, credited, delivered, employed, or remitted abroad are subject to a 10% withholding income tax.",
-     "The Brazilian tax reform of consumption taxes was approved by the Brazilian Congress and is now expected to come into effect gradually between 2027 and 2032, pending the resolution of certain administrative matters."
+     "The year-over-year decrease was mainly driven by higher net financial expenses (i.e. LTI shares mark-to-market) and tax expenses during the period."
     ],
     "support": "quote_not_found"
    },
    {
-    "basis": "Stated in P2 and P3 (2025 20-F); counter-evidence stated in P3 and P4 (3Q26 6-K).",
-    "claim": "Fixed-price contracts and production cost inflation exceeding contractual escalation formulas could compress margins and cause contract losses.",
+    "basis": "stated in a secondary press report (N2). The 2025 net profit figure is from the 20-F income statement.",
+    "claim": "A Brazilian NGO filed a collective labour lawsuit seeking R$209.4 million over alleged institutional racial discrimination. A court has ordered Embraer to preserve records and barred retaliation. This is a legal and reputational risk of uncertain size.",
     "facts": [
-     "P2",
-     "P3",
-     "P4"
+     "N2"
     ],
     "quotes": [
-     "If our production costs increase faster than the applicable adjustment rates, or if we experience inefficiencies, out-of-sequence work or rework, our margins on affected programs could decline and we could incur losses.",
-     "We enter into fixed-price contracts that could subject us to losses if we have cost overruns or experience schedule or technical challenges."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P2 (2025 20-F), P4 (3Q26 6-K), and F3 (2025 20-F cash flow statement).",
-    "claim": "Development, certification, and market-adoption risks at majority-owned Eve UAM, LLC\u2014alongside ongoing eVTOL investment\u2014could weigh on Embraer's consolidated results.",
-    "facts": [
-     "P2",
-     "P4",
-     "F3"
-    ],
-    "quotes": [
-     "In addition, as we continue to develop new products, we may need to reallocate existing resources and coordinate with new suppliers and risk-sharing partners.",
-     "Finally, cost overruns and delays in the development and delivery of new products would adversely affect us.",
-     "Meanwhile, Eve invested a total of US$69.3 million during the quarter (US$54.8 million a year ago), of which US$2.0 million were capital expenditures, US$57.3 million net add to intangibles and US$10.0 million research."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P3, P1, F2 (2025 20-F), and P4 (3Q26 6-K).",
-    "claim": "Exchange-rate fluctuations and elevated financial expenses can erode pre-tax and net profitability despite revenue growth.",
-    "facts": [
-     "P3",
-     "P1",
-     "F2",
-     "P4"
-    ],
-    "quotes": [
-     "The depreciation of the U.S. dollar relative to the Brazilian real and other currencies in 2025 had a negative effect on our results of operations in that year.",
-     "The year-over-year decrease was mainly driven by higher net financial expenses (i.e. LTI shares mark-to market) and tax expenses during the period."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P2 (2025 20-F); counter-evidence stated in P2, F1, and P4.",
-    "claim": "Future risk-sharing partner arrangements could require Embraer to refund cash contributions if agreed-upon aircraft development or production milestones are not met.",
-    "facts": [
-     "P2",
-     "F1",
-     "P4"
-    ],
-    "quotes": [
-     "Although, currently, no cash contributions from our risk-sharing partners are due to be refunded, we may enter into similar arrangements, and if we are unable to meet certain milestones agreed upon with our risk-sharing partners, we may be required to refund cash contributions.",
-     "In 2025, we met all the required milestones, and as a result, the full amount of the cash contributions was nonrefundable."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P2 (2025 20-F); counter-evidence stated in P2 and P7 (Nov. 2026 6-K).",
-    "claim": "Any accident involving Embraer aircraft, or uninsured or underinsured losses, could damage its reputation, operations, and financial condition.",
-    "facts": [
-     "P2",
-     "P7"
-    ],
-    "quotes": [
-     "Any accident involving our aircraft may pose a risk to our reputation, business, financial conditions and results of operations.",
-     "We maintain insurance for certain risks; however, the amount, scope and terms of coverage may not be sufficient to cover all claims or liabilities, and certain risks may not be insurable on commercially reasonable terms or at all."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P2 (2025 20-F); counter-evidence stated in P2, P1, and P8 (with no active penalties reported in the packet).",
-    "claim": "Cross-border operations expose Embraer to anti-corruption, sanctions, and internal control compliance failures as well as intellectual property infringement claims.",
-    "facts": [
-     "P2",
-     "P1",
-     "P8"
-    ],
-    "quotes": [
-     "Failing to comply with these rules and regulations could lead to legal and administrative proceedings, investigations, financial penalties, and loss of licenses, adversely affecting our reputation and our results of operation.",
-     "If any infringement brought against us is successful, an injunction may also be ordered against us to stop infringing the alleged rights, which could adversely affect us, our research and/or production."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P2 (2025 20-F); counter-evidence stated in P1, P4, P5, and P6.",
-    "claim": "Cyclical air-travel downturns, tighter customer financing, and competition from more established OEMs or shifting geopolitical alignments could reduce aircraft demand and market share.",
-    "facts": [
-     "P2",
-     "P1",
-     "P4",
-     "P5",
-     "P6"
-    ],
-    "quotes": [
-     "A continued downturn in general economic conditions could result in further reductions in air travel and decreased orders for our aircraft.",
-     "We cannot ensure that we will continue to increase our market share in the executive aviation market, or that we will not experience a reduction in our current market share in this business segment, especially taking into account competitors\u2019 growth and investments and continued limitations in our supply chain capacity."
+     "A judge has already ordered Embraer to preserve internal records and has barred retaliation against staff who report discrimination."
     ],
     "support": "supported"
    }
   ],
   "thesis_change": [
    {
-    "basis": "Stated directly in the 2025 Form 20-F risk factors and operating review; no evidence items became effective after the prior analysis.",
-    "claim": "Supply chain disruptions remain the primary constraint on delivery guidance, requiring operational efforts to secure timely parts and materials from a limited number of global key component suppliers.",
+    "basis": "Inferred from the absence of these topics in the press reports N1 to N5.",
+    "claim": "The newer items do not address customer concentration in the EMBRAER 175 or E2 backlogs, or Brazilian export financing.",
     "facts": [
-     "P2",
-     "P3"
+     "N3"
+    ],
+    "quotes": [],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in the press reports.",
+    "claim": "None of the newer items discusses supply chain disruptions or parts availability.",
+    "facts": [
+     "N1",
+     "N3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in press reports (N1, N3), which are secondary sources, not company filings. The effect on Executive Aviation specifically is inferred, because the reports speak of finished aircraft in general.",
+    "claim": "The U.S. import tariff condition has become more concrete. A proposed duty of 10% on finished Brazilian aircraft would end the current exemption from the 25% tariff on Brazilian goods. Embraer is publicly opposing it.",
+    "facts": [
+     "N1",
+     "N3"
     ],
     "quotes": [
-     "In addition, there are only a limited number of suppliers of certain key components of aircraft globally.",
-     "The primary constraint in our mission to meet our delivery guidance continues to be the supply chain disruptions that have affected the aerospace industry over the past several years, requiring significant operational efforts to secure the timely delivery of parts and materials from our suppliers."
+     "would end the exemption for finished aircraft from the 25% tariff imposed on Brazilian goods in July and charge them 10% instead",
+     "Manufacturer advocates to maintain the zero-tariff rule for global aerospace industry in place since 1980s."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 2025 Form 20-F risk factors; no evidence items became effective after the prior analysis.",
-    "claim": "Commercial Aviation backlog remains concentrated in key airline and leasing buyers, and sales depend on customers honoring firm orders without cancellation or rescheduling and continued Brazilian export credit financing.",
+    "basis": "Stated in press reports (N4, N5), which are secondary sources. The reading that the conditions are unchanged is inferred.",
+    "claim": "New defense items fit the earlier conditions without altering them. The Brazilian Army radar trials are complete, and Embraer signed a government-to-government marketing framework for the KC-390 and A-29.",
     "facts": [
-     "P2"
+     "N4",
+     "N5"
     ],
     "quotes": [
-     "In our Commercial Aviation segment, as of December 31, 2025, 93.7% of our firm orders in backlog for the EMBRAER 175s originated from a group of 3 operators.",
-     "Our customers may also reschedule deliveries or cancel orders, particularly during an economic downturn.",
-     "The loss or significant reduction of funds available to our customers, without an adequate substitute, could lead to a reduction in sales of our aircraft or to an increase of eventual aircraft financing arrangements."
+     "Embraer and the Brazilian Army have completed development and operational trials of the SABER M200 Vigilante air defence radar.",
+     "The G2G modality allows structuring military equipment acquisitions directly between governments, bringing the respective States into the negotiations as interlocutors."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in the press reports.",
+    "claim": "The newer items say nothing about Services & Support contract renewals or parts availability.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of backlog data in the press reports.",
+    "claim": "The newer items do not update the firm order backlog figures.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of these topics in the press reports.",
+    "claim": "The newer items do not report order cancellations, rescheduled deliveries or fixed-price cost overruns.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in a press report (N3), a secondary source citing company figures.",
+    "claim": "The newer items confirm heavy reliance on foreign demand, with North America the largest source of revenue.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [
+     "North America generated 58.6% of Embraer's net revenue in January-September."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 2025 Form 20-F risk factors; no evidence items became effective after the prior analysis.",
-    "claim": "Embraer faces established competition in commercial and executive aircraft manufacturing and must continue making technological, efficiency, and performance enhancements to remain competitive.",
+    "basis": "Stated in press reports (N1, N3), which are secondary sources.",
+    "claim": "The trade risk is now concrete. The USTR proposes ending the exemption for finished aircraft from the 25% tariff on Brazilian goods and charging 10% instead. Brazil is preparing possible countermeasures.",
     "facts": [
-     "P2"
+     "N1",
+     "N3"
     ],
     "quotes": [
-     "In order to remain competitive in the commercial aircraft manufacturing market in the long-term, we must continue to make technological, efficiency and performance enhancements to our aircraft.",
-     "As a relatively new entrant to the executive jets market, we face significant competition from companies with longer operating histories and established reputations in the industry."
+     "would end the exemption for finished aircraft from the 25% tariff imposed on Brazilian goods in July and charge them 10% instead",
+     "Planemaker Embraer (B3: EMBJ3 / NYSE: EMBJ) is the most exposed company."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 2025 Form 20-F operating review and the 3Q26 Form 6-K earnings release; no evidence items became effective after the prior analysis.",
-    "claim": "Executive Aviation revenue increased 25.1% to US$2,205.1 million in 2025 and +12% year-over-year to US$655 million in 3Q26, supported by higher deliveries, prices, and Praetor mix.",
+    "basis": "Inferred from the absence of these topics in the press reports.",
+    "claim": "The newer items do not address the Eve, Nidec Aerospace or Embraer Equipment Division initiatives.",
     "facts": [
-     "P3",
-     "P4"
+     "N4",
+     "N5"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in the press reports.",
+    "claim": "The newer items give no information on eVTOL market adoption or Eve certification.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in the press reports.",
+    "claim": "The newer items do not discuss dependence on key suppliers.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in the press reports.",
+    "claim": "The newer items do not report any cancellation or termination of contracts.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of customer-level data in the press reports.",
+    "claim": "The newer items do not address dependence on a few key customers. They address geographic concentration only.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of these topics in the press reports.",
+    "claim": "The newer items do not address government contract audit or termination risk, or Brazilian export financing support.",
+    "facts": [
+     "N5"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in press reports (N1, N3), which are secondary sources.",
+    "claim": "The tariff risk to sales and margins has escalated. A proposed 10% duty on finished Brazilian aircraft would replace the current exemption, and Embraer is described as the most exposed company.",
+    "facts": [
+     "N1",
+     "N3"
     ],
     "quotes": [
-     "Revenue from our Executive Aviation segment increased US$442.4 million, or 25.1%, to US$2,205.1 million in 2025 from US$1,762.7 million in 2024.",
-     "Executive Aviation Revenues totaled US$655 million in the quarter, +12% higher yoy, supported by higher prices and product mix."
+     "Planemaker Embraer (B3: EMBJ3 / NYSE: EMBJ) is the most exposed company.",
+     "Embraer shares closed 4% lower on November 25 after falling as much as 10% in morning trade."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 2025 Form 20-F and 3Q26 Form 6-K; no evidence items became effective after the prior analysis.",
-    "claim": "Executive Aviation serves high-net-worth, corporate, and fleet operators, with fleet deliveries mostly destined to two large clients, and faces uncertainty over whether current U.S. tariff exemptions will remain in place.",
+    "basis": "Inferred from the absence of the topic in the press reports.",
+    "claim": "The newer items do not discuss fixed-price contract losses or cost inflation versus escalation formulas.",
     "facts": [
-     "P1",
-     "P2",
-     "P4"
+     "N3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in the press reports.",
+    "claim": "The newer items do not address Eve development, certification or consolidated impact.",
+    "facts": [
+     "N4"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in the press reports.",
+    "claim": "The newer items do not address exchange-rate effects or financial expenses.",
+    "facts": [
+     "N3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in the press reports.",
+    "claim": "The newer items do not mention risk-sharing partner refunds or milestones.",
+    "facts": [
+     "N5"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of the topic in the press reports.",
+    "claim": "The newer items report no accident or uninsured-loss event.",
+    "facts": [
+     "N2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in a press report (N2), a secondary source. The categorisation as outside the point is inferred.",
+    "claim": "The newer items do not address anti-corruption, sanctions, internal-control or intellectual property matters. N2 reports a labour discrimination lawsuit, which is a different category of legal exposure.",
+    "facts": [
+     "N2"
     ],
     "quotes": [
-     "For Executive Aviation, we, through our vision of delivering the ultimate experience in business aviation, serve the worldwide base of High Net Worth Individual or HNWI, corporate owners and flight department, charter and fractional operators.",
-     "Fleet deliveries account for a significant part of our deliveries plan, which is mostly destined to two large clients.",
-     "We cannot assure you that current exemptions will remain in place or that additional tariffs, restrictions or other trade measures will not be adopted in the future.",
-     "Gross margin increased from +18.7% a year ago to +22.2%, reflecting improved prices, product mix and no U.S. import tariffs (US$15 million a year ago) in 3Q26."
+     "Educafro, a Brazilian non-profit that promotes university access for Black and low-income students, is suing aircraft maker Embraer for R$209.4 million (about US$36 million) over what it calls institutional racial discrimination."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 2025 Form 20-F risk factors; no evidence items became effective after the prior analysis.",
-    "claim": "Defense & Security procurement depends on geopolitical alignments and foreign government demand, while remaining exposed to protectionist measures, North American and European export controls, and government contract termination.",
+    "basis": "Inferred from the absence of these topics in the press reports.",
+    "claim": "The newer items do not directly address air-travel cyclicality, customer financing or competition from other OEMs.",
     "facts": [
-     "P2"
+     "N3",
+     "N5"
     ],
-    "quotes": [
-     "The global geopolitical environment has undergone significant change, and, by its nature, the defense and security industry is highly influenced by geopolitical alignments.",
-     "Protectionist measures adopted by certain governments could adversely affect our business, directly or indirectly.",
-     "Our defense and security products are mainly affected by North American and European rules and regulations on trade compliance and export controls."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F operating review and 3Q26 Form 6-K; no evidence items became effective after the prior analysis.",
-    "claim": "Services & Support revenue posted a 10.7% CAGR over 6 years through 2025 and grew +30% year-over-year to US$638 million in 3Q26, supported by fleet expansion, an aging fleet, and long-term maintenance and MRO contracts.",
-    "facts": [
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "In 2025, revenue from Services & Support constituted 25.4% of our revenues, with a 10.7% CAGR over the past 6 years.",
-     "The reliance on long-term contracts, active maintenance events, parts sales, and training contributes to revenue stability.",
-     "Also, OGMA provides multi-brand diversification with MRO and repair services for both Embraer and non-Embraer customers, which we believe further strengthens our competitive position.",
-     "Services & Support Revenues totaled US$638 million in the quarter, +30% higher yoy, driven by higher volumes across all segments."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F risk factors and operating review; no evidence items became effective after the prior analysis.",
-    "claim": "Services & Support growth depends on parts availability to support maintenance capacity expansion, healthy air travel demand, and customers not terminating service agreements prior to completion.",
-    "facts": [
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "As a result, customers may cancel or terminate service agreements prior to completion, which could reduce expected revenue and backlog.",
-     "Economic downturns in our industry may reduce air travel demand and corporate and personal spending, and investments by governments in new assets, which may negatively impact our Commercial Aviation, Executive Aviation, Defense & Security and Services & Support segments.",
-     "Although significant constraints persist across the aerospace industry, affecting the ability to expand capacity and ensure the availability of parts for fleet maintenance, conditions have been gradually improving as we strengthen the monitoring of supply chain risks and continue implementing measures aimed at enhancing future parts availability and predictability."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F risk factors and operating review; no evidence items became effective after the prior analysis.",
-    "claim": "Converting aircraft backlog into profitable growth requires production costs to stay within contractual price-adjustment formulas and fixed-price estimates while managing inflation and exchange rate variations.",
-    "facts": [
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "If our production costs increase faster than the applicable adjustment rates, or if we experience inefficiencies, out-of-sequence work or rework, our margins on affected programs could decline and we could incur losses.",
-     "If our costs exceed our estimates, we may be required to recognize losses on such contracts, which could materially adversely affect our results of operations and cash flows.",
-     "Inflation and exchange rate variations have had, and may continue to have, substantial effects on our financial condition and results of operations."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F and 3Q26 Form 6-K; no evidence items became effective after the prior analysis.",
-    "claim": "Embraer is investing in emerging aerospace initiatives through its 72.7% stake in Eve for eVTOL urban air mobility, its Nidec Aerospace electric propulsion partnership, and the Embraer Equipment Division formed in 2025.",
-    "facts": [
-     "P1",
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "Additionally, in 2025, we set up the Embraer Equipment Division (EDE), a business unit dedicated to supplying parts and equipment to external customers.",
-     "The objective of this partnership is the joint development and manufacture of electric propulsion systems for aeronautical usage, including for vertical take-off and landing vehicles, and for fixed-wing aircraft.",
-     "For instance, as of the date of this annual report, we own 72.7% of Eve UAM, LLC, or EVE, which is responsible for the development of EVE\u2019s urban air mobility solution, or UAM solution, through design and production of eVTOL, service and support, fleet operations and UATM."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F risk factors; no evidence items became effective after the prior analysis.",
-    "claim": "Long-term results from Eve and new-product initiatives depend on establishment of the UAM market, consumer adoption of eVTOL aircraft, certification and licensing, and avoiding development cost overruns or delays.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "The expected long-term results from this operation are subject to risks, such as the establishment of the UAM market, the adoption by consumers of an entirely new form of mobility offered by eVTOL aircraft and the UAM market, possible underperformance of the UAM solutions developed by Eve Holding, Inc., or Eve Holding, including the eVTOL aircraft, difficulties related to product certification, licensing and governmental authorization, among others.",
-     "Finally, cost overruns and delays in the development and delivery of new products would adversely affect us."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F risk factors and operating review; no evidence items became effective after the prior analysis.",
-    "claim": "Materials and equipment purchased from suppliers accounted for 73.7% of 2025 consolidated production costs in Commercial Aviation, Executive Aviation, and Defense & Security, and supply chain disruptions remain the primary constraint on delivery guidance.",
-    "facts": [
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "In 2025, 73.7% of our consolidated production costs in our Commercial Aviation, Executive Aviation and Defense & Security segments consisted of materials and equipment purchased from our suppliers, including our risk-sharing partners.",
-     "The primary constraint in our mission to meet our delivery guidance continues to be the supply chain disruptions that have affected the aerospace industry over the past several years, requiring significant operational efforts to secure the timely delivery of parts and materials from our suppliers."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F risk factors; no evidence items became effective after the prior analysis.",
-    "claim": "In Commercial Aviation backlog in 2025, 93.7% of EMBRAER 175s firm orders originated from 3 operators and 77.1% of E-Jets E2 orders were concentrated in 7 airlines and 3 leasing companies.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "In our Commercial Aviation segment, as of December 31, 2025, 93.7% of our firm orders in backlog for the EMBRAER 175s originated from a group of 3 operators.",
-     "Likewise, 77.1% of our E-Jets E2 jet family orders are concentrated in 7 airlines and 3 leasing companies."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F risk factors; no evidence items became effective after the prior analysis.",
-    "claim": "Firm aircraft orders remain subject to contingencies, rescheduling, and cancellation, and service agreements may be canceled or terminated prior to completion.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "A portion of our aircraft firm orders is subject to significant contingencies prior to delivery.",
-     "Our customers may also reschedule deliveries or cancel orders, particularly during an economic downturn.",
-     "As a result, customers may cancel or terminate service agreements prior to completion, which could reduce expected revenue and backlog."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F risk factors; no evidence items became effective after the prior analysis.",
-    "claim": "Government contracts expose Embraer to unilateral modification or termination, cost audits, payment withholds, and governmental funding or shutdown delays.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Certain government contracts are subject to extensive procurement regulations and oversight, including cost accounting, audit and reporting requirements, and may be modified, curtailed or terminated, in some cases without prior notice (including for convenience) or for default based on performance.",
-     "Government agencies may audit our performance and costs and may seek reimbursement of amounts previously paid or impose payment withholds, penalties or other remedies if costs are deemed unallowable or improperly allocated or if compliance deficiencies are identified.",
-     "Funding delays, continuing resolutions or shutdowns (including in jurisdictions where key aviation authorities operate) could delay procurement decisions, contract execution and customer payments and could also disrupt regulatory activities, including certification- and oversight-related actions."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F risk factors; no evidence items became effective after the prior analysis.",
-    "claim": "Customers outside Brazil generated 91.7% of 2025 revenue, exposing Embraer to U.S. tariff measures on Brazilian exports and North American and European export controls.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Additionally, a significant portion of our revenues derive from customers located outside Brazil, representing 91.7% of our revenues in 2025, and we expect sales to foreign customers will continue to account for a significant portion of our revenue in the foreseeable future.",
-     "Following his inauguration, President Trump has announced and implemented tariff measures affecting imports into the United States, including a generally applicable additional tariff announced in April 2025 and a subsequently announced increase in country-specific tariffs applicable to a broad range of Brazilian exports to the United States.",
-     "Our defense and security products are mainly affected by North American and European rules and regulations on trade compliance and export controls."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F risk factors; no evidence items became effective after the prior analysis.",
-    "claim": "Multi-year aircraft sales contracts with escalation formulas and fixed-price contracts expose Embraer to margin declines or losses if production costs exceed adjustment rates or cost estimates.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "If our production costs increase faster than the applicable adjustment rates, or if we experience inefficiencies, out-of-sequence work or rework, our margins on affected programs could decline and we could incur losses.",
-     "If our costs exceed our estimates, we may be required to recognize losses on such contracts, which could materially adversely affect our results of operations and cash flows."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F risk factors; no evidence items became effective after the prior analysis.",
-    "claim": "Changes in Brazilian tax laws, including a 10% withholding income tax on dividends remitted abroad effective in 2026, and potential suspension or non-renewal of fiscal benefits could adversely affect financial results.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Changes in Brazilian fiscal policies and tax laws could have an adverse effect on our financial condition and results operation.",
-     "In addition, we benefit from certain tax and other government-granted benefits, and the suspension, cancellation or non-renewal of those benefits would have a material adverse effect on us.",
-     "Additionally, Law No. 15,270/2025 also established that profits or dividends paid, credited, delivered, employed, or remitted abroad are subject to a 10% withholding income tax."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F risk factors; no evidence items became effective after the prior analysis.",
-    "claim": "The Brazilian export financing program supported 42.3% of Commercial Aviation deliveries in 2025, and any loss or significant reduction of this funding could reduce aircraft sales.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "In the years ended December 31, 2025, 2024 and 2023, 42.3%, 42.5% and 29.7%, respectively, of our Commercial Aviation deliveries were supported by the Brazilian export financing program.",
-     "The loss or significant reduction of funds available to our customers, without an adequate substitute, could lead to a reduction in sales of our aircraft or to an increase of eventual aircraft financing arrangements."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F risk factors and 3Q26 Form 6-K; no evidence items became effective after the prior analysis.",
-    "claim": "Embraer owns 72.7% of Eve UAM, LLC, exposing consolidated operations to eVTOL certification and market adoption risks alongside US$69.3 million of Eve investments in 3Q26.",
-    "facts": [
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "For instance, as of the date of this annual report, we own 72.7% of Eve UAM, LLC, or EVE, which is responsible for the development of EVE\u2019s urban air mobility solution, or UAM solution, through design and production of eVTOL, service and support, fleet operations and UATM.",
-     "Meanwhile, Eve invested a total of US$69.3 million during the quarter (US$54.8 million a year ago), of which US$2.0 million were capital expenditures, US$57.3 million net add to intangibles and US$10.0 million research."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F and 3Q26 Form 6-K; no evidence items became effective after the prior analysis.",
-    "claim": "Exchange rate variations and higher net financial expenses weighed on profitability, with 3Q26 Adjusted net income declining to US$73.6 million from US$84.3 million a year earlier.",
-    "facts": [
-     "P3",
-     "P4",
-     "F2"
-    ],
-    "quotes": [
-     "Inflation and exchange rate variations have had, and may continue to have, substantial effects on our financial condition and results of operations.",
-     "Adjusted net income was US$73.6 million for the quarter if we exclude US$(2.5) million from extraordinary items (i.e. Eve\u2019s results), compared to US$84.3 million if we exclude US$32.3 million from extraordinary items (i.e. Eve\u2019s results) a year ago.",
-     "The year-over-year decrease was mainly driven by higher net financial expenses (i.e. LTI shares mark-to market) and tax expenses during the period."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F risk factors; no evidence items became effective after the prior analysis.",
-    "claim": "Risk-sharing partners contributed US$1,435.8 million in cash through 2025, and Embraer may be required to refund cash contributions under similar future arrangements if agreed milestones are missed.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "We have arrangements with our risk-sharing partners, pursuant to which they have contributed to us, in cash, through December 31, 2025, a total of US$1,435.8 million since the beginning of the development of the EMBRAER 170/190, Phenom 100/300 and Legacy 450/500 (rebranded as Praetors) jet families and the E2 jet family.",
-     "Although, currently, no cash contributions from our risk-sharing partners are due to be refunded, we may enter into similar arrangements, and if we are unable to meet certain milestones agreed upon with our risk-sharing partners, we may be required to refund cash contributions."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F risk factors; no evidence items became effective after the prior analysis.",
-    "claim": "Aircraft accidents pose reputational, operational, and financial risks, and insurance coverage may be insufficient or unavailable on commercially reasonable terms.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Any accident involving our aircraft may pose a risk to our reputation, business, financial conditions and results of operations.",
-     "We maintain insurance for certain risks; however, the amount, scope and terms of coverage may not be sufficient to cover all claims or liabilities, and certain risks may not be insurable on commercially reasonable terms or at all."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F risk factors; no evidence items became effective after the prior analysis.",
-    "claim": "Aircraft sales remain historically cyclical and face strong competition across commercial, executive, and defense markets.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "A substantial portion of our results are comprised of sales of aircraft, which have historically been cyclical due to a variety of factors that are both external and internal to the air travel industry, including general economic conditions, and the outbreak of communicable diseases, which we cannot fully foresee as of the date of this annual report.",
-     "The worldwide commercial aircraft manufacturing industry is highly competitive, with a very limited number of OEMs and suppliers.",
-     "As a relatively new entrant to the executive jets market, we face significant competition from companies with longer operating histories and established reputations in the industry."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 20-F company information and risk factors; no evidence items became effective after the prior analysis.",
-    "claim": "Multi-jurisdictional compliance breaches, intellectual property infringement claims, and the Brazilian government's golden share veto rights could restrict operations or result in penalties.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "In the privatization process, the Brazilian government created the golden share, a special class of shares to ensure that the Brazilian government has certain veto rights, in particular regarding military programs.",
-     "Failing to comply with these rules and regulations could lead to legal and administrative proceedings, investigations, financial penalties, and loss of licenses, adversely affecting our reputation and our results of operation.",
-     "If any infringement brought against us is successful, an injunction may also be ordered against us to stop infringing the alleged rights, which could adversely affect us, our research and/or production."
-    ],
+    "quotes": [],
     "support": "supported"
    }
   ],
   "unresolved_questions": [
    {
-    "basis": "stated in the cited item ([P4] index lists Financial Statements, Debt & Liability Management, and Shareholder Remuneration, while the body omits those tables)",
-    "claim": "What are Embraer's full unaudited 3Q26 balance sheet, income statement, cash flow statement, debt maturity details, and shareholder remuneration disclosures that were omitted from the 3Q26 Form 6-K excerpts?",
+    "basis": "Inferred from the secondary press reports (N1, N3) read against the company release (P4, P5). The evidence has no company estimate of the duty's cost.",
+    "claim": "Will the proposed 10% US duty on Brazilian finished aircraft, replacing the exemption from the 25% tariff, be adopted, from when, and how much would it cut Embraer's margins and US deliveries?",
     "facts": [
+     "N1",
+     "N3",
      "P4",
      "P5"
     ],
     "quotes": [
-     "Consolidated Balance Sheet (in millions of U.S. dollars) Financials are derived from unaudited information.",
-     "Working capital improved by US$(654.9) million during 3Q26, primarily driven by sales-related pre-delivery payment."
+     "would end the exemption for finished aircraft from the 25% tariff imposed on Brazilian goods in July and charge them 10% instead",
+     "no U.S. import tariffs (US$15 million a year ago) in 3Q26"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item ([P4] explicitly directs readers to the 3Q26 Backlog and Deliveries release)",
-    "claim": "What is the complete model-by-model delivery and dollar backlog breakdown by segment as of 3Q26 beyond the summary totals in the earnings release?",
+    "basis": "Stated in P4 for the driver. The size of the reversal is not given, so it is an open question.",
+    "claim": "How much of the 3Q26 adjusted free cash flow of US$627.7 million came from advance payments that will unwind as aircraft are delivered, and how much is durable?",
     "facts": [
-     "P4"
+     "P4",
+     "F3"
     ],
     "quotes": [
-     "For more information please see our 3Q26 Backlog and Deliveries release."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item ([P8] records attendance of 68.91% while the resolutions text is omitted)",
-    "claim": "What agenda items and shareholder resolutions were voted on and approved at the Extraordinary General Meeting held on October 30, 2026, where 68.91% of capital stock was represented?",
-    "facts": [
-     "P8"
-    ],
-    "quotes": [
-     "Attendance: Shareholders representing 68.91% of the Company\u2019s capital stock were present, as evidenced (i) by the attendances registered by means of the electronic platform made available by the Company, pursuant to RCVM 81, and (ii) by the valid distance voting ballots received directly by the Company and through service providers capable of providing voting instruction collection and transmission services, in accordance with Comiss\u00e3o de Valores Mobili\u00e1rios (\u201cCVM\u201d) regulations."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item ([P4] discloses the 28.7% post-restructuring stake without transaction value or counterparty details)",
-    "claim": "What were the consideration, accounting impact, and counterparty details of the subsequent-event restructuring that reduced Embraer's interest in Tempest Group to 28.7%?",
-    "facts": [
-     "P1",
-     "P4"
-    ],
-    "quotes": [
-     "As a subsequent event, following a corporate restructuring, the Company transferred its interest in the Tempest Group to Cybersecurity and now holds a 28.7% equity interest.",
-     "In 2024, Embraer Defesa e Seguran\u00e7a Participa\u00e7\u00f5es S.A. indirectly acquired 100% of Tempest and its subsidiaries."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item ([P4] cites US$42 million as EZAir acquisition related without further transaction disclosure)",
-    "claim": "What were the transaction structure, ownership stake, and acquired assets behind the US$42 million EZAir acquisition-related addition to intangibles in 3Q26?",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "Capital expenditures amounted to US$51.5 million (US$38.7 million a year ago), net additions to the pool program (spare parts) another US$18.2 million (US$9.8 million a year ago), net add to intangibles US$68.8 million [US$42 million EZAir acquisition related; (US$37.4 million a year ago)] and research US$11.2 million (US$12.7 million a year ago)."
+     "primarily driven by stronger sales-related pre-delivery payment inflows (i.e. associated contract liabilities) and operating performance"
     ],
     "support": "number_not_listed"
    },
    {
-    "basis": "stated in the cited item ([P7] states the three firm aircraft, three options, and first delivery year without contract value or full delivery schedule)",
-    "claim": "What is the contract value, full delivery schedule, and option exercise timeline for Greece's agreement to acquire three KC-390 Millennium aircraft with options for an additional three?",
+    "basis": "Stated cause in P4. The split of the 218.9 is not given, so it is inferred as unresolved.",
+    "claim": "Is the jump in financial expense in 3Q26 (218.9 versus 62.9 in 2Q26, table in millions) a recurring effect of the long-term incentive share mark-to-market, or one-off?",
     "facts": [
-     "P7"
+     "P4",
+     "F2"
     ],
     "quotes": [
-     "Athens, November 02, 2026 \u2013 The Hellenic Ministry of National Defense today signed a contract to acquire three KC-390 Millennium with options for an additional three aircraft, produced by Embraer (NYSE: EMBJ/B3: EMBJ3) through a government-to-government agreement between Greece and Portugal.",
-     "As part of this landmark agreement, the Hellenic Air Force will receive its first KC-390 Millennium in 2027, enhancing its airlift and air-to-air refueling capabilities while strengthening interoperability with NATO (North Atlantic Treaty Organization) and allied forces."
+     "The year-over-year decrease was mainly driven by higher net financial expenses (i.e. LTI shares mark-to-market) and tax expenses during the period."
     ],
-    "support": "supported"
+    "support": "quote_not_found"
    },
    {
-    "basis": "stated in the cited items ([P2] warns exemptions may not remain in place; [P4] reports US$15 million and US$2 million in 3Q25 tariffs versus none in 3Q26)",
-    "claim": "Which current U.S. tariff exemptions shield Embraer's Brazilian exports, and what financial exposure would arise if exemptions expire given that US$15 million in Executive Aviation and US$2 million in Services & Support tariffs were recorded in 3Q25?",
+    "basis": "The figures are stated in P4. Eve's future funding plan is not in the evidence.",
+    "claim": "How will Eve fund its development spending, given its free cash outflow, rising debt and cash of US$355.9 million?",
     "facts": [
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "We cannot assure you that current exemptions will remain in place or that additional tariffs, restrictions or other trade measures will not be adopted in the future.",
-     "Gross margin increased from +18.7% a year ago to +22.2%, reflecting improved prices, product mix and no U.S. import tariffs (US$15 million a year ago) in 3Q26.",
-     "Gross margin increased from +24.9% to +27.0% yoy, reflecting operating leverage and no U.S. import tariffs (US$2 million a year ago) recorded in 3Q26."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item ([P2] describes the 10% dividend withholding rule and consumption tax transition, while the rest of the tax risk factor is omitted)",
-    "claim": "How will the 10% withholding income tax on dividends remitted abroad and Brazil's consumption tax reform affect Embraer's shareholder distributions and effective tax burden?",
-    "facts": [
+     "P4",
      "P2"
     ],
     "quotes": [
-     "Additionally, Law No. 15,270/2025 also established that profits or dividends paid, credited, delivered, employed, or remitted abroad are subject to a 10% withholding income tax.",
-     "The Brazilian tax reform of consumption taxes was approved by the Brazilian Congress and is now expected to come into effect gradually between 2027 and 2032, pending the resolution of certain administrative matters."
+     "as the company continued to finance its research and development efforts"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item ([P4] attributes the Adjusted EBIT margin increase mainly to supplier compensation without disclosing the amount or terms)",
-    "claim": "What were the dollar amount, contractual terms, and recurrence of the supplier compensation that supported Commercial Aviation's Adjusted EBIT margin in 3Q26?",
+    "basis": "The transaction is stated in P4. Any gain, loss or deconsolidation effect is not given.",
+    "claim": "What is the accounting and earnings effect of transferring the Tempest Group to a cybersecurity holding with a 28.7% equity interest remaining?",
     "facts": [
      "P4"
     ],
     "quotes": [
-     "Gross margin remained broadly stable from +7.1% to +7.0% yoy, while Adjusted EBIT margin increased from +1.3% to +2.4% yoy mainly supported by supplier compensation."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "stated in the cited items ([P2] gives 72.7% as of the 2025 20-F date; [P4] excludes Eve's results and net cash without showing Eve's stand-alone balance sheet or updated ownership stake)",
-    "claim": "What is Embraer's current ownership percentage in Eve and what are Eve's stand-alone cash, debt, and net asset balances excluded from Embraer's 3Q26 w/o Eve metrics?",
-    "facts": [
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "For instance, as of the date of this annual report, we own 72.7% of Eve UAM, LLC, or EVE, which is responsible for the development of EVE\u2019s urban air mobility solution, or UAM solution, through design and production of eVTOL, service and support, fleet operations and UATM.",
-     "* Net cash w/o Eve represents cash and cash equivalents, plus financial investments, minus short-term and long-term loans and financing, less Eve\u2019s net cash."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "stated in the cited item ([P2] discloses the US$39.9 million net gain and year-end 2025 backlog concentration without naming customers or updating concentration for 2026)",
-    "claim": "Which customers generated the US$39.9 million net gain from contractual cancellation fines in 2025, and how has backlog customer concentration changed since year-end 2025?",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "In 2025, we had a net gain of US$39.9 million related to contractual fines paid by customers due to contract cancellations compared to contractual fine net gain of US$11.3 million in 2024 and US$8.7 million in 2023.",
-     "In our Commercial Aviation segment, as of December 31, 2025, 93.7% of our firm orders in backlog for the EMBRAER 175s originated from a group of 3 operators."
+     "As a subsequent event, following a corporate restructuring, the Company transferred its interest in the Tempest Group to Cybersecurity and now holds a 28.7% equity interest."
     ],
     "support": "supported"
    },
    {
-    "basis": "inferred from comparing per-common-share EPS in [F2] with per-ADS EPS in [P4] and market price in [S0] without an explicit ADS ratio or share count in the packet",
-    "claim": "What is the ADS-to-common-share conversion ratio and total diluted share count that reconcile basic earnings per common share of $ 0.48 in 2025, basic earnings per ADS of 1.7755 in 9M26, and the screener price of 18.9?",
+    "basis": "Stated in a secondary press report. The company's own disclosure is not in the packet.",
+    "claim": "What will come of the R$209.4 million collective discrimination suit filed against Embraer?",
+    "facts": [
+     "N2"
+    ],
+    "quotes": [
+     "Educafro, a Brazilian rights group, sues Embraer for R$209.4 million (about US$36 million) over alleged racism."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the screener price versus the September 30 ADS price in P4. The screener does not state the ADS basis.",
+    "claim": "Is the screener price of 17.81 on the new ADS ratio basis, and is the screener market cap consistent with the figure the company reported for September 30?",
     "facts": [
      "S0",
+     "P4"
+    ],
+    "quotes": [
+     "Effective November 16, 2026, Embraer will change its ADS ratio from 4 common shares to 1 common share."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "The figures are stated in F2 and P4. The drivers of the tax swing are not itemised.",
+    "claim": "What tax charge should be expected going forward, given that FY2025 showed a tax credit of 91.4 on pre-tax profit of 267.6 (table in millions), while 9M26 shows an expense of 75.6?",
+    "facts": [
      "F2",
      "P4"
     ],
     "quotes": [
-     "Earnings per share \u2013 basic (in dollars per share) | $ 0.48 | $ 0.48 | $ 0.22",
-     "Earnings per share - ADS basic 0.3981 1.1880 0.6355 1.7755 1.4640",
-     "price: 18.9"
+     "The company decided to no longer classify deferred taxes as an extraordinary item in 2026 because its impact in the long run is close to zero"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in P4. The amount and recurrence of the compensation are not given.",
+    "claim": "Is the Commercial Aviation adjusted EBIT margin improvement from +1.3% to +2.4% in 3Q26 repeatable, or tied to a one-time supplier compensation?",
+    "facts": [
+     "P4",
+     "F3"
+    ],
+    "quotes": [
+     "mainly supported by supplier compensation"
     ],
     "support": "number_not_listed"
    }
   ]
  },
  "ticker": "EMBJ",
- "under_review": {
-  "headline": "Embraer responds to proposed 10% duty on Brazilian aircraft",
-  "id": "8e8b06c8162e",
-  "since": "2026-11-25",
-  "why": "A newly proposed 10% U.S. tariff on finished Brazilian aircraft directly threatens Embraer's export sales and margins after no U.S. import tariffs were recorded in 3Q26."
- },
+ "under_review": null,
  "valuation": null,
  "valued": false,
  "verdict": "NO_CALL",
