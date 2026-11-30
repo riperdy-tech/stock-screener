@@ -65,35 +65,6 @@ export function bookStart(book: LedgerBook | null | undefined): string | null {
     return d.length > 0 ? d.reduce((a, b) => (a < b ? a : b)) : null;
 }
 
-/** equal_dial only: the gross on the newest row and the month decision the book holds; null when no row carries a gross. */
-export function dialNow(book: LedgerBook | null | undefined): { grossPct: number; month: string | null; dial: 'full' | 'half' | null } | null {
-    const rows = book?.nav_series ?? [];
-    const g = rows.length ? rows[rows.length - 1].gross : null;
-    if (typeof g !== 'number' || !Number.isFinite(g)) return null;
-    const d = book?.state?.dial_state;
-    return { grossPct: Math.round(g * 100), month: d?.month ?? null, dial: d?.dial === 'full' || d?.dial === 'half' ? d.dial : null };
-}
-
-/** The newest trade (last in file order among the newest date), or null. */
-function lastTrade(trades: Trade[] | null | undefined): Trade | null {
-    let best: Trade | null = null;
-    for (const t of trades ?? []) {
-        if (!t.date) continue;
-        if (best === null || t.date.slice(0, 10) >= best.date.slice(0, 10)) best = t;
-    }
-    return best;
-}
-
-/**
- * The date the book went to cash: set when it holds nothing (`open_positions === 0`) and its last
- * trade is a sell, else null. Read from `trades`, never a constant.
- */
-export function cashSince(book: LedgerBook | null | undefined): string | null {
-    if (book?.summary?.open_positions !== 0) return null;
-    const last = lastTrade(book.trades);
-    return last && last.side === 'sell' ? last.date.slice(0, 10) : null;
-}
-
 // ── ledger text ────────────────────────────────────────────────────────────
 
 const REASON_KEYS: Record<string, TKey> = {
