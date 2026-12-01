@@ -1,253 +1,107 @@
 {
- "alpha_pts": 9.559932789199205,
+ "alpha_pts": 9.709578205302813,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-10-30T20:09:05.000Z",
   "accepted_utc": "2026-10-31T00:09:05Z",
   "accession": "0001584207-26-000041",
-  "decision_time": "2026-11-20T10:25:17Z",
+  "decision_time": "2026-12-01T22:34:36Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
- "claims": 65,
- "claims_supported": 61,
- "date": "2026-11-20T10:25:17Z",
+ "claims": 112,
+ "claims_supported": 111,
+ "date": "2026-12-01T22:34:36Z",
  "decided": {
   "flags": [
-   "situation_unclear",
-   "run 1000: quotes_verified: 8 of 9",
-   "run 3000: confidence_low",
-   "run 3000: quotes_verified: 8 of 9"
+   "run 1000: roe_outside_filed_record: long_run_roe 0.1550 (filed 0.1598 to 0.3819)",
+   "run 1000: quotes_verified: 17 of 17",
+   "run 1000: press_reports_cited: N1 for long_run_roe, roe",
+   "run 3000: roe_outside_filed_record: long_run_roe 0.1450 (filed 0.1598 to 0.3819)",
+   "run 3000: quotes_verified: 17 of 18",
+   "run 3000: press_reports_cited: N1 for long_run_roe, roe"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "roe 0.2454, growth 0.0375, r 0.0931, F 10",
+  "old_defaults_inputs": "roe 0.2454, growth 0.0375, r 0.0913, F 10",
   "route": "financial",
-  "run_gap": 0.019603651685524227,
+  "run_gap": 0.09198807525266421,
   "runs": {
    "1000": {
     "confidence": "medium",
     "diagnostics": {
-     "equity_value": 8020864819.296545,
-     "implied_pb": 2.5523070454534302,
-     "seam_ratio": 1.0156249999999993,
-     "tv_share": 0.41690011644182196
+     "equity_value": 7996531462.736858,
+     "implied_pb": 2.547510095280487,
+     "seam_ratio": 1.025555555555556,
+     "tv_share": 0.4607782911323763
     },
     "flags": [
-     "quotes_verified: 8 of 9"
-    ],
-    "inputs": {
-     "book_growth": [
-      0.0,
-      0.03,
-      0.04,
-      0.04,
-      0.04
-     ],
-     "fade_years": 8,
-     "long_run_roe": 0.16,
-     "roe": [
-      0.22,
-      0.21,
-      0.21,
-      0.2,
-      0.2
-     ],
-     "terminal_growth": 0.03
-    },
-    "old_defaults_inputs": "roe 0.2454, growth 0.0375, r 0.0931, F 10",
-    "prior_read_claims": {
-     "dropped_unsupported": 4,
-     "kept": 61
-    },
-    "ranges": {
-     "book_growth_y3": [
-      0.01,
-      0.07
-     ],
-     "long_run_roe": [
-      0.13,
-      0.19
-     ],
-     "terminal_growth": [
-      0.02,
-      0.04
-     ]
-    },
-    "reasons": {
-     "book_growth": {
-      "quotes": [
-       {
-        "id": "F3",
-        "quote": "Common stock repurchased | (173) | (70)"
-       },
-       {
-        "id": "P7",
-        "quote": "Declared quarterly dividend of $1.05 per share"
-       },
-       {
-        "id": "P7",
-        "quote": "Net leverage (net adjusted debt to adjusted capital) | 5.5x | 5.5x | 5.4x | 5.4x | 5.5x"
-       }
-      ],
-      "quotes_given": 3,
-      "why": "Book equity was flat in 2026 because dividends and buybacks absorbed earnings. With a $1.05 quarterly dividend and ongoing repurchases, year 1 growth is about zero. Later years assume modest retention of 3-4% to keep leverage near 5.5x as receivables grow 7-9%."
-     },
-     "fade_years": {
-      "quotes": [
-       {
-        "id": "P1",
-        "quote": "strong demand for consumer credit"
-       }
-      ],
-      "quotes_given": 1,
-      "why": "Eight years allows the current ROE advantage from growth and scale to erode gradually toward a more normal level under competition and regulation."
-     },
-     "long_run_roe": {
-      "quotes": [
-       {
-        "id": "P1",
-        "quote": "we generally charge these customers higher interest rates"
-       },
-       {
-        "id": "P8",
-        "quote": "allowing OneMain to maintain its diverse business offerings and retain its non-bank status"
-       }
-      ],
-      "quotes_given": 2,
-      "why": "Nonprime consumer lending is competitive and cyclical, and funding costs are rising. The 2021-2025 record fell from 38% to 16-25%, so a fade to about 16% is above the 9.3% cost of equity but well below recent levels. The new bank charter could cut funding costs, but it is unquantified and not yet open."
-     },
-     "roe": {
-      "quotes": [
-       {
-        "id": "REC",
-        "quote": "median 0.2454"
-       }
-      ],
-      "quotes_given": 2,
-      "why": "Nine-month 2026 net income is $563m, down from $579m, and Q3 pretax fell on a higher provision. Adding a Q4 near $190m gives about $750m on $3,401m opening equity, or about 22%, below the 24.5% of 2025. Years 2-5 ease slightly as funding costs and normalising credit weigh, while growth and operating leverage partly offset."
-     },
-     "terminal_growth": {
-      "quotes": [
-       {
-        "id": "REC",
-        "quote": "long-run nominal growth anchor g_anchor 0.0375"
-       }
-      ],
-      "quotes_given": 1,
-      "why": "Long-run book growth is set a little below the nominal anchor of 3.75%, because a mature consumer lender in a competitive, regulated market grows with receivables and nominal income."
-     }
-    },
-    "risks": [
-     {
-      "bear_value": 0.12,
-      "input_hit": "roe",
-      "risk": "Credit deterioration in the nonprime book (unemployment rise) lifts charge-offs and provisions, cutting earnings."
-     },
-     {
-      "bear_value": 0.12,
-      "input_hit": "long_run_roe",
-      "risk": "Funding squeeze or loss of capital-market access forces slower growth, with fixed-rate loans that cannot be repriced against rising cost of funds."
-     },
-     {
-      "bear_value": 0.0,
-      "input_hit": "book_growth",
-      "risk": "Management keeps buybacks high and leverage rises, so book equity stays flat."
-     }
-    ],
-    "route": "financial",
-    "scenarios": {
-     "bear": {
-      "book_growth": [
-       -0.03,
-       0.0,
-       0.010000000000000002,
-       0.010000000000000002,
-       0.010000000000000002
-      ],
-      "long_run_roe": 0.13,
-      "terminal_growth": 0.02
-     },
-     "bull": {
-      "book_growth": [
-       0.030000000000000006,
-       0.060000000000000005,
-       0.07,
-       0.07,
-       0.07
-      ],
-      "long_run_roe": 0.19,
-      "terminal_growth": 0.04
-     }
-    },
-    "situation": {
-     "base_year_representative": "unclear",
-     "bear_note": "none",
-     "capital_constrained": "unclear",
-     "institution": "other",
-     "roe_position": "ROE is high because common book equity is small (about $3.4bn) against $26.3bn of receivables, so a 22.6% yield on nonprime loans less funding and loss costs lands on a thin equity base. 2025 ROE of 24.5% was lifted by lower charge-offs than 2024 (2024 ROE was 16.0%). In 2026 the provision is rising with growth and a higher charge-off ratio (Q3 provision $615m vs $488m), and funding cost is up, so ROE is drifting down to about 22%. No large one-offs are visible, apart from debt-repurchase losses that are now small.",
-     "why": "OMF is a non-bank lender with no parent-level regulatory capital ratio in the packet, but net leverage of 5.5x adjusted capital and debt covenants limit how far equity can lag receivables growth. Dividends of about $4.20 a share plus buybacks absorb nearly all earnings, so book equity was flat in 2026 (3,401 to 3,391). Growth of 7-9% in receivables will probably require a slower buyback pace or retention of more earnings, which would lift book growth a little. The packet does not show covenant headroom or debt maturities."
-    },
-    "value_at_old_defaults": 115.37403952202011,
-    "values": {
-     "base": 72.78025787104454,
-     "bear": 57.93776751212575,
-     "bull": 99.34683484579726
-    }
-   },
-   "3000": {
-    "confidence": "low",
-    "diagnostics": {
-     "equity_value": 7865152840.856679,
-     "implied_pb": 2.502758176523806,
-     "seam_ratio": 1.0183064516129032,
-     "tv_share": 0.3694407776160514
-    },
-    "flags": [
-     "confidence_low",
-     "quotes_verified: 8 of 9"
+     "roe_outside_filed_record: long_run_roe 0.1550 (filed 0.1598 to 0.3819)",
+     "quotes_verified: 17 of 17",
+     "press_reports_cited: N1 for long_run_roe, roe"
     ],
     "inputs": {
      "book_growth": [
       0.005,
-      0.03,
       0.035,
-      0.035,
-      0.035
+      0.045,
+      0.045,
+      0.04
      ],
-     "fade_years": 10,
-     "long_run_roe": 0.16,
+     "fade_years": 8,
+     "long_run_roe": 0.155,
      "roe": [
       0.22,
       0.205,
-      0.2,
       0.195,
-      0.19
+      0.185,
+      0.175
      ],
-     "terminal_growth": 0.03
+     "terminal_growth": 0.035
     },
-    "old_defaults_inputs": "roe 0.2454, growth 0.0375, r 0.0931, F 10",
+    "news": {
+     "cause": [
+      "2026-12-01: A federal judge ruled that OneMain must face most claims in a lawsuit by 13 U.S. state attorneys general over add-on products for subprime borrowers, escalating the state enforcement and product-restriction risk named in the analysis. (press report: OneMain must face US states\u2019 claims over add-ons for subprime borrowers)"
+     ],
+     "cited": [
+      "N1"
+     ],
+     "inputs": [
+      "long_run_roe",
+      "roe"
+     ],
+     "items": [
+      "N1"
+     ],
+     "left_out_for_length": [],
+     "version": "decided.news.v1 2026-11-28"
+    },
+    "old_defaults_inputs": "roe 0.2454, growth 0.0375, r 0.0913, F 10",
     "prior_read_claims": {
-     "dropped_unsupported": 4,
-     "kept": 61
+     "dropped_unsupported": 1,
+     "kept": 111
     },
     "ranges": {
      "book_growth_y3": [
-      0.01,
-      0.055
+      0.0,
+      0.085
      ],
      "long_run_roe": [
       0.12,
       0.19
      ],
      "terminal_growth": [
-      0.02,
-      0.04
+      0.015,
+      0.05
      ]
     },
     "reasons": {
      "book_growth": {
       "quotes": [
+       {
+        "id": "F1",
+        "quote": "Total shareholders\u2019 equity | 3,391 | 3,401"
+       },
        {
         "id": "F3",
         "quote": "Cash dividends | (371) | (376)"
@@ -257,22 +111,26 @@
         "quote": "Common stock repurchased | (173) | (70)"
        },
        {
-        "id": "F1",
-        "quote": "Total shareholders\u2019 equity | 3,391 | 3,401"
-       }
-      ],
-      "quotes_given": 3,
-      "why": "Equity was flat over nine months as buybacks of 173 and dividends of 371 absorbed most of the 563 of earnings. Receivables are growing about 7-9%, which at constant leverage needs some equity growth, so growth should rise to about 3-4% after 2026."
-     },
-     "fade_years": {
-      "quotes": [
-       {
         "id": "P8",
         "quote": "OneMain Bank will be required to complete its organization plan and satisfy applicable regulatory requirements before opening for business."
        }
       ],
-      "quotes_given": 1,
-      "why": "The above-cost-of-equity return reflects an established branch, digital and dealer franchise with scale in nonprime credit, so it should erode only slowly. The OneMain Bank charter, which is still conditional and about a year from opening, adds uncertainty to that fade rather than shortening it."
+      "quotes_given": 4,
+      "why": "Year 1 book equity growth is near zero (0.5%) because 9M 2026 equity fell to $3,391 million from $3,401 million as $371 million in dividends and $173 million in share repurchases absorbed earnings. From years 2-5, equity growth steps up to 3.5%-4.5% (aligned with the 2023-2025 average of ~4.1%) as receivables expand and capital is retained to support OneMain Bank's organization alongside the $1.05 quarterly dividend."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "P7",
+        "quote": "Net leverage (net adjusted debt to adjusted capital) | 5.5x | 5.5x | 5.4x | 5.4x | 5.5x"
+       },
+       {
+        "id": "P8",
+        "quote": "When it opens in approximately one year, OneMain Bank will build on OneMain\u2019s core strengths by offering personal loans, auto finance and credit cards to hardworking Americans nationwide."
+       }
+      ],
+      "quotes_given": 2,
+      "why": "An 8-year fade reflects the moderate structural durability of OneMain's branch-plus-digital underwriting model and future industrial bank deposit access, balanced against nonprime credit cyclicality, 5.5x net leverage, and regulatory pressure on add-on products."
      },
      "long_run_roe": {
       "quotes": [
@@ -281,109 +139,366 @@
         "quote": "Return on opening common equity over the years above: min 0.1598, p25 0.2126, median 0.2454, p75 0.2871, max 0.3819, last 0.2454."
        },
        {
-        "id": "P7",
-        "quote": "Net leverage (net adjusted debt to adjusted capital) | 5.5x | 5.5x | 5.4x | 5.4x | 5.5x"
+        "id": "P2",
+        "quote": "Because our customers do not directly agree to the amount charged for collateral protection at the time it is purchased, regulators may in the future prohibit our insurance companies from providing this insurance to our lending operations."
+       },
+       {
+        "id": "P2",
+        "quote": "Some competitors may also have a lower cost of funds and access to funding sources that may not be available to us."
+       },
+       {
+        "id": "N1",
+        "quote": "A federal judge said on Tuesday OneMain must face most of a lawsuit by 13 US state attorneys general who accused the subprime ..."
        }
       ],
-      "quotes_given": 2,
-      "why": "The 2021-2025 history ranges from 0.1598 to 0.3819 and is falling over time. Consumer-lending returns should fade towards a level above the 9.31% cost of equity but below the recent 0.20-0.25. Competitors with lower funding costs and the planned bank charter cap and also support this."
+      "quotes_given": 4,
+      "why": "Historical ROE ranged from 15.98% (2024) to 38.19% (2021) with a 24.54% median, and long-run ROE is set at 15.5% (range 12.0%-19.0%), still well above the 9.13% cost of equity. Lower-cost-of-funds competition, future bank regulatory capital requirements reducing effective leverage, and heightened enforcement risk on high-margin add-on and collateral protection insurance\u2014including the 13-state attorneys general lawsuit reported in press report N1\u2014prevent permanent retention of >20% ROE."
      },
      "roe": {
       "quotes": [
        {
-        "id": "P7",
-        "quote": "The provision for finance receivable losses was $615 million in the third quarter of 2026, up from $488 million compared to the prior year period."
+        "id": "REC",
+        "quote": "Base year (the last filed fiscal year): ended 2025-12-31; common equity at its end, which opens year 1, $3,401.0 million; income to common $783.0 million; return on opening common equity 0.2454."
+       },
+       {
+        "id": "F2",
+        "quote": "Net income | $ 185 | $ 199 | $ 563 | $ 579"
+       },
+       {
+        "id": "F2",
+        "quote": "Provision for finance receivable losses | 615 | 488 | 1,689 | 1,454"
+       },
+       {
+        "id": "N1",
+        "quote": "A federal judge said on Tuesday OneMain must face most of a lawsuit by 13 US state attorneys general who accused the subprime ..."
        }
       ],
-      "quotes_given": 2,
-      "why": "Nine-month net income of 563 against 579 a year earlier, with the provision rising faster than revenue, points to about 0.22 for 2026 on the 3,401 opening equity. A gradual slide follows as the growth-driven provision and higher funding costs persist."
+      "quotes_given": 4,
+      "why": "Year 1 (2026) reflects 9M 2026 net income of $563 million on $3,401 million opening equity, pointing to ~22.0% full-year ROE as higher provisions ($1,689 million vs. $1,454 million) offset net interest income growth. Over years 2-5, ROE gradually moderates from 20.5% to 17.5% due to unsecured credit card seasoning, startup and regulatory capital requirements for OneMain Bank, and legal/margin risk to optional add-on products after a press report (N1, not a company filing) stated a judge allowed most of a 13-state attorneys general add-on lawsuit to proceed."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Cost of equity r 0.0931; long-run nominal growth anchor g_anchor 0.0375."
+        "quote": "Cost of equity r 0.0913; long-run nominal growth anchor g_anchor 0.0375."
+       },
+       {
+        "id": "P1",
+        "quote": "we estimate U.S. nonprime consumers collectively have approximately $1.3 trillion of outstanding borrowings in the form of personal loans, auto loans and leases, and credit cards."
+       },
+       {
+        "id": "P7",
+        "quote": "On October 30, 2026, OneMain declared a quarterly dividend of $1.05 per share, payable on November 13, 2026, to record holders of the Company's common stock as of the close of business on November 9, 2026."
        }
       ],
-      "quotes_given": 1,
-      "why": "A mature nonprime lender with 7-9% receivables growth today should grow more slowly over the long run. The nominal growth anchor of 0.0375 is a ceiling for sustainable growth and I set a little below it."
+      "quotes_given": 3,
+      "why": "Terminal book equity growth of 3.5% (range 1.5%-5.0%) sits just below the 3.75% nominal growth anchor. Although OneMain serves a large $1.3 trillion U.S. nonprime borrowing market, mature branch penetration across 48 states, competitive pressure, and sustained shareholder payout limit perpetual equity compounding."
      }
     },
     "risks": [
      {
-      "bear_value": 0.14,
+      "bear_value": 0.08,
       "input_hit": "roe",
-      "risk": "A credit downturn among nonprime borrowers or an allowance build above receivables growth lowers returns for several years."
+      "risk": "Macroeconomic downturn and rising unemployment sharply increase nonprime delinquencies and charge-offs beyond current ASC 326 loss allowances."
      },
      {
-      "bear_value": 0.12,
+      "bear_value": 0.115,
       "input_hit": "long_run_roe",
-      "risk": "Higher funding costs on fixed-rate loans, or weaker access to debt markets, compress the spread and return on equity for good."
+      "risk": "Adverse judgment, remediation, or product restrictions from the 13-state attorneys general add-on lawsuit (press report N1) or regulatory ban on collateral protection insurance curtails high-margin insurance and fee income."
      },
      {
-      "bear_value": 0.02,
+      "bear_value": -0.02,
+      "input_hit": "book_growth",
+      "risk": "Higher funding costs or tighter debt/capital-market access at 5.5x net leverage against fixed-rate loans with state rate caps compresses net interest margins and forces equity retention or slows balance sheet expansion."
+     },
+     {
+      "bear_value": 0.01,
       "input_hit": "terminal_growth",
-      "risk": "Lower receivables growth, or a regulatory or covenant constraint, slows equity growth."
+      "risk": "Stricter state rate caps or bank regulatory capital requirements after OneMain Bank launches structurally limit long-run asset and equity compounding."
      }
     ],
     "route": "financial",
     "scenarios": {
      "bear": {
       "book_growth": [
-       -0.02,
-       0.0049999999999999975,
-       0.010000000000000002,
-       0.010000000000000002,
-       0.010000000000000002
+       -0.04,
+       -0.009999999999999995,
+       0.0,
+       0.0,
+       -0.0049999999999999975
       ],
       "long_run_roe": 0.12,
-      "terminal_growth": 0.02
+      "terminal_growth": 0.015
      },
      "bull": {
       "book_growth": [
-       0.024999999999999998,
-       0.049999999999999996,
+       0.045000000000000005,
+       0.07500000000000001,
+       0.085,
+       0.085,
+       0.08000000000000002
+      ],
+      "long_run_roe": 0.19,
+      "terminal_growth": 0.05
+     }
+    },
+    "situation": {
+     "base_year_representative": "yes",
+     "capital_constrained": "yes",
+     "institution": "other",
+     "roe_position": "Nonprime consumer lender earning high asset yields (~22.5% on consumer loans) and optional insurance income on 5.5x net leverage, partially offset by elevated credit losses (7.65% net charge-offs in 2025, 7.93% in 9M 2026) and higher interest expense plus reserve builds for portfolio growth.",
+     "why": "OneMain is a non-bank consumer finance holding company with captive insurers and conditional approval to open an FDIC-insured industrial bank (OneMain Bank) in about one year. Its 2025 return on opening common equity of 24.54% matches its 5-year median, with 9M 2026 earnings tracking slightly lower (~22% annualized) due to receivables-driven loss reserve builds and higher debt costs. Book equity growth is tightly constrained by payout policy\u2014a $1.05 quarterly dividend and active share repurchases left Sep. 30, 2026 equity ($3,391 million) below year-end 2025 ($3,401 million)\u2014alongside 5.5x net leverage and upcoming regulatory capital needs for OneMain Bank."
+    },
+    "value_at_old_defaults": 119.40647451683438,
+    "values": {
+     "base": 72.64347053928394,
+     "bear": 52.7904959368292,
+     "bull": 118.26108673630091
+    }
+   },
+   "3000": {
+    "confidence": "medium",
+    "diagnostics": {
+     "equity_value": 7293290802.184151,
+     "implied_pb": 2.323473875262091,
+     "seam_ratio": 1.0118973214285705,
+     "tv_share": 0.4135956540238583
+    },
+    "flags": [
+     "roe_outside_filed_record: long_run_roe 0.1450 (filed 0.1598 to 0.3819)",
+     "quotes_verified: 17 of 18",
+     "press_reports_cited: N1 for long_run_roe, roe"
+    ],
+    "inputs": {
+     "book_growth": [
+      0.005,
+      0.025,
+      0.035,
+      0.035,
+      0.035
+     ],
+     "fade_years": 8,
+     "long_run_roe": 0.145,
+     "roe": [
+      0.218,
+      0.205,
+      0.195,
+      0.185,
+      0.175
+     ],
+     "terminal_growth": 0.03
+    },
+    "news": {
+     "cause": [
+      "2026-12-01: A federal judge ruled that OneMain must face most claims in a lawsuit by 13 U.S. state attorneys general over add-on products for subprime borrowers, escalating the state enforcement and product-restriction risk named in the analysis. (press report: OneMain must face US states\u2019 claims over add-ons for subprime borrowers)"
+     ],
+     "cited": [
+      "N1"
+     ],
+     "inputs": [
+      "long_run_roe",
+      "roe"
+     ],
+     "items": [
+      "N1"
+     ],
+     "left_out_for_length": [],
+     "version": "decided.news.v1 2026-11-28"
+    },
+    "old_defaults_inputs": "roe 0.2454, growth 0.0375, r 0.0913, F 10",
+    "prior_read_claims": {
+     "dropped_unsupported": 1,
+     "kept": 111
+    },
+    "ranges": {
+     "book_growth_y3": [
+      0.0,
+      0.065
+     ],
+     "long_run_roe": [
+      0.105,
+      0.19
+     ],
+     "terminal_growth": [
+      0.01,
+      0.04
+     ]
+    },
+    "reasons": {
+     "book_growth": {
+      "quotes": [
+       {
+        "id": "F1",
+        "quote": "Total shareholders\u2019 equity | 3,391 | 3,401"
+       },
+       {
+        "id": "F3",
+        "quote": "Cash dividends | (371) | (376)"
+       },
+       {
+        "id": "F3",
+        "quote": "Common stock repurchased | (173) | (70)"
+       },
+       {
+        "id": "P7",
+        "quote": "Net leverage (net adjusted debt to adjusted capital) | 5.5x | 5.5x | 5.4x | 5.4x | 5.5x"
+       },
+       {
+        "id": "P8",
+        "quote": "OneMain Bank will be required to complete its organization plan and satisfy applicable regulatory requirements before opening for business."
+       }
+      ],
+      "quotes_given": 5,
+      "why": "Year 1 book growth is near flat at 0.5% because common equity edged down from $3,401M at December 31, 2025 to $3,391M at September 30, 2026 as 9M cash dividends ($371M), share repurchases ($173M), and wider AOCI losses offset net income. In Years 2-5, book growth steps up to 2.5%-3.5% as management balances its $1.05 quarterly dividend against net leverage already at 5.5x and capital needed to complete OneMain Bank's organization plan and support receivable growth."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "P1",
+        "quote": "Our branch network of more than 1,300 locations is staffed by experienced loan specialists. This network is complemented by our digital lending and servicing capabilities, central operations staff and our network of franchise and independent auto dealerships."
+       },
+       {
+        "id": "P2",
+        "quote": "Some jurisdictions limit the maximum interest rate that we may charge on a certain population of our loans so we have limited ability to increase the interest rate on our loans made in those jurisdictions."
+       },
+       {
+        "id": "P8",
+        "quote": "When it opens in approximately one year, OneMain Bank will build on OneMain\u2019s core strengths by offering personal loans, auto finance and credit cards to hardworking Americans nationwide."
+       }
+      ],
+      "quotes_given": 3,
+      "why": "An 8-year fade reflects meaningful medium-term durability from OneMain's 1,300+ branch network, dealer partnerships, proprietary underwriting data, and upcoming OneMain Bank charter, balanced against non-bank funding sensitivity, state interest-rate caps, and ongoing regulatory scrutiny."
+     },
+     "long_run_roe": {
+      "quotes": [
+       {
+        "id": "P2",
+        "quote": "Some competitors may also have a lower cost of funds and access to funding sources that may not be available to us."
+       },
+       {
+        "id": "P2",
+        "quote": "Because our customers do not directly agree to the amount charged for collateral protection at the time it is purchased, regulators may in the future prohibit our insurance companies from providing this insurance to our lending operations."
+       },
+       {
+        "id": "N1",
+        "quote": "OneMain must face US states\u2019 claims over add-ons for subprime borrowers."
+       }
+      ],
+      "quotes_given": 4,
+      "why": "OneMain earns structurally high yields by serving nonprime borrowers across 48 states, justifying a long-run ROE of 14.5% well above its 9.13% cost of equity. However, competition from rivals with lower funding costs, potential regulatory bans on collateral protection insurance, and heightened add-on product enforcement highlighted in press report N1 prevent sustaining recent 22%-25% returns indefinitely."
+     },
+     "roe": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Return on opening common equity over the years above: min 0.1598, p25 0.2126, median 0.2454, p75 0.2871, max 0.3819, last 0.2454."
+       },
+       {
+        "id": "F2",
+        "quote": "Net income | $ 185 | $ 199 | $ 563 | $ 579"
+       },
+       {
+        "id": "P7",
+        "quote": "The provision for finance receivable losses was $615 million in the third quarter of 2026, up from $488 million compared to the prior year period. During the third quarter of 2026, the allowance for finance receivable losses increased $146 million driven by receivables growth."
+       },
+       {
+        "id": "N1",
+        "quote": "A federal judge said on Tuesday OneMain must face most of a lawsuit by 13 US state attorneys general who accused the subprime ..."
+       }
+      ],
+      "quotes_given": 4,
+      "why": "Year 1 (2026) ROE of 21.8% reflects 9M 2026 net income of $563M on $3,401M opening equity, where 7% revenue growth was offset by higher interest expense and a $615M Q3 provision including a $146M allowance build for receivable growth. Years 2-5 glide from 20.5% to 17.5% below the 24.54% five-year median as higher debt refinancing coupons, credit card portfolio maturation, OneMain Bank startup costs, and elevated legal/compliance exposure from the 13-state attorneys general lawsuit over subprime add-ons reported in press report N1 compress returns."
+     },
+     "terminal_growth": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Cost of equity r 0.0913; long-run nominal growth anchor g_anchor 0.0375. Growth of book equity adds value only where the return on equity is above r."
+       },
+       {
+        "id": "P3",
+        "quote": "On October 23, 2025, the Board authorized a stock repurchase program that replaces and supersedes our previous share repurchase program, which allows us to repurchase up to $1.0 billion of OMH\u2019s outstanding common stock, excluding fees, commissions, excise taxes, and other expenses related to the repurchases."
+       }
+      ],
+      "quotes_given": 2,
+      "why": "Terminal book equity growth of 3.0% sits modestly below the 3.75% long-run nominal growth anchor because OneMain operates a mature nonprime lending model and consistently distributes most excess capital through dividends and buybacks rather than retaining earnings."
+     }
+    },
+    "risks": [
+     {
+      "bear_value": 0.11,
+      "input_hit": "roe",
+      "risk": "A U.S. recession or spike in nonprime unemployment pushes net charge-offs and ASC 326 allowance builds sharply higher on $26.3B of receivables (including fast-growing unsecured credit cards), compressing annual ROE well below 2024's 15.98% trough."
+     },
+     {
+      "bear_value": 0.095,
+      "input_hit": "long_run_roe",
+      "risk": "Adverse judgment or settlement in the 13-state attorneys general lawsuit over add-on products (press report N1), combined with potential regulatory prohibitions on collateral protection insurance and state rate caps, permanently impairs high-margin fee/insurance income."
+     },
+     {
+      "bear_value": -0.03,
+      "input_hit": "book_growth",
+      "risk": "Capital market disruption, debt covenant/acceleration pressure on $24.1B of long-term debt, or higher-than-expected regulatory capital requirements for OneMain Bank force equity retention changes or dividend/buyback stress and negative book equity growth."
+     }
+    ],
+    "route": "financial",
+    "scenarios": {
+     "bear": {
+      "book_growth": [
+       -0.030000000000000002,
+       -0.010000000000000002,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "long_run_roe": 0.105,
+      "terminal_growth": 0.01
+     },
+     "bull": {
+      "book_growth": [
+       0.034999999999999996,
        0.055,
-       0.055,
-       0.055
+       0.065,
+       0.065,
+       0.065
       ],
       "long_run_roe": 0.19,
       "terminal_growth": 0.04
      }
     },
     "situation": {
-     "base_year_representative": "unclear",
-     "base_year_representative_note": "2025 was above the 2024 trough and the 2026 run-rate is lower.",
+     "base_year_representative": "yes",
      "capital_constrained": "yes",
      "institution": "other",
-     "roe_position": "Return on equity of 0.2454 in 2025 is high for a lender with 5.5x net leverage. It was lifted by a 2025 rebound from the 2024 trough of 0.1598, when provisions and Foursight-related items weighed. In 2026 the provision is rising faster than interest income because the allowance is built up front on fast receivables growth. Nine-month net income was 563 against 579 a year earlier, so the 2026 return should drift down to about 0.22. Funding costs are also rising, and charge-offs are still elevated.",
-     "why": "Book equity is roughly flat (3,391 at September 2026 against 3,401 at December 2025) because dividends and buybacks absorb most of earnings. The business is funded with debt at 5.5x net leverage and grows receivables about 7-9% a year, so equity growth is limited by leverage and by the payout policy. This is a non-bank lender; the covenants and funding markets set the limit rather than a bank capital ratio. Equity growth should therefore be modest, about 0.5% in 2026 and 3-4% a year afterwards."
+     "roe_position": "Return on opening common equity was 24.54% in 2025 (matching the 2021-2025 median) and is tracking roughly 22% annualized in 9M 2026 ($563M net income on $3,401M opening equity), supported by 22.6% nonprime consumer loan yields and 5.5x net leverage, partially offset by 7.65%-7.93% net charge-offs, growth-driven CECL reserve builds ($146M in Q3 2026 alone), rising debt costs, and $67M of 2025 debt extinguishment losses.",
+     "why": "OneMain is a non-bank consumer finance lender (retaining non-bank status even upon establishing its approved Utah industrial bank subsidiary, OneMain Bank) with captive insurance subsidiaries. Its 2025 ROE of 24.54% sits right at its five-year median and close to its 2026 YTD run-rate, making the base year broadly representative of mid-cycle earnings power. Book equity growth is constrained by high capital return\u20149M 2026 dividends ($371M) and buybacks ($173M) plus AOCI losses left equity slightly down at $3,391M versus $3,401M at year-end 2025\u2014alongside 5.5x net leverage, debt covenants, and upcoming regulatory capital needs for OneMain Bank."
     },
-    "value_at_old_defaults": 115.37403952202011,
+    "value_at_old_defaults": 119.40647451683438,
     "values": {
-     "base": 71.36734814126083,
-     "bear": 55.79081371610228,
-     "bull": 93.06331448698027
+     "base": 66.25497041958295,
+     "bear": 50.094416828768374,
+     "bull": 97.9818633345229
     }
    }
   },
-  "situation_unclear": true,
-  "value_at_old_defaults": 115.37403952202011,
-  "value_at_old_defaults_quoted": 115.37403952202011,
+  "situation_unclear": false,
+  "value_at_old_defaults": 119.40647451683438,
+  "value_at_old_defaults_quoted": 119.40647451683438,
   "version": "decided.fin.v1 2026-11-18 WO_NC9b"
  },
- "equity_value": 8596138409.97229,
+ "equity_value": 8283108241.907656,
  "family": "financial",
  "far_from_price": false,
  "filed_shares": 119268556.0,
  "flags": [
-  "The Utah Department of Financial Institutions and the FDIC approved, subject to customary conditions, OneMain's applications to establish OneMain Bank, a Utah state-chartered, FDIC-insured industrial bank subsidiary. The bank must complete its organization plan and meet regulatory requirements before it can open.",
-  "OMFC issued $600 million of 7.125% Senior Notes due 2034. The 10-Q lists this as a recent development in unsecured debt."
+  "A federal judge ruled that OneMain must face most of a lawsuit by 13 US state attorneys general concerning add-ons for subprime borrowers.",
+  "OneMain Holdings, Inc. announced that the UDFI and the FDIC approved, subject to customary conditions, its applications to establish and insure deposits at OneMain Bank, a Utah state-chartered industrial bank subsidiary.",
+  "OneMain declared a quarterly dividend of $1.05 per share on its common stock."
  ],
  "in_code_book": false,
- "ke": 0.09310305732783658,
- "market_cap_at_publish": 6613592656,
- "model": "claude-sonnet-5-5",
+ "ke": 0.09128750946523226,
+ "market_cap_at_publish": 6613592749,
+ "model": "gemini-4-hydrogen-high",
  "news": [
   {
    "day": "2026-12-01",
@@ -409,347 +524,409 @@
    "why": "A federal judge ruled that OneMain must face most claims in a lawsuit by 13 U.S. state attorneys general over add-on products for subprime borrowers, escalating the state enforcement and product-restriction risk named in the analysis."
   }
  ],
+ "news_read": {
+  "evidence_file": "OMF_20261201T223436Z.json",
+  "in_value": {
+   "inputs": [
+    "long_run_roe",
+    "roe"
+   ],
+   "runs": 2,
+   "runs_citing": 2,
+   "value_before": 72.07380300615269
+  },
+  "rows": 1,
+  "rows_left_out": 0,
+  "text_from": [
+   "headline_and_snippet"
+  ],
+  "warnings": [
+   "a427f0449f82"
+  ]
+ },
  "no_value_reason": null,
  "pending_offer": null,
  "price_at_publish": 57.78,
  "qwen_book": null,
  "release_truncated": [],
- "screener_commit": "36df9bfc9d4903cf63c14e67a378c67723080252",
+ "screener_commit": "5123646a14a3e688a8f3e08a6578b510beba4d85",
  "seed_base": {
-  "1000": 72.78025787104454,
-  "3000": 71.36734814126083
+  "1000": 72.64347053928394,
+  "3000": 66.25497041958295
  },
- "seeds_agree": false,
+ "seeds_agree": true,
  "share_unit_note": null,
- "source": "on request (operator)",
+ "source": "news warning (news:2026-12-01:a427f0449f82)",
  "tasks": {
   "business_model": [
    {
-    "basis": "Stated in the 10-K Item 1 business description.",
-    "claim": "OneMain is a consumer lender whose core business is originating, underwriting and servicing personal loans and auto finance loans, and it also buys credit card receivables and sells optional insurance and other products. Its customers are mainly nonprime consumers.",
+    "basis": "stated in the cited items (P1, 10-K Item 1; P5, 10-Q Item 2)",
+    "claim": "OneMain primarily serves nonprime consumers across 48 states through more than 1,300 branch locations, central operations, dealership partnerships, and digital platforms.",
     "facts": [
-     "P1"
+     "P1",
+     "P5"
     ],
     "quotes": [
-     "We provide origination, underwriting, and servicing of consumer loans, consisting of personal loans and auto finance."
+     "Our customers are primarily considered nonprime and therefore a higher credit risk, who often require significantly higher levels of servicing than prime customers.",
+     "Our resources allow us to operate in 48 states and provide a seamless experience through our customers\u2019 preferred channels, including in person, online or over the phone, using our digital platforms, distribution partnerships, or working with our expert team members at more than 1,300 locations."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K Item 1.",
-    "claim": "At the last fiscal year-end the company held $24.8 billion of finance receivables from approximately 3.6 million customer accounts. It reaches them through branches, digital channels and auto dealerships in 48 states.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "At December 31, 2025, we had $24.8 billion of finance receivables due from approximately 3.6 million customer accounts."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-K Item 1.",
-    "claim": "The company runs a branch network of more than 1,300 locations, complemented by digital lending and central operations.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "Our branch network of more than 1,300 locations is staffed by experienced loan specialists."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-Q MD&A and the 10-K MD&A.",
-    "claim": "OneMain reports a single segment, Consumer and Insurance (C&I). It covers consumer loans, credit cards and optional products. The small remaining 'Other' piece is liquidating SpringCastle servicing and legacy real estate loans.",
-    "facts": [
-     "P5",
-     "P3"
-    ],
-    "quotes": [
-     "At September 30, 2026, Consumer and Insurance (\u201cC&I\u201d) is our only reportable segment, which includes consumer loans, credit cards, and optional products."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-Q MD&A.",
-    "claim": "Personal loans are the largest product, at $22.1 billion of net finance receivables, with 57% secured by titled property. They are fixed-rate, non-revolving loans with terms generally of three to six years.",
+    "basis": "stated in the cited item (P5, 10-Q Item 2 Overview)",
+    "claim": "OneMain originates fixed-rate, non-revolving personal loans\u2014secured by automobiles or other collateral, or unsecured\u2014with terms generally between three and six years, holding approximately 2.4 million loans totaling $22.1 billion of net finance receivables (57% secured by titled property) at September 30, 2026.",
     "facts": [
      "P5"
     ],
     "quotes": [
+     "Our personal loans are non-revolving, with a fixed rate, have fixed terms generally between three and six years, and are secured by automobiles, other collateral, or are unsecured.",
      "At September 30, 2026, we had approximately 2.4 million personal loans totaling $22.1 billion of net finance receivables, of which 57% were secured by titled property, compared to approximately 2.4 million personal loans totaling $21.4 billion of net finance receivables, of which 53% were secured by titled property at December 31, 2025."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-Q MD&A.",
-    "claim": "The smaller products are growing. Auto finance receivables rose to $2.8 billion from $2.5 billion at the last year-end, and BrightWay credit card receivables rose to $1.4 billion from $936 million.",
+    "basis": "stated in the cited item (P5, 10-Q Item 2 Overview)",
+    "claim": "OneMain originates fixed-rate, non-revolving secured auto finance loans at the point of purchase through franchise and independent dealerships, holding approximately 163 thousand auto finance loans totaling $2.8 billion of net finance receivables at September 30, 2026.",
     "facts": [
      "P5"
     ],
     "quotes": [
+     "Auto Finance \u2014 We offer secured auto financing originated at the point of purchase through a growing network of franchise and independent dealerships.",
+     "At September 30, 2026, we had approximately 163 thousand auto finance loans totaling $2.8 billion of net finance receivables, compared to approximately 148 thousand auto finance loans totaling $2.5 billion of net finance receivables at December 31, 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item (P5, 10-Q Item 2 Overview)",
+    "claim": "Under the BrightWay brand, OneMain offers open-ended, revolving, fixed-rate, unsecured credit cards originated through a third-party bank partner from which it purchases the receivable balances, reaching approximately 1.5 million open accounts and $1.4 billion of net finance receivables at September 30, 2026.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "BrightWay credit cards are originated through a third-party bank partner from which we purchase the receivable balances.",
+     "Credit cards are open-ended, revolving, with a fixed rate, and are unsecured.",
      "At September 30, 2026, we had approximately 1.5 million open credit card customer accounts, totaling $1.4 billion of net finance receivables, compared to approximately 1.1 million open credit card customer accounts, totaling $936 million of net finance receivables at December 31, 2025."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K MD&A and the 10-Q income statement. The link to yield is as stated.",
-    "claim": "Interest income is by far the largest revenue line. It rose to 1,491 (table in millions) in the third quarter from 1,392 a year earlier. The 10-K attributes interest income growth to larger average receivables and higher yield, with a $462 million or 9% annual increase.",
+    "basis": "stated in the cited items (P1, P2, P5, and N1)",
+    "claim": "Through wholly-owned insurance subsidiaries (AHL and Triton) and an unaffiliated company, OneMain sells optional credit insurance, non-credit insurance, GAP coverage, and membership plans, requires collateral protection insurance when borrowers lack required coverage, and provides free Trim by OneMain financial wellness tools.",
     "facts": [
-     "F2",
-     "P3"
+     "P1",
+     "P2",
+     "P5",
+     "N1"
     ],
     "quotes": [
+     "Our insurance business is conducted through our wholly-owned insurance subsidiaries, American Health and Life Insurance Company (\u201cAHL\u201d) and Triton Insurance Company (\u201cTriton\u201d).",
+     "We offer our customers optional credit insurance products (life, disability, and involuntary unemployment insurance) and optional non-credit insurance products through both our branch network and our central operations.",
+     "We offer Guaranteed Asset Protection (\u201cGAP\u201d) coverage as a waiver product or insurance.",
+     "We also offer optional membership plans from an unaffiliated company.",
+     "We provide our customers financial wellness tools, free of charge.",
+     "OneMain must face US states\u2019 claims over add-ons for subprime borrowers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item (P5, 10-Q Item 2 Overview)",
+    "claim": "Beyond loans held on its balance sheet, OneMain services personal and auto loans for whole loan sale partners and third parties, bringing managed receivables to $28.1 billion across approximately 4.3 million customer accounts at September 30, 2026.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "We service the loans that we retain on our balance sheet, as well as loans owned by third parties.",
+     "At September 30, 2026, we had $28.1 billion of managed receivables due from approximately 4.3 million customer accounts, compared to $26.3 billion of managed receivables due from approximately 3.8 million customer accounts at December 31, 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item (P5, 10-Q Item 2 Overview)",
+    "claim": "Consumer and Insurance (C&I) is OneMain's only reportable segment, covering consumer loans, credit cards, and optional products, while non-reportable \"Other\" components consist of liquidating SpringCastle Portfolio servicing and legacy real estate loans held for sale.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "At September 30, 2026, Consumer and Insurance (\u201cC&I\u201d) is our only reportable segment, which includes consumer loans, credit cards, and optional products.",
+     "The remaining components (which we refer to as \u201cOther\u201d) consist of our liquidating SpringCastle Portfolio servicing activity and our non-originating legacy operations, which primarily include our liquidating real estate loans held for sale and reported in Other assets in our condensed consolidated balance sheets."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items (P1, P2, P3, P5, and P7)",
+    "claim": "OneMain's primary revenue stream is interest income\u2014generating $4,294 (table in millions) in the nine months ended September 30, 2026 and $5,455 (table in millions) in 2025\u2014driven by origination volume, credit card purchase volume, average net receivables, and yield (22.6% on C&I consumer loans in the quarter ended Sep 30, 2026).",
+    "facts": [
+     "P1",
+     "P2",
+     "P3",
+     "P5",
+     "P7"
+    ],
+    "quotes": [
+     "We track interest income, including certain fees earned on our finance receivables, and continually monitor the components that impact our yield.",
+     "Because volume and portfolio size determine the magnitude of the impact of each of the above factors on our earnings, we also closely monitor originations, purchase volume, and annual percentage rate.",
      "Interest income increased $462 million or 9% in 2025 when compared to 2024 due to growth in average net receivables and an increase in yield."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K Item 1. The yield figure comes from the earnings release metrics table.",
-    "claim": "Customers are mainly nonprime, a higher credit risk, so the company generally charges higher interest rates. Consumer loan yield was 22.6% in the latest quarter.",
-    "facts": [
-     "P1",
-     "P7"
-    ],
-    "quotes": [
-     "As a result, we generally charge these customers higher interest rates."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the earnings release. The 10-K risk factors support the rate-sensitivity point.",
-    "claim": "Interest expense is the main funding cost. It was $345 million in the third quarter, up 8% from $320 million, because of more average debt and a higher average cost of funds.",
-    "facts": [
-     "P7",
-     "F2"
-    ],
-    "quotes": [
-     "Interest expense was $345 million in the third quarter of 2026, up 8% from $320 million in the prior year quarter, due to an increase in average debt to support our receivables growth and a higher average cost of funds."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the earnings release. Debt on the balance sheet is consistent with it.",
-    "claim": "The company funds itself mostly with debt, about half of it secured. Principal debt was $24.4 billion, 52% of it secured, backed by an undrawn corporate revolver, conduit and card funding facilities, and unencumbered receivables.",
-    "facts": [
-     "P7",
-     "F1"
-    ],
-    "quotes": [
-     "As of September 30, 2026, the Company had principal debt balances outstanding of $24.4 billion, 52% of which was secured."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the earnings release and the income statement. The mechanism is the 10-K's description of the allowance.",
-    "claim": "Credit losses are the largest swing cost. The provision for finance receivable losses rose to 615 (table in millions) in the third quarter from 488, and the allowance grew by $146 million, which the company attributes to receivables growth.",
+    "basis": "stated in the cited items (F2, 10-Q statement of operations; P3, 10-K Item 7; P7, Q3 2026 earnings release)",
+    "claim": "Secondary \"Other revenues\" totaled 616 (table in millions) in the nine months ended September 30, 2026 and 720 (table in millions) in 2025, driven by insurance revenue, investment income, gains on sales of finance receivables, and credit card and other fee revenues, offset by debt repurchase and repayment losses.",
     "facts": [
      "F2",
+     "P3",
      "P7"
     ],
     "quotes": [
+     "Other revenues increased $25 million or 4% in 2025 when compared to 2024 due to an increase in sales of finance receivables and an increase in credit card revenue from growth in new accounts, offset by an increase in losses on repurchases and repayments of debt and a decrease in investment revenue due to declining interest rates and lower average corporate cash balances."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items (F2, 10-Q statement of operations; P3, 10-K Item 7; P7, Q3 2026 earnings release)",
+    "claim": "OneMain's largest cost is its provision for finance receivable losses\u20141,689 (table in millions) in the nine months ended September 30, 2026 and 1,997 (table in millions) in 2025\u2014moved by net credit losses (gross charge-offs minus recoveries), delinquency trends, receivables growth, and macroeconomic forecasts.",
+    "facts": [
+     "F2",
+     "P3",
+     "P7"
+    ],
+    "quotes": [
+     "We define net credit losses as gross charge-offs minus recoveries in the portfolio.",
+     "Additionally, because delinquencies are an early indicator of future net credit losses, we analyze delinquency trends and consider seasonality, to determine whether our loans are performing in line with our original estimates.",
+     "Our allowance for finance receivable losses may fluctuate based upon changes in portfolio growth, credit quality, and economic conditions.",
      "During the third quarter of 2026, the allowance for finance receivable losses increased $146 million driven by receivables growth."
     ],
     "support": "supported"
    },
    {
-    "basis": "Inferred from the income statement lines and stated in the earnings release.",
-    "claim": "Provision growth outpaced revenue growth in the latest quarter, lowering earnings. Net interest income after provision was 531 (table in millions) versus 584, and diluted EPS was $1.60 versus $1.67.",
+    "basis": "stated in the cited items (F2, P3, P4, and P7)",
+    "claim": "OneMain funds its lending portfolio primarily with debt\u2014holding $24.4 billion in principal debt outstanding (52% secured) at September 30, 2026 and incurring 993 (table in millions) of interest expense in the nine months ended September 30, 2026\u2014driven by average debt balances, secured-versus-unsecured mix, interest rates, maturities, and facility utilization.",
     "facts": [
      "F2",
+     "P3",
+     "P4",
      "P7"
     ],
     "quotes": [
-     "Earnings per diluted share were $1.60 in the third quarter of 2026, compared to $1.67 in the prior year quarter."
+     "As of September 30, 2026, the Company had principal debt balances outstanding of $24.4 billion, 52% of which was secured.",
+     "We expect interest expense to fluctuate based on changes in the secured versus unsecured mix of our debt, time to maturity, interest rates, and utilization of revolving conduit facilities, credit card revolving variable funding note (\u201cVFN\u201d) facilities, and the unsecured corporate revolver.",
+     "Interest expense was $345 million in the third quarter of 2026, up 8% from $320 million in the prior year quarter, due to an increase in average debt to support our receivables growth and a higher average cost of funds."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the earnings release.",
-    "claim": "Operating costs scale with the business. Operating expense was $453 million in the third quarter, up 6% from $427 million, reflecting receivable growth and strategic investments.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "Operating expense for the third quarter of 2026 was $453 million, up 6% from $427 million in the prior year quarter reflecting receivable growth and strategic investments in the business."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Insurance revenue is from the income statement. The distribution dependence and the counterpoint are stated in the 10-K.",
-    "claim": "Insurance is a fee-like adjunct to lending. Insurance revenue was 113 (table in millions) in the third quarter. The insurance subsidiaries depend mainly on the lending operations for business and distribution.",
+    "basis": "stated in the cited items (F2, 10-Q statement of operations; P2, 10-K Item 1A; P3, 10-K Item 7)",
+    "claim": "Operating and insurance expenses (\"Total other expenses\") totaled 1,503 (table in millions) in the nine months ended September 30, 2026\u2014comprising salaries and benefits of 727, other operating expenses of 628, and insurance policy benefits and claims of 148\u2014driven by receivables growth, origination and servicing costs, strategic investments, and insurance claims.",
     "facts": [
      "F2",
-     "P1",
-     "P2"
+     "P2",
+     "P3"
     ],
     "quotes": [
-     "Moreover, our insurance companies are predominately dependent on our lending operations as the primary source of business and product distribution."
+     "Our operating expense analysis also includes a review of origination and servicing costs to assist us in managing overall profitability.",
+     "Other expenses increased $109 million or 6% in 2025 when compared to 2024, driven by an increase in general operating expenses and salaries and benefits expense due to growth in our receivables and our strategic investments in the business.",
+     "Insurance claims and policyholder liabilities are difficult to predict and may exceed the related reserves set aside for claims (losses) and associated expenses for claims adjudication (loss adjustment expenses)."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-Q and 10-K. The cash flow figure comes from the cash flow statement.",
-    "claim": "OneMain also services loans for whole loan sale partners and sells finance receivables, which adds gain-on-sale revenue and servicing income. Proceeds from sales of finance receivables were 1,118 (table in millions) in the nine months.",
-    "facts": [
-     "P5",
-     "F3",
-     "F2"
-    ],
-    "quotes": [
-     "We also service personal loans for our whole loan sale partners."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the November 8-K press release. Any funding-cost effect is not stated.",
-    "claim": "The company is adding a bank-like channel. UDFI and FDIC approved a Utah industrial bank, OneMain Bank, which is expected to open in about a year and offer personal loans, auto finance and credit cards.",
+    "basis": "stated in the cited item (P8, Form 8-K Item 8.01 and EX-99.1)",
+    "claim": "OneMain received UDFI and FDIC approvals on November 17, 2026, subject to customary conditions, to establish an FDIC-insured Utah industrial bank subsidiary (OneMain Bank) expected to open in approximately one year to offer personal loans, auto finance, and credit cards while OneMain retains its non-bank status.",
     "facts": [
      "P8"
     ],
     "quotes": [
-     "When it opens in approximately one year, OneMain Bank will build on OneMain\u2019s core strengths by offering personal loans, auto finance and credit cards to hardworking Americans nationwide."
+     "On November 17, 2026, OneMain Holdings, Inc. (the \u201cCompany\u201d) announced that the Utah Department of Financial Institutions (the \u201cUDFI\u201d) and the Federal Deposit Insurance Corporation (the \u201cFDIC\u201d) have approved, subject to customary conditions, the Company\u2019s applications to establish a Utah state-chartered and FDIC-insured industrial bank, OneMain Bank.",
+     "When it opens in approximately one year, OneMain Bank will build on OneMain\u2019s core strengths by offering personal loans, auto finance and credit cards to hardworking Americans nationwide.",
+     "OneMain Bank\u2019s deposits will be federally insured, and OneMain Bank will operate independently from OneMain with its own board of directors, management, governance, policies, and controls in compliance with federal and state law, allowing OneMain to maintain its diverse business offerings and retain its non-bank status."
     ],
     "support": "supported"
    }
   ],
   "competitive_position": [
    {
-    "basis": "Stated in the 10-K business section as management's own description. No third-party market-share data is in the evidence.",
-    "claim": "OneMain describes itself as one of the nation's leaders in lending to nonprime consumers. It serves them through a branch network of more than 1,300 locations in 48 states, plus digital and dealer channels.",
+    "basis": "Stated in 10-K Item 1, 10-Q Item 2, and Q3 2026 earnings release.",
+    "claim": "OneMain targets U.S. nonprime consumers\u2014an estimated $1.3 trillion borrowing market\u2014and grew managed receivables 9% from $25.9 billion to $28.1 billion across approximately 4.3 million customer accounts.",
     "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "As one of the nation\u2019s leaders in offering nonprime consumers responsible access to credit",
-     "Our branch network of more than 1,300 locations is staffed by experienced loan specialists."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the Q3 2026 earnings release.",
-    "claim": "Managed receivables grew to $28.1 billion at September 30, 2026, up 9% from $25.9 billion a year earlier. This is evidence of continued scale growth.",
-    "facts": [
+     "P1",
+     "P5",
      "P7"
     ],
     "quotes": [
-     "Managed receivables, which includes loans serviced for our whole loan sale partners and auto finance loans originated by third parties, were $28.1 billion at September 30, 2026, up 9% from $25.9 billion at September 30, 2025."
+     "Using third party market data as of December 2025 and internally aligning to our current product offerings, we estimate U.S. nonprime consumers collectively have approximately $1.3 trillion of outstanding borrowings in the form of personal loans, auto loans and leases, and credit cards.",
+     "Managed receivables, which includes loans serviced for our whole loan sale partners and auto finance loans originated by third parties, were $28.1 billion at September 30, 2026, up 9% from $25.9 billion at September 30, 2025.",
+     "At September 30, 2026, we had $28.1 billion of managed receivables due from approximately 4.3 million customer accounts, compared to $26.3 billion of managed receivables due from approximately 3.8 million customer accounts at December 31, 2025."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the Q3 2026 earnings release. The characterisation is management's.",
-    "claim": "The company has broad funding and liquidity resources. Undrawn committed capacity and unencumbered receivables support its ability to keep lending.",
+    "basis": "Stated in 10-K Item 1 and 10-Q Item 2.",
+    "claim": "OneMain operates across 48 states through more than 1,300 branch locations alongside digital platforms, central operations, and auto dealership partnerships.",
     "facts": [
+     "P1",
+     "P5"
+    ],
+    "quotes": [
+     "Our resources allow us to operate in 48 states and provide a seamless experience through our customers\u2019 preferred channels, including in person, online or over the phone, using our digital platforms, distribution partnerships, or working with our expert team members at more than 1,300 locations.",
+     "Our customers often develop a relationship with their local office representatives, which we believe not only improves the credit performance of our personal loans but also improves customer loyalty."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in 10-K Item 1 and 10-Q Item 2.",
+    "claim": "The product suite spans personal loans ($22.1 billion net receivables, 57% secured by titled property), auto finance ($2.8 billion), BrightWay credit cards ($1.4 billion), free Trim financial wellness tools, and captive credit insurance.",
+    "facts": [
+     "P1",
+     "P5"
+    ],
+    "quotes": [
+     "At September 30, 2026, we had approximately 2.4 million personal loans totaling $22.1 billion of net finance receivables, of which 57% were secured by titled property, compared to approximately 2.4 million personal loans totaling $21.4 billion of net finance receivables, of which 53% were secured by titled property at December 31, 2025.",
+     "At September 30, 2026, we had approximately 163 thousand auto finance loans totaling $2.8 billion of net finance receivables, compared to approximately 148 thousand auto finance loans totaling $2.5 billion of net finance receivables at December 31, 2025.",
+     "At September 30, 2026, we had approximately 1.5 million open credit card customer accounts, totaling $1.4 billion of net finance receivables, compared to approximately 1.1 million open credit card customer accounts, totaling $936 million of net finance receivables at December 31, 2025.",
+     "We provide our customers financial wellness tools, free of charge."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in 10-K Item 1 and Q3 2026 earnings release.",
+    "claim": "OneMain uses proprietary credit scoring models combining internal repayment history, bureau data, and alternative data, with third-quarter consumer loan net charge-offs at 6.89% and a 30+ delinquency ratio of 5.34%.",
+    "facts": [
+     "P1",
      "P7"
     ],
     "quotes": [
-     "Cash and cash equivalents, together with the Company\u2019s $1.0 billion of undrawn committed capacity from an unsecured corporate revolver, $6.5 billion of undrawn committed capacity under revolving conduit facilities and credit card variable funding note facilities, and $12.3 billion of unencumbered receivables, provides significant liquidity resources."
+     "We develop these models using numerous factors, including past customer credit repayment experience, application data, and alternative data sources, while periodically revalidating these models based on recent portfolio performance.",
+     "Net charge-offs | 6.89% | 7.77% | 6.67%",
+     "30+ delinquency ratio | 5.34% | 5.17% | 5.55%"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the Q3 2026 10-Q MD&A.",
-    "claim": "Credit card receivables are growing quickly and diversify the product set beyond personal loans and auto finance. Open accounts rose to about 1.5 million and balances to $1.4 billion, from $936 million at December 31, 2025.",
+    "basis": "Stated in Q3 2026 earnings release and November 2026 Form 8-K.",
+    "claim": "OneMain holds $936 million in cash and cash equivalents, $1.0 billion of undrawn unsecured revolver capacity, $6.5 billion of undrawn conduit and credit card facilities, and $12.3 billion of unencumbered receivables, and received conditional approval to establish FDIC-insured OneMain Bank.",
     "facts": [
-     "P5"
-    ],
-    "quotes": [
-     "At September 30, 2026, we had approximately 1.5 million open credit card customer accounts, totaling $1.4 billion of net finance receivables, compared to approximately 1.1 million open credit card customer accounts, totaling $936 million of net finance receivables at December 31, 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-Q. The loss-severity link is inferred.",
-    "claim": "Personal loans are increasingly secured by titled property. The share rose to 57% at September 30, 2026 from 53% at December 31, 2025.",
-    "facts": [
-     "P5"
-    ],
-    "quotes": [
-     "At September 30, 2026, we had approximately 2.4 million personal loans totaling $22.1 billion of net finance receivables, of which 57% were secured by titled property, compared to approximately 2.4 million personal loans totaling $21.4 billion of net finance receivables, of which 53% were secured by titled property at December 31, 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 8-K and press release dated November 17, 2026. Any funding-cost benefit is not quantified.",
-    "claim": "The company has received UDFI and FDIC approval to establish OneMain Bank, a Utah industrial bank. It would offer personal loans, auto finance and credit cards, with management saying it supports a more resilient business and lets the company retain its non-bank status.",
-    "facts": [
+     "P7",
      "P8"
     ],
     "quotes": [
-     "OneMain Bank will be required to complete its organization plan and satisfy applicable regulatory requirements before opening for business.",
-     "Looking ahead, OneMain Bank will further strengthen our financial foundation, enhance the resilience of our business, and position us to serve more customers for generations to come."
+     "The Company had $936 million of cash and cash equivalents, which included $268 million of cash and cash equivalents held at regulated insurance subsidiaries or for other operating activities that are unavailable for general corporate purposes.",
+     "Cash and cash equivalents, together with the Company\u2019s $1.0 billion of undrawn committed capacity from an unsecured corporate revolver, $6.5 billion of undrawn committed capacity under revolving conduit facilities and credit card variable funding note facilities, and $12.3 billion of unencumbered receivables, provides significant liquidity resources.",
+     "On November 17, 2026, OneMain Holdings, Inc. (the \u201cCompany\u201d) announced that the Utah Department of Financial Institutions (the \u201cUDFI\u201d) and the Federal Deposit Insurance Corporation (the \u201cFDIC\u201d) have approved, subject to customary conditions, the Company\u2019s applications to establish a Utah state-chartered and FDIC-insured industrial bank, OneMain Bank."
     ],
     "support": "supported"
    },
    {
-    "basis": "Figures are from the 10-Q statements and MD&A table. The causal reading is partly inferred.",
-    "claim": "Credit losses are a pressure point. The Q3 2026 provision was 615 against 488 a year earlier, and pretax income fell to 233 from 263 (table in millions). The Q3 net charge-off ratio rose to 7.24% from 7.00%.",
-    "facts": [
-     "F2",
-     "P5"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the Q3 2026 release delinquency table.",
-    "claim": "Consumer loan delinquency improved year over year at September 30, 2026. The 30+ day ratio was 5.34% against 5.55% a year earlier, which tempers the concern about rising losses.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "The expense change is stated in the release. The spread implication is inferred from the 10-K risk factor on loan rate limits.",
-    "claim": "Funding cost is rising with debt growth. Q3 interest expense was $345 million, up 8% from $320 million, driven by higher average debt and a higher average cost of funds. This squeezes spread if loan yields do not rise to offset it.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "Interest expense was $345 million in the third quarter of 2026, up 8% from $320 million in the prior year quarter, due to an increase in average debt to support our receivables growth and a higher average cost of funds."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-K risk factors. The evidence names no specific competitors.",
-    "claim": "Competition is a named threat. The 10-K says some competitors may have a lower cost of funds and funding sources that OneMain cannot access.",
+    "basis": "Stated in 10-K Item 1A Risk Factors.",
+    "claim": "OneMain faces intense competition from rivals that may possess greater financial, technical, and marketing resources as well as lower cost of funds and broader funding sources.",
     "facts": [
      "P2"
     ],
     "quotes": [
      "The consumer finance industry is highly competitive.",
+     "Some of our competitors may have greater financial, technical, and marketing resources than we possess.",
      "Some competitors may also have a lower cost of funds and access to funding sources that may not be available to us."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K risk factors.",
-    "claim": "The nonprime customer base is more exposed to macroeconomic stress. This is a named threat to credit performance.",
+    "basis": "Stated in 10-K Item 1A Risk Factors.",
+    "claim": "Rapid technological change in financial services threatens OneMain's competitive standing if it cannot build and market technology-driven products as quickly as peers.",
     "facts": [
      "P2"
     ],
     "quotes": [
-     "Moreover, our customers are primarily nonprime borrowers, who have historically been more likely to be affected, or more severely affected, by adverse macroeconomic conditions than prime borrowers."
+     "The financial services industry is undergoing rapid technological changes, with frequent introductions of new technology-driven products and services.",
+     "We may not be able to effectively implement new technology-driven products and services as quickly as some of our competitors or be successful in marketing these products and services to our existing and new customers."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K risk factors.",
-    "claim": "Heavy regulation of lending and insurance is a named threat. State and federal regulators can examine and take enforcement action against the company, including penalties and limits on products.",
+    "basis": "Stated in 10-K Item 1A Risk Factors.",
+    "claim": "System disruptions, cyber-attacks, and uneven cybersecurity maturity relative to peers\u2014who may have more mature programs\u2014threaten operations, reputation, and product sales.",
     "facts": [
      "P2"
     ],
     "quotes": [
-     "Our businesses are subject to numerous federal, state, and local laws and regulations, and various state authorities regulate and supervise our lending business and insurance operations."
+     "Our security measures vary in maturity across the business, and some of our peers may have more mature cybersecurity programs, which could impact our ability to market and sell our products and services.",
+     "Our operations rely heavily on the secure collection, processing, storage, and transmission of tens of millions of records with confidential customer and other information including, among other things, PII, in our systems and networks, as well as those of third parties."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in 10-K Item 1A Risk Factors and Q3 2026 earnings release.",
+    "claim": "Statutory interest-rate limits in some jurisdictions restrict pricing flexibility on fixed-rate loans, threatening yields when borrowing costs rise\u2014as third-quarter interest expense grew 8% to $345 million.",
+    "facts": [
+     "P2",
+     "P7"
+    ],
+    "quotes": [
+     "Some jurisdictions limit the maximum interest rate that we may charge on a certain population of our loans so we have limited ability to increase the interest rate on our loans made in those jurisdictions.",
+     "Our yield, as well as our cash flows from operations and results of operations, could be materially and adversely affected if we are unable to increase the interest rates charged on new loans to offset any increases in our cost of funds.",
+     "Interest expense was $345 million in the third quarter of 2026, up 8% from $320 million in the prior year quarter, due to an increase in average debt to support our receivables growth and a higher average cost of funds."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in 10-K Item 1A Risk Factors and Q3 2026 earnings release.",
+    "claim": "Because OneMain lends primarily to nonprime borrowers, economic downturns disproportionately threaten repayment capacity, and third-quarter provision for finance receivable losses rose to $615 million from $488 million.",
+    "facts": [
+     "P2",
+     "P7"
+    ],
+    "quotes": [
+     "Moreover, our customers are primarily nonprime borrowers, who have historically been more likely to be affected, or more severely affected, by adverse macroeconomic conditions than prime borrowers.",
+     "The provision for finance receivable losses was $615 million in the third quarter of 2026, up from $488 million compared to the prior year period."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in 10-Q balance sheet, Q3 2026 earnings release, and 10-K liquidity/going-concern disclosures.",
+    "claim": "Substantial long-term debt of 24,074 (table in millions) against 3,391 (table in millions) of shareholders' equity\u2014representing 5.5x net leverage\u2014exposes OneMain to refinancing risk and restrictive debt covenants.",
+    "facts": [
+     "F1",
+     "P4",
+     "P7"
+    ],
+    "quotes": [
+     "Total shareholders\u2019 equity | 3,391 | 3,401",
+     "Net leverage (net adjusted debt to adjusted capital) | 5.5x | 5.5x | 5.4x | 5.4x | 5.5x",
+     "OMFC\u2019s indenture and certain of OMFC\u2019s notes contain a covenant that limits OMFC\u2019s and its subsidiaries\u2019 ability to create or incur liens.",
+     "There can be no assurance that we will be able to repay or refinance our debt in the future."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in 10-K Item 1A Risk Factors and a secondary press report (wiky.com).",
+    "claim": "Multi-state regulatory examinations and state attorney general enforcement threaten OneMain's product offerings and insurance operations, underscored by a federal judge ruling OneMain must face most of a lawsuit by 13 US state attorneys general over subprime add-ons.",
+    "facts": [
+     "P2",
+     "N1"
+    ],
+    "quotes": [
+     "Many state regulators and some federal regulators have indicated an intention to pool their resources to conduct examinations of licensed entities, including us, at the same time (referred to as a \u201cmulti-state\u201d examination).",
+     "Such actions could subject us to civil money penalties, customer remediation, and increased compliance costs, as well as damage our reputation and brand and could limit or prohibit our ability to offer certain products and services or engage in certain business practices.",
+     "Because our customers do not directly agree to the amount charged for collateral protection at the time it is purchased, regulators may in the future prohibit our insurance companies from providing this insurance to our lending operations.",
+     "A federal judge said on Tuesday OneMain must face most of a lawsuit by 13 US state attorneys general who accused the subprime ..."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in 10-K Item 1A Risk Factors.",
+    "claim": "Negative public opinion regarding lending, sales, or data-security practices threatens OneMain's reputation and its ability to attract and retain customers and employees.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Our ability to attract and retain customers and employees is significantly impacted by our reputation.",
+     "Negative publicity directed at us could generate dissatisfaction among our customers and employees."
     ],
     "support": "supported"
    }
   ],
   "financial_health": [
    {
-    "basis": "stated in the cited item",
-    "claim": "Reported cash was $936 million, but $268 million of it sits at regulated insurance subsidiaries or is otherwise unavailable for general corporate purposes. Cash that is freely usable is therefore smaller than the headline figure.",
+    "basis": "stated in P7 (Q3 2026 earnings release)",
+    "claim": "As of September 30, 2026, OneMain held $936 million of cash and cash equivalents, including $268 million held at regulated insurance subsidiaries or for other operating activities and unavailable for general corporate purposes.",
     "facts": [
      "P7"
     ],
@@ -759,43 +936,81 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item; the dependence on covenant compliance comes from P4",
-    "claim": "Beyond cash, the company reports $1.0 billion undrawn on its unsecured corporate revolver, $6.5 billion undrawn on conduit and credit card VFN facilities, and $12.3 billion of unencumbered receivables. Management describes these as significant liquidity resources.",
+    "basis": "stated in F1 (Q3 2026 10-Q Condensed Consolidated Balance Sheets)",
+    "claim": "As of September 30, 2026, OneMain also held 751 (table in millions) in restricted cash and restricted cash equivalents, including $729 million held by consolidated VIEs, and 1,550 (table in millions) in investment securities.",
     "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "provides significant liquidity resources."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items",
-    "claim": "Principal debt outstanding was $24.4 billion, 52% of it secured. Long-term debt on the balance sheet was 24,074 against 22,694 at the prior year-end, and shareholders' equity was 3,391 against 3,401 (table in millions). Debt grew while equity was roughly flat.",
-    "facts": [
-     "P7",
      "F1"
     ],
     "quotes": [
-     "As of September 30, 2026, the Company had principal debt balances outstanding of $24.4 billion, 52% of which was secured.",
-     "Total shareholders\u2019 equity | 3,391 | 3,401"
+     "Restricted cash and restricted cash equivalents (includes restricted cash and restricted cash equivalents of consolidated VIEs of $729 million in 2026 and $690 million in 2025) | 751 | 699",
+     "Investment securities (includes available-for-sale securities with a fair value and an amortized cost basis of $1.5 billion and $1.6 billion in 2026, respectively, and $1.5 billion and $1.6 billion in 2025, respectively) | 1,550 | 1,590"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item",
-    "claim": "Net leverage, defined as net adjusted debt to adjusted capital, was 5.5x at the latest quarter-end and 5.4x at the prior year-end. Net adjusted debt was 23,234 and adjusted capital was 4,200 (table in millions).",
+    "basis": "stated in P7 (Q3 2026 earnings release)",
+    "claim": "As of September 30, 2026, OneMain had $1.0 billion of undrawn committed capacity on an unsecured corporate revolver, $6.5 billion of undrawn committed capacity under revolving conduit and credit card variable funding note facilities, and $12.3 billion of unencumbered receivables.",
     "facts": [
      "P7"
     ],
     "quotes": [
-     "Net leverage (net adjusted debt to adjusted capital) | 5.5x | 5.5x | 5.4x | 5.4x | 5.5x"
+     "Cash and cash equivalents, together with the Company\u2019s $1.0 billion of undrawn committed capacity from an unsecured corporate revolver, $6.5 billion of undrawn committed capacity under revolving conduit facilities and credit card variable funding note facilities, and $12.3 billion of unencumbered receivables, provides significant liquidity resources."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item",
-    "claim": "Net cash provided by operating activities was 2,347 over the nine months, against 2,267 a year earlier (table in millions). Net income over the same period was 563.",
+    "basis": "stated in P4 (FY 2025 10-K Risk Factors)",
+    "claim": "Meeting anticipated liquidity requirements depends on continued compliance with existing debt agreements, because an event of default or acceleration under one agreement could trigger cross-defaults and raise substantial doubt about going-concern ability if third-party financing becomes unavailable.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "In addition, meeting our anticipated liquidity requirements is contingent upon our continued compliance with our existing debt agreements.",
+     "An event of default or declaration of acceleration under one of our existing debt agreements could also result in an event of default and declaration of acceleration under certain of our other existing debt agreements.",
+     "In the event of such an occurrence, if third-party financing is not available, our liquidity could be materially adversely affected, and as a result, substantial doubt could exist about our ability to continue as a going concern."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F1 (Q3 2026 10-Q Condensed Consolidated Balance Sheets)",
+    "claim": "On a GAAP basis as of September 30, 2026, OneMain carried 24,074 (table in millions) of long-term debt against 3,391 (table in millions) of total shareholders\u2019 equity and 28,717 (table in millions) of total assets.",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Long-term debt (includes debt of consolidated VIEs of $12.7 billion in 2026 and $11.5 billion in 2025) | 24,074 | 22,694",
+     "Total shareholders\u2019 equity | 3,391 | 3,401",
+     "Total assets | 28,717 | 27,388"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P7 (Q3 2026 earnings release)",
+    "claim": "As of September 30, 2026, OneMain had $24.4 billion in principal debt balances outstanding, of which 52% was secured.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "As of September 30, 2026, the Company had principal debt balances outstanding of $24.4 billion, 52% of which was secured."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P7 (Q3 2026 earnings release Consolidated Key Financial Metrics)",
+    "claim": "OneMain\u2019s non-GAAP net leverage ratio (net adjusted debt to adjusted capital) was 5.5x as of September 30, 2026, reflecting $23,234 (table in millions) of net adjusted debt and $4,200 (table in millions) of adjusted capital, up slightly from 5.4x at December 31, 2025.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "Net leverage (net adjusted debt to adjusted capital) | 5.5x | 5.5x | 5.4x | 5.4x | 5.5x",
+     "Net adjusted debt | $23,234 | $22,200 | $21,545 | $21,783 | $21,758",
+     "Adjusted capital | $4,200 | $4,049 | $3,962 | $4,008 | $3,950"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F3 (Q3 2026 10-Q Condensed Consolidated Statements of Cash Flows)",
+    "claim": "For the nine months ended September 30, 2026, net cash provided by operating activities was 2,347 (table in millions), compared with 2,267 (table in millions) in the prior-year nine-month period.",
     "facts": [
      "F3"
     ],
@@ -805,221 +1020,346 @@
     "support": "supported"
    },
    {
-    "basis": "inferred from the structure of the cash flow statement",
-    "claim": "The quality of operating cash flow is limited. The provision add-back is 1,689, but the loans behind it are funded elsewhere: net principal originations and purchases of finance receivables used (4,086) in investing, partly offset by 1,118 of proceeds from sales of finance receivables (table in millions). Net cash used for investing was (3,056).",
+    "basis": "inferred from the line-item reconciliation in F3 (Q3 2026 10-Q Condensed Consolidated Statements of Cash Flows)",
+    "claim": "Operating cash flow of 2,347 (table in millions) in the nine months ended September 30, 2026 largely reflected adding back 1,689 (table in millions) of non-cash provision for finance receivable losses to $ 563 (table in millions) of net income.",
     "facts": [
      "F3"
     ],
     "quotes": [
+     "Net income | $ 185 | $ 199 | $ 563 | $ 579",
      "Provision for finance receivable losses | 615 | 488 | 1,689 | 1,454"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items; the explanation of the divergence is inferred from the stated definition",
-    "claim": "Capital generation, the company's own non-GAAP measure, was $284 million in the quarter against $272 million a year earlier. GAAP net income fell to 185 from 199 and C&I adjusted diluted EPS fell to $1.51 from $1.90, so the two measures point in different directions.",
-    "facts": [
-     "P7",
-     "F2"
-    ],
-    "quotes": [
-     "Capital generation was $284 million for the third quarter of 2026, compared to $272 million the prior year quarter."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items",
-    "claim": "Credit costs are rising with growth. The quarterly provision was 615 against 488, and the allowance for finance receivable losses increased $146 million, which management attributes to receivables growth. The consolidated net charge-off ratio was 7.24% against 7.00%, while the consumer-loan 30+ delinquency ratio was 5.34% against 5.55% a year earlier.",
-    "facts": [
-     "P7",
-     "F2",
-     "P5"
-    ],
-    "quotes": [
-     "the allowance for finance receivable losses increased $146 million driven by receivables growth"
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "stated in the cited item; the funding interpretation is inferred",
-    "claim": "Over the nine months the company borrowed more than it repaid: proceeds from long-term debt were 5,724 against repayments and repurchases of 4,381 (table in millions). It also paid dividends of (371) and repurchased common stock of (173). Net financing inflow was 783, which together with operating cash flow covered the receivables growth in investing.",
+    "basis": "stated in F3 (Q3 2026 10-Q Condensed Consolidated Statements of Cash Flows)",
+    "claim": "In the nine months ended September 30, 2026, net cash used for investing activities was (3,056) (table in millions), driven by (4,086) (table in millions) of net principal originations and purchases of finance receivables, partially offset by 1,118 (table in millions) in proceeds from sales of finance receivables.",
     "facts": [
      "F3"
     ],
     "quotes": [
+     "Net principal originations and purchases of finance receivables | (4,086) | (3,125)",
+     "Proceeds from sales of finance receivables | 1,118 | 830",
+     "Net cash used for investing activities | (3,056) | (2,354)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred from cash flow subtotals and line items in F3 (Q3 2026 10-Q Condensed Consolidated Statements of Cash Flows)",
+    "claim": "In the nine months ended September 30, 2026, net cash provided by financing activities was 783 (table in millions), as 5,724 in long-term debt issuance proceeds against (4,381) in debt repayments funded investing outflows alongside (371) in cash dividends and (173) in stock repurchases (table in millions).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Proceeds from issuance and borrowings of long-term debt, net of issuance costs | 5,724 | 6,298",
+     "Repayments and repurchases of long-term debt | (4,381) | (5,492)",
+     "Cash dividends | (371) | (376)",
+     "Common stock repurchased | (173) | (70)",
      "Net cash provided by financing activities | 783 | 351"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items",
-    "claim": "Refinancing activity in the latest period shows ongoing access to both unsecured and secured markets. The company completed the redemption of its 7.125% Senior Notes due 2026 for a net $436 million, issued $600 million of 7.125% Senior Notes due 2034, and completed several new securitizations.",
+    "basis": "stated in P7 (Q3 2026 earnings release)",
+    "claim": "On management\u2019s non-GAAP capital generation metric, C&I generated $284 million after tax in the third quarter of 2026 versus $272 million in the prior-year quarter, after absorbing (469) (table in millions) of C&I net charge-offs.",
     "facts": [
-     "P5",
-     "P3"
+     "P7"
     ],
     "quotes": [
-     "On August 20, 2026, OMFC issued a total of $600 million aggregate principal amount of 7.125% Senior Notes due 2034."
+     "Capital generation was $284 million for the third quarter of 2026, compared to $272 million the prior year quarter.",
+     "Net charge-offs | (469) | (506) | (512) | (492) | (428) | (1,841) | (1,849)"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item",
-    "claim": "The company's own risk disclosure warns that an event of default or acceleration under one debt agreement could trigger default and acceleration under other agreements. It says such acceleration would materially affect liquidity and its ability to continue as a going concern.",
+    "basis": "stated in P5 (Q3 2026 10-Q MD&A) and P7 (Q3 2026 earnings release)",
+    "claim": "Portfolio credit performance affecting cash generation quality was mixed: the consolidated nine-month net charge-off ratio increased to 7.93% from 7.57% a year earlier, whereas the C&I consumer loan 30+ delinquency ratio improved year-over-year to 5.34% at September 30, 2026 from 5.55% (up sequentially from 5.17% at June 30, 2026).",
     "facts": [
-     "P4"
+     "P5",
+     "P7"
     ],
     "quotes": [
-     "An event of default or declaration of acceleration under one of our existing debt agreements could also result in an event of default and declaration of acceleration under certain of our other existing debt agreements."
+     "Net charge-off ratio | 7.24% | 7.00% | 7.93% | 7.57%",
+     "30+ delinquency ratio | 5.34% | 5.17% | 5.55%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3 (FY 2025 10-K MD&A) and P5 (Q3 2026 10-Q MD&A)",
+    "claim": "OneMain retired its remaining 7.125% Senior Notes due 2026 on January 15, 2026 for $436 million (including accrued interest and premium), following an $822 million partial redemption in June 2025.",
+    "facts": [
+     "P3",
+     "P5"
+    ],
+    "quotes": [
+     "On January 15, 2026, OMFC paid a net aggregate amount of $436 million, inclusive of accrued interest and premium, to complete the redemption of its 7.125% Senior Notes due 2026.",
+     "On June 27, 2025, OMFC paid a net aggregate amount of $822 million, inclusive of accrued interest and premium, to complete a partial redemption of its 7.125% Senior Notes due 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3 (FY 2025 10-K MD&A) and P5 (Q3 2026 10-Q MD&A)",
+    "claim": "In 2025 and 2026, OneMain accessed unsecured and secured debt markets by issuing senior notes maturing in 2030, 2032, 2033, and 2034\u2014including $600 million of 7.125% Senior Notes due 2034 in August 2026\u2014and completing four 2026 securitization transactions (ODART 2026-1 and OMFIT 2026-1, 2026-2, and 2026-3).",
+    "facts": [
+     "P3",
+     "P5"
+    ],
+    "quotes": [
+     "On August 20, 2026, OMFC issued a total of $600 million aggregate principal amount of 7.125% Senior Notes due 2034.",
+     "Securitization Transactions Completed - ODART 2026-1, OMFIT 2026-1, OMFIT 2026-2, and OMFIT 2026-3"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P7 (Q3 2026 earnings release) and P8 (November 17, 2026 Form 8-K)",
+    "claim": "Upcoming debt maturities and funding needs can be met with $936 million of cash ($268 million unavailable for general corporate purposes), $1.0 billion on the unsecured corporate revolver, $6.5 billion on conduit and credit card facilities, and $12.3 billion of unencumbered receivables, alongside future deposit-gathering capability if OneMain Bank opens in approximately one year after receiving conditional UDFI and FDIC approval.",
+    "facts": [
+     "P7",
+     "P8"
+    ],
+    "quotes": [
+     "Cash and cash equivalents, together with the Company\u2019s $1.0 billion of undrawn committed capacity from an unsecured corporate revolver, $6.5 billion of undrawn committed capacity under revolving conduit facilities and credit card variable funding note facilities, and $12.3 billion of unencumbered receivables, provides significant liquidity resources.",
+     "When it opens in approximately one year, OneMain Bank will build on OneMain\u2019s core strengths by offering personal loans, auto finance and credit cards to hardworking Americans nationwide.",
+     "The UDFI\u2019s and FDIC\u2019s approvals are subject to customary conditions."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2 (FY 2025 10-K Risk Factors), P4 (10-K liquidity passages), P5 (Q3 2026 10-Q MD&A), and N1 (December 1, 2026 press report)",
+    "claim": "Refinancing and funding flexibility are constrained by lien-limitation covenants in OMFC\u2019s indenture, cross-default and acceleration risks, sensitivity to credit rating downgrades, interest-rate increases on fixed-rate receivables, and litigation exposure after a federal judge ruled OneMain must face most of a lawsuit by 13 US state attorneys general over add-on products.",
+    "facts": [
+     "P2",
+     "P4",
+     "P5",
+     "N1"
+    ],
+    "quotes": [
+     "OMFC\u2019s indenture and certain of OMFC\u2019s notes contain a covenant that limits OMFC\u2019s and its subsidiaries\u2019 ability to create or incur liens.",
+     "the effects of any downgrade of our debt ratings by credit rating agencies.",
+     "A federal judge said on Tuesday OneMain must face most of a lawsuit by 13 US state attorneys general who accused the subprime ..."
     ],
     "support": "supported"
    }
   ],
   "growth_thesis": [
    {
-    "basis": "Stated in the cited items.",
-    "claim": "Receivables growth is the base driver: net finance receivables were 26,273 against 24,833 at the prior year-end (table in millions), and managed receivables were $28.1 billion, up 9% from $25.9 billion a year earlier. To continue, borrowers must keep demanding credit and the company must keep funding and underwriting new loans.",
-    "facts": [
-     "F1",
-     "P7"
-    ],
-    "quotes": [
-     "Managed receivables, which includes loans serviced for our whole loan sale partners and auto finance loans originated by third parties, were $28.1 billion at September 30, 2026, up 9% from $25.9 billion at September 30, 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the earnings release.",
-    "claim": "Interest income is growing because of receivables growth. Third-quarter interest income was $1.5 billion, up 7% from $1.4 billion, and the filing attributes the increase to receivables growth. It continues only if the balance keeps rising or yield holds.",
-    "facts": [
-     "P7",
-     "F2"
-    ],
-    "quotes": [
-     "The increase was driven by receivables growth."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the earnings release.",
-    "claim": "Origination volume is feeding the receivables growth: consumer loan originations were $4.5 billion in the third quarter, up 17% from $3.9 billion. To continue, application flow and approval rates must hold without loosening credit discipline.",
+    "basis": "Stated in the cited item (Q3 2026 earnings release).",
+    "claim": "OneMain drives top-line scale by expanding consumer loan originations and managed receivables, with managed receivables reaching $28.1 billion, up 9% from $25.9 billion, and third-quarter consumer loan originations rising 17% to $4.5 billion from $3.9 billion.",
     "facts": [
      "P7"
     ],
     "quotes": [
+     "Managed receivables, which includes loans serviced for our whole loan sale partners and auto finance loans originated by third parties, were $28.1 billion at September 30, 2026, up 9% from $25.9 billion at September 30, 2025.",
      "Consumer loan originations totaled $4.5 billion in the third quarter of 2026, up 17% from $3.9 billion in the prior year quarter."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-Q and 10-K.",
-    "claim": "Credit cards are a fast-growing product line, now about 1.5 million open accounts and $1.4 billion of net receivables against $936 million at the prior year-end. To continue, the third-party bank partner arrangement must remain in place and card losses must stay manageable.",
-    "facts": [
-     "P5",
-     "P1"
-    ],
-    "quotes": [
-     "At September 30, 2026, we had approximately 1.5 million open credit card customer accounts, totaling $1.4 billion of net finance receivables"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-Q.",
-    "claim": "Auto finance is growing: about 163 thousand loans totaling $2.8 billion of net receivables, against about 148 thousand loans and $2.5 billion at the prior year-end. To continue, the dealer origination network must keep supplying volume.",
+    "basis": "Stated in the cited item (Q3 2026 Form 10-Q MD&A).",
+    "claim": "OneMain is expanding secured auto finance through franchise and independent dealerships, growing auto finance net finance receivables to $2.8 billion across approximately 163 thousand loans, up from $2.5 billion and 148 thousand loans at the prior year-end.",
     "facts": [
      "P5"
     ],
     "quotes": [
-     "At September 30, 2026, we had approximately 163 thousand auto finance loans totaling $2.8 billion of net finance receivables"
+     "We offer secured auto financing originated at the point of purchase through a growing network of franchise and independent dealerships.",
+     "At September 30, 2026, we had approximately 163 thousand auto finance loans totaling $2.8 billion of net finance receivables, compared to approximately 148 thousand auto finance loans totaling $2.5 billion of net finance receivables at December 31, 2025."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the earnings release and 10-K, with the balance sheet as the statement source.",
-    "claim": "Growth is funded with debt, so continued access to funding is a condition. Long-term debt was 24,074 against 22,694 at the prior year-end (table in millions). The company reports principal debt of $24.4 billion, 52% secured, plus $6.5 billion of undrawn conduit and card facilities and $12.3 billion of unencumbered receivables.",
+    "basis": "Stated in the cited items (FY 2025 Form 10-K MD&A and Q3 2026 Form 10-Q MD&A).",
+    "claim": "OneMain is scaling its BrightWay credit card portfolio, expanding open accounts to approximately 1.5 million and net finance receivables to $1.4 billion, up from 1.1 million accounts and $936 million at the prior year-end.",
     "facts": [
-     "F1",
-     "P7",
-     "P4"
+     "P3",
+     "P5"
     ],
     "quotes": [
-     "$12.3 billion of unencumbered receivables, provides significant liquidity resources."
+     "At September 30, 2026, we had approximately 1.5 million open credit card customer accounts, totaling $1.4 billion of net finance receivables, compared to approximately 1.1 million open credit card customer accounts, totaling $936 million of net finance receivables at December 31, 2025.",
+     "Other revenues increased $25 million or 4% in 2025 when compared to 2024 due to an increase in sales of finance receivables and an increase in credit card revenue from growth in new accounts, offset by an increase in losses on repurchases and repayments of debt and a decrease in investment revenue due to declining interest rates and lower average corporate cash balances."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the earnings release; the earnings effect is inferred from the income statement.",
-    "claim": "Credit losses must stay contained for growth to turn into earnings. The third-quarter provision was $615 million, up from $488 million, with the allowance up $146 million on receivables growth. Net income fell even as revenue rose.",
+    "basis": "Stated in the cited item (Q3 2026 Form 10-Q MD&A).",
+    "claim": "OneMain is growing its core personal loan portfolio, reaching $22.1 billion of net finance receivables with 57% secured by titled property, up from $21.4 billion and 53% secured at the prior year-end.",
     "facts": [
-     "P7",
-     "F2"
+     "P5"
     ],
     "quotes": [
+     "At September 30, 2026, we had approximately 2.4 million personal loans totaling $22.1 billion of net finance receivables, of which 57% were secured by titled property, compared to approximately 2.4 million personal loans totaling $21.4 billion of net finance receivables, of which 53% were secured by titled property at December 31, 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited items (FY 2025 Form 10-K MD&A and Q3 2026 earnings release metrics).",
+    "claim": "OneMain is expanding fee and capital-light servicing volume through whole loan sales and third-party servicing, growing finance receivables serviced for others to 1,817 (table in millions) from 1,395 (table in millions) a year earlier.",
+    "facts": [
+     "P3",
+     "P7"
+    ],
+    "quotes": [
+     "We also service personal loans for our whole loan sale partners.",
+     "Finance receivables serviced for others | 1,817 | 1,702 | 1,588 | 1,458 | 1,395 | 1,458 | 1,141"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item (November 17, 2026 Form 8-K).",
+    "claim": "OneMain plans to expand its lending platform by establishing OneMain Bank, a Utah state-chartered and FDIC-insured industrial bank subsidiary that received regulatory approvals subject to customary conditions.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "On November 17, 2026, OneMain Holdings, Inc. (the \u201cCompany\u201d) announced that the Utah Department of Financial Institutions (the \u201cUDFI\u201d) and the Federal Deposit Insurance Corporation (the \u201cFDIC\u201d) have approved, subject to customary conditions, the Company\u2019s applications to establish a Utah state-chartered and FDIC-insured industrial bank, OneMain Bank.",
+     "When it opens in approximately one year, OneMain Bank will build on OneMain\u2019s core strengths by offering personal loans, auto finance and credit cards to hardworking Americans nationwide."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited items (FY 2025 Form 10-K Business and Q3 2026 Form 10-Q MD&A).",
+    "claim": "OneMain's growth relies on serving an estimated $1.3 trillion U.S. nonprime consumer borrowing market across 48 states through more than 1,300 branch locations, digital platforms, and distribution partnerships.",
+    "facts": [
+     "P1",
+     "P5"
+    ],
+    "quotes": [
+     "Using third party market data as of December 2025 and internally aligning to our current product offerings, we estimate U.S. nonprime consumers collectively have approximately $1.3 trillion of outstanding borrowings in the form of personal loans, auto loans and leases, and credit cards.",
+     "Our resources allow us to operate in 48 states and provide a seamless experience through our customers\u2019 preferred channels, including in person, online or over the phone, using our digital platforms, distribution partnerships, or working with our expert team members at more than 1,300 locations."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item (November 17, 2026 Form 8-K).",
+    "claim": "For OneMain Bank to open and support future growth, it must satisfy customary UDFI and FDIC approval conditions, complete its organization plan, and fulfill applicable regulatory requirements.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "The UDFI\u2019s and FDIC\u2019s approvals are subject to customary conditions.",
+     "OneMain Bank will be required to complete its organization plan and satisfy applicable regulatory requirements before opening for business."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited items (FY 2025 Form 10-K liquidity disclosures and Q3 2026 earnings release).",
+    "claim": "Continued receivables growth requires ongoing capital market access and liquidity to support $24.4 billion of principal debt while remaining compliant with existing debt agreements.",
+    "facts": [
+     "P4",
+     "P7"
+    ],
+    "quotes": [
+     "As of September 30, 2026, the Company had principal debt balances outstanding of $24.4 billion, 52% of which was secured.",
+     "In addition, meeting our anticipated liquidity requirements is contingent upon our continued compliance with our existing debt agreements.",
+     "There can be no assurance that we will be able to repay or refinance our debt in the future."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited items (FY 2025 Form 10-K Risk Factors and Q3 2026 earnings release).",
+    "claim": "Sustaining profitable portfolio growth requires underwriting and macroeconomic conditions that contain nonprime credit losses, as third-quarter receivables growth increased the allowance for finance receivable losses by $146 million.",
+    "facts": [
+     "P2",
+     "P7"
+    ],
+    "quotes": [
+     "Moreover, our customers are primarily nonprime borrowers, who have historically been more likely to be affected, or more severely affected, by adverse macroeconomic conditions than prime borrowers.",
      "During the third quarter of 2026, the allowance for finance receivable losses increased $146 million driven by receivables growth."
     ],
     "support": "supported"
    },
    {
-    "basis": "Inferred from the income statement; no cited text explains the Other line.",
-    "claim": "Other revenues are a second source of growth: 212 in the third quarter against 163 a year earlier (table in millions), with the 'Other' line at 59 against 47. The line must keep growing to offset the higher provision.",
+    "basis": "Stated in the cited items (FY 2025 Form 10-K Risk Factors and Q3 2026 earnings release).",
+    "claim": "Maintaining net interest income growth requires earning yields on new fixed-rate loans that offset higher cost of funds despite statutory interest rate limits in some jurisdictions.",
     "facts": [
-     "F2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the earnings release.",
-    "claim": "Capital generation supports growth and shareholder returns: $284 million in the third quarter against $272 million. To continue, capital generation must keep covering receivables growth, dividends and buybacks.",
-    "facts": [
-     "P7",
-     "F3"
-    ],
-    "quotes": [
-     "Capital generation was $284 million for the third quarter of 2026, compared to $272 million the prior year quarter."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the statements and release; the link to EPS is inferred.",
-    "claim": "Share repurchases lift per-share results: weighted diluted shares were 115,483,795 against 119,420,044, and diluted EPS was $1.60 against $1.67 despite lower net income. Repurchases were 173 over nine months against 70 a year earlier (table in millions). This needs excess capital to continue.",
-    "facts": [
-     "F2",
-     "F3",
+     "P2",
      "P7"
     ],
     "quotes": [
-     "During the quarter, the Company repurchased approximately 538 thousand shares of common stock for $34 million."
+     "Our yield, as well as our cash flows from operations and results of operations, could be materially and adversely affected if we are unable to increase the interest rates charged on new loans to offset any increases in our cost of funds.",
+     "Some jurisdictions limit the maximum interest rate that we may charge on a certain population of our loans so we have limited ability to increase the interest rate on our loans made in those jurisdictions.",
+     "Interest expense was $345 million in the third quarter of 2026, up 8% from $320 million in the prior year quarter, due to an increase in average debt to support our receivables growth and a higher average cost of funds."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 8-K; any effect on growth is not stated.",
-    "claim": "A prospective bank subsidiary is a possible future funding and product channel. Regulators approved OneMain Bank subject to customary conditions, and it must complete its organization plan and meet regulatory requirements before opening about a year out.",
+    "basis": "Inferred from Q3 2026 Form 10-Q MD&A on origination structure and FY 2025 Form 10-K credit card allowance data.",
+    "claim": "Continued BrightWay credit card growth depends on maintaining the third-party bank partnership that originates the cards and managing credit risk on unsecured cards carrying a 22.34% allowance ratio.",
     "facts": [
-     "P8"
+     "P3",
+     "P5"
     ],
     "quotes": [
-     "OneMain Bank will be required to complete its organization plan and satisfy applicable regulatory requirements before opening for business."
+     "BrightWay credit cards are originated through a third-party bank partner from which we purchase the receivable balances.",
+     "Allowance ratio | 11.12% | 22.34% | N/A | 11.54%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited items (FY 2025 Form 10-K Risk Factors and December 1, 2026 news report).",
+    "claim": "Sustaining lending and optional-product growth requires avoiding regulatory restrictions or enforcement penalties that limit product offerings, as OneMain faces most of a lawsuit brought by 13 U.S. state attorneys general over add-on products.",
+    "facts": [
+     "P2",
+     "N1"
+    ],
+    "quotes": [
+     "Such actions could subject us to civil money penalties, customer remediation, and increased compliance costs, as well as damage our reputation and brand and could limit or prohibit our ability to offer certain products and services or engage in certain business practices.",
+     "A federal judge said on Tuesday OneMain must face most of a lawsuit by 13 US state attorneys general who accused the subprime ..."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item (FY 2025 Form 10-K Risk Factors).",
+    "claim": "Continued digital and multi-channel growth requires keeping pace with financial technology changes while preventing cyber-attacks or system disruptions that could impair loan origination and servicing.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "We may not be able to effectively implement new technology-driven products and services as quickly as some of our competitors or be successful in marketing these products and services to our existing and new customers.",
+     "These kinds of cyber-attacks and the challenges described herein, or a series of smaller attacks in the aggregate, could impair our ability to offer and process our loans, provide customer service, perform collections or other necessary business activities, and maintain our operations, which could result in a loss of customer business, negative impact to our brand and reputation, subject us to regulatory scrutiny, or expose us to civil litigation and possible financial liability, or otherwise have a material adverse effect on our financial condition and results of operations."
     ],
     "support": "supported"
    }
   ],
   "material_events": [
    {
-    "basis": "Stated in the 8-K Item 8.01 text and the attached press release.",
-    "claim": "The Utah Department of Financial Institutions and the FDIC approved, subject to customary conditions, OneMain's applications to establish OneMain Bank, a Utah state-chartered, FDIC-insured industrial bank subsidiary. The bank must complete its organization plan and meet regulatory requirements before it can open.",
+    "basis": "Stated in [N1], whose source is a press report rather than a company filing; the report states only 'on Tuesday' without a calendar date in the body text and is truncated.",
+    "claim": "A federal judge ruled that OneMain must face most of a lawsuit by 13 US state attorneys general concerning add-ons for subprime borrowers.",
     "facts": [
-     "P8"
+     "N1"
     ],
     "quotes": [
-     "OneMain Bank will be required to complete its organization plan and satisfy applicable regulatory requirements before opening for business."
+     "OneMain must face US states\u2019 claims over add-ons for subprime borrowers.",
+     "A federal judge said on Tuesday OneMain must face most of a lawsuit by 13 US state attorneys general who accused the subprime ..."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-Q MD&A Recent Developments section.",
-    "claim": "OMFC issued $600 million of 7.125% Senior Notes due 2034. The 10-Q lists this as a recent development in unsecured debt.",
+    "basis": "Stated in the Form 8-K (Item 8.01 and Exhibit 99.1) [P8].",
+    "claim": "OneMain Holdings, Inc. announced that the UDFI and the FDIC approved, subject to customary conditions, its applications to establish and insure deposits at OneMain Bank, a Utah state-chartered industrial bank subsidiary.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "On November 17, 2026, OneMain Holdings, Inc. (the \u201cCompany\u201d) announced that the Utah Department of Financial Institutions (the \u201cUDFI\u201d) and the Federal Deposit Insurance Corporation (the \u201cFDIC\u201d) have approved, subject to customary conditions, the Company\u2019s applications to establish a Utah state-chartered and FDIC-insured industrial bank, OneMain Bank.",
+     "When it opens in approximately one year, OneMain Bank will build on OneMain\u2019s core strengths by offering personal loans, auto finance and credit cards to hardworking Americans nationwide."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Form 8-K (Item 7.01 and Exhibit 99.1) [P7], [P9].",
+    "claim": "OneMain declared a quarterly dividend of $1.05 per share on its common stock.",
+    "facts": [
+     "P7",
+     "P9"
+    ],
+    "quotes": [
+     "On October 30, 2026, OneMain declared a quarterly dividend of $1.05 per share, payable on November 13, 2026, to record holders of the Company's common stock as of the close of business on November 9, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Form 10-Q MD&A [P5].",
+    "claim": "OMFC issued $600 million aggregate principal amount of 7.125% Senior Notes due 2034.",
     "facts": [
      "P5"
     ],
@@ -1027,180 +1367,654 @@
      "On August 20, 2026, OMFC issued a total of $600 million aggregate principal amount of 7.125% Senior Notes due 2034."
     ],
     "support": "supported"
+   },
+   {
+    "basis": "Stated in the Form 10-K MD&A [P3] and Form 10-Q MD&A [P5].",
+    "claim": "OMFC paid a net aggregate amount of $436 million, inclusive of accrued interest and premium, to complete the full redemption of its remaining 7.125% Senior Notes due 2026.",
+    "facts": [
+     "P3",
+     "P5"
+    ],
+    "quotes": [
+     "On January 15, 2026, OMFC paid a net aggregate amount of $436 million, inclusive of accrued interest and premium, to complete the redemption of its 7.125% Senior Notes due 2026.",
+     "On December 16, 2025, OMFC issued a notice of full redemption of the remaining 7.125% Senior Notes due 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Form 10-K MD&A [P3].",
+    "claim": "OMFC issued $1.0 billion aggregate principal amount of 6.750% Senior Notes due 2033.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "On December 18, 2025, OMFC issued a total of $1.0 billion aggregate principal amount of 6.750% Senior Notes due 2033."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Form 10-K MD&A [P3].",
+    "claim": "The OMH Board authorized a stock repurchase program allowing repurchases of up to $1.0 billion of OMH's outstanding common stock, replacing the previous share repurchase program.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "On October 23, 2025, the Board authorized a stock repurchase program that replaces and supersedes our previous share repurchase program, which allows us to repurchase up to $1.0 billion of OMH\u2019s outstanding common stock, excluding fees, commissions, excise taxes, and other expenses related to the repurchases."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Form 10-K MD&A [P3].",
+    "claim": "OMFC issued $800 million aggregate principal amount of 6.500% Senior Notes due 2033.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "On September 17, 2025, OMFC issued a total of $800 million aggregate principal amount of 6.500% Senior Notes due 2033."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Form 10-K MD&A [P3].",
+    "claim": "OMFC paid a net aggregate amount of $719 million, inclusive of accrued interest and premium, to complete the redemption of its 9.000% Senior Notes due 2029.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "On August 28, 2025, OMFC paid a net aggregate amount of $719 million, inclusive of accrued interest and premium, to complete the redemption of its 9.000% Senior Notes due 2029."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Form 10-K MD&A [P3].",
+    "claim": "OMFC issued $750 million aggregate principal amount of 6.125% Senior Notes due 2030.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "On August 12, 2025, OMFC issued a total of $750 million aggregate principal amount of 6.125% Senior Notes due 2030."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Form 10-K MD&A [P3].",
+    "claim": "OMFC paid a net aggregate amount of $822 million, inclusive of accrued interest and premium, to complete a partial redemption of its 7.125% Senior Notes due 2026.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "On June 27, 2025, OMFC paid a net aggregate amount of $822 million, inclusive of accrued interest and premium, to complete a partial redemption of its 7.125% Senior Notes due 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Form 10-K MD&A [P3].",
+    "claim": "OMFC issued $800 million aggregate principal amount of 7.125% Senior Notes due 2032.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "On June 11, 2025, OMFC issued a total of $800 million aggregate principal amount of 7.125% Senior Notes due 2032."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Form 10-K MD&A [P3].",
+    "claim": "Christopher A. Halmy was elected to the OMH Board of Directors.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "On June 10, 2025, Christopher A. Halmy was elected to the OMH Board of Directors."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Form 10-K MD&A [P3].",
+    "claim": "Andrew D. Macdonald was elected to the OMH Board of Directors.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "On March 17, 2025, Andrew D. Macdonald was elected to the OMH Board of Directors."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Form 10-K MD&A [P3].",
+    "claim": "OMFC issued $600 million aggregate principal amount of 6.750% Senior Notes due 2032.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "On March 13, 2025, OMFC issued a total of $600 million aggregate principal amount of 6.750% Senior Notes due 2032."
+    ],
+    "support": "supported"
    }
   ],
   "risks": [
    {
-    "basis": "The provision figures are stated in the cited items. The mechanism is inferred from the 10-K risk factors.",
-    "claim": "Credit costs rose in the third quarter of 2026: the provision for finance receivable losses was $615 million, up from $488 million a year earlier. This weighs on a customer base the 10-K describes as primarily nonprime borrowers.",
+    "basis": "Stated in [N1] for the federal ruling on the 13-state lawsuit and in [P2] for state attorney general enforcement risks.",
+    "claim": "A federal judge ruled that OneMain must face most of a lawsuit by 13 US state attorneys general over add-ons for subprime borrowers, and state enforcement actions could lead to penalties, remediation, compliance costs, or product restrictions.",
     "facts": [
-     "P7",
-     "F2",
+     "N1",
      "P2"
     ],
     "quotes": [
-     "The provision for finance receivable losses was $615 million in the third quarter of 2026, up from $488 million compared to the prior year period."
+     "OneMain must face US states\u2019 claims over add-ons for subprime borrowers.",
+     "We are also subject to potential enforcement, supervisions, and other actions that may be brought by state attorneys general or other state enforcement authorities and other governmental agencies.",
+     "Such actions could subject us to civil money penalties, customer remediation, and increased compliance costs, as well as damage our reputation and brand and could limit or prohibit our ability to offer certain products or services or engage in certain business practices."
     ],
-    "support": "supported"
+    "support": "quote_not_found"
    },
    {
-    "basis": "The figures are stated in the release. The cause is inferred from the provision and expense lines.",
-    "claim": "Third-quarter 2026 C&I adjusted earnings fell year on year: adjusted pretax income was $232 million against $303 million, and adjusted diluted EPS was $1.51 against $1.90.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "Adjusted earnings per diluted share were $1.51 for the third quarter of 2026, compared to $1.90 in the prior year quarter."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "The debt and leverage figures are stated. The rupture mechanism comes from the 10-K risk-factor language, and its likelihood is not assessed in the evidence.",
-    "claim": "The company relies heavily on debt funding. Long-term debt was 24,074 (table in millions) at September 30, 2026, up from 22,694 (table in millions) at December 31, 2025, and net leverage was 5.5x. The 10-K warns that acceleration of debt could threaten its ability to continue as a going concern.",
-    "facts": [
-     "F1",
-     "P7",
-     "P4"
-    ],
-    "quotes": [
-     "Such an acceleration of our debt would have a material adverse effect on our liquidity and our ability to continue as a going concern."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "The interest figures are stated. The margin-squeeze mechanism is described in the 10-K risk factors.",
-    "claim": "Funding costs are rising: third-quarter interest expense was $345 million, up 8% from $320 million, from higher average debt and a higher average cost of funds.",
-    "facts": [
-     "P7",
-     "F2"
-    ],
-    "quotes": [
-     "Interest expense was $345 million in the third quarter of 2026, up 8% from $320 million in the prior year quarter, due to an increase in average debt to support our receivables growth and a higher average cost of funds."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-K risk factors. No specific action is evidenced.",
-    "claim": "The 10-K says the business is subject to regular examination and potential enforcement by state and federal regulators, which could bring penalties, remediation, and limits on products.",
+    "basis": "Stated in [P2].",
+    "claim": "Regulators may prohibit OneMain's insurance companies from providing collateral protection insurance to its lending operations, and regulatory examinations could require policy changes, fines, or customer reimbursements.",
     "facts": [
      "P2"
     ],
     "quotes": [
-     "Our operations are subject to regular examination by state regulators and U.S. federal and foreign regulators."
+     "Because our customers do not directly agree to the amount charged for collateral protection at the time it is purchased, regulators may in the future prohibit our insurance companies from providing this insurance to our lending operations.",
+     "These examinations may require us to change our policies or practices, pay monetary fines, or make reimbursements to customers."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 8-K. The delay risk is inferred from the conditions.",
-    "claim": "The newly approved OneMain Bank industrial-bank charter is still conditional and not yet operating: it opens in about one year and must complete its organization plan and meet regulatory requirements first.",
+    "basis": "Stated in [P2] for nonprime borrower sensitivity and in [P7] for third-quarter 2026 provisions and segment earnings.",
+    "claim": "OneMain's nonprime borrowers are more severely affected by adverse economic conditions, and a higher provision for finance receivable losses of $615 million in the third quarter of 2026 versus $488 million in the prior year quarter contributed to C&I adjusted net income falling to $174 million from $227 million.",
     "facts": [
-     "P8"
-    ],
-    "quotes": [
-     "OneMain Bank will be required to complete its organization plan and satisfy applicable regulatory requirements before opening for business."
-    ],
-    "support": "supported"
-   }
-  ],
-  "thesis_change": [],
-  "unresolved_questions": [
-   {
-    "basis": "stated in P7 for the driver; the missing split is inferred from the absence of an allowance roll-forward in the packet",
-    "claim": "The Q3 provision was $615 million against $488 million a year earlier, and management attributes the $146 million allowance increase to receivables growth. It is not clear how much of the provision rise comes from growth and how much from a weaker loss outlook or changed macro assumptions.",
-    "facts": [
-     "F2",
+     "P2",
      "P7"
     ],
     "quotes": [
-     "During the third quarter of 2026, the allowance for finance receivable losses increased $146 million driven by receivables growth."
+     "Moreover, our customers are primarily nonprime borrowers, who have historically been more likely to be affected, or more severely affected, by adverse macroeconomic conditions than prime borrowers.",
+     "The provision for finance receivable losses was $615 million in the third quarter of 2026, up from $488 million compared to the prior year period.",
+     "C&I adjusted pretax income was $232 million and adjusted net income was $174 million for the third quarter of 2026, compared to $303 million and $227 million, respectively, in the prior year quarter."
     ],
     "support": "supported"
    },
    {
-    "basis": "inferred from the quarterly ratios in P7; no seasonality analysis is in the packet",
-    "claim": "The consumer loan net charge-off ratio fell to 6.89% in Q3 from 7.77% in Q2, but it is above the 6.67% of Q3 2025. It is unclear whether the Q3 drop is seasonal or a lasting improvement in credit.",
+    "basis": "Stated in [P4] for acceleration and going-concern risk, [P7] for principal debt and secured share, and [F1] for balance sheet debt and equity.",
+    "claim": "With $24.4 billion of principal debt outstanding (52% secured) and 24,074 (table in millions) in carrying long-term debt against 3,391 (table in millions) of equity, a debt default or acceleration without available third-party financing could create substantial doubt about OneMain's ability to continue as a going concern.",
     "facts": [
-     "P7"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred from receivable balances in P7 and the year-end card delinquency data in P3; Q3 2026 card credit metrics are not in the packet",
-    "claim": "Credit card receivables grew to $1,383 million from $834 million a year earlier (table in millions). The 10-K showed higher delinquency and allowance ratios for cards than for consumer loans, and the packet does not show how newer card cohorts are performing.",
-    "facts": [
-     "P7",
-     "P3"
-    ],
-    "quotes": [],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "inferred from F3 and the leverage table in P7; no remaining authorization or forward plan is stated in the packet",
-    "claim": "Share repurchases were 173 (table in millions) in the nine months against 70 a year earlier, while net leverage was 5.5x and receivables kept growing. The evidence does not say how much of the $1.0 billion authorization remains or whether the pace of capital return will continue.",
-    "facts": [
-     "F3",
-     "P7",
-     "P3"
-    ],
-    "quotes": [],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "stated in P7 for the balances; the missing maturity detail is inferred from the omitted MD&A text",
-    "claim": "Principal debt was $24.4 billion, 52% of it secured. The packet does not show the maturity schedule, covenant headroom or refinancing needs.",
-    "facts": [
-     "P7",
+     "P4",
      "F1",
-     "P4"
+     "P7"
     ],
     "quotes": [
+     "An event of default or declaration of acceleration under one of our existing debt agreements could also result in an event of default and declaration of acceleration under certain of our other existing debt agreements.",
+     "In the event of such an occurrence, if third-party financing is not available, our liquidity could be materially adversely affected, and as a result, substantial doubt could exist about our ability to continue as a going concern.",
      "As of September 30, 2026, the Company had principal debt balances outstanding of $24.4 billion, 52% of which was secured."
     ],
     "support": "supported"
    },
    {
-    "basis": "inferred from the note reference in F1; the note text is not in the packet",
-    "claim": "The balance sheet carries a Contingencies note (Note 12), but the packet does not include its content. It cannot be determined whether any legal or regulatory matter is material.",
+    "basis": "Stated in [P2] and [P7].",
+    "claim": "OneMain's fixed-rate finance receivables decline in value if interest rates rise, and a higher average cost of funds plus debt growth increased third-quarter 2026 interest expense by 8% to $345 million from $320 million while rate caps in some jurisdictions limit loan repricing.",
     "facts": [
+     "P2",
+     "P7"
+    ],
+    "quotes": [
+     "Moreover, our finance receivables are fixed-rate and generally decline in value if interest rates increase.",
+     "Our yield, as well as our cash flows from operations and results of operations, could be materially and adversely affected if we are unable to increase the interest rates charged on new loans to offset any increases in our cost of funds.",
+     "Interest expense was $345 million in the third quarter of 2026, up 8% from $320 million in the prior year quarter, due to an increase in average debt to support our receivables growth and a higher average cost of funds."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in [P2] for estimation and regulatory non-oversight risk and in [F1] for September 30, 2026 balances.",
+    "claim": "OneMain's allowance for finance receivable losses of (3,069) (table in millions) on 26,273 (table in millions) of net finance receivables is a critical accounting estimate not overseen by state or federal regulators, and actual losses exceeding it would hurt results.",
+    "facts": [
+     "P2",
      "F1"
     ],
     "quotes": [
+     "Our allowance for finance receivable losses is an estimate, and if actual finance receivable losses are materially greater than our allowance for finance receivable losses, our results of operations could be adversely affected.",
+     "Neither state regulators nor federal regulators oversee our allowance for finance receivable losses."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in [P2].",
+    "claim": "OneMain states its security measures vary in maturity across the business and some peers may have more mature cybersecurity programs, exposing tens of millions of customer PII records, digital operations, and third-party services to breaches or disruptions.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Our security measures vary in maturity across the business, and some of our peers may have more mature cybersecurity programs, which could impact our ability to market and sell our products and services.",
+     "Any failure, interruption, breakdown, noncompliance, or breach in our cybersecurity measures or controls, policies, or procedures could result in reputational harm, disruption of our customer relationships, litigation or regulatory enforcement, or in our inability to originate, process, and service our finance receivable products, any of which could have a material adverse effect on our financial condition, results of operations, and liquidity."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in [P2] for repurchase/indemnification terms, [F1] for VIE loan balances, and [F3] for nine-month receivable sale proceeds.",
+    "claim": "OneMain faces repurchase or indemnification obligations for material breaches of representations and warranties on sold or securitized loans, including $14.7 billion of consolidated VIE loans at September 30, 2026 and 1,118 (table in millions) in nine-month receivable sale proceeds.",
+    "facts": [
+     "P2",
+     "F1",
+     "F3"
+    ],
+    "quotes": [
+     "While our sale and securitization documents vary, they generally contain customary provisions that may require us to repurchase finance receivables if there is a breach of representations and warranties concerning the quality and characteristics of the finance receivables and such breach is material and adverse to the purchasers.",
+     "Our maximum exposure to repurchases or our indemnification obligations under our representations and warranties could include the current unpaid balance of all finance receivables that we have sold or securitized, and which are not subject to settlement agreements with purchasers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in [P8].",
+    "claim": "UDFI and FDIC approvals to establish OneMain Bank are subject to customary conditions, and the bank subsidiary must complete its organization plan and satisfy regulatory requirements before opening.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "The UDFI\u2019s and FDIC\u2019s approvals are subject to customary conditions.",
+     "OneMain Bank will be required to complete its organization plan and satisfy applicable regulatory requirements before opening for business."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in [P2] for reserve and distribution-dependence risks and in [F1] for the September 30, 2026 liability balance.",
+    "claim": "OneMain's insurance subsidiaries depend predominantly on its lending operations for product distribution and hold 530 (table in millions) in insurance claims and policyholder liabilities that are difficult to predict and may exceed reserves.",
+    "facts": [
+     "P2",
+     "F1"
+    ],
+    "quotes": [
+     "Insurance claims and policyholder liabilities are difficult to predict and may exceed the related reserves set aside for claims (losses) and associated expenses for claims adjudication (loss adjustment expenses).",
+     "Moreover, our insurance companies are predominately dependent on our lending operations as the primary source of business and product distribution.",
+     "If our lending operations discontinue offering insurance products, our insurance operations would need to find an alternate distribution partner for their products, of which there can be no assurance."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in [P2] for impairment risk and in [F1] for September 30, 2026 carrying balances.",
+    "claim": "OneMain carries 1,474 (table in millions) of goodwill and 278 (table in millions) of other intangible assets against 3,391 (table in millions) of shareholders' equity, exposing profitability to impairment write-downs if fair values fall below carrying amounts.",
+    "facts": [
+     "P2",
+     "F1"
+    ],
+    "quotes": [
+     "If the carrying amount of goodwill and other intangible assets exceeds the fair value, an impairment loss is recognized in an amount equal to that excess.",
+     "There can be no assurance that our future evaluations of goodwill and other intangible assets will not result in findings of impairments and related write-downs, which may have a material adverse effect on our financial condition and results of operations."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in [P2].",
+    "claim": "OneMain faces intense consumer-finance competition from rivals that may hold greater resources, lower cost of funds, and faster technology-driven product deployment.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Some competitors may also have a lower cost of funds and access to funding sources that may not be available to us.",
+     "We may not be able to effectively implement new technology-driven products and services as quickly as some of our competitors or be successful in marketing these products and services to our existing and new customers."
+    ],
+    "support": "supported"
+   }
+  ],
+  "thesis_change": [
+   {
+    "basis": "Stated in the cited item N1, whose source is a press report; inferred as unknown for G1 because N1 does not mention receivables or loan demand.",
+    "claim": "The post-cutoff press report addresses a state attorneys general lawsuit over add-ons for subprime borrowers and does not address receivables growth, borrower credit demand, or loan underwriting.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [
+     "OneMain must face US states\u2019 claims over add-ons for subprime borrowers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item N1, whose source is a press report; inferred as unknown for G2 because N1 does not mention interest income or yield.",
+    "claim": "The post-cutoff press report addresses a state attorneys general lawsuit over add-ons and does not address interest income growth or portfolio yield.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [
+     "OneMain must face US states\u2019 claims over add-ons for subprime borrowers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item N1, whose source is a press report; inferred as unknown for G3 because N1 does not mention originations or credit discipline.",
+    "claim": "The post-cutoff press report addresses a state attorneys general lawsuit over add-ons and does not address consumer loan origination volume, application flow, or approval rates.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [
+     "OneMain must face US states\u2019 claims over add-ons for subprime borrowers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item N1, whose source is a press report; inferred as unknown for G4 because N1 does not mention credit cards.",
+    "claim": "The post-cutoff press report addresses a state attorneys general lawsuit over add-ons and does not address credit card account growth, card receivables, or the third-party bank partner arrangement.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [
+     "OneMain must face US states\u2019 claims over add-ons for subprime borrowers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item N1, whose source is a press report; inferred as unknown for G5 because N1 does not mention auto finance.",
+    "claim": "The post-cutoff press report addresses a state attorneys general lawsuit over add-ons and does not address auto finance receivables or the dealer origination network.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [
+     "OneMain must face US states\u2019 claims over add-ons for subprime borrowers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item N1, whose source is a press report; inferred as unknown for G6 because N1 does not mention debt or liquidity.",
+    "claim": "The post-cutoff press report addresses a state attorneys general lawsuit over add-ons and does not address debt balances, secured funding mix, undrawn facilities, or unencumbered receivables.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [
+     "OneMain must face US states\u2019 claims over add-ons for subprime borrowers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item N1, whose source is a press report; inferred as unknown for G7 because N1 does not mention credit losses or provisions.",
+    "claim": "The post-cutoff press report addresses a state attorneys general lawsuit over add-ons and does not address credit losses, loss provisions, or net income.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [
+     "OneMain must face US states\u2019 claims over add-ons for subprime borrowers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item N1, whose source is a press report; inferred as unknown for G8 because N1 does not address revenue lines or dollar amounts.",
+    "claim": "The post-cutoff press report reports a state attorneys general lawsuit over add-ons for subprime borrowers, without specifying whether those add-ons affect other revenues or quantifying any financial impact.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [
+     "OneMain must face US states\u2019 claims over add-ons for subprime borrowers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item N1, whose source is a press report; inferred as unknown for G9 because N1 does not mention capital generation.",
+    "claim": "The post-cutoff press report addresses a state attorneys general lawsuit over add-ons and does not address capital generation, dividends, or buyback capacity.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [
+     "OneMain must face US states\u2019 claims over add-ons for subprime borrowers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item N1, whose source is a press report; inferred as unknown for G10 because N1 does not mention share repurchases or EPS.",
+    "claim": "The post-cutoff press report addresses a state attorneys general lawsuit over add-ons and does not address share repurchases, share counts, or diluted earnings per share.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [
+     "OneMain must face US states\u2019 claims over add-ons for subprime borrowers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item N1, whose source is a press report; inferred as unknown for G11 because N1 does not mention OneMain Bank.",
+    "claim": "The post-cutoff press report addresses a state attorneys general lawsuit over add-ons and does not address OneMain Bank's conditional regulatory approval or opening timeline.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [
+     "OneMain must face US states\u2019 claims over add-ons for subprime borrowers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item N1, whose source is a press report; inferred as unknown for R1 because N1 does not mention loan loss provisions.",
+    "claim": "The post-cutoff press report addresses a state attorneys general lawsuit over add-ons for subprime borrowers and does not address the provision for finance receivable losses or credit cost trends.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [
+     "OneMain must face US states\u2019 claims over add-ons for subprime borrowers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item N1, whose source is a press report; inferred as unknown for R2 because N1 does not mention segment earnings.",
+    "claim": "The post-cutoff press report addresses a state attorneys general lawsuit over add-ons and does not address Consumer and Insurance segment adjusted pretax income or adjusted diluted EPS.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [
+     "OneMain must face US states\u2019 claims over add-ons for subprime borrowers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item N1, whose source is a press report; inferred as unknown for R3 because N1 does not mention debt or leverage.",
+    "claim": "The post-cutoff press report addresses a state attorneys general lawsuit over add-ons and does not address long-term debt balances, net leverage, or debt acceleration risk.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [
+     "OneMain must face US states\u2019 claims over add-ons for subprime borrowers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item N1, whose source is a press report; inferred as unknown for R4 because N1 does not mention interest expense or funding costs.",
+    "claim": "The post-cutoff press report addresses a state attorneys general lawsuit over add-ons and does not address interest expense or cost of funds.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [
+     "OneMain must face US states\u2019 claims over add-ons for subprime borrowers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2 (10-K filing) and N1 (whose source is a press report).",
+    "claim": "While the 10-K described potential enforcement actions by state attorneys general, the post-cutoff press report states that a federal judge ruled OneMain must face most of a lawsuit brought by 13 US state attorneys general over add-ons for subprime borrowers.",
+    "facts": [
+     "P2",
+     "N1"
+    ],
+    "quotes": [
+     "We are also subject to potential enforcement, supervisions, and other actions that may be brought by state attorneys general or other state enforcement authorities and other governmental agencies.",
+     "OneMain must face US states\u2019 claims over add-ons for subprime borrowers.",
+     "A federal judge said on Tuesday OneMain must face most of a lawsuit by 13 US state attorneys general who accused the subprime ..."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item N1, whose source is a press report; inferred as unknown for R6 because N1 does not mention OneMain Bank.",
+    "claim": "The post-cutoff press report addresses a state attorneys general lawsuit over add-ons and does not address OneMain Bank's conditional charter approval or organization plan.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [
+     "OneMain must face US states\u2019 claims over add-ons for subprime borrowers."
+    ],
+    "support": "supported"
+   }
+  ],
+  "unresolved_questions": [
+   {
+    "basis": "Stated in N1 that a federal judge ruled OneMain must face most of a lawsuit by 13 US state attorneys general, in P2 that state attorneys general actions can lead to civil money penalties and customer remediation, and in F1 that Contingencies are covered in omitted Note 12.",
+    "claim": "What specific legal claims, challenged add-on practices, and potential monetary penalties or injunctive remedies are involved in the lawsuit by 13 US state attorneys general that a federal judge ruled OneMain must face?",
+    "facts": [
+     "N1",
+     "F1",
+     "P2"
+    ],
+    "quotes": [
+     "OneMain must face US states\u2019 claims over add-ons for subprime borrowers.",
+     "We are also subject to potential enforcement, supervisions, and other actions that may be brought by state attorneys general or other state enforcement authorities and other governmental agencies.",
      "Contingencies (Note 12)"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P8 for the approval and conditions; economic effects are inferred as unknown from the absence of figures",
-    "claim": "OneMain Bank received approval subject to customary conditions and must still complete its organization plan. The evidence does not show the effect on funding cost, capital, expenses or the company's non-bank status.",
+    "basis": "Stated in P8 that UDFI and FDIC approvals are subject to customary conditions and completion of an organization plan; the specific terms and capital amounts reside in the regulatory orders and future filings not in this packet.",
+    "claim": "What specific conditions, regulatory capital requirements, and organization plan milestones did the UDFI and FDIC attach to their approval of OneMain Bank, and how much parent capital will be required before it opens?",
     "facts": [
      "P8"
     ],
     "quotes": [
+     "The UDFI\u2019s and FDIC\u2019s approvals are subject to customary conditions.",
      "OneMain Bank will be required to complete its organization plan and satisfy applicable regulatory requirements before opening for business."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5 that credit card receivables grew from $936 million to $1.4 billion and in P3 that credit cards had separate delinquency and allowance metrics at year-end, whereas P7 reports Q3 2026 delinquency and net charge-off ratios only for consumer loans and P5 is truncated before Credit Quality.",
+    "claim": "What were the delinquency ratios, net charge-offs, and allowance ratio specifically for the credit card portfolio as credit card net finance receivables expanded from $936 million to $1.4 billion?",
+    "facts": [
+     "P5",
+     "P7",
+     "P3"
+    ],
+    "quotes": [
+     "At September 30, 2026, we had approximately 1.5 million open credit card customer accounts, totaling $1.4 billion of net finance receivables, compared to approximately 1.1 million open credit card customer accounts, totaling $936 million of net finance receivables at December 31, 2025.",
+     "For credit cards, we accrue finance charges and fees until charge-off at 180 days contractually past due, at which point we reverse finance charges and fees previously accrued."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P7 that the GAAP allowance reached $3,069 (table in millions) following a $146 million quarterly increase and in P3 that expected credit losses depend on macroeconomic forecasts, while Q3 2026 forecast assumptions are omitted from P5.",
+    "claim": "What updated macroeconomic forecast assumptions and sensitivity ranges underlie the $3,069 (table in millions) allowance for finance receivable losses after the $146 million quarterly increase?",
+    "facts": [
+     "P7",
+     "P3",
+     "F1"
+    ],
+    "quotes": [
+     "During the third quarter of 2026, the allowance for finance receivable losses increased $146 million driven by receivables growth.",
+     "At December 31, 2025, our economic forecast used a reasonable and supportable period of 12 months."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P7 that principal debt totaled $24.4 billion with 52% secured and in P4 that debt agreements contain lien-limitation and cross-acceleration covenants, while P5 truncates before Liquidity and Capital Resources and debt footnotes are omitted.",
+    "claim": "What are the maturity schedule, interest rates, collateral terms, and restrictive covenant thresholds across OneMain's $24.4 billion of principal debt balances outstanding, 52% of which is secured?",
+    "facts": [
+     "P7",
+     "P4",
+     "P5",
+     "F1"
+    ],
+    "quotes": [
+     "As of September 30, 2026, the Company had principal debt balances outstanding of $24.4 billion, 52% of which was secured.",
+     "OMFC\u2019s indenture and certain of OMFC\u2019s notes contain a covenant that limits OMFC\u2019s and its subsidiaries\u2019 ability to create or incur liens."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in P2 that geographic concentrations are quantified in omitted Note 5 and that certain jurisdictions cap loan interest rates without quantifying the affected loan share.",
+    "claim": "Which states or geographic regions represent OneMain's largest concentrations of net finance receivables, and what portion of the loan portfolio is constrained by state maximum interest rate caps?",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "See Note 5 of the Notes to the Consolidated Financial Statements in Part II - Item 8 in this report for quantification of our largest concentrations of net finance receivables.",
+     "Some jurisdictions limit the maximum interest rate that we may charge on a certain population of our loans so we have limited ability to increase the interest rate on our loans made in those jurisdictions."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1 that OneMain uses deferments, modifications, and re-ages to bring delinquent accounts current and in P3 that modified finance receivable activity drives allowance fluctuations, without quantitative modification tables in the packet.",
+    "claim": "What volume of consumer loans received deferments, loan term modifications, or re-ages bringing delinquent accounts current, and what are the subsequent loss rates on those modified receivables?",
+    "facts": [
+     "P1",
+     "P3"
+    ],
+    "quotes": [
+     "After the re-age, the customer\u2019s account status is brought current.",
+     "The current delinquency status of our finance receivable portfolio, inclusive of recent borrower performance and loss performance, volume of our modified finance receivable activity, level and recoverability of collateral securing our finance receivable portfolio, portfolio mix, and the reasonable and supportable forecast of economic conditions are the primary drivers that can cause fluctuations in our allowance ratio from period to period."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2 that regulators may prohibit collateral protection insurance, in P7 that $268 million of cash is unavailable for general corporate purposes including at regulated insurance subsidiaries, and in P1 that insurance details are in omitted Note 11.",
+    "claim": "What share of insurance revenue comes from collateral protection insurance and other optional products, and what statutory capital requirements restrict dividend capacity at the regulated insurance subsidiaries holding part of the $268 million of unavailable cash?",
+    "facts": [
+     "P1",
+     "P2",
+     "P7"
+    ],
+    "quotes": [
+     "Because our customers do not directly agree to the amount charged for collateral protection at the time it is purchased, regulators may in the future prohibit our insurance companies from providing this insurance to our lending operations.",
+     "The Company had $936 million of cash and cash equivalents, which included $268 million of cash and cash equivalents held at regulated insurance subsidiaries or for other operating activities that are unavailable for general corporate purposes.",
+     "See Note 11 of the Notes to the Consolidated Financial Statements in Part II - Item 8 in this report for further information on our insurance business."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5 and P8 that BrightWay cards originate via an unnamed third-party bank partner while OneMain Bank plans to offer credit cards, and in P2 that sold and securitized receivables carry representation-and-warranty repurchase exposure without historical repurchase loss figures disclosed.",
+    "claim": "Who is the third-party bank partner originating BrightWay credit cards, how will OneMain Bank's planned card offering affect that partnership, and what is the historical repurchase claim rate on whole-loan sales and securitizations?",
+    "facts": [
+     "P1",
+     "P2",
+     "P5",
+     "P8"
+    ],
+    "quotes": [
+     "BrightWay credit cards are originated through a third-party bank partner from which we purchase the receivable balances.",
+     "Our maximum exposure to repurchases or our indemnification obligations under our representations and warranties could include the current unpaid balance of all finance receivables that we have sold or securitized, and which are not subject to settlement agreements with purchasers.",
+     "When it opens in approximately one year, OneMain Bank will build on OneMain\u2019s core strengths by offering personal loans, auto finance and credit cards to hardworking Americans nationwide."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3 that up to $1.0 billion was authorized in October 2025 and in F3 and P7 that share repurchases occurred in 2026, while the exact remaining dollar authorization and OneMain Bank capital impact are not disclosed.",
+    "claim": "How much repurchase capacity remains under the $1.0 billion stock repurchase program, and how will capital requirements for OneMain Bank affect future share repurchases and dividends?",
+    "facts": [
+     "P3",
+     "F3",
+     "P7",
+     "P8"
+    ],
+    "quotes": [
+     "On October 23, 2025, the Board authorized a stock repurchase program that replaces and supersedes our previous share repurchase program, which allows us to repurchase up to $1.0 billion of OMH\u2019s outstanding common stock, excluding fees, commissions, excise taxes, and other expenses related to the repurchases.",
+     "During the quarter, the Company repurchased approximately 538 thousand shares of common stock for $34 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in F1 that goodwill is 1,474 (table in millions) and other intangible assets are 278 (table in millions), and in P2 that goodwill and intangible details are in omitted Note 8.",
+    "claim": "What reporting-unit fair value headroom and valuation assumptions support the carrying value of 1,474 (table in millions) in goodwill and 278 (table in millions) in other intangible assets?",
+    "facts": [
+     "F1",
+     "P2"
+    ],
+    "quotes": [
+     "If the carrying amount of goodwill and other intangible assets exceeds the fair value, an impairment loss is recognized in an amount equal to that excess.",
+     "See Note 8 of the Notes to the Consolidated Financial Statements in Part II - Item 8 in this report for further information on goodwill and intangible assets."
     ],
     "support": "supported"
    }
   ]
  },
  "ticker": "OMF",
- "under_review": {
-  "headline": "OneMain must face US states\u2019 claims over add-ons for subprime borrowers",
-  "id": "a427f0449f82",
-  "since": "2026-12-01",
-  "why": "A federal judge ruled that OneMain must face most claims in a lawsuit by 13 U.S. state attorneys general over add-on products for subprime borrowers, escalating the state enforcement and product-restriction risk named in the analysis."
- },
- "upside": 0.2997683493817358,
+ "under_review": null,
+ "upside": 0.25243699699533106,
  "valuation": null,
- "value_base": 72.07380300615269,
- "value_bear": 56.86429061411401,
- "value_bull": 96.20507466638877,
+ "value_base": 69.44922047943345,
+ "value_bear": 51.44245638279879,
+ "value_bull": 108.1214750354119,
  "value_per_filed_share": {
-  "base": 72.07380300615269,
-  "bear": 56.86429061411401,
-  "bull": 96.20507466638877
+  "base": 69.44922047943345,
+  "bear": 51.44245638279879,
+  "bull": 108.1214750354119
  },
  "valued": true,
  "verdict": "BUY",
- "verdict_reason": "expected return +9.6 points a year against the required return over 3 years"
+ "verdict_reason": "expected return +9.7 points a year against the required return over 3 years"
 }
