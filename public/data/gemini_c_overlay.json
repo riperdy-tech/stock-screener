@@ -1,9 +1,9 @@
 {
- "count": 256,
+ "count": 257,
  "effort": "high",
- "fill_complete": false,
- "generated_at": "2026-12-02T01:30:51Z",
- "list_covered": 161,
+ "fill_complete": true,
+ "generated_at": "2026-12-02T01:38:31Z",
+ "list_covered": 162,
  "list_names": 162,
  "model": "claude-sonnet-5-5",
  "note": "Gemini reading of SEC filings in the place of the local model; values per share from code using Gemini's choices, where both seeds agree. Paper only, not investment advice.",
@@ -13038,6 +13038,57 @@
    "verdict_differs_at_alt_tax_rate": false,
    "verdict_reason": "expected return -21.8 points a year against the required return over 3 years"
   },
+  "TLS": {
+   "alpha_pts": null,
+   "analysis": "complete",
+   "based_on": {
+    "accepted": "2026-11-09T21:02:11.000Z",
+    "accepted_utc": "2026-11-10T02:02:11Z",
+    "accession": "0000320121-26-000043",
+    "decision_time": "2026-12-02T01:31:38Z",
+    "form": "10-Q",
+    "period": "2026-09-30"
+   },
+   "claims": 66,
+   "claims_supported": 65,
+   "date": "2026-12-02T01:31:38Z",
+   "family": "operating",
+   "flags": [
+    "The Board appointed Mark D. Griffin as President and CEO. John B. Wood moved to Executive Chairman.",
+    "A goodwill impairment of $14.9 million was recorded for the Secure Networks reporting unit in the fourth quarter of 2025.",
+    "The Information Assurance business secured $58 million of net new Xacta and professional services orders, which are forecast to generate about $20 million of revenue in 2027."
+   ],
+   "in_code_book": false,
+   "ke": null,
+   "loss_record": {
+    "cause": "operating_losses",
+    "explanation": "The continuing operations lost money from the operating line down: the FY2025 operating loss was $39.9 million, and interest expense was only $0.6 million, so financing cost did not cause it. The $14.9 million goodwill impairment and $1.5 million restructuring explain only part of the loss, and pretax losses recur in most years from 2021 to 2025. The filings name no divested or discontinued business.",
+    "label": "the continuing operations themselves lose money",
+    "quotes": [
+     {
+      "id": "P3",
+      "quote": "Operating loss | (39,881) | (55,873) | 15,992"
+     },
+     {
+      "id": "P3",
+      "quote": "Interest expense | (553) | (644) | 91"
+     }
+    ],
+    "version": "why_losses.v1 2026-11-18 WO_NC5"
+   },
+   "model": "claude-sonnet-5-5",
+   "news_count": 0,
+   "no_value_reason": "the filings show the continuing operations themselves losing money, so no value is given",
+   "pending_offer": null,
+   "qwen_book": null,
+   "release_truncated": [],
+   "screener_commit": "cd27769570fe258c1a70f40e7fdca89e1855c8b6",
+   "source": "screener list refresh",
+   "under_review": null,
+   "valued": false,
+   "verdict": "NO_CALL",
+   "verdict_reason": "the filings show the continuing operations themselves losing money, so no value is given"
+  },
   "TOP": {
    "alpha_pts": null,
    "analysis": "complete",
@@ -14775,7 +14826,7 @@
  "verdict_counts": {
   "AVOID": 79,
   "BUY": 66,
-  "NO_CALL": 92,
+  "NO_CALL": 93,
   "WATCH": 19
  },
  "verdict_rule": "Expected value = the bear, base and bull values weighted by the valuation's probabilities. BUY: its return over 3 years is 4 points a year or more above the required return, in both runs. WATCH: above zero. AVOID: zero or less. NO_CALL: not valued."
