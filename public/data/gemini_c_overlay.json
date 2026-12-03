@@ -1,9 +1,9 @@
 {
- "count": 257,
+ "count": 258,
  "effort": "high",
  "fill_complete": false,
- "generated_at": "2026-12-03T00:58:29Z",
- "list_covered": 162,
+ "generated_at": "2026-12-03T01:13:43Z",
+ "list_covered": 163,
  "list_names": 164,
  "model": "gemini-4-hydrogen-high",
  "note": "Gemini reading of SEC filings in the place of the local model; values per share from code using Gemini's choices, where both seeds agree. Paper only, not investment advice.",
@@ -1283,6 +1283,48 @@
    "valued": true,
    "verdict": "AVOID",
    "verdict_reason": "expected return -30.3 points a year against the required return over 3 years"
+  },
+  "ATEX": {
+   "alpha_pts": null,
+   "analysis": "complete",
+   "based_on": {
+    "accepted": "2026-11-10T21:06:33.000Z",
+    "accepted_utc": "2026-11-11T02:06:33Z",
+    "accession": "0001304492-26-000057",
+    "decision_time": "2026-12-03T00:58:56Z",
+    "form": "10-Q",
+    "period": "2026-09-30"
+   },
+   "claims": 79,
+   "claims_supported": 77,
+   "date": "2026-12-03T00:58:56Z",
+   "family": "operating",
+   "flags": [
+    "The FCC adopted the 2026 Report and Order expanding the 900 MHz broadband segment from 6 MHz to 10 MHz.",
+    "The Federal Communications Commission advanced a Notice of Proposed Rulemaking to modify its Supplemental Coverage from Space rules, including consideration of adding the 900 MHz band.",
+    "During fiscal 2026, Anterix transitioned from a predominantly lease-based model to a broader operating model covering spectrum acquisition, clearing, sales, leases, and recurring products and services."
+   ],
+   "in_code_book": false,
+   "ke": null,
+   "loss_record": {
+    "cause": "profit_in_newest_year",
+    "explanation": "",
+    "label": "operating income was at or below zero in 3 of the last 4 fiscal years; the newest year earned an operating profit, and the value rests on it",
+    "quotes": [],
+    "version": "thin_record.v1 2026-11-27"
+   },
+   "model": "gemini-4-hydrogen-high",
+   "news_count": 0,
+   "no_value_reason": "the cloud read's valuation inputs did not pass the code's checks, even after one repair, so no value is given",
+   "pending_offer": null,
+   "qwen_book": null,
+   "release_truncated": [],
+   "screener_commit": "be2e35ca89d5749a86c46e95e6c75bbd8b125184",
+   "source": "screener list refresh",
+   "under_review": null,
+   "valued": false,
+   "verdict": "NO_CALL",
+   "verdict_reason": "the cloud read's valuation inputs did not pass the code's checks, even after one repair, so no value is given"
   },
   "AVAL": {
    "alpha_pts": null,
@@ -14913,7 +14955,7 @@
  "verdict_counts": {
   "AVOID": 77,
   "BUY": 62,
-  "NO_CALL": 95,
+  "NO_CALL": 96,
   "WATCH": 23
  },
  "verdict_rule": "Expected value = the bear, base and bull values weighted by the valuation's probabilities. BUY: its return over 3 years is 4 points a year or more above the required return, in both runs. WATCH: above zero. AVOID: zero or less. NO_CALL: not valued."
