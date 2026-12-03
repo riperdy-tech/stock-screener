@@ -3,49 +3,33 @@
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
-  "accepted": "2026-08-26T22:05:50.000Z",
-  "accepted_utc": "2026-08-27T02:05:50Z",
-  "accession": "0001660134-26-000069",
-  "decision_time": "2026-11-26T23:51:06Z",
+  "accepted": "2026-12-01T23:07:02.000Z",
+  "accepted_utc": "2026-12-02T04:07:02Z",
+  "accession": "0001660134-26-000087",
+  "decision_time": "2026-12-03T16:20:58Z",
   "form": "10-Q",
-  "period": "2026-07-31"
+  "period": "2026-10-31"
  },
- "claims": 87,
- "claims_supported": 84,
- "date": "2026-11-26T23:51:06Z",
+ "claims": 103,
+ "claims_supported": 97,
+ "date": "2026-12-03T16:20:58Z",
  "family": "operating",
  "flags": [
-  "Okta paid off the remaining principal of its maturing convertible senior notes in cash, $350 million, during the quarter ended July 31, 2026. The convertible notes line on the balance sheet went from 350 to zero.",
-  "The board authorized a share repurchase program of up to $1 billion of Class A common stock, and the company repurchased common stock for 372 (table in millions) in the six months ended July 31, 2026, versus 0 in the prior-year period.",
-  "Director Emilie Choi resigned from the board, and the board appointed Helen Riley as an independent Class I director and Audit Committee member, effective September 18, 2026. The 8-K says the resignation was not due to a disagreement with the company."
+  "Emilie Choi provided notice of resignation as a Class I director from Okta's Board of Directors, effective that day and not resulting from any disagreement with the Company.",
+  "Okta's Board appointed Helen Riley as an independent Class I director and member of the Audit Committee.",
+  "Okta's Board authorized a stock repurchase program of up to $1 billion of outstanding Class A common stock."
  ],
  "in_code_book": false,
  "interest_from_filing": {
   "fy0": "2026-01-31",
   "kd_tagged": 0.006622516556291391,
-  "kd_used": 0.006622516556291391,
-  "printed": "4",
-  "quote": "Interest expense | $(4) | $(5) | $1 | (34)%",
-  "quotes": [
-   {
-    "id": "P3",
-    "quote": "Interest expense | $(4) | $(5) | $1 | (34)%"
-   },
-   {
-    "id": "P3",
-    "quote": "Interest and other, net consists of interest expense, which primarily includes amortization of debt issuance costs and contractual interest expense for our convertible senior notes"
-   }
-  ],
-  "scale": "millions",
-  "status": "used",
+  "status": "cannot_tell",
   "tagged_value": 4000000.0,
-  "value": 4000000.0,
   "version": "interest_from_filing.v1 2026-11-18 WO_NC8",
-  "what": "Interest expense",
-  "why": "The tagged 4,000,000 is the same $4 million interest expense the 10-K reports, which it says consists of amortization of debt issuance costs and contractual interest on the convertible senior notes, so the 0.66% ratio probably comes from a wrong debt denominator (858 million is the January 31, 2026 cash and equivalents balance in F1, not debt)."
+  "why": "The tagged 4,000,000 figure matches the $4 million Interest expense line in the 10-K Item 7 MD&A, which states that interest expense primarily includes amortization of debt issuance costs and contractual interest expense for the convertible senior notes, while the provided evidence lacks the 10-K financial statement footnotes needed to isolate the interest on borrowings alone."
  },
  "ke": null,
- "model": "claude-sonnet-5-5",
+ "model": "gemini-4-hydrogen-high",
  "news": [
   {
    "day": "2026-12-02",
@@ -169,47 +153,110 @@
  "pending_offer": null,
  "qwen_book": null,
  "release_truncated": [],
- "screener_commit": "6e1ae39647d91b93fdd83ac4d160ef14b62b0d6c",
- "source": "on request (method_changed)",
+ "screener_commit": "be2e35ca89d5749a86c46e95e6c75bbd8b125184",
+ "source": "new filing (new_filing:10-Q:0001660134-26-000087)",
  "tasks": {
   "business_model": [
    {
-    "basis": "Stated in the 10-K business description.",
-    "claim": "Okta sells cloud identity software through two platforms, the Okta Platform and the Auth0 Platform, covering workforce identity and customer identity.",
+    "basis": "Stated directly in [P1] Item 1 Business and [P4] Item 2 MD&A.",
+    "claim": "Okta sells cloud-based identity management solutions through the Okta Platform (workforce and customer identity) and the developer-centric Auth0 Platform (customer- and citizen-facing applications).",
     "facts": [
-     "P1"
+     "P1",
+     "P4"
     ],
     "quotes": [
-     "We are the leading independent identity partner."
+     "Our platforms are traditionally used by organizations in two distinct ways: \u201cworkforce identity\u201d, supported by our Okta Platform, to manage and secure employees, contractors and partners; and \u201ccustomer identity\u201d, supported by both our Okta Platform and Auth0 Platform, to secure customers.",
+     "The Auth0 Platform is developer-centric and enables companies, nonprofits and governmental agencies to rapidly embed secure, extensible identity management into customer- and citizen-facing cloud, mobile, and web applications."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K.",
-    "claim": "Customers are organizations of all sizes, from large enterprises to small businesses, universities, nonprofits and government agencies. The 10-K counts more than 20,000 of them.",
+    "basis": "Stated directly in [P1] and [P4].",
+    "claim": "Okta's product portfolio spans access management, identity security, and identity governance and administration, and is expanding to cover non-human identities and AI agents.",
     "facts": [
-     "P1"
+     "P1",
+     "P4"
     ],
     "quotes": [
-     "As of January 31, 2026, more than 20,000 customers across nearly every industry used our solutions to secure and manage identities around the world."
+     "Our portfolio of product offerings and services is designed to manage and secure identity for people, NHIs and, increasingly, AI agents.",
+     "We are expanding these capabilities to include AI agents through product offerings that are currently available or under development."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K MD&A and results table.",
-    "claim": "Revenue is almost entirely subscription: $2,855 (table in millions) of $2,919 (table in millions) total revenue in fiscal 2026, or approximately 98%. Professional services are the small remainder.",
+    "basis": "Stated directly in [P3] and [P4].",
+    "claim": "Okta operates a SaaS business model generating revenue primarily from multi-year cloud subscriptions invoiced annually in advance, which constituted approximately 98% of total revenue in fiscal 2026 and 98% in the nine months ended October 31, 2026.",
     "facts": [
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "We employ a SaaS business model and generate revenue primarily by selling multi-year subscriptions to our cloud-based offerings.",
+     "Our revenue is relatively predictable as a result of our subscription-based business model, which constituted approximately 98% of total revenue for fiscal 2026.",
+     "Our revenue is relatively predictable as a result of our subscription-based business model, which constituted 98% of total revenue for the nine months ended October 31, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in [P4], with revenue figures reported in [P3] (fiscal 2026) and [F2] / [P4] (nine months ended October 31, 2026).",
+    "claim": "Okta also generates revenue from professional services and other offerings\u2014including implementation, application configuration, system integration, and training\u2014which totaled 64 (table in millions) in fiscal 2026 and 42 (table in millions) in the nine months ended October 31, 2026.",
+    "facts": [
+     "F2",
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "Professional services revenue includes fees from assisting customers in implementing and optimizing the use of our solutions.",
+     "We generally invoice customers as the work is performed for time-and-materials arrangements, and up front for fixed fee arrangements."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in [P1] and [P3].",
+    "claim": "Okta sells globally to enterprises, small- and medium-sized businesses, universities, nonprofits, and government agencies, serving more than 20,000 customers and 5,100 customers with ACV above $100,000 as of January 31, 2026.",
+    "facts": [
+     "P1",
      "P3"
     ],
     "quotes": [
-     "Our revenue is relatively predictable as a result of our subscription-based business model, which constituted approximately 98% of total revenue for fiscal 2026."
+     "As of January 31, 2026, more than 20,000 customers across nearly every industry used our solutions to secure and manage identities around the world.",
+     "These customers consist of leading global organizations ranging from the largest enterprises to small- and medium-sized businesses, universities, nonprofits and government agencies.",
+     "The number of customers who have greater than $100,000 in ACV with us was 5,100, 4,800 and 4,485 as of January 31, 2026, 2025 and 2024, respectively."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K MD&A.",
-    "claim": "Okta reports as one reportable segment.",
+    "basis": "Stated directly in [P1] and [P4].",
+    "claim": "Okta distributes directly through specialized field and inside sales teams and indirectly through channel partners, supported by over 7,000 integrations in the Okta Integration Network.",
     "facts": [
+     "P1",
+     "P4"
+    ],
+    "quotes": [
+     "We sell our product offerings directly through our field and inside sales teams, as well as indirectly through our network of channel partners, including cloud marketplaces, resellers, system integrators, and other distribution partners.",
+     "At the start of fiscal 2026, we further specialized our go-to-market organization to better meet the needs of the distinct buying centers.",
+     "As of October 31, 2026, we had over 7,000 integrations with these cloud, mobile and web applications and IT infrastructure and security vendors."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in [S0], [P1], and [P2].",
+    "claim": "The United States is Okta's primary market, while international operations across the Americas, Asia-Pacific, and Europe generated 20% of total revenue in fiscal 2026.",
+    "facts": [
+     "S0",
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "We currently have sales personnel outside the United States and maintain offices outside the United States in the Americas, Asia-Pacific and Europe, and our international revenue was 21% and 20% of our total revenue in fiscal 2025 and fiscal 2026, respectively."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in [P3] and reflected in the disaggregation in [F2].",
+    "claim": "Okta manages and reports its business as one reportable segment, disaggregating revenue and cost of revenue into Subscription and Professional services and other.",
+    "facts": [
+     "F2",
      "P3"
     ],
     "quotes": [
@@ -218,417 +265,435 @@
     "support": "supported"
    },
    {
-    "basis": "Pricing and invoicing are stated in the 10-Q MD&A. The deferred revenue figure comes from the balance sheet. The link between them is inferred.",
-    "claim": "Pricing is based on the solutions used and the number of users, and customers are invoiced annually in advance. This is why the balance sheet carries deferred revenue of $1,751 (table in millions) current at July 31, 2026.",
+    "basis": "Stated directly in [P3] and [P4].",
+    "claim": "Subscription revenue growth is driven by new customer additions, user expansion, and cross-selling or upselling additional solutions within existing accounts, reflected in a 106% Dollar-Based Net Retention Rate as of January 31, 2026.",
     "facts": [
-     "P4",
-     "F1"
-    ],
-    "quotes": [
-     "We base subscription fees primarily on the solutions used and the number of users on our platforms.",
-     "We typically invoice customers in advance in annual installments for subscriptions to our platforms."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-K MD&A.",
-    "claim": "Subscription revenue growth is driven by customer count, users per customer and the solutions each customer uses. Expansion within existing customers is measured by dollar-based net retention, which fell to 106% at January 31, 2026 from 107% a year earlier.",
-    "facts": [
-     "P4",
-     "P3"
+     "P3",
+     "P4"
     ],
     "quotes": [
      "Subscription revenue is driven primarily by the number of customers, the number of users per customer and the solutions used.",
+     "For fiscal 2026, the increase in subscription revenue was primarily due to an increase in users and sales of additional solutions to existing customers and the addition of new customers.",
      "The decrease in our Dollar-Based Net Retention Rate as of January 31, 2026, compared to January 31, 2025, was primarily a result of the macroeconomic environment, with overall ACV from existing customers increasing at a slower rate in the current period."
     ],
-    "support": "supported"
+    "support": "number_not_listed"
    },
    {
-    "basis": "The figures are stated in the 10-K key metrics table. The quote comes from P1, which is not cited here, so it does not support this claim and should be disregarded.",
-    "claim": "Larger customers are a growth focus: customers with annual contract value above $100,000 rose to 5,100 at January 31, 2026 from 4,800 a year earlier.",
+    "basis": "Stated directly in [P2], [P3], and [P4].",
+    "claim": "Longer sales cycles, intense competition (principally from Microsoft), macroeconomic uncertainty, and past cybersecurity incidents act as headwinds to deal closings, retention, RPO, and revenue growth.",
     "facts": [
-     "P3"
+     "P2",
+     "P3",
+     "P4"
     ],
     "quotes": [
-     "Drive Growth with Large Customers."
-    ],
-    "support": "quote_not_found"
-   },
-   {
-    "basis": "Stated in the 10-K business section. The counterpoint is stated in the risk factors.",
-    "claim": "Okta sells directly through field and inside sales teams and indirectly through channel partners such as cloud marketplaces, resellers and system integrators.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "We sell our product offerings directly through our field and inside sales teams, as well as indirectly through our network of channel partners, including cloud marketplaces, resellers, system integrators, and other distribution partners."
+     "Future growth may be impacted by longer sales cycles, which we have experienced, which in turn, could result in delays in deals closing, creating near-term headwinds for cash flow, RPO and current RPO growth as well as potential future impacts on revenue growth and other key metrics on a trailing basis.",
+     "Our principal competitor is Microsoft.",
+     "While we expect the impact of these security incidents to adversely affect our future financial performance, we cannot predict the extent of such impact with certainty."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K risk factors.",
-    "claim": "Most revenue comes from the United States. International revenue was 20% of total revenue in fiscal 2026.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "our international revenue was 21% and 20% of our total revenue in fiscal 2025 and fiscal 2026, respectively"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-Q income statement and the earnings release.",
-    "claim": "Recent revenue growth is steady at low double digits. Q2 fiscal 2027 total revenue was $805 (table in millions) against $728 (table in millions) a year earlier. Subscription revenue was $793 (table in millions) against $711 (table in millions), up 12%. Professional services fell to $12 (table in millions) from $17 (table in millions).",
-    "facts": [
-     "F2",
-     "P6"
-    ],
-    "quotes": [
-     "Q2 revenue grew 11% and subscription revenue grew 12% year-over-year"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "The cost description is stated in the 10-Q. The margin is shown in the gross profit reconciliation in the earnings release.",
-    "claim": "The main cost of revenue is hosting and support for the subscription service. Q2 cost of revenue was $164 (table in millions) against revenue of $805 (table in millions), leaving gross profit of $641 (table in millions), about 80% of revenue.",
-    "facts": [
-     "P4",
-     "F2",
-     "P6"
-    ],
-    "quotes": [
-     "Cost of subscription primarily consists of expenses related to hosting our services and providing support."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-K and 10-Q MD&A, with figures from the income statement.",
-    "claim": "Sales and marketing is the largest operating expense and is expected to stay so. It was $273 (table in millions) in Q2 against $246 (table in millions) a year earlier. Sales commissions are deferred and amortized straight-line over the period of benefit.",
+    "basis": "Stated directly in [P3] and [P6].",
+    "claim": "Okta is accelerating the shift of professional services engagements to its partner ecosystem, creating an expected revenue headwind in fiscal 2027.",
     "facts": [
      "P3",
-     "P4",
-     "F2"
+     "P6"
     ],
     "quotes": [
+     "Beginning in fiscal 2027, we expect professional services and other revenue to decline as we shift more engagements to our partner ecosystem.",
+     "Reflected in the revenue guidance is an approximately one percentage point impact to total revenue growth resulting from our decision to accelerate the shift of professional services business to our partners."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in [F1], [P2], [P3], and [P6].",
+    "claim": "Advance annual billing on multi-year subscriptions builds deferred revenue and remaining performance obligations ($5.019 billion in RPO and $2.671 billion in cRPO at October 31, 2026) ahead of ratable revenue recognition.",
+    "facts": [
+     "F1",
+     "P2",
+     "P3",
+     "P6"
+    ],
+    "quotes": [
+     "We typically invoice customers in advance in annual installments for subscriptions to our platforms.",
+     "RPO, or subscription backlog, was $5.019 billion, an increase of 17% year-over-year.",
+     "cRPO, which represents subscription backlog expected to be recognized over the next 12 months, was $2.671 billion, up 15% compared to the third quarter of fiscal 2026.",
+     "Because we generally recognize revenue from our subscriptions and support services over the term of the relevant service period, a decrease in sales during a reporting period may not be immediately reflected in our results of operations for that period."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in [P3] and [P4].",
+    "claim": "Cost of subscription revenue is driven by cloud infrastructure, product security, and customer support employee costs, third-party hosting fees, software and maintenance costs, outside delivery services, and amortization of capitalized software and acquired technology.",
+    "facts": [
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "These expenses include employee-related costs associated with our cloud-based infrastructure, our product security organization and our customer support organization, third-party hosting fees, software and maintenance costs, outside services associated with the delivery of our subscription services, amortization expense associated with capitalized internal-use software and acquired developed technology and allocated overhead.",
+     "Our gross margin for subscription revenue improved from 79% to 80% during fiscal 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in [P4] and corroborated by [F2] and [P3].",
+    "claim": "Cost of professional services is driven by delivery-team employee costs, travel, outside services, and allocated overhead, and has historically exceeded professional services revenue.",
+    "facts": [
+     "F2",
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "The cost of providing professional services has historically been higher than the associated revenue we generate."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in [P3] and [P4], with expense line items shown in [F2].",
+    "claim": "Operating expenses are led by sales and marketing, followed by research and development and general and administrative costs, and are driven primarily by employee compensation (including stock-based compensation) and shared overhead allocated by headcount.",
+    "facts": [
+     "F2",
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "We allocate shared costs, such as facilities costs (including rent, utilities and depreciation on assets shared by all departments), certain information technology costs, security costs and recruiting costs to all departments based on headcount.",
+     "Employee compensation costs reflected in each of the cost of revenue and operating expense categories include salaries, bonuses, compensation related taxes, benefits and stock-based compensation.",
      "We expect our sales and marketing expenses will continue to be our largest operating expense category for the foreseeable future."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-Q stock-based compensation table and cash flow statement. The link to operating income is inferred.",
-    "claim": "Stock-based compensation is a large cost embedded in every expense line, and it is declining. It was $114 (table in millions) in Q2 against $144 (table in millions) a year earlier. For six months it was $231 (table in millions) against $272 (table in millions).",
+    "basis": "Stated directly in [P4] and reflected in [F1] and [F3].",
+    "claim": "Incremental and recoverable sales commissions are deferred and amortized straight-line into sales and marketing expense over a benefit period of generally five years.",
     "facts": [
-     "P4",
-     "F3"
-    ],
-    "quotes": [],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "Stated in the cash flow statement. The explanation is inferred.",
-    "claim": "The business converts to cash well because customers pay in advance. Six-month operating cash flow was $511 (table in millions) against net income of $190 (table in millions), with $231 (table in millions) of stock-based compensation added back.",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated by management in the 10-K and inferred as a driver only.",
-    "claim": "Management presents AI agents and non-human identities as a potential new demand driver. It describes adoption as early, and the related products as in early access or development.",
-    "facts": [
-     "P1"
+     "F1",
+     "F3",
+     "P4"
     ],
     "quotes": [
-     "While adoption is in its early stages, we believe the inherent challenges of governing NHIs and agentic identities may drive increased demand for our solutions as these technologies and customer adoption continue to mature."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-K risk factors and MD&A.",
-    "claim": "The main constraints on revenue are competition, with Microsoft named as the principal competitor, and longer sales cycles.",
-    "facts": [
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "Our principal competitor is Microsoft.",
-     "Future growth may be impacted by longer sales cycles, which we have experienced"
+     "Commissions earned by our sales force that are considered incremental and recoverable costs of obtaining a contract with a customer are deferred and then amortized on a straight-line basis over a period of benefit that we have determined to be generally five years."
     ],
     "support": "supported"
    }
   ],
   "competitive_position": [
    {
-    "basis": "stated by the company in its own filings; this is self-description, not independent verification",
-    "claim": "Okta describes itself as the leading independent identity provider. It sells two platforms, Okta (workforce and customer identity) and Auth0 (developer-centric customer identity), and positions its technological neutrality as a differentiator.",
+    "basis": "stated in the cited item",
+    "claim": "Okta positions itself as an independent, technology-neutral identity provider serving workforce and customer identity through its Okta Platform and Auth0 Platform.",
     "facts": [
-     "P4",
-     "P1"
+     "P1",
+     "P4"
     ],
     "quotes": [
      "We are the leading independent identity provider.",
-     "Our technological neutrality allows our customers to adopt the best technologies easily, and our two platforms are"
+     "We prioritize the compatibility of our platforms with public clouds, on-premises infrastructures and hybrid clouds.",
+     "Our Okta Platform and Auth0 Platform enable our customers to securely connect the right people to the right technologies and services at the right time."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-K",
-    "claim": "The customer and ecosystem base is broad: the 10-K reports more than 20,000 customers and over 7,000 integrations at the latest fiscal year-end.",
+    "basis": "stated in the cited item",
+    "claim": "Okta serves more than 20,000 customers worldwide and maintains over 7,000 integrations across applications, IT infrastructure, and security vendors.",
+    "facts": [
+     "P1",
+     "P4"
+    ],
+    "quotes": [
+     "As of January 31, 2026, more than 20,000 customers across nearly every industry used our solutions to secure and manage identities around the world.",
+     "As of October 31, 2026, we had over 7,000 integrations with these cloud, mobile and web applications and IT infrastructure and security vendors."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Platform scale creates network effects and proprietary identity threat intelligence data that reinforce security and predictive access capabilities.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "As of January 31, 2026, more than 20,000 customers across nearly every industry used our solutions to secure and manage identities around the world."
+     "As we add new customers, users, developers and integrations to our platforms, our business, customers, partners and users benefit from powerful network effects that increase the value and security of our solutions.",
+     "Our position at the intersection of people, devices, applications and infrastructure gives us unique access to powerful identity threat intelligence data, and the opportunity to provide differentiated insights based on that data, as well as predictive capabilities based on that data to help keep customers more secure."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the earnings release and consistent with the 10-Q income statement",
-    "claim": "Q2 revenue grew 11% to $805 million and subscription revenue grew 12%, so the franchise is still expanding.",
-    "facts": [
-     "P6",
-     "F2"
-    ],
-    "quotes": [
-     "Total revenue was $805 million, an increase of 11% year-over-year."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 10-K and the earnings release; the reading of a slowdown is inferred from the two growth rates and the guide",
-    "claim": "Growth is slowing. Revenue growth in the latest fiscal year was 12% versus 15% the year before, and management guides Q3 revenue growth to 10%.",
-    "facts": [
-     "P3",
-     "P6"
-    ],
-    "quotes": [
-     "representing a growth rate of 12% and 15% in fiscal 2026 and 2025, respectively",
-     "Total revenue of $813 million to $817 million, representing a growth rate of 10% year-over-year;"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 10-K; the cause is management's explanation",
-    "claim": "Net retention has fallen over three years, from 111% to 107% to 106%. The company attributes the latest decline to the macroeconomic environment and slower ACV growth at existing customers.",
+    "basis": "stated in the cited item",
+    "claim": "Okta has expanded its large-enterprise customer base, increasing customers with annual contract value above $100,000 from 4,485 to 4,800 to 5,100.",
     "facts": [
      "P3"
     ],
     "quotes": [
+     "The number of customers who have greater than $100,000 in ACV with us was 5,100, 4,800 and 4,485 as of January 31, 2026, 2025 and 2024, respectively."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Subscriptions account for 98% of total revenue, though Okta's trailing Dollar-Based Net Retention Rate moderated from 111% to 107% to 106%.",
+    "facts": [
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "Our revenue is relatively predictable as a result of our subscription-based business model, which constituted 98% of total revenue for the nine months ended October 31, 2026.",
      "The decrease in our Dollar-Based Net Retention Rate as of January 31, 2026, compared to January 31, 2025, was primarily a result of the macroeconomic environment, with overall ACV from existing customers increasing at a slower rate in the current period."
     ],
     "support": "supported"
    },
    {
-    "basis": "figures stated in the 10-K; the continuing trend is a management expectation",
-    "claim": "The base of large customers is growing: customers with ACV above $100,000 rose from 4,485 to 4,800 to 5,100 over three year-ends. Management expects larger enterprises to keep replacing legacy identity access management infrastructure.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "We expect this trend to continue as larger enterprises recognize the value of our platforms and replace their legacy identity access management infrastructure."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "stated in the earnings release; the comparison with revenue growth is inferred",
-    "claim": "Contracted backlog is growing faster than revenue: RPO was $4.858 billion (up 17%) and cRPO was $2.585 billion (up 14%). Management guides Q3 cRPO growth lower, to 11% to 12%.",
+    "basis": "stated in the cited item",
+    "claim": "Recent financial results show ongoing demand and operating leverage, with subscription revenue reaching $819 million (up 13% year-over-year), RPO reaching $5.019 billion (up 17%), and GAAP operating margin rising from 3% to 12%.",
     "facts": [
      "P6"
     ],
     "quotes": [
-     "RPO, or subscription backlog, was $4.858 billion, an increase of 17% year-over-year."
+     "Subscription revenue was $819 million, an increase of 13% year-over-year.",
+     "RPO, or subscription backlog, was $5.019 billion, an increase of 17% year-over-year.",
+     "GAAP operating income was $103 million, or 12% of total revenue, compared to GAAP operating income of $23 million, or 3% of total revenue, in the third quarter of fiscal 2026."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the release and the 10-Q margin table; the drivers of the gain are inferred from the reconciliation tables",
-    "claim": "Profitability has improved. GAAP operating income was $107 million (13% of revenue) against $41 million (6%) a year earlier. Gross margin rose to 80% from 77%, and stock-based compensation fell.",
+    "basis": "stated in the cited item",
+    "claim": "Okta is extending its platforms to govern non-human identities and AI agents through Okta for AI Agents, Auth0 for AI Agents, and the Cross App Access extension to MCP.",
     "facts": [
-     "P6",
-     "F2",
-     "P4"
-    ],
-    "quotes": [
-     "GAAP operating income was $107 million, or 13% of total revenue, compared to GAAP operating income of $41 million, or 6% of total revenue, in the second quarter of fiscal 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the release and the 10-Q cash flow statement",
-    "claim": "Cash generation and liquidity are strong. Q2 free cash flow was $227 million (28% of revenue), and the company holds $2.299 billion of cash and short-term investments after repaying $350 million of notes in cash.",
-    "facts": [
-     "P6",
-     "F1",
-     "F3"
-    ],
-    "quotes": [
-     "Cash, cash equivalents, and short-term investments were $2.299 billion at July 31, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated by management; not independently quantified",
-    "claim": "Newer products are contributing to growth. The CFO credits strong contributions from new products, led by Okta Identity Governance, and ACV acceleration in both the Okta and Auth0 businesses.",
-    "facts": [
+     "P1",
+     "P4",
      "P6"
     ],
     "quotes": [
-     "Top-line growth also benefited from strong contributions from our portfolio of new products, led by Okta Identity Governance."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 10-K as a potential opportunity",
-    "claim": "AI agents and non-human identities are positioned as a long-term opportunity, but the company describes adoption as early and the related products as in early access or development.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
+     "We see a potential long-term opportunity for our platforms to serve as a unified, independent control plane for non-human identities (\u201cNHIs\u201d) and AI agents, a distinct class of identity that requires authenticated, secure access to sensitive resources at a scale and speed exceeding traditional security models designed for human users.",
+     "Cross App Access, currently available in early access, is the interoperability standard that allows these AI agents to securely interact across third-party ecosystems, including through an extension to the emerging Model Context Protocol (\u201cMCP\u201d) standard.",
      "While adoption is in its early stages, we believe the inherent challenges of governing NHIs and agentic identities may drive increased demand for our solutions as these technologies and customer adoption continue to mature."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-K risk factors; the 10-Q says there are no material changes to them",
-    "claim": "The main named competitive threat is Microsoft. Larger rivals have more resources and can bundle products, sell at zero or negative margins, or add identity features to existing offerings.",
+    "basis": "stated in the cited item",
+    "claim": "Okta faces intense competition from larger, better-resourced enterprise vendors\u2014principally Microsoft\u2014that can bundle identity features, price at zero or negative margins, or maintain closed platforms.",
     "facts": [
      "P2"
     ],
     "quotes": [
      "Our principal competitor is Microsoft.",
+     "Many of our competitors have significantly greater financial, technical, sales and marketing, distribution, customer support or other resources, larger intellectual property portfolios, longer operating histories, greater resources to make strategic acquisitions, more established relationships with third-party service providers and greater name recognition than we do.",
      "As a result, they can leverage their relationships based on other solutions, or incorporate functionality into existing solutions, to gain business in a manner that discourages users from purchasing our solutions, including selling at zero or negative margins, bundling products or maintaining closed technology platforms."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-K and repeated in the 10-Q",
-    "claim": "Past cybersecurity incidents are a named threat to Okta's position. Management says they harmed its reputation and customer relations and expects them to adversely affect future financial performance, to an extent it cannot predict.",
+    "basis": "stated in the cited item",
+    "claim": "Rapid technological change and AI-integrated competitor offerings threaten Okta's competitiveness if new features arrive late, fail to gain market acceptance, or must be offered for free.",
     "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "If we fail to adapt to rapid technological change, our ability to remain competitive could be impaired.",
+     "It is also possible that products and services developed by others, including, but not limited to, new technologies and offerings integrating AI, or products and services developed by competitors, could put us at a competitive disadvantage.",
+     "For example, if we develop a new feature but our competitors give an equivalent feature away for free, we may need to also include our newly developed feature for free as part of an existing product offering to remain competitive in the marketplace."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Past cybersecurity incidents damaged Okta's reputation, customer relations, and financial results, and future breaches or service interruptions pose an ongoing threat to customer trust.",
+    "facts": [
+     "P2",
      "P3",
      "P4"
     ],
     "quotes": [
-     "While we expect the impact of these security incidents to adversely affect our future financial performance, we cannot predict the extent of such impact with certainty."
+     "In the past we have experienced cybersecurity incidents, such as the January 2022 incident involving one of our third-party service providers and the October 2023 incident where a threat actor gained unauthorized access to and stole information from our third-party customer support system, that harmed our reputation and customer relations and adversely impacted our financial results.",
+     "Due to the nature of our business, the announcement of any security incidents, even if not significant, could have these impacts."
     ],
-    "support": "supported"
+    "support": "quote_not_found"
    },
    {
-    "basis": "stated in the 10-Q MD&A",
-    "claim": "Longer sales cycles are a named near-term pressure on cash flow, RPO and cRPO growth.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "Future growth may be impacted by longer sales cycles, which we have experienced, which in turn, could result in delays in deals closing, creating near-term headwinds for cash flow, RPO and current RPO growth as well as potential future impacts on revenue growth and other key metrics on a trailing basis."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 10-K; the Q2 increase is read from the income statement",
-    "claim": "Winning customers is costly. Sales and marketing is the largest expense line, and quarterly sales and marketing expense rose year on year. Management expects it to stay the largest category.",
-    "facts": [
-     "P3",
-     "F2"
-    ],
-    "quotes": [
-     "We expect our sales and marketing expenses will continue to be our largest operating expense category for the foreseeable future."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 10-K risk factors and the earnings release",
-    "claim": "Okta depends on channel partners and third-party developers, and some partners also sell competitors' products. The company is also shifting professional services to partners, which management expects to reduce total revenue growth by about one percentage point this year.",
+    "basis": "stated in the cited item",
+    "claim": "Okta relies heavily on channel partners, implementation partners, and external platform interoperability, even as some partners also promote or develop competing identity solutions.",
     "facts": [
      "P2",
      "P6"
     ],
     "quotes": [
      "For example, some of our channel partners sell or provide integration and administration services for our competitors\u2019 solutions.",
-     "Reflected in the revenue guidance is an approximately one percentage point impact to total revenue growth resulting from our decision to accelerate the shift of professional services business to our partners."
+     "Some of our partners compete with certain of our solutions and may elect to no longer integrate with our platforms or sell our solutions.",
+     "If we are unable to ensure that our solutions integrate or interoperate with a variety of operating systems, platforms, services, software applications devices, mobile phones and other hardware form factors that are developed by others, our platforms may become less competitive and our results of operations may be harmed."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Lack of customer renewal obligations, longer enterprise sales cycles, macroeconomic pressures, and international expansion challenges (with 20% of revenue generated outside the United States) expose Okta to slower growth and deal delays.",
+    "facts": [
+     "P2",
+     "P4"
+    ],
+    "quotes": [
+     "Our customers have no obligation to renew their subscriptions after the expiration of their subscription period.",
+     "Future growth may be impacted by longer sales cycles, which we have experienced, which in turn, could result in delays in deals closing, creating near-term headwinds for cash flow, RPO and current RPO growth as well as potential future impacts on revenue growth and other key metrics on a trailing basis.",
+     "We currently have sales personnel outside the United States and maintain offices outside the United States in the Americas, Asia-Pacific and Europe, and our international revenue was 21% and 20% of our total revenue in fiscal 2025 and fiscal 2026, respectively."
     ],
     "support": "supported"
    }
   ],
   "financial_health": [
    {
-    "basis": "Stated in the balance sheet F1 and the earnings release P6.",
-    "claim": "Liquidity is ample against near-term obligations. At the latest quarter-end the company held cash and cash equivalents of 763 and short-term investments of 1,536 (table in millions), which the release gives as $2.299 billion in total. Total current assets of 3,089 compare with total current liabilities of 2,025 (table in millions).",
-    "facts": [
-     "F1",
-     "P6"
-    ],
-    "quotes": [
-     "Cash, cash equivalents, and short-term investments were $2.299 billion at July 31, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Line items are stated in F1 and F2. Absence of other debt is inferred from the balance sheet lines shown.",
-    "claim": "Financial leverage is low. Convertible senior notes, net, were 0 at the latest quarter-end against 350 at fiscal year-end (table in millions), and the balance sheet shows no other debt line. Total liabilities of 2,165 (table in millions) are mostly deferred revenue of 1,751, with total stockholders' equity at 6,973. Interest expense was (1) for the six months.",
-    "facts": [
-     "F1",
-     "F2"
-    ],
-    "quotes": [
-     "Convertible senior notes, net | 0 | 350"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P6 and the cash flow statement F3.",
-    "claim": "The only debt that fell due, the remaining convertible notes, was repaid in cash from existing resources, so no refinancing was needed. The company paid $350 million at maturity, and the cash flow statement shows the same payment of (350) (table in millions).",
-    "facts": [
-     "P6",
-     "F3",
-     "F1"
-    ],
-    "quotes": [
-     "During the quarter, the Company settled the remaining principal amount of the 2026 Notes for $350 million in cash."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in F3 and the release P6.",
-    "claim": "Cash generation is strong and rising. Operating cash flow for the six months was 511 against 408 a year earlier (table in millions). Free cash flow was $498 against $400 (dollars in millions). Second-quarter free cash flow was $227 million, or 28% of revenue.",
-    "facts": [
-     "F3",
-     "P6"
-    ],
-    "quotes": [
-     "Free cash flow was $227 million, or 28% of total revenue, compared to $162 million, or 22% of total revenue, in the second quarter of fiscal 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Figures stated in the cash flow statement F3. The explanation is inferred from those line items.",
-    "claim": "Quality of cash generation: operating cash flow of 511 is well above net income of 190 (table in millions). The gap comes mainly from the non-cash stock-based compensation add-back of 231 and an accounts receivable inflow of 217, partly offset by a deferred revenue outflow of (124). Stock-based compensation was lower than the 272 of a year earlier.",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in F3 and F1. The funding link is inferred from the cash flow totals.",
-    "claim": "Cash returned and retired this period was large. Net cash used in financing was (794) for the six months (table in millions). It comprised the (350) note payment, (372) of common stock repurchases and (100) of taxes paid on net share settlement. Cash and cash equivalents fell from 858 to 763 and short-term investments from 1,695 to 1,536.",
-    "facts": [
-     "F3",
-     "F1"
-    ],
-    "quotes": [
-     "Repurchases of common stock | (372) | 0"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the release P6 and the annual MD&A P3. Guidance is management's own projection.",
-    "claim": "Guidance points to continued cash generation, with less interest income. Full-year free cash flow is guided to $910 million to $930 million, and third-quarter free cash flow to $175 million to $185 million. The company says about one percentage point of the free cash flow margin reflects lower interest income from the buyback and the cash settlement of the notes.",
+    "basis": "stated directly in P6 and P3",
+    "claim": "Okta held $2.251 billion in cash, cash equivalents, and short-term investments as of October 31, 2026, compared with $2,553 million as of January 31, 2026.",
     "facts": [
      "P6",
      "P3"
     ],
     "quotes": [
+     "Cash, cash equivalents and short-term investments were $2.251 billion at October 31, 2026.",
+     "As of January 31, 2026, our principal sources of liquidity were cash, cash equivalents and short-term investments totaling $2,553 million, which were held for working capital and general corporate purposes, including potential future acquisition activity."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated directly in P3",
+    "claim": "As of January 31, 2026, Okta's cash equivalents and investments consisted primarily of U.S. treasury securities, money market funds, corporate debt securities, and certificates of deposit, with cash and cash equivalents distributed across large financial institutions.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Our cash equivalents and investments consisted primarily of U.S. treasury securities, money market funds, corporate debt securities and certificates of deposit.",
+     "To mitigate risk, our cash and cash equivalents are distributed across large financial institutions."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated directly in F1",
+    "claim": "As of Oct. 31, 2026, total current assets were 3,112 (table in millions) versus total current liabilities of 2,083 (table in millions), with deferred revenue representing 1,772 (table in millions) of current liabilities.",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Total current assets | 3,112 | 3,644",
+     "Total current liabilities | 2,083 | 2,554",
+     "Deferred revenue | 1,772 | 1,875"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated directly in F1, F3, and P6",
+    "claim": "During the nine months ended Oct. 31, 2026, Okta paid (350) (table in millions) upon maturity to settle its convertible senior notes in cash, reducing convertible senior notes, net from 350 (table in millions) at Jan. 31, 2026 to 0 (table in millions) at Oct. 31, 2026.",
+    "facts": [
+     "F1",
+     "F3",
+     "P6"
+    ],
+    "quotes": [
+     "Convertible senior notes, net | 0 | 350",
+     "Payments upon maturity of convertible senior notes | (350) | (510)",
+     "Reflected in the free cash flow guidance is an approximately one percentage point impact related to lower interest income due to the combined impact from the stock repurchase program and our settlement of the 2026 Notes in cash."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated directly in F1",
+    "claim": "As of Oct. 31, 2026, Okta carried 0 (table in millions) of convertible senior notes, net and 51 (table in millions) of noncurrent operating lease liabilities, with total liabilities of 2,237 (table in millions) against total stockholders' equity of 7,074 (table in millions).",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Convertible senior notes, net | 0 | 350",
+     "Operating lease liabilities, noncurrent | 51 | 72",
+     "Total liabilities | 2,237 | 2,711",
+     "Total stockholders' equity | 7,074 | 6,999"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated directly in F3 and P6",
+    "claim": "For the nine months ended Oct. 31, 2026, Okta generated 741 (table in millions) in operating cash flow compared with 626 (table in millions) in the prior-year period, and $723 (table in millions) in non-GAAP free cash flow, reflecting a 31% operating cash flow margin and 30% free cash flow margin.",
+    "facts": [
+     "F3",
+     "P6"
+    ],
+    "quotes": [
+     "Net cash provided by operating activities | 741 | 626",
+     "Free cash flow | $225 | $211 | $723 | $611",
+     "Operating cash flow margin | 28% | 29% | 31% | 29%",
+     "Free cash flow margin | 27% | 28% | 30% | 28%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated directly in P6",
+    "claim": "In the third quarter of fiscal 2027, operating cash flow was $230 million and free cash flow was $225 million, and Okta expects full-year fiscal 2027 non-GAAP free cash flow of $960 million to $970 million at a 30% free cash flow margin.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Net cash provided by operations was $230 million, or 28% of total revenue, compared to net cash provided by operations of $218 million, or 29% of total revenue, in the third quarter of fiscal 2026.",
+     "Free cash flow was $225 million, or 27% of total revenue, compared to $211 million, or 28% of total revenue, in the third quarter of fiscal 2026.",
+     "Non-GAAP free cash flow of $960 million to $970 million, which yields a free cash flow margin of 30%."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated directly in F3",
+    "claim": "Operating cash flow of 741 (table in millions) in the nine months ended Oct. 31, 2026 exceeded GAAP net income of $ 311 (table in millions), driven primarily by non-cash add-backs for stock-based compensation of 342 (table in millions), amortization of deferred commissions of 143 (table in millions), and depreciation and amortization of 52 (table in millions), while purchases of property and equipment of (3) (table in millions) and capitalized software of (15) (table in millions) were small.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Net cash provided by operating activities | 741 | 626",
+     "Net income | $ 311 | $ 172",
+     "Stock-based compensation | 342 | 410",
+     "Amortization of deferred commissions | 143 | 117",
+     "Depreciation and amortization | 52 | 72",
+     "Purchases of property and equipment | (3) | (7)",
+     "Capitalized software | (15) | (8)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F3; framing as an offset to non-cash stock-based compensation is inferred from the cash flow statement classification",
+    "claim": "While stock-based compensation of 342 (table in millions) increased operating cash flow as a non-cash add-back, Okta incurred financing cash outflows of (176) (table in millions) for taxes paid related to net share settlement of equity awards and (432) (table in millions) for common stock repurchases in the nine months ended Oct. 31, 2026.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Stock-based compensation | 342 | 410",
+     "Taxes paid related to net share settlement of equity awards | (176) | (148)",
+     "Repurchases of common stock | (432) | 0"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated directly in F3, P4, and P6",
+    "claim": "Cash generation reflects annual-in-advance subscription invoicing and working-capital timing; in the nine months ended Oct. 31, 2026, accounts receivable contributed 151 (table in millions) while deferred commissions used (164) (table in millions) and deferred revenue decreased by (95) (table in millions).",
+    "facts": [
+     "F3",
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "We typically invoice customers in advance in annual installments for subscriptions to our platforms.",
+     "Free cash flow can be volatile and is sensitive to many factors, including changes in working capital and timing of capital expenditures.",
+     "Accounts receivable | 151 | 154",
+     "Deferred commissions | (164) | (138)",
+     "Deferred revenue | (95) | (132)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F1 and P6; absence of near-term debt refinancing need is inferred from zero reported convertible senior notes and available liquidity",
+    "claim": "Following cash settlement of its 2026 Notes, Okta reported 0 (table in millions) of convertible senior notes, net and 51 (table in millions) of noncurrent operating lease liabilities as of Oct. 31, 2026, against $2.251 billion in cash, cash equivalents, and short-term investments and full-year fiscal 2027 free cash flow guidance of $960 million to $970 million.",
+    "facts": [
+     "F1",
+     "P6"
+    ],
+    "quotes": [
+     "Convertible senior notes, net | 0 | 350",
+     "Operating lease liabilities, noncurrent | 51 | 72",
+     "Cash, cash equivalents and short-term investments were $2.251 billion at October 31, 2026.",
+     "Non-GAAP free cash flow of $960 million to $970 million, which yields a free cash flow margin of 30%.",
      "Reflected in the free cash flow guidance is an approximately one percentage point impact related to lower interest income due to the combined impact from the stock repurchase program and our settlement of the 2026 Notes in cash."
     ],
     "support": "supported"
@@ -636,146 +701,315 @@
   ],
   "growth_thesis": [
    {
-    "basis": "Stated in the 10-K MD&A",
-    "claim": "Expansion inside the existing customer base is a named driver of subscription growth: more users and added solutions at current customers, plus new customers, with dollar-based net retention of 106%. For this to continue, existing customers must keep renewing and buying more.",
+    "basis": "Stated in P1 (10-K Item 1 Business).",
+    "claim": "Digital transformation, cloud adoption, and the shift toward Zero Trust security drive demand for identity management across Okta's platforms.",
     "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "For fiscal 2026, the increase in subscription revenue was primarily due to an increase in users and sales of additional solutions to existing customers and the addition of new customers."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Counts and the management expectation are stated in the 10-K. The sales-cycle risk is stated in the 10-K and the 10-Q.",
-    "claim": "Growth in large customers is a second driver: customers with annual contract value above $100,000 rose from 4,485 to 4,800 to 5,100 across the last three fiscal year-ends. For this to continue, larger enterprises must keep replacing legacy identity infrastructure.",
-    "facts": [
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "We expect this trend to continue as larger enterprises recognize the value of our platforms and replace their legacy identity access management infrastructure.",
-     "Future growth may be impacted by longer sales cycles, which we have experienced, which in turn, could result in delays in deals closing, creating near-term headwinds for cash flow, RPO and current RPO growth as well as potential future impacts on revenue growth and other key metrics on a trailing basis."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the Q2 earnings release",
-    "claim": "Contracted backlog supports near-term revenue growth: RPO was $4.858 billion (up 17%) and current RPO was $2.585 billion (up 14%) at the latest quarter-end. For this to continue, current RPO growth must hold; guidance for the next quarter is 11% to 12%, lower than the 14% reported.",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "Current RPO of $2.590 billion to $2.600 billion, representing a growth rate of 11% to 12% year-over-year;"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Guidance and results are stated in the release. The deceleration is read from the 10-K growth rates.",
-    "claim": "Current top-line growth is running near 11%, and management guides full-year revenue growth of 10% to 11%. About one point of that outlook is a drag from accelerating the shift of professional services to partners, so continued subscription growth is the condition for holding the rate.",
-    "facts": [
-     "P6",
-     "F2"
-    ],
-    "quotes": [
-     "Total revenue was $805 million, an increase of 11% year-over-year.",
-     "Total revenue of $3.216 billion to $3.226 billion, representing a growth rate of 10% to 11% year-over-year;"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated by management in the release and the 10-K. Management's characterization is not independently quantified.",
-    "claim": "New products, led by Okta Identity Governance, are credited with strong contributions to top-line growth. AI-agent identity products are described as early-stage opportunities with no revenue quantified. For AI agents to become a driver, customer adoption must mature.",
-    "facts": [
-     "P6",
      "P1"
     ],
     "quotes": [
-     "Top-line growth also benefited from strong contributions from our portfolio of new products, led by Okta Identity Governance.",
-     "While adoption is in its early stages, we believe the inherent challenges of governing NHIs and agentic identities may drive increased demand for our solutions as these technologies and customer adoption continue to mature."
+     "The acceleration of digital transformation, cloud adoption and the evolving security threat landscape continue to drive a shift in how organizations securely manage the identity of their employees, contractors and partners.",
+     "As organizations shift from network-based security models to a Zero Trust security model focused on adaptive and context-aware controls, identity has become the most reliable way to manage user access and protect digital assets."
     ],
     "support": "supported"
    },
    {
-    "basis": "Figures are stated in the 10-Q statements. The expense expectation is stated in the 10-K. The interpretation as leverage is inferred.",
-    "claim": "Earnings are growing faster than revenue because of operating leverage: Q2 operating income was 107 against 41 a year earlier (table in millions), on revenue of 805 against 728. General and administrative expense fell to 98 from 113. For this to continue, operating expenses must grow more slowly than revenue.",
+    "basis": "Stated in P2 (10-K Item 1A Risk Factors) and P1 (10-K Item 1 Business).",
+    "claim": "For cloud and Zero Trust demand to sustain growth, Okta must keep pace with rapid technological change and maintain interoperability across third-party operating systems, clouds, applications, and devices.",
     "facts": [
-     "F2",
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "We must continue to enhance existing solutions or introduce or acquire new solutions on a timely basis to keep pace with technological developments.",
+     "If we are unable to ensure that our solutions integrate or interoperate with a variety of operating systems, platforms, services, software applications devices, mobile phones and other hardware form factors that are developed by others, our platforms may become less competitive and our results of operations may be harmed."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3 (10-K MD&A) and P1 (10-K Item 1 Business).",
+    "claim": "Expansion within existing customers through additional users and solution cross-selling drove subscription revenue growth alongside a 106% dollar-based net retention rate.",
+    "facts": [
+     "P1",
+     "P3"
+    ],
+    "quotes": [
+     "For fiscal 2026, the increase in subscription revenue was primarily due to an increase in users and sales of additional solutions to existing customers and the addition of new customers.",
+     "The increase in revenue was attributable to increased revenue from existing customers as reflected in our Dollar-Based Net Retention Rate of 106% as of January 31, 2026 and an increase in the number of customers as detailed in our Key Business Metrics."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in P2 (10-K Item 1A Risk Factors) and P3 (10-K MD&A).",
+    "claim": "Continued existing-customer expansion requires customers to renew subscriptions and add users or products rather than contracting spending due to macroeconomic pressures, pricing dissatisfaction, or security concerns.",
+    "facts": [
+     "P2",
+     "P3"
+    ],
+    "quotes": [
+     "Our customers have no obligation to renew their subscriptions after the expiration of their subscription period.",
+     "If existing customers do not purchase additional subscriptions or renew their subscriptions, renew on less favorable terms or fail to add more users, our revenue may decline or grow less quickly than anticipated, which would harm our future results of operations."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3 (10-K MD&A), P6 (Q3 FY27 earnings release), and P1 (10-K Item 1 Business).",
+    "claim": "Winning large-enterprise customers replacing legacy identity infrastructure grew customers above $100,000 in annual contract value to 5,100 and contributed to recent quarterly revenue growth of 12% to $834 million.",
+    "facts": [
+     "P1",
      "P3",
+     "P6"
+    ],
+    "quotes": [
+     "The number of customers who have greater than $100,000 in ACV with us was 5,100, 4,800 and 4,485 as of January 31, 2026, 2025 and 2024, respectively.",
+     "We expect this trend to continue as larger enterprises recognize the value of our platforms and replace their legacy identity access management infrastructure.",
+     "Total revenue was $834 million, an increase of 12% year-over-year."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2 (10-K Item 1A Risk Factors) and P4 (10-Q MD&A).",
+    "claim": "Continued large-enterprise growth requires managing lengthy, unpredictable sales cycles and winning deals against larger competitors such as Microsoft that can bundle identity products.",
+    "facts": [
+     "P2",
      "P4"
     ],
     "quotes": [
-     "We expect sales and marketing expenses as a percentage of total revenue to decrease as our total revenue grows."
+     "We are increasingly focused on sales to larger organizations, which often involve lengthy purchasing approval processes and less predictable sales cycles.",
+     "Our principal competitor is Microsoft.",
+     "Future growth may be impacted by longer sales cycles, which we have experienced, which in turn, could result in delays in deals closing, creating near-term headwinds for cash flow, RPO and current RPO growth as well as potential future impacts on revenue growth and other key metrics on a trailing basis."
     ],
-    "support": "supported"
+    "support": "quote_not_found"
    },
    {
-    "basis": "Stated in the release and the cash flow statement. The link between buybacks and per-share growth is inferred.",
-    "claim": "Cash generation funds shareholder returns and debt repayment. Q2 free cash flow was $227 million, or 28% of revenue. In the six months the company repurchased stock and repaid maturing convertible notes. For this to continue, collections and billings must hold, and lower interest income will weigh on free cash flow.",
+    "basis": "Stated in P1 (10-K Item 1 Business), P6 (Q3 FY27 earnings release), and P7 (8-K on director appointment).",
+    "claim": "New products, including emerging offerings to govern and secure non-human identities and AI agents, represent both a current top-line contributor and a long-term growth opportunity.",
     "facts": [
+     "P1",
      "P6",
-     "F3"
+     "P7"
     ],
     "quotes": [
-     "Reflected in the free cash flow guidance is an approximately one percentage point impact related to lower interest income due to the combined impact from the stock repurchase program and our settlement of the 2026 Notes in cash."
+     "We see a potential long-term opportunity for our platforms to serve as a unified, independent control plane for non-human identities (\u201cNHIs\u201d) and AI agents, a distinct class of identity that requires authenticated, secure access to sensitive resources at a scale and speed exceeding traditional security models designed for human users.",
+     "Auth0 for AI Agents enables developers to leverage the Auth0 Platform to secure and scale agentic applications from pilot to production.",
+     "Top-line momentum was driven by broad-based strength across large enterprises, core business, and new products."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K risk factors",
-    "claim": "Competition and demand conditions limit all of these drivers. The 10-K names Microsoft as the principal competitor and says customers may renew on less favorable terms or not at all. The drivers continue only if Okta keeps winning against larger bundlers and if customer spending holds.",
+    "basis": "Stated in P1 (10-K Item 1 Business) and P2 (10-K Item 1A Risk Factors).",
+    "claim": "For AI-agent and new-product growth to materialize, enterprise adoption of agentic identities must mature and Okta must fund R&D, achieve broad market acceptance, and monetize new features despite competitors potentially offering equivalents for free.",
+    "facts": [
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "While adoption is in its early stages, we believe the inherent challenges of governing NHIs and agentic identities may drive increased demand for our solutions as these technologies and customer adoption continue to mature.",
+     "Even if we maintain adequate research and development resources, we may be unable to monetize newly developed solutions or features such that we can recoup our research and development expenditures."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1 (10-K Item 1 Business), P3 (10-K MD&A), and P6 (Q3 FY27 earnings release).",
+    "claim": "Specialized sales coverage for IT versus developer buyers and deeper leverage of channel partners are intended to scale distribution and shift professional services to partners.",
+    "facts": [
+     "P1",
+     "P3",
+     "P6"
+    ],
+    "quotes": [
+     "We plan to further leverage the sales efforts of global system integrators, managed service providers, technology partners and other distribution partners for growth, scale and specialized expertise.",
+     "At the start of fiscal 2026, we further specialized our go-to-market organization to better meet the needs of the distinct buying centers.",
+     "Reflected in the revenue guidance is an approximately one percentage point impact to total revenue growth resulting from our decision to accelerate the shift of professional services business to our partners."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2 (10-K Item 1A Risk Factors).",
+    "claim": "Partner-led growth requires channel partners to prioritize Okta over competing vendors and maintain enough qualified implementation capacity to avoid delayed or unsuccessful customer deployments.",
     "facts": [
      "P2"
     ],
     "quotes": [
-     "Our principal competitor is Microsoft."
+     "Our ability to compete in the marketplace depends, in part, on whether third parties successfully market, resell, implement or support our solutions for their customers.",
+     "Increasingly, we, as well as our customers, rely on our network of partners to deliver implementation services, and there may not be enough qualified implementation partners available to meet customer demand."
     ],
     "support": "supported"
+   },
+   {
+    "basis": "Stated in P1 (10-K Item 1 Business) and P4 (10-Q MD&A).",
+    "claim": "Expanding the developer ecosystem and maintaining over 7,000 integrations in the Okta Integration Network create network effects that increase platform value as users and applications grow.",
+    "facts": [
+     "P1",
+     "P4"
+    ],
+    "quotes": [
+     "As we add new customers, users, developers and integrations to our platforms, our business, customers, partners and users benefit from powerful network effects that increase the value and security of our solutions.",
+     "As of October 31, 2026, we had over 7,000 integrations with these cloud, mobile and web applications and IT infrastructure and security vendors."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2 (10-K Item 1A Risk Factors).",
+    "claim": "Sustaining network effects requires third-party developers to continue building on Okta's APIs and competing technology partners not to sever integrations with Okta's platforms.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "If these third-party developers stop developing on or supporting our platforms, we will lose the benefit of network effects that have contributed to the growth in our number of customers.",
+     "Some of our partners compete with certain of our solutions and may elect to no longer integrate with our platforms or sell our solutions."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1 (10-K Item 1 Business) and P2 (10-K Item 1A Risk Factors).",
+    "claim": "Expanding outside the United States, where international markets generated 20% of total revenue, is a long-term growth opportunity as foreign organizations adopt cloud computing and AI agents.",
+    "facts": [
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "With 20% of our revenue generated outside of the United States in fiscal 2026, we believe there is a significant opportunity to continue to grow our international business."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2 (10-K Item 1A Risk Factors).",
+    "claim": "Continued international growth requires successfully navigating foreign data privacy and cybersecurity laws, product localization requirements, trade restrictions, and local staffing challenges.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Any international expansion efforts that we may undertake may not be successful.",
+     "Establishing operations in international markets also requires significant management attention and financial resources and we cannot guarantee that these investments will produce desired levels of revenue or profitability."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1 (10-K Item 1 Business) and F3 (10-Q Statement of Cash Flows).",
+    "claim": "Acquisitions and strategic investments in emerging and adjacent technologies complement organic R&D to expand platform capabilities, with acquisition cash outflows of (136) (table in millions) in the recent nine-month period.",
+    "facts": [
+     "P1",
+     "F3"
+    ],
+    "quotes": [
+     "From time to time, we evaluate opportunities to acquire or invest in emerging and adjacent technologies to complement our organic investments and improve our product offerings, services and customers\u2019 experiences.",
+     "Payments for business acquisitions, net of cash acquired | (136) | (56)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2 (10-K Item 1A Risk Factors).",
+    "claim": "Growth through acquisitions requires identifying targets without overpaying and successfully integrating acquired personnel, technologies, and internal controls despite Okta's limited acquisition experience.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "In addition, we have limited experience in acquiring other businesses.",
+     "If an acquired business fails to meet our expectations, our business, results of operations and financial condition could suffer."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2 (10-K Item 1A Risk Factors), P3 (10-K MD&A), and P4 (10-Q MD&A).",
+    "claim": "Sustaining growth across all drivers requires avoiding further cybersecurity incidents, service interruptions, or product vulnerabilities that could damage customer trust and retention.",
+    "facts": [
+     "P2",
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "While we expect the impact of these security incidents to adversely affect our future financial performance, we cannot predict the extent of such impact with certainty.",
+     "Due to the nature of our business, the announcement of any security incidents, even if not significant, could have these impacts."
+    ],
+    "support": "quote_not_found"
    }
   ],
   "material_events": [
    {
-    "basis": "stated in the cited items; the exact settlement date is not given, only 'during the quarter'",
-    "claim": "Okta paid off the remaining principal of its maturing convertible senior notes in cash, $350 million, during the quarter ended July 31, 2026. The convertible notes line on the balance sheet went from 350 to zero.",
-    "facts": [
-     "P6",
-     "F3",
-     "F1"
-    ],
-    "quotes": [
-     "During the quarter, the Company settled the remaining principal amount of the 2026 Notes for $350 million in cash.",
-     "Payments upon maturity of convertible senior notes | (350) | 0"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items",
-    "claim": "The board authorized a share repurchase program of up to $1 billion of Class A common stock, and the company repurchased common stock for 372 (table in millions) in the six months ended July 31, 2026, versus 0 in the prior-year period.",
-    "facts": [
-     "P3",
-     "F3"
-    ],
-    "quotes": [
-     "In January 2026, our board authorized a stock repurchase program of up to $1 billion of our outstanding shares of Class A common stock",
-     "Repurchases of common stock | (372) | 0"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited 8-K Item 5.02",
-    "claim": "Director Emilie Choi resigned from the board, and the board appointed Helen Riley as an independent Class I director and Audit Committee member, effective September 18, 2026. The 8-K says the resignation was not due to a disagreement with the company.",
+    "basis": "stated in P7 (Form 8-K Item 5.02)",
+    "claim": "Emilie Choi provided notice of resignation as a Class I director from Okta's Board of Directors, effective that day and not resulting from any disagreement with the Company.",
     "facts": [
      "P7"
     ],
     "quotes": [
-     "Ms. Choi\u2019s resignation is not the result of disagreement with the Company on any matters relating to its operations, policies or practices.",
+     "On September 14, 2026, Emilie Choi, a Class I director of the Board of Directors (the \u201cBoard\u201d) of Okta, Inc. (the \u201cCompany\u201d), provided notice that she would resign from the Board, effective that day."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P7 (Form 8-K Item 5.02)",
+    "claim": "Okta's Board appointed Helen Riley as an independent Class I director and member of the Audit Committee.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
      "Additionally, on September 17, 2026, the Board, upon the recommendation of its Compensation and Corporate Governance Committee, appointed Helen Riley as an independent director of the Company, effective September 18, 2026."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited MD&A sections; the 10-Q repeats the 10-K wording",
-    "claim": "Okta says past cybersecurity incidents harmed its reputation and customer relations and hurt its financial results. They include a January 2022 incident involving a third-party service provider and an October 2023 incident in which a threat actor stole information from its third-party customer support system.",
+    "basis": "stated in P3 (Form 10-K Item 7)",
+    "claim": "Okta's Board authorized a stock repurchase program of up to $1 billion of outstanding Class A common stock.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "In January 2026, our board authorized a stock repurchase program of up to $1 billion of our outstanding shares of Class A common stock (the \u201cShare Repurchase Program\u201d)."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F3 (Form 10-Q cash flow statement) and P6 (Form 8-K summary cash flows)",
+    "claim": "Okta repurchased common stock with a financing cash outflow of (432) (table in millions).",
+    "facts": [
+     "F3",
+     "P6"
+    ],
+    "quotes": [
+     "Repurchases of common stock | (432) | 0"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F1, F3 (Form 10-Q financial statements), and P6 (Form 8-K EX-99.1)",
+    "claim": "Okta settled its convertible senior notes in cash upon maturity with a cash outflow of (350) (table in millions), reducing the carrying balance from 350 to 0 (table in millions).",
+    "facts": [
+     "F1",
+     "F3",
+     "P6"
+    ],
+    "quotes": [
+     "Payments upon maturity of convertible senior notes | (350) | (510)",
+     "Convertible senior notes, net | 0 | 350",
+     "Reflected in the free cash flow guidance is an approximately one percentage point impact related to lower interest income due to the combined impact from the stock repurchase program and our settlement of the 2026 Notes in cash."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F3 (Form 10-Q cash flow statement)",
+    "claim": "Okta made payments upon maturity of convertible senior notes of (510) (table in millions) in the prior-year nine-month period.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Payments upon maturity of convertible senior notes | (350) | (510)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F3 (Form 10-Q cash flow statement)",
+    "claim": "Okta made payments for business acquisitions, net of cash acquired, of (136) (table in millions), compared with (56) (table in millions) in the prior-year comparative period.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Payments for business acquisitions, net of cash acquired | (136) | (56)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3 (Form 10-K Item 7) and P4 (Form 10-Q Item 2)",
+    "claim": "Okta experienced a cybersecurity incident involving one of its third-party service providers that harmed its reputation and customer relations and adversely impacted financial results.",
     "facts": [
      "P3",
      "P4"
@@ -784,322 +1018,34 @@
      "In the past we have experienced cybersecurity incidents, such as the January 2022 incident involving one of our third-party service providers and the October 2023 incident where a threat actor gained unauthorized access to and stole information from our third-party customer support system, that harmed our reputation and customer relations and adversely impacted our financial results."
     ],
     "support": "supported"
-   }
-  ],
-  "risks": [
-   {
-    "basis": "Stated in the cited items. The link between falling net retention and slower growth is the company's own explanation for fiscal 2026; the extension to the guided growth rate is inferred.",
-    "claim": "Management guides revenue growth to about 10% for the third quarter, against 12% growth in the prior fiscal year, and dollar-based net retention fell from 111% to 107% to 106% over the last three fiscal year-ends.",
-    "facts": [
-     "P3",
-     "P6"
-    ],
-    "quotes": [
-     "Total revenue of $813 million to $817 million, representing a growth rate of 10% year-over-year",
-     "The decrease in our Dollar-Based Net Retention Rate as of January 31, 2026, compared to January 31, 2025, was primarily a result of the macroeconomic environment, with overall ACV from existing customers increasing at a slower rate in the current period."
-    ],
-    "support": "supported"
    },
    {
-    "basis": "The sales-cycle risk is stated in the 10-Q. The link to the lower free cash flow guide is inferred from the two items.",
-    "claim": "Longer sales cycles are an acknowledged headwind. The company says they could delay deals and weigh on cash flow, RPO and cRPO growth. Third-quarter free cash flow is guided to $175 million to $185 million, against $227 million in the second quarter.",
+    "basis": "stated in P3 (Form 10-K Item 7) and P4 (Form 10-Q Item 2)",
+    "claim": "A threat actor gained unauthorized access to and stole information from Okta's third-party customer support system in a cybersecurity incident that harmed reputation, customer relations, and financial results.",
     "facts": [
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "Future growth may be impacted by longer sales cycles, which we have experienced, which in turn, could result in delays in deals closing"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the cited items. The characterization as a risk is inferred.",
-    "claim": "Cash returned to holders and used to settle the notes is reducing the cash balance and interest income. Cash and short-term investments were $2.299 billion, after repurchases of 372 and note maturity payments of 350 (table in millions) in six months.",
-    "facts": [
-     "F3",
-     "P6",
-     "F1"
-    ],
-    "quotes": [
-     "Reflected in the free cash flow guidance is an approximately one percentage point impact related to lower interest income due to the combined impact from the stock repurchase program and our settlement of the 2026 Notes in cash."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "The risk is stated in the 10-K risk factors. The absence of observed damage is inferred from the financial statements.",
-    "claim": "Okta names Microsoft as its principal competitor. It warns that larger rivals may bundle products or sell at zero or negative margins, which could lead to price cuts, fewer orders and lost market share.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Our principal competitor is Microsoft.",
-     "including selling at zero or negative margins, bundling products or maintaining closed technology platforms"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the cited items. The counter is inferred from reported results.",
-    "claim": "The company says its past cybersecurity incidents harmed its reputation and customer relations and that it expects them to adversely affect future financial performance. It cannot predict the extent, and any new incident could repeat the harm.",
-    "facts": [
-     "P3",
-     "P2"
-    ],
-    "quotes": [
-     "While we expect the impact of these security incidents to adversely affect our future financial performance, we cannot predict the extent of such impact with certainty."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Early-stage status is stated in the 10-K. The risk to the growth thesis is inferred.",
-    "claim": "The AI-agent identity opportunity is described as early-stage. The related products are in early access or development, so the growth it is meant to support may not arrive on the timing implied.",
-    "facts": [
-     "P1",
-     "P6"
-    ],
-    "quotes": [
-     "While adoption is in its early stages, we believe the inherent challenges of governing NHIs and agentic identities may drive increased demand for our solutions as these technologies and customer adoption continue to mature."
-    ],
-    "support": "supported"
-   }
-  ],
-  "thesis_change": [
-   {
-    "basis": "inferred: the packet lists no item effective after 2026-11-19T13:03:41Z",
-    "claim": "No evidence became effective after the earlier analysis, so the demand-driver point is neither confirmed nor altered. The business description in the 10-K is unchanged.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: no item is effective after the earlier analysis date",
-    "claim": "No newer evidence addresses whether macroeconomic conditions will reduce identity spending. The latest filings still describe the macro risk as uncertain.",
-    "facts": [
-     "P2",
      "P3",
      "P4"
     ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: no item is effective after the earlier analysis date",
-    "claim": "No newer evidence addresses the drivers of subscription revenue growth or the net retention rate. The point rests on the 10-K MD&A as before.",
-    "facts": [
-     "P1",
-     "P3"
+    "quotes": [
+     "In the past we have experienced cybersecurity incidents, such as the January 2022 incident involving one of our third-party service providers and the October 2023 incident where a threat actor gained unauthorized access to and stole information from our third-party customer support system, that harmed our reputation and customer relations and adversely impacted our financial results."
     ],
-    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "inferred: no item is effective after the earlier analysis date",
-    "claim": "No newer evidence addresses whether customers will renew and expand. The dependency on renewals and expansion is described only in the earlier risk factors.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: no item is effective after the earlier analysis date",
-    "claim": "No newer evidence updates the large-customer count or the legacy-replacement trend. The count comes from the fiscal 2026 10-K.",
+    "basis": "stated in P3 (Form 10-K Item 7)",
+    "claim": "Okta conducted restructuring initiatives and recorded restructuring and other charges of 4, 11, and 56 (table in millions) across three consecutive fiscal years.",
     "facts": [
      "P3"
     ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: no item is effective after the earlier analysis date",
-    "claim": "No newer evidence addresses new-product contributions or the AI agent opportunity. The latest statements remain the Q2 FY27 earnings release and the 10-K.",
-    "facts": [
-     "P1",
-     "P6"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: no item is effective after the earlier analysis date",
-    "claim": "No newer evidence addresses execution, market acceptance or monetization of new features. This remains a risk-factor statement only.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: no item is effective after the earlier analysis date",
-    "claim": "No newer evidence changes the description of the integrations, go-to-market structure and ecosystem. The latest source is the Q2 10-Q.",
-    "facts": [
-     "P1",
-     "P4"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: no item is effective after the earlier analysis date",
-    "claim": "No newer evidence addresses partner prioritization, implementation capacity or developer support. The dependency is described only in the earlier risk factors.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: no item is effective after the earlier analysis date",
-    "claim": "No newer evidence updates the international revenue share. The figure comes from the fiscal 2026 10-K.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: no item is effective after the earlier analysis date",
-    "claim": "No newer evidence addresses the conditions for international expansion. The point rests on the 10-K risk factors.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: no item is effective after the earlier analysis date",
-    "claim": "No newer evidence updates the backlog figures or the full-year guidance. They remain as stated in the August 2026 earnings release.",
-    "facts": [
-     "P3",
-     "P6"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: no item is effective after the earlier analysis date",
-    "claim": "No newer evidence addresses the competitive risk. The point rests on the 10-K risk factors.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: no item is effective after the earlier analysis date",
-    "claim": "No newer evidence addresses the cybersecurity risk. The Q2 10-Q MD&A repeats the earlier incident discussion.",
-    "facts": [
-     "P2",
-     "P4"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: no item is effective after the earlier analysis date",
-    "claim": "No newer evidence updates the net retention rate trend or the effect of longer sales cycles. The latest retention data is from the fiscal 2026 10-K.",
-    "facts": [
-     "P3",
-     "P4"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: no item is effective after the earlier analysis date",
-    "claim": "No newer evidence addresses renewal dependence or the lag between sales and recognized revenue. This remains a risk-factor statement.",
-    "facts": [
-     "P2",
-     "P3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: no item is effective after the earlier analysis date",
-    "claim": "No newer evidence addresses the professional services shift to partners or its revenue headwind. The latest statement is the August 2026 earnings release.",
-    "facts": [
-     "P2",
-     "P6",
-     "F2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: no item is effective after the earlier analysis date",
-    "claim": "No newer evidence addresses AI adoption, monetization or regulatory risk. The latest items are the earnings release and the September 2026 board announcement.",
-    "facts": [
-     "P2",
-     "P6",
-     "P7"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: no item is effective after the earlier analysis date",
-    "claim": "No newer evidence addresses compliance risk with privacy, cybersecurity and trade laws. The point rests on the 10-K and 10-Q risk discussions.",
-    "facts": [
-     "P2",
-     "P3",
-     "P4"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: no item is effective after the earlier analysis date",
-    "claim": "No newer evidence addresses interoperability or partner and developer dependence. The point rests on the 10-K risk factors.",
-    "facts": [
-     "P2",
-     "P4"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: no item is effective after the earlier analysis date",
-    "claim": "No newer evidence updates the dual-class voting concentration. The figure comes from the fiscal 2026 10-K.",
-    "facts": [
-     "P2",
-     "P7"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: no item is effective after the earlier analysis date",
-    "claim": "No newer evidence updates the cash deployment for buybacks and note settlement. The latest data is the July 2026 quarter-end balance sheet and cash flow statement.",
-    "facts": [
-     "P3",
-     "P6",
-     "F1",
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   }
-  ],
-  "unresolved_questions": [
-   {
-    "basis": "Both growth figures are stated in the earnings release. The cause of the gap is not stated, so the explanation is inferred.",
-    "claim": "Does the guided drop in cRPO growth, from 14% in Q2 to 11% to 12% in Q3, reflect longer sales cycles or the professional-services shift, or something else?",
-    "facts": [
-     "P6",
-     "P4"
-    ],
     "quotes": [
-     "current remaining performance obligations (cRPO) grew 14% year-over-year",
-     "representing a growth rate of 11% to 12% year-over-year"
+     "Restructuring and other charges | 4 | 11 | 56",
+     "Restructuring and other charges decreased in fiscal 2026 due to a reduction in the scale of restructuring initiatives compared to fiscal 2025."
     ],
     "support": "supported"
    },
    {
-    "basis": "The one-point impact is stated in the release. How subscription growth will evolve is not stated.",
-    "claim": "How much of the guided full-year revenue growth of 10% to 11%, against 11% in Q2, comes from the shift of professional services to partners, and how much from subscription demand?",
+    "basis": "stated in P6 (Form 8-K EX-99.1) and P3 (Form 10-K Item 7)",
+    "claim": "Okta announced a decision to accelerate the shift of its professional services business to partners, creating an expected headwind to professional services revenue.",
     "facts": [
      "P6",
      "P3"
@@ -1110,90 +1056,517 @@
     "support": "supported"
    },
    {
-    "basis": "The fiscal 2026 rates and the stated cause come from the 10-K. The Q2 net retention rate is not in the packet, so any recovery is not confirmed.",
-    "claim": "Has the dollar-based net retention rate stabilized after falling from 111% to 107% to 106% through fiscal 2026?",
+    "basis": "stated in P6 (Form 8-K EX-99.1)",
+    "claim": "Okta announced third-quarter fiscal results showing total revenue of $834 million up 12% year-over-year, RPO of $5.019 billion, and GAAP net income of $121 million.",
     "facts": [
-     "P3",
      "P6"
     ],
     "quotes": [
-     "Dollar-based net retention rate for the trailing 12 months ended | 106% | 107% | 111%"
+     "Total revenue was $834 million, an increase of 12% year-over-year.",
+     "RPO, or subscription backlog, was $5.019 billion, an increase of 17% year-over-year.",
+     "GAAP net income was $121 million, compared to GAAP net income of $43 million in the third quarter of fiscal 2026."
+    ],
+    "support": "supported"
+   }
+  ],
+  "risks": [
+   {
+    "basis": "stated in the cited item (P2 Item 1A Risk Factors).",
+    "claim": "Okta faces intense competition from larger, well-established companies, led by principal competitor Microsoft, which could cause price reductions, lower margins, and loss of market share.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "We face intense competition, especially from larger, well-established companies, and we may lack sufficient financial or other resources to maintain or improve our competitive position.",
+     "Our principal competitor is Microsoft.",
+     "These competitive pressures or our failure to compete effectively may result in price reductions, fewer orders, reduced revenue and gross margins, increased net losses and loss of market share, which could harm our business, results of operations and financial condition."
     ],
     "support": "supported"
    },
    {
-    "basis": "The six-month repurchase amount and the authorization size are stated. The remaining authorization and the intended pace are not in the evidence.",
-    "claim": "How much of the $1 billion repurchase authorization remains after 372 (table in millions) of repurchases in six months, and at what pace will the rest be used?",
+    "basis": "stated in the cited items (P2 Item 1A Risk Factors; P3 and P4 MD&A).",
+    "claim": "Past and potential future cybersecurity incidents involving Okta or its third-party service providers threaten its reputation, customer relationships, liability exposure, and financial results.",
     "facts": [
+     "P2",
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "In the past, we have experienced cybersecurity incidents that allowed unauthorized access to our systems or data or our customers\u2019 data, harmed our reputation, created additional liability and adversely impacted our financial results.",
+     "We and our third-party service providers may experience similar incidents in the future which may also include disabling access to our service.",
+     "While we expect the impact of these security incidents to adversely affect our future financial performance, we cannot predict the extent of such impact with certainty."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items (P2 Item 1A Risk Factors and P3 Key Business Metrics).",
+    "claim": "Customers have no obligation to renew subscriptions upon expiration, and Okta's dollar-based net retention rate declined from 111% to 106%.",
+    "facts": [
+     "P2",
+     "P3"
+    ],
+    "quotes": [
+     "Our customers have no obligation to renew their subscriptions after the expiration of their subscription period.",
+     "The decrease in our Dollar-Based Net Retention Rate as of January 31, 2026, compared to January 31, 2025, was primarily a result of the macroeconomic environment, with overall ACV from existing customers increasing at a slower rate in the current period."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items (P2 Item 1A Risk Factors; P3 and P4 MD&A; P6 Q3 fiscal 2027 earnings release).",
+    "claim": "Longer sales cycles and deal-closing delays threaten cash flow, RPO, and revenue growth, as annual revenue growth slowed from 15% to 12% and is guided to 11%.",
+    "facts": [
+     "P2",
+     "P3",
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "Future growth may be impacted by longer sales cycles, which we have experienced, which in turn, could result in delays in deals closing, creating near-term headwinds for cash flow, RPO and current RPO growth as well as potential future impacts on revenue growth and other key metrics on a trailing basis.",
+     "For fiscal 2026, 2025 and 2024, our revenue was $2,919 million, $2,610 million and $2,263 million, respectively, representing a growth rate of 12% and 15% in fiscal 2026 and 2025, respectively.",
+     "Total revenue of $3.241 billion to $3.245 billion, representing a growth rate of 11% year-over-year;"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items (P1 Item 1 Business and P2 Item 1A Risk Factors).",
+    "claim": "Failure to adapt to rapid technological change or issues in developing and deploying AI technologies could impair Okta's competitiveness and cause reputational harm or liability.",
+    "facts": [
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "If we fail to adapt to rapid technological change, our ability to remain competitive could be impaired.",
+     "Issues with our use, development, adoption, deployment and maintenance of AI and machine learning technologies, combined with an uncertain regulatory environment, may result in reputational harm, liability or other adverse consequences to our business operations.",
+     "While adoption is in its early stages, we believe the inherent challenges of governing NHIs and agentic identities may drive increased demand for our solutions as these technologies and customer adoption continue to mature."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items (P2 Item 1A Risk Factors and P3 MD&A).",
+    "claim": "Actual or perceived non-compliance with data privacy, cybersecurity, and foreign regulatory requirements could harm Okta's business and financial condition, with 20% of revenue generated outside the United States.",
+    "facts": [
+     "P2",
+     "P3"
+    ],
+    "quotes": [
+     "Any actual or perceived failure by us, our third-party service providers or our customers to comply with new or existing laws, regulations or other requirements relating to the privacy, security and processing of personal information could adversely affect our business, results of operations or financial condition.",
+     "We currently have sales personnel outside the United States and maintain offices outside the United States in the Americas, Asia-Pacific and Europe, and our international revenue was 21% and 20% of our total revenue in fiscal 2025 and fiscal 2026, respectively.",
+     "In addition, certain provisions of the Act, particularly those related to international taxation, are effective beginning in the fiscal period ending January 31, 2027."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items (P2 Item 1A Risk Factors and P6 Q3 fiscal 2027 earnings release).",
+    "claim": "Okta's growth relies on channel partners, third-party developers, and interoperability with external systems, which could weaken if partners favor competitors or drop integrations.",
+    "facts": [
+     "P2",
+     "P6"
+    ],
+    "quotes": [
+     "Our growth depends, in part, on the success of our strategic relationships with third parties.",
+     "Some of our partners compete with certain of our solutions and may elect to no longer integrate with our platforms or sell our solutions.",
+     "If we are unable to ensure that our solutions integrate or interoperate with a variety of operating systems, platforms, services, software applications devices, mobile phones and other hardware form factors that are developed by others, our platforms may become less competitive and our results of operations may be harmed."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items (F1 balance sheet, F3 cash flows, P2 Item 1A Risk Factors, and P6 Q3 fiscal 2027 earnings release).",
+    "claim": "Acquisitions carry integration and impairment risks against 5,578 (table in millions) of goodwill, while cash deployed for note repayment, share buybacks, and acquisitions is lowering interest income.",
+    "facts": [
+     "F1",
      "F3",
-     "P3",
+     "P2",
      "P6"
     ],
     "quotes": [
-     "Repurchases of common stock | (372) | 0",
-     "our board authorized a stock repurchase program of up to $1 billion of our outstanding shares of Class A common stock"
+     "Any acquisition or strategic transaction we do consummate could fail to produce the benefits we hope to achieve, which could disrupt our own business or those of our partners and customers or result in future impairment charges.",
+     "In addition, we have limited experience in acquiring other businesses.",
+     "Reflected in the free cash flow guidance is an approximately one percentage point impact related to lower interest income due to the combined impact from the stock repurchase program and our settlement of the 2026 Notes in cash."
     ],
     "support": "supported"
    },
    {
-    "basis": "The compensation figures are stated. That the margin improvement depends on this decline is inferred from the table and the unchanged 28% non-GAAP operating margin.",
-    "claim": "Will quarterly stock-based compensation keep falling after $114 versus $144 (table in millions) in Q2, or has the GAAP margin gain from lower stock-based compensation run its course?",
+    "basis": "stated in the cited item (P2 Item 1A Risk Factors).",
+    "claim": "Okta's dual-class stock structure concentrates 32% of voting power among pre-IPO holders, directors, executive officers, and affiliates, limiting outside stockholder influence.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "The dual class structure of our common stock has the effect of concentrating voting control with those stockholders who held our capital stock prior to the completion of our IPO, including our directors, executive officers, and their affiliates, who held in the aggregate 32% of the voting power of our capital stock as of January 31, 2026.",
+     "This will limit or preclude your ability to influence corporate matters, including the election of directors, amendments of our organizational documents, and any merger, consolidation, sale of all or substantially all of our assets or other major corporate transaction requiring stockholder approval."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item (P2 Item 1A Risk Factors).",
+    "claim": "Loss of executive officers or key employees, or inability to attract and retain highly skilled talent, could harm Okta's business.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "We depend on our executive officers and other key employees, and the loss of one or more of these employees or an inability to attract and retain other highly skilled employees could harm our business."
+    ],
+    "support": "supported"
+   }
+  ],
+  "thesis_change": [
+   {
+    "basis": "stated in P4 and P6",
+    "claim": "Subscription revenue grew 13% year-over-year to $819 million in the third quarter, and management still attributes subscription revenue to customer count, users per customer, and solutions used; no updated dollar-based net retention rate is reported in the newer items.",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "Subscription revenue is driven primarily by the number of customers, the number of users per customer and the solutions used.",
+     "Subscription revenue was $819 million, an increase of 13% year-over-year."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P6",
+    "claim": "Management continues to credit broad-based strength across large enterprises for top-line momentum, while the newer items do not report an updated count of large customers.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Top-line momentum was driven by broad-based strength across large enterprises, core business, and new products."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P6",
+    "claim": "Backlog expanded and current RPO growth accelerated: RPO reached $5.019 billion (up 17% year-over-year) and cRPO reached $2.671 billion (up 15% year-over-year), with fourth-quarter cRPO guided to $2.818 billion to $2.828 billion or 12% to 13% year-over-year growth.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "RPO, or subscription backlog, was $5.019 billion, an increase of 17% year-over-year.",
+     "cRPO, which represents subscription backlog expected to be recognized over the next 12 months, was $2.671 billion, up 15% compared to the third quarter of fiscal 2026.",
+     "Current RPO of $2.818 billion to $2.828 billion, representing a growth rate of 12% to 13% year-over-year;"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P6 and F2",
+    "claim": "Third-quarter total revenue grew 12% year-over-year to $834 million, and full-year fiscal 2027 revenue growth guidance narrowed to 11% year-over-year ($3.241 billion to $3.245 billion), still reflecting an approximately one percentage point impact from shifting professional services to partners.",
     "facts": [
      "P6",
+     "F2"
+    ],
+    "quotes": [
+     "Total revenue was $834 million, an increase of 12% year-over-year.",
+     "Total revenue of $3.241 billion to $3.245 billion, representing a growth rate of 11% year-over-year;",
+     "Reflected in the revenue guidance is an approximately one percentage point impact to total revenue growth resulting from our decision to accelerate the shift of professional services business to our partners."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P4 and P6",
+    "claim": "Management still credits new products alongside core business and large enterprises for top-line momentum, and AI-agent identity offerings remain unquantified in revenue though now described as currently available or under development.",
+    "facts": [
      "P4",
+     "P6"
+    ],
+    "quotes": [
+     "Top-line momentum was driven by broad-based strength across large enterprises, core business, and new products.",
+     "We are expanding these capabilities to include AI agents through product offerings that are currently available or under development."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F2 and P4",
+    "claim": "Operating leverage continued in the third quarter with updated figures: operating income rose to 103 from 23 a year earlier on revenue of 834 against 742, while general and administrative expense fell to 98 from 118 (table in millions).",
+    "facts": [
+     "F2",
+     "P4"
+    ],
+    "quotes": [
+     "Operating income | 103 | 23 | 266 | 103",
+     "Total revenue | 834 | 742 | 2,404 | 2,158",
+     "General and administrative | 98 | 118 | 294 | 334"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F3 and P6",
+    "claim": "Third-quarter free cash flow was $225 million, or 27% of total revenue, nine-month stock repurchases reached (432) alongside convertible note maturity payments of (350) (table in millions), and full-year free cash flow guidance still reflects an approximately one percentage point lower-interest-income impact.",
+    "facts": [
+     "F3",
+     "P6"
+    ],
+    "quotes": [
+     "Free cash flow was $225 million, or 27% of total revenue, compared to $211 million, or 28% of total revenue, in the third quarter of fiscal 2026.",
+     "Repurchases of common stock | (432) | 0",
+     "Payments upon maturity of convertible senior notes | (350) | (510)",
+     "Reflected in the free cash flow guidance is an approximately one percentage point impact related to lower interest income due to the combined impact from the stock repurchase program and our settlement of the 2026 Notes in cash."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P4, P5, and P6",
+    "claim": "The quarterly filing reports no material changes to the prior annual report risk factors, and the newer disclosures reiterate macroeconomic demand, retention, and competitive risks.",
+    "facts": [
+     "P4",
+     "P5",
+     "P6"
+    ],
+    "quotes": [
+     "There have been no material changes to our risk factors since the 2026 Form 10-K.",
+     "Worldwide economic and political uncertainties and negative trends, including financial and credit market fluctuations, tariffs and increasing trade protectionism, changes in government spending levels, uncertainty in the banking sector, changing interest rates, inflation and other impacts from the macroeconomic environment have, and could continue to, adversely affect our business operations or financial results.",
+     "For example, adverse macroeconomic conditions could reduce demand for our solutions; we and our third-party service providers could experience additional cybersecurity incidents; we may be unable to manage or sustain our revenue growth and profitability; we may fail to keep pace with technological change; our financial resources may be insufficient to effectively compete in our market; we may be unable to attract new customers, or retain or sell additional solutions to existing customers; we may fail to maintain strategic partnerships to promote or enhance our solutions; we may experience challenges expanding our existing marketing and sales capabilities, including further specializing our go-to-market organization; our customer growth could further decelerate; interruptions or performance problems could adversely impact our technology; and we and our third-party service providers could fail to fully comply with applicable privacy and security requirements."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P6",
+    "claim": "Actual third-quarter revenue grew 12% year-over-year, above the prior guidance, while fourth-quarter revenue is guided to $837 million to $841 million, or 10% to 11% year-over-year growth; no updated dollar-based net retention rate is disclosed in the newer items.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Total revenue was $834 million, an increase of 12% year-over-year.",
+     "Total revenue of $837 million to $841 million, representing a growth rate of 10% to 11% year-over-year;"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P4 and P6",
+    "claim": "Management still warns that longer sales cycles could delay deals and create near-term headwinds for cash flow, RPO, and current RPO growth, while actual third-quarter free cash flow reached $225 million and fourth-quarter free cash flow is guided to $238 million to $248 million.",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "Future growth may be impacted by longer sales cycles, which we have experienced, which in turn, could result in delays in deals closing, creating near-term headwinds for cash flow, RPO and current RPO growth as well as potential future impacts on revenue growth and other key metrics on a trailing basis.",
+     "Free cash flow was $225 million, or 27% of total revenue, compared to $211 million, or 28% of total revenue, in the third quarter of fiscal 2026.",
+     "Non-GAAP free cash flow of $238 million to $248 million, yielding a free cash flow margin of 28% to 30%."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F1, F2, F3, and P6",
+    "claim": "Cash, cash equivalents and short-term investments fell to $2.251 billion after nine-month stock repurchases of (432) and note maturity payments of (350), and quarterly interest income and other, net declined to 19 from 28 a year earlier (tables in millions).",
+    "facts": [
+     "F1",
+     "F2",
+     "F3",
+     "P6"
+    ],
+    "quotes": [
+     "Cash, cash equivalents and short-term investments were $2.251 billion at October 31, 2026.",
+     "Repurchases of common stock | (432) | 0",
+     "Payments upon maturity of convertible senior notes | (350) | (510)",
+     "Interest income and other, net | 19 | 28 | 61 | 85",
+     "Convertible senior notes, net | 0 | 350"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P5 and P6",
+    "claim": "The quarterly filing reports no material changes to the annual risk factors regarding competition, and the earnings release reiterates that financial resources may be insufficient to compete effectively.",
+    "facts": [
+     "P5",
+     "P6"
+    ],
+    "quotes": [
+     "There have been no material changes to our risk factors since the 2026 Form 10-K.",
+     "For example, adverse macroeconomic conditions could reduce demand for our solutions; we and our third-party service providers could experience additional cybersecurity incidents; we may be unable to manage or sustain our revenue growth and profitability; we may fail to keep pace with technological change; our financial resources may be insufficient to effectively compete in our market; we may be unable to attract new customers, or retain or sell additional solutions to existing customers; we may fail to maintain strategic partnerships to promote or enhance our solutions; we may experience challenges expanding our existing marketing and sales capabilities, including further specializing our go-to-market organization; our customer growth could further decelerate; interruptions or performance problems could adversely impact our technology; and we and our third-party service providers could fail to fully comply with applicable privacy and security requirements."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P4 and P5",
+    "claim": "Management repeats verbatim that past cybersecurity incidents are expected to adversely affect future financial performance to an uncertain extent and that any new incident could have similar impacts.",
+    "facts": [
+     "P4",
+     "P5"
+    ],
+    "quotes": [
+     "While we expect the impact of these security incidents to adversely affect our future financial performance, we cannot predict the extent of such impact with certainty.",
+     "Due to the nature of our business, the announcement of any security incidents, even if not significant, could have these impacts.",
+     "There have been no material changes to our risk factors since the 2026 Form 10-K."
+    ],
+    "support": "quote_not_found"
+   },
+   {
+    "basis": "stated in P4 and P6",
+    "claim": "AI-agent product offerings are now described as currently available or under development rather than only in development and early access, while AI-agent revenue remains unquantified and the agentic enterprise is still framed as a new opportunity.",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "We are expanding these capabilities to include AI agents through product offerings that are currently available or under development.",
+     "By helping organizations make every identity\u2014from humans to AI agents\u2014discoverable and governable, and championing shared architectures and open standards across the industry, we are empowering our customers to unlock this massive new opportunity."
+    ],
+    "support": "supported"
+   }
+  ],
+  "unresolved_questions": [
+   {
+    "basis": "Stated in the cited financial statements; the cash outflow and balance sheet increases are reported, while the acquired entities and purchase price allocation are absent from the packet.",
+    "claim": "What businesses or assets did Okta acquire with (136) (table in millions) in net cash during the nine months ended October 31, 2026, and how was the purchase consideration allocated across Goodwill (5,487 to 5,578, table in millions) and Intangible assets, net (91 to 124, table in millions)?",
+    "facts": [
+     "F1",
+     "F3",
+     "P6"
+    ],
+    "quotes": [
+     "Payments for business acquisitions, net of cash acquired | (136) | (56)",
+     "Goodwill | 5,578 | 5,487",
+     "Intangible assets, net | 124 | 91"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited items; the $1 billion authorization and (432) (table in millions) outflow are reported, while share counts, prices paid, and remaining capacity are omitted.",
+    "claim": "How many Class A common shares were retired under the $1 billion Share Repurchase Program for (432) (table in millions) during the nine months ended October 31, 2026, at what average repurchase price, and how much authorization remains?",
+    "facts": [
+     "P3",
      "F3"
     ],
     "quotes": [
-     "Total stock-based compensation expense | $114 | $144 | $231 | $272"
+     "In January 2026, our board authorized a stock repurchase program of up to $1 billion of our outstanding shares of Class A common stock (the \u201cShare Repurchase Program\u201d).",
+     "Repurchases of common stock | (432) | 0"
     ],
     "support": "supported"
    },
    {
-    "basis": "The possibility and uncertainty are stated in the 10-K. Whether the allowance was still in place after July 31, 2026 is not in the packet.",
-    "claim": "Will Okta release its U.S. deferred-tax valuation allowance, and when, given the 10-K's statement that a release is possible?",
+    "basis": "Stated in the cited items; the Form 10-K states a potential future release and the Form 10-Q shows a low Q3 tax provision relative to pre-tax income, without tax footnote detail.",
+    "claim": "Did Okta release any portion of its U.S. deferred tax asset valuation allowance during the third quarter ended October 31, 2026\u2014when Provision for income taxes was 1 on Income before provision for income taxes of 122 (table in millions)\u2014and what are the size and expected timing of any remaining valuation allowance release?",
     "facts": [
      "P3",
      "F2"
     ],
     "quotes": [
-     "As of January 31, 2026 we continue to maintain a full valuation allowance on our deferred tax assets in the United States."
+     "As of January 31, 2026 we continue to maintain a full valuation allowance on our deferred tax assets in the United States.",
+     "Given our current and anticipated future earnings, we may release a significant portion of our valuation allowance in the foreseeable future if there is sufficient positive evidence that outweighs the negative evidence.",
+     "Income before provision for income taxes | 122 | 50 | 326 | 185",
+     "Provision for income taxes | 1 | 7 | 15 | 13"
     ],
     "support": "supported"
    },
    {
-    "basis": "The expense line and the zero acquisition payments are stated. The nature of the transaction is not stated.",
-    "claim": "What transaction produced the acquisition and integration-related expenses in Q2, when the cash flow statement shows no acquisition payments in the six months?",
+    "basis": "Stated in the Form 10-K MD&A that the company was still evaluating the impact, and the Form 10-Q MD&A tax discussion is omitted from the packet.",
+    "claim": "What impact have the international taxation provisions of the \"One Big Beautiful Bill Act\" that took effect in the fiscal period ending January 31, 2027 had on Okta's financial statements and tax positions?",
     "facts": [
-     "P6",
-     "F3"
+     "P3",
+     "P4"
     ],
     "quotes": [
-     "Acquisition and integration-related expenses | 2 | \u2014 | 2 | \u2014",
-     "Payments for business acquisitions, net of cash acquired | 0 | (3)"
+     "In addition, certain provisions of the Act, particularly those related to international taxation, are effective beginning in the fiscal period ending January 31, 2027.",
+     "We are currently evaluating the impact of these provisions on our financial statements and tax positions."
     ],
     "support": "supported"
    },
    {
-    "basis": "The early-access status is stated in the 10-K. No revenue from AI-agent products is disclosed, so any link to growth is unconfirmed.",
-    "claim": "Do the AI-agent products add measurable revenue, or are they still in early access with no contribution shown?",
+    "basis": "Stated in the cited items; the balance sheet shows 0 convertible notes as of October 31, 2026, yet the Q3 earnings release still references convertible senior notes outstanding and capped call agreements.",
+    "claim": "Are any convertible senior notes, capped call agreements, or credit facilities still outstanding after the (350) (table in millions) maturity payment reduced Convertible senior notes, net from 350 to 0 (table in millions), and what instruments make up the 9,411 (table in thousands) non-GAAP potentially dilutive securities?",
     "facts": [
-     "P1",
+     "F1",
+     "F3",
      "P6"
     ],
     "quotes": [
-     "Okta for AI Agents, currently available in early access, provides governance and visibility for AI agents through the Okta Platform."
+     "Convertible senior notes, net | 0 | 350",
+     "Payments upon maturity of convertible senior notes | (350) | (510)",
+     "In addition, non-GAAP net income per share, diluted, includes the impact of our capped call agreements on convertible senior notes outstanding.",
+     "Non-GAAP weighted-average effect of potentially dilutive securities | 9,411 | 8,234 | 9,164 | 9,002"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited items; Q3 and Q4 cRPO metrics are reported in the earnings release, whereas current-period retention rate and customer counts are omitted from the truncated 10-Q MD&A.",
+    "claim": "How did Okta's Dollar-Based Net Retention Rate (106% as of January 31, 2026) and count of customers with ACV above $100,000 (5,100 as of January 31, 2026) perform as of October 31, 2026, and what drives the guided deceleration in year-over-year cRPO growth from 15% in Q3 to 12% to 13% in Q4?",
+    "facts": [
+     "P3",
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "Customers with annual contract value (\u201cACV\u201d) above $100,000 | 5,100 | 4,800 | 4,485",
+     "Dollar-based net retention rate for the trailing 12 months ended | 106% | 107% | 111%",
+     "cRPO, which represents subscription backlog expected to be recognized over the next 12 months, was $2.671 billion, up 15% compared to the third quarter of fiscal 2026.",
+     "Current RPO of $2.818 billion to $2.828 billion, representing a growth rate of 12% to 13% year-over-year;"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited items; qualitative product descriptions and references to new products as a growth driver are given without revenue or pricing breakdowns.",
+    "claim": "What share of revenue or RPO is generated by new AI agent and non-human identity offerings such as Okta for AI Agents and Auth0 for AI Agents, and how are they priced?",
+    "facts": [
+     "P1",
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "While adoption is in its early stages, we believe the inherent challenges of governing NHIs and agentic identities may drive increased demand for our solutions as these technologies and customer adoption continue to mature.",
+     "Okta for AI Agents, currently available in early access, provides governance and visibility for AI agents through the Okta Platform.",
+     "Top-line momentum was driven by broad-based strength across large enterprises, core business, and new products."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited items; the balance sheet references Note 7 and MD&A warns of uncertain ongoing financial impacts from past security incidents, but Note 7 is omitted.",
+    "claim": "What contractual commitments, legal proceedings, or remaining financial liabilities from past cybersecurity incidents are disclosed in Note 7 (Commitments and contingencies)?",
+    "facts": [
+     "F1",
+     "P2",
+     "P4"
+    ],
+    "quotes": [
+     "Commitments and contingencies (Note 7)",
+     "In the past, we have experienced cybersecurity incidents that allowed unauthorized access to our systems or data or our customers\u2019 data, harmed our reputation, created additional liability and adversely impacted our financial results.",
+     "While we expect the impact of these security incidents to adversely affect our future financial performance, we cannot predict the extent of such impact with certainty."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited items; the guidance quantifies a one percentage point headwind to total FY27 revenue growth, while cost structure and post-FY27 trajectory are not specified.",
+    "claim": "How much further will professional services revenue contract as engagements shift to partners, and will that transition eliminate the negative margin where professional services cost of revenue (21 in Q3 and 60 in nine months, table in millions) still exceeds revenue (15 and 42, table in millions)?",
+    "facts": [
+     "P3",
+     "P6"
+    ],
+    "quotes": [
+     "Beginning in fiscal 2027, we expect professional services and other revenue to decline as we shift more engagements to our partner ecosystem.",
+     "Reflected in the revenue guidance is an approximately one percentage point impact to total revenue growth resulting from our decision to accelerate the shift of professional services business to our partners.",
+     "Professional services and other | 15 | 18 | 42 | 50",
+     "Professional services and other(1) | 21 | 23 | 60 | 63"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited items; the 10-K reports 32% insider voting power at fiscal year-end and the 10-Q cash flow statement reports Class A repurchases, but separate Class A and Class B share counts are absent.",
+    "claim": "How many Class A and Class B common shares were outstanding as of October 31, 2026, and how did share repurchases of (432) (table in millions) affect the 32% voting power held by pre-IPO insiders as of January 31, 2026?",
+    "facts": [
+     "P2",
+     "F1",
+     "F3"
+    ],
+    "quotes": [
+     "The dual class structure of our common stock has the effect of concentrating voting control with those stockholders who held our capital stock prior to the completion of our IPO, including our directors, executive officers, and their affiliates, who held in the aggregate 32% of the voting power of our capital stock as of January 31, 2026.",
+     "Repurchases of common stock | (432) | 0"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Form 10-K Risk Factors, which are truncated mid-sentence on public sector risks and omit the subsequent risk factor sections.",
+    "claim": "What proportion of Okta's revenue comes from public sector entities, and what specific government contracting, compliance, and regulatory risks are detailed in the omitted portions of the Form 10-K?",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "A portion of our revenues are generated by sales to public sector entities, which are subject to a number of challenges and risks.",
+     "changes in government spending and budgetary priorities, workforce reduction and other policy shifts;"
     ],
     "support": "supported"
    }
   ]
  },
  "ticker": "OKTA",
- "under_review": {
-  "headline": "Okta's Record Deals Highlight Accelerating Growth",
-  "id": "f0e126d70e71",
-  "since": "2026-12-02",
-  "why": "Okta's Q4 FY27 guidance calls for soft profit, 10% revenue growth ($837M-$841M), and added sales capacity, tempering the FY27 upgrade and testing operating leverage."
- },
+ "under_review": null,
  "valuation": null,
  "valued": false,
  "verdict": "NO_CALL",
