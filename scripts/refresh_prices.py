@@ -180,8 +180,10 @@ def adv_20d(bars: list[tuple[str, float]], vols: dict | None) -> tuple[float | N
 def month_end_close(prior_month: str, bars: list[tuple[str, float]], daily: dict | None) -> float | None:
     """Last close of `prior_month` (YYYY-MM) for a name rolling into a later month: from its
     daily series when that series reaches into a later month, else from this run's bars when
-    they do. None when neither shows the month ended."""
-    for series in (sorted((daily or {}).items()), bars):
+    they do. None when neither shows the month ended. A daily_closes.json value is [close, volume]
+    (build_daily_price_history); the close is its first element (a December roll crashed on the list, 2026-12-02)."""
+    days = [(d, v[0] if isinstance(v, (list, tuple)) else v) for d, v in sorted((daily or {}).items())]
+    for series in (days, bars):
         if any(d[:7] > prior_month for d, _ in series):
             in_month = [c for d, c in series if d[:7] == prior_month]
             if in_month:

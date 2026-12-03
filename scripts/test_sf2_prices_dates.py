@@ -177,6 +177,16 @@ def test_the_month_end_comes_from_the_daily_series_when_there_is_one(tmp_path, m
     assert m["monthlyCloses"] == [9.0, 9.5, 11.5, 13.0]
 
 
+def test_the_month_end_is_read_from_the_daily_files_close_and_volume_pairs(tmp_path, monkeypatch):
+    # daily_closes.json holds [close, volume] per day; the December 2026 roll crashed on the list (2026-12-02)
+    rows = _rows(n=10, months_end="2026-10")
+    daily = {r["symbol"]: {"2026-10-29": [11.4, 1000.0], "2026-10-30": [11.5, 900.0], "2026-11-02": [13.0, 800.0]} for r in rows}
+    path, _, code, _ = _run(tmp_path, monkeypatch, rows, _month_bars(rows), "2026-11-03T01:30:00", daily)
+    assert code is None
+    m = json.loads(path.read_text(encoding="utf-8"))[0]["metrics"]
+    assert m["monthlyCloses"] == [9.0, 9.5, 11.5, 13.0]
+
+
 def test_a_month_end_that_cannot_be_found_is_marked(tmp_path, monkeypatch):
     rows = _rows(n=10, months_end="2026-10")
     path, _, _, _ = _run(tmp_path, monkeypatch, rows, _month_bars(rows, with_oct=False),
