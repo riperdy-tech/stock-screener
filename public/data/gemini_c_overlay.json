@@ -2,7 +2,7 @@
  "count": 257,
  "effort": "high",
  "fill_complete": false,
- "generated_at": "2026-12-03T00:14:44Z",
+ "generated_at": "2026-12-03T00:26:15Z",
  "list_covered": 162,
  "list_names": 164,
  "model": "gemini-4-hydrogen-high",
@@ -2353,92 +2353,76 @@
    "verdict_reason": "expected return -9.0 points a year against the required return over 3 years"
   },
   "CBRL": {
-   "alpha_pts": -8.015669712301937,
+   "alpha_pts": null,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-09-25T15:21:39.000Z",
     "accepted_utc": "2026-09-25T19:21:39Z",
     "accession": "0001104659-26-110772",
-    "decision_time": "2026-11-20T02:53:36Z",
+    "decision_time": "2026-12-03T00:15:09Z",
     "form": "10-K",
     "period": "2026-07-31"
    },
-   "claims": 67,
-   "claims_supported": 56,
-   "date": "2026-11-18T03:59:53Z",
-   "decided": {
-    "method": "decided.v1",
-    "version": "decided.v3.1 2026-11-20 WO_NC10a"
-   },
-   "equity_value": 1320705779.8734076,
+   "claims": 87,
+   "claims_supported": 82,
+   "date": "2026-12-03T00:15:09Z",
    "family": "operating",
-   "far_from_price": false,
-   "filed_shares": 22545123.0,
    "flags": [
-    "The company sold assets of its Maple Street Biscuit Company (MSBC) business to a third party and closed the remaining MSBC locations. It recorded a loss on sale of business assets of $27,039 (thousands, per MD&A).",
-    "In the fourth quarter of fiscal 2026 the company completed a sale and leaseback of 26 owned Cracker Barrel properties and recorded a net gain of $47,421 (thousands, per MD&A).",
-    "The company recorded impairment charges of $21,968 in fiscal 2026 (thousands), compared with $19,772 in fiscal 2025. The 2026 charges covered nine Cracker Barrel locations and sixteen MSBC locations."
+    "The Company completed the sale of its Maple Street Biscuit Company (MSBC) tradename, intellectual property, and assets used in 35 locations, simultaneously closed the remaining 16 MSBC locations, and recognized a loss on sale of $27,039 (MD&A amounts in thousands).",
+    "In the fourth quarter of 2026, the Company entered into a sale-leaseback transaction for 26 owned Cracker Barrel store locations, generating net proceeds of approximately $77 million deployed toward debt reduction and recording a net gain of $47,421 (MD&A amounts in thousands).",
+    "During 2026, the Company recorded impairment charges of $21,968 and store closing costs of $9,266 (MD&A amounts in thousands), reflecting impairments at nine Cracker Barrel locations and sixteen MSBC locations and closures of four Cracker Barrel and thirty-three MSBC locations."
    ],
    "in_code_book": false,
-   "ke": 0.10578180622416283,
-   "market_cap_at_publish": 1669726464.0,
-   "model": "claude-sonnet-5-5",
+   "ke": null,
+   "loss_record": {
+    "cause": "operating_losses",
+    "explanation": "Continuing operations posted thin operating margins in fiscal 2024 and 2025 and fell into a GAAP operating loss of $12,470 thousand in fiscal 2026 as a 7.6% drop in comparable guest traffic reduced revenue by 4.7% and pushed operating costs (cost of goods sold, labor, store operating, and G&A) above total revenue. One-off gains from a sale-leaseback ($47,421 thousand) and litigation settlement ($47,422 thousand) lifted fiscal 2026 GAAP net income to $31,675 thousand, whereas adjusted net income was only $18,043 thousand (0.5% of revenue).",
+    "label": "the continuing operations themselves lose money",
+    "quotes": [
+     {
+      "id": "F2",
+      "quote": "Operating income (loss) | (12,470) | 55,029 | 45,119"
+     },
+     {
+      "id": "P3",
+      "quote": "The increases in store hourly labor and store management compensation as a percentage of total revenue in 2026 as compared to 2025 resulted primarily from lower productivity and the deleverage associated with the decrease in total revenue in 2026 as compared to 2025."
+     },
+     {
+      "id": "P4",
+      "quote": "Adjusted Net Income | $22,359 | 2.6% | $16,702 | 1.9% | $18,043 | 0.5% | $70,912 | 2.0%"
+     }
+    ],
+    "version": "why_losses.v1 2026-11-18 WO_NC5"
+   },
+   "model": "gemini-4-hydrogen-high",
    "news_count": 1,
-   "no_value_reason": null,
+   "news_read": {
+    "evidence_file": "CBRL_20261203T001509Z.json",
+    "in_value": {
+     "inputs": [],
+     "runs": 0,
+     "runs_citing": 0,
+     "value_before": 58.580553314054114
+    },
+    "rows": 1,
+    "rows_left_out": 0,
+    "text_from": [
+     "article"
+    ],
+    "warnings": [
+     "cc0e38c0df95"
+    ]
+   },
+   "no_value_reason": "the filings show the continuing operations themselves losing money, so no value is given",
    "pending_offer": null,
-   "price_at_publish": 74.7,
    "qwen_book": null,
-   "screener_commit": "66e779f8d7bd30fc478bb9b79d2d6b9992536096",
-   "seed_base": {
-    "1000": 52.73367985905245,
-    "3000": 64.42742676905577
-   },
-   "seeds_agree": false,
-   "share_unit_note": null,
-   "source": "valuation inputs decided by claude-sonnet-5-5 (decided.v3.1: balance sheet moved to the newest interim; re-valued 2026-11-20)",
-   "tax_range": {
-    "equity_value_alt": 1229576260.234359,
-    "label": "statutory rate (company's filed rate), not measured",
-    "positive_pretax_years": 4,
-    "pretax_years": 4,
-    "rate": 0.21,
-    "rate_alt": 0.265,
-    "seed_base_alt": {
-     "1000": 49.07542152348694,
-     "3000": 60.00149593084312
-    },
-    "source_tag": "us-gaap:EffectiveIncomeTaxRateReconciliationAtFederalStatutoryIncomeTaxRate",
-    "status_alt": "ok",
-    "value_alt": {
-     "base": 54.53845872716503,
-     "bear": 38.331515778126004,
-     "bull": 74.51690201995946
-    },
-    "value_per_filed_share_alt": {
-     "base": 54.53845872716503,
-     "bear": 38.331515778126004,
-     "bull": 74.51690201995946
-    }
-   },
-   "under_review": {
-    "headline": "Cracker Barrel: Fiscal Q1 Earnings Snapshot",
-    "id": "cc0e38c0df95",
-    "since": "2026-12-02",
-    "why": "Cracker Barrel reported first-quarter fiscal 2027 results with positive guest traffic, positive same-store sales, a swing to $13.8 million in operating income, and higher full-year revenue and profit guidance."
-   },
-   "upside": -0.2090286592754107,
-   "value_base": 58.580553314054114,
-   "value_bear": 41.27270386594037,
-   "value_bull": 79.98373175499995,
-   "value_per_filed_share": {
-    "base": 58.580553314054114,
-    "bear": 41.27270386594037,
-    "bull": 79.98373175499995
-   },
-   "valued": true,
-   "verdict": "AVOID",
-   "verdict_differs_at_alt_tax_rate": false,
-   "verdict_reason": "expected return -8.0 points a year against the required return over 3 years"
+   "release_truncated": [],
+   "screener_commit": "be2e35ca89d5749a86c46e95e6c75bbd8b125184",
+   "source": "news warning (news:2026-12-02:cc0e38c0df95:8-K:0001104659-26-130600)",
+   "under_review": null,
+   "valued": false,
+   "verdict": "NO_CALL",
+   "verdict_reason": "the filings show the continuing operations themselves losing money, so no value is given"
   },
   "CBT": {
    "alpha_pts": -1.0635936981859329,
@@ -14892,11 +14876,11 @@
    "verdict_reason": "an offer to acquire the company is announced and pending: the price follows the offer's terms, not the company's standalone value (on the value alone: BUY, expected return +38.4 points a year against the required return over 3 years)"
   }
  },
- "valued_count": 176,
+ "valued_count": 175,
  "verdict_counts": {
-  "AVOID": 78,
+  "AVOID": 77,
   "BUY": 62,
-  "NO_CALL": 94,
+  "NO_CALL": 95,
   "WATCH": 23
  },
  "verdict_rule": "Expected value = the bear, base and bull values weighted by the valuation's probabilities. BUY: its return over 3 years is 4 points a year or more above the required return, in both runs. WATCH: above zero. AVOID: zero or less. NO_CALL: not valued."
