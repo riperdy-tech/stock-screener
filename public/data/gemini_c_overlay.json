@@ -1,9 +1,9 @@
 {
- "count": 261,
+ "count": 262,
  "effort": "high",
  "fill_complete": false,
- "generated_at": "2026-12-03T18:30:46Z",
- "list_covered": 153,
+ "generated_at": "2026-12-03T18:44:27Z",
+ "list_covered": 154,
  "list_names": 162,
  "model": "gemini-4-hydrogen-high",
  "note": "Gemini reading of SEC filings in the place of the local model; values per share from code using Gemini's choices, where both seeds agree. Paper only, not investment advice.",
@@ -3329,6 +3329,71 @@
    "valued": false,
    "verdict": "NO_CALL",
    "verdict_reason": "diluted share count not filed"
+  },
+  "CODI": {
+   "alpha_pts": null,
+   "analysis": "complete",
+   "based_on": {
+    "accepted": "2026-11-04T21:12:27.000Z",
+    "accepted_utc": "2026-11-05T02:12:27Z",
+    "accession": "0001345126-26-000071",
+    "decision_time": "2026-12-03T18:32:16Z",
+    "form": "10-Q",
+    "period": "2026-09-30"
+   },
+   "claims": 103,
+   "claims_supported": 92,
+   "date": "2026-12-03T18:32:16Z",
+   "family": "operating",
+   "flags": [
+    "In April 2025, the Audit Committee commenced an internal investigation into Lugano's financing, accounting, and inventory practices, identifying unrecorded financing arrangements and irregularities in sales, cost of sales, inventory, and accounts receivable, with $60.8 million of investigation costs incurred in 2025.",
+    "Following the Lugano Investigation, the Company determined that previously issued financial statements for fiscal years 2022, 2023, 2024, and the first three fiscal quarters of 2025 should no longer be relied upon and corrected them in its 2024 Form 10-K/A filed December 8, 2025 and Q1\u2013Q3 2025 Form 10-Qs filed December 18, 2025, December 29, 2025, and January 14, 2026.",
+    "In connection with the Lugano Investigation and restatements, the Company identified material weaknesses in internal control over financial reporting and determined that its disclosure controls and procedures were not effective as of December 31, 2024 and 2025."
+   ],
+   "in_code_book": false,
+   "ke": null,
+   "loss_record": {
+    "cause": "cannot_tell",
+    "explanation": "The packet provides no income-statement breakdown for fiscal years 2018 through 2022, and for 2023 through 2025 the pretax losses combine multiple drivers\u2014including operating losses in 2023\u20132024, positive operating income overwhelmed by net interest expense and a Lugano deconsolidation loss in 2025, and large unexplained other expenses\u2014rather than a single listed cause. Because the packet omits 2018\u20132022 details, standalone segment histories, and the notes explaining large Other income (expense) losses, the evidence does not establish a single cause.",
+    "label": "the filings in the packet do not say",
+    "quotes": [
+     {
+      "id": "P3",
+      "quote": "Operating income | 11,110 | (14,868) | (69,409)"
+     },
+     {
+      "id": "P3",
+      "quote": "Interest expense, net | (175,270) | (122,802) | (109,892)"
+     },
+     {
+      "id": "P3",
+      "quote": "Loss on deconsolidation | (111,876) | \u2014 | \u2014"
+     },
+     {
+      "id": "P3",
+      "quote": "Other income (expense) | (14,664) | (143,304) | (83,114)"
+     },
+     {
+      "id": "P3",
+      "quote": "Income (loss) from continuing operations before income taxes | (297,579) | (309,210) | (266,453)"
+     }
+    ],
+    "version": "why_losses.v1 2026-11-18 WO_NC5"
+   },
+   "model": "gemini-4-hydrogen-high",
+   "news_count": 0,
+   "no_value_reason": "the filings in the packet do not explain why the profit record is thin, so no value is given",
+   "pending_offer": null,
+   "qwen_book": null,
+   "release_truncated": [
+    "0001345126-26-000072"
+   ],
+   "screener_commit": "4e9e19870e72f5b82a3135d7ad09e6b546fbe735",
+   "source": "screener list refresh",
+   "under_review": null,
+   "valued": false,
+   "verdict": "NO_CALL",
+   "verdict_reason": "the filings in the packet do not explain why the profit record is thin, so no value is given"
   },
   "CON": {
    "alpha_pts": -2.134199716271998,
@@ -15130,7 +15195,7 @@
  "verdict_counts": {
   "AVOID": 78,
   "BUY": 63,
-  "NO_CALL": 97,
+  "NO_CALL": 98,
   "WATCH": 23
  },
  "verdict_rule": "Expected value = the bear, base and bull values weighted by the valuation's probabilities. BUY: its return over 3 years is 4 points a year or more above the required return, in both runs. WATCH: above zero. AVOID: zero or less. NO_CALL: not valued."
