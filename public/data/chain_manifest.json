@@ -3,17 +3,17 @@
     "stocks": 7069
   },
   "fetch_run": {
-    "newest_last_updated_age_days": 0.01,
+    "newest_last_updated_age_days": 0.49,
     "processed": 6531,
     "refreshed": 6531,
     "scan_logged_at": "2026-12-04 00:56:39",
     "skipped": 0,
     "skipped_share": 0.0
   },
-  "finished_at": "2026-12-03T16:22:23Z",
+  "finished_at": "2026-12-04T03:48:13Z",
   "invariants": [
     {
-      "detail": "newest row Last_Updated is 0.0 days old (max 8)",
+      "detail": "newest row Last_Updated is 0.5 days old (max 8)",
       "level": "soft",
       "name": "stocks_json_fresh",
       "ok": true
@@ -37,7 +37,7 @@
       "ok": true
     },
     {
-      "detail": "universe 7067 -> 7069 (0.0% drift, max 10%)",
+      "detail": "universe 7069 -> 7069 (0.0% drift, max 10%)",
       "level": "soft",
       "name": "universe_drift",
       "ok": true
@@ -61,7 +61,7 @@
       "ok": true
     },
     {
-      "detail": "2802 stocks carry a Factor Lab score (min 500)",
+      "detail": "2797 stocks carry a Factor Lab score (min 500)",
       "level": "hard",
       "name": "factor_scored",
       "ok": true
@@ -79,13 +79,13 @@
       "ok": true
     },
     {
-      "detail": "64 research_now candidates",
+      "detail": "63 research_now candidates",
       "level": "soft",
       "name": "factor_research_now",
       "ok": true
     },
     {
-      "detail": "2778/2802 scored names carry momentum (99.1%, min 95.0%)",
+      "detail": "2773/2797 scored names carry momentum (99.1%, min 95.0%)",
       "level": "soft",
       "name": "momentum_coverage",
       "ok": true
@@ -97,13 +97,13 @@
       "ok": true
     },
     {
-      "detail": "152 reverse-DCF models built",
+      "detail": "150 reverse-DCF models built",
       "level": "soft",
       "name": "valuation_models",
       "ok": true
     },
     {
-      "detail": "paper ledger latest row 2026-12-02 (expect >= price session 2026-12-02)",
+      "detail": "paper ledger latest row 2026-12-03 (expect >= price session 2026-12-03)",
       "level": "soft",
       "name": "paper_ledger_updated",
       "ok": true
@@ -116,31 +116,31 @@
     }
   ],
   "ok": true,
-  "price_asof": "2026-12-02",
-  "run_id": "20261203T161656Z",
+  "price_asof": "2026-12-03",
+  "run_id": "20261204T034443Z",
   "steps": [
     {
-      "duration_s": 4.8,
+      "duration_s": 2.5,
       "name": "fetch_macro_state",
       "returncode": 0
     },
     {
-      "duration_s": 54.0,
+      "duration_s": 2.2,
       "name": "score_reverse",
       "returncode": 0
     },
     {
-      "duration_s": 1.1,
+      "duration_s": 1.0,
       "name": "filter_tier1_hygiene",
       "returncode": 0
     },
     {
-      "duration_s": 140.7,
+      "duration_s": 49.0,
       "name": "build_daily_price_history",
       "returncode": 0
     },
     {
-      "duration_s": 0.5,
+      "duration_s": 0.4,
       "name": "build_stock_driver_flags",
       "returncode": 0
     },
@@ -150,27 +150,27 @@
       "returncode": 0
     },
     {
-      "duration_s": 8.2,
+      "duration_s": 3.5,
       "name": "score_factors_dual_door",
       "returncode": 0
     },
     {
-      "duration_s": 106.0,
+      "duration_s": 139.6,
       "name": "fetch_analyst_targets",
       "returncode": 0
     },
     {
-      "duration_s": 0.8,
+      "duration_s": 0.9,
       "name": "build_valuation_models",
       "returncode": 0
     },
     {
-      "duration_s": 0.4,
+      "duration_s": 0.0,
       "name": "build_macro_events",
       "returncode": 0
     },
     {
-      "duration_s": 8.2,
+      "duration_s": 9.0,
       "name": "track_paper_portfolios",
       "returncode": 0
     }
