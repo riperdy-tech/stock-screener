@@ -1,21 +1,21 @@
 {
   "anchor_id": "cost_of_capital",
-  "asof": "2026-12-02",
-  "built_at": "2026-12-02T21:35:53.249020+00:00",
+  "asof": "2026-12-03",
+  "built_at": "2026-12-03T21:35:48.713318+00:00",
   "degraded": false,
   "equity_aggregate": {
     "basis": "universe",
-    "coverage_share": 0.785,
+    "coverage_share": 0.7845,
     "path": "data/anchors/equity_aggregate.json",
     "source": "Screener corpus (public/data): market caps from financials/*.json, owner earnings NI+D&A-capex and revenue CAGR from fundamentals_history.json. US-dollar reporters only; share classes collapsed by CIK.",
     "universe_stats": {
-      "collapsed_market_cap_usd_t": 82.76,
-      "constituent_market_cap_usd_t": 64.97,
+      "collapsed_market_cap_usd_t": 82.46,
+      "constituent_market_cap_usd_t": 64.68,
       "constituents": 1862,
-      "corpus_market_cap_usd_t": 87.83,
-      "coverage_share": 0.785,
+      "corpus_market_cap_usd_t": 87.5,
+      "coverage_share": 0.7845,
       "excluded_non_usd_reporters": 505,
-      "names_with_market_cap": 5060,
+      "names_with_market_cap": 5059,
       "share_classes_collapsed": 148
     }
   },
@@ -36,8 +36,8 @@
   "erp_history_source": "Damodaran implied ERP (FCFE), annual 1961-2025",
   "erp_percentile_vs_history": 0.7384615384615385,
   "erp_source": "implied",
-  "implied_cost_of_equity": 0.1011,
-  "implied_erp": 0.0505,
+  "implied_cost_of_equity": 0.1013,
+  "implied_erp": 0.0506,
   "inflation": {
     "cpi_yoy": null,
     "pce_yoy": 0.0384
@@ -50,70 +50,70 @@
   "loading_source": "beta_vs_SPY_5y",
   "market_implied_coe": null,
   "market_implied_erp": null,
-  "oldest_leg_age_days": 62,
+  "oldest_leg_age_days": 63,
   "provenance": {
     "degradation_reasons": [
       "inflation: CPIAUCSL yoy unavailable"
     ],
     "input_dates": {
       "CPIAUCSL": "2026-10-01",
-      "DFII10": "2026-12-01",
-      "DGS10": "2026-12-01",
+      "DFII10": "2026-12-02",
+      "DGS10": "2026-12-02",
       "PCEPI": "2026-10-01",
-      "T10YIE": "2026-11-30",
+      "T10YIE": "2026-12-02",
       "THREEFYTP10": "2026-11-27",
-      "sector_proxy_prices": "2026-12-02"
+      "sector_proxy_prices": "2026-12-03"
     },
     "notes": [
       "Cost of EQUITY, not WACC: the downstream cash flow (NI + D&A - capex) is levered and is compared against market cap, so a firm-level WACC would double-count the debt claim.",
-      "erp: solved over a universe aggregate (0.785 of the collapsed universe's capitalisation), NOT an index. Published as implied_erp / implied_cost_of_equity; market_implied_* stays null.",
+      "erp: solved over a universe aggregate (0.7845 of the collapsed universe's capitalisation), NOT an index. Published as implied_erp / implied_cost_of_equity; market_implied_* stays null.",
       "erp: implied from 1862 constituents covering 78% of the aggregate's own capitalisation"
     ],
     "regime_leg": null,
     "scoring_mode": "point_in_time"
   },
   "risk_free": {
-    "breakeven_10y": 0.0215,
-    "nominal_10y": 0.0506,
-    "real_10y": 0.0288,
+    "breakeven_10y": 0.0216,
+    "nominal_10y": 0.0507,
+    "real_10y": 0.0291,
     "term_premium": 0.008733
   },
   "sector_loadings": {
-    "banks": 0.977,
-    "biotech": 1.136,
-    "communication_services": 0.98,
-    "consumer_discretionary": 1.207,
+    "banks": 0.976,
+    "biotech": 1.134,
+    "communication_services": 0.981,
+    "consumer_discretionary": 1.206,
     "consumer_staples": 0.336,
-    "energy": 0.531,
-    "financials": 0.82,
+    "energy": 0.53,
+    "financials": 0.819,
     "health_care": 0.519,
     "homebuilders": 1.099,
-    "industrials": 0.863,
+    "industrials": 0.864,
     "information_technology": 1.406,
     "materials": 0.835,
     "oil_gas_ep": 0.766,
     "real_estate": 0.673,
     "semiconductors": 1.801,
-    "software": 1.303,
-    "utilities": 0.422
+    "software": 1.302,
+    "utilities": 0.423
   },
   "sector_loadings_adjusted": {
-    "banks": 0.985,
-    "biotech": 1.091,
+    "banks": 0.984,
+    "biotech": 1.09,
     "communication_services": 0.987,
-    "consumer_discretionary": 1.139,
+    "consumer_discretionary": 1.138,
     "consumer_staples": 0.555,
-    "energy": 0.686,
+    "energy": 0.685,
     "financials": 0.879,
     "health_care": 0.678,
     "homebuilders": 1.066,
-    "industrials": 0.908,
+    "industrials": 0.909,
     "information_technology": 1.272,
     "materials": 0.889,
     "oil_gas_ep": 0.843,
     "real_estate": 0.781,
     "semiconductors": 1.537,
-    "software": 1.203,
+    "software": 1.202,
     "utilities": 0.613
   },
   "source_files": [
