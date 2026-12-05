@@ -6,18 +6,18 @@
   "accepted": "2026-11-09T22:29:32.000Z",
   "accepted_utc": "2026-11-10T03:29:32Z",
   "accession": "0001628280-26-072347",
-  "decision_time": "2026-11-29T22:50:45Z",
+  "decision_time": "2026-12-05T04:27:45Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
- "claims": 66,
- "claims_supported": 63,
- "date": "2026-11-29T22:50:45Z",
+ "claims": 89,
+ "claims_supported": 74,
+ "date": "2026-12-05T04:27:45Z",
  "family": "operating",
  "flags": [
-  "Hallador and Turtle Creek incurred $550.0 million of term loans under the new KLIM Facility, with a further $50.0 million available as a delayed draw commitment only for the Turtle Creek Project.",
-  "Hallador entered into an Asset Purchase Agreement with Energy World Corporation Ltd. to acquire about 460 MW of Siemens gas turbine equipment for $350.0 million, plus about $100.0 million of expected additional costs. The company took title to the equipment in October 2026.",
-  "Hallador signed new Merom offtake agreements on October 7, 2026. The latest priced above $80 per megawatt-hour, the highest in its forward sales book, and the forward sales book rose to about $3.0 billion at the segment level."
+  "Hallador and Turtle Creek incurred $550.0 million of term loans under the KLIM Facility, with a further $50.0 million delayed draw commitment available only for the Turtle Creek Project.",
+  "Hallador took title to the turbine equipment under its $350 million asset purchase agreement with Energy World Corporation Ltd. for the planned Turtle Creek gas project.",
+  "New Merom offtake agreements signed on October 7, 2026 lifted contracted revenue at the segment level to $3.0 billion, including intercompany coal sales."
  ],
  "in_code_book": false,
  "interest_from_filing": {
@@ -26,7 +26,7 @@
   "status": "cannot_tell",
   "tagged_value": 16896000.0,
   "version": "interest_from_filing.v1 2026-11-18 WO_NC8",
-  "why": "The tagged 16,896 thousand is total interest expense, which includes accretion on prepaid delivered energy contracts (not debt), and the evidence shows no full-year 2025 line for interest on borrowings."
+  "why": "The tagged 16,896 total appears to include accretion on prepaid delivered energy contracts (Electric segment interest expense of 9,097, which the 10-K attributes to that accretion), which is not interest on borrowings, and the evidence gives no full-year 2025 breakdown of interest on bank debt."
  },
  "ke": null,
  "model": "claude-sonnet-5-5",
@@ -95,19 +95,21 @@
   }
  ],
  "news_read": {
-  "evidence_file": "HNRG_20261129T225045Z.json",
+  "evidence_file": "HNRG_20261205T042745Z.json",
   "in_value": {
    "inputs": [],
    "runs": 2,
    "runs_citing": 0,
    "value_before": null
   },
-  "rows": 1,
+  "rows": 2,
   "rows_left_out": 0,
   "text_from": [
+   "headline_and_snippet",
    "headline_and_snippet"
   ],
   "warnings": [
+   "46d0dc1005fc",
    "ac1fa0d250f9"
   ]
  },
@@ -115,15 +117,16 @@
  "pending_offer": null,
  "qwen_book": null,
  "release_truncated": [],
- "screener_commit": "3ebbc76b4d9fe42482cdca2ea6cf41b29e6517dc",
- "source": "news warning (news:2026-11-25:ac1fa0d250f9:8-K:0001628280-26-075099)",
+ "screener_commit": "8023b1dbd138b7ffac80a322966b7460820cb8a8",
+ "source": "news warning (news:2026-12-02:46d0dc1005fc:8-K:0001628280-26-076529)",
  "tasks": {
   "business_model": [
    {
-    "basis": "stated in the 10-K Item 1",
-    "claim": "Hallador describes itself as a vertically integrated independent power producer and fuel company, with operations mainly in Indiana. It reports two segments, Electric Operations and Coal Operations.",
+    "basis": "stated in the cited items",
+    "claim": "Hallador is a vertically integrated independent power producer and fuel company, operating mainly in Indiana. It reports two segments: Electric Operations and Coal Operations.",
     "facts": [
-     "P1"
+     "P1",
+     "P3"
     ],
     "quotes": [
      "Our business is organized based on the services and products we provide in two segments: (i) Electric Operations and (ii) Coal Operations."
@@ -131,31 +134,31 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-K Item 1",
-    "claim": "Electric Operations owns the Merom coal-fired plant (1,080 MW). It sells accredited capacity and wholesale energy to utilities, cooperatives and other market participants in the MISO region, mainly under PPAs and bilateral deals, plus spot sales.",
+    "basis": "stated in the 10-K business section",
+    "claim": "Electric Operations owns and runs the Merom coal-fired plant (1,080 MW) in MISO and sells accredited capacity and wholesale energy. Sales go to utilities, cooperatives and other market participants through PPAs, bilateral deals and MISO day-ahead and real-time spot markets.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "sells on a spot basis in the day-ahead and real-time MISO markets"
+     "Merom participates in the wholesale electricity market administered by MISO."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-K Item 1 and the forward sales table",
-    "claim": "Coal Operations (Sunrise) mines bituminous coal in the Illinois Basin. It sells to power plants in the Midwest and Southeast and also supplies Merom, which is close to the Oaktown mining complex.",
+    "basis": "stated in the 10-K business section",
+    "claim": "Coal Operations (Sunrise) mines Illinois Basin bituminous coal and sells it to power plants in the Midwest and Southeast, and also supplies Merom, which is about twenty miles from the Oaktown complex.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "mines bituminous coal in Indiana to serve various power plants in the Midwest and Southeast United States",
-     "enabling Merom and Sunrise to take advantage of low-cost fuel on a delivered basis"
+     "Coal mined by Sunrise is used as a primary fuel source for generating electricity at various power plants in the Midwest and Southeast United States.",
+     "enabling Merom and Sunrise to take advantage of low-cost fuel on a delivered basis."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-Q income statement",
-    "claim": "Electric sales are the larger revenue line. In the latest nine months, electric sales were 220,132,000 and coal sales 111,809,000, out of total sales and operating revenues of 336,243,000 (statement in dollars). Other revenues were 4,302,000.",
+    "basis": "stated in the income statement",
+    "claim": "In the nine months to September 30, 2026, electric sales were 220,132,000 and third-party coal sales 111,809,000, out of total revenue of 336,243,000 (USD, as printed). Electric is therefore the larger revenue line.",
     "facts": [
      "F2"
     ],
@@ -163,8 +166,20 @@
     "support": "supported"
    },
    {
+    "basis": "stated in the earnings release; consistent with F2 coal sales of 36,128,000 versus 51,256,000",
+    "claim": "Third-quarter 2026 revenue fell year over year, mainly on lower third-party coal sales, but rose from the second quarter on higher delivered energy sales.",
+    "facts": [
+     "P6",
+     "F2"
+    ],
+    "quotes": [
+     "While total revenue decreased 11% year-over-year to $130.3 million, primarily due to lower third-party coal sales, total revenue increased 28% quarter-over-quarter owing to higher delivered energy sales."
+    ],
+    "support": "supported"
+   },
+   {
     "basis": "stated in the 10-K MD&A",
-    "claim": "Electric revenue has two parts: delivered energy, which varies with volume, and accredited capacity revenue, which was flat year over year. Energy price per MWh was nearly unchanged, so volume drove the change.",
+    "claim": "Electric revenue has two parts: delivered energy, which varies with volume, and accredited capacity revenue, which was flat at $58.1 million in each of 2025 and 2024. The delivered energy price was about $48.82 per MWh in 2025 versus $48.62 in 2024. The year-over-year change in energy revenue therefore came from volume.",
     "facts": [
      "P3"
     ],
@@ -174,8 +189,61 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the earnings release",
-    "claim": "Forward contracts underpin revenue. Management reports about $3.0 billion of contracted revenue at the segment level (including intercompany coal) and $2.5 billion from third parties. Accredited capacity commitments run to 2040, and contract pricing steps up from 2027.",
+    "basis": "stated in the cited items",
+    "claim": "Energy volumes depend on weather-driven demand and on plant availability. Seasonal weather lifted 2025 output, and equipment issues at Merom cut fourth-quarter availability. In 2026, forced outages in the first half and a planned July outage held output back, and third-quarter generation recovered by 77% after the planned outage.",
+    "facts": [
+     "P3",
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "The increase in demand for electric power was related to seasonal weather in the first and third quarters of 2025, which resulted in 0.6 million and 0.5 million incremental MWh respectively, compared to the same periods in 2024."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the income statement",
+    "claim": "The main costs are fuel, labor, other operating and maintenance, and purchased power. Nine-month cost of purchased power rose to 34,599,000 from 11,086,000, and labor was 86,688,000 (USD, as printed).",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K MD&A",
+    "claim": "Purchased power is a cost lever tied to outages and market prices: the company buys power in MISO to meet its obligations when a unit is out or when market energy prices are below its production cost.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "When there is an outage at one of the generating units at Merom or energy hours at the Merom Hub are priced below our production cost, we have the option to make net hourly purchases of power in the MISO market to satisfy our obligations, which we record as cost of purchased power."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K MD&A",
+    "claim": "Coal margins depend on labor and operating cost per ton and on volume. Coal segment EBITDA rose to 20,130 from 1,348 (table in thousands) after the 2024 restructuring cut labor, and only Oaktown Mine No. 1 was actively mined in 2025.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "The Organizational Restructuring provided better operating leverage for our Coal Operations as decreased labor costs were a significant driver of our improved performance."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "inferred from the forward sales table, which shows consolidated and segment totals separately",
+    "claim": "Merom burns coal from the company's own mines. Intercompany coal contracts of $509.39 million (table in millions) are included in the segment-level forward sales but are eliminated on consolidation, which is why the segment-level contracted total of $2,987.27 differs from the consolidated $2,477.89.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "stated in the earnings release; price points from its forward sales table",
+    "claim": "Revenue is increasingly supported by long-term contracts. Contracted revenue was $2.5 billion consolidated and $3.0 billion at segment level at September 30, 2026, including October 2026 agreements, with accredited capacity commitments through 2040. Management says contract pricing steps up from 2027.",
     "facts": [
      "P6"
     ],
@@ -185,141 +253,84 @@
     "support": "supported"
    },
    {
-    "basis": "stated in a press headline (secondary); link to the contracts is inferred",
-    "claim": "A secondary press headline dated November 19 reports regulatory approval of a USD 1 Billion 12-Year capacity sale. This is consistent with the regulatory-approval condition on some contracts, but the evidence does not show the counterparty or terms.",
+    "basis": "stated in the 10-K risk factors table",
+    "claim": "Sales are concentrated. In 2025, Customer A was 23.4% of Electric revenue, and two coal customers accounted for more than 10% each of coal revenue.",
     "facts": [
-     "N1"
+     "P2"
     ],
     "quotes": [
-     "Hallador Energy Company Receives Regulatory Approval For USD 1 Billion 12-Year Capacity Sale"
+     "We depend on a limited number of customers for a significant portion of our revenues, and the loss of one or more significant customers could affect our ability to maintain the sales volume, price of our products and profitability."
     ],
     "support": "number_not_listed"
    },
    {
-    "basis": "stated in the 10-K risk factors",
-    "claim": "Revenue is concentrated in a few customers. In the latest annual report, one electric customer was 23.4% of consolidated operating revenue. Two coal customers were 10.4% and 13.8%.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the income statement and 10-K MD&A; link to 2026 outages is inferred",
-    "claim": "The main costs are fuel, labor, other operating and maintenance, utilities and purchased power. Purchased power rose in the latest nine months (34,599,000 against 11,086,000), while labor was 86,688,000 and fuel 59,178,000.",
-    "facts": [
-     "F2",
-     "P3"
-    ],
-    "quotes": [
-     "we have the option to make net hourly purchases of power in the MISO market to satisfy our obligations, which we record as cost of purchased power"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cash flow statement and balance sheet; the link between them is inferred",
-    "claim": "Cash receipts differ from reported revenue because of legacy prepaid delivered energy contracts. Revenue from them is recognised as the contract liability amortises (non-cash), and accretion on them appears as interest expense. Operating cash flow was negative in the latest nine months despite sales of 336,243,000.",
+    "basis": "inferred from the cash flow statement and balance sheet, plus the MD&A statement on prepaid contracts",
+    "claim": "Reported revenue includes amounts from prepaid delivered-energy contracts, so the cash and revenue timing differ. Nine-month operating cash flow was negative (25,144) despite revenue of 336,243,000, with non-cash amortization of contract liabilities of (86,806). The prepayments also create accretion interest expense.",
     "facts": [
      "F3",
      "F1",
-     "P3",
-     "F2"
+     "P3"
     ],
     "quotes": [
-     "The increase in our interest expense relates to accretion on our prepaid delivered energy contracts"
+     "The increase in our interest expense relates to accretion on our prepaid delivered energy contracts that were entered into in October 2024, and various points in 2025."
     ],
-    "support": "supported"
+    "support": "number_not_found"
    },
    {
-    "basis": "stated in the income statement and earnings release",
-    "claim": "Recent results weakened: third-quarter revenue fell versus a year earlier, mainly on lower third-party coal sales, and the company reported a net loss of 4,497,000 for the quarter against income of 23,884,000. The nine-month net loss was 29,053,000.",
+    "basis": "stated in the cited items",
+    "claim": "The company is investing in a new gas-fired plant at Merom, Turtle Creek (460 MW), financed with the KLIM term loan. This raised debt and interest costs but does not yet generate revenue; the company estimates total project cost at under $800.0 million and has not secured commitments for all the additional capital it needs.",
     "facts": [
-     "F2",
-     "P6"
-    ],
-    "quotes": [
-     "primarily due to lower third-party coal sales"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the earnings release, 10-Q MD&A and balance sheet; cost effect on interest is inferred",
-    "claim": "Management is adding a gas-fired generation business (Turtle Creek, 460 MW) alongside the coal-fired Merom plant. It is funded mainly by a new $600 million term loan facility, of which $550 million was funded at closing. At quarter-end 329,840 of restricted cash was held, mostly for the turbine purchase.",
-    "facts": [
-     "P6",
      "P4",
-     "F1"
+     "P5",
+     "P6",
+     "F1",
+     "F3"
     ],
     "quotes": [
-     "make us a multi-fuel independent power producer"
+     "We estimate the total costs of the Turtle Creek Project to be less than $800.0 million."
     ],
     "support": "supported"
    }
   ],
   "competitive_position": [
    {
-    "basis": "stated in the 10-K Item 1 business description",
-    "claim": "Hallador is a vertically integrated independent power producer and coal supplier in Indiana. Its core asset is the 1,080 MW coal-fired Merom plant, which sells accredited capacity and energy within MISO. Its Sunrise coal mines supply fuel to Merom and third parties.",
+    "basis": "Stated in the 10-K business section (P1).",
+    "claim": "Hallador is a vertically integrated Indiana power and fuel company. It owns the 1,080 MW coal-fired Merom plant and a nearby coal mining complex, which gives it low-cost delivered fuel.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "vertically integrated, independent power producer"
+     "Sunrise\u2019s Oaktown Mining Complex is about twenty miles from Merom, which is located in Sullivan County, Indiana, enabling Merom and Sunrise to take advantage of low-cost fuel on a delivered basis."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-K risk factors as the company's belief",
-    "claim": "The company says it holds a considerable portion of the remaining unsold accredited capacity in MISO Zone 6. This is its main stated differentiator and the basis for pursuing long-term capacity and energy sales to large-load users.",
+    "basis": "Management's stated belief in the 10-K risk factors (P2); the market-share position itself is not quantified.",
+    "claim": "The company says it holds a considerable portion of the remaining unsold accredited capacity in MISO Zone 6. This scarcity is the basis for its push to sign long-term contracts.",
     "facts": [
      "P2"
     ],
     "quotes": [
-     "the Company believes it holds a considerable portion of the remaining unsold accredited capacity in MISO Zone 6"
+     "the Company believes it holds a considerable portion of the remaining unsold accredited capacity in MISO Zone 6, covering Indiana and parts of western Kentucky"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-K; the intercompany coal point is read from the forward sales table",
-    "claim": "Its coal mine and power plant sit close together, which management presents as a cost advantage. Sunrise's Oaktown complex is near Merom, and contracted intercompany coal sales are part of the forward book.",
-    "facts": [
-     "P1",
-     "P6"
-    ],
-    "quotes": [
-     "enabling Merom and Sunrise to take advantage of low-cost fuel on a delivered basis"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the Q3 2026 earnings release and the 10-K MD&A; the December 2025 comparison is read from the 10-K forward sales table",
-    "claim": "Contracted forward revenue has grown. The segment-level total is $3.0 billion and the third-party total is $2.5 billion at September 30, 2026, including October 7, 2026 contracts. The segment-level figure was $1.3 billion at December 31, 2025. Accredited capacity commitments extend through 2040.",
-    "facts": [
-     "P6",
-     "P3"
-    ],
-    "quotes": [
-     "with accredited capacity commitments extending through 2040"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the earnings release",
-    "claim": "Recent contracts have been priced progressively higher. The October agreement priced at over $80 per megawatt-hour on a combined capacity and energy basis, the highest in the forward book. Management says contract pricing steps up materially beginning in 2027.",
+    "basis": "Stated in the Q3 2026 earnings release (P6).",
+    "claim": "Contracted forward sales have grown to about $3.0 billion at the segment level and $2.5 billion consolidated, with accredited capacity commitments running through 2040. The October 2026 deal priced at over $80 per MWh, the highest in the book.",
     "facts": [
      "P6"
     ],
     "quotes": [
-     "the October agreement priced at over $80 per megawatt-hour",
-     "Contract pricing steps up materially beginning in 2027."
+     "On a combined capacity and energy basis, the October agreement priced at over $80 per megawatt-hour, the highest in the Company\u2019s forward sales book."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in a secondary news headline; the link to the filing's regulatory-approval caveat is inferred",
-    "claim": "A secondary press headline reports regulatory approval on Nov 19 for a USD 1 Billion 12-Year Capacity Sale. This is consistent with the filing's note that some contracts need Indiana regulatory approval. The packet does not say which contract it refers to.",
+    "basis": "Inferred from a secondary press headline (N2) read against the company's disclosure that some contracts need IURC approval (P6).",
+    "claim": "A secondary news item reports regulatory approval on Nov. 19 of a USD 1 billion, 12-year capacity sale. This is consistent with the regulatory-approval condition on contracts that the company discloses.",
     "facts": [
-     "N1",
+     "N2",
      "P6"
     ],
     "quotes": [
@@ -328,111 +339,176 @@
     "support": "number_not_listed"
    },
    {
-    "basis": "stated in the 10-Q and earnings release",
-    "claim": "The company is expanding into gas through the Turtle Creek project, a 460 MW gas-fired plant that management says would make it multi-fuel. It is acquiring turbines under a $350.0 million asset purchase agreement. Commercial operation is targeted for the second half of 2028, and the final investment decision is targeted before year-end 2026.",
+    "basis": "Stated in the earnings release forward-sales table (P6); the 2025 comparison figure is from the 10-K MD&A table (P3).",
+    "claim": "Contracted accredited-capacity prices step up over time. The average contracted price is $244 per MWd for the rest of 2026, $262 for 2027 and $478 for 2029, against $230 in the 2025 10-K forward table.",
     "facts": [
-     "P4",
-     "P5",
-     "P6"
+     "P6",
+     "P3"
     ],
     "quotes": [
-     "commencement of commercial operation remains targeted for the second half of 2028"
+     "Contract pricing steps up materially beginning in 2027."
     ],
-    "support": "supported"
+    "support": "number_not_listed"
    },
    {
-    "basis": "stated in the 10-Q risk factors and earnings release",
-    "claim": "The Turtle Creek build faces unresolved execution and financing risks. Total project cost is estimated at under $800.0 million, with about $100.0 million of further transport and refurbishment costs. No commitments for additional financing exist. Failure to reach commercial operation by the date required in the credit agreement would be an event of default.",
+    "basis": "Stated in the Q3 2026 release (P6) and the 10-Q risk factors (P5).",
+    "claim": "The growth plan is Turtle Creek, a 460 MW gas-fired project at Merom. It depends on turbines bought for $350 million, a MISO interconnection agreement that is not yet executed, and a final investment decision targeted before year-end 2026.",
     "facts": [
-     "P5",
-     "P6"
+     "P6",
+     "P5"
     ],
     "quotes": [
-     "We have not secured commitments for any additional financing",
      "We are now finalizing the interconnection agreement, which has not yet been executed."
     ],
     "support": "supported"
    },
    {
-    "basis": "balance sheet figures stated in the 10-Q; facility terms stated in the risk factors",
-    "claim": "The balance sheet changed sharply when the KLIM Facility closed. Net debt rose to 525,965 (table in thousands) from 29,678, and restricted cash rose to 329,840 (table in thousands). The facility is costly, includes PIK interest and a 1.35 times MOIC premium, is secured by substantially all assets, and carries covenants. This limits financial flexibility relative to peers.",
-    "facts": [
-     "F1",
-     "P4",
-     "P5"
-    ],
-    "quotes": [
-     "Our indebtedness under the KLIM Facility is substantial and costly, is secured by substantially all of our assets, and contains restrictive covenants"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the earnings release, financial statements and filing risk factors",
-    "claim": "Current earnings are weak. Q3 2026 revenue fell 11% year over year to $130.3 million, mainly on lower third-party coal sales. Nine-month net loss was (29,053) (table in thousands) against net income of 42,111 a year earlier. Management cites forced and extended outages in the first half of 2026 as a risk, and the 10-K calls the plant older generating equipment.",
+    "basis": "Stated in the earnings release (P6) and the 10-Q forward-looking statements (P4); the balance sheet (F1) shows Debt, net of 525,965 (table in thousands).",
+    "claim": "The Turtle Creek build is funded with high-cost debt that raised total debt to $551.9 million from $45.0 million in one quarter. The loan carries PIK interest and a minimum return of 1.35 times the funded commitment, and it is secured by substantially all assets.",
     "facts": [
      "P6",
-     "F2",
-     "P4",
-     "P2"
-    ],
-    "quotes": [
-     "challenges in operating an aging coal-fired power plant"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 10-K MD&A and risk factors",
-    "claim": "Competition and customer concentration threaten the position. The company says it faces competition in both Electric and Coal Operations. In 2025, Customer A was 23.4% of consolidated revenue in Electric Operations and Customer B was 10.1%. Two coal customers were 10.4% and 13.8%.",
-    "facts": [
-     "P3",
-     "P2"
-    ],
-    "quotes": [
-     "We are experiencing competition in both our Electric and Coal Operations."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 10-K and 10-Q risk language",
-    "claim": "Demand-side and market threats are named in the filings. These include expected data-center and manufacturing demand that may not materialise, competing renewable and gas generation, and a risk that Merom may not run economically through 2040. Fixed-price prepaid delivered energy contracts could oblige deliveries below market prices.",
-    "facts": [
-     "P2",
+     "F1",
      "P4"
     ],
     "quotes": [
-     "Expected demand growth from the technology sector, manufacturing and other users of electricity, which has driven recent improvements in the outlook for the competitive wholesale power generation market, may not actually occur or be sustained."
+     "Total debt rose to $551.9 million at September 30, 2026, from $45.0 million at June 30, 2026"
     ],
     "support": "supported"
    },
    {
-    "basis": "share counts and proceeds stated in the statements; the dilution caveat is stated in the earnings release",
-    "claim": "Capital raising has added shares. Shares outstanding were 47,147 (table in thousands) at September 30, 2026, up from 43,817. A confidentially marketed public offering brought in 53,764 (table in thousands) net. Management says its objective is little to no equity dilution, but it acknowledges financing may involve dilutive securities.",
+    "basis": "Stated in the 10-Q risk factors (P5).",
+    "claim": "Completing the project requires more capital than is secured. The company estimates total project cost at under $800.0 million, about $100.0 million of extra transport and refurbishment cost, and says it has no commitments for further financing. Missing the commercial operation date required under the loan would be an event of default.",
     "facts": [
-     "F1",
+     "P5"
+    ],
+    "quotes": [
+     "We have not secured commitments for any additional financing"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Secondary press report (N1) of an 8-K filing.",
+    "claim": "A $75 million senior secured revolving credit facility with Old National Bank was reportedly finalized on November 24, 2026. This adds to liquidity after the quarter.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [
+     "Hallador Energy Secures $75 Million Senior Secured Revolving Credit Facility."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the earnings release (P6) and the income statement (F2).",
+    "claim": "Current results have weakened. Q3 2026 revenue fell 11% year over year to $130.3 million, mainly on lower third-party coal sales. Net loss was $4.5 million against net income of $23.9 million a year earlier.",
+    "facts": [
+     "P6",
+     "F2"
+    ],
+    "quotes": [
+     "While total revenue decreased 11% year-over-year to $130.3 million, primarily due to lower third-party coal sales, total revenue increased 28% quarter-over-quarter owing to higher delivered energy sales."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q (P4), the earnings release (P6) and the 10-K MD&A (P3).",
+    "claim": "Merom reliability is a competitive weakness. The company cites forced and extended outages in the first half of 2026. Merom generation rose 77% to about 1.4 million MWh in Q3 after a planned major outage, and the 2025 10-K linked fourth-quarter equipment issues to higher purchased-power costs.",
+    "facts": [
+     "P4",
+     "P6",
+     "P3"
+    ],
+    "quotes": [
+     "including challenges in operating an aging coal-fired power plant, unplanned equipment failures, and forced or extended maintenance outages, such as those we experienced in the first half of 2026"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the cash flow statement (F3) and the earnings release (P6).",
+    "claim": "Operating cash flow was negative for the nine months and liquidity depends on new financing. Net cash used in operating activities was (25,144) against 72,978 provided a year earlier (table in thousands). Total liquidity was $103.2 million at September 30, 2026.",
+    "facts": [
      "F3",
      "P6"
     ],
-    "quotes": [],
+    "quotes": [
+     "Total liquidity was $103.2 million at September 30, 2026, compared to $84.2 million at June 30, 2026 and $46.4 million at September 30, 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K MD&A (P3), with the Q3 2026 comparison from the earnings release (P6).",
+    "claim": "Coal Operations recovered after the 2024 restructuring and impairment but earned very little. 2025 segment income before taxes was $480 (table in thousands), after a $215.1 million impairment in 2024. The average segment coal price fell to $51.27 per ton from $52.41.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "The Organizational Restructuring provided better operating leverage for our Coal Operations as decreased labor costs were a significant driver of our improved performance."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the 10-K risk factors (P2).",
+    "claim": "Customer concentration is a named threat. In 2025 one customer made up 23.4% of Electric Operations revenue, and two coal customers made up 10.4% and 13.8% of Coal Operations revenue.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "We depend on a limited number of customers for a significant portion of our revenues, and the loss of one or more significant customers could affect our ability to maintain the sales volume, price of our products and profitability."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K MD&A (P3).",
+    "claim": "The company names competition as a source of price pressure. Electric competitors are other generators bidding into MISO. Coal competitors are other miners that can serve its customers by truck or rail.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "This competition drives lower market prices for our products and services."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K risk factors and regulation section (P2, P1) and the 10-Q forward-looking statements (P4).",
+    "claim": "Demand, regulation and asset-life risks are named as threats. Expected data-center and manufacturing demand growth may not occur. More stringent environmental rules could raise costs. Merom's estimated useful life is 2040, and it may not operate economically through then.",
+    "facts": [
+     "P2",
+     "P1",
+     "P4"
+    ],
+    "quotes": [
+     "Changes in environmental laws and regulations or re-interpretation of enforcement policies that result in more stringent and costly obligations could increase our costs and adversely affect our performance."
+    ],
     "support": "supported"
    }
   ],
   "financial_health": [
    {
-    "basis": "Stated in F1 and P6; the reading that restricted cash is unavailable for general use is inferred from the P6 description.",
-    "claim": "Unrestricted liquidity is modest next to the new debt. Cash and cash equivalents were 103,155 (table in thousands), and the company reports total liquidity of $103.2 million. A further 329,840 of restricted cash is earmarked mainly for the turbine purchase.",
+    "basis": "stated in the cited items",
+    "claim": "Unrestricted liquidity was thin relative to the new debt but improved over the quarter. Total liquidity was $103.2 million at quarter-end, up from $84.2 million at the end of the second quarter. Cash and equivalents were 103,155 and restricted cash was 329,840 (balance sheet in thousands).",
     "facts": [
-     "F1",
-     "P6"
+     "P6",
+     "F1"
     ],
     "quotes": [
-     "Total liquidity was $103.2 million at September 30, 2026, compared to $84.2 million at June 30, 2026 and $46.4 million at September 30, 2025.",
-     "primarily for the turbine acquisition and related costs"
+     "Total liquidity was $103.2 million at September 30, 2026, compared to $84.2 million at June 30, 2026 and $46.4 million at September 30, 2025."
     ],
     "support": "supported"
    },
    {
-    "basis": "Balance sheet figures are stated in F1; the characterisation of contract liabilities is inferred.",
-    "claim": "Current assets of 553,266 cover current liabilities of 163,522 (table in thousands), but most of the current assets are restricted cash. Current liabilities include contract liabilities of 103,730, which are obligations to deliver power already paid for rather than cash debts.",
+    "basis": "stated in the cited items; the link between the October payment and restricted cash is inferred",
+    "claim": "Most of the restricted cash is committed to the turbine purchase. $329.8 million of funded proceeds remained restricted at quarter-end, and $326.0 million of purchase price was paid in the month after quarter-end. The release also says $265 million was deposited into escrow with releases tied to milestones.",
+    "facts": [
+     "P6",
+     "P5"
+    ],
+    "quotes": [
+     "At quarter-end, $329.8 million of the funded proceeds remained in restricted cash, primarily for the turbine acquisition and related costs."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the balance sheet",
+    "claim": "Leverage rose sharply. Debt, net was 525,965 versus 29,678 at the prior year-end. Total liabilities were 721,729 against stockholders' equity of 187,012 (balance sheet in thousands).",
     "facts": [
      "F1"
     ],
@@ -440,10 +516,9 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in F1 and P6.",
-    "claim": "Leverage rose sharply in the quarter. Debt, net was 525,965 against 29,678 at year-end (table in thousands), and total debt was $551.9 million against $45.0 million a quarter earlier. Total liabilities were 721,729 against stockholders' equity of 187,012.",
+    "basis": "stated in the earnings release",
+    "claim": "The company reports total debt of $551.9 million, up from $45.0 million at the end of the second quarter. The increase followed the closing of a new $600.0 million senior secured construction bridge loan facility and a refinancing of existing debt.",
     "facts": [
-     "F1",
      "P6"
     ],
     "quotes": [
@@ -452,66 +527,66 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in P4, P5 and P6.",
-    "claim": "The KLIM Facility is large and costly. It comprises $550.0 million of term loans plus a $50.0 million delayed draw commitment usable only for the Turtle Creek Project. It carries PIK interest and a minimum return of 1.35 times on repayment, and it is secured by substantially all of the company's assets.",
+    "basis": "stated in the cited items",
+    "claim": "The KLIM Facility is costly and restrictive. It is secured by substantially all assets, carries PIK interest, and has a minimum-return premium of 1.35 times the funded commitment on repayment. It also has a minimum unrestricted cash covenant, and failing to reach commercial operation by the required date would be an event of default.",
     "facts": [
      "P4",
      "P5",
      "P6"
     ],
     "quotes": [
-     "The KLIM Facility bears a substantially higher interest rate than our prior credit facilities"
+     "On September 15, 2026, we and Turtle Creek incurred $550.0 million of term loans under the KLIM Facility, and a further $50.0 million is available under the delayed draw term loan commitment solely to fund the Turtle Creek Project."
     ],
     "support": "supported"
    },
    {
-    "basis": "Interest figures are stated in F2 and F3; the run-rate point is inferred from the facility closing date in P5.",
-    "claim": "Interest expense was 6,007 in the third quarter against 4,927 a year earlier (table in thousands). Cash paid for interest over nine months was 3,296, and PIK interest of 1,924 was non-cash. Only a short stretch of the quarter carried the new facility, so the quarterly figure understates the run-rate.",
-    "facts": [
-     "F2",
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in F3 and P6.",
-    "claim": "The company is not generating cash from operations this year. Nine-month operating cash flow was (25,144) against 72,978 a year earlier (table in thousands), and capital expenditures were (91,080) against (44,277). Adjusted EBITDA, a non-GAAP figure, was $17.3 million in the third quarter against $24.9 million a year earlier.",
+    "basis": "stated in the cash flow statement and release; mechanism inferred from the line items",
+    "claim": "Operating cash generation turned negative. Net cash used in operating activities was (25,144) for the nine months against 72,978 provided a year earlier, and capital expenditures were (91,080) (cash flow in thousands). Third-quarter operating cash flow was $(21.8) (table in millions) against $23.2 in the prior-year quarter.",
     "facts": [
      "F3",
      "P6"
     ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred from the cash flow adjustments and the release's forward-looking statement",
+    "claim": "Reported revenue and earnings overstate cash generation because prepaid contracts are being recognized without new cash. Amortization of contract liabilities of (86,806) was a non-cash reduction in operating cash flow adjustments. The legacy prepaid forward sales contracts expire in the second quarter of next year.",
+    "facts": [
+     "F3",
+     "F1",
+     "P6"
+    ],
     "quotes": [
-     "Adjusted EBITDA was $17.3 million in the third quarter of 2026 compared to $24.9 million in the prior-year period"
+     "prepaid forward sales contracts expire in the second quarter of 2027"
     ],
     "support": "supported"
    },
    {
-    "basis": "Figures are stated in F1 and F3; the mechanism is inferred from the line items.",
-    "claim": "Cash quality is weak: the nine-month net loss of (29,053) is the starting point for an operating cash outflow, and operating cash flow depends heavily on contract-liability movements. Amortization of contract liabilities was (86,806) against a contract-liability change of 44,453. Long-term contract liabilities fell to 10,000 from 45,714 (table in thousands).",
+    "basis": "stated in the income statement; the cost-pressure reading is inferred",
+    "claim": "Earnings cover interest only thinly. Third-quarter income from operations was 7,840,000 against interest expense of 6,007,000. For the nine months, the operating result was (10,469,000) and interest expense was 13,753,000, and the quarter also included a loss on extinguishment of debt of 5,717,000.",
     "facts": [
-     "F1",
-     "F3"
+     "F2"
     ],
     "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Stated in F1 and F3.",
-    "claim": "Nine-month cash needs were met mainly by financing. Net cash from financing was 533,647 (table in thousands), including borrowings of 599,200 and debt issuance costs of (32,381). A public offering added 53,764 net, and shares outstanding rose to 47,147 from 43,817. Part of the 599,200 was applied to repay the existing facility, with 100,200 repaid directly by lenders.",
+    "basis": "stated in the cash flow statement and balance sheet",
+    "claim": "The cash balance was built by financing rather than operations. Borrowings of debt were 599,200 against payments of 79,200, and debt issuance costs were (32,381). Equity offering proceeds were 53,764 and net financing inflow was 533,647 (cash flow in thousands). Shares outstanding rose to 47,147 from 43,817 (balance sheet).",
     "facts": [
-     "F1",
-     "F3"
+     "F3",
+     "F1"
     ],
     "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Stated in P4, P5 and P6; the maturity date is not in the packet.",
-    "claim": "Refinancing is tied to the project timeline. The company flags its ability to refinance the KLIM Facility around the Commercial Operation Date as a risk. Failing to reach that date by the date required in the credit agreement would be an event of default, and a sale of the equipment could trigger mandatory prepayment.",
+    "basis": "stated in the cited items; the maturity date is not stated",
+    "claim": "Refinancing risk centres on the KLIM Facility, which the company expects to refinance around commercial operation. The release targets commercial operation in the second half of 2028. The evidence does not give a maturity date for the facility.",
     "facts": [
      "P4",
-     "P5"
+     "P6"
     ],
     "quotes": [
      "our ability to refinance the KLIM Facility on or around the Commercial Operation Date on acceptable terms, or at all"
@@ -519,94 +594,8 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in P5 and P6; the funding gap itself is inferred, since the packet gives no total sources-and-uses table.",
-    "claim": "Further capital is needed and not yet committed. The company expects about $100.0 million of additional transport and refurbishment costs, estimates total project costs at under $800.0 million, and a $75 million super-priority revolver is not yet executed. The company also paid $326.0 million toward the turbine purchase in October.",
-    "facts": [
-     "P5",
-     "P6"
-    ],
-    "quotes": [
-     "We have not secured commitments for any additional financing",
-     "which has not been executed"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Inferred from the classification of balance sheet lines in F1; the debt maturity schedule is not in the packet.",
-    "claim": "The balance sheet shows only a small current debt item: current portion of lease financing of 2,177 (table in thousands). Debt, net of 525,965 is classified as long-term, so no large repayment appears due within twelve months on the balance sheet.",
-    "facts": [
-     "F1"
-    ],
-    "quotes": [],
-    "support": "supported"
-   }
-  ],
-  "growth_thesis": [
-   {
-    "basis": "Prices and totals are stated in the cited release; the price-replacement mechanism is inferred from the release's wording on step-ups.",
-    "claim": "Contracted forward sales of about $3.0 billion at the segment level are a growth driver. Average contracted accredited capacity price per MWd rises from $244 in 2026 to $262 in 2027, $324 in 2028 and $478 in 2029.",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "Contract pricing steps up materially beginning in 2027.",
-     "with accredited capacity commitments extending through 2040."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Approval requirement and estimates are stated in the release; the approval headline is secondary and truncated.",
-    "claim": "For the contracted pricing to turn into revenue, regulatory approvals must be obtained and counterparties must perform. Some contracted positions need Indiana Utility Regulatory Commission approval, the October energy PPA is unit-contingent, and part of the energy figures are management estimates.",
-    "facts": [
-     "P6",
-     "N1"
-    ],
-    "quotes": [
-     "Certain contracted forward sales positions included above are subject to approval by the Indiana Utility Regulatory Commission.",
-     "we have included management\u2019s estimates of the energy quantities and revenue based on comparisons to forward energy curve pricing",
-     "Hallador Energy Company Receives Regulatory Approval For USD 1 Billion 12-Year Capacity Sale"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Figures are stated in the cited release; the fixed-cost leverage mechanism is inferred.",
-    "claim": "Higher Merom output after the planned outage is a near-term driver. Generation rose 77% to about 1.4 million MWh in the third quarter, and Adjusted EBITDA was $17.3 million against $(2.9) million in the second quarter.",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "Merom generation increased 77% to approximately 1.4 million megawatt hours following completion of a planned major maintenance outage in July"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-Q forward-looking factors.",
-    "claim": "Continued Merom growth requires the aging coal plant to run reliably and economically. The filing lists forced or extended outages in the first half of 2026 and the risk that Merom may not operate economically through its estimated useful life of 2040.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "unplanned equipment failures, and forced or extended maintenance outages, such as those we experienced in the first half of 2026",
-     "the risk that the Merom Station may not continue to operate economically through its currently estimated useful life of 2040"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Targets are management statements in the cited release.",
-    "claim": "The Turtle Creek 460 MW natural gas project is the main expansion driver. Management targets commercial operation in the second half of 2028 and a final investment decision before year-end, and states a goal of turning an $800 million investment into $1.6 billion of value over 24 months.",
-    "facts": [
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "seek to roughly double an $800 million investment into $1.6 billion of value over the next 24 months",
-     "commencement of commercial operation remains targeted for the second half of 2028"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-Q risk factor and the release.",
-    "claim": "Turtle Creek can only proceed if the company raises more capital. The $350.0 million turbine purchase is largely paid with KLIM proceeds, but about $100.0 million of further costs are expected, total project cost is estimated below $800.0 million, and no additional financing commitments have been secured.",
+    "basis": "stated in the cited items",
+    "claim": "Further funding is needed and is not committed. The Turtle Creek project is estimated at less than $800.0 million, with about $100.0 million of added transport and refurbishment costs. The company says additional financing is uncommitted, and the $50.0 million delayed draw loan may not suffice.",
     "facts": [
      "P5",
      "P6"
@@ -617,61 +606,149 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the cited release and 10-Q risk factor.",
-    "claim": "Timing of the Turtle Creek expansion depends on executing the MISO interconnection agreement and meeting the commercial operation date required by the KLIM credit agreement. The interconnection study is complete, but the agreement is not yet executed, and missing the credit-agreement date would be an event of default.",
+    "basis": "release is primary; the later status comes from a secondary press report",
+    "claim": "A $75 million super-priority revolver was still being finalized in the earnings release. A secondary press report says it was finalized with Old National Bank, but no primary filing in the packet confirms that.",
     "facts": [
-     "P5",
+     "P6",
+     "N1"
+    ],
+    "quotes": [
+     "The Company is also finalizing a $75 million super-priority revolving credit facility to supplement its liquidity."
+    ],
+    "support": "supported"
+   }
+  ],
+  "growth_thesis": [
+   {
+    "basis": "Stated in the Q3 2026 earnings release forward sales table and highlights.",
+    "claim": "Growth driver 1: the contracted forward sales book. Management reports it at $3.0 billion at the segment level, up 26% from the second quarter. This is forward contracted revenue, not revenue already recognised.",
+    "facts": [
      "P6"
     ],
     "quotes": [
-     "We are now finalizing the interconnection agreement, which has not yet been executed.",
-     "the failure of which would constitute an event of default"
+     "Contract pricing steps up materially beginning in 2027."
     ],
-    "support": "supported"
+    "support": "number_not_listed"
    },
    {
-    "basis": "Figures and terms are stated in the release and 10-Q; the burden on shareholder returns is inferred.",
-    "claim": "Funding the growth with the KLIM Facility carries a high cost that limits how much of the growth reaches shareholders. Total debt was $551.9 million and $329.8 million of proceeds sat in restricted cash at quarter-end, against total liquidity of $103.2 million. The facility includes a premium tied to lenders receiving at least 1.35 times their funded commitment.",
+    "basis": "Stated in the earnings release table. The comparison with the 10-K forward table is inferred from the two tables.",
+    "claim": "Growth driver 2: higher contract pricing. The October agreement priced at over $80 per megawatt-hour, and contracted accredited capacity prices per MWd rise from $244 in the 2026 column to $478 in the 2029 column.",
+    "facts": [
+     "P6",
+     "P3"
+    ],
+    "quotes": [
+     "On a combined capacity and energy basis, the October agreement priced at over $80 per megawatt-hour, the highest in the Company\u2019s forward sales book."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the release for the approval requirement. The approval headline is secondary and its scope is unclear.",
+    "claim": "Condition for drivers 1 and 2: regulatory approval and contract terms must hold. Some contracted forward sales need Indiana Utility Regulatory Commission approval, and the energy PPA is unit contingent with a volume option for the counterparty.",
+    "facts": [
+     "P6",
+     "N2"
+    ],
+    "quotes": [
+     "Certain contracted forward sales positions included above are subject to approval by the Indiana Utility Regulatory Commission.",
+     "Hallador Energy Company Receives Regulatory Approval For USD 1 Billion 12-Year Capacity Sale"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the earnings release. The year-over-year comparison is inferred from the figures given.",
+    "claim": "Growth driver 3: higher Merom output. After a planned outage, Merom generation rose 77% to approximately 1.4 million megawatt hours in Q3. Adjusted EBITDA was $17.3 million against $24.9 million a year earlier.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Merom generation increased 77% to approximately 1.4 million megawatt hours following completion of a planned major maintenance outage in July."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the 10-Q risk list. The purchased power comparison is read from the income statement.",
+    "claim": "Condition for driver 3: the aging Merom plant must avoid forced or extended outages. The 10-Q lists such outages as a risk, noting those experienced in the first half of 2026.",
     "facts": [
      "P4",
-     "P6"
+     "P2"
     ],
     "quotes": [
-     "equal to at least 1.35 times its funded term commitment"
+     "including challenges in operating an aging coal-fired power plant, unplanned equipment failures, and forced or extended maintenance outages, such as those we experienced in the first half of 2026"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated by management and in the filing. The value target is management's own assumption, which the release says is not guidance.",
+    "claim": "Growth driver 4: the Turtle Creek project, a 460 MW gas-fired addition at Merom. Management targets about $1.6 billion of value from an $800 million investment, with commercial operation in the second half of 2028 after a final investment decision before the end of 2026.",
+    "facts": [
+     "P6",
+     "P4"
+    ],
+    "quotes": [
+     "Our goal is FID before the end of 2026, and commencement of commercial operation remains targeted for the second half of 2028."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the 10-Q risk factor.",
+    "claim": "Condition for Turtle Creek: further capital must be raised. The turbines cost $350.0 million, about $100.0 million more is expected for transport and refurbishment, and total project cost is under $800.0 million. The company has no commitments for additional financing.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "We estimate the total costs of the Turtle Creek Project to be less than $800.0 million.",
+     "We have not secured commitments for any additional financing, and there can be no assurance that additional financing will be available to us on acceptable terms, or at all, particularly in light of the restrictions on additional indebtedness and liens in the KLIM Credit Agreement."
     ],
     "support": "supported"
    },
    {
-    "basis": "The expiry date is stated in the release; the cash-flow mechanism is inferred from the cash flow statement.",
-    "claim": "Cash conversion from the contracted book is expected to improve as legacy prepaid contracts roll off. Nine-month operating cash flow was (25,144) against 72,978 a year earlier, and amortization of contract liabilities was (86,806) (table in thousands).",
+    "basis": "Debt figures are stated in the balance sheet. The covenant and default terms are stated in the filing and the release.",
+    "claim": "Condition: the new debt must be serviced and the Turtle Creek deadline met. Debt, net rose to 525,965 (table in thousands) from 29,678, and $329.8 million of funded proceeds sat in restricted cash at quarter-end. Missing the commercial operation date required under the credit agreement would be an event of default.",
+    "facts": [
+     "F1",
+     "P6",
+     "P4"
+    ],
+    "quotes": [
+     "our ability to achieve commercial operation by the date required under our credit agreement, the failure of which would be an event of default",
+     "At quarter-end, $329.8 million of the funded proceeds remained in restricted cash, primarily for the turbine acquisition and related costs."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the release, the balance sheet and the cash flow statement. The revolver is from a secondary press item.",
+    "claim": "Condition: liquidity and equity funding. Total liquidity was $103.2 million at September 30, and a $75 million revolver was reported finalized on November 24. Shares outstanding rose to 47,147 from 43,817, and a public offering raised 53,764 (table in thousands). Management aims for little to no equity dilution.",
+    "facts": [
+     "P6",
+     "N1",
+     "F1",
+     "F3"
+    ],
+    "quotes": [
+     "our objective is to build value at each development stage with little to no equity dilution",
+     "it finalized a $75 million senior secured revolving credit facility on November 24, 2026, with Old National Bank"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "The figures are stated in the statements. The mechanism is inferred from the cash flow adjustments and management's remark.",
+    "claim": "Condition: cash conversion from legacy prepaid contracts. Amortization of contract liabilities was (86,806) (table in thousands) in the nine months, and net cash used in operating activities was (25,144). Management expects operating cash flow from Merom's contracted sales as the legacy prepaid forward sales contracts expire in the second quarter of 2027.",
     "facts": [
      "F3",
+     "F1",
      "P6"
     ],
     "quotes": [
      "prepaid forward sales contracts expire in the second quarter of 2027"
     ],
     "support": "supported"
-   },
-   {
-    "basis": "Share counts and proceeds are in the statements; the dilution risk is stated in the release.",
-    "claim": "Growth funding has already involved issuing shares, and financing may require more. Shares outstanding rose from 43,817 to 47,147 (table in thousands), and a confidentially marketed public offering brought net proceeds of $53,764 (table in thousands). Management aims for little to no equity dilution but says financing is likely to involve dilutive equity or equity-linked securities.",
-    "facts": [
-     "F1",
-     "F3",
-     "P6"
-    ],
-    "quotes": [
-     "the likelihood that financing will involve dilutive equity or equity-linked securities",
-     "our objective is to build value at each development stage with little to no equity dilution"
-    ],
-    "support": "supported"
    }
   ],
   "material_events": [
    {
-    "basis": "Stated in the cited 10-Q risk factor item.",
-    "claim": "Hallador and Turtle Creek incurred $550.0 million of term loans under the new KLIM Facility, with a further $50.0 million available as a delayed draw commitment only for the Turtle Creek Project.",
+    "basis": "stated in the cited 10-Q risk factor",
+    "claim": "Hallador and Turtle Creek incurred $550.0 million of term loans under the KLIM Facility, with a further $50.0 million delayed draw commitment available only for the Turtle Creek Project.",
     "facts": [
      "P5"
     ],
@@ -681,55 +758,275 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-Q risk factor. The October 2026 title transfer is stated in the earnings release.",
-    "claim": "Hallador entered into an Asset Purchase Agreement with Energy World Corporation Ltd. to acquire about 460 MW of Siemens gas turbine equipment for $350.0 million, plus about $100.0 million of expected additional costs. The company took title to the equipment in October 2026.",
-    "facts": [
-     "P5",
-     "P6"
-    ],
-    "quotes": [
-     "On May 30, 2026, we entered into an Asset Purchase Agreement (the \u201cAPA\u201d) with Energy World Corporation Ltd. (the \u201cSeller\u201d) to acquire approximately 460 MW of Siemens gas turbines, generators, a steam turbine, and ancillary equipment for a total purchase price of $350.0 million, plus approximately $100.0 million of additional costs we expect to incur for transportation, refurbishment, insurance, and logistics."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the earnings release. The October 7, 2026 date appears in its footnote.",
-    "claim": "Hallador signed new Merom offtake agreements on October 7, 2026. The latest priced above $80 per megawatt-hour, the highest in its forward sales book, and the forward sales book rose to about $3.0 billion at the segment level.",
+    "basis": "stated in the Q3 2026 earnings release",
+    "claim": "Hallador took title to the turbine equipment under its $350 million asset purchase agreement with Energy World Corporation Ltd. for the planned Turtle Creek gas project.",
     "facts": [
      "P6"
     ],
     "quotes": [
-     "On a combined capacity and energy basis, the October agreement priced at over $80 per megawatt-hour, the highest in the Company\u2019s forward sales book."
+     "In October 2026, Hallador took title to the turbine equipment under its $350 million asset purchase agreement with Energy World Corporation Ltd."
     ],
     "support": "supported"
    },
    {
-    "basis": "The source is a press report (marketscreener.com), not a company filing.",
-    "claim": "A press report says Hallador received regulatory approval for a 12-year capacity sale valued at USD 1 Billion.",
+    "basis": "stated in the earnings release; the October 7, 2026 date appears in its forward sales footnotes",
+    "claim": "New Merom offtake agreements signed on October 7, 2026 lifted contracted revenue at the segment level to $3.0 billion, including intercompany coal sales.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Including intercompany coal sales, total contracted revenue at the segment level was $3.0 billion."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "the source is a press report (marketscreener.com) headline; no company filing in the packet confirms it",
+    "claim": "A press report says Hallador received regulatory approval for a USD 1 Billion 12-Year capacity sale.",
+    "facts": [
+     "N2"
+    ],
+    "quotes": [
+     "Hallador Energy Company Receives Regulatory Approval For USD 1 Billion 12-Year Capacity Sale"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "the source is a press report (kalkinemedia.com); the underlying 8-K is not in the packet",
+    "claim": "A press report says Hallador finalized a $75 million senior secured revolving credit facility, announced in an 8-K on December 1, 2026.",
     "facts": [
      "N1"
     ],
     "quotes": [
-     "Nov. 19 Hallador Energy Company Receives Regulatory Approval For USD 1 Billion 12-Year Capacity Sale CI"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-Q cash flow statement.",
-    "claim": "During the nine months to September 30, 2026, Hallador raised equity through a confidentially marketed public offering, with net proceeds of 53,764 (table in thousands).",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [
-     "Proceeds from offering, net of issuance costs | $ 53,764 | $ 0"
+     "it finalized a $75 million senior secured revolving credit facility on November 24, 2026"
     ],
     "support": "supported"
    }
   ],
   "risks": [
    {
-    "basis": "Stated in the 10-Q risk factor (P5) and the earnings release (P6).",
-    "claim": "Turtle Creek needs capital beyond what is in hand. The company expects about $100.0 million of extra costs on top of the $350.0 million turbine purchase, puts total project cost below $800.0 million, and has no committed additional financing.",
+    "basis": "Stated in the 10-Q risk factor and the earnings release. The revolver detail comes from a secondary press item.",
+    "claim": "Turtle Creek is estimated at less than $800.0 million in total and still needs significant additional capital. The company says it has no committed additional financing.",
+    "facts": [
+     "P5",
+     "P6"
+    ],
+    "quotes": [
+     "We have not secured commitments for any additional financing"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the balance sheet and in the 10-Q risk factor and forward-looking statements.",
+    "claim": "Debt, net rose to 525,965 (table in thousands) at September 30, 2026 from 29,678 (table in thousands) at December 31, 2025, under the secured KLIM Facility. Failing to reach commercial operation by the required date would be an event of default.",
+    "facts": [
+     "F1",
+     "P5",
+     "P4"
+    ],
+    "quotes": [
+     "the failure of which would constitute an event of default",
+     "The KLIM Facility bears a substantially higher interest rate than our prior credit facilities"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the financial statements and the earnings release. The interpretation that cash burn pressures liquidity is inferred.",
+    "claim": "Core operations consumed cash in the first nine months of 2026. Operating cash flow was (25,144) (table in thousands) against 72,978 (table in thousands) a year earlier, and Q3 net loss was $4.5 million against net income of $23.9 million in the prior-year period.",
+    "facts": [
+     "F3",
+     "F2",
+     "P6"
+    ],
+    "quotes": [
+     "Net loss was $4.5 million in Q3 2026 compared to net income of $23.9 million in the prior-year period"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q risk factor and the earnings release.",
+    "claim": "The turbine and Turtle Creek plan depends on MISO interconnection and ERAS execution that were not complete. The interconnection agreement had not been executed, and failure could leave the $350.0 million equipment undeployed.",
+    "facts": [
+     "P5",
+     "P6"
+    ],
+    "quotes": [
+     "We are now finalizing the interconnection agreement, which has not yet been executed.",
+     "If we do not obtain the necessary approvals, or if the expansion project does not otherwise proceed, we may be unable to deploy the equipment as planned"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the release footnotes and the 10-Q risk list. The approval news is from a secondary source.",
+    "claim": "Part of the roughly $3.0 billion forward sales book depends on regulatory approval and management estimates and carries unit-contingent and volume-option terms. Realized revenue could fall below the disclosed amounts.",
+    "facts": [
+     "P6",
+     "P4",
+     "N2"
+    ],
+    "quotes": [
+     "Certain contracted forward sales positions included above are subject to approval by the Indiana Utility Regulatory Commission."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q risk list and the income statement. The cost link to outages is inferred from the 10-K description of purchased power.",
+    "claim": "Merom is an aging coal plant. The company cites forced or extended maintenance outages in the first half of 2026, and purchased power costs rose to 34,599,000 for nine months from 11,086,000.",
+    "facts": [
+     "P4",
+     "F2",
+     "P6"
+    ],
+    "quotes": [
+     "forced or extended maintenance outages, such as those we experienced in the first half of 2026"
+    ],
+    "support": "supported"
+   }
+  ],
+  "thesis_change": [
+   {
+    "basis": "inferred from the content of N1, a press report, which does not mention contract pricing",
+    "claim": "The only newer item is a press report on a revolving credit facility. It says nothing about the forward sales book or the contracted accredited capacity prices.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred from the content of N1, a press report, which does not mention these items",
+    "claim": "The newer press report does not address regulatory approvals, the unit-contingent October energy PPA or the management energy estimates. It covers only a credit facility.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred; N1 is a press report about financing only",
+    "claim": "The newer press report gives no information on Merom output or Adjusted EBITDA after the third quarter.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred; N1 is a press report about financing only",
+    "claim": "The newer press report does not address Merom's reliability or its economic useful life.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred; N1's visible text covers only the credit facility",
+    "claim": "The newer press report does not mention the Turtle Creek timeline, the final investment decision or the value goal.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in N1, but the source is a press report (secondary), not the 8-K itself",
+    "claim": "The point said no additional financing commitments had been secured. A press report now says a $75 million senior secured revolving credit facility was finalized with Old National Bank, so some added committed financing now exists. The report does not say whether it is meant for Turtle Creek or how far it covers the remaining capital needs.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [
+     "it finalized a $75 million senior secured revolving credit facility"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred; N1 does not mention these items",
+    "claim": "The newer press report does not address the MISO interconnection agreement or the KLIM commercial operation date requirement.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred; N1 is a press report with no liquidity or KLIM detail",
+    "claim": "The newer press report does not address the KLIM Facility's cost or terms. A new revolver could add liquidity, but the visible text gives no updated liquidity figure.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred; N1 does not mention cash flow",
+    "claim": "The newer press report gives no information on operating cash flow or the roll-off of legacy prepaid contracts.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred from the content of N1, a press report",
+    "claim": "The newer press report concerns a revolving credit facility, which is debt. It does not address share issuance or dilution.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in N1, but the source is a press report (secondary), not the 8-K itself",
+    "claim": "The point said there is no committed additional financing. A press report now says a $75 million senior secured revolving credit facility was finalized, so that part is outdated. The report does not show whether the extra costs and total project cost are covered.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [
+     "it finalized a $75 million senior secured revolving credit facility"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred; N1's visible text covers only the new revolver",
+    "claim": "The newer press report does not address the KLIM Facility's terms, covenants or default provisions.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred; N1 does not mention ERAS",
+    "claim": "The newer press report does not address the MISO ERAS expansion or the interconnection agreement.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred; N1 covers only a credit facility",
+    "claim": "The newer press report does not address the regulatory approval needs, the intercompany coal sales or the management estimates in the forward sales book.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred; N1 is a press report with no results or liquidity data",
+    "claim": "The newer press report gives no new operating results. A new revolver could affect liquidity, but the visible text gives no updated liquidity figure.",
+    "facts": [
+     "N1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   }
+  ],
+  "unresolved_questions": [
+   {
+    "basis": "Stated in the 10-Q risk factors (P5) and the earnings release (P6); the size of the remaining gap is not stated.",
+    "claim": "Can the company close the Turtle Creek funding gap? The total cost is estimated at less than $800.0 million and about $100.0 million of further costs are expected, and no additional financing is committed.",
     "facts": [
      "P5",
      "P6"
@@ -740,105 +1037,47 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-Q forward-looking factors and risk factors (P4, P5) and the release (P6). The default mechanics are inferred from those statements.",
-    "claim": "The KLIM Facility ($550.0 million funded) is costly and restrictive. It carries PIK interest, a 1.35 times minimum return premium and cash and coverage covenants with limited cure rights. Missing the required commercial operation date would be an event of default.",
+    "basis": "The existence of the requirement is stated in P4; the date itself is not in the evidence.",
+    "claim": "What is the contractual Commercial Operation Date in the KLIM Credit Agreement, and what is the headroom between it and the company's targeted timeline? Missing that date would be an event of default.",
     "facts": [
      "P4",
-     "P5",
      "P6"
     ],
     "quotes": [
-     "the failure of which would constitute an event of default",
-     "minimum unrestricted cash, debt service coverage, and leverage requirements and the limited cure rights available"
+     "our ability to achieve the Commercial Operation of the Turtle Creek Project (the date on which it does so, the \"Commercial Operation Date\") by the date required under the Credit Agreement governing the KLIM Facility (the \"KLIM Credit Agreement\"), the failure of which would constitute an event of default"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in P5 and P6.",
-    "claim": "The Turtle Creek plan depends on MISO's ERAS expansion. The interconnection agreement is not yet executed, and if the expansion does not proceed the equipment might be sold at a loss.",
+    "basis": "Stated in P6 and P5; the cost of interconnection facilities and network upgrades is not given.",
+    "claim": "Will the MISO interconnection agreement be executed? The study is complete, but the agreement has not been signed, and the equipment's deployment depends on it.",
     "facts": [
      "P5",
      "P6"
     ],
     "quotes": [
-     "selling the equipment on a standalone basis, potentially at a loss and on terms less favorable than we currently anticipate",
      "We are now finalizing the interconnection agreement, which has not yet been executed."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the release footnotes (P6) and 10-Q risk list (P4). The news item (N1) is a secondary headline.",
-    "claim": "Part of the $3.0 billion segment-level forward sales book needs Indiana regulatory approval. It also includes intercompany coal sales and management estimates, so realized revenue could be lower than disclosed.",
+    "basis": "The cash figures are stated in F3; the direction after expiry is inferred from the statements in P6, which are forward-looking.",
+    "claim": "Will operating cash flow turn positive when legacy prepaid forward contracts expire and contract pricing steps up? Nine-month net cash used in operating activities was (25,144) (table in thousands), with amortization of contract liabilities of (86,806) (table in thousands).",
+    "facts": [
+     "F3",
+     "P6"
+    ],
+    "quotes": [
+     "Contract pricing steps up materially beginning in 2027."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The approval condition is stated in P6; the match to N2 is inferred from a secondary headline and is unconfirmed.",
+    "claim": "Which contracted forward sales still await Indiana Utility Regulatory Commission approval? A secondary report mentions an approval for a capacity sale, but the evidence does not link it to the contracts in the forward sales table.",
     "facts": [
      "P6",
-     "P4",
-     "N1"
-    ],
-    "quotes": [
-     "Certain contracted forward sales positions included above are subject to approval by the Indiana Utility Regulatory Commission."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Figures are stated in the statements (F2, F3). The outage mechanism is stated in P4 and P6. The cash-pressure link is inferred.",
-    "claim": "Operating results have weakened. Nine-month net loss was (29,053) and operating cash flow was (25,144), both in thousands, partly after forced and extended outages in the first half of 2026. Company-wide liquidity is $103.2 million.",
-    "facts": [
-     "F2",
-     "F3",
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "unplanned equipment failures, and forced or extended maintenance outages, such as those we experienced in the first half of 2026"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "The share counts and offering proceeds are stated (F1, F3). The dilution risk language is stated in P6, and the link to future raises is inferred.",
-    "claim": "Further equity issuance could dilute shareholders. Shares outstanding rose from 43,817 to 47,147 thousand, and a public offering raised $53,764 thousand.",
-    "facts": [
-     "F1",
-     "F3",
-     "P6"
-    ],
-    "quotes": [
-     "the likelihood that financing will involve dilutive equity or equity-linked securities"
-    ],
-    "support": "number_not_listed"
-   }
-  ],
-  "thesis_change": [],
-  "unresolved_questions": [
-   {
-    "basis": "Stated in P5 and P6.",
-    "claim": "Will Turtle Creek reach a final investment decision with the additional capital it needs? The project is estimated at less than $800.0 million, with about $100.0 million of further transport and refurbishment costs, and no further financing is committed.",
-    "facts": [
-     "P5",
-     "P6"
-    ],
-    "quotes": [
-     "We have not secured commitments for any additional financing"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P6; P5 states the dependency.",
-    "claim": "Has the MISO interconnection agreement for the Merom expansion been executed? The interconnection study is complete, but the agreement is still being finalized.",
-    "facts": [
-     "P5",
-     "P6"
-    ],
-    "quotes": [
-     "We are now finalizing the interconnection agreement, which has not yet been executed."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Inferred from a secondary headline (N1) combined with the stated approval condition in P6.",
-    "claim": "What is the exact scope and status of the regulatory approval of a large long-dated capacity sale reported in a news headline? The company's forward sales table includes positions that still need Indiana Utility Regulatory Commission approval, and the filings do not say which contract the headline refers to or whether the approval is reflected in the forward sales table.",
-    "facts": [
-     "N1",
-     "P6"
+     "N2"
     ],
     "quotes": [
      "Certain contracted forward sales positions included above are subject to approval by the Indiana Utility Regulatory Commission.",
@@ -847,47 +1086,21 @@
     "support": "supported"
    },
    {
-    "basis": "The figures are stated in F3. The link to prepaid contract expiry is inferred from P6.",
-    "claim": "Will operating cash flow turn positive once the legacy prepaid contracts expire? Nine-month operating cash flow was negative, against positive a year earlier.",
-    "facts": [
-     "F3",
-     "P6"
-    ],
-    "quotes": [
-     "Net cash (used in) provided by operating activities"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "The existence of the deadline is stated in P4 and P5. The date itself is absent from the packet.",
-    "claim": "By what date must Turtle Creek reach commercial operation under the KLIM Credit Agreement, and can it meet that date? Failure would be an event of default, and the target is the second half of 2028. The required date is not in the evidence.",
-    "facts": [
-     "P4",
-     "P5",
-     "P6"
-    ],
-    "quotes": [
-     "the failure of which would constitute an event of default",
-     "commencement of commercial operation remains targeted for the second half of 2028"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "The risk language is stated in P6. The share count rise is stated in F1.",
-    "claim": "Will additional financing be dilutive despite the stated objective of little to no equity dilution? The company's own risk language says it likely will be. Shares outstanding already rose over the nine months.",
+    "basis": "Share counts and offering proceeds are stated in F1 and F3; the future financing mix is not stated.",
+    "claim": "Will the remaining Turtle Creek capital be raised without dilution? Shares outstanding rose from 43,817 to 47,147 (shares in thousands) and a public offering raised 53,764 (table in thousands), while the release lists dilutive equity or equity-linked securities as a likely outcome.",
     "facts": [
      "F1",
      "F3",
      "P6"
     ],
     "quotes": [
-     "the likelihood that financing will involve dilutive equity or equity-linked securities"
+     "Hallador continues to evaluate additional financing sources to meet remaining capital requirements with a focus on structures that result in little to no equity dilution."
     ],
     "support": "supported"
    },
    {
-    "basis": "The figures are stated in F2 and the outage risk language in P4. The cause is inferred from the 2025 10-K discussion.",
-    "claim": "Can Merom's operating reliability and cost of purchased power normalize? Third-quarter purchased power cost was well above the prior year, and the company cites forced outages in the first half of 2026.",
+    "basis": "Cost figures are stated in F2; the link of the third-quarter increase to outage-related purchases is inferred from the 10-K's description of purchased power.",
+    "claim": "Will Merom's reliability hold after the first-half 2026 forced outages? Third-quarter cost of purchased power was 11,103,000 against 2,074,000 a year earlier, and the risk list cites outages in the first half of 2026.",
     "facts": [
      "F2",
      "P4",
@@ -899,38 +1112,46 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in P6; the question of firmness is inferred from the caveats.",
-    "claim": "How much of the headline forward sales book is firm third-party revenue? The segment total includes intercompany coal sales and management estimates, and the consolidated total is lower.",
+    "basis": "The covenant types are stated in P4; thresholds and compliance status are not in the packet. The net loss is stated in F2.",
+    "claim": "Can the company meet the KLIM covenants (minimum unrestricted cash, debt service coverage and leverage)? The covenant levels and cure rights are not in the evidence, and the company reported a net loss in the quarter.",
     "facts": [
+     "F2",
+     "P4",
      "P6"
     ],
     "quotes": [
-     "the inclusion in our forward sales of intercompany coal sales and management estimates"
+     "the financial and other covenants thereunder, including minimum unrestricted cash, debt service coverage, and leverage requirements and the limited cure rights available"
     ],
     "support": "supported"
    },
    {
-    "basis": "Both figures are stated; the split is inferred as unreconciled.",
-    "claim": "How much of the October turbine payments remains held in escrow, and what milestones release it? The 10-Q says $326.0 million was paid in October, while the earnings release says the remaining $265 million was deposited into escrow.",
+    "basis": "Facility existence comes from a secondary press item (N1); terms and KLIM interaction are not stated.",
+    "claim": "What are the terms of the $75 Million revolving credit facility, and are they consistent with the KLIM Facility's limits on additional debt and liens?",
     "facts": [
+     "N1",
      "P5",
      "P6"
     ],
     "quotes": [
-     "we paid an additional $326.0 million from October 1 through October 31, 2026 in accordance with the APA",
-     "The Company deposited the remaining $265 million of the purchase consideration into escrow, with releases tied to milestones under the agreement."
+     "Hallador Energy Secures $75 Million Senior Secured Revolving Credit Facility"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P6; whether a counterparty or price emerges is not known.",
+    "claim": "Will the company sign long-term offtake agreements for Turtle Creek with investment-grade counterparties in the period after year-end, and on what terms?",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "The Company is targeting a final investment decision before year-end and is focused on securing long-term offtake agreements with investment-grade counterparties in early 2027."
     ],
     "support": "supported"
    }
   ]
  },
  "ticker": "HNRG",
- "under_review": {
-  "headline": "Hallador Energy Secures $75 Million Senior Secured Revolving Credit Facility",
-  "id": "46d0dc1005fc",
-  "since": "2026-12-02",
-  "why": "Hallador Energy finalized a $75 million senior secured revolving credit facility with Old National Bank, meaningfully expanding its liquidity and financial flexibility beyond the $103.2 million reported at quarter-end."
- },
+ "under_review": null,
  "valuation": null,
  "valued": false,
  "verdict": "NO_CALL",
