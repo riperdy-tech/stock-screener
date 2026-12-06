@@ -1,19 +1,19 @@
 {
   "anchor_id": "cost_of_capital",
-  "asof": "2026-12-04",
-  "built_at": "2026-12-04T21:34:34.219607+00:00",
+  "asof": "2026-12-05",
+  "built_at": "2026-12-05T21:34:00.194278+00:00",
   "degraded": false,
   "equity_aggregate": {
     "basis": "universe",
-    "coverage_share": 0.7842,
+    "coverage_share": 0.784,
     "path": "data/anchors/equity_aggregate.json",
     "source": "Screener corpus (public/data): market caps from financials/*.json, owner earnings NI+D&A-capex and revenue CAGR from fundamentals_history.json. US-dollar reporters only; share classes collapsed by CIK.",
     "universe_stats": {
-      "collapsed_market_cap_usd_t": 82.06,
-      "constituent_market_cap_usd_t": 64.35,
+      "collapsed_market_cap_usd_t": 81.81,
+      "constituent_market_cap_usd_t": 64.14,
       "constituents": 1862,
-      "corpus_market_cap_usd_t": 87.11,
-      "coverage_share": 0.7842,
+      "corpus_market_cap_usd_t": 86.79,
+      "coverage_share": 0.784,
       "excluded_non_usd_reporters": 505,
       "names_with_market_cap": 5059,
       "share_classes_collapsed": 148
@@ -36,8 +36,8 @@
   "erp_history_source": "Damodaran implied ERP (FCFE), annual 1961-2025",
   "erp_percentile_vs_history": 0.7538461538461538,
   "erp_source": "implied",
-  "implied_cost_of_equity": 0.1016,
-  "implied_erp": 0.0508,
+  "implied_cost_of_equity": 0.1018,
+  "implied_erp": 0.051,
   "inflation": {
     "cpi_yoy": null,
     "pce_yoy": 0.0384
@@ -50,7 +50,7 @@
   "loading_source": "beta_vs_SPY_5y",
   "market_implied_coe": null,
   "market_implied_erp": null,
-  "oldest_leg_age_days": 64,
+  "oldest_leg_age_days": 65,
   "provenance": {
     "degradation_reasons": [
       "inflation: CPIAUCSL yoy unavailable"
@@ -60,20 +60,20 @@
       "DFII10": "2026-12-03",
       "DGS10": "2026-12-03",
       "PCEPI": "2026-10-01",
-      "T10YIE": "2026-12-03",
+      "T10YIE": "2026-12-04",
       "THREEFYTP10": "2026-11-27",
       "sector_proxy_prices": "2026-12-04"
     },
     "notes": [
       "Cost of EQUITY, not WACC: the downstream cash flow (NI + D&A - capex) is levered and is compared against market cap, so a firm-level WACC would double-count the debt claim.",
-      "erp: solved over a universe aggregate (0.7842 of the collapsed universe's capitalisation), NOT an index. Published as implied_erp / implied_cost_of_equity; market_implied_* stays null.",
+      "erp: solved over a universe aggregate (0.784 of the collapsed universe's capitalisation), NOT an index. Published as implied_erp / implied_cost_of_equity; market_implied_* stays null.",
       "erp: implied from 1862 constituents covering 78% of the aggregate's own capitalisation"
     ],
     "regime_leg": null,
     "scoring_mode": "point_in_time"
   },
   "risk_free": {
-    "breakeven_10y": 0.0213,
+    "breakeven_10y": 0.0211,
     "nominal_10y": 0.0508,
     "real_10y": 0.0295,
     "term_premium": 0.008733
