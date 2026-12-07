@@ -26,7 +26,7 @@ function hitLine(t: Tr, c: UniverseHit['check']): string {
         const band = c.band === 'research_now' ? tt('bandResearchNow') : c.band === 'watchlist' ? tt('bandWatchlist') : tt('srchNoDoor');
         // The rank only means something inside the list (queue position); for a name that cleared no door it is just a score order.
         const onList = c.band === 'research_now' || c.band === 'watchlist';
-        return fill(tt('srchScored'), { band: onList && c.rank != null ? `${band} #${c.rank}` : band });
+        return fill(tt('srchScored'), { band: onList && c.rank != null ? `${band} #${c.rank}` : band, s: c.pct == null ? '—' : c.pct.toFixed(0) });
     }
     return '';
 }

@@ -29,7 +29,7 @@ import { FunnelLine, FunnelPanel } from './Funnel';
 import { UniverseHits } from './UniverseHits';
 
 const sectionTotal = (s: DeskSections) =>
-    s.researchNow.length + s.waiting.length + s.noEdge.length + s.blocked.length + s.awaiting.length + s.disqualified.length;
+    s.researchNow.length + s.waiting.length + s.noEdge.length + s.blocked.length + s.awaiting.length + s.disqualified.length + s.analysed.length;
 
 /** A chip-styled native select: the visible text is "Label ▾" (or "Label: value ▾"); the invisible select on top does the work. */
 function FilterSelect({ label, value, shown, options, onChange }: {
@@ -184,7 +184,7 @@ export function RankingsView({ factor, depth, valuations, overlay, stockInfo, op
     // Symbols the table already shows for the current filters: the universe hits skip them.
     const shownTickers = useMemo(() => {
         const set = new Set<string>();
-        for (const list of [filtered.researchNow, filtered.waiting, filtered.noEdge, filtered.blocked, filtered.awaiting, filtered.disqualified]) {
+        for (const list of [filtered.researchNow, filtered.waiting, filtered.noEdge, filtered.blocked, filtered.awaiting, filtered.disqualified, filtered.analysed]) {
             for (const r of list) set.add(r.ticker);
         }
         return set;

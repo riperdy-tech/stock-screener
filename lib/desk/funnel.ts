@@ -97,7 +97,7 @@ export function queueRows(rows: DeskRow[]): DeskRow[] {
 export type TickerCheck =
     | { kind: 'unknown' }
     | { kind: 'vetoed'; code: string; detail: string | null }
-    | { kind: 'scored'; band: string | null; rank: number | null };
+    | { kind: 'scored'; band: string | null; rank: number | null; pct: number | null };
 
 /** One universe-search hit: the symbol, its company name (null when the price file has none) and the screen's verdict on it. */
 export interface UniverseHit { symbol: string; name: string | null; check: TickerCheck }
@@ -145,5 +145,5 @@ export function checkTicker(factor: FactorScoresPayload | null, ticker: string):
     const e = factor.tickers[key];
     if (!e) return { kind: 'unknown' };
     if (e.fct_band === 'vetoed' || e.fct_veto) return { kind: 'vetoed', code: e.fct_veto ?? 'unknown', detail: e.fct_veto_detail ?? null };
-    return { kind: 'scored', band: e.fct_band, rank: e.fct_rank };
+    return { kind: 'scored', band: e.fct_band, rank: e.fct_rank, pct: e.fct_percentile };
 }

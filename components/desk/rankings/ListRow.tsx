@@ -1,7 +1,7 @@
 'use client';
 
 // One list row of the Desk (research-now and watchlist): company, price, the AI verdict with its source letter, our
-// value and its upside, the analysts' target and its upside, the door. Our value is the value of the source that gave
+// value and its upside, the analysts' target and its upside, the door, the screen score (percentile). Our value is the value of the source that gave
 // the verdict (lib/desk/yardstick.ts); a no-call row says "no call" only, its reason is on the stock page. The row
 // opens the stock page. Below 640px it is a card that wraps instead of scrolling sideways.
 
@@ -20,7 +20,7 @@ import { analystTarget, ourValue, upside } from '@/lib/desk/yardstick';
 import { AiChip, DoorMark } from './DeskParts';
 
 const DASH = '—';
-const GRID = 'grid items-center gap-x-3 grid-cols-[minmax(0,1.5fr)_64px_96px_minmax(0,1fr)_minmax(0,1fr)_14px] lg:grid-cols-[minmax(0,1.6fr)_76px_104px_minmax(0,1fr)_minmax(0,1fr)_130px_14px]';
+const GRID = 'grid items-center gap-x-3 grid-cols-[minmax(0,1.5fr)_64px_96px_minmax(0,1fr)_minmax(0,1fr)_44px_14px] lg:grid-cols-[minmax(0,1.6fr)_76px_104px_minmax(0,1fr)_minmax(0,1fr)_130px_44px_14px]';
 
 /** Whole units from 100 up, cents below; a dollar sign only for US dollars. */
 const money = (v: number, cur: string | null) => opusMoney(v, cur, v >= 100 ? 0 : 2);
@@ -74,6 +74,7 @@ export function ListHeaders() {
             <span>{t('stColOurs')}</span>
             <span>{t('stColAnalysts')}</span>
             <span className="hidden lg:block">{t('colDoor')}</span>
+            <span>{t('colScreen')}</span>
             <span />
         </div>
     );
@@ -87,6 +88,8 @@ export function ListRow({ r, sources }: { r: DeskRow; sources: TargetSources }) 
     const door = doorOf(r.fct.fct_nominated_doors);
     const name = r.info?.name;
     const price = c.price != null ? `$${c.price.toFixed(2)}` : DASH;
+    const pct = r.fct.fct_percentile;
+    const score = pct == null ? DASH : pct.toFixed(0);
     const chip = ai ? <span className="whitespace-nowrap"><AiChip a={ai} /></span> : <span className="font-mono text-[11px] text-off">{DASH}</span>;
     return (
         <Link href={stockLink(r.ticker)} className="block border-b border-rule-10 py-2 hover:bg-hover">
@@ -100,6 +103,7 @@ export function ListRow({ r, sources }: { r: DeskRow; sources: TargetSources }) 
                 <ValueCell value={c.ours} up={c.oursUp} color={c.oursColor} title={c.oursTitle} />
                 <ValueCell value={c.an} up={c.anUp} color={c.anColor} title={c.anTitle} />
                 <span className="hidden min-w-0 lg:block"><DoorMark door={door} /></span>
+                <span className={`font-mono text-[12px] ${pct == null ? 'text-off' : 'text-ink'}`}>{score}</span>
                 <span aria-hidden className="font-mono text-[11px] text-ink-2">{'›'}</span>
             </div>
             <div className="block sm:hidden">
@@ -114,6 +118,7 @@ export function ListRow({ r, sources }: { r: DeskRow; sources: TargetSources }) 
                 <div className="mt-1 flex flex-wrap items-baseline gap-x-4 gap-y-1 font-mono text-[11px]">
                     <span className="flex items-baseline gap-x-1.5"><span className="text-off">{t('stOursShort')}</span><ValueCell value={c.ours} up={c.oursUp} color={c.oursColor} /></span>
                     <span className="flex items-baseline gap-x-1.5"><span className="text-off">{t('opColAnalysts')}</span><ValueCell value={c.an} up={c.anUp} color={c.anColor} /></span>
+                    <span className="flex items-baseline gap-x-1.5"><span className="text-off">{t('colScreen')}</span><span className="text-ink">{score}</span></span>
                 </div>
             </div>
         </Link>

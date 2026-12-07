@@ -80,7 +80,7 @@ export function stockMode(row: DeskRow): StockMode {
 }
 
 const SECTION_KEY: Record<keyof DeskSections, Key> = {
-    researchNow: 'dsRn', waiting: 'dsWait', noEdge: 'dsNoEdge', blocked: 'dsBlocked', awaiting: 'dsAwaiting', disqualified: 'dsDisq',
+    researchNow: 'dsRn', waiting: 'dsWait', noEdge: 'dsNoEdge', blocked: 'dsBlocked', awaiting: 'dsAwaiting', disqualified: 'dsDisq', analysed: 'dsAnalysed',
 };
 
 /** The Desk section this name sits in (same rules as the Desk), as an i18n key; null when it is on none. */

@@ -454,15 +454,17 @@ export function DeskTable({ sections, phase, actionableCount, queued, filtering,
     const { t } = useLanguage();
     const [open, setOpen] = useState<Set<string>>(new Set());
     const [allAwaiting, setAllAwaiting] = useState(false);
+    const [allAnalysed, setAllAnalysed] = useState(false);
     const toggle = (ticker: string) => setOpen((s) => {
         const n = new Set(s);
         if (n.has(ticker)) n.delete(ticker); else n.add(ticker);
         return n;
     });
 
-    const { researchNow, waiting, noEdge, blocked, awaiting, disqualified } = sections;
-    const everything = researchNow.length + waiting.length + noEdge.length + blocked.length + awaiting.length + disqualified.length;
+    const { researchNow, waiting, noEdge, blocked, awaiting, disqualified, analysed } = sections;
+    const everything = researchNow.length + waiting.length + noEdge.length + blocked.length + awaiting.length + disqualified.length + analysed.length;
     const awaitingRows = allAwaiting || filtering ? awaiting : awaiting.slice(0, AWAITING_PREVIEW);
+    const analysedRows = allAnalysed || filtering ? analysed : analysed.slice(0, AWAITING_PREVIEW);
 
     const emptyRn = filtering && everything === 0 ? t('dsRnEmptyFiltered') : t('dqRnEmpty');
 
@@ -497,6 +499,19 @@ export function DeskTable({ sections, phase, actionableCount, queued, filtering,
                     {awaitingRows.length < awaiting.length && (
                         <button type="button" onClick={() => setAllAwaiting(true)} className="py-3 font-mono text-[12px] text-accent hover:text-ink">
                             {fill(t('dsShowAll'), { n: awaiting.length })}
+                        </button>
+                    )}
+                </section>
+            )}
+
+            {analysed.length > 0 && (
+                <section>
+                    <SectionHeader title={t('dsAnalysed')} sub={t('dsAnalysedSub')} count={analysed.length} />
+                    <ListHeaders />
+                    {analysedRows.map((r) => <ListRow key={r.ticker} r={r} sources={sources} />)}
+                    {analysedRows.length < analysed.length && (
+                        <button type="button" onClick={() => setAllAnalysed(true)} className="py-3 font-mono text-[12px] text-accent hover:text-ink">
+                            {fill(t('dsShowAll'), { n: analysed.length })}
                         </button>
                     )}
                 </section>
