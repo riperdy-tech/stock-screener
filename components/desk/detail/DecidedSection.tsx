@@ -9,6 +9,7 @@ import { useLanguage } from '@/components/LanguageContext';
 import type { DecidedValuation, OpusVerdictCode, QwenReport } from '@/lib/data-service';
 import { fmtMoney } from '@/lib/desk/format';
 import { ffoViews, groupFlags, humanise, inputName, inputRows, isFinancialRun, lossLine, mergedAdjustments, mergedRisks, oldDefaultsValue, pct1, riskValue, runSeeds, situationItems, SUBJECT_WHAT, taxLine, yearsShape, type AdjustmentView, type FfoView, type InputRow, type NoteView, type SitItem } from '@/lib/desk/decidedText';
+import { newsCauses, runFacts, scenarioRows } from '@/lib/desk/reportFields';
 import { fill } from '@/lib/desk/text';
 import { OpusChip } from '../rankings/DeskParts';
 import { DASH } from './stockParts';
@@ -76,7 +77,7 @@ function InputLine({ row, runNo }: { row: InputRow; runNo: (i: number) => string
     );
 }
 
-export function DecidedSection({ q, d, price }: { q: QwenReport & { verdict?: string }; d: DecidedValuation; price: number | null }) {
+export function DecidedSection({ q, d, price }: { q: QwenReport & { verdict?: string; verdict_differs_at_alt_tax_rate?: boolean | null }; d: DecidedValuation; price: number | null }) {
     const { t } = useLanguage();
     const seeds = runSeeds(d);
     const runs = seeds.map((s) => d.runs[s]);
@@ -91,6 +92,9 @@ export function DecidedSection({ q, d, price }: { q: QwenReport & { verdict?: st
     const adjustments = mergedAdjustments(d);
     const ffo = ffoViews(d);
     const unclearKey = isFinancialRun(runs[0]) ? 'dcUnclearFin' : 'dcUnclear';
+    const scen = scenarioRows(d);
+    const facts = runFacts(d);
+    const causes = newsCauses(d);
 
     // "run 1", "run 2" or "both runs" for the runs that raised a note
     const runsText = (n: NoteView) => {
@@ -195,6 +199,19 @@ export function DecidedSection({ q, d, price }: { q: QwenReport & { verdict?: st
                 {inputRows(d).map((row) => <InputLine key={row.key} row={row} runNo={runNo} />)}
             </div>
 
+            {scen.length > 0 && (
+                <div className="mt-3">
+                    <b className="text-[12px] font-semibold">{t('dcScenTitle')}</b>
+                    {scen.map((r, i) => (
+                        <p key={i} className="mt-1 break-words font-mono text-[12px] text-ink-2">
+                            {fill(t('dcScenLine'), { scenario: r.scenario === 'bear' ? t('dcCaseBear') : r.scenario === 'bull' ? t('dcCaseBull') : humanise(r.scenario),
+                                                     run: runNo(r.run), growth: r.growth, margin: r.margin, terminal: r.terminal })}
+                            {r.other && `; ${r.other}`}
+                        </p>
+                    ))}
+                </div>
+            )}
+
             {risks.length > 0 && (
                 <div className="mt-3">
                     <b className="text-[12px] font-semibold">{t('dcRisks')}</b>
@@ -220,6 +237,15 @@ export function DecidedSection({ q, d, price }: { q: QwenReport & { verdict?: st
                 <b className="text-[12px] font-semibold">{t('dcGap')}</b>
                 <p className="mt-1 font-mono text-[12px] text-ink-2">{fill(t('dcGapLine'), { gap: pct1(d.run_gap) })}</p>
                 <p className="font-mono text-[12px] text-ink-2">{runs.map((r, i) => fill(t('dcConfLine'), { run: runNo(i), c: conf(r?.confidence) })).join(' · ')}</p>
+                {facts.map((f) => (
+                    <React.Fragment key={f.run}>
+                        {(f.bear != null || f.base != null || f.bull != null) && (
+                            <p className="font-mono text-[12px] text-ink-2">{fill(t('dcRunValues'), { run: runNo(f.run), bear: money(f.bear), base: money(f.base), bull: money(f.bull) })}</p>
+                        )}
+                        {f.tvShare != null && <p className="font-mono text-[12px] text-ink-2">{fill(t('dcTvShare'), { run: runNo(f.run), share: pct1(f.tvShare) })}</p>}
+                        {f.kept != null && <p className="font-mono text-[12px] text-ink-2">{fill(t('dcPrior'), { run: runNo(f.run), kept: f.kept, dropped: f.dropped ?? 0 })}</p>}
+                    </React.Fragment>
+                ))}
                 {g.quotes && <p className="font-mono text-[12px] text-ink-2">{fill(t('dcFlagQuotes'), { n: g.quotes.n, m: g.quotes.m })}</p>}
             </div>
 
@@ -232,7 +258,19 @@ export function DecidedSection({ q, d, price }: { q: QwenReport & { verdict?: st
                 </details>
             )}
 
+            {causes.length > 0 && (
+                <div className="mt-3">
+                    <b className="text-[12px] font-semibold">{t('dcNewsTitle')}</b>
+                    <ul className="mt-1 list-disc space-y-1 pl-5 text-[12px] text-ink-2">
+                        {causes.map((c, i) => <li key={i} className="break-words">{c}</li>)}
+                    </ul>
+                </div>
+            )}
+
             {tax && <p className="mt-3 font-mono text-[12px] text-ink-2">{fill(t('dcTax'), tax)}</p>}
+            {tax && q.verdict_differs_at_alt_tax_rate != null && (
+                <p className="font-mono text-[12px] text-ink-2">{t(q.verdict_differs_at_alt_tax_rate ? 'dcTaxVerdictDiff' : 'dcTaxVerdictSame')}</p>
+            )}
             {loss && <p className="mt-1 text-[12px] text-ink-2">{fill(t('dcLoss'), { label: loss.label })}{loss.explanation && ` — ${loss.explanation}`}</p>}
             <p className="mt-2 text-[12px] text-ink-3">{t('dcNote')}</p>
         </div>
