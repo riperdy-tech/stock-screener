@@ -1,73 +1,78 @@
 {
- "alpha_pts": 22.9445396837487,
+ "alpha_pts": 7.628869465547254,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
- "claims": 86,
- "claims_supported": 80,
- "date": "2026-11-16T10:49:45Z",
+ "based_on": {
+  "accepted": "2026-11-06T15:42:06.000Z",
+  "accepted_utc": "2026-11-06T20:42:06Z",
+  "accession": "0000033992-26-000044",
+  "decision_time": "2026-12-07T08:27:22Z",
+  "form": "10-Q",
+  "period": "2026-09-30"
+ },
+ "claims": 104,
+ "claims_supported": 99,
+ "date": "2026-12-07T08:27:22Z",
  "decided": {
   "flags": [
    "run 1000: base_year_not_representative",
-   "run 1000: confidence_low",
-   "run 1000: quotes_verified: 12 of 12",
+   "run 1000: quotes_verified: 13 of 13",
    "run 3000: base_year_not_representative",
-   "run 3000: confidence_low",
-   "run 3000: quotes_verified: 10 of 10"
+   "run 3000: quotes_verified: 13 of 13"
   ],
   "method": "decided.v1",
   "old_defaults_inputs": "record_neutral_unavailable: no growth anchor or a median ROE <= 0",
   "route": "financial",
-  "run_gap": 0.04446202265616164,
+  "run_gap": 0.0019458176779465228,
   "runs": {
    "1000": {
-    "confidence": "low",
+    "confidence": "medium",
     "diagnostics": {
-     "equity_value": 445846268.34559464,
-     "implied_pb": 3.929151493691613,
-     "seam_ratio": 1.2241666666666629,
-     "tv_share": 0.5785123140640437
+     "equity_value": 291566857.44343585,
+     "implied_pb": 2.5807697662580207,
+     "seam_ratio": 1.138551136363636,
+     "tv_share": 0.6114150969524758
     },
     "flags": [
      "base_year_not_representative",
-     "confidence_low",
-     "quotes_verified: 12 of 12"
+     "quotes_verified: 13 of 13"
     ],
     "inputs": {
      "book_growth": [
-      0.19,
       0.22,
-      0.19,
-      0.16,
-      0.13
+      0.22,
+      0.17,
+      0.13,
+      0.095
      ],
-     "fade_years": 10,
-     "long_run_roe": 0.14,
+     "fade_years": 8,
+     "long_run_roe": 0.11,
      "roe": [
-      0.33,
-      0.28,
-      0.24,
+      0.337,
+      0.25,
       0.21,
-      0.19
+      0.175,
+      0.15
      ],
-     "terminal_growth": 0.03
+     "terminal_growth": 0.0375
     },
     "old_defaults_inputs": "record_neutral_unavailable: no growth anchor or a median ROE <= 0",
     "prior_read_claims": {
-     "dropped_unsupported": 6,
-     "kept": 80
+     "dropped_unsupported": 5,
+     "kept": 99
     },
     "ranges": {
      "book_growth_y3": [
-      0.1,
-      0.25
+      0.11,
+      0.23
      ],
      "long_run_roe": [
-      0.1,
-      0.18
+      0.075,
+      0.14
      ],
      "terminal_growth": [
-      0.02,
-      0.04
+      0.025,
+      0.05
      ]
     },
     "reasons": {
@@ -78,234 +83,54 @@
         "quote": "Total stockholders' equity | 136,742,352 | 122,731,249"
        },
        {
+        "id": "F1",
+        "quote": "Accumulated other comprehensive loss | (18,211,772) | (6,081,530)"
+       },
+       {
         "id": "F2",
-        "quote": "Other comprehensive (loss) income, net of tax | (9,689,736) | 2,186,029 | (12,130,242) | 5,430,946"
-       },
-       {
-        "id": "P2",
-        "quote": "As of December 31, 2025, the maximum allowable dividend that KICO may pay to KINS was $1,969,796 without DFS approval."
+        "quote": "Dividends declared and paid per common share (in dollars per share) | $ 0.06 | $ 0.05 | $ 0.16 | $ 0.05"
        }
       ],
       "quotes_given": 3,
-      "why": "High returns with a small payout produce fast equity growth. Year 1 is held back by the unrealized bond loss in AOCI (equity $136.7M at 9/30 against $122.7M at year-end). Growth fades as the return falls. Premium growth needs retained capital, and KICO's dividend capacity is small."
+      "why": "Through nine months of 2026, stockholders' equity grew 11.4% from $122.7 million to $136.7 million as $27.2 million of net income was partly offset by $12.1 million of after-tax unrealized bond losses in AOCI and $2.3 million in dividends; adding expected Q4 earnings brings full-year 2026 book growth near 22.0%. With quarterly dividends at $0.06 per share (under 10% of earnings), high retention supports ~22% book growth in year 2 before decelerating toward 9.5% by year 5 as ROE normalizes and the 5-Year Growth Plan completes."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P3",
-        "quote": "Beginning in the quarter ended September 30, 2024, we began seeing a sizable increase in our policies in force and direct written premiums from these non-renewed and cancelled policies."
+        "id": "P4",
+        "quote": "KICO began writing business in California in June 2026 on a non-admitted basis and KAIC began writing business in Connecticut on an admitted basis in September 2026."
        },
        {
-        "id": "P4",
-        "quote": "Policies In-Force | 86,579 | 78,026 | 8,553 | 11.0%"
+        "id": "P1",
+        "quote": "In 2025, KICO made the decision to withdraw from writing any business in the state of New Jersey."
        }
       ],
       "quotes_given": 2,
-      "why": "The market-dislocation tailwind, which came from competitor exits, should take several years to wear off, and the new California and Connecticut books need time to season. I use 10 years."
+      "why": "An 8-year fade after year 5 (2031-2038) captures a realistic full property-casualty underwriting cycle for competitor capacity to return in Downstate New York and for Kingstone's new operations in California (non-admitted) and Connecticut (admitted) to mature toward industry-average economics."
      },
      "long_run_roe": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "2022-12-31 | $36.2 million | $0.0 million | $36.2 million | $-22.5 million | -0.2977 | -0.5220"
+        "quote": "Return on opening common equity over the years above: min -0.2977, p25 -0.1705, median -0.0795, p75 0.5321, max 0.6111, last 0.6111."
        },
        {
-        "id": "REC",
-        "quote": "Cost of equity r 0.0936; long-run nominal growth anchor g_anchor 0.0375."
+        "id": "P2",
+        "quote": "The property and casualty market is cyclical and has experienced periods characterized by relatively high levels of price competition, less restrictive underwriting standards and relatively low premium rates, followed by periods of relatively lower levels of competition, more selective underwriting standards and relatively high premium rates."
+       },
+       {
+        "id": "P4",
+        "quote": "For the nine months ended September 30, 2026 and 2025, respectively, 98.5% and 98.1% of KICO\u2019s direct premiums written came from the New York policies."
        }
       ],
-      "quotes_given": 2,
-      "why": "The long-run return should settle well below the current level for a cat-exposed regional homeowners writer, but above the 9.36% cost of equity because of the Select platform and low expense base. The 2021-2023 losses show how quickly the return can collapse. I use 0.14 with a wide range."
+      "quotes_given": 3,
+      "why": "While Kingstone's Select by-peril pricing platform, remote low-cost structure, and float investment yield support returns modestly above its 9.27% cost of equity, structural constraints prevent permanent super-normal returns. Extreme concentration in catastrophe-exposed New York policies (98.5% of nine-month 2026 KICO direct written premiums), P&C pricing cyclicality, intense national-carrier competition, and the lack of an A.M. Best rating support a long-run ROE of 11.0%, with a wide 7.5% to 14.0% interquartile range given the -29.8% to +61.1% historical swing."
      },
      "roe": {
       "quotes": [
        {
         "id": "P6",
-        "quote": "Return on equity | 24% to 30% | 29% to 30%"
-       },
-       {
-        "id": "P6",
-        "quote": "Net income per share \u2013 diluted | $2.20 to $2.90 | $2.70 to $2.90"
-       },
-       {
-        "id": "P6",
-        "quote": "Effect of prior-year favorable reserve development | (6.1)% | \u2014% | (6.1)pts | (3.8)% | (0.6)% | (3.2)pts"
-       }
-      ],
-      "quotes_given": 3,
-      "why": "Year 1 (2026) is anchored by guidance of 29% to 30% ROE and EPS of $2.70 to $2.90, roughly $41M of income on $122.7M of opening equity. Later years fade as catastrophe losses normalize, reserve releases stop, and the equity base grows. The company's own ROE is measured on average equity, so on opening equity the year 1 figure is higher."
-     },
-     "terminal_growth": {
-      "quotes": [
-       {
-        "id": "P4",
-        "quote": "In 2025, we announced our 5-year goal of $500 million in direct written premium by 2029"
-       },
-       {
-        "id": "REC",
-        "quote": "Cost of equity r 0.0936; long-run nominal growth anchor g_anchor 0.0375."
-       }
-      ],
-      "quotes_given": 2,
-      "why": "The company is concentrated in New York and is a small player, so long-run growth should sit near or slightly below the nominal anchor once the $500M direct premium plan is complete."
-     }
-    },
-    "risks": [
-     {
-      "bear_value": 0.15,
-      "input_hit": "roe",
-      "risk": "A major hurricane or severe winter storm hits downstate New York. Catastrophe losses ran at 10.4% of premiums over nine months, and the company retains $5.5M per event. Reinsurance cost or limits could also worsen at renewal."
-     },
-     {
-      "bear_value": 0.1,
-      "input_hit": "long_run_roe",
-      "risk": "Competitor-exit tailwinds fade and soft pricing arrives, and the expansion into California and Connecticut misses on rate adequacy. The long-run return reverts toward the cost of equity."
-     },
-     {
-      "bear_value": 0.08,
-      "input_hit": "book_growth",
-      "risk": "Further unrealized bond losses, or adverse reserve development, including on the commercial run-off lines at 8.9% of net reserves, reduce equity growth."
-     }
-    ],
-    "route": "financial",
-    "scenarios": {
-     "bear": {
-      "book_growth": [
-       0.1,
-       0.13,
-       0.1,
-       0.07,
-       0.04000000000000001
-      ],
-      "long_run_roe": 0.1,
-      "terminal_growth": 0.02
-     },
-     "bull": {
-      "book_growth": [
-       0.25,
-       0.28,
-       0.25,
-       0.22,
-       0.19
-      ],
-      "long_run_roe": 0.18,
-      "terminal_growth": 0.04
-     }
-    },
-    "situation": {
-     "base_year_representative": "no",
-     "base_year_representative_note": "2025 flatters the long-run level.",
-     "capital_constrained": "yes",
-     "institution": "insurer",
-     "roe_position": "The 2025 return of 0.611 on opening common equity is far above any normal level. It came from a hard market in downstate New York homeowners after competitors withdrew, almost no catastrophe losses (1.2% of premiums in 2025), a small opening equity base after the 2021-2023 losses, and ceding commission from heavy quota share. In 2026, catastrophe losses and a lower net combined ratio (guided 79% to 83%) bring the return down to roughly 0.33 on opening equity, even with favorable reserve development. Further normalization is expected as pricing and reserve releases fade, and equity grows into a larger base.",
-     "why": "Premium is growing 16% to 20% a year, with a $500M direct premium goal for 2029. Written premium is large against GAAP equity of $136.7M, and the insurer carries heavy catastrophe exposure. KICO's dividend capacity to the holding company is small, and the payout is only $0.06 per quarter. Retention therefore funds growth, so book growth stays high and payout stays low. The 2021-2023 history shows the earnings are volatile."
-    },
-    "value_at_old_defaults": null,
-    "values": {
-     "base": 34.09628591342178,
-     "bear": 20.009124604924875,
-     "bull": 66.58377461174696
-    }
-   },
-   "3000": {
-    "confidence": "low",
-    "diagnostics": {
-     "equity_value": 426454147.9103198,
-     "implied_pb": 3.7582527234566534,
-     "seam_ratio": 1.296750000000003,
-     "tv_share": 0.6268724503275785
-    },
-    "flags": [
-     "base_year_not_representative",
-     "confidence_low",
-     "quotes_verified: 10 of 10"
-    ],
-    "inputs": {
-     "book_growth": [
-      0.21,
-      0.23,
-      0.19,
-      0.16,
-      0.14
-     ],
-     "fade_years": 10,
-     "long_run_roe": 0.13,
-     "roe": [
-      0.34,
-      0.27,
-      0.23,
-      0.2,
-      0.18
-     ],
-     "terminal_growth": 0.035
-    },
-    "old_defaults_inputs": "record_neutral_unavailable: no growth anchor or a median ROE <= 0",
-    "prior_read_claims": {
-     "dropped_unsupported": 6,
-     "kept": 80
-    },
-    "ranges": {
-     "book_growth_y3": [
-      0.12,
-      0.24
-     ],
-     "long_run_roe": [
-      0.1,
-      0.17
-     ],
-     "terminal_growth": [
-      0.025,
-      0.045
-     ]
-    },
-    "reasons": {
-     "book_growth": {
-      "quotes": [
-       {
-        "id": "P6",
-        "quote": "Diluted book value per share rose 26% year-over-year to $9.21 despite $9.7 million of after-tax unrealized bond losses in the quarter."
-       },
-       {
-        "id": "P2",
-        "quote": "the maximum allowable dividend that KICO may pay to KINS was $1,969,796 without DFS approval"
-       },
-       {
-        "id": "P4",
-        "quote": "$500 million in direct written premium by 2029"
-       }
-      ],
-      "quotes_given": 3,
-      "why": "Book equity grows mostly through retention. Dividends are small ($0.06 per quarter), and AOCI losses (about -$18M at 9/30/26) hold back year 1. Growth tracks the roughly 15% premium growth plan and slows as ROE fades. The capital constraint is that surplus must support premium growth."
-     },
-     "fade_years": {
-      "quotes": [
-       {
-        "id": "P6",
-        "quote": "Consensus ROAE of 26.6% in FY26E and 25.5% in FY27E versus peer averages of 26.0% and 21.2%"
-       }
-      ],
-      "quotes_given": 1,
-      "why": "The premium growth plan runs to 2029 and peer ROEs are lower than Kingstone's, so convergence from the high-teens ROE at year 5 to 13% is gradual. 10 years is used."
-     },
-     "long_run_roe": {
-      "quotes": [
-       {
-        "id": "P2",
-        "quote": "The property and casualty market is cyclical"
-       },
-       {
-        "id": "P6",
-        "quote": "Catastrophe loss ratio | 7.5% | 0.2% | 7.3pts | 10.4% | 0.8% | 9.6pts"
-       }
-      ],
-      "quotes_given": 2,
-      "why": "A concentrated, cat-exposed regional homeowners writer with a cyclical market should earn modestly above its 9.4% cost of equity once the post-exit windfall fades. 13% sits between that cost and the near-term consensus of mid-20s."
-     },
-     "roe": {
-      "quotes": [
-       {
-        "id": "P6",
-        "quote": "Return on equity | 24% to 30% | 29% to 30%"
+        "quote": "We are updating our 2026 direct premiums written growth outlook to approximately 16%, improving our net combined ratio outlook to 79% to 83%, and raising the midpoint of our diluted earnings per share guidance to $2.80."
        },
        {
         "id": "P6",
@@ -313,77 +138,281 @@
        },
        {
         "id": "REC",
-        "quote": "return on opening common equity 0.6111"
+        "quote": "Base year (the last filed fiscal year): ended 2025-12-31; common equity at its end, which opens year 1, $122.7 million; income to common $40.8 million; return on opening common equity 0.6111."
        }
       ],
       "quotes_given": 3,
-      "why": "Year 1 is anchored to 2026 guidance. Diluted EPS of $2.70-2.90 on about 14.8M shares gives roughly $41M of income on $122.7M of opening equity, so about 0.34 on opening equity. After that it fades as cat losses normalize, retained earnings grow the equity base, and the post-exit pricing tailwind fades."
+      "why": "Year 1 ROE of 33.7% reflects 2026 diluted EPS guidance ($2.70 to $2.90 on 14.8 million shares, midpoint ~$41.4 million) divided by $122.7 million opening common equity. Over years 2 to 5, ROE fades from 25.0% to 15.0% as retained earnings expand the equity denominator, prior-year favorable reserve releases normalize, catastrophe losses track closer to the 7% to 9% run rate, and new-state expansion in California and Connecticut adds underwriting and acquisition costs."
      },
      "terminal_growth": {
       "quotes": [
        {
-        "id": "P2",
-        "quote": "Approximately 98% of our revenue during the year ended December 31, 2025 was derived from sources located in the State of New York"
+        "id": "REC",
+        "quote": "Cost of equity r 0.0927; long-run nominal growth anchor g_anchor 0.0375."
+       },
+       {
+        "id": "P4",
+        "quote": "In 2025, we announced our 5-year goal of $500 million in direct written premium by 2029 (the \"5-Year Growth Plan\"), effectively doubling the size of our company relative to such time."
        }
       ],
-      "quotes_given": 1,
-      "why": "Long-run growth is set near the nominal anchor of 3.75%, and slightly below it because of New York concentration and limited room for expansion."
+      "quotes_given": 2,
+      "why": "After achieving its $500 million direct written premium target by 2029 and maturing in its core Northeast and expansion markets, Kingstone's sustainable book equity growth should converge to the 3.75% nominal economic growth anchor, matching long-run property replacement-cost inflation and normalized capital retention. Downside (2.5%) reflects market-share pressure or capital returns, while upside (5.0%) reflects sustained multi-state expansion."
      }
     },
     "risks": [
      {
-      "bear_value": 0.1,
-      "input_hit": "roe",
-      "risk": "A major hurricane or winter storm, or a loss above the reinsurance retention, in downstate New York, or adverse reserve development including the run-off commercial lines"
-     },
-     {
-      "bear_value": 0.09,
+      "bear_value": 0.045,
       "input_hit": "long_run_roe",
-      "risk": "Pricing softens, competitor dislocation fades, and expansion into California and Connecticut disappoints, so margins compress"
+      "risk": "Severe coastal hurricanes, winter storms, or California wildfires exceeding the $5.5 million retention across multiple events or breaching the $440 million catastrophe reinsurance tower, forcing higher reinsurance costs and depressing structural underwriting returns."
      },
      {
-      "bear_value": 0.1,
-      "input_hit": "book_growth",
-      "risk": "Statutory capital or dividend limits, or further rate-driven AOCI losses, slow the growth of book equity"
+      "bear_value": 0.06,
+      "input_hit": "long_run_roe",
+      "risk": "Adverse New York regulatory rate restrictions or a sharp P&C soft market eroding pricing adequacy on the 98% of revenue concentrated in New York, compounded by broker concentration (39% from top 25 brokers)."
+     },
+     {
+      "bear_value": 0.015,
+      "input_hit": "terminal_growth",
+      "risk": "Reinsurance becoming unaffordable or unavailable, or counterparty failure on $54.9 million of net reinsurance receivables, restricting underwriting capacity and capping long-run surplus expansion."
+     },
+     {
+      "bear_value": 0.07,
+      "input_hit": "long_run_roe",
+      "risk": "Construction, medical, and litigation claims inflation or adverse reserve development from the expired commercial liability run-off (8.9% of net loss and LAE reserves at September 30, 2026)."
      }
     ],
     "route": "financial",
     "scenarios": {
      "bear": {
       "book_growth": [
-       0.13999999999999999,
-       0.16,
-       0.12,
-       0.09,
-       0.07
+       0.15999999999999998,
+       0.15999999999999998,
+       0.11,
+       0.06999999999999999,
+       0.03499999999999999
       ],
-      "long_run_roe": 0.1,
+      "long_run_roe": 0.075,
       "terminal_growth": 0.025
      },
      "bull": {
       "book_growth": [
-       0.26,
        0.28,
-       0.24,
-       0.21,
-       0.19
+       0.28,
+       0.23,
+       0.19,
+       0.155
       ],
-      "long_run_roe": 0.17,
-      "terminal_growth": 0.045
+      "long_run_roe": 0.14,
+      "terminal_growth": 0.05
      }
     },
     "situation": {
      "base_year_representative": "no",
-     "capital_constrained": "yes",
+     "capital_constrained": "no",
      "institution": "insurer",
-     "roe_position": "The 61% return on opening equity in 2025 reflects a very low catastrophe year (1.2% cat ratio) and a small opening equity base, which was rebuilt after losses in 2021-2023. The business is a catastrophe-exposed New York homeowners writer that benefited from competitor exits and rate increases. 2026 guidance is a 29-30% ROE with an 8-9% cat load and about 2-3% favorable reserve development. Normalizing cat losses, softer pricing and a growing equity base should pull the return down toward the low-to-mid teens over time.",
-     "why": "2025 ROE of 61% is not representative, because cat losses were minimal and the base was small. Growth in premiums and in book equity depends on statutory surplus, and KICO's dividend capacity to the parent is limited (about $2.0M without DFS approval at year-end 2025). Most earnings are therefore retained at the insurer, and the payout is small relative to income."
+     "roe_position": "Base-year 2025 ROE of 61.1% and 2024 ROE of 53.2% came off an equity base shrunk by 2021-2023 underwriting losses, amplified by a hard Downstate New York homeowners market after competitor exits, reduced quota share cessions, Select by-peril pricing, debt elimination, and a $1.97 million real estate sale gain. In the first nine months of 2026, strong underwriting (81.7% combined ratio with 3.8 points of favorable prior-year reserve development) and rising investment income ($10.5 million) kept ROE elevated despite a 10.4% catastrophe loss ratio and higher interest rates widening accumulated other comprehensive loss to $(18.2) million.",
+     "why": "Kingstone's 2025 base-year ROE of 61.11% and equity growth of 83.98% are cyclical peaks driven by a depleted opening equity base ($66.7 million), benign catastrophe losses, New York competitor withdrawals, and a one-time real estate gain. Common equity has already rebuilt to $136.7 million as of September 30, 2026, and management's 2026 diluted EPS guidance midpoint ($2.80 on 14.8 million shares) implies year-1 ROE on opening equity stepping down toward 33.7%. Although KICO must manage net premiums written to statutory surplus via reinsurance and faces a $1.97 million unapproved ordinary dividend cap to the holding company, its common dividend payout is under 10% of earnings, so earnings retention allows book equity to compound freely."
     },
     "value_at_old_defaults": null,
     "values": {
-     "base": 32.61326512851725,
-     "bear": 20.506435038947103,
-     "bull": 64.04414794884775
+     "base": 22.39533496438776,
+     "bear": 14.94835082313257,
+     "bull": 42.21862858977009
+    }
+   },
+   "3000": {
+    "confidence": "medium",
+    "diagnostics": {
+     "equity_value": 292134745.89264435,
+     "implied_pb": 2.585796364113399,
+     "seam_ratio": 1.126190476190479,
+     "tv_share": 0.6343361557379026
+    },
+    "flags": [
+     "base_year_not_representative",
+     "quotes_verified: 13 of 13"
+    ],
+    "inputs": {
+     "book_growth": [
+      0.22,
+      0.2,
+      0.16,
+      0.13,
+      0.1
+     ],
+     "fade_years": 7,
+     "long_run_roe": 0.11,
+     "roe": [
+      0.335,
+      0.24,
+      0.2,
+      0.18,
+      0.16
+     ],
+     "terminal_growth": 0.04
+    },
+    "old_defaults_inputs": "record_neutral_unavailable: no growth anchor or a median ROE <= 0",
+    "prior_read_claims": {
+     "dropped_unsupported": 5,
+     "kept": 99
+    },
+    "ranges": {
+     "book_growth_y3": [
+      0.08,
+      0.23
+     ],
+     "long_run_roe": [
+      0.075,
+      0.145
+     ],
+     "terminal_growth": [
+      0.025,
+      0.055
+     ]
+    },
+    "reasons": {
+     "book_growth": {
+      "quotes": [
+       {
+        "id": "F1",
+        "quote": "Total stockholders' equity | 136,742,352 | 122,731,249"
+       },
+       {
+        "id": "F1",
+        "quote": "Accumulated other comprehensive loss | (18,211,772) | (6,081,530)"
+       },
+       {
+        "id": "F3",
+        "quote": "Dividends paid | (2,315,045) | (707,101)"
+       },
+       {
+        "id": "P4",
+        "quote": "In 2025, we announced our 5-year goal of $500 million in direct written premium by 2029 (the \"5-Year Growth Plan\"), effectively doubling the size of our company relative to such time."
+       }
+      ],
+      "quotes_given": 4,
+      "why": "Year 1 book equity already rose 11.4% through September 30, 2026 ($136.74 million vs. $122.73 million) despite -$12.13 million of after-tax OCI unrealized bond losses, pointing to ~22% full-year growth on strong Q4 earnings and low dividends ($2.32 million in 9M 2026). Years 2-5 decelerate from 20% to 10% as retained earnings support the 2029 $500 million direct written premium target and capital retention gradually shifts toward higher shareholder payouts as growth matures."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "P2",
+        "quote": "The property and casualty market is cyclical and has experienced periods characterized by relatively high levels of price competition, less restrictive underwriting standards and relatively low premium rates, followed by periods of relatively lower levels of competition, more selective underwriting standards and relatively high premium rates."
+       }
+      ],
+      "quotes_given": 1,
+      "why": "A 7-year fade after Year 5 reflects the typical multi-year duration of P&C underwriting cycles, allowing time for hard-market pricing, reinsurance treaty adjustments, and regulatory rate filings to gradually erode excess margins toward 0.11 long-run ROE."
+     },
+     "long_run_roe": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Return on opening common equity over the years above: min -0.2977, p25 -0.1705, median -0.0795, p75 0.5321, max 0.6111, last 0.6111."
+       },
+       {
+        "id": "REC",
+        "quote": "Cost of equity r 0.0927; long-run nominal growth anchor g_anchor 0.0375."
+       },
+       {
+        "id": "P2",
+        "quote": "Effective January 1, 2026, $10,000,000 of losses in a catastrophe are subject to a quota share reinsurance treaty, which covers 5% of catastrophe losses such that we retain $5,500,000 of risk per catastrophe occurrence."
+       }
+      ],
+      "quotes_given": 3,
+      "why": "Historical ROE ranged from -0.2977 in 2022 to +0.6111 in 2025, demonstrating sharp sensitivity to underwriting cycles and coastal weather. While KINS's Select by-peril rating platform, low-cost remote model, and independent producer network support returns modestly above its 0.0927 cost of equity, P&C cyclicality, $5.5 million per-event catastrophe retention, and 98.5% New York concentration prevent sustaining mid-teens-plus returns indefinitely, justifying 0.11 (range 0.075 to 0.145)."
+     },
+     "roe": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Base year (the last filed fiscal year): ended 2025-12-31; common equity at its end, which opens year 1, $122.7 million; income to common $40.8 million; return on opening common equity 0.6111."
+       },
+       {
+        "id": "P6",
+        "quote": "We are updating our 2026 direct premiums written growth outlook to approximately 16%, improving our net combined ratio outlook to 79% to 83%, and raising the midpoint of our diluted earnings per share guidance to $2.80."
+       },
+       {
+        "id": "P6",
+        "quote": "Our 34.9% net loss ratio included 6.1 points of favorable prior-year reserve development and 7.5 points of catastrophe losses, compared with 0.2 points of catastrophe losses a year ago."
+       }
+      ],
+      "quotes_given": 3,
+      "why": "Year 1 reflects 9M 2026 net income of $27.25 million and FY2026 diluted EPS guidance of $2.70-$2.90 on 14.8 million shares (~$41 million net income on $122.7 million opening equity, or 0.335). Years 2-5 step down as retained earnings rapidly enlarge the equity denominator, favorable prior-year reserve development (6.1 points in Q3 2026) fades, catastrophe losses normalize, and P&C pricing competition plus California/Connecticut expansion expenses temper margins."
+     },
+     "terminal_growth": {
+      "quotes": [
+       {
+        "id": "P1",
+        "quote": "In 2022, we introduced our new Select homeowners, condo/tenant and dwelling fire programs in New York. This product incorporates by-peril rating and a host of new data sources to better match rate to risk. We also update property replacement costs to address inflation annually."
+       },
+       {
+        "id": "P4",
+        "quote": "KICO began writing business in California in June 2026 on a non-admitted basis and KAIC began writing business in Connecticut on an admitted basis in September 2026."
+       }
+      ],
+      "quotes_given": 2,
+      "why": "In steady state beyond the 5-Year Growth Plan, annual property replacement-cost inflation updates and measured multi-state presence in California and Connecticut support nominal premium and equity growth of 0.04, slightly above the 0.0375 nominal anchor, while heavy New York market maturity and regulatory surplus requirements keep long-run growth bounded (range 0.025 to 0.055)."
+     }
+    },
+    "risks": [
+     {
+      "bear_value": 0.04,
+      "input_hit": "long_run_roe",
+      "risk": "Severe coastal hurricanes, winter storms, or wildfires exceeding the $5.5 million per-occurrence retention or $440 million reinsurance limit, coupled with higher reinsurance pricing or counterparty credit loss on $54.85 million of net reinsurance receivables."
+     },
+     {
+      "bear_value": 0.05,
+      "input_hit": "long_run_roe",
+      "risk": "P&C pricing cycle softening, NY regulatory rate-approval delays amid construction/litigation claim severity inflation, or adverse reserve development including the 8.9% net reserves from expired commercial liability lines."
+     },
+     {
+      "bear_value": 0.015,
+      "input_hit": "terminal_growth",
+      "risk": "Execution setbacks or inadequate pricing in California and Connecticut expansion, loss of top brokers (39% of 2025 gross premiums written), or downgrade of KICO's Demotech A (Exceptional) rating."
+     },
+     {
+      "bear_value": 3,
+      "input_hit": "fade_years",
+      "risk": "Faster competitive erosion of Downstate New York hard-market margins as national carriers re-enter admitted homeowners lines."
+     }
+    ],
+    "route": "financial",
+    "scenarios": {
+     "bear": {
+      "book_growth": [
+       0.14,
+       0.12000000000000001,
+       0.08,
+       0.05,
+       0.020000000000000004
+      ],
+      "long_run_roe": 0.075,
+      "terminal_growth": 0.025
+     },
+     "bull": {
+      "book_growth": [
+       0.29000000000000004,
+       0.27,
+       0.23,
+       0.2,
+       0.17
+      ],
+      "long_run_roe": 0.145,
+      "terminal_growth": 0.055
+     }
+    },
+    "situation": {
+     "base_year_representative": "no",
+     "capital_constrained": "no",
+     "institution": "insurer",
+     "roe_position": "ROE surged to 0.5321 in 2024 and 0.6111 in 2025 after 2021-2023 underwriting losses shrank opening common equity from $92.8 million to $34.5 million, while a hard New York homeowners market after competitor withdrawals, Select by-peril repricing, reduced quota share cessions, low 2024-2025 catastrophe losses, debt payoff, and higher float investment income drove record underwriting earnings; in 9M 2026 normalized winter-storm catastrophes (10.4% cat loss ratio) and equity growth moderated annualized ROE toward 28%-30%.",
+     "why": "2025's 0.6111 ROE is not representative because it combined a depleted $66.7 million opening equity base, minimal net catastrophe losses, a $1.97 million real estate gain, and extraordinary Downstate New York market-dislocation tailwinds. Consolidated book equity growth is not constrained by shareholder payouts (dividends paid were $2.32 million on $27.25 million of 9M 2026 net income) or holding-company debt ($3.47 million), and DFS special dividend restrictions on KICO were lifted on September 30, 2025. Although KICO's ordinary subsidiary dividend capacity without DFS approval was capped at $1.97 million at year-end 2025 and DFS risk-based capital and surplus-to-premium ratios govern underwriting capacity, high internal earnings retention comfortably funds book equity growth."
+    },
+    "value_at_old_defaults": null,
+    "values": {
+     "base": 22.438954641033963,
+     "bear": 14.785380614663906,
+     "bull": 48.97849664537068
     }
    }
   },
@@ -391,17 +420,17 @@
   "value_at_old_defaults": null,
   "version": "decided.fin.v1 2026-11-18 WO_NC9b"
  },
- "equity_value": 471742360.56923693,
+ "equity_value": 317049557.1107906,
  "family": "financial",
  "far_from_price": false,
  "filed_shares": 14143173.0,
  "flags": [
-  "Kingstone Companies, Inc. dismissed CBIZ CPAs P.C. as its independent registered public accounting firm and its Audit Committee approved engaging Deloitte & Touche LLP, subject to execution of an engagement letter.",
-  "Marcum LLP resigned and CBIZ CPAs P.C. was appointed as Kingstone Companies, Inc.'s independent registered public accounting firm following CBIZ CPAs' acquisition of Marcum's attest business.",
-  "CBIZ CPAs issued an adverse attestation report on the effectiveness of Kingstone's internal control over financial reporting due to a material weakness from not receiving a SOC 1 Type 2 report for its insurance premium quoting platform and general ledger systems."
+  "On February 5, 2025, a Kingstone subsidiary contracted to sell its Kingston, New York headquarters building and an adjacent mixed-use property to Ulster County for $3,600,000, closing the sale on March 19, 2025.",
+  "Kingstone prepaid $3,500,000 in principal on January 31, 2025 and $2,450,000 in principal on February 24, 2025, paying its 13.75% Senior Notes due June 30, 2026 in full.",
+  "Kingstone received 9,470,453 (in USD ($)) in net proceeds from the issuance of common stock during the nine months ended September 30, 2025."
  ],
  "in_code_book": false,
- "ke": 0.09360305732783658,
+ "ke": 0.09269161380463127,
  "market_cap_at_publish": 311355424,
  "model": "gemini-4-hydrogen-high",
  "news": [],
@@ -409,49 +438,76 @@
  "pending_offer": null,
  "price_at_publish": 21.5,
  "qwen_book": null,
- "screener_commit": "5e8517207b333bd8f05baee491e5c60da4d801cb",
+ "release_truncated": [
+  "0000033992-26-000041"
+ ],
+ "screener_commit": "8023b1dbd138b7ffac80a322966b7460820cb8a8",
  "seed_base": {
-  "1000": 34.09628591342178,
-  "3000": 32.61326512851725
+  "1000": 22.39533496438776,
+  "3000": 22.438954641033963
  },
  "seeds_agree": true,
  "share_unit_note": null,
- "source": "valuation inputs decided by claude-sonnet-5-5 (new valuation method, 2026-11-18)",
+ "source": "screener list refresh",
  "tasks": {
   "business_model": [
    {
-    "basis": "stated in P1 and P4",
-    "claim": "Kingstone Companies, Inc. is a regional property and casualty insurance holding company that offers insurance through wholly-owned carriers KICO and KAIC and accesses alternative distribution channels through its general agency subsidiary Cosi Agency, Inc.",
+    "basis": "stated in P4",
+    "claim": "Kingstone Companies, Inc. is a property and casualty insurance holding company that offers insurance products through wholly-owned subsidiaries Kingstone Insurance Company (KICO) and Kingstone America Insurance Company (KAIC) and operates multi-state general agency Cosi Agency, Inc. (Cosi).",
     "facts": [
-     "P1",
-     "P4"
+     "P4",
+     "P6"
     ],
     "quotes": [
      "We offer property and casualty insurance products through our wholly-owned subsidiaries, Kingstone Insurance Company (\u201cKICO\u201d) and Kingstone America Insurance Company (\"KAIC\").",
-     "In addition, through our subsidiary, Cosi Agency, Inc. (\u201cCosi\u201d), a multi-state licensed general agency, we access alternative distribution channels.",
-     "We derive substantially all of our revenue from KICO, which includes revenues from earned premiums, ceding commissions from quota share reinsurance, net investment income generated from its portfolio, and net realized gains and losses on investment securities."
+     "Our wholly-owned subsidiary, Cosi Agency, Inc. (\u201cCosi\u201d), is a multi-state licensed general agency."
     ],
     "support": "supported"
    },
    {
     "basis": "stated in P1 and P4",
-    "claim": "The company primarily sells personal lines policies (94.7% of gross written premiums in 2025), along with livery physical damage policies (5.2%) and other policies such as canine legal liability (0.02%), while its commercial liability line has no in-force policies and remains in run-off.",
+    "claim": "Kingstone's active product lines consist of personal lines (94.7% of 2025 gross written premiums), livery physical damage policies (5.2%), and canine legal liability and mandatory state joint underwriting participation (0.02%).",
     "facts": [
      "P1",
      "P4"
     ],
     "quotes": [
-     "Personal lines: Our largest line of business is personal lines, consisting of homeowners, dwelling fire, cooperative/condominium, renters, and personal umbrella policies.",
      "Personal lines policies accounted for 94.7% of our gross written premiums for the year ended December 31, 2025.",
      "These policies accounted for 5.2% of our gross written premiums for the year ended December 31, 2025.",
-     "These policies accounted for 0.02% of our gross written premiums for the year ended December 31, 2025.",
-     "As of September 30, 2026 and December 31, 2025, there were no commercial liability policies in-force."
+     "These policies accounted for 0.02% of our gross written premiums for the year ended December 31, 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P4",
+    "claim": "Kingstone stopped underwriting commercial liability and commercial umbrella lines due to poor performance, leaving no policies in-force and expired run-off claims at approximately 8.9% of net loss and LAE reserves.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "In July 2019, due to the continuing poor performance of these lines, we made the decision to no longer underwrite commercial lines or commercial umbrella risks.",
+     "As of September 30, 2026 and December 31, 2025, there were no commercial liability policies in-force.",
+     "As of September 30, 2026, these expired policies represented approximately 8.9% of loss and LAE reserves net of reinsurance recoverables."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1 and P4",
+    "claim": "Business is heavily concentrated in New York\u2014generating 98.0% of KICO's 2025 direct written premiums and 98.5% for the nine-month 2026 period\u2014while expanding into California and Connecticut in 2026 after withdrawing from New Jersey in 2025.",
+    "facts": [
+     "P1",
+     "P4"
+    ],
+    "quotes": [
+     "For the years ended December 31, 2025 and 2024, respectively, 98.0% and 96.0% of KICO\u2019s direct written premiums came from the New York policies.",
+     "For the nine months ended September 30, 2026 and 2025, respectively, 98.5% and 98.1% of KICO\u2019s direct premiums written came from the New York policies.",
+     "KICO began writing business in California in June 2026 on a non-admitted basis and KAIC began writing business in Connecticut on an admitted basis in September 2026."
     ],
     "support": "supported"
    },
    {
     "basis": "stated in P1 and P2",
-    "claim": "Kingstone distributes policies exclusively through over 700 appointed retail and wholesale agents and brokers rather than direct to consumers, with its top 25 brokers providing 39% of gross premiums written in 2025.",
+    "claim": "Kingstone distributes exclusively through over 700 retail and wholesale agents and brokers rather than direct to consumers, with its top 25 brokers generating 39% of 2025 gross premiums written.",
     "facts": [
      "P1",
      "P2"
@@ -464,309 +520,277 @@
     "support": "supported"
    },
    {
-    "basis": "stated in P1 and P3",
-    "claim": "Through its general agency subsidiary Cosi, Kingstone places policies with other agencies and retains the spread between commission revenue received from KICO and commissions paid to those agencies, which reduces commission expense.",
+    "basis": "stated in P1, P3, and P4",
+    "claim": "All insurance policies are written for a 12 month term and earned pro-rata over the coverage period, net of premiums ceded to third-party reinsurers.",
     "facts": [
      "P1",
-     "P3"
-    ],
-    "quotes": [
-     "Cosi receives commission revenue from KICO for the policies it places with others and pays commissions to these agencies.",
-     "Cosi retains the profit between the commission revenue received and the commission expense paid.",
-     "Commission expense is reduced by Net Cosi Revenue."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1, P2, and P4",
-    "claim": "Underwriting volume is concentrated in New York, which generated 98.0% of KICO's direct written premiums in 2025 and 98.5% in the nine months ended September 30, 2026, while KICO withdrew from New Jersey in 2025 and the company entered California and Connecticut in 2026.",
-    "facts": [
-     "P1",
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "For the years ended December 31, 2025 and 2024, respectively, 98.0% and 96.0% of KICO\u2019s direct written premiums came from the New York policies.",
-     "For the nine months ended September 30, 2026 and 2025, respectively, 98.5% and 98.1% of KICO\u2019s direct premiums written came from the New York policies.",
-     "In 2025, KICO made the decision to withdraw from writing any business in the state of New Jersey.",
-     "KICO began writing business in California in June 2026 on a non-admitted basis and KAIC began writing business in Connecticut on an admitted basis in September 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3 and P4",
-    "claim": "Kingstone earns its core revenue from net premiums earned on one-year policies recognized pro-rata over the coverage period, which increased 29.8% to $178.7 million in the nine months ended September 30, 2026 from $137.7 million in the prior-year period.",
-    "facts": [
      "P3",
      "P4"
     ],
     "quotes": [
-     "All of KICO\u2019s insurance policies are written for a one year term.",
-     "Insurance premiums are earned on a pro rata basis over the term of the policy.",
-     "Net premiums earned increased $41.1 million, or 29.8%, to $178.7 million in the Nine Months of 2026 from $137.7 million in the Nine Months of 2025."
+     "All of our policies are 12 month policies; therefore, a significant period of time can elapse between the receipt of insurance premiums and the payment of insurance claims.",
+     "Net premiums earned is the earned portion of our written premiums, less that portion of premium that is ceded to third party reinsurers under reinsurance agreements.",
+     "Insurance premiums are earned on a pro rata basis over the term of the policy."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in F2 and P3",
-    "claim": "Additional revenue streams in the nine months ended September 30, 2026 included ceding commission revenue from quota share reinsurance of 4,677,268 (in USD), net investment income from investing premiums before claim settlement of 10,522,121 (in USD), and policy installment and reinstatement fees of 550,746 (in USD).",
+    "basis": "stated in P4 and P6",
+    "claim": "Net premiums earned rose 29.8% to $178,748 (table in thousands) in the first nine months of 2026, driven by 11.0% growth in policies in-force to 86,579, higher renewal premiums, improved retention, reduced quota share cessions, and business captured from withdrawing New York competitors.",
     "facts": [
-     "F2",
-     "P3"
+     "P4",
+     "P6"
     ],
     "quotes": [
+     "Net premiums earned | $62,412 | $47,925 | 30.2% | $178,748 | $137,663 | 29.8%",
+     "Net premiums earned rose 30% on premium growth and our reduced quota share and direct premiums written1 grew 14.5%, driven by higher average renewal premiums, improved retention and new business growth.",
+     "For the nine months ended September 30, 2026, our direct premiums written increased by 17.4% compared to the nine months ended September 30, 2025, while policies in-force increased by 11.0% as of September 30, 2026 as compared to September 30, 2025.",
+     "Policies In-Force | 86,579 | 78,026 | 8,553 | 11.0%",
+     "This competitor wrote approximately $70 million in written premium."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F2, P1, P3, and P6",
+    "claim": "Kingstone also earns ceding commission revenue from quota share reinsurance treaties (4,677,268 vs. 10,940,648 in the prior-year period; statement in USD) and policy fee income (550,746; statement in USD), with ceding commissions declining as quota share cessions were reduced.",
+    "facts": [
+     "F2",
+     "P1",
+     "P3",
+     "P6"
+    ],
+    "quotes": [
+     "The income we earn from ceding commissions subsidizes our fixed operating costs, which consist of other underwriting expenses.",
      "Commissions on reinsurance premiums ceded to quota share treaties are earned in a manner consistent with the recognition of the direct acquisition costs of the underlying insurance policies, generally on a pro-rata basis over the terms of the policies reinsured.",
-     "During this time, KICO invests the premiums, earns investment income and generates net realized and unrealized investment gains and losses on investments.",
-     "We recognize installment fee income and fees charged to reinstate a policy after it has been cancelled for non-payment.",
+     "We also collect a variety of policy fees including installment fees, reinstatement fees, and non-sufficient fund fees related to situations involving extended premium payment plans.",
      "Ceding commission revenue | 1,740,426 | 4,900,401 | 4,677,268 | 10,940,648",
-     "Net investment income | 3,755,811 | 2,499,071 | 10,522,121 | 6,847,934",
      "Other income | 185,905 | 145,843 | 550,746 | 437,503"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P4",
-    "claim": "New York competitor exits\u2014two wind-downs announced in August 2024 and a replacement-quote agreement for a competitor writing approximately $70 million in premium\u2014helped expand policies in-force by 11.0% to 86,579 and nine-month direct premiums written by 17.4% to $228,892 (table in thousands).",
+    "basis": "stated in F1, F2, P2, and P3",
+    "claim": "Invested float and holding company cash generated 10,522,121 (statement in USD) of net investment income and (1,324,964) (statement in USD) of net investment losses on a 337,055,391 (statement in USD) investment portfolio and 20,789,875 (statement in USD) cash balance.",
     "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "On August 2, 2024, two large competitors announced a plan to wind down their personal lines operations in New York State and to non-renew or mid-term cancel their entire book of business before year end 2024.",
-     "This competitor wrote approximately $70 million in written premium.",
-     "For the nine months ended September 30, 2026, our direct premiums written increased by 17.4% compared to the nine months ended September 30, 2025, while policies in-force increased by 11.0% as of September 30, 2026 as compared to September 30, 2025.",
-     "Policies In-Force | 86,579 | 78,026 | 8,553 | 11.0%",
-     "Direct premiums written1 | $86,795 | $75,810 | $10,985 | 14.5% | $228,892 | $195,047 | $33,845 | 17.4%"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F2 and P6",
-    "claim": "Higher average renewal premiums, improved retention, new business growth, and a reduced quota share cession drove third-quarter 2026 net premiums earned up 30.2% to $62,412 (table in thousands), while the lower quota share cession reduced nine-month ceding commission revenue to 4,677,268 (in USD) from 10,940,648 (in USD).",
-    "facts": [
-     "F2",
-     "P6"
-    ],
-    "quotes": [
-     "Net premiums earned rose 30% on premium growth and our reduced quota share and direct premiums written1 grew 14.5%, driven by higher average renewal premiums, improved retention and new business growth.",
-     "Net premiums earned | $62,412 | $47,925 | 30.2% | $178,748 | $137,663 | 29.8%",
-     "Ceding commission revenue | 1,740,426 | 4,900,401 | 4,677,268 | 10,940,648"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F2, P2, and P3",
-    "claim": "Loss and loss adjustment expenses are Kingstone's largest cost at 91,306,624 (in USD) for the nine months ended September 30, 2026, driven by claim frequency and severity, construction, medical, litigation, and auto-repair inflation, reserve development, and weather events.",
-    "facts": [
+     "F1",
      "F2",
      "P2",
      "P3"
     ],
     "quotes": [
+     "Our net investment income includes interest and dividends earned on our invested assets, less investment expenses.",
+     "A rise in interest rates would increase the net unrealized loss position of our investment portfolio, which would be offset by our ability to earn higher rates of return on funds reinvested.",
+     "Total investments | 337,055,391 | 309,688,511",
+     "Cash and cash equivalents | 20,789,875 | 12,178,730",
+     "Net investment income | 3,755,811 | 2,499,071 | 10,522,121 | 6,847,934",
+     "Net (losses) gains on investments | (549,962) | 182,122 | (1,324,964) | 590,594"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F2, P2, P3, and P6",
+    "claim": "Loss and loss adjustment expenses (LAE) are the largest operating cost at 91,306,624 (statement in USD), driven by claim frequency and severity inflation, severe weather and catastrophe events, and prior-year reserve development.",
+    "facts": [
+     "F2",
+     "P2",
+     "P3",
+     "P6"
+    ],
+    "quotes": [
      "Loss and LAE incurred represent our largest expense item, and for any given reporting period include estimates of future claim payments, changes in those estimates from prior reporting periods and costs associated with investigating, defending and servicing claims.",
-     "Loss and loss adjustment expenses | 21,801,743 | 21,232,324 | 91,306,624 | 66,334,564",
      "Changes in homeowners claim severity are driven by inflation in the construction industry, in building materials and home furnishings, and by other economic and environmental factors, including increased demand for services and supplies in areas affected by catastrophes.",
-     "Changes in auto physical damage claim severity are driven primarily by inflation in auto repair costs, prices of auto parts and used car prices."
+     "Excluding both, our underlying loss ratio1 improved 10.6 points to 33.5% on lower claim frequency and severity, supported by the growing mix of business on the Select platform and faster claims cycle times that give us earlier visibility into ultimate claim costs.",
+     "Loss and loss adjustment expenses | 21,801,743 | 21,232,324 | 91,306,624 | 66,334,564"
     ],
     "support": "supported"
    },
    {
     "basis": "stated in P1, P2, and P3",
-    "claim": "The company mitigates severe weather losses through hurricane deductibles and catastrophe reinsurance covering losses up to $440,000,000 (retaining $5,500,000 per occurrence effective January 1, 2026), while paying ceded written premiums of $64,082 (table in thousands) across treaties in 2025.",
+    "claim": "Kingstone purchases quota share, excess of loss, and catastrophe reinsurance to cap single-event losses and support underwriting capacity, maintaining catastrophe coverage up to $440,000,000 with $5,500,000 of retention per catastrophe occurrence.",
     "facts": [
      "P1",
      "P2",
      "P3"
     ],
     "quotes": [
-     "We have mitigated this risk through appropriate catastrophe reinsurance and application of hurricane deductibles.",
-     "We currently have catastrophe reinsurance coverage with regard to losses of up to $440,000,000 ($435,000,000 in excess of $5,000,000).",
+     "We purchase reinsurance to reduce our net liability on individual risks, to protect against possible catastrophes, to remain within a target ratio of net premiums written to policyholders\u2019 surplus and to expand our underwriting capacity.",
      "Effective January 1, 2026, $10,000,000 of losses in a catastrophe are subject to a quota share reinsurance treaty, which covers 5% of catastrophe losses such that we retain $5,500,000 of risk per catastrophe occurrence.",
-     "Total ceded written premiums | 64,082 | 87,750 | (23,668) | (27.0%)"
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "stated in F2, P3, and P4",
-    "claim": "Additional operating costs in the nine months ended September 30, 2026 included commission expense of 33,961,420 (in USD), other underwriting expenses of 25,914,666 (in USD) for staffing, technology, occupancy, and regulatory fees, and other operating expenses of 5,108,739 (in USD) for holding-company and Cosi costs.",
-    "facts": [
-     "F2",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "Commission expense | 12,192,870 | 10,308,092 | 33,961,420 | 30,250,601",
-     "Other underwriting expenses | 8,898,238 | 8,358,432 | 25,914,666 | 23,491,221",
-     "Other operating expenses | 1,485,762 | 1,330,258 | 5,108,739 | 3,519,475",
-     "Other underwriting expenses represent general and administrative expenses of our insurance business and are comprised of other costs associated with our insurance activities such as regulatory fees, telecommunication and technology costs, occupancy costs, employment costs, and legal and auditing fees.",
-     "Other operating expenses include the corporate expenses of our holding company, Kingstone Companies, Inc.",
-     "Cosi-related operating expenses are primarily employment costs and are included in other operating expenses."
+     "With respect to any additional catastrophe losses of up to $440,000,000, we are 100% reinsured under our catastrophe reinsurance program."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in F1, P4, and P6",
-    "claim": "Underwriting profitability is tracked by the GAAP net combined ratio\u201465.6% in the third quarter and 81.7% in the nine months ended September 30, 2026\u2014while total investments rose to 337,055,391 (in USD) at September 30, 2026 from 309,688,511 (in USD) at December 31, 2025 alongside a 53.7% rise in nine-month net investment income.",
+    "basis": "stated in F2, P1, P3, and P4",
+    "claim": "Non-loss costs consist of producer commission expense (33,961,420; statement in USD), other underwriting expenses (25,914,666; statement in USD), holding company and Cosi operating expenses (5,108,739; statement in USD), depreciation and amortization (2,283,381; statement in USD), and interest expense (182,736; statement in USD).",
     "facts": [
-     "F1",
-     "P4",
-     "P6"
+     "F2",
+     "P1",
+     "P3",
+     "P4"
     ],
     "quotes": [
-     "The net combined ratio is a GAAP measure of an insurance company\u2019s overall underwriting profit.",
-     "If the net combined ratio is at or above 100 percent, an insurance company cannot be profitable without investment income, and may not be profitable if investment income is insufficient.",
-     "Net combined ratio | 65.6% | 72.7% | (7.1)pts | 81.7% | 79.0% | 2.7pts",
-     "Net investment income | $3,756 | $2,499 | 50.3% | $10,522 | $6,848 | 53.7%",
-     "Total investments | 337,055,391 | 309,688,511"
+     "Policy acquisition costs represent the costs of originating new insurance policies that vary with, and are primarily related to, the production of insurance policies (principally commissions, premium taxes and certain underwriting salaries).",
+     "Other underwriting expenses represent general and administrative expenses of our insurance business and are comprised of other costs associated with our insurance activities such as regulatory fees, telecommunication and technology costs, occupancy costs, employment costs, and legal and auditing fees.",
+     "Other operating expenses include our corporate expenses of Kingstone Companies, Inc. (the \"Holding Company\").",
+     "Commission expense | 12,192,870 | 10,308,092 | 33,961,420 | 30,250,601",
+     "Other underwriting expenses | 8,898,238 | 8,358,432 | 25,914,666 | 23,491,221",
+     "Other operating expenses | 1,485,762 | 1,330,258 | 5,108,739 | 3,519,475",
+     "Depreciation and amortization | 806,401 | 644,653 | 2,283,381 | 1,881,880",
+     "Interest expense | 54,073 | 72,609 | 182,736 | 377,137"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1, P3, and P4",
+    "claim": "Management separates its stand-alone insurance underwriting business from holding company and Cosi Agency operations when evaluating underwriting profitability, excluding Cosi and holding company expenses from the combined ratio.",
+    "facts": [
+     "P1",
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "Cosi-related operating expenses are not included in our stand-alone insurance underwriting business and, accordingly, its expenses are not included in the calculation of our combined ratio as described below.",
+     "Net income from insurance underwriting business on a standalone basis is a non-GAAP measure, which is computed as GAAP net income without the effect of holding company operations on GAAP net income."
     ],
     "support": "supported"
    }
   ],
   "competitive_position": [
    {
-    "basis": "stated in P1 and P4",
-    "claim": "Kingstone Insurance Company (KICO) was the 11th largest writer of homeowners insurance in New York in 2025, improving from 12th largest in 2024.",
+    "basis": "stated in the cited items",
+    "claim": "Kingstone's subsidiary KICO moved up from the 12th largest writer of homeowners insurance in New York in 2024 to the 11th largest in 2025.",
     "facts": [
      "P1",
      "P4"
     ],
     "quotes": [
-     "KICO is actively writing personal lines and livery physical damage insurance in New York, and in 2025 was the 11th largest writer of homeowners insurance in New York.",
-     "KICO is actively writing personal lines and commercial auto insurance in New York, and in 2024 was the 12th largest writer of homeowners insurance in New York."
+     "KICO is actively writing personal lines and commercial auto insurance in New York, and in 2024 was the 12th largest writer of homeowners insurance in New York.",
+     "KICO is actively writing personal lines and livery physical damage insurance in New York, and in 2025 was the 11th largest writer of homeowners insurance in New York."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P1",
-    "claim": "KICO has operated in the State of New York since 1886 and views its extensive heritage and market commitment as a competitive advantage with producers and insureds.",
+    "basis": "stated in the cited item",
+    "claim": "KICO has operated in New York since 1886 and pairs local underwriting expertise with a remote workforce model to keep operating costs low.",
     "facts": [
      "P1"
     ],
     "quotes": [
      "KICO has been in operation in the State of New York since 1886.",
-     "The extensive heritage of our insurance company subsidiary and our commitment to the markets in which we operate is a competitive advantage with producers and insureds."
+     "We believe that a significant underwriting advantage exists due to our local market presence and expertise.",
+     "While the majority of our policies are written for risks in downstate New York, our remote workforce model provides a low-cost operating environment."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P2",
-    "claim": "KICO holds a Demotech financial stability rating of A (Exceptional), which generally makes its policies acceptable to mortgage lenders requiring homeowners to insure with highly rated carriers.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "KICO has a Demotech financial stability rating of A (Exceptional) which generally makes its policies acceptable to mortgage lenders that require homeowners to purchase insurance from highly-rated carriers."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1",
-    "claim": "Kingstone distributes exclusively through over 700 appointed retail and wholesale producers rather than direct-to-consumer, pairing direct staff-underwriter access with service-focused positioning instead of competing solely on price.",
+    "basis": "stated in the cited item",
+    "claim": "The company distributes exclusively through over 700 retail and wholesale producers and has consistently received above-average producer ratings for underwriting, claims handling, and service.",
     "facts": [
      "P1"
     ],
     "quotes": [
      "We generate business through our relationships with over 700 producers.",
      "We only distribute through agents and have never sought to distribute our products direct to the consumer.",
-     "We do not seek to grow by competing based solely upon price."
+     "We have consistently been rated by insurance producers as above average in the important areas of underwriting, claims handling and service."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P1 and P8",
-    "claim": "Kingstone uses its Select personal lines product suite with by-peril rating, virtual and physical risk inspections, hurricane deductibles, and a remote workforce model to match rate to risk and maintain low operating costs.",
+    "basis": "stated in the cited items",
+    "claim": "Launched in 2022, KICO's Select by-peril homeowners platform supported an underlying loss ratio improvement to 33.5% in the third quarter of 2026 alongside a GAAP net combined ratio of 65.6%.",
     "facts": [
      "P1",
-     "P8"
-    ],
-    "quotes": [
-     "This product incorporates by-peril rating and a host of new data sources to better match rate to risk.",
-     "While the majority of our policies are written for risks in downstate New York, our remote workforce model provides a low-cost operating environment.",
-     "Kingstone delivers tailored homeowners insurance solutions through its sophisticated product suite, Select, supported by a scalable and efficient operating platform that enables the Company to pursue significant market opportunities and strategic expansion."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1 and P4",
-    "claim": "Under a growth plan targeting $500 million in direct written premium by 2029, Kingstone began writing California homeowners business on a non-admitted basis in June 2026 and Connecticut business on an admitted basis through KAIC in September 2026.",
-    "facts": [
-     "P1",
-     "P4"
-    ],
-    "quotes": [
-     "In 2025, we announced our 5-year goal of $500 million in direct written premium by 2029 (the \"5-Year Growth Plan\"), effectively doubling the size of our company relative to such time.",
-     "KICO began writing business in California in June 2026 on a non-admitted basis and KAIC began writing business in Connecticut on an admitted basis in September 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1 and P4",
-    "claim": "Competitor withdrawals in New York\u2014two large personal lines carriers winding down in late 2024 and a competitor writing approximately $70 million in Downstate New York premium entering an April 2025 replacement-quote agreement\u2014generated sizable new business for KICO.",
-    "facts": [
-     "P1",
-     "P4"
-    ],
-    "quotes": [
-     "On August 2, 2024, two large competitors announced a plan to wind down their personal lines operations in New York State and to non-renew or mid-term cancel their entire book of business before year end 2024.",
-     "Beginning in the quarter ended September 30, 2024, we began seeing a sizable increase in our policies in force and direct written premiums from these non-renewed and cancelled policies.",
-     "This competitor wrote approximately $70 million in written premium."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3 and P4",
-    "claim": "Policies in force grew 3.6% in 2025 to 80,432 and 11.0% year-over-year to 86,579 at September 30, 2026, while direct written premiums rose 14.8% in 2025 to $277,801 (table in thousands) and 17.4% in the nine months ended September 30, 2026 to $228,892 (table in thousands).",
-    "facts": [
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "For the year ended December 31, 2025, our direct written premiums1 increased by 14.8% compared to the same period in 2024, while policies in force increased by 3.6% as of December 31, 2025 as compared to December 31, 2024.",
-     "For the nine months ended September 30, 2026, our direct premiums written increased by 17.4% compared to the nine months ended September 30, 2025, while policies in force increased by 11.0% as of September 30, 2026 as compared to September 30, 2025."
-    ],
-    "support": "quote_not_found"
-   },
-   {
-    "basis": "stated in P6",
-    "claim": "In the third quarter ended September 30, 2026, Kingstone achieved a 65.6% GAAP net combined ratio, a 33.5% underlying loss ratio, $17,584 (table in thousands) of net income, and a 52.9% annualized return on equity.",
-    "facts": [
      "P6"
     ],
     "quotes": [
+     "In 2022, we introduced our new Select homeowners, condo/tenant and dwelling fire programs in New York.",
+     "This product incorporates by-peril rating and a host of new data sources to better match rate to risk.",
      "Net income increased 62% to $17.6 million, or $1.19 per diluted share, and our GAAP net combined ratio improved 7.1 points to 65.6%, resulting in an annualized return on equity of 52.9%.",
      "Excluding both, our underlying loss ratio1 improved 10.6 points to 33.5% on lower claim frequency and severity, supported by the growing mix of business on the Select platform and faster claims cycle times that give us earlier visibility into ultimate claim costs."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P2",
-    "claim": "Kingstone faces intense competition from national insurers with stronger brand recognition, substantially greater capital, and larger marketing and management resources, alongside cyclical P&C pricing downturns.",
+    "basis": "stated in the cited item",
+    "claim": "Competitor exits in New York in 2024 and a 2025 replacement-quote agreement for a competitor's approximately $70 million Downstate New York book drove new business growth.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "On August 2, 2024, two large competitors announced a plan to wind down their personal lines operations in New York State and to non-renew or mid-term cancel their entire book of business before year end 2024.",
+     "On April 14, 2025, KICO entered into an agreement to offer a quote for a replacement policy to selected homeowners policyholders in Downstate New York as one of our competitors pivoted focus away from admitted personal lines business (the \"Withdrawal Plan\").",
+     "This competitor wrote approximately $70 million in written premium."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "Direct premiums written for the nine months ended September 30, 2026 rose 17.4% to $228,892 (table in thousands) and policies in-force grew 11.0% to 86,579.",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "For the nine months ended September 30, 2026, our direct premiums written increased by 17.4% compared to the nine months ended September 30, 2025, while policies in-force increased by 11.0% as of September 30, 2026 as compared to September 30, 2025.",
+     "Net premiums earned rose 30% on premium growth and our reduced quota share and direct premiums written1 grew 14.5%, driven by higher average renewal premiums, improved retention and new business growth."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "Under its growth plan targeting $500 million in direct written premium by 2029, the company began writing in California in June 2026 and Connecticut in September 2026 after exiting New Jersey in 2025.",
+    "facts": [
+     "P1",
+     "P4"
+    ],
+    "quotes": [
+     "In 2025, we announced our 5-year goal of $500 million in direct written premium by 2029 (the \"5-Year Growth Plan\"), effectively doubling the size of our company relative to such time.",
+     "KICO began writing business in California in June 2026 on a non-admitted basis and KAIC began writing business in Connecticut on an admitted basis in September 2026.",
+     "In 2025, KICO made the decision to withdraw from writing any business in the state of New Jersey."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "KICO holds an A (Exceptional) financial stability rating from Demotech, making its policies acceptable to mortgage lenders, though the company lacks an A.M. Best financial strength rating.",
+    "facts": [
+     "P2",
+     "P6"
+    ],
+    "quotes": [
+     "KICO has a Demotech financial stability rating of A (Exceptional) which generally makes its policies acceptable to mortgage lenders that require homeowners to purchase insurance from highly-rated carriers.",
+     "risks related to the lack of a financial strength rating from A.M. Best;"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Kingstone faces intense competition from national property and casualty rivals that possess well-established reputations, substantially more capital, and greater marketing and management resources.",
     "facts": [
      "P2"
     ],
     "quotes": [
      "Many of our competitors have well-established national reputations, substantially more capital and significantly greater marketing and management resources.",
-     "A downturn in the profitability cycle of the property and casualty business could have a material adverse effect on our operating results and financial condition."
+     "Because of the competitive nature of the insurance industry, including competition for customers, agents and brokers, there can be no assurance that we will continue to effectively compete with our industry rivals, or that competitive pressures will not have a material adverse effect on our ability to grow our business and to maintain profitable operating results or financial condition."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P1, P2, and P4",
-    "claim": "Extreme geographic concentration threatens Kingstone, as New York policies generated 98.0% of KICO's direct written premiums in 2025 and 98.5% in the nine months ended September 30, 2026, exposing results to New York regulatory, legislative, economic, and competitive shifts.",
+    "basis": "stated in the cited items",
+    "claim": "Business remains heavily concentrated in New York, which accounted for 98.5% of KICO's direct premiums written in the nine months ended September 30, 2026 and approximately 98% of 2025 revenue.",
     "facts": [
-     "P1",
      "P2",
      "P4"
     ],
     "quotes": [
-     "For the years ended December 31, 2025 and 2024, respectively, 98.0% and 96.0% of KICO\u2019s direct written premiums came from the New York policies.",
      "For the nine months ended September 30, 2026 and 2025, respectively, 98.5% and 98.1% of KICO\u2019s direct premiums written came from the New York policies.",
      "Approximately 98% of our revenue during the year ended December 31, 2025 was derived from sources located in the State of New York and, accordingly, is affected by the prevailing regulatory, economic, legislative, demographic, competitive and other conditions in the state."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P2",
-    "claim": "Broker concentration poses a threat because Kingstone's top 25 brokers accounted for 39% of gross premiums written in 2025, and losing one or more could materially harm results.",
+    "basis": "stated in the cited item",
+    "claim": "Kingstone depends heavily on a small group of producers, with its top 25 brokers generating 39% of total gross premiums written in 2025.",
     "facts": [
      "P2"
     ],
@@ -777,24 +801,22 @@
     "support": "supported"
    },
    {
-    "basis": "stated in P1 and P2",
-    "claim": "Severe weather, catastrophes, and climate change threaten underwriting results and liquidity, as losses could exceed internal projections, pricing assumptions, or KICO's $440,000,000 catastrophe reinsurance coverage limit.",
+    "basis": "stated in the cited items",
+    "claim": "Coastal exposure to hurricanes, severe winter weather, and climate-driven changes in weather and wildfire frequency creates volatility in loss ratios and financial results.",
     "facts": [
-     "P1",
-     "P2"
+     "P2",
+     "P6"
     ],
     "quotes": [
-     "We currently have catastrophe reinsurance coverage with regard to losses of up to $440,000,000 ($435,000,000 in excess of $5,000,000).",
-     "Despite our catastrophe management programs, we are exposed to catastrophes that could have a material adverse effect on our operating results and financial condition.",
-     "Climate change, to the extent it produces rising temperatures and changes in weather patterns, could impact the frequency and/or severity of weather events and affect the affordability and availability of homeowners insurance."
+     "Because of the exposure of our property and casualty business to catastrophic events and other severe weather events, our operating results and financial condition may vary significantly from one period to the next.",
+     "the effects of climate change on the frequency or severity of weather events and wildfires;"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in F1 and P2",
-    "claim": "Kingstone relies on reinsurance to manage risk and statutory capital ratios, exposing it to higher renewal pricing or reduced availability as well as reinsurer credit risk on 54,854,557 (table in USD) of net reinsurance receivables at September 30, 2026.",
+    "basis": "stated in the cited item",
+    "claim": "The company relies on reinsurance to expand underwriting capacity and cap catastrophe risk, leaving it exposed if coverage becomes unavailable or unaffordable or if reinsurers fail to pay.",
     "facts": [
-     "F1",
      "P2"
     ],
     "quotes": [
@@ -804,20 +826,8 @@
     "support": "supported"
    },
    {
-    "basis": "stated in P2",
-    "claim": "A downgrade of KICO's financial strength rating threatens revenues, earnings, broker relationships, and acceptability to mortgage lenders.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "A ratings downgrade to our insurance subsidiary may impact our revenues and earnings.",
-     "Our relationship with these brokers is based on the quality of the underwriting and claims services we provide to our clients and on our financial strength ratings."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2",
-    "claim": "State insurance regulators can delay rate changes, restrict policy non-renewals or market withdrawals, and limit new or existing writings if capital falls below risk-based capital thresholds.",
+    "basis": "stated in the cited item",
+    "claim": "Extensive state insurance regulation, rate-approval delays, and risk-based capital thresholds can restrict pricing adjustments, market exits, new state entry, and business growth.",
     "facts": [
      "P2"
     ],
@@ -828,94 +838,102 @@
     "support": "quote_not_found"
    },
    {
-    "basis": "stated in F1, P2, and P4",
-    "claim": "Inflation in construction, medical, and auto-repair costs and reserve estimation uncertainty threaten profitability, with loss and LAE reserves at 158,457,641 (table in USD) at September 30, 2026, including approximately 8.9% net reserves from run-off commercial liability lines.",
+    "basis": "stated in the cited item",
+    "claim": "Profitability is threatened by property and casualty pricing cycles and by inflation in construction, building materials, medical costs, and litigation increasing claim severity.",
     "facts": [
-     "F1",
-     "P2",
-     "P4"
+     "P2"
     ],
     "quotes": [
-     "The ultimate cost of losses may vary materially from recorded reserves, and such variance may adversely affect our operating results and financial condition.",
-     "As of September 30, 2026, these expired policies represented approximately 8.9% of loss and LAE reserves net of reinsurance recoverables."
+     "A downturn in the profitability cycle of the property and casualty business could have a material adverse effect on our operating results and financial condition.",
+     "Changes in homeowners claim severity are driven by inflation in the construction industry, in building materials and home furnishings, and by other economic and environmental factors, including increased demand for services and supplies in areas affected by catastrophes."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P2 and P10",
-    "claim": "Operational and governance threats include potential loss of CEO Meryl Golden (whose employment agreement expires January 10, 2027), heightened cyber and IT disruption risks under remote work, and a material weakness in internal control over financial reporting at December 31, 2025 due to missing Service Organization Control reports.",
+    "basis": "stated in the cited item",
+    "claim": "Operations and strategy execution face threats from potential loss of CEO Meryl Golden or key staff and from cybersecurity breaches or IT system failures.",
     "facts": [
-     "P2",
-     "P10"
+     "P2"
     ],
     "quotes": [
-     "The loss of Ms. Golden or other key personnel could prevent us from fully implementing our business strategies and could materially and adversely affect our business, financial condition and results of operations.",
-     "Having shifted to remote working arrangements, we also face a heightened risk of cybersecurity attacks or data security incidents and are more dependent on internet and telecommunications access and capabilities.",
-     "Such adverse attestation report was based on the Company\u2019s internal control over financial reporting containing a material weakness due to the lack of receiving a Service Organization Control (SOC) 1 Type 2 report for its insurance premium quoting platform system and its general ledger system."
+     "Our future success will depend, in part, upon the efforts of Meryl Golden, our President and Chief Executive Officer.",
+     "Our business could be significantly damaged by a security breach, data loss or corruption, or cyber attack."
     ],
     "support": "supported"
    }
   ],
   "financial_health": [
    {
-    "basis": "stated in the cited item (F1 balance sheet)",
-    "claim": "Consolidated cash and cash equivalents increased to 20,789,875 (in USD) at September 30, 2026 from 12,178,730 (in USD) at December 31, 2025, alongside short-term investments of $ 1,482,405 (up from $ 0) and total investments of 337,055,391 (in USD).",
+    "basis": "stated in F1",
+    "claim": "At September 30, 2026, consolidated cash and cash equivalents were 20,789,875 (up from 12,178,730 at December 31, 2025) and total investments were 337,055,391 (table in USD), out of 488,731,370 in total assets.",
     "facts": [
      "F1"
     ],
     "quotes": [
      "Cash and cash equivalents | 20,789,875 | 12,178,730",
-     "Short-term investments, at fair value (cost of $1,486,371 at September 30, 2026 and $0 at December 31, 2025) | $ 1,482,405 | $ 0",
-     "Total investments | 337,055,391 | 309,688,511"
+     "Total investments | 337,055,391 | 309,688,511",
+     "Total assets | 488,731,370 | 453,425,151"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items (F1 balance sheet and P2 risk factors)",
-    "claim": "Available-for-sale fixed-maturity securities accounted for 315,980,512 (in USD) of total investments of 337,055,391 (in USD) at September 30, 2026 against an amortized cost of $339,039,442, alongside an accumulated other comprehensive loss of (18,211,772) (in USD).",
+    "basis": "stated in F1 and P2",
+    "claim": "The investment portfolio at September 30, 2026 consisted primarily of 315,980,512 in available-for-sale fixed-maturity securities at fair value (amortized cost $339,039,442), alongside $ 1,482,405 in short-term investments, 6,038,334 in held-to-maturity securities, 9,186,878 in equity securities, and 4,367,262 in other investments (table in USD).",
     "facts": [
      "F1",
      "P2"
     ],
     "quotes": [
+     "Short-term investments, at fair value (cost of $1,486,371 at September 30, 2026 and $0 at December 31, 2025) | $ 1,482,405 | $ 0",
      "Fixed-maturity securities, available-for-sale, at fair value, net of allowance for credit loss of $7,295 at September 30, 2026 and $0 at December 31, 2025 (amortized cost of $339,039,442 at September 30, 2026 and $296,738,055 at December 31, 2025) | 315,980,512 | 289,037,190",
-     "Accumulated other comprehensive loss | (18,211,772) | (6,081,530)",
-     "A rise in interest rates would increase the net unrealized loss position of our investment portfolio, which would be offset by our ability to earn higher rates of return on funds reinvested."
+     "Our liquidity could be constrained by a catastrophe, or multiple catastrophes, which may result in extraordinary losses or a downgrade of our financial strength ratings."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (P2 risk factors)",
-    "claim": "As a holding company with limited operations of its own, Kingstone depends on dividends and other payments from KICO to pay expenses, debt, and stockholder dividends; while the DFS removed KICO's prior dividend restrictions effective September 30, 2025, statutory limits capped KICO's maximum dividend without DFS approval at $1,969,796 as of December 31, 2025.",
+    "basis": "stated in P2",
+    "claim": "Holding company liquidity relies primarily on dividends and other payments from subsidiary KICO; although DFS special dividend restrictions were removed effective September 30, 2025, statutory rules capped KICO's maximum allowable dividend without DFS approval at $1,969,796 as of December 31, 2025.",
     "facts": [
      "P2"
     ],
     "quotes": [
      "As a holding company with limited operations of our own, currently the principal sources of our funds are dividends and other payments from KICO.",
-     "Consequently, we must rely on KICO for our ability to repay debts, pay expenses and pay cash dividends to our stockholders.",
      "Effective September 30, 2025, the restrictions on KICO to pay dividends were removed by the DFS.",
      "As of December 31, 2025, the maximum allowable dividend that KICO may pay to KINS was $1,969,796 without DFS approval."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (F1 balance sheet)",
-    "claim": "Balance-sheet debt, net declined to 3,474,589 (in USD) at September 30, 2026 from 4,440,127 (in USD) at December 31, 2025 while total stockholders' equity rose to 136,742,352 (in USD) from 122,731,249 (in USD), leaving insurance liabilities\u2014primarily loss and loss adjustment expense reserves of 158,457,641 (in USD) and unearned premiums of 162,401,533 (in USD)\u2014as the bulk of total liabilities of 351,989,018 (in USD).",
+    "basis": "stated in F1",
+    "claim": "Financial debt is low relative to equity, with net debt declining to 3,474,589 at September 30, 2026 from 4,440,127 at December 31, 2025, compared with 136,742,352 in total stockholders' equity (table in USD).",
     "facts": [
      "F1"
     ],
     "quotes": [
      "Debt, net (current $1,354,999 and long-term $2,119,590 at September 30, 2026, current $1,296,900 and long-term $3,143,227 at December 31, 2025) | 3,474,589 | 4,440,127",
-     "Total stockholders' equity | 136,742,352 | 122,731,249",
-     "Total liabilities | 351,989,018 | 330,693,902",
-     "Loss and loss adjustment expense reserves | 158,457,641 | 140,538,618",
-     "Unearned premiums | 162,401,533 | 154,028,072"
+     "Total stockholders' equity | 136,742,352 | 122,731,249"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items (P1 recent developments, F2 income statement, and F3 cash flow statement)",
-    "claim": "Kingstone paid its 13.75% Senior Notes due June 30, 2026 in full during early 2025 via principal prepayments of $3,500,000 and $2,450,000, reducing nine-month interest expense to 182,736 (in USD) in 2026 from 377,137 (in USD) in 2025 and cash paid for interest to 176,358 (in USD) from 1,520,130 (in USD).",
+    "basis": "stated in F1, P2, and P6",
+    "claim": "Balance sheet leverage is concentrated in insurance liabilities rather than financial debt: total liabilities were 351,989,018 at September 30, 2026, led by 162,401,533 in unearned premiums and 158,457,641 in loss and loss adjustment expense reserves, while accumulated other comprehensive loss widened to (18,211,772) from (6,081,530) (table in USD).",
+    "facts": [
+     "F1",
+     "P2",
+     "P6"
+    ],
+    "quotes": [
+     "Loss and loss adjustment expense reserves | 158,457,641 | 140,538,618",
+     "Unearned premiums | 162,401,533 | 154,028,072",
+     "Total liabilities | 351,989,018 | 330,693,902",
+     "Accumulated other comprehensive loss | (18,211,772) | (6,081,530)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1, F2, and F3",
+    "claim": "After paying off the 13.75% Senior Notes due June 30, 2026 in full during 2025 (with $ (5,950,000) in principal payments in the prior-year nine-month period), nine-month interest expense fell to 182,736 from 377,137 and cash paid for interest dropped to 176,358 from 1,520,130 against 34,415,500 of pre-tax operating income (tables in USD).",
     "facts": [
      "P1",
      "F2",
@@ -923,7 +941,6 @@
     ],
     "quotes": [
      "In 2025, we made two additional prepayments on our 13.75% Senior Notes due June 30, 2026 (the \"2024 Notes\").",
-     "On January 31, 2025 we paid $3,500,000 in principal, plus accrued interest and on February 24, 2025 we paid $2,450,000 in principal, plus accrued interest.",
      "As a result of these additional prepayments, the 2024 Notes have been paid in full.",
      "Interest expense | 54,073 | 72,609 | 182,736 | 377,137",
      "Cash paid for interest | 176,358 | 1,520,130"
@@ -931,60 +948,69 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (F3 cash flow statement)",
-    "claim": "Net cash flows provided by operating activities rose to 59,298,603 (in USD) in the nine months ended September 30, 2026 from 53,061,543 (in USD) in the prior-year period, funding property and equipment acquisitions of (2,622,745) (in USD), net investing outflows of (46,653,623) (in USD), and financing outflows of (4,033,835) (in USD).",
+    "basis": "stated in F3",
+    "claim": "Operating cash generation strengthened in the nine months ended September 30, 2026, with net cash flows provided by operating activities rising to 59,298,603 from 53,061,543 in the prior-year period and exceeding net income of $ 27,246,375 (table in USD).",
     "facts": [
      "F3"
     ],
     "quotes": [
-     "Net cash flows provided by operating activities | 59,298,603 | 53,061,543",
-     "Acquisition of property and equipment | (2,622,745) | (2,092,928)",
-     "Net cash flows used in investing activities | (46,653,623) | (56,363,084)",
-     "Net cash flows (used in) provided by financing activities | (4,033,835) | 1,404,402"
+     "Net income | $ 27,246,375 | $ 26,007,467",
+     "Net cash flows provided by operating activities | 59,298,603 | 53,061,543"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items (F3 cash flow statement, F2 income statement, P6 earnings release, and P3 business description)",
-    "claim": "Nine-month 2026 operating cash flow of 59,298,603 (in USD) exceeded GAAP net income of $ 27,246,375 because underwriting profitability (net combined ratio of 81.7%) and net investment income of 10,522,121 (in USD) were accompanied by net inflows from loss and LAE reserves of 17,919,023 (in USD), unearned premiums of 8,373,461 (in USD), advance premiums of 4,408,942 (in USD), and lower reinsurance receivables of 4,142,388 (in USD), partly offset by a (8,188,278) (in USD) decrease in deferred ceding commission revenue.",
+    "basis": "stated in F3 and P3; timing reversal inferred from P3",
+    "claim": "Operating cash flow in the nine months ended September 30, 2026 was boosted by insurance float expansion\u2014increases of 17,919,023 in loss and loss adjustment expense reserves, 8,373,461 in unearned premiums, and 4,408,942 in advance premiums\u2014plus 4,142,388 from lower reinsurance receivables, 2,283,381 of depreciation and amortization, and 1,963,267 of stock-based compensation, partly offset by an (8,188,278) drop in deferred ceding commission revenue (table in USD).",
     "facts": [
      "F3",
-     "F2",
-     "P6",
      "P3"
     ],
     "quotes": [
-     "Net cash flows provided by operating activities | 59,298,603 | 53,061,543",
-     "Net income | $ 27,246,375 | $ 26,007,467",
      "Loss and loss adjustment expense reserves | 17,919,023 | 14,983,818",
      "Unearned premiums | 8,373,461 | 5,339,407",
-     "Net combined ratio | 65.6% | 72.7% | (7.1)pts | 81.7% | 79.0% | 2.7pts",
+     "Deferred ceding commission revenue | (8,188,278) | (3,978,822)",
      "A significant period of time can elapse from the receipt of insurance premiums to the payment of insurance claims."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F2, F3, and P6",
+    "claim": "Core cash generation was supported by profitable underwriting\u2014a nine-month 2026 net combined ratio of 81.7%\u2014and 10,522,121 in net investment income (up from 6,847,934), while capital expenditures were modest at (2,622,745) and operating cash flow mainly funded (65,049,156) in available-for-sale bond purchases (partly offset by 22,554,551 in sales and maturities) and (2,315,045) in dividends (F2 and F3 in USD).",
+    "facts": [
+     "F2",
+     "F3",
+     "P6"
+    ],
+    "quotes": [
+     "Net combined ratio | 65.6% | 72.7% | (7.1)pts | 81.7% | 79.0% | 2.7pts",
+     "Net investment income | 3,755,811 | 2,499,071 | 10,522,121 | 6,847,934",
+     "Acquisition of property and equipment | (2,622,745) | (2,092,928)",
+     "Dividends paid | (2,315,045) | (707,101)"
     ],
     "support": "number_not_listed"
    },
    {
-    "basis": "stated in F1, F3, P1, and P2; repayment capacity inferred by comparing remaining debt against consolidated cash and operating cash flow",
-    "claim": "With the 2024 Notes already retired, remaining debt, net at September 30, 2026 consists of current debt of $1,354,999 and long-term debt of $2,119,590 (alongside nine-month 2026 principal payments on equipment financing of (965,538) in USD), amounts smaller than consolidated cash and cash equivalents of 20,789,875 (in USD) and nine-month operating cash flow of 59,298,603 (in USD).",
+    "basis": "stated in F1, F3, and P2; coverage comparison inferred from F1 and F3",
+    "claim": "Remaining debt at September 30, 2026 consists of $1,354,999 in current debt and $2,119,590 in long-term debt (with nine-month principal payments on equipment financing of (965,538)), which is covered many times over on a consolidated basis by 20,789,875 in cash and cash equivalents and 59,298,603 in nine-month operating cash flow (tables in USD).",
     "facts": [
      "F1",
      "F3",
-     "P1",
      "P2"
     ],
     "quotes": [
      "Debt, net (current $1,354,999 and long-term $2,119,590 at September 30, 2026, current $1,296,900 and long-term $3,143,227 at December 31, 2025) | 3,474,589 | 4,440,127",
      "Principal payments on equipment financing | (965,538) | (910,736)",
      "Cash and cash equivalents | 20,789,875 | 12,178,730",
-     "As a result of these additional prepayments, the 2024 Notes have been paid in full."
+     "Net cash flows provided by operating activities | 59,298,603 | 53,061,543"
     ],
     "support": "supported"
    }
   ],
   "growth_thesis": [
    {
-    "basis": "Stated directly in Form 10-Q Part I Item 2 MD&A and the Form 8-K Q3 2026 earnings release.",
-    "claim": "Competitor exits from New York personal lines and the Downstate New York Withdrawal Plan have driven increases in policies in force and direct premiums written, with nine-month direct premiums written up 17.4% to $228,892 (table in thousands) and policies in force up 11.0% to 86,579.",
+    "basis": "Stated in P4 and P6.",
+    "claim": "Competitor wind-downs in New York and the DFS-approved Withdrawal Plan drove new business growth, with direct premiums written up 17.4% to $228,892 (table in thousands) and policies in force up 11.0% to 86,579 in the nine months ended September 30, 2026.",
     "facts": [
      "P4",
      "P6"
@@ -997,8 +1023,474 @@
     "support": "quote_not_found"
    },
    {
-    "basis": "Stated directly in Form 10-Q MD&A for New York concentration and Form 10-K Item 1A Risk Factors for New York market exposure.",
-    "claim": "Because 98.5% of KICO's direct premiums written came from New York policies, continued growth depends on New York regulatory, economic, legislative, and competitive conditions remaining favorable.",
+    "basis": "Stated in P2, P4, and P6.",
+    "claim": "For New York growth to continue, Kingstone must manage heavy geographic concentration in New York (98.5% of KICO's direct premiums written in the nine months ended September 30, 2026) and broker concentration among its top 25 brokers (39% of 2025 gross premiums written) while preserving its Demotech A (Exceptional) financial stability rating.",
+    "facts": [
+     "P2",
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "For the nine months ended September 30, 2026 and 2025, respectively, 98.5% and 98.1% of KICO\u2019s direct premiums written came from the New York policies.",
+     "For the year ended December 31, 2025, our top 25 brokers provided a total of 39% of our total gross premiums written.",
+     "A loss of all or a substantial portion of the business provided by one or more of these brokers could have a material adverse effect on our financial condition and results of operations.",
+     "KICO has a Demotech financial stability rating of A (Exceptional) which generally makes its policies acceptable to mortgage lenders that require homeowners to purchase insurance from highly-rated carriers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1 and P6.",
+    "claim": "Higher average renewal premiums, improved retention, and new business growth on the Select platform drove third-quarter 2026 direct premiums written up 14.5% to $86,795 (table in thousands).",
+    "facts": [
+     "P1",
+     "P6"
+    ],
+    "quotes": [
+     "Net premiums earned rose 30% on premium growth and our reduced quota share and direct premiums written1 grew 14.5%, driven by higher average renewal premiums, improved retention and new business growth.",
+     "In 2022, we introduced our new Select homeowners, condo/tenant and dwelling fire programs in New York.",
+     "We also update property replacement costs to address inflation annually."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2.",
+    "claim": "For rate- and retention-driven growth to continue, state insurance regulators must approve rate changes without undue delay, and claim severity inflation or cyclical price competition must not erode rate adequacy.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "These include, among other things, the power to grant and revoke licenses to transact business and the power to regulate and approve underwriting practices and rate changes, which may delay the implementation of premium rate changes, prevent us from making changes we believe are necessary to match rate to risk or delay or prevent our entry into new states.",
+     "A downturn in the profitability cycle of the property and casualty business could have a material adverse effect on our operating results and financial condition.",
+     "Although we pursue various loss management initiatives to mitigate future increases in claim severity, there can be no assurances that these initiatives will successfully identify or reduce the effect of future increases in claim severity, and a significant increase in claim frequency could have an adverse effect on our operating results and financial condition."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3, P4, and P6.",
+    "claim": "Reducing quota share reinsurance cessions expanded net premiums earned faster than direct premiums written, with net premiums earned rising 45.6% to 187,127 (table in thousands of USD) in 2025 and 29.8% to $178,747,895 in the nine months ended September 30, 2026.",
+    "facts": [
+     "P3",
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "Ceded to quota share treaties (2) | 23,828 | 50,539 | (26,711) | (52.9%)",
+     "Net premiums earned | 187,127 | 128,498 | 58,629 | 45.6%",
+     "Net premiums earned increased $41.1 million, or 29.8%, to $178.7 million in the Nine Months of 2026 from $137.7 million in the Nine Months of 2025.",
+     "Net premiums earned rose 30% on premium growth and our reduced quota share and direct premiums written1 grew 14.5%, driven by higher average renewal premiums, improved retention and new business growth."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2 and P6.",
+    "claim": "For higher net premium retention and business expansion to continue, Kingstone must maintain sufficient risk-based capital and statutory surplus while securing reinsurance at sufficient levels and acceptable prices.",
+    "facts": [
+     "P2",
+     "P6"
+    ],
+    "quotes": [
+     "We purchase reinsurance to reduce our net liability on individual risks, to protect against possible catastrophes, to remain within a target ratio of net premiums written to policyholders\u2019 surplus and to expand our underwriting capacity.",
+     "If we are unable to maintain our current level of reinsurance or purchase new reinsurance protection in amounts that we consider sufficient and at prices that we consider acceptable, we will have to either accept an increase in our exposure risk, reduce our insurance writings or seek other alternatives.",
+     "If the amount of our capital falls below certain thresholds, we may face restrictions with respect to soliciting new business and/or keeping existing business.",
+     "the exposure to greater net insurance losses in the event of reduced reliance on reinsurance;"
+    ],
+    "support": "quote_not_found"
+   },
+   {
+    "basis": "Stated in P3 and P4, with historical context from P1.",
+    "claim": "Geographic expansion into California and Connecticut is designed to advance Kingstone's strategic goal of $500 million in direct written premium by 2029, alongside planned entry into additional states in 2027.",
+    "facts": [
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "In 2025, we announced our 5-year goal of $500 million in direct written premium by 2029 (the \"5-Year Growth Plan\"), effectively doubling the size of our company relative to such time.",
+     "KICO began writing business in California in June 2026 on a non-admitted basis and KAIC began writing business in Connecticut on an admitted basis in September 2026.",
+     "Our current plan is to go live in California and Connecticut in 2026, and two additional states in 2027.",
+     "In April 2026, Cosi became licensed in California, and we expect to expand our underwriting operations in California during the remainder of 2026 through the policies Cosi writes."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2, P4, and P6.",
+    "claim": "For geographic diversification into California, Connecticut, and new markets to continue profitably, Kingstone must validate rate adequacy in new geographies, manage catastrophe and wildfire exposures, and obtain timely regulatory approvals.",
+    "facts": [
+     "P2",
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "We plan to pursue prudent growth at a measured pace in our chosen new states, testing and validating rate adequacy commensurate with risk factors in the new geographies.",
+     "the uncertainty relating to our geographic diversification strategy in entering the California and Connecticut markets and other markets.",
+     "the effects of climate change on the frequency or severity of weather events and wildfires;"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in F1, F3, P4, and P6.",
+    "claim": "Expanding invested assets funded by operating cash flows increased net investment income by 53.7% to $10,522 (table in thousands) in the nine months ended September 30, 2026, as total investments reached 337,055,391 (in USD).",
+    "facts": [
+     "F1",
+     "F3",
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "During this time, KICO invests the premiums, earns investment income and generates net realized and unrealized investment gains and losses on investments.",
+     "Net investment income | $3,756 | $2,499 | 50.3% | $10,522 | $6,848 | 53.7%",
+     "Total investments | 337,055,391 | 309,688,511",
+     "Net cash flows provided by operating activities | 59,298,603 | 53,061,543"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2 and P6.",
+    "claim": "For investment income growth to continue, interest rates and credit and financial market conditions must support reinvestment returns without material defaults, impairments, or forced realizations of unrealized bond losses.",
+    "facts": [
+     "P2",
+     "P6"
+    ],
+    "quotes": [
+     "Conversely, a decline in interest rates would decrease the net unrealized loss position of our investment portfolio, which would be offset by lower rates of return on funds reinvested.",
+     "If significant, continued volatility, changes in interest rates, changes in defaults, a lack of pricing transparency, market liquidity and declines in equity prices, individually or in tandem, could have a material adverse effect on our results of operations, financial condition or cash flows through realized losses, impairments, and changes in unrealized positions.",
+     "Management believes removing the quarter to quarter volatility in market movements impacting the fair value of the Company's available-for-sale fixed income securities is useful for investors to measure the Company's diluted book value per share."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2.",
+    "claim": "Sustaining execution of the growth plan depends in part on retaining key personnel, including CEO Meryl Golden, whose employment agreement expires on January 10, 2027.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Our future success will depend, in part, upon the efforts of Meryl Golden, our President and Chief Executive Officer.",
+     "Ms. Golden and we are parties to an employment agreement which expires on January 10, 2027."
+    ],
+    "support": "supported"
+   }
+  ],
+  "material_events": [
+   {
+    "basis": "stated in P1",
+    "claim": "On February 5, 2025, a Kingstone subsidiary contracted to sell its Kingston, New York headquarters building and an adjacent mixed-use property to Ulster County for $3,600,000, closing the sale on March 19, 2025.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "On February 5, 2025, one of our subsidiaries entered into a contract of sale with Ulster County, New York (the \u201cCounty\u201d) for the sale to the County of our headquarters building in Kingston, New York, along with an adjacent mixed-use property (collectively, the \u201cProperty\u201d).",
+     "The purchase price for the Property was $3,600,000.",
+     "The closing of the sale was on March 19, 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1",
+    "claim": "Kingstone prepaid $3,500,000 in principal on January 31, 2025 and $2,450,000 in principal on February 24, 2025, paying its 13.75% Senior Notes due June 30, 2026 in full.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "In 2025, we made two additional prepayments on our 13.75% Senior Notes due June 30, 2026 (the \"2024 Notes\").",
+     "On January 31, 2025 we paid $3,500,000 in principal, plus accrued interest and on February 24, 2025 we paid $2,450,000 in principal, plus accrued interest.",
+     "As a result of these additional prepayments, the 2024 Notes have been paid in full."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F3",
+    "claim": "Kingstone received 9,470,453 (in USD ($)) in net proceeds from the issuance of common stock during the nine months ended September 30, 2025.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Net proceeds from issuance of common stock | 0 | 9,470,453"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P4",
+    "claim": "On April 14, 2025, KICO entered into a DFS-approved agreement to offer replacement homeowners quotes in Downstate New York to policyholders of a competitor that wrote approximately $70 million in written premium.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "On April 14, 2025, KICO entered into an agreement to offer a quote for a replacement policy to selected homeowners policyholders in Downstate New York as one of our competitors pivoted focus away from admitted personal lines business (the \"Withdrawal Plan\").",
+     "The Withdrawal Plan, which includes this transaction, was approved by the New York State Department of Financial Services (\"DFS\").",
+     "This competitor wrote approximately $70 million in written premium."
+    ],
+    "support": "quote_not_found"
+   },
+   {
+    "basis": "stated in P1",
+    "claim": "Effective July 1, 2025, KICO increased the top limit of its catastrophe reinsurance coverage from $280,000,000 to $440,000,000.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Effective July 1, 2025, KICO increased the top limit of its catastrophe reinsurance coverage from $280,000,000 to $440,000,000, which, equates to a 1-in-100 year storm event according to the primary industry catastrophe model that we follow."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2",
+    "claim": "Effective September 30, 2025, the DFS removed its restrictions on KICO paying dividends.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Effective September 30, 2025, the restrictions on KICO to pay dividends were removed by the DFS."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1",
+    "claim": "In 2025, KICO decided to withdraw from writing any business in New Jersey and non-renewed all previously written New Jersey policies during 2025.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "In 2025, KICO made the decision to withdraw from writing any business in the state of New Jersey.",
+     "All policies previously written in the State of New Jersey were non-renewed during 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1 and P6",
+    "claim": "Kingstone's Board approved quarterly cash dividends of $0.05 per share on July 22, 2025 and October 30, 2025, and dividends declared and paid reached $0.16 per common share in the nine months ended September 30, 2026.",
+    "facts": [
+     "P1",
+     "P6"
+    ],
+    "quotes": [
+     "On July 22, 2025, our Board of Directors approved a quarterly dividend of $0.05 per share which was paid in cash on August 26, 2025 to stockholders of record as of the close of business on August 11, 2025.",
+     "On October 30, 2025, our Board of Directors approved a quarterly dividend of $0.05 per share which was paid in cash on November 26, 2025 to stockholders of record as of the close of business on November 11, 2025.",
+     "Dividends declared and paid per common share | $0.06 | $0.05 | $0.16 | $0.05"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P4",
+    "claim": "In 2025, Kingstone announced its 5-Year Growth Plan targeting $500 million in direct written premium by 2029.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "In 2025, we announced our 5-year goal of $500 million in direct written premium by 2029 (the \"5-Year Growth Plan\"), effectively doubling the size of our company relative to such time."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2",
+    "claim": "Effective January 1, 2026, $10,000,000 of catastrophe losses became subject to a 5% quota share treaty leaving $5,500,000 of retained risk per occurrence, alongside winter storm catastrophe reinsurance for October 15, 2025 through April 30, 2026 covering 90% of $5,000,000 in excess of $5,000,000.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Effective January 1, 2026, $10,000,000 of losses in a catastrophe are subject to a quota share reinsurance treaty, which covers 5% of catastrophe losses such that we retain $5,500,000 of risk per catastrophe occurrence.",
+     "For the period October 15, 2025 through April 30, 2026, we also purchased catastrophe reinsurance which provides coverage for winter storm losses to the extent of 90% of $5,000,000 in excess of $5,000,000."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1 and P4",
+    "claim": "After announcing California expansion in March 2026 and obtaining a California license for Cosi in April 2026, KICO began writing non-admitted homeowners coverage in California in June 2026.",
+    "facts": [
+     "P1",
+     "P4"
+    ],
+    "quotes": [
+     "In March 2026, we announced that we intend to expand into new markets starting with California on an excess and surplus lines basis in the second quarter of 2026.",
+     "In April 2026, Cosi became licensed in California, and we expect to expand our underwriting operations in California during the remainder of 2026 through the policies Cosi writes.",
+     "Beginning in June 2026, KICO began writing homeowners coverage in California on a non-admitted basis."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P4",
+    "claim": "Kingstone America Insurance Company (KAIC) was licensed to write property and casualty insurance in Connecticut on May 1, 2026 and began writing business there in September 2026.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "KAIC was licensed to write property and casualty insurance by the state of Connecticut on May 1, 2026.",
+     "KAIC started writing business in Connecticut beginning in September 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P6",
+    "claim": "On November 5, 2026, Kingstone announced third-quarter 2026 results and updated its 2026 outlook, raising and narrowing diluted EPS guidance to $2.70 to $2.90, improving its net combined ratio outlook to 79% to 83%, and updating direct premiums written growth outlook to approximately 16%.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Kingston, NY \u2014 November 5, 2026 \u2013 Kingstone Companies, Inc. (Nasdaq: KINS) (\u201cKingstone\u201d or the \u201cCompany\u201d), a regional property and casualty insurance holding company, today announced its financial results for the third quarter ended September 30, 2026.",
+     "Company Updates 2026 Outlook; Raises and Narrows Diluted EPS Guidance to $2.70 to $2.90",
+     "We are updating our 2026 direct premiums written growth outlook to approximately 16%, improving our net combined ratio outlook to 79% to 83%, and raising the midpoint of our diluted earnings per share guidance to $2.80."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P4",
+    "claim": "In July 2019, Kingstone exited underwriting commercial lines and commercial umbrella risks; as of September 30, 2026, those expired policies still represented approximately 8.9% of loss and LAE reserves net of reinsurance recoverables.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "In July 2019, due to the continuing poor performance of these lines, we made the decision to no longer underwrite commercial lines or commercial umbrella risks.",
+     "As of September 30, 2026, these expired policies represented approximately 8.9% of loss and LAE reserves net of reinsurance recoverables."
+    ],
+    "support": "supported"
+   }
+  ],
+  "risks": [
+   {
+    "basis": "stated in the cited item",
+    "claim": "Kingstone is exposed to catastrophe and severe weather losses beyond its $5,500,000 per-occurrence retention or its $440,000,000 reinsurance limit.",
+    "facts": [
+     "P2",
+     "P1",
+     "P6"
+    ],
+    "quotes": [
+     "Despite our catastrophe management programs, we are exposed to catastrophes that could have a material adverse effect on our operating results and financial condition.",
+     "Effective January 1, 2026, $10,000,000 of losses in a catastrophe are subject to a quota share reinsurance treaty, which covers 5% of catastrophe losses such that we retain $5,500,000 of risk per catastrophe occurrence.",
+     "With respect to any additional catastrophe losses of up to $440,000,000, we are 100% reinsured under our catastrophe reinsurance program."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Approximately 98% of Kingstone's 2025 revenue came from New York, exposing it to adverse regulatory, legislative, and risk-based capital actions in that state.",
+    "facts": [
+     "P2",
+     "P4"
+    ],
+    "quotes": [
+     "Approximately 98% of our revenue during the year ended December 31, 2025 was derived from sources located in the State of New York and, accordingly, is affected by the prevailing regulatory, economic, legislative, demographic, competitive and other conditions in the state.",
+     "Laws and regulations that limit cancellation and non-renewal and that subject program withdrawals to prior approval requirements may restrict our ability to exit unprofitable markets."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "The holding company relies on dividends from KICO, whose maximum dividend payable without DFS approval was $1,969,796 as of year-end 2025.",
+    "facts": [
+     "P2",
+     "P1",
+     "F1",
+     "F3"
+    ],
+    "quotes": [
+     "As a holding company with limited operations of our own, currently the principal sources of our funds are dividends and other payments from KICO.",
+     "Consequently, we must rely on KICO for our ability to repay debts, pay expenses and pay cash dividends to our stockholders.",
+     "As of December 31, 2025, the maximum allowable dividend that KICO may pay to KINS was $1,969,796 without DFS approval."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Kingstone faces reinsurance availability, pricing, and counterparty credit risk on 54,854,557 (table in USD) of net reinsurance receivables.",
+    "facts": [
+     "P2",
+     "F1",
+     "P3",
+     "P6"
+    ],
+    "quotes": [
+     "No assurances can be given that reinsurance will remain continuously available to us on terms and rates that are commercially reasonable.",
+     "Since we are primarily liable to an insured for the full amount of insurance coverage, our inability to collect a material recovery from a reinsurer could have a material adverse effect on our operating results and financial condition."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Rising interest rates and market volatility expose Kingstone's investment portfolio to valuation declines, reflected in (18,211,772) (table in USD) of accumulated other comprehensive loss.",
+    "facts": [
+     "F1",
+     "F2",
+     "P2",
+     "P6"
+    ],
+    "quotes": [
+     "A rise in interest rates would increase the net unrealized loss position of our investment portfolio, which would be offset by our ability to earn higher rates of return on funds reinvested.",
+     "Our investment portfolio also includes mortgage-backed securities which could be adversely impacted by declines in real estate valuations and/or financial market disruption."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Claims inflation or adverse development on 158,457,641 (table in USD) of gross loss and LAE reserves, including 8.9% net from expired commercial liability lines, could erode profitability.",
+    "facts": [
+     "F1",
+     "P2",
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "The ultimate cost of losses may vary materially from recorded reserves, and such variance may adversely affect our operating results and financial condition.",
+     "As of September 30, 2026, these expired policies represented approximately 8.9% of loss and LAE reserves net of reinsurance recoverables."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item, and inferred from the narrowed 2026 growth guidance",
+    "claim": "Geographic expansion into California and Connecticut toward a $500 million direct written premium goal by 2029 carries execution risk and lacks an A.M. Best rating.",
+    "facts": [
+     "P4",
+     "P2",
+     "P6"
+    ],
+    "quotes": [
+     "KICO began writing business in California in June 2026 on a non-admitted basis and KAIC began writing business in Connecticut on an admitted basis in September 2026.",
+     "KICO has a Demotech financial stability rating of A (Exceptional) which generally makes its policies acceptable to mortgage lenders that require homeowners to purchase insurance from highly-rated carriers.",
+     "Relative to geographic expansion, we have conducted a thorough study of selected geographies and states with the help of industry-leading third-party advisors and overlaid important lessons learned from our past challenges to ensure that we do not face such challenges again."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Kingstone relies heavily on a small group of producers, with its top 25 brokers generating 39% of 2025 gross premiums written.",
+    "facts": [
+     "P2",
+     "P1"
+    ],
+    "quotes": [
+     "For the year ended December 31, 2025, our top 25 brokers provided a total of 39% of our total gross premiums written.",
+     "A loss of all or a substantial portion of the business provided by one or more of these brokers could have a material adverse effect on our financial condition and results of operations."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Kingstone depends significantly on President and CEO Meryl Golden, whose employment agreement expires on January 10, 2027.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Our future success will depend, in part, upon the efforts of Meryl Golden, our President and Chief Executive Officer.",
+     "Ms. Golden and we are parties to an employment agreement which expires on January 10, 2027."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Kingstone's remote workforce and reliance on IT, artificial intelligence, and vendor systems expose it to cyberattacks and operational disruptions.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Our business could be significantly damaged by a security breach, data loss or corruption, or cyber attack.",
+     "Having shifted to remote working arrangements, we also face a heightened risk of cybersecurity attacks or data security incidents and are more dependent on internet and telecommunications access and capabilities."
+    ],
+    "support": "supported"
+   }
+  ],
+  "thesis_change": [
+   {
+    "basis": "Stated in P2 and P4 (both effective before the prior analysis cutoff); no evidence effective after the prior cutoff is in the packet.",
+    "claim": "No post-cutoff evidence addresses this point; the existing filings state that 98.5% of KICO's nine-month direct premiums written came from New York policies and that revenue is affected by New York regulatory, economic, legislative, and competitive conditions.",
     "facts": [
      "P2",
      "P4"
@@ -1010,8 +1502,8 @@
     "support": "supported"
    },
    {
-    "basis": "Stated directly in Form 10-K Item 1A Risk Factors.",
-    "claim": "Sustaining broker-distributed growth requires preserving underwriting and claims service quality and KICO's A (Exceptional) Demotech rating, because its top 25 brokers provided 39% of gross premiums written.",
+    "basis": "Stated in P2 (effective before the prior analysis cutoff); no evidence effective after the prior cutoff is in the packet.",
+    "claim": "No post-cutoff evidence addresses this point; the existing annual filing states that top 25 brokers provided 39% of gross premiums written and broker relationships depend on underwriting and claims service quality and KICO's Demotech financial stability rating.",
     "facts": [
      "P2"
     ],
@@ -1023,34 +1515,36 @@
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the Form 8-K Q3 2026 earnings release and Form 10-K Item 1 Business.",
-    "claim": "Higher average renewal premiums, improved retention, and new business growth supported by the Select platform lifted third-quarter direct premiums written by 14.5% to $86,795 (table in thousands).",
+    "basis": "Stated in P1 and P6 (both effective before the prior analysis cutoff); no evidence effective after the prior cutoff is in the packet.",
+    "claim": "No post-cutoff evidence addresses this point; the existing filings show third-quarter direct premiums written grew 14.5% to $86,795 (table in thousands), driven by higher average renewal premiums, improved retention, new business growth, and the Select platform.",
     "facts": [
      "P1",
      "P6"
     ],
     "quotes": [
+     "Direct premiums written1 | $86,795 | $75,810 | 14.5% | $228,892 | $195,047 | 17.4%",
      "Net premiums earned rose 30% on premium growth and our reduced quota share and direct premiums written1 grew 14.5%, driven by higher average renewal premiums, improved retention and new business growth.",
-     "In 2022, we introduced our new Select homeowners, condo/tenant and dwelling fire programs in New York.",
-     "This product incorporates by-peril rating and a host of new data sources to better match rate to risk."
+     "Excluding both, our underlying loss ratio1 improved 10.6 points to 33.5% on lower claim frequency and severity, supported by the growing mix of business on the Select platform and faster claims cycle times that give us earlier visibility into ultimate claim costs.",
+     "In 2022, we introduced our new Select homeowners, condo/tenant and dwelling fire programs in New York."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in Form 10-K Item 1A Risk Factors.",
-    "claim": "Continuing rate-led and retention-led growth requires timely state regulatory approval of rate changes and keeping claim severity, inflation, and weather losses within priced expectations.",
+    "basis": "Stated in P2 (effective before the prior analysis cutoff); no evidence effective after the prior cutoff is in the packet.",
+    "claim": "No post-cutoff evidence addresses this point; the existing filing states that state regulators regulate and approve rate changes and that claim severity, inflation, and severe weather conditions affect profitability.",
     "facts": [
      "P2"
     ],
     "quotes": [
      "These include, among other things, the power to grant and revoke licenses to transact business and the power to regulate and approve underwriting practices and rate changes, which may delay the implementation of premium rate changes, prevent us from making changes we believe are necessary to match rate to risk or delay or prevent our entry into new states.",
-     "Changes in homeowners claim severity are driven by inflation in the construction industry, in building materials and home furnishings, and by other economic and environmental factors, including increased demand for services and supplies in areas affected by catastrophes."
+     "Changes in the severity or frequency of claims may affect our profitability.",
+     "There is generally an increase in the frequency and severity of claims when severe weather conditions occur."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in Form 10-Q Part I Item 2 MD&A and the Form 8-K Q3 2026 earnings release.",
-    "claim": "Reducing quota share reinsurance cessions increased premium retention and helped grow net premiums earned by 30.2% to $62.4 million in the third quarter and by 29.8% to $178.7 million over nine months.",
+    "basis": "Stated in P3, P4, and P6 (all effective before the prior analysis cutoff); no evidence effective after the prior cutoff is in the packet.",
+    "claim": "No post-cutoff evidence addresses this point; the existing filings state that net premiums earned grew 30.2% to $62.4 million in the third quarter and 29.8% to $178.7 million over nine months on premium growth and reduced quota share cessions.",
     "facts": [
      "P3",
      "P4",
@@ -1059,68 +1553,55 @@
     "quotes": [
      "Net premiums earned increased $14.5 million, or 30.2%, to $62.4 million in the Three Months of 2026 from $47.9 million in the Three Months of 2025.",
      "Net premiums earned increased $41.1 million, or 29.8%, to $178.7 million in the Nine Months of 2026 from $137.7 million in the Nine Months of 2025.",
-     "Net premiums earned rose 30% on premium growth and our reduced quota share and direct premiums written1 grew 14.5%, driven by higher average renewal premiums, improved retention and new business growth."
+     "Net premiums earned rose 30% on premium growth and our reduced quota share and direct premiums written1 grew 14.5%, driven by higher average renewal premiums, improved retention and new business growth.",
+     "Net premiums earned is the earned portion of our written premiums, less that portion of premium that is ceded to third party reinsurers under reinsurance agreements."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in Form 10-K Item 1A Risk Factors.",
-    "claim": "Retaining higher net premiums without restricting underwriting capacity requires keeping catastrophe and other reinsurance available on commercially reasonable terms and maintaining capital above statutory risk-based thresholds.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "We purchase reinsurance to reduce our net liability on individual risks, to protect against possible catastrophes, to remain within a target ratio of net premiums written to policyholders\u2019 surplus and to expand our underwriting capacity.",
-     "If we are unable to maintain our current level of reinsurance or purchase new reinsurance protection in amounts that we consider sufficient and at prices that we consider acceptable, we will have to either accept an increase in our exposure risk, reduce our insurance writings or seek other alternatives.",
-     "If the amount of our capital falls below certain thresholds, we may face restrictions with respect to soliciting new business and/or keeping existing business."
-    ],
-    "support": "quote_not_found"
-   },
-   {
-    "basis": "Stated directly in Form 10-Q Part I Item 2 MD&A.",
-    "claim": "Management is executing a multi-year growth plan targeting $500 million in direct written premium by 2029 through New York expansion and new underwriting operations in California and Connecticut.",
+    "basis": "Stated in P4 (effective before the prior analysis cutoff); no evidence effective after the prior cutoff is in the packet.",
+    "claim": "No post-cutoff evidence addresses this point; the existing filing describes a growth plan targeting $500 million in direct written premium by 2029 through New York initiatives and new business written in California and Connecticut.",
     "facts": [
      "P4"
     ],
     "quotes": [
      "In 2025, we announced our 5-year goal of $500 million in direct written premium by 2029 (the \"5-Year Growth Plan\"), effectively doubling the size of our company relative to such time.",
-     "KICO began writing business in California in June 2026 on a non-admitted basis and KAIC began writing business in Connecticut on an admitted basis in September 2026.",
-     "In April 2026, Cosi became licensed in California, and we expect to expand our underwriting operations in California during the remainder of 2026 through the policies Cosi writes."
+     "KICO began writing business in California in June 2026 on a non-admitted basis and KAIC began writing business in Connecticut on an admitted basis in September 2026."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in Form 10-Q MD&A and Form 10-K Item 1A Risk Factors.",
-    "claim": "Scaling geographic expansion profitably requires validating rate adequacy in new states, obtaining needed state approvals, and retaining key personnel including CEO Meryl Golden.",
+    "basis": "Stated in P2 and P4 (both effective before the prior analysis cutoff); no evidence effective after the prior cutoff is in the packet.",
+    "claim": "No post-cutoff evidence addresses this point; the existing filings state that geographic expansion involves validating rate adequacy in new states, state regulatory approvals, and reliance on key personnel including President and CEO Meryl Golden.",
     "facts": [
      "P2",
      "P4"
     ],
     "quotes": [
      "We plan to pursue prudent growth at a measured pace in our chosen new states, testing and validating rate adequacy commensurate with risk factors in the new geographies.",
-     "The loss of Ms. Golden or other key personnel could prevent us from fully implementing our business strategies and could materially and adversely affect our business, financial condition and results of operations.",
-     "Ms. Golden and we are parties to an employment agreement which expires on January 10, 2027."
+     "These include, among other things, the power to grant and revoke licenses to transact business and the power to regulate and approve underwriting practices and rate changes, which may delay the implementation of premium rate changes, prevent us from making changes we believe are necessary to match rate to risk or delay or prevent our entry into new states.",
+     "Our future success will depend, in part, upon the efforts of Meryl Golden, our President and Chief Executive Officer."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the Form 10-Q balance sheet, Form 10-Q MD&A, and Form 8-K Q3 2026 earnings release.",
-    "claim": "Growing invested assets from collected premiums lifted total investments to 337,055,391 (in USD) and increased nine-month net investment income by 53.7% to $10,522 (table in thousands).",
+    "basis": "Stated in F1, P4, and P6 (all effective before the prior analysis cutoff); no evidence effective after the prior cutoff is in the packet.",
+    "claim": "No post-cutoff evidence addresses this point; the existing filings report total investments of 337,055,391 (table in USD) and nine-month net investment income growth of 53.7% to $10,522 (table in thousands) from investing collected premiums.",
     "facts": [
      "F1",
      "P4",
      "P6"
     ],
     "quotes": [
-     "During this time, KICO invests the premiums, earns investment income and generates net realized and unrealized investment gains and losses on investments.",
      "Total investments | 337,055,391 | 309,688,511",
-     "Net investment income | $3,756 | $2,499 | 50.3% | $10,522 | $6,848 | 53.7%"
+     "Net investment income | $3,756 | $2,499 | 50.3% | $10,522 | $6,848 | 53.7%",
+     "During this time, KICO invests the premiums, earns investment income and generates net realized and unrealized investment gains and losses on investments."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in Form 10-K Item 1A Risk Factors.",
-    "claim": "Sustaining net investment income growth depends on interest rate levels on reinvested funds and avoiding material credit defaults, liquidity disruptions, or equity impairments across the investment portfolio.",
+    "basis": "Stated in P2 (effective before the prior analysis cutoff); no evidence effective after the prior cutoff is in the packet.",
+    "claim": "No post-cutoff evidence addresses this point; the existing filing states that investment returns and portfolio results depend on interest rate levels on reinvested funds as well as defaults, market liquidity, and equity prices.",
     "facts": [
      "P2"
     ],
@@ -1129,242 +1610,67 @@
      "If significant, continued volatility, changes in interest rates, changes in defaults, a lack of pricing transparency, market liquidity and declines in equity prices, individually or in tandem, could have a material adverse effect on our results of operations, financial condition or cash flows through realized losses, impairments, and changes in unrealized positions."
     ],
     "support": "supported"
-   }
-  ],
-  "material_events": [
-   {
-    "basis": "stated in P10 (Form 8-K Item 4.01)",
-    "claim": "Kingstone Companies, Inc. dismissed CBIZ CPAs P.C. as its independent registered public accounting firm and its Audit Committee approved engaging Deloitte & Touche LLP, subject to execution of an engagement letter.",
-    "facts": [
-     "P10"
-    ],
-    "quotes": [
-     "On August 18, 2026, Kingstone Companies, Inc. (the \u201cCompany\u201d) notified Deloitte & Touche LLP (\u201cDeloitte\u201d) that the Audit Committee of the Board of Directors of the Company (the \u201cAudit Committee\u201d) approved the engagement of Deloitte as the Company\u2019s independent registered public accounting firm to audit the consolidated financial statements and internal control over financial reporting of the Company as of December 31, 2026 and for the year then ending, subject to the execution of an engagement letter with Deloitte.",
-     "Concurrently, the Company dismissed CBIZ CPAs P.C. (\u201cCBIZ CPAs\u201d) as its independent registered public accounting firm."
-    ],
-    "support": "supported"
    },
    {
-    "basis": "stated in P10 (Form 8-K Item 4.01)",
-    "claim": "Marcum LLP resigned and CBIZ CPAs P.C. was appointed as Kingstone Companies, Inc.'s independent registered public accounting firm following CBIZ CPAs' acquisition of Marcum's attest business.",
-    "facts": [
-     "P10"
-    ],
-    "quotes": [
-     "As previously disclosed in a Current Report on Form 8-K filed with the Securities and Exchange Commission (the \u201cSEC\u201d) on April 8, 2025, on April 8, 2025, Marcum LLP (\u201cMarcum\u201d) resigned, and CBIZ CPAs was appointed, as the Company\u2019s independent registered public accounting firm as a result of the acquisition by CBIZ CPAs of Marcum\u2019s attest business."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P10 (Form 8-K Item 4.01)",
-    "claim": "CBIZ CPAs issued an adverse attestation report on the effectiveness of Kingstone's internal control over financial reporting due to a material weakness from not receiving a SOC 1 Type 2 report for its insurance premium quoting platform and general ledger systems.",
-    "facts": [
-     "P10"
-    ],
-    "quotes": [
-     "Such adverse attestation report was based on the Company\u2019s internal control over financial reporting containing a material weakness due to the lack of receiving a Service Organization Control (SOC) 1 Type 2 report for its insurance premium quoting platform system and its general ledger system."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1 (Form 10-K Item 1) and F3 (10-Q cash flow statement)",
-    "claim": "Kingstone paid its 13.75% Senior Notes in full through principal prepayments of $3,500,000 and $2,450,000 plus accrued interest.",
-    "facts": [
-     "P1",
-     "F3"
-    ],
-    "quotes": [
-     "In 2025, we made two additional prepayments on our 13.75% Senior Notes due June 30, 2026 (the \"2024 Notes\").",
-     "On January 31, 2025 we paid $3,500,000 in principal, plus accrued interest and on February 24, 2025 we paid $2,450,000 in principal, plus accrued interest.",
-     "As a result of these additional prepayments, the 2024 Notes have been paid in full."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1 (Form 10-K Item 1), F2 (10-Q income statement), and F3 (10-Q cash flow statement)",
-    "claim": "A Kingstone subsidiary closed the sale of its headquarters building in Kingston, New York and an adjacent mixed-use property to Ulster County, New York for a purchase price of $3,600,000.",
-    "facts": [
-     "P1",
-     "F2",
-     "F3"
-    ],
-    "quotes": [
-     "On February 5, 2025, one of our subsidiaries entered into a contract of sale with Ulster County, New York (the \u201cCounty\u201d) for the sale to the County of our headquarters building in Kingston, New York, along with an adjacent mixed-use property (collectively, the \u201cProperty\u201d).",
-     "The purchase price for the Property was $3,600,000.",
-     "The closing of the sale was on March 19, 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1 (Form 10-K Item 1) and P4 (Form 10-Q Item 2)",
-    "claim": "KICO entered into an agreement approved by the New York State Department of Financial Services to offer replacement policy quotes to selected Downstate New York homeowners policyholders of a competitor that wrote approximately $70 million in written premium.",
-    "facts": [
-     "P1",
-     "P4"
-    ],
-    "quotes": [
-     "On April 14, 2025, KICO entered into an agreement to offer a quote for a replacement policy to selected homeowners policyholders in Downstate New York as one of our competitors pivoted focus away from admitted personal lines business (the \"Withdrawal Plan\").",
-     "This competitor wrote approximately $70 million in written premium.",
-     "The Withdrawal Plan, which included this transaction, was approved by the New York State Department of Financial Services (\"DFS\")."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1 (Form 10-K Item 1)",
-    "claim": "KICO increased the top limit of its catastrophe reinsurance coverage from $280,000,000 to $440,000,000.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "Effective July 1, 2025, KICO increased the top limit of its catastrophe reinsurance coverage from $280,000,000 to $440,000,000, which, equates to a 1-in-100 year storm event according to the primary industry catastrophe model that we follow."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2 (Form 10-K Item 1A)",
-    "claim": "The New York Department of Financial Services removed the agreement restrictions on KICO's ability to pay dividends to the holding company.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Effective September 30, 2025, the restrictions on KICO to pay dividends were removed by the DFS."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1 (Form 10-K Item 1)",
-    "claim": "KICO decided to withdraw from writing business in New Jersey and non-renewed all policies previously written in the state.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "In 2025, KICO made the decision to withdraw from writing any business in the state of New Jersey.",
-     "All policies previously written in the State of New Jersey were non-renewed during 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P4 (Form 10-Q Item 2)",
-    "claim": "Kingstone America Insurance Company was licensed to write property and casualty insurance in Connecticut and started writing business in the state.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "KAIC was licensed to write property and casualty insurance by the state of Connecticut on May 1, 2026.",
-     "KAIC started writing business in Connecticut beginning in September 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P4 (Form 10-Q Item 2)",
-    "claim": "KICO began writing homeowners coverage in California on a non-admitted basis following Cosi Agency, Inc.'s licensing in California.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "Beginning in June 2026, KICO began writing homeowners coverage in California on a non-admitted basis.",
-     "In April 2026, Cosi became licensed in California, and we expect to expand our underwriting operations in California during the remainder of 2026 through the policies Cosi writes."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P6 (Form 8-K Item 2.02)",
-    "claim": "Kingstone has a share repurchase authorization of up to 1,000,000 shares in place.",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "repurchase authorization of up to 1,000,000 shares in place"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P8 (Form 8-K Item 7.01)",
-    "claim": "Kingstone's Board of Directors declared a quarterly cash dividend of $0.06 per share payable to stockholders of record, following a 20% dividend increase approved by the Board.",
-    "facts": [
-     "P8"
-    ],
-    "quotes": [
-     "On October 23, 2026, Kingstone Companies, Inc. (the \u201cCompany\u201d) issued a press release (the \u201cPress Release\u201d) announcing that the Company\u2019s Board of Directors has declared a quarterly cash dividend of $0.06 per share payable on November 25, 2026 to stockholders of record at the close of business on November 11, 2026.",
-     "This is the Company\u2019s sixth consecutive quarterly dividend since the dividend was reinstated in July 2025, and the second at the $0.06 per share rate following the 20% increase approved by the Board in July 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P6 and P7 (Form 8-K Items 2.02 and 7.01)",
-    "claim": "Kingstone announced record quarterly financial results with net income of $17.6 million ($1.19 per diluted share), raised and narrowed its diluted EPS guidance to $2.70 to $2.90, and updated its direct premiums written growth outlook to approximately 16% and net combined ratio outlook to 79% to 83%.",
-    "facts": [
-     "P6",
-     "P7"
-    ],
-    "quotes": [
-     "Kingston, NY \u2014 November 5, 2026 \u2013 Kingstone Companies, Inc. (Nasdaq: KINS) (\u201cKingstone\u201d or the \u201cCompany\u201d), a regional property and casualty insurance holding company, today announced its financial results for the third quarter ended September 30, 2026.",
-     "Net income increased 62% to $17.6 million, or $1.19 per diluted share, and our GAAP net combined ratio improved 7.1 points to 65.6%, resulting in an annualized return on equity of 52.9%.",
-     "We are updating our 2026 direct premiums written growth outlook to approximately 16%, improving our net combined ratio outlook to 79% to 83%, and raising the midpoint of our diluted earnings per share guidance to $2.80.",
-     "Company Updates 2026 Outlook; Raises and Narrows Diluted EPS Guidance to $2.70 to $2.90"
-    ],
-    "support": "supported"
-   }
-  ],
-  "risks": [
-   {
-    "basis": "Stated directly in 2025 10-K Item 1A Risk Factors and Item 1 Business, with 2026 catastrophe loss ratios reported in the Q3 2026 earnings release.",
-    "claim": "Severe catastrophes or multiple weather events could constrain liquidity, cause extraordinary losses exceeding the $440,000,000 reinsurance limit, or trigger a rating downgrade.",
+    "basis": "Stated in P1, P2, and P6 (all effective before the prior analysis cutoff); no evidence effective after the prior cutoff is in the packet.",
+    "claim": "No post-cutoff evidence addresses this point; the existing filings state that severe catastrophes could constrain liquidity, cause losses exceeding the $440,000,000 catastrophe reinsurance limit, or trigger a downgrade of financial strength ratings.",
     "facts": [
      "P1",
      "P2",
      "P6"
     ],
     "quotes": [
+     "We currently have catastrophe reinsurance coverage with regard to losses of up to $440,000,000 ($435,000,000 in excess of $5,000,000).",
      "Our liquidity could be constrained by a catastrophe, or multiple catastrophes, which may result in extraordinary losses or a downgrade of our financial strength ratings.",
-     "We currently have catastrophe reinsurance coverage with regard to losses of up to $440,000,000 ($435,000,000 in excess of $5,000,000)."
+     "Effective July 1, 2025, KICO increased the top limit of its catastrophe reinsurance coverage from $280,000,000 to $440,000,000, which, equates to a 1-in-100 year storm event according to the primary industry catastrophe model that we follow.",
+     "\u2022the risk of significant losses from catastrophes and severe weather events;"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in 2025 10-K Item 1A Risk Factors and Q3 2026 10-Q Part I Item 2 MD&A.",
-    "claim": "With 98.5% of KICO's nine-month direct premiums written coming from New York policies, adverse state regulatory or legislative actions could restrict pricing, policy cancellations, or market exits.",
+    "basis": "Stated in P2 and P4 (both effective before the prior analysis cutoff); no evidence effective after the prior cutoff is in the packet.",
+    "claim": "No post-cutoff evidence addresses this point; the existing filings state that 98.5% of KICO's nine-month direct premiums written came from New York policies and that state laws and regulations can limit policy cancellations, non-renewals, and line withdrawals.",
     "facts": [
      "P2",
      "P4"
     ],
     "quotes": [
      "For the nine months ended September 30, 2026 and 2025, respectively, 98.5% and 98.1% of KICO\u2019s direct premiums written came from the New York policies.",
-     "Laws and regulations that limit cancellation and non-renewal and that subject program withdrawals to prior approval requirements may restrict our ability to exit unprofitable markets."
+     "In addition, many states have laws and regulations that limit an insurer\u2019s ability to cancel or not renew policies and that prohibit an insurer from withdrawing from one or more lines of business written in the state, except pursuant to a plan that is approved by state regulatory authorities."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in 2025 10-K Item 1A Risk Factors, Item 1 Business, Q3 2026 10-Q balance sheet, and the October 23, 2026 Form 8-K.",
-    "claim": "The holding company relies on dividends from KICO to pay expenses, debt, and stockholder dividends, while statutory rules capped KICO's unapproved dividend capacity at $1,969,796.",
+    "basis": "Stated in F1 and P2 (both effective before the prior analysis cutoff); P8 from the prior analysis is not in this packet and no evidence effective after the prior cutoff is in the packet.",
+    "claim": "No post-cutoff evidence addresses this point; the existing filings state that the holding company relies on KICO for funds to repay debts, pay expenses, and pay stockholder dividends, while KICO's maximum allowable unapproved dividend was $1,969,796.",
     "facts": [
      "F1",
-     "P1",
-     "P2",
-     "P8"
+     "P2"
     ],
     "quotes": [
      "Consequently, we must rely on KICO for our ability to repay debts, pay expenses and pay cash dividends to our stockholders.",
-     "As of December 31, 2025, the maximum allowable dividend that KICO may pay to KINS was $1,969,796 without DFS approval."
+     "As of December 31, 2025, the maximum allowable dividend that KICO may pay to KINS was $1,969,796 without DFS approval.",
+     "Debt, net (current $1,354,999 and long-term $2,119,590 at September 30, 2026, current $1,296,900 and long-term $3,143,227 at December 31, 2025) | 3,474,589 | 4,440,127"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the August 18, 2026 Form 8-K (Item 4.01) and 2025 10-K Item 1A Risk Factors.",
-    "claim": "Kingstone received an adverse internal control attestation report due to a material weakness over missing service organization control reports for its quoting platform and general ledger systems, and subsequently changed independent auditors.",
+    "basis": "Stated in P2 and P5; the earlier analysis also cited P10, which is absent from this packet, and no item in this packet supports the specific internal control weakness or auditor change statements.",
+    "claim": "The evidence in this packet does not mention an adverse internal control attestation report, a material weakness over missing service organization control reports, or a subsequent change of independent auditors.",
     "facts": [
      "P2",
-     "P10"
+     "P5"
     ],
     "quotes": [
-     "Such adverse attestation report was based on the Company\u2019s internal control over financial reporting containing a material weakness due to the lack of receiving a Service Organization Control (SOC) 1 Type 2 report for its insurance premium quoting platform system and its general ledger system.",
-     "If these internal controls are not effective, it could lead to errors in financial reporting."
+     "We could be adversely affected if our internal controls over financial reporting are not effective.",
+     "Internal controls, no matter how well designed, can provide only reasonable assurance that they are working as designed.",
+     "There have been no material changes to the risk factors disclosed in Part I, Item 1A of the Company\u2019s 2025 Annual Report."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in 2025 10-K Item 1A Risk Factors, Q3 2026 10-Q financial statements, and the Q3 2026 earnings release.",
-    "claim": "Rising interest rates and market volatility expose the investment portfolio to unrealized bond losses, which widened accumulated other comprehensive loss to (18,211,772) (table in USD).",
+    "basis": "Stated in F1, F2, P2, and P6 (all effective before the prior analysis cutoff); no evidence effective after the prior cutoff is in the packet.",
+    "claim": "No post-cutoff evidence addresses this point; the existing filings state that rising interest rates increase the investment portfolio's net unrealized loss position and report accumulated other comprehensive loss of (18,211,772) (table in USD).",
     "facts": [
      "F1",
      "F2",
@@ -1372,34 +1678,32 @@
      "P6"
     ],
     "quotes": [
+     "Accumulated other comprehensive loss | (18,211,772) | (6,081,530)",
+     "Gross (increase) decrease in net unrealized losses on available-for-sale-securities | (12,271,271) | 2,760,803 | (15,565,772) | 6,862,488",
      "A rise in interest rates would increase the net unrealized loss position of our investment portfolio, which would be offset by our ability to earn higher rates of return on funds reinvested.",
      "Diluted book value per share rose 26% year-over-year to $9.21 despite $9.7 million of after-tax unrealized bond losses in the quarter."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in 2025 10-K Item 1A Risk Factors and Q3 2026 10-Q balance sheet.",
-    "claim": "Inability to renew reinsurance on acceptable terms or to collect on 54,854,557 (table in USD) in net reinsurance receivables could force reduced underwriting or cause material losses.",
+    "basis": "Stated in F1 and P2 (both effective before the prior analysis cutoff); no evidence effective after the prior cutoff is in the packet.",
+    "claim": "No post-cutoff evidence addresses this point; the existing filings report 54,854,557 (table in USD) in net reinsurance receivables and state that inability to maintain acceptable reinsurance or collect material recoveries could reduce writings or materially harm results.",
     "facts": [
      "F1",
-     "P1",
-     "P2",
-     "P3",
-     "P6"
+     "P2"
     ],
     "quotes": [
+     "Reinsurance receivables, net | 54,854,557 | 58,996,945",
      "If we are unable to maintain our current level of reinsurance or purchase new reinsurance protection in amounts that we consider sufficient and at prices that we consider acceptable, we will have to either accept an increase in our exposure risk, reduce our insurance writings or seek other alternatives.",
      "Since we are primarily liable to an insured for the full amount of insurance coverage, our inability to collect a material recovery from a reinsurer could have a material adverse effect on our operating results and financial condition."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in 2025 10-K Item 1A Risk Factors and Item 1 Business, and Q3 2026 10-Q MD&A.",
-    "claim": "Kingstone depends on its top 25 brokers for 39% of gross premiums written, creating revenue concentration if key producer relationships deteriorate.",
+    "basis": "Stated in P2 (effective before the prior analysis cutoff); no evidence effective after the prior cutoff is in the packet.",
+    "claim": "No post-cutoff evidence addresses this point; the existing filing states that top 25 brokers provided 39% of gross premiums written and losing business from these brokers could materially harm financial condition and results of operations.",
     "facts": [
-     "P1",
-     "P2",
-     "P4"
+     "P2"
     ],
     "quotes": [
      "For the year ended December 31, 2025, our top 25 brokers provided a total of 39% of our total gross premiums written.",
@@ -1408,80 +1712,69 @@
     "support": "supported"
    },
    {
-    "basis": "Stated directly in 2025 10-K Item 1A Risk Factors and Item 7 MD&A, Q3 2026 10-Q MD&A, and the Q3 2026 earnings release.",
-    "claim": "Actual claims may exceed recorded loss and LAE reserves due to construction, medical, repair, or litigation inflation, and expired commercial liability policies still account for approximately 8.9% of net reserves.",
+    "basis": "Stated in F1, P2, and P4 (all effective before the prior analysis cutoff); no evidence effective after the prior cutoff is in the packet.",
+    "claim": "No post-cutoff evidence addresses this point; the existing filings state that ultimate claim costs may vary materially from recorded reserves due to inflation in construction, medical, auto repair, and litigation costs, and expired commercial liability policies represent approximately 8.9% of net loss and LAE reserves.",
     "facts": [
      "F1",
      "P2",
-     "P3",
-     "P4",
-     "P6"
+     "P4"
     ],
     "quotes": [
      "The ultimate cost of losses may vary materially from recorded reserves, and such variance may adversely affect our operating results and financial condition.",
-     "As of September 30, 2026, these expired policies represented approximately 8.9% of loss and LAE reserves net of reinsurance recoverables."
+     "Changes in homeowners claim severity are driven by inflation in the construction industry, in building materials and home furnishings, and by other economic and environmental factors, including increased demand for services and supplies in areas affected by catastrophes.",
+     "As of September 30, 2026, these expired policies represented approximately 8.9% of loss and LAE reserves net of reinsurance recoverables.",
+     "Loss and loss adjustment expense reserves | 158,457,641 | 140,538,618"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the Q3 2026 earnings release, Q3 2026 10-Q MD&A, and 2025 10-K Item 1A Risk Factors.",
-    "claim": "Full-year direct premiums written growth guidance was updated to approximately 16%, highlighting sensitivity to property and casualty cyclicality, larger competitors, and execution in new California and Connecticut markets.",
+    "basis": "Stated in P2, P4, and P6 (all effective before the prior analysis cutoff); no evidence effective after the prior cutoff is in the packet.",
+    "claim": "No post-cutoff evidence addresses this point; the existing filings report updated full-year direct premiums written growth guidance of ~16% alongside risks from property and casualty market cyclicality, larger competitors, and entry into California and Connecticut.",
     "facts": [
      "P2",
      "P4",
      "P6"
     ],
     "quotes": [
-     "We are updating our 2026 direct premiums written growth outlook to approximately 16%, improving our net combined ratio outlook to 79% to 83%, and raising the midpoint of our diluted earnings per share guidance to $2.80.",
-     "A downturn in the profitability cycle of the property and casualty business could have a material adverse effect on our operating results and financial condition."
+     "Direct premiums written1,4 growth | 16% to 20% | ~16%",
+     "\u2022the uncertainty relating to our geographic diversification strategy in entering the California and Connecticut markets and other markets.",
+     "The property and casualty market is cyclical and has experienced periods characterized by relatively high levels of price competition, less restrictive underwriting standards and relatively low premium rates, followed by periods of relatively lower levels of competition, more selective underwriting standards and relatively high premium rates.",
+     "Many of our competitors have well-established national reputations, substantially more capital and significantly greater marketing and management resources.",
+     "KICO began writing business in California in June 2026 on a non-admitted basis and KAIC began writing business in Connecticut on an admitted basis in September 2026."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in 2025 10-K Item 1A Risk Factors, with continued leadership evidenced in the Q3 2026 earnings release.",
-    "claim": "Kingstone's future success depends in part on President and CEO Meryl Golden, whose current employment agreement has a near-term expiration date.",
+    "basis": "Stated in P2 (effective before the prior analysis cutoff); no evidence effective after the prior cutoff is in the packet.",
+    "claim": "No post-cutoff evidence addresses this point; the existing filing states that future success depends in part on President and CEO Meryl Golden and that her employment agreement has a specified expiration date.",
     "facts": [
-     "P2",
-     "P6"
+     "P2"
     ],
     "quotes": [
-     "The loss of Ms. Golden or other key personnel could prevent us from fully implementing our business strategies and could materially and adversely affect our business, financial condition and results of operations.",
+     "Our future success will depend, in part, upon the efforts of Meryl Golden, our President and Chief Executive Officer.",
      "Ms. Golden and we are parties to an employment agreement which expires on January 10, 2027."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in 2025 10-K Item 1A Risk Factors, with profitability and book value metrics reported in the Q3 2026 10-Q and earnings release.",
-    "claim": "A downgrade of KICO's Demotech financial stability rating of A (Exceptional) could impair mortgage lender acceptance of its policies and reduce revenues and earnings.",
+    "basis": "Stated in P2 and P6 (both effective before the prior analysis cutoff); no evidence effective after the prior cutoff is in the packet.",
+    "claim": "No post-cutoff evidence addresses this point; the existing filings state that KICO holds an A (Exceptional) Demotech financial stability rating supporting mortgage lender acceptance and that a downgrade could impact revenues and earnings.",
     "facts": [
-     "F2",
      "P2",
      "P6"
     ],
     "quotes": [
      "A ratings downgrade to our insurance subsidiary may impact our revenues and earnings.",
-     "KICO has a Demotech financial stability rating of A (Exceptional) which generally makes its policies acceptable to mortgage lenders that require homeowners to purchase insurance from highly-rated carriers."
+     "KICO has a Demotech financial stability rating of A (Exceptional) which generally makes its policies acceptable to mortgage lenders that require homeowners to purchase insurance from highly-rated carriers.",
+     "\u2022risks related to the lack of a financial strength rating from A.M. Best;"
     ],
     "support": "supported"
    }
   ],
-  "thesis_change": [],
   "unresolved_questions": [
    {
-    "basis": "Stated in P10 that CBIZ CPAs issued an adverse ICFR attestation as of December 31, 2025 due to missing SOC 1 Type 2 reports and that Deloitte's 2026 engagement was subject to execution of an engagement letter; remediation and execution are not reported in subsequent filings in the packet.",
-    "claim": "Has the material weakness in internal control over financial reporting from missing SOC 1 Type 2 reports for the quoting platform and general ledger systems been remediated, and was Deloitte & Touche LLP's 2026 engagement letter executed?",
-    "facts": [
-     "P10"
-    ],
-    "quotes": [
-     "On August 18, 2026, Kingstone Companies, Inc. (the \u201cCompany\u201d) notified Deloitte & Touche LLP (\u201cDeloitte\u201d) that the Audit Committee of the Board of Directors of the Company (the \u201cAudit Committee\u201d) approved the engagement of Deloitte as the Company\u2019s independent registered public accounting firm to audit the consolidated financial statements and internal control over financial reporting of the Company as of December 31, 2026 and for the year then ending, subject to the execution of an engagement letter with Deloitte.",
-     "Such adverse attestation report was based on the Company\u2019s internal control over financial reporting containing a material weakness due to the lack of receiving a Service Organization Control (SOC) 1 Type 2 report for its insurance premium quoting platform system and its general ledger system."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in F1 by reference to Note 11 on the Condensed Consolidated Balance Sheets; the footnote text is omitted from this packet.",
-    "claim": "What specific legal contingencies, guarantees, or off-balance-sheet obligations exist under Commitments and Contingencies (Note 11) as of September 30, 2026?",
+    "basis": "stated in the cited item ([F1] references Note 11 on the balance sheet while the financial statement footnotes are not included in the packet)",
+    "claim": "What legal contingencies, lease obligations, or contractual commitments are disclosed in Note 11 of the balance sheet?",
     "facts": [
      "F1"
     ],
@@ -1491,141 +1784,129 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in F1, F2, and P6 that unrealized losses and the credit loss allowance increased through September 30, 2026; portfolio maturity schedule, duration, credit ratings, and impairment assumptions are not included in the packet.",
-    "claim": "What bond durations, maturities, credit quality, and intent-to-hold assessments underlie the $7,295 allowance for credit loss and the (18,211,772) accumulated other comprehensive loss (table in USD) as of September 30, 2026?",
+    "basis": "stated in the cited items ([P2] states coverage terms ending April 30, 2026, [P6] cites a reduced quota share, and [F1] shows deferred ceding commission revenue falling from 8,362,529 to 174,251, without full treaty details)",
+    "claim": "What are the specific cession percentages, ceding commission terms, and renewal terms of the reduced quota share treaty and the winter storm catastrophe coverage that ran from October 15, 2025 through April 30, 2026?",
     "facts": [
-     "F1",
-     "F2",
      "P2",
-     "P6"
+     "P6",
+     "F1"
     ],
     "quotes": [
-     "Fixed-maturity securities, available-for-sale, at fair value, net of allowance for credit loss of $7,295 at September 30, 2026 and $0 at December 31, 2025 (amortized cost of $339,039,442 at September 30, 2026 and $296,738,055 at December 31, 2025) | 315,980,512 | 289,037,190",
-     "Accumulated other comprehensive loss | (18,211,772) | (6,081,530)",
-     "A rise in interest rates would increase the net unrealized loss position of our investment portfolio, which would be offset by our ability to earn higher rates of return on funds reinvested.",
-     "Diluted book value per share rose 26% year-over-year to $9.21 despite $9.7 million of after-tax unrealized bond losses in the quarter."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P2 and P6 that winter storm coverage ran through April 30, 2026 and the quota share was reduced, and in F1 that net reinsurance receivables were 54,854,557 (table in USD); current treaty limits, cession rates, and reinsurer credit concentrations are omitted from the packet.",
-    "claim": "What are the renewed catastrophe, winter storm, and reduced quota share reinsurance treaty terms after April 30, 2026, and which reinsurers owe the 54,854,557 in net reinsurance receivables (table in USD) as of September 30, 2026?",
-    "facts": [
-     "F1",
-     "P1",
-     "P2",
-     "P6"
-    ],
-    "quotes": [
-     "Effective July 1, 2025, KICO increased the top limit of its catastrophe reinsurance coverage from $280,000,000 to $440,000,000, which, equates to a 1-in-100 year storm event according to the primary industry catastrophe model that we follow.",
+     "Effective January 1, 2026, $10,000,000 of losses in a catastrophe are subject to a quota share reinsurance treaty, which covers 5% of catastrophe losses such that we retain $5,500,000 of risk per catastrophe occurrence.",
      "For the period October 15, 2025 through April 30, 2026, we also purchased catastrophe reinsurance which provides coverage for winter storm losses to the extent of 90% of $5,000,000 in excess of $5,000,000.",
-     "No assurances can be given that reinsurance will remain continuously available to us on terms and rates that are commercially reasonable.",
      "Net premiums earned rose 30% on premium growth and our reduced quota share and direct premiums written1 grew 14.5%, driven by higher average renewal premiums, improved retention and new business growth.",
-     "Reinsurance receivables, net | 54,854,557 | 58,996,945"
+     "Deferred ceding commission revenue | 174,251 | 8,362,529"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in P6 that prior-year favorable reserve development was (3.8)% for the nine months ended September 30, 2026 and in F1 that gross loss and LAE reserves were 158,457,641 (table in USD); P3 provides case/IBNR and ceded splits only through December 31, 2025.",
-    "claim": "Which lines of business and accident years drove the (3.8)% nine-month favorable prior-year reserve development, and how are the 158,457,641 loss and LAE reserves (table in USD) split between case and IBNR reserves?",
+    "basis": "stated in the cited item ([P2] states the employment agreement expiration date of January 10, 2027 and no renewal or replacement is disclosed in the packet)",
+    "claim": "Has President and Chief Executive Officer Meryl Golden's employment agreement expiring on January 10, 2027 been renewed or extended, or is a succession plan in place?",
     "facts": [
-     "F1",
-     "P3",
-     "P4",
-     "P6"
+     "P2"
     ],
     "quotes": [
-     "Loss and loss adjustment expense reserves | 158,457,641 | 140,538,618",
-     "The below table provides detail of our reserves as of December 31, 2025 and 2024:",
-     "As of September 30, 2026, these expired policies represented approximately 8.9% of loss and LAE reserves net of reinsurance recoverables.",
-     "Effect of prior-year favorable reserve development | (6.1)% | \u2014% | (6.1)pts | (3.8)% | (0.6)% | (3.2)pts",
-     "No additional development is assumed for the fourth quarter."
+     "Our future success will depend, in part, upon the efforts of Meryl Golden, our President and Chief Executive Officer.",
+     "Ms. Golden and we are parties to an employment agreement which expires on January 10, 2027."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in P4 that California and Connecticut writing began in June and September 2026 with 98.4% of Q3 2026 KICO direct premiums written still in New York, and in P3 that two more states are planned for 2027; state-level volume, loss ratios, and the 2027 target states are not disclosed.",
-    "claim": "What direct premiums written, policies in force, and loss experience have California and Connecticut generated since launch in 2026, and which two additional states are targeted for 2027 under the 2029 $500 million growth goal?",
+    "basis": "stated in the cited items ([P2] gives the $1,969,796 limit as of December 31, 2025 and [F3] shows (2,315,045) in dividends paid over nine months ended Sep. 30, 2026, without Note 13 or interim statutory capital figures)",
+    "claim": "What are KICO's updated statutory surplus and risk-based capital levels in Note 13, and how are holding company dividends paid of (2,315,045) (in USD) funded relative to KICO's $1,969,796 ordinary dividend limit as of December 31, 2025?",
     "facts": [
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "KICO began writing business in California in June 2026 on a non-admitted basis and KAIC began writing business in Connecticut on an admitted basis in September 2026.",
-     "For the three months ended September 30, 2026 and 2025, respectively, 98.4% and 98.0% of KICO\u2019s direct premiums written came from the New York policies.",
-     "Our current plan is to go live in California and Connecticut in 2026, and two additional states in 2027.",
-     "In 2025, we announced our 5-year goal of $500 million in direct written premium by 2029 (the \"5-Year Growth Plan\"), effectively doubling the size of our company relative to such time."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P2 that KICO's unapproved dividend capacity was $1,969,796 at December 31, 2025 while the holding company relies on KICO for dividend funding, and in F3 and P8 that cash dividends increased in 2026; 2026 statutory figures and RBC ratio are not in the packet.",
-    "claim": "What are KICO's current statutory surplus, risk-based capital ratio, and ordinary dividend capacity without DFS approval in 2026 compared with the $1,969,796 limit as of December 31, 2025 and the $0.06 per share quarterly dividend?",
-    "facts": [
-     "F3",
      "P2",
-     "P8"
+     "F3"
     ],
     "quotes": [
+     "Effective September 30, 2025, the restrictions on KICO to pay dividends were removed by the DFS.",
      "As of December 31, 2025, the maximum allowable dividend that KICO may pay to KINS was $1,969,796 without DFS approval.",
-     "Consequently, we must rely on KICO for our ability to repay debts, pay expenses and pay cash dividends to our stockholders.",
-     "This is the Company\u2019s sixth consecutive quarterly dividend since the dividend was reinstated in July 2025, and the second at the $0.06 per share rate following the 20% increase approved by the Board in July 2026.",
+     "See Note 13 - Statutory Financial Information for more information.",
      "Dividends paid | (2,315,045) | (707,101)"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in P6 that a repurchase authorization of up to 1,000,000 shares is in place and in F1 and F3 that treasury stock increased during 2026; remaining share capacity, expiration date, and program mechanics are omitted from the packet.",
-    "claim": "How many shares and dollar capacity remain under the repurchase authorization of up to 1,000,000 shares, and what are its expiration terms?",
+    "basis": "stated in the cited items ([F1] reports amortized cost and fair value, [P2] references municipal and mortgage-backed bond exposures, and [P6] states intent to hold to maturity, without portfolio composition tables)",
+    "claim": "What are the maturity schedule, credit ratings, duration, and sector breakdown (such as municipal and mortgage-backed securities) of the available-for-sale fixed-maturity portfolio carried at 315,980,512 (in USD) against amortized cost of $339,039,442?",
     "facts": [
      "F1",
-     "F3",
+     "P2",
      "P6"
     ],
     "quotes": [
-     "repurchase authorization of up to 1,000,000 shares in place",
-     "Treasury stock, at cost, 1,543,571 shares at September 30, 2026 and 1,524,125 at December 31, 2025 | (5,859,840) | (5,568,007)",
-     "Acquisition of treasury stock | (291,833) | 0"
+     "Fixed-maturity securities, available-for-sale, at fair value, net of allowance for credit loss of $7,295 at September 30, 2026 and $0 at December 31, 2025 (amortized cost of $339,039,442 at September 30, 2026 and $296,738,055 at December 31, 2025) | 315,980,512 | 289,037,190",
+     "This measure is used by management to measure the diluted book value per share excluding the unrealized gains (losses) from the Company's investment portfolio since the Company has the ability and intent to hold available-for-sale fixed income securities to maturity, therefore not realizing the unrealized gain or loss.",
+     "Our investment portfolio also includes mortgage-backed securities which could be adversely impacted by declines in real estate valuations and/or financial market disruption."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in F1 that 3,474,589 in net debt (table in USD) remained at September 30, 2026 and in P1 that the 2024 Notes were paid in full; the debt footnote detailing interest rate, maturity schedule, and credit facilities is omitted.",
-    "claim": "What are the interest rate, maturity schedule, and covenants of the 3,474,589 in net debt (table in USD) remaining as of September 30, 2026 after the 2024 Notes were paid in full?",
+    "basis": "stated in the cited items ([P6] reports 6.1 points of favorable prior-year development and [P4] reports the 8.9% share of net reserves in commercial liability run-off, without accident-year or line-level rollforwards)",
+    "claim": "Which lines of business and accident years generated the 6.1 points of favorable prior-year reserve development, and what claim exposures remain in the expired commercial liability policies representing 8.9% of net loss and LAE reserves?",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "Our 34.9% net loss ratio included 6.1 points of favorable prior-year reserve development and 7.5 points of catastrophe losses, compared with 0.2 points of catastrophe losses a year ago.",
+     "As of September 30, 2026, these expired policies represented approximately 8.9% of loss and LAE reserves net of reinsurance recoverables."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items ([P4] confirms market entry dates in 2026 and [P6] identifies geographic diversification uncertainty as a risk factor, while state-level volume and economics outside New York are not broken out)",
+    "claim": "What are the written premium volume, pricing adequacy, commission economics through Cosi, and wildfire or catastrophe reinsurance terms for the new 2026 operations in California and Connecticut?",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "Beginning in June 2026, KICO began writing homeowners coverage in California on a non-admitted basis.",
+     "KAIC started writing business in Connecticut beginning in September 2026.",
+     "In April 2026, Cosi became licensed in California, and we expect to expand our underwriting operations in California during the remainder of 2026 through the policies Cosi writes.",
+     "\u2022the uncertainty relating to our geographic diversification strategy in entering the California and Connecticut markets and other markets."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items ([P4] discloses the $500 million by 2029 target and inorganic initiatives, and [P6] flags the lack of an A.M. Best rating as a risk, without execution or capital specifics)",
+    "claim": "What capital, reinsurance capacity, or strategic inorganic transactions are planned to reach the $500 million direct written premium goal by 2029, and does the lack of an A.M. Best financial strength rating constrain expansion?",
+    "facts": [
+     "P2",
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "In 2025, we announced our 5-year goal of $500 million in direct written premium by 2029 (the \"5-Year Growth Plan\"), effectively doubling the size of our company relative to such time.",
+     "\u2022risks related to the lack of a financial strength rating from A.M. Best;",
+     "KICO has a Demotech financial stability rating of A (Exceptional) which generally makes its policies acceptable to mortgage lenders that require homeowners to purchase insurance from highly-rated carriers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items ([F1] reports current and long-term debt balances and [F3] reports principal payments on equipment financing, without rate or maturity disclosures)",
+    "claim": "What are the interest rates, maturity schedules, and covenants for the remaining 3,474,589 (in USD) of net debt as of September 30, 2026?",
     "facts": [
      "F1",
-     "F3",
-     "P1"
+     "F3"
     ],
     "quotes": [
      "Debt, net (current $1,354,999 and long-term $2,119,590 at September 30, 2026, current $1,296,900 and long-term $3,143,227 at December 31, 2025) | 3,474,589 | 4,440,127",
-     "Principal payments on equipment financing | (965,538) | (910,736)",
-     "As a result of these additional prepayments, the 2024 Notes have been paid in full."
+     "Principal payments on equipment financing | (965,538) | (910,736)"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in P2 that Ms. Golden's employment agreement expires on January 10, 2027; no renewal, amendment, or succession plan is disclosed in the filings in the packet.",
-    "claim": "Has the company renewed or replaced President and Chief Executive Officer Meryl Golden's employment agreement ahead of its January 10, 2027 expiration?",
+    "basis": "stated in the cited items ([F1] reports net reinsurance receivables of 54,854,557 and [P2] discloses reinsurer credit risk, without identifying counterparties or collateral)",
+    "claim": "Which reinsurers hold the 54,854,557 (in USD) in net reinsurance receivables as of September 30, 2026, and what are their credit ratings and collateral arrangements?",
     "facts": [
+     "F1",
      "P2"
     ],
     "quotes": [
-     "Ms. Golden and we are parties to an employment agreement which expires on January 10, 2027.",
-     "The loss of Ms. Golden or other key personnel could prevent us from fully implementing our business strategies and could materially and adversely affect our business, financial condition and results of operations."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P6 that the nine-month 2026 catastrophe loss ratio was 10.4% while updated full-year 2026 guidance is 8% to 9%; Q4 catastrophe loss assumptions and full-year net premiums earned projections are omitted from the packet.",
-    "claim": "How does management expect the full-year 2026 catastrophe loss ratio to finish within its 8% to 9% guidance range given the 10.4% catastrophe loss ratio recorded in the nine months ended September 30, 2026?",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "Catastrophe loss ratio | 7.5% | 0.2% | 7.3pts | 10.4% | 0.8% | 9.6pts",
-     "Catastrophe loss ratio3 | 7% to 10% | 8% to 9%",
-     "The actual results may be materially different and are affected by the risk factors and uncertainties identified in this press release and in Kingstone's annual and quarterly filings with the Securities and Exchange Commission."
+     "Reinsurance receivables, net | 54,854,557 | 58,996,945",
+     "Reinsurance subjects us to the credit risk of our reinsurers, which may have a material adverse effect on our operating results and financial condition."
     ],
     "support": "supported"
    }
@@ -1633,17 +1914,17 @@
  },
  "ticker": "KINS",
  "under_review": null,
- "upside": 0.5151249157915325,
+ "upside": 0.018288209139374567,
  "valuation": null,
- "value_base": 33.35477552096951,
- "value_bear": 20.25777982193599,
- "value_bull": 65.31396128029735,
+ "value_base": 22.41714480271086,
+ "value_bear": 14.866865718898238,
+ "value_bull": 45.59856261757039,
  "value_per_filed_share": {
-  "base": 33.35477552096951,
-  "bear": 20.25777982193599,
-  "bull": 65.31396128029735
+  "base": 22.41714480271086,
+  "bear": 14.866865718898238,
+  "bull": 45.59856261757039
  },
  "valued": true,
- "verdict": "BUY",
- "verdict_reason": "expected return +22.9 points a year against the required return over 3 years"
+ "verdict": "WATCH",
+ "verdict_reason": "expected return +7.6 points a year against the required return over 3 years; the two runs do not both reach BUY"
 }
