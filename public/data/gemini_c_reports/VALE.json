@@ -1,13 +1,24 @@
 {
  "alpha_pts": null,
- "analysis": "not run",
+ "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
- "based_on": null,
- "claims": null,
- "claims_supported": null,
- "date": "2026-12-06T01:07:47Z",
- "family": null,
- "flags": [],
+ "based_on": {
+  "accepted": "2026-10-30T17:43:33.000Z",
+  "accepted_utc": "2026-10-30T21:43:33Z",
+  "accession": "0001292814-26-005070",
+  "decision_time": "2026-12-07T01:16:01Z",
+  "form": "6-K",
+  "period": "2026-09-30"
+ },
+ "claims": 93,
+ "claims_supported": 90,
+ "date": "2026-12-07T01:16:01Z",
+ "family": "commodity",
+ "flags": [
+  "For the year ended Dec. 31, 2025, Vale recorded net impairment and result on disposals of non-current assets of (4,599) (table in USD millions).",
+  "In September 2025, Vale completed the sale of a 70% interest in Alian\u00e7a Energia to Global Infrastructure Partners for US$871 million and recognized an aggregate loss of US$206 million.",
+  "In February 2025, Vale launched the Novo Caraj\u00e1s Program to optimize iron ore production and accelerate copper production growth in the Caraj\u00e1s region."
+ ],
  "in_code_book": false,
  "ke": null,
  "model": "gemini-4-hydrogen-high",
@@ -197,16 +208,1302 @@
    "why": "Vale management remarks on payouts and China steel left 2027 dividends unclear, heightening concern over cash-return capacity alongside heavy capex, debt, and remediation obligations."
   }
  ],
- "no_value_reason": "pipeline error: FetchFailed: fetch failed: status=None https://data.sec.gov/api/xbrl/companyfacts/CIK0000917851.json TimeoutError: The read operation timed out",
+ "no_value_reason": "some filed figures are years older than the latest annual report",
  "pending_offer": null,
  "qwen_book": null,
  "release_truncated": [],
- "source": "news warning (news:2026-12-03:232d80e0af0f)",
- "tasks": {},
+ "screener_commit": "8023b1dbd138b7ffac80a322966b7460820cb8a8",
+ "source": "screener list refresh",
+ "tasks": {
+  "business_model": [
+   {
+    "basis": "stated directly in the Business Overview of the 2025 Form 20-F",
+    "claim": "Vale organizes its operations into two reporting segments: Iron Ore Solutions and Vale Base Metals.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Our business is organized into two operating segments: \u201cIron Ore Solutions\u201d and \u201cVale Base Metals.\u201d"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated directly in the Business Overview of the 2025 Form 20-F",
+    "claim": "The Iron Ore Solutions segment extracts iron ore and produces pellets and briquettes across three integrated mining, rail, and port systems in Brazil, alongside pelletizing plants in Brazil and Oman.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "The Iron Ore Solutions segment comprises the extraction of iron ore, the production of pellets and briquettes, as well as large-scale logistics systems and distribution centers integrated with its mining operations, including railways, maritime terminals, and ports.",
+     "We operate eight pelletizing plants in Brazil, two in Oman dedicated to pellet production, and two briquette plants in Brazil for briquette production."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated directly in the Business Overview of the 2025 Form 20-F",
+    "claim": "The Vale Base Metals segment produces nickel and copper along with cobalt, PGMs, silver, and gold as by-products across operations in Brazil, Canada, the United Kingdom, Japan, and Indonesia, and has streaming transactions on by-products.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "The Vale Base Metals segment is operated by our subsidiary Vale Base Metals Limited and its subsidiaries (VBM), and comprises the production of nickel, copper, and their respective by-products.",
+     "We also have streaming transactions related to nickel and copper by-products."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated directly in the Consolidated Income Statement and Item 4 revenue breakdown table of the 2025 Form 20-F",
+    "claim": "In 2025, total net operating revenue was $ 38,403 (table in millions), comprising 30,130 (table in US$ million) or 78.5 (% total) from Iron Ore Solutions and 8,273 (table in US$ million) or 21.5 (% total) from Vale Base Metals.",
+    "facts": [
+     "F2",
+     "P1"
+    ],
+    "quotes": [
+     "Net operating revenue | $ 38,403 | $ 38,056 | $ 41,784",
+     "Iron Ore Solutions - total | 30,130 | 78.5 | 31,444 | 82.6 | 34,079 | 81.6",
+     "Vale Base Metals - total | 8,273 | 21.5 | 6,612 | 17.4 | 7,569 | 18.1"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated directly in Item 3.D Risk Factors of the 2025 Form 20-F",
+    "claim": "Iron ore and iron ore pellets generated 76.6% of 2025 net operating revenue for carbon steel production, while nickel generated 11.2% mainly for stainless and alloy steels and copper generated 9.8% tied to copper wire, construction, and the energy transition.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Iron ore and iron ore pellets, which together accounted for 76.6% of our 2025 net operating revenue, are used to produce carbon steel.",
+     "Nickel, which accounted for 11.2% of our 2025 net operating revenue, is used mainly to produce stainless and alloy steels.",
+     "Copper products accounted for 9.8% of our 2025 net operating revenue.",
+     "The demand for copper is affected by the demand for copper wire, and a sustained decline in the construction industry or the energy transition trend could have a negative impact on our copper business."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated directly in Item 4 and Item 3.D of the 2025 Form 20-F and the December 1, 2026 Form 6-K estimates update",
+    "claim": "Vale references iron ore prices to the 62% Fe CFR China index, markets products such as Pellet Feed China, and focuses nickel sales particularly on strategic markets in the Americas and Europe.",
+    "facts": [
+     "P1",
+     "P2",
+     "P5"
+    ],
+    "quotes": [
+     "Average iron ore prices significantly changed in the last five years, US$159.5 per dmt in 2021, US$120.1 per dmt in 2022, US$119.7 per dmt in 2023, US$109.4 per dmt in 2024 and US$102.3 per dmt in 2025, according to the average reference Index (62% Fe CFR China).",
+     "Pellet Feed China \u2013 PFC ~40",
+     "In the nickel business, we are preserving our geographical advantage by serving strategic markets especially in the Americas and Europe, while operating in a competitive and resilient manner."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated directly in Item 3.D Risk Factors of the 2025 Form 20-F",
+    "claim": "Revenue and operating income are driven primarily by iron ore price movements, with benchmark 62% Fe CFR China prices declining from US$159.5 per dmt in 2021 to US$102.3 per dmt in 2025 and each US$1 per dmt drop estimated to reduce 2025 operating income by US$290 million.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "We are mostly affected by movements in iron ore prices.",
+     "For example, a price reduction of US$1 per dry metric ton unit (dmt) in the average iron ore price would have reduced our operating income for the year ended December 31, 2025, by approximately US$290 million.",
+     "Average iron ore prices significantly changed in the last five years, US$159.5 per dmt in 2021, US$120.1 per dmt in 2022, US$119.7 per dmt in 2023, US$109.4 per dmt in 2024 and US$102.3 per dmt in 2025, according to the average reference Index (62% Fe CFR China)."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated directly in Item 3.D Risk Factors of the 2025 Form 20-F",
+    "claim": "Demand and realized pricing for iron ore and nickel are exposed to global steel industry cycles, steelmaker backward integration, and substitution from scrap steel.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Demand for our iron ore and nickel products depends on global demand for steel.",
+     "The prices of different steel products and the performance of the global steel industry are highly cyclical and volatile, and these business cycles in the steel industry affect demand and prices for our products.",
+     "In addition, vertical backward integration of the steel and stainless-steel industries and the use of scrap could reduce the global seaborne trade of iron ore and primary nickel."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated directly in Item 3.D of the 2025 Form 20-F and the November 23 and December 1, 2026 Form 6-K filings",
+    "claim": "Sales volumes depend on continuous operation of critical logistics bottlenecks\u2014including the Caraj\u00e1s railroad, Ponta da Madeira port, and S11D conveyor\u2014and regulatory authorizations, with 2026 production estimated at ~335 (table in Mt) for iron ore, ~380 (table in kt) for copper, and ~195 (table in kt) for nickel.",
+    "facts": [
+     "P2",
+     "P5",
+     "P7"
+    ],
+    "quotes": [
+     "Any interruption of the Caraj\u00e1s railroad or of the port of Ponta da Madeira could significantly impact our ability to sell our production from the Northern System.",
+     "Also, any failure or interruption of our long-distance conveyor belt used to transport our iron ore production from the S11D mine to the beneficiation plant, could adversely impact our operations at the S11D mine.",
+     "Iron ore(1) ~335 325\u2013340 340\u2013360 \u2013",
+     "Copper ~380 385\u2013405 450\u2013500 ~550 ~700 ~800 ~1,000",
+     "Nickel ~195 185\u2013205 210\u2013250 \u2013 \u2013 \u2013 \u2013",
+     "The partial resumption does not affect the Company\u2019s current iron ore production guidance."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated directly in the Consolidated Income Statement and Item 3.D Risk Factors of the 2025 Form 20-F",
+    "claim": "Cost of goods sold and services rendered totaled (24,947) in 2025 (table in millions), with maritime freight representing 20.0% and fuel oil, gas, and electricity representing 7.0% of total cost of goods sold.",
+    "facts": [
+     "F2",
+     "P2"
+    ],
+    "quotes": [
+     "Cost of goods sold and services rendered | (24,947) | (24,265) | (24,089)",
+     "Cost of freight is a significant component of our cost of production, representing 20.0% of our total cost of goods sold in 2025.",
+     "To fulfill our freight needs, we rely on a fleet of dedicated vessels, which protect us from most of the volatility of the freight market, and on vessels chartered on the spot market.",
+     "Costs of fuel oil, gas and electricity are a significant component of our cost of production, representing 7.0% of our total cost of goods sold in 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated directly in Item 3.D Risk Factors of the 2025 Form 20-F",
+    "claim": "Vale faces currency mismatch because revenues are mostly U.S. dollar denominated whereas 47.6% of 2025 cost of goods sold was denominated in Brazilian reais and 3.2% in Canadian dollars, affecting both operating costs and foreign exchange financial results.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "In addition, changing values of the Brazilian real, the Canadian dollar, the Chinese yuan and other currencies against the U.S. dollar affects our results since a relevant portion of our costs of goods sold is denominated in currencies other than the U.S. dollar, principally the real (47.6% in 2025) and the Canadian dollar (3.2% in 2025), while our revenues are mostly U.S. dollar denominated.",
+     "In 2025, we had net foreign exchange gains of US$366 million, compared to net foreign exchange losses of US$83 million in 2024."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated directly in Item 3.D of the 2025 Form 20-F and the December 1, 2026 Form 6-K estimates update",
+    "claim": "Mine depletion and greater operational depth tend to raise unit extraction costs over time, which Vale aims to counter through its Vale Pulse program targeting cost and expense efficiency gains of 0.6 in 2026 and 1.0 in 2027 (table in US$ billion).",
+    "facts": [
+     "P2",
+     "P5"
+    ],
+    "quotes": [
+     "As a result, over time, we usually experience rising unit extraction costs with respect to each mine, or we may need to make additional investments, including adaptation or construction of processing plants and expansion or construction of tailings dams.",
+     "Several of our mines have been operating for long periods, and we will likely experience rising extraction costs per unit in the future at these operations in particular.",
+     "Gains from efficiency initiatives - Vale Pulse (US$ billion) Cost type 2026 2027 Costs and expenses 0.6 1.0"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated directly in the December 1, 2026 Form 6-K estimates update",
+    "claim": "For 2026, Vale estimates Iron Ore C1 cash cost at ~23.5 and all-in iron ore cost at ~61 (table in US$/t), and all-in production costs of ~0.200 for copper and ~11.500 for nickel (table in '000 US$/t), with base-metals all-in costs benefiting from by-product credits.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Iron Ore C1 cash cost(1) ~23.5 22.0\u201323.5 ~20 All-in Iron Ore(2) ~61 58\u201364 ~50",
+     "Copper(1) ~0.200 1.500\u20132.000 Nickel(2) ~11.500 10.000\u201311.500",
+     "(2) Assumes an average copper price of US$ 12,000/t, gold of US$ 3,500/troy ounce, platinum of US$ 1,912/troy ounce, palladium of US$ 1,423/troy ounce and cobalt of US$ 51,919/tonne for 2027."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "stated directly in the Consolidated Income Statement of the 2025 Form 20-F",
+    "claim": "Operating profit is also reduced by recurring corporate and operating expenses\u2014including (1,358) in other operating expenses, net, (693) in research and development, and (641) in selling and administrative expenses in 2025\u2014plus (4,599) in net impairment and non-current asset disposal results in 2025 (table in millions).",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [
+     "Selling and administrative | (641) | (622) | (553)",
+     "Research and development | (693) | (790) | (723)",
+     "Other operating expenses, net | (1,358) | (1,489) | (1,498)",
+     "Impairment and result on disposals of non-current assets, net | (4,599) | 301 | (266)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated directly in the Consolidated Statement of Cash Flows and Item 3.D Risk Factors of the 2025 Form 20-F",
+    "claim": "Legacy dam failures and tailings dam de-characterization impose multi-year remediation and compliance outflows, including 2025 cash payments of (874) for Brumadinho, (378) for dam de-characterization, and (2,298) for the Samarco dam failure (table in millions).",
+    "facts": [
+     "F3",
+     "P2"
+    ],
+    "quotes": [
+     "Payments related to the Brumadinho event | (874) | (909) | (1,330)",
+     "Payments related to de-characterization of dams | (378) | (533) | (458)",
+     "Payments related to the Samarco dam failure | (2,298) | (808) | (553)",
+     "The implementation of the de-characterization plan will require significant expenditures, and the de-characterization process may take a long time."
+    ],
+    "support": "supported"
+   }
+  ],
+  "competitive_position": [
+   {
+    "basis": "stated in P1 and F2",
+    "claim": "Vale generated Net operating revenue of 38,403 (table in US$ million) in 2025 across its two operating segments, with Iron Ore Solutions contributing 30,130 (78.5 in the % total column) and Vale Base Metals contributing 8,273 (21.5 in the % total column).",
+    "facts": [
+     "P1",
+     "F2"
+    ],
+    "quotes": [
+     "Our business is organized into two operating segments: \u201cIron Ore Solutions\u201d and \u201cVale Base Metals.\u201d",
+     "Net operating revenue | 38,403 | 100.0 | 38,056 | 100.0 | 41,784 | 100.0"
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "stated in P1",
+    "claim": "Vale operates integrated mine, railway, and maritime terminal systems in Brazil (Northern, Southeastern, and Southern Systems) alongside pelletizing plants in Brazil and Oman and briquette plants in Brazil, leveraging assets it describes as unique and non-replicable.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "This strategy leverages our unique, non-replicable assets, supported by a sophisticated global supply chain, and ensures rapid response to demand shifts.",
+     "We have built a resilient and competitive iron ore portfolio that combines quality and flexibility to deliver performance in any market scenario."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1",
+    "claim": "Vale Base Metals operates nickel and copper mines and processing facilities across Canada and Brazil with refining in the United Kingdom and Japan plus Indonesian interests, generating 4,291 in nickel, 3,753 in copper, and 229 in other base metals (table in US$ million) in 2025.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Our main operations are conducted by Vale Canada Limited (Vale Canada), which operates mines and processing plants in Canada and Brazil, as well as nickel refining facilities in the United Kingdom and Japan.",
+     "The copper operations at Sossego and Salobo also produce silver and gold as by-products."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1 and P5",
+    "claim": "Vale plans to double copper production by 2035 from 2024 levels to 700,000 tons per year (and projects ~380 in 2026 rising to ~1,000 in 2040, table in kt), backed by high-grade Caraj\u00e1s assets with gold by-products and proximity to existing ports and railways.",
+    "facts": [
+     "P1",
+     "P5"
+    ],
+    "quotes": [
+     "In line with the company\u2019s long-term strategic plans, copper production is expected to rise to 700,000 tons per year by 2035, supported by a robust pipeline of copper projects in Caraj\u00e1s.",
+     "These assets stand out for their high grades, gold by products, favorable and accessible geographic locations, and proximity to well-established infrastructure, including ports and railways."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1",
+    "claim": "In nickel, Vale emphasizes serving strategic Americas and Europe markets and formed a February 2026 Thompson Nickel Belt consortium in which VBM retains an 18.9% minority stake and an offtake agreement for Thompson Mill concentrate, with partners committing up to US$200 million.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "In the nickel business, we are preserving our geographical advantage by serving strategic markets especially in the Americas and Europe, while operating in a competitive and resilient manner.",
+     "Under the agreement, the partners will form a new company in which Exiro, Orion, with the Canada Growth Fund will collectively hold an 81.1% interest, and VBM will retain an 18.9% minority stake.",
+     "The consortium has also committed to invest up to US$200 million to support the future development of nickel mining in the region.",
+     "Additionally, VBM entered into an offtake agreement for the nickel concentrate produced at the Thompson Mill, maintaining its strategic position as Canada\u2019s leading nickel producer."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P5",
+    "claim": "Vale estimates Iron Ore C1 cash cost at ~23.5 in 2026, 22.0\u201323.5 in 2027, and ~20 in 2030+ (table in US$/t), alongside Vale Pulse efficiency gains of 0.6 in 2026 and 1.0 in 2027 (table in US$ billion) in costs and expenses.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Includes the main direct production costs, such as mine, processing, railway and port costs.",
+     "Values expressed in real terms."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1",
+    "claim": "Vale reached 100% renewable energy supply in Brazil in 2023 and reported that 81% of its 2025 production did not generate tailings disposed of in dams, supporting its steel-decarbonization and circular-mining positioning.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "In Brazil, we reached 100% renewable energy supply in 2023, two years ahead of schedule.",
+     "In 2025, 81% of our production did not generate tailings that were disposed of in dams, aligned with our strategy to achieve a positive future for nature through circularity initiatives."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2",
+    "claim": "Vale faces high revenue concentration in iron ore and iron ore pellets, which accounted for 76.6% of 2025 net operating revenue, exposing earnings to steel cycles, scrap substitution, and iron ore price drops where a US$1 per dmt decline would reduce 2025 operating income by approximately US$290 million.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Iron ore and iron ore pellets, which together accounted for 76.6% of our 2025 net operating revenue, are used to produce carbon steel.",
+     "For example, a price reduction of US$1 per dry metric ton unit (dmt) in the average iron ore price would have reduced our operating income for the year ended December 31, 2025, by approximately US$290 million.",
+     "In addition, vertical backward integration of the steel and stainless-steel industries and the use of scrap could reduce the global seaborne trade of iron ore and primary nickel."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2",
+    "claim": "Legacy geotechnical disasters in Brumadinho (2019) and Samarco Mariana (2015) and ongoing stability risks at upstream-raised dams threaten operations and finances, with 63% of the dam de-characterization plan concluded and 100% completion not expected until 2035.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "The failure of our dam in Brumadinho in 2019 and the failure of Samarco\u2019s tailings dam in Mariana in 2015 have caused fatalities and severe personal, property and environmental damages.",
+     "As of the date hereof, we have concluded 63% of our de-characterization plan.",
+     "The elimination of 100% of the dams in the de-characterization program is expected to be achieved by 2035, given the technical characteristics of the dams, such as volumes of tailings contained.",
+     "We also own and operate upstream-raised dams outside Brazil, which are not part of the current de-characterization program."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2",
+    "claim": "Northern System iron ore deliveries face critical single-point infrastructure bottlenecks at the Caraj\u00e1s railroad (specifically its single-line bridge over the Tocantins River), the S\u00e3o Marcos access channel at Ponta da Madeira port, and the S11D long-distance conveyor belt.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Substantially all of our iron ore production from the Northern System is transported from Caraj\u00e1s, in the Brazilian state of Par\u00e1, to the port of Ponta da Madeira, in the Brazilian state of Maranh\u00e3o, through the Caraj\u00e1s railroad (EFC).",
+     "With respect to the Caraj\u00e1s railroad, there is particular risk of interruption at the bridge over the Tocantins River, in which the trains run on a single line railway.",
+     "In the port of Ponta da Madeira, there is particular risk of interruption at the S\u00e3o Marcos access channel, a deep-water channel that provides access to the port.",
+     "Also, any failure or interruption of our long-distance conveyor belt used to transport our iron ore production from the S11D mine to the beneficiation plant, could adversely impact our operations at the S11D mine."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2",
+    "claim": "While revenues are mostly U.S. dollar denominated, Vale's cost base faces currency and input exposure, with 47.6% of 2025 cost of goods sold in Brazilian reais and 3.2% in Canadian dollars, 20.0% in freight, and 7.0% in fuel oil, gas, and electricity.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "In addition, changing values of the Brazilian real, the Canadian dollar, the Chinese yuan and other currencies against the U.S. dollar affects our results since a relevant portion of our costs of goods sold is denominated in currencies other than the U.S. dollar, principally the real (47.6% in 2025) and the Canadian dollar (3.2% in 2025), while our revenues are mostly U.S. dollar denominated.",
+     "Cost of freight is a significant component of our cost of production, representing 20.0% of our total cost of goods sold in 2025.",
+     "Costs of fuel oil, gas and electricity are a significant component of our cost of production, representing 7.0% of our total cost of goods sold in 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2 and P7",
+    "claim": "Permitting constraints, fixed-term mining concessions, stricter environmental and community rules (illustrated by the multi-agency approvals required to partially resume the Viga Mine in November 2026), and aging orebodies threaten output and unit extraction costs.",
+    "facts": [
+     "P2",
+     "P7"
+    ],
+    "quotes": [
+     "Some of our mining concessions are subject to fixed expiration dates and might only be renewed a limited number of times for a limited period.",
+     "As a result, over time, we usually experience rising unit extraction costs with respect to each mine, or we may need to make additional investments, including adaptation or construction of processing plants and expansion or construction of tailings dams.",
+     "The resumption was authorized by the Judiciary of the State of Minas Gerais, with the consent of the Federal Public Prosecutor\u2019s Office (MPF) and based on the authorizations granted by the National Mining Agency (ANM) and the Minas Gerais State Secretariat for Environment and Sustainable Development (SEMAD)."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2, P6, and F2",
+    "claim": "Global competition, cyclical industrial demand, and sustained lower metal prices threaten cash flows, credit ratings, reserves, and asset carrying values, with Vale recording Impairment and result on disposals of non-current assets, net of (4,599) (table in USD $ in Millions) in 2025.",
+    "facts": [
+     "P2",
+     "P6",
+     "F2"
+    ],
+    "quotes": [
+     "Sustained low market prices for the products we sell may result in the suspension of certain of our projects and operations, decrease in our mineral reserves and resources, reduction of recoverable amounts (including goodwill), impairment of assets, and may adversely affect our cash flows, financial position and results of operations.",
+     "These risks and uncertainties include factors related to the following: (a) the countries where we operate, especially Brazil and Canada; (b) the global economy; (c) the capital markets; (d) the mining and metals prices and their dependence on global industrial production, which is cyclical by nature; and (e) global competition in the markets in which Vale operates.",
+     "Impairment and result on disposals of non-current assets, net | (4,599) | 301 | (266)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F3 and P2",
+    "claim": "Operating cash generation declined from 13,165 in 2023 to 9,366 in 2024 and 8,801 in 2025 (table in USD $ in Millions), competing against 2025 cash outflows of (6,006) for property, plant and equipment and intangible assets, (2,298) for the Samarco dam failure, (874) for Brumadinho, and (378) for dam de-characterization.",
+    "facts": [
+     "F3",
+     "P2"
+    ],
+    "quotes": [
+     "Net cash generated by operating activities | 8,801 | 9,366 | 13,165",
+     "It may also negatively affect our ability to fund our capital investments, including disbursements required to remediate and compensate damages resulting from the dam failures in Brumadinho and Mariana, and provide the financial assurances required to obtain licenses in certain jurisdictions, pay dividends and comply with the financial covenants in some of our long-term debt instruments."
+    ],
+    "support": "supported"
+   }
+  ],
+  "financial_health": [
+   {
+    "basis": "Stated directly in the 20-F Consolidated Statement of Financial Position (F1).",
+    "claim": "Vale held $ 7,372 in cash and cash equivalents and 194 in short-term investments on Dec. 31, 2025, up from $ 4,953 and 53 on Dec. 31, 2024 (table in USD millions).",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Cash and cash equivalents | $ 7,372 | $ 4,953",
+     "Short-term investments | 194 | 53"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in the 20-F Consolidated Statement of Financial Position (F1).",
+    "claim": "Total current assets of 18,291 exceeded total current liabilities of 15,870 on Dec. 31, 2025, compared with 13,481 and 13,090 on Dec. 31, 2024 (table in USD millions).",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Total current assets | 18,291 | 13,481",
+     "Total current liabilities | 15,870 | 13,090",
+     "Dividends payable | 2,651 | 330",
+     "Inventories | 5,937 | 4,605"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in the 20-F Consolidated Statement of Financial Position (F1).",
+    "claim": "Non-current loans and borrowings rose from 13,772 on Dec. 31, 2024 to 17,616 on Dec. 31, 2025 while current loans and borrowings fell from 1,020 to 518, with total liabilities at 52,175 against total equity of 34,350 on Dec. 31, 2025 (table in USD millions).",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Loans and borrowings | 17,616 | 13,772",
+     "Loans and borrowings | 518 | 1,020",
+     "Total liabilities | 52,175 | 45,624",
+     "Total equity | 34,350 | 34,528"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in the 20-F balance sheet (F1), income statement (F2), and cash flow statement (F3).",
+    "claim": "Beyond loans and borrowings, Vale carried non-current obligations on Dec. 31, 2025 including dam de-characterization and asset retirement obligations of 5,294, other financial liabilities of 3,047, streaming transactions of 1,968, railway concession of 1,824, and Brumadinho liabilities of 1,153, while 2025 financial expenses were (1,647) and cash interest paid was (1,000) (tables in USD millions).",
+    "facts": [
+     "F1",
+     "F2",
+     "F3"
+    ],
+    "quotes": [
+     "De-characterization of dams and asset retirement obligations | 5,294 | 4,930",
+     "Other financial liabilities | 3,047 | 2,677",
+     "Streaming transactions | 1,968 | 1,882",
+     "Railway concession | 1,824 | 1,887",
+     "Liabilities related to Brumadinho | 1,153 | 1,256",
+     "Financial expenses | (1,647) | (1,473) | (1,459)",
+     "Payment of interest on loans, financing and other financial liabilities | (1,000) | (868) | (743)"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated directly in the 20-F Consolidated Statement of Cash Flows (F3).",
+    "claim": "Cash generated from operations was $ 13,401 and net cash generated by operating activities was 8,801 in 2025, declining from $ 13,767 and 9,366 in 2024 and $ 17,252 and 13,165 in 2023 (table in USD millions).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Cash generated from operations | $ 13,401 | $ 13,767 | $ 17,252",
+     "Net cash generated by operating activities | 8,801 | 9,366 | 13,165"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from line-item comparisons in the 20-F income statement (F2) and cash flow statement (F3).",
+    "claim": "Net cash generated by operating activities of 8,801 in 2025 exceeded net income of 1,983 primarily because net income included (4,599) in net impairment and disposal charges, even though cash from operations of $ 13,401 was reduced by (1,982) in income tax payments, (1,000) in interest, (945) for participative shareholder's debentures, (874) for Brumadinho, and (378) for dam de-characterization (tables in USD millions).",
+    "facts": [
+     "F2",
+     "F3"
+    ],
+    "quotes": [
+     "Net cash generated by operating activities | 8,801 | 9,366 | 13,165",
+     "Net income | 1,983 | 5,975 | 8,105",
+     "Impairment and result on disposals of non-current assets, net | (4,599) | 301 | (266)",
+     "Cash generated from operations | $ 13,401 | $ 13,767 | $ 17,252",
+     "Payments of income taxes (including refinancing programs) | (1,982) | (1,859) | (1,890)",
+     "Payment of interest on loans, financing and other financial liabilities | (1,000) | (868) | (743)",
+     "Payments related to participative shareholder's debentures partially repurchased and remuneration | (945) | (243) | (233)",
+     "Payments related to the Brumadinho event | (874) | (909) | (1,330)",
+     "Payments related to de-characterization of dams | (378) | (533) | (458)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in and inferred from the 20-F Consolidated Statement of Cash Flows (F3).",
+    "claim": "In 2025, net cash generated by operating activities of 8,801 covered net cash used in investing activities of (6,864)\u2014which reflected (6,006) in property, plant and equipment and intangible asset acquisitions, (2,298) in Samarco dam failure payments, and 891 in net investment disposals\u2014while dividends of (3,561) and buybacks of (409) coincided with 4,718 in third-party borrowings and 741 in subordinated notes against (1,454) in loan repayments (table in USD millions).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Net cash generated by operating activities | 8,801 | 9,366 | 13,165",
+     "Net cash used in investing activities | (6,864) | (5,368) | (6,319)",
+     "Acquisition of property, plant and equipment and intangible assets | (6,006) | (6,447) | (5,920)",
+     "Payments related to the Samarco dam failure | (2,298) | (808) | (553)",
+     "Cash received (paid) from disposal and acquisition of investments, net | 891 | 2,687 | (139)",
+     "Dividends and interest on capital paid to Vale S.A.\u2019s shareholders | (3,561) | (3,914) | (5,513)",
+     "Shares buyback program | (409) | (2,714)",
+     "Loans and borrowings from third parties | 4,718 | 4,855 | 1,950",
+     "Issuance of subordinated notes | 741",
+     "Payments of loans and borrowings to third parties | (1,454) | (2,605) | (658)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in 20-F Item 3.D Risk Factors (P2).",
+    "claim": "Cash generation and financing capacity are sensitive to metal prices because iron ore and iron ore pellets generated 76.6% of 2025 net operating revenue and a US$1 per dmt iron ore price reduction would have reduced 2025 operating income by approximately US$290 million.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Iron ore and iron ore pellets, which together accounted for 76.6% of our 2025 net operating revenue, are used to produce carbon steel.",
+     "For example, a price reduction of US$1 per dry metric ton unit (dmt) in the average iron ore price would have reduced our operating income for the year ended December 31, 2025, by approximately US$290 million.",
+     "A decline in the prices of our products may adversely affect our future cash flows, credit ratings and our ability to secure financing at attractive rates."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from balance sheet liquidity and current liabilities (F1), 2025 cash flows and borrowings (F3), and financing risk disclosures (P2).",
+    "claim": "Current debt and financial obligations on Dec. 31, 2025\u2014comprising 518 in current loans and borrowings, 160 in current leases, 570 in current railway concession, and 655 in current other financial liabilities\u2014can be met with $ 7,372 in cash and cash equivalents, 194 in short-term investments, annual operating cash flow of 8,801, and demonstrated borrowing access of 4,718 in 2025 third-party loans (tables in USD millions).",
+    "facts": [
+     "F1",
+     "F3",
+     "P2"
+    ],
+    "quotes": [
+     "Loans and borrowings | 518 | 1,020",
+     "Leases | 160 | 147",
+     "Railway concession | 570 | 467",
+     "Other financial liabilities | 655 | 1,076",
+     "Cash and cash equivalents | $ 7,372 | $ 4,953",
+     "Short-term investments | 194 | 53",
+     "Net cash generated by operating activities | 8,801 | 9,366 | 13,165",
+     "Loans and borrowings from third parties | 4,718 | 4,855 | 1,950",
+     "It may also negatively affect our ability to fund our capital investments, including disbursements required to remediate and compensate damages resulting from the dam failures in Brumadinho and Mariana, and provide the financial assurances required to obtain licenses in certain jurisdictions, pay dividends and comply with the financial covenants in some of our long-term debt instruments."
+    ],
+    "support": "supported"
+   }
+  ],
+  "growth_thesis": [
+   {
+    "basis": "stated in P1 and P5 as company strategy and updated production estimates",
+    "claim": "Vale aims to double copper production by 2035 from 2024 levels to 700,000 tons per year, with updated estimates reaching ~1,000 in 2040 (table in kt), supported by Caraj\u00e1s projects and the Novo Caraj\u00e1s Program launched in 2025.",
+    "facts": [
+     "P1",
+     "P5"
+    ],
+    "quotes": [
+     "In the copper business, we are positioned to double our production by 2035, using 2024 levels as the baseline.",
+     "In line with the company\u2019s long-term strategic plans, copper production is expected to rise to 700,000 tons per year by 2035, supported by a robust pipeline of copper projects in Caraj\u00e1s.",
+     "In February 2025, we launched the Novo Caraj\u00e1s Program.",
+     "Copper and Nickel \u2013 estimated production volumes (kt) Product 2026 2027 2030 2032 2035 2036 2040 Copper ~380 385\u2013405 450\u2013500 ~550 ~700 ~800 ~1,000"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1 revenue breakdown table",
+    "claim": "Vale Base Metals net operating revenue increased from 6,612 in 2024 to 8,273 in 2025 (table in US$ million), rising from 17.4 to 21.5 (% total) as nickel and copper revenues expanded.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Vale Base Metals - total | 8,273 | 21.5 | 6,612 | 17.4 | 7,569 | 18.1"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2 risk factors",
+    "claim": "Continued copper expansion requires sustained copper wire demand in construction and the energy transition, alongside timely permitting, financing, infrastructure access, and project execution.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "The demand for copper is affected by the demand for copper wire, and a sustained decline in the construction industry or the energy transition trend could have a negative impact on our copper business.",
+     "Difficulties or the inability to obtain licenses for new operations, supporting structures or activities (such as waste and tailings storage facilities), or to renew our existing licenses, can cause a reduction of our mineral resources that could be converted into mineral reserves.",
+     "We may face issues such as inappropriate design and engineering, poor execution, commissioning delays, a slower ramp-up to design, or failure to achieve design outputs."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P5 estimates table and P1 business strategy",
+    "claim": "Vale estimates iron ore production will rise from ~335 in 2026 to 340\u2013360 in 2030+ (table in Mt), led by agglomerates (pellets and briquettes) growing from ~32 in 2026 to 60\u201370 in 2035 (table in Mt).",
+    "facts": [
+     "P5",
+     "P1"
+    ],
+    "quotes": [
+     "Iron Ore \u2013 estimated production volumes (Mt) Product 2026 2027 2030+ 2035 Iron ore(1) ~335 325\u2013340 340\u2013360 \u2013 Agglomerates(2) ~32 32\u201336 \u2013 60\u201370",
+     "In the iron ore business, we seek to be the largest producer globally, leading the decarbonization of the steel industry, with the competitive costs and customer-centric flexibility."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2 risk factors",
+    "claim": "Iron ore and agglomerates growth depends on global carbon steel demand, iron ore prices, environmental and community permitting, and uninterrupted Northern System rail and port infrastructure.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Iron ore and iron ore pellets, which together accounted for 76.6% of our 2025 net operating revenue, are used to produce carbon steel.",
+     "Any interruption of the Caraj\u00e1s railroad or of the port of Ponta da Madeira could significantly impact our ability to sell our production from the Northern System.",
+     "Difficulties in obtaining or renewing permits may lead to construction delays, cost increases, and may adversely impact our production volumes."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P5 estimates table and P1 significant business changes",
+    "claim": "Nickel production is projected to grow from ~195 in 2026 to 210\u2013250 in 2030 (table in kt), supported by a February 2026 Thompson Nickel Belt consortium committing up to US$200 million while VBM retains an 18.9% stake and concentrate offtake.",
+    "facts": [
+     "P5",
+     "P1"
+    ],
+    "quotes": [
+     "Nickel ~195 185\u2013205 210\u2013250 \u2013 \u2013 \u2013 \u2013",
+     "The consortium has also committed to invest up to US$200 million to support the future development of nickel mining in the region.",
+     "Additionally, VBM entered into an offtake agreement for the nickel concentrate produced at the Thompson Mill, maintaining its strategic position as Canada\u2019s leading nickel producer."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1 and P2",
+    "claim": "Nickel growth requires closing the Thompson consortium under regulatory and government approvals expected by the end of 2026, sustained stainless and alloy steel demand, and resilience against scrap use and vertical backward integration.",
+    "facts": [
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "The completion of the transaction is subject to customary closing conditions, including regulatory and government approvals, and is expected to occur by the end of 2026.",
+     "Nickel, which accounted for 11.2% of our 2025 net operating revenue, is used mainly to produce stainless and alloy steels.",
+     "In addition, vertical backward integration of the steel and stainless-steel industries and the use of scrap could reduce the global seaborne trade of iron ore and primary nickel."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P5 estimates tables and P1 strategy",
+    "claim": "Vale projects cost and expense savings from Vale Pulse efficiency initiatives of 0.6 in 2026 and 1.0 in 2027 (table in US$ billion) and expects iron ore C1 cash cost to fall from ~23.5 in 2026 to ~20 in 2030+ (table in US$/t).",
+    "facts": [
+     "P5",
+     "P1"
+    ],
+    "quotes": [
+     "Gains from efficiency initiatives - Vale Pulse (US$ billion) Cost type 2026 2027 Costs and expenses 0.6 1.0",
+     "Iron Ore \u2013 production costs (US$/t) Cost type 2026 2027 2030+ Iron Ore C1 cash cost(1) ~23.5 22.0\u201323.5 ~20 All-in Iron Ore(2) ~61 58\u201364 ~50",
+     "We are advancing cost and CAPEX efficiency, ensuring stable and competitive operations by reinforcing our preventive safety culture to achieve industry-leading safety standards and accelerating the adoption of technologies that reduce environmental impacts and increase productivity, such as artificial intelligence, briquetting and circular mining."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P5 footnotes and P2 risk factors",
+    "claim": "Realizing projected cost reductions depends on macroeconomic assumptions including a USD/BRL rate of 5.50 and Brent of US$ 90/bbl, as well as containing currency swings, energy and freight expenses, and rising unit extraction costs as mines deepen.",
+    "facts": [
+     "P5",
+     "P2"
+    ],
+    "quotes": [
+     "Assumes a USD/BRL exchange rate of 5.50 and an average Brent price of US$ 90/bbl for the year, for 2027 and 2030+.",
+     "In addition, changing values of the Brazilian real, the Canadian dollar, the Chinese yuan and other currencies against the U.S. dollar affects our results since a relevant portion of our costs of goods sold is denominated in currencies other than the U.S. dollar, principally the real (47.6% in 2025) and the Canadian dollar (3.2% in 2025), while our revenues are mostly U.S. dollar denominated.",
+     "As a result, over time, we usually experience rising unit extraction costs with respect to each mine, or we may need to make additional investments, including adaptation or construction of processing plants and expansion or construction of tailings dams."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F3 cash flow statement and P2",
+    "claim": "Vale funds expansion and asset maintenance through capital reinvestment, recording outflows for property, plant, equipment, and intangibles of (6,006) in 2025, (6,447) in 2024, and (5,920) in 2023 (table in millions) from operating cash flows of 8,801 in 2025 (table in millions).",
+    "facts": [
+     "F3",
+     "P2"
+    ],
+    "quotes": [
+     "Acquisition of property, plant and equipment and intangible assets | (6,006) | (6,447) | (5,920)",
+     "Net cash generated by operating activities | 8,801 | 9,366 | 13,165",
+     "We are investing to maintain and further increase our production and logistics capabilities."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2 and F3",
+    "claim": "Sustaining capital investment and long-term production requires adequate commodity-price cash flows alongside Brumadinho, Samarco, and dam de-characterization disbursements and successful mineral exploration to replenish depleted reserves.",
+    "facts": [
+     "P2",
+     "F3"
+    ],
+    "quotes": [
+     "A decline in the prices of our products may adversely affect our future cash flows, credit ratings and our ability to secure financing at attractive rates.",
+     "It may also negatively affect our ability to fund our capital investments, including disbursements required to remediate and compensate damages resulting from the dam failures in Brumadinho and Mariana, and provide the financial assurances required to obtain licenses in certain jurisdictions, pay dividends and comply with the financial covenants in some of our long-term debt instruments.",
+     "If we do not develop new mineral resources and reserves, we will not be able to sustain our current level of production beyond the remaining lives of our existing mines."
+    ],
+    "support": "supported"
+   }
+  ],
+  "material_events": [
+   {
+    "basis": "stated in [F2] Consolidated Income Statement",
+    "claim": "For the year ended Dec. 31, 2025, Vale recorded net impairment and result on disposals of non-current assets of (4,599) (table in USD millions).",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [
+     "Impairment and result on disposals of non-current assets, net | (4,599) | 301 | (266)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in [P1] Form 20-F Item 4",
+    "claim": "In September 2025, Vale completed the sale of a 70% interest in Alian\u00e7a Energia to Global Infrastructure Partners for US$871 million and recognized an aggregate loss of US$206 million.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "In September 2025, we completed the sale of a 70% interest in Alian\u00e7a Energia to Global Infrastructure Partners (GIP), for an amount of US$871 million, comprised by a cash inflow of US$1,006 million, net of a reduction of US$135 million in the remaining investment in Alian\u00e7a Energia due to a loan assumed by the investee in the context of the transaction.",
+     "As a result, Alian\u00e7a Energia became an associate, and we recognized an aggregate loss of US$206 million in our income statement for the year ended December 31, 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in [P1] Form 20-F Item 4",
+    "claim": "In February 2025, Vale launched the Novo Caraj\u00e1s Program to optimize iron ore production and accelerate copper production growth in the Caraj\u00e1s region.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "In February 2025, we launched the Novo Caraj\u00e1s Program."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in [P1] Form 20-F Item 4",
+    "claim": "In February 2026, VBM entered into an agreement to form a Thompson Nickel Belt ownership consortium in which partners will hold an 81.1% interest, VBM will retain an 18.9% minority stake, and the consortium committed up to US$200 million, subject to closing conditions.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "In February 2026, VBM entered into an agreement with Exiro Minerals Corporation, Orion Resources Partners, and the Canada Growth Fund to establish a new ownership consortium for the Thompson Nickel Belt, in Manitoba, Canada.",
+     "Under the agreement, the partners will form a new company in which Exiro, Orion, with the Canada Growth Fund will collectively hold an 81.1% interest, and VBM will retain an 18.9% minority stake.",
+     "The consortium has also committed to invest up to US$200 million to support the future development of nickel mining in the region.",
+     "The completion of the transaction is subject to customary closing conditions, including regulatory and government approvals, and is expected to occur by the end of 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in [P7] Form 6-K press release",
+    "claim": "On November 23, 2026, Vale announced that it will partially resume operations at the Viga Mine following judicial and regulatory authorizations, without affecting its current iron ore production guidance.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "Vale announces partial resumption of operations at the Viga mine Rio de Janeiro, November 23, 2026 \u2013 Further to the press release disclosed on September 23, 2026, Vale S.A. (\u201cVale\u201d or the \u201cCompany\u201d) informs that it will partially resume operations at the Viga Mine, in Congonhas, Minas Gerais.",
+     "The partial resumption does not affect the Company\u2019s current iron ore production guidance."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in [P5] Form 6-K press release",
+    "claim": "On December 1st, 2026, Vale formally released an update to its multi-year production volume, production cost, efficiency gain, and EBITDA sensitivity estimates.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Press Release Vale informs on estimates update Rio de Janeiro, December 1st, 2026 \u2013 Vale S.A. (\u201cVale\u201d or the \u201cCompany\u201d) informs that it has updated the estimates mentioned below, which should be considered as described below."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in [P2] Form 20-F Item 3.D and [F3] Consolidated Statement of Cash Flows",
+    "claim": "Vale's dam in Brumadinho failed in 2019, causing fatalities and severe personal, property, and environmental damages, with related payments of (874) (table in USD millions) in the period ended Dec. 31, 2025.",
+    "facts": [
+     "P2",
+     "F3"
+    ],
+    "quotes": [
+     "The failure of our dam in Brumadinho in 2019 and the failure of Samarco\u2019s tailings dam in Mariana in 2015 have caused fatalities and severe personal, property and environmental damages.",
+     "Payments related to the Brumadinho event | (874) | (909) | (1,330)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in [P2] Form 20-F Item 3.D and [F3] Consolidated Statement of Cash Flows",
+    "claim": "Samarco's tailings dam in Mariana failed in 2015, causing fatalities and severe personal, property, and environmental damages, with related payments of (2,298) (table in USD millions) in the period ended Dec. 31, 2025.",
+    "facts": [
+     "P2",
+     "F3"
+    ],
+    "quotes": [
+     "The failure of our dam in Brumadinho in 2019 and the failure of Samarco\u2019s tailings dam in Mariana in 2015 have caused fatalities and severe personal, property and environmental damages.",
+     "Payments related to the Samarco dam failure | (2,298) | (808) | (553)"
+    ],
+    "support": "supported"
+   }
+  ],
+  "risks": [
+   {
+    "basis": "Stated in the 20-F Risk Factors, Business Overview, balance sheet, and cash flow statement.",
+    "claim": "Tailings dam collapse risks and complex dam de-characterization works extending to 2035 expose Vale to severe damages and expenditures.",
+    "facts": [
+     "P2",
+     "P1",
+     "F1",
+     "F3"
+    ],
+    "quotes": [
+     "Some of our tailing\u2019s storage facilities were built using the upstream raising method, which may present higher stability risks, especially related to liquefaction.",
+     "The elimination of 100% of the dams in the de-characterization program is expected to be achieved by 2035, given the technical characteristics of the dams, such as volumes of tailings contained.",
+     "We also own and operate upstream-raised dams outside Brazil, which are not part of the current de-characterization program.",
+     "In 2025, 81% of our production did not generate tailings that were disposed of in dams, aligned with our strategy to achieve a positive future for nature through circularity initiatives."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 20-F Risk Factors, Business Overview, December 1, 2026 Form 6-K estimates update, and cash flow statement.",
+    "claim": "Revenue is heavily concentrated in iron ore and pellets at 76.6% of 2025 net operating revenue, where a US$1 per dmt price decline would have reduced 2025 operating income by approximately US$290 million.",
+    "facts": [
+     "P2",
+     "P1",
+     "P5",
+     "F3"
+    ],
+    "quotes": [
+     "Iron ore and iron ore pellets, which together accounted for 76.6% of our 2025 net operating revenue, are used to produce carbon steel.",
+     "For example, a price reduction of US$1 per dry metric ton unit (dmt) in the average iron ore price would have reduced our operating income for the year ended December 31, 2025, by approximately US$290 million.",
+     "The price of our products could be subject to volatility in 2026 in case of a slower growth of the global economy."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 20-F Risk Factors, Business Overview, and November 23, 2026 Form 6-K.",
+    "claim": "Stricter social, environmental, health and safety, and concession rules can delay permits, restrict mining plans, raise costs, or force asset and reserve write-downs.",
+    "facts": [
+     "P2",
+     "P7",
+     "P1"
+    ],
+    "quotes": [
+     "Difficulties in obtaining or renewing permits may lead to construction delays, cost increases, and may adversely impact our production volumes.",
+     "Some of our mining concessions are subject to fixed expiration dates and might only be renewed a limited number of times for a limited period.",
+     "The partial resumption does not affect the Company\u2019s current iron ore production guidance."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 20-F Risk Factors and Business Overview.",
+    "claim": "Substantially all Northern System iron ore depends on single-line rail, port channel, and conveyor bottlenecks whose failure or operational interruption would disrupt sales.",
+    "facts": [
+     "P2",
+     "P1"
+    ],
+    "quotes": [
+     "Any interruption of the Caraj\u00e1s railroad or of the port of Ponta da Madeira could significantly impact our ability to sell our production from the Northern System.",
+     "With respect to the Caraj\u00e1s railroad, there is particular risk of interruption at the bridge over the Tocantins River, in which the trains run on a single line railway.",
+     "Also, any failure or interruption of our long-distance conveyor belt used to transport our iron ore production from the S11D mine to the beneficiation plant, could adversely impact our operations at the S11D mine."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 20-F Risk Factors and Business Overview.",
+    "claim": "Currency mismatches and cost concentration\u2014with 47.6% of 2025 cost of goods sold in Brazilian reais and 20.0% in freight\u2014expose Vale's margins and debt to FX and input-cost shocks.",
+    "facts": [
+     "P2",
+     "P1"
+    ],
+    "quotes": [
+     "We expect currency fluctuations to continue to affect our financial income, expense and cash flow generation.",
+     "Cost of freight is a significant component of our cost of production, representing 20.0% of our total cost of goods sold in 2025.",
+     "We face the risk of energy shortages in the countries where we have operations and projects, due to stress of infrastructure, high demand or weather conditions, such as floods or droughts."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 20-F Consolidated Financial Statements and Risk Factors.",
+    "claim": "Non-current asset impairments of (4,599) (table in millions) in 2025 drove net income down to 1,983 (table in millions) while non-current loans and borrowings rose to 17,616 (table in millions).",
+    "facts": [
+     "F1",
+     "F2",
+     "F3",
+     "P2"
+    ],
+    "quotes": [
+     "Impairment and result on disposals of non-current assets, net | (4,599) | 301 | (266)",
+     "Loans and borrowings | 17,616 | 13,772",
+     "A decline in the prices of our products may adversely affect our future cash flows, credit ratings and our ability to secure financing at attractive rates."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 20-F Risk Factors, Business Overview, and December 1, 2026 Form 6-K.",
+    "claim": "Mineral reserve depletion, declining grades at aging mines, and project execution hurdles can raise unit extraction costs and prevent sustaining production levels.",
+    "facts": [
+     "P2",
+     "P1",
+     "P5"
+    ],
+    "quotes": [
+     "If we do not develop new mineral resources and reserves, we will not be able to sustain our current level of production beyond the remaining lives of our existing mines.",
+     "Several of our mines have been operating for long periods, and we will likely experience rising extraction costs per unit in the future at these operations in particular.",
+     "We may face issues such as inappropriate design and engineering, poor execution, commissioning delays, a slower ramp-up to design, or failure to achieve design outputs."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 20-F Risk Factors.",
+    "claim": "Vale may lack adequate or available insurance coverage for dam breaches, environmental damages, hazardous spills, or business interruptions, leaving losses self-insured.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "The insurance we maintain against risks that are typical in our business may not provide adequate coverage.",
+     "Insurance against some risks (including liabilities for environmental damages, damages resulting from dams\u2019 breaches, spills or leakage of hazardous substances and interruption of certain business activities) may not be available at a reasonable cost, or at all.",
+     "As a result, accidents or other negative developments involving our mining, production or transportation facilities may not be covered by insurance and could have a material adverse effect on our operations."
+    ],
+    "support": "supported"
+   }
+  ],
+  "thesis_change": [
+   {
+    "basis": "Stated directly in the Form 6-K estimates update table in P5, with no items effective after the prior analysis.",
+    "claim": "With no newer evidence after the prior analysis, Vale continues to estimate copper production increasing from ~380 in 2026 to ~1,000 in 2040 and copper equivalent output rising from ~530 in 2026 to ~1,600 in 2040 (table in kt).",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Copper and Nickel \u2013 estimated production volumes (kt) Product 2026 2027 2030 2032 2035 2036 2040 Copper ~380 385\u2013405 450\u2013500 ~550 ~700 ~800 ~1,000 Copper equivalent (1) ~530 - - ~800 - ~1,100 ~1,600"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1 and P5 that VBM operates the segment and CuEq uses analyst consensus prices; the self-funding claim from the earlier news item is absent from this packet.",
+    "claim": "The packet includes Vale Base Metals segment descriptions and long-term analyst consensus metal prices for CuEq calculations, but provides no evidence that the growth pipeline will remain self-funded without outside money.",
+    "facts": [
+     "P1",
+     "P5"
+    ],
+    "quotes": [
+     "The Vale Base Metals segment is operated by our subsidiary Vale Base Metals Limited and its subsidiaries (VBM), and comprises the production of nickel, copper, and their respective by-products.",
+     "CuEq production is calculated based on long-term analyst consensus: copper at US$ 11,600/t; nickel at US$ 17,890/t; cobalt at US$ 43,325/t; gold at US$ 3,775/oz; silver at US$ 50/oz; platinum at US$ 1,655/oz; palladium at US$ 1,215/oz."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in the Form 6-K estimates update table in P5, with no items effective after the prior analysis.",
+    "claim": "With no newer evidence, Vale continues to estimate nickel production rising from ~195 in 2026 to 210\u2013250 in 2030 (table in kt).",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Copper and Nickel \u2013 estimated production volumes (kt) Product 2026 2027 2030 2032 2035 2036 2040",
+     "Nickel ~195 185\u2013205 210\u2013250 \u2013 \u2013 \u2013 \u2013"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in the Form 6-K all-in production costs table and footnotes in P5, with no items effective after the prior analysis.",
+    "claim": "With no newer evidence, Vale's 2027 all-in production cost estimates remain 1.500\u20132.000 for copper and 10.000\u201311.500 for nickel (table in \u2018000 US$/t), assuming average prices of US$ 3,500/troy ounce for gold and US$ 12,000/t for copper.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Copper and Nickel \u2013 all-in production costs (\u2018000 US$/t) Product 2026 2027 Copper(1) ~0.200 1.500\u20132.000 Nickel(2) ~11.500 10.000\u201311.500",
+     "(1) Assumes an average gold price of US$ 3,500/troy ounce for 2027.",
+     "(2) Assumes an average copper price of US$ 12,000/t, gold of US$ 3,500/troy ounce, platinum of US$ 1,912/troy ounce, palladium of US$ 1,423/troy ounce and cobalt of US$ 51,919/tonne for 2027."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Agglomerates volumes are stated in P5; the earlier point's global pellet demand growth assumption is not present in any packet item.",
+    "claim": "Vale estimates agglomerates production (pellets and briquettes) of ~32 in 2026 and 60\u201370 in 2035 (table in Mt), while global pellet demand growth projections are absent from this packet and no newer evidence exists.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Iron Ore \u2013 estimated production volumes (Mt) Product 2026 2027 2030+ 2035 Iron ore(1) ~335 325\u2013340 340\u2013360 \u2013 Agglomerates(2) ~32 32\u201336 \u2013 60\u201370",
+     "Includes pellets and briquettes."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1 and P5 regarding steel decarbonization and agglomerates; the pellet demand and seaborne contraction figures from the earlier news item are absent from this packet.",
+    "claim": "While Vale states an ambition to lead steel industry decarbonization and includes pellets and briquettes in its agglomerates projections, the packet contains no evidence on pellet demand growth or shrinking global seaborne iron ore demand.",
+    "facts": [
+     "P1",
+     "P5"
+    ],
+    "quotes": [
+     "In the iron ore business, we seek to be the largest producer globally, leading the decarbonization of the steel industry, with the competitive costs and customer-centric flexibility.",
+     "Includes pellets and briquettes."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in the Form 6-K estimates update table in P5, with no items effective after the prior analysis.",
+    "claim": "With no newer evidence, Vale continues to estimate iron ore production at ~335 in 2026, 325\u2013340 in 2027, and 340\u2013360 in 2030+ (table in Mt).",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Iron Ore \u2013 estimated production volumes (Mt) Product 2026 2027 2030+ 2035 Iron ore(1) ~335 325\u2013340 340\u2013360 \u2013"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "General price risk and EBITDA sensitivity scenarios are stated in P2 and P5; the specific market-balance figures from the earlier news item are absent from this packet.",
+    "claim": "The packet notes supply-and-demand sensitivity in global metal prices and shows price-sensitive EBITDA scenarios, but provides no evidence on Chinese or global seaborne demand contractions, Simandou supply, or market-balancing prices.",
+    "facts": [
+     "P2",
+     "P5"
+    ],
+    "quotes": [
+     "Global prices for metals are subject to significant fluctuations and are affected by many factors, including actual and expected global macroeconomic and political conditions, regional and sectorial factors, levels of supply and demand, the availability and cost of substitutes, inventory levels, technological developments, regulatory and international trade matters, investments by commodity funds and others and actions of participants in the commodity markets.",
+     "Price-sensitive EBITDA generation in 2032(1) Iron ore price 90 95 100"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in the Form 6-K Vale Pulse and iron ore cost tables in P5, with no items effective after the prior analysis.",
+    "claim": "With no newer evidence, Vale continues to project Vale Pulse cost and expense gains of 0.6 in 2026 and 1.0 in 2027 (table in US$ billion), iron ore C1 cash costs declining from ~23.5 in 2026 to ~20 in 2030+ (table in US$/t), and all-in iron ore costs falling from ~61 to ~50 (table in US$/t).",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Gains from efficiency initiatives - Vale Pulse (US$ billion) Cost type 2026 2027 Costs and expenses 0.6 1.0",
+     "Iron Ore \u2013 production costs (US$/t) Cost type 2026 2027 2030+ Iron Ore C1 cash cost(1) ~23.5 22.0\u201323.5 ~20 All-in Iron Ore(2) ~61 58\u201364 ~50"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in the footnotes to the iron ore cost and Vale Pulse tables in P5, with no items effective after the prior analysis.",
+    "claim": "With no newer evidence, Vale's 2027 and 2030+ iron ore cost estimates and Vale Pulse efficiency targets continue to assume a USD/BRL exchange rate of 5.50, and iron ore costs also assume an average Brent price of US$ 90/bbl.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Assumes a USD/BRL exchange rate of 5.50 and an average Brent price of US$ 90/bbl for the year, for 2027 and 2030+.",
+     "Assumes a USD/BRL exchange rate of 5.50."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2 regarding 2025 freight share of COGS and vessel fleet; the per-tonne and avoided-cost figures from the earlier news item are absent from this packet.",
+    "claim": "The packet states that freight represented 20.0% of total cost of goods sold in 2025 and relies on dedicated and spot-chartered vessels, but provides no evidence on per-tonne freight costs, spot benchmarks, or avoided costs.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Cost of freight is a significant component of our cost of production, representing 20.0% of our total cost of goods sold in 2025.",
+     "To fulfill our freight needs, we rely on a fleet of dedicated vessels, which protect us from most of the volatility of the freight market, and on vessels chartered on the spot market."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2 regarding dedicated and spot-chartered vessels; the shipping coverage percentages and dry bulk market outlook from the earlier news item are absent from this packet.",
+    "claim": "The packet notes Vale relies on a fleet of dedicated vessels and spot-chartered vessels to meet freight needs, but provides no evidence on dry bulk market tightness or percentage shipping contract coverage.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "To fulfill our freight needs, we rely on a fleet of dedicated vessels, which protect us from most of the volatility of the freight market, and on vessels chartered on the spot market."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in the 2025 cash flow statement in F3 and cash-flow funding risk disclosure in P2, with no items effective after the prior analysis.",
+    "claim": "With no newer evidence, 2025 net cash generated by operating activities was 8,801 against capital expenditures of (6,006) and remediation outflows of (874) for Brumadinho, (378) for dam de-characterization, and (2,298) for Samarco (tables in millions).",
+    "facts": [
+     "F3",
+     "P2"
+    ],
+    "quotes": [
+     "Net cash generated by operating activities | 8,801 | 9,366 | 13,165",
+     "Acquisition of property, plant and equipment and intangible assets | (6,006) | (6,447) | (5,920)",
+     "Payments related to the Brumadinho event | (874) | (909) | (1,330)",
+     "Payments related to de-characterization of dams | (378) | (533) | (458)",
+     "Payments related to the Samarco dam failure | (2,298) | (808) | (553)",
+     "It may also negatively affect our ability to fund our capital investments, including disbursements required to remediate and compensate damages resulting from the dam failures in Brumadinho and Mariana, and provide the financial assurances required to obtain licenses in certain jurisdictions, pay dividends and comply with the financial covenants in some of our long-term debt instruments."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2 regarding steel-driven iron ore demand; the seaborne demand and supply figures from the earlier news item are absent from this packet.",
+    "claim": "The packet states that demand for Vale's iron ore depends on global steel demand, but contains no forecasts of global seaborne iron ore demand, Chinese demand changes, or new project supply.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Demand for our iron ore and nickel products depends on global demand for steel."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in P6 forward-looking risk factors and P5 all-in cost table, with no items effective after the prior analysis.",
+    "claim": "With no newer evidence, Vale continues to face cyclical mining and metals prices tied to global industrial production while estimating copper all-in production costs rising from ~0.200 in 2026 to 1.500\u20132.000 in 2027 (table in \u2018000 US$/t).",
+    "facts": [
+     "P5",
+     "P6"
+    ],
+    "quotes": [
+     "These risks and uncertainties include factors related to the following: (a) the countries where we operate, especially Brazil and Canada; (b) the global economy; (c) the capital markets; (d) the mining and metals prices and their dependence on global industrial production, which is cyclical by nature; and (e) global competition in the markets in which Vale operates.",
+     "Copper and Nickel \u2013 all-in production costs (\u2018000 US$/t) Product 2026 2027 Copper(1) ~0.200 1.500\u20132.000"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in the 2025 balance sheet in F1 and cash flow statement in F3, with no items effective after the prior analysis.",
+    "claim": "With no newer evidence, Vale's 2025 financial statements continue to show 758 current and 1,153 non-current liabilities for Brumadinho, 868 current and 5,294 non-current for dam de-characterization, and cash outflows of (2,298) for Samarco, (874) for Brumadinho, and (378) for dam de-characterization (tables in millions).",
+    "facts": [
+     "F1",
+     "F3"
+    ],
+    "quotes": [
+     "Liabilities related to Brumadinho | 758 | 714",
+     "Liabilities related to Brumadinho | 1,153 | 1,256",
+     "De-characterization of dams and asset retirement obligations | 868 | 833",
+     "De-characterization of dams and asset retirement obligations | 5,294 | 4,930",
+     "Payments related to the Samarco dam failure | (2,298) | (808) | (553)",
+     "Payments related to the Brumadinho event | (874) | (909) | (1,330)",
+     "Payments related to de-characterization of dams | (378) | (533) | (458)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in P6 risk language and P7 Viga Mine resumption release, with no items effective after the prior analysis.",
+    "claim": "With no newer evidence, Vale remains exposed to country conditions in Brazil and Canada, with the Viga Mine's partial resumption authorized by Minas Gerais judicial, prosecutorial, and environmental agencies subject to applicable conditions.",
+    "facts": [
+     "P6",
+     "P7"
+    ],
+    "quotes": [
+     "These risks and uncertainties include factors related to the following: (a) the countries where we operate, especially Brazil and Canada; (b) the global economy; (c) the capital markets; (d) the mining and metals prices and their dependence on global industrial production, which is cyclical by nature; and (e) global competition in the markets in which Vale operates.",
+     "The resumption was authorized by the Judiciary of the State of Minas Gerais, with the consent of the Federal Public Prosecutor\u2019s Office (MPF) and based on the authorizations granted by the National Mining Agency (ANM) and the Minas Gerais State Secretariat for Environment and Sustainable Development (SEMAD).",
+     "Operations will resume in compliance with the other applicable conditions."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in the 2025 balance sheet in F1 and income statement in F2, with no items effective after the prior analysis.",
+    "claim": "With no newer evidence, non-current loans and borrowings increased from 13,772 to 17,616 while impairment and disposal losses of (4,599), financial expenses of (1,647), and income taxes of (2,670) accompanied net income falling from 5,975 to 1,983 (tables in millions).",
+    "facts": [
+     "F1",
+     "F2"
+    ],
+    "quotes": [
+     "Loans and borrowings | 17,616 | 13,772",
+     "Impairment and result on disposals of non-current assets, net | (4,599) | 301 | (266)",
+     "Financial expenses | (1,647) | (1,473) | (1,459)",
+     "Income taxes | (2,670) | (721) | (3,046)",
+     "Net income | 1,983 | 5,975 | 8,105"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2 regarding freight fleet and spot exposure; the dry bulk market outlook and per-tonne freight cost figures from the earlier news item are absent from this packet.",
+    "claim": "The packet notes freight exposure through dedicated and spot-chartered vessels, but provides no evidence on future dry bulk tightness, Guinea exports, capesize fleet growth, or per-tonne freight costs.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Cost of freight is a significant component of our cost of production, representing 20.0% of our total cost of goods sold in 2025.",
+     "To fulfill our freight needs, we rely on a fleet of dedicated vessels, which protect us from most of the volatility of the freight market, and on vessels chartered on the spot market."
+    ],
+    "support": "supported"
+   }
+  ],
+  "unresolved_questions": [
+   {
+    "basis": "Stated in F2 and P1; Item 5 MD&A and the financial statement notes are absent from the packet.",
+    "claim": "Which asset write-downs or disposals explain the (4,599) net impairment and disposal loss (table in millions) in 2025 beyond the US$206 million loss on Alian\u00e7a Energia?",
+    "facts": [
+     "F2",
+     "P1"
+    ],
+    "quotes": [
+     "Impairment and result on disposals of non-current assets, net | (4,599) | 301 | (266)",
+     "As a result, Alian\u00e7a Energia became an associate, and we recognized an aggregate loss of US$206 million in our income statement for the year ended December 31, 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in F1 and F2; the effective tax rate reconciliation and deferred tax footnote are absent from the packet.",
+    "claim": "Why did income taxes rise to (2,670) on 4,653 of income before income taxes in 2025 while deferred income tax assets fell from 8,244 to 6,318 (tables in millions)?",
+    "facts": [
+     "F1",
+     "F2"
+    ],
+    "quotes": [
+     "Income before income taxes | 4,653 | 6,696 | 11,151",
+     "Income taxes | (2,670) | (721) | (3,046)",
+     "Deferred income taxes | 6,318 | 8,244"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in F1, F3, and P2; the remediation section and provision maturity footnotes are not in the packet.",
+    "claim": "What are the future cash payment schedules and potential unrecorded costs for Samarco, Brumadinho, and dam de-characterization after payments related to the Samarco dam failure reached (2,298) in 2025 (table in millions)?",
+    "facts": [
+     "F1",
+     "F3",
+     "P2"
+    ],
+    "quotes": [
+     "Payments related to the Samarco dam failure | (2,298) | (808) | (553)",
+     "The entire environmental consequences of the dam failure in Brumadinho and Mariana remain uncertain, and additional damages may be identified in the future.",
+     "De-characterization of dams and asset retirement obligations | 5,294 | 4,930"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in F1 and F3; debt maturity tables and dividend declaration details are absent from the packet.",
+    "claim": "What are the maturity schedule, interest rates, and currency mix for non-current loans and borrowings of 17,616 and why did dividends payable rise to 2,651 in 2025 (tables in millions)?",
+    "facts": [
+     "F1",
+     "F3"
+    ],
+    "quotes": [
+     "Loans and borrowings | 17,616 | 13,772",
+     "Dividends payable | 2,651 | 330",
+     "Loans and borrowings from third parties | 4,718 | 4,855 | 1,950"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3; the filing text in the packet contains only the Form 6-K cover and signature page without interim financial statements.",
+    "claim": "What were Vale's financial results, cash flows, and balance sheet figures in the October 2026 interim report?",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Date: October 30, 2026 | Director of Investor Relations"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1; no subsequent closing disclosure appears in the later 2026 Form 6-K filings in the packet.",
+    "claim": "Has the Thompson Nickel Belt consortium transaction closed, and what consideration or accounting impact results from VBM retaining an 18.9% minority stake?",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Under the agreement, the partners will form a new company in which Exiro, Orion, with the Canada Growth Fund will collectively hold an 81.1% interest, and VBM will retain an 18.9% minority stake.",
+     "The completion of the transaction is subject to customary closing conditions, including regulatory and government approvals, and is expected to occur by the end of 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P4, P5, and P6; P4 contains only the Form 6-K cover and signature page and the end of P5 is omitted from the packet.",
+    "claim": "What capital expenditure guidance, capital allocation targets, and other estimates were disclosed at Vale Day 2026 beyond the production, unit cost, and 2032 EBITDA tables?",
+    "facts": [
+     "P4",
+     "P5",
+     "P6"
+    ],
+    "quotes": [
+     "Press Release Vale informs about Vale Day 2026 Rio de Janeiro, November 24, 2026 - Vale S.A. (\"Vale\") informs that its annual meeting with capital market participants will be held in New York, USA, on December 1st, 2026.",
+     "Press Release Vale informs on estimates update Rio de Janeiro, December 1st, 2026 \u2013 Vale S.A. (\u201cVale\u201d or the \u201cCompany\u201d) informs that it has updated the estimates mentioned below, which should be considered as described below.",
+     "Date: December 1, 2026 | Director of Investor Relations"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P7; neither the referenced September 23, 2026 release nor the underlying judicial and regulatory conditions are in the packet.",
+    "claim": "What caused the prior suspension at the Viga Mine, how much capacity remains halted, and what applicable conditions govern full resumption?",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "Vale announces partial resumption of operations at the Viga mine Rio de Janeiro, November 23, 2026 \u2013 Further to the press release disclosed on September 23, 2026, Vale S.A. (\u201cVale\u201d or the \u201cCompany\u201d) informs that it will partially resume operations at the Viga Mine, in Congonhas, Minas Gerais.",
+     "Operations will resume in compliance with the other applicable conditions.",
+     "The partial resumption does not affect the Company\u2019s current iron ore production guidance."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in S0, F2, and F3; share counts and per-share figures are absent from the financial statement tables in the packet.",
+    "claim": "What are Vale's basic and diluted share counts and ending shares outstanding following the (409) share buyback program in 2025 (table in millions)?",
+    "facts": [
+     "S0",
+     "F2",
+     "F3"
+    ],
+    "quotes": [
+     "Shares buyback program | (409) | (2,714)",
+     "Net income attributable to Vale S.A.'s shareholders | $ 2,352 | $ 6,166 | $ 7,983",
+     "marketCap: 43536461271"
+    ],
+    "support": "supported"
+   }
+  ]
+ },
  "ticker": "VALE",
  "under_review": null,
  "valuation": null,
  "valued": false,
  "verdict": "NO_CALL",
- "verdict_reason": "pipeline error: FetchFailed: fetch failed: status=None https://data.sec.gov/api/xbrl/companyfacts/CIK0000917851.json TimeoutError: The read operation timed out"
+ "verdict_reason": "some filed figures are years older than the latest annual report"
 }
