@@ -1,73 +1,78 @@
 {
- "alpha_pts": 13.756091740444475,
+ "alpha_pts": 7.450044211725608,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
- "claims": 79,
- "claims_supported": 78,
- "date": "2026-11-16T09:54:07Z",
+ "based_on": {
+  "accepted": "2026-10-29T20:17:56.000Z",
+  "accepted_utc": "2026-10-30T00:17:56Z",
+  "accession": "0000891166-26-000094",
+  "decision_time": "2026-12-07T08:14:56Z",
+  "form": "10-Q",
+  "period": "2026-09-30"
+ },
+ "claims": 102,
+ "claims_supported": 101,
+ "date": "2026-12-07T08:14:56Z",
  "decided": {
   "flags": [
    "run 1000: base_year_not_representative",
-   "run 1000: confidence_low",
-   "run 1000: quotes_verified: 10 of 11",
+   "run 1000: quotes_verified: 14 of 14",
    "run 3000: base_year_not_representative",
-   "run 3000: confidence_low",
-   "run 3000: quotes_verified: 11 of 11"
+   "run 3000: quotes_verified: 15 of 15"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "roe 0.1727, growth 0.0375, r 0.0936, F 10",
+  "old_defaults_inputs": "roe 0.1727, growth 0.0375, r 0.0927, F 10",
   "route": "financial",
-  "run_gap": 0.10264174310867052,
+  "run_gap": 0.10095422629247659,
   "runs": {
    "1000": {
-    "confidence": "low",
+    "confidence": "medium",
     "diagnostics": {
-     "equity_value": 1750927507.770502,
-     "implied_pb": 3.436827801381062,
-     "seam_ratio": 1.1240625000000009,
-     "tv_share": 0.5264983972015711
+     "equity_value": 1424691176.8478909,
+     "implied_pb": 2.808715883538308,
+     "seam_ratio": 1.056592105263158,
+     "tv_share": 0.46431532100239653
     },
     "flags": [
      "base_year_not_representative",
-     "confidence_low",
-     "quotes_verified: 10 of 11"
+     "quotes_verified: 14 of 14"
     ],
     "inputs": {
      "book_growth": [
       0.22,
-      0.19,
       0.14,
-      0.11,
-      0.09
+      0.1,
+      0.08,
+      0.065
      ],
      "fade_years": 10,
-     "long_run_roe": 0.14,
+     "long_run_roe": 0.125,
      "roe": [
-      0.38,
-      0.28,
-      0.22,
-      0.19,
-      0.17
+      0.36,
+      0.26,
+      0.21,
+      0.18,
+      0.16
      ],
-     "terminal_growth": 0.035
+     "terminal_growth": 0.0375
     },
-    "old_defaults_inputs": "roe 0.1727, growth 0.0375, r 0.0936, F 10",
+    "old_defaults_inputs": "roe 0.1727, growth 0.0375, r 0.0927, F 10",
     "prior_read_claims": {
      "dropped_unsupported": 1,
-     "kept": 78
+     "kept": 101
     },
     "ranges": {
      "book_growth_y3": [
-      0.08,
-      0.19
+      0.04,
+      0.15
      ],
      "long_run_roe": [
-      0.1,
-      0.17
+      0.09,
+      0.16
      ],
      "terminal_growth": [
-      0.025,
-      0.045
+      0.02,
+      0.05
      ]
     },
     "reasons": {
@@ -75,39 +80,25 @@
       "quotes": [
        {
         "id": "F3",
-        "quote": "Common stock dividend | (13,804) | (13,813)"
-       },
-       {
-        "id": "F3",
         "quote": "Purchases of treasury stock inclusive of excise taxes paid | (19,179) | (15,501)"
        },
        {
-        "id": "F1",
-        "quote": "Accumulated other comprehensive income (loss), net of taxes | (69,938) | (26,151)"
+        "id": "P7",
+        "quote": "declared a regular quarterly cash dividend of 16 cents per share of common stock and a special cash dividend of 13 cents per share of common stock"
        },
        {
-        "id": "P7",
-        "quote": "total dividends declared in 2026 to 77 cents per share of common stock"
+        "id": "P6",
+        "quote": "Direct premiums written of $608.9 million, up 2.7% from the prior year quarter"
        }
       ],
-      "quotes_given": 4,
-      "why": "Dividends of about $13.8M and buybacks of $19.2M over nine months are small against earnings, so equity grows nearly at ROE less a modest payout. Year 1 also carries a $44M AOCI drag from unrealised investment losses. Growth slows as ROE falls and payouts, including special dividends, rise."
+      "quotes_given": 3,
+      "why": "Year 1 book growth of 22% incorporates 9M 2026 equity gains dampened by higher unrealized AFS losses in AOCI, $19.2 million of buybacks, and $0.77 per share of 2026 declared dividends (including the November special dividend). In Years 2-5, single-digit premium growth lets UVE pay out roughly half of earnings through dividends and buybacks while retaining the rest to back non-Florida expansion."
      },
      "fade_years": {
       "quotes": [
        {
         "id": "P3",
-        "quote": "In both 2024 and 2025, the Insurance Entities filed and gained regulatory approval of statewide average rate decreases for their homeowners\u2019 insurance programs."
-       }
-      ],
-      "quotes_given": 1,
-      "why": "Insurance pricing cycles and rising competition from new Florida entrants mean the excess returns should erode over roughly a decade, not instantly."
-     },
-     "long_run_roe": {
-      "quotes": [
-       {
-        "id": "P2",
-        "quote": "Because of the exposure of our property and casualty business to catastrophic events, our operating results and financial condition have varied significantly from one period to the next"
+        "quote": "In addition, a reported 17 new insurers have entered the Florida market in recent years."
        },
        {
         "id": "P3",
@@ -115,192 +106,17 @@
        }
       ],
       "quotes_given": 2,
-      "why": "A Florida-concentrated homeowners insurer with heavy reinsurance costs and hurricane volatility should earn a mid-teens ROE through the cycle, well below today's 30-plus%. The record shows swings from -5% to 49%."
-     },
-     "roe": {
-      "quotes": [
-       {
-        "id": "P6",
-        "quote": "claims activity to date has been less significant than initially anticipated"
-       },
-       {
-        "id": "P4",
-        "quote": "In Florida, market improvements due to statutory reforms in 2022 have resulted in increased competition and are moderating or reducing pricing."
-       }
-      ],
-      "quotes_given": 3,
-      "why": "Year 1 (2026) is mostly known: 9-month net income is $166.0M on $551.0M opening equity, and Q4 faces only a modest Hurricane Isaias hit. After that, ROE fades as Florida rates fall, competition rises and catastrophe loads return toward normal."
-     },
-     "terminal_growth": {
-      "quotes": [
-       {
-        "id": "REC",
-        "quote": "long-run nominal growth anchor g_anchor 0.0375"
-       }
-      ],
-      "quotes_given": 1,
-      "why": "Long-run growth should be close to the nominal anchor of about 3.75%, supported by insured-value growth and non-Florida expansion. I set it slightly below the anchor because the Florida market is mature and competitive."
-     }
-    },
-    "risks": [
-     {
-      "bear_value": 0.05,
-      "input_hit": "roe",
-      "risk": "A major Florida hurricane, or a reversal of the 2022 reforms, produces large losses and cuts earnings and statutory surplus"
-     },
-     {
-      "bear_value": 0.1,
-      "input_hit": "long_run_roe",
-      "risk": "Faster competition-driven rate cuts and higher reinsurance costs compress margins permanently"
-     },
-     {
-      "bear_value": 0.05,
-      "input_hit": "book_growth",
-      "risk": "Statutory capital needs for growth or a loss event force retention and slow book growth, or require new equity"
-     }
-    ],
-    "route": "financial",
-    "scenarios": {
-     "bear": {
-      "book_growth": [
-       0.15999999999999998,
-       0.13,
-       0.08,
-       0.04999999999999999,
-       0.029999999999999985
-      ],
-      "long_run_roe": 0.1,
-      "terminal_growth": 0.025
-     },
-     "bull": {
-      "book_growth": [
-       0.27,
-       0.24,
-       0.19,
-       0.15999999999999998,
-       0.13999999999999999
-      ],
-      "long_run_roe": 0.17,
-      "terminal_growth": 0.045
-     }
-    },
-    "situation": {
-     "base_year_representative": "no",
-     "capital_constrained": "yes",
-     "institution": "insurer",
-     "roe_position": "ROE is currently very high. Florida's 2022 reforms cut claims litigation, the net loss ratio fell to 64.5% from 71.0%, and Florida had no landfalling hurricane in 2025. Book equity was also rebuilt from a low base after the 2022 loss year. 2025 ROE of 49% sits far above the record median of 17%. Florida rate cuts, competition, reinsurance costs and catastrophe normalisation should pull it down.",
-     "why": "2025 and 2026 are benign catastrophe years, and the 9-month 2026 net income of $166.0M already annualises near 37% ROE, so neither year is a through-cycle level. The insurance subsidiaries hold statutory surplus of about $509M and growth in premiums and insured value needs more of it. Payouts are small relative to earnings, so book equity compounds fast while capital is retained. Over the cycle, hurricane exposure concentrated in Florida should bring ROE well below the current level, though still above the 9.4% cost of equity."
-    },
-    "value_at_old_defaults": 49.58700313402054,
-    "values": {
-     "base": 65.4031084242994,
-     "bear": 42.64506782954466,
-     "bull": 110.26871619750705
-    }
-   },
-   "3000": {
-    "confidence": "low",
-    "diagnostics": {
-     "equity_value": 1579982312.7143264,
-     "implied_pb": 3.101286097755843,
-     "seam_ratio": 1.0937777777777768,
-     "tv_share": 0.4814748144273803
-    },
-    "flags": [
-     "base_year_not_representative",
-     "confidence_low",
-     "quotes_verified: 11 of 11"
-    ],
-    "inputs": {
-     "book_growth": [
-      0.23,
-      0.18,
-      0.13,
-      0.09,
-      0.07
-     ],
-     "fade_years": 10,
-     "long_run_roe": 0.14,
-     "roe": [
-      0.38,
-      0.27,
-      0.21,
-      0.18,
-      0.16
-     ],
-     "terminal_growth": 0.03
-    },
-    "old_defaults_inputs": "roe 0.1727, growth 0.0375, r 0.0936, F 10",
-    "prior_read_claims": {
-     "dropped_unsupported": 1,
-     "kept": 78
-    },
-    "ranges": {
-     "book_growth_y3": [
-      0.06,
-      0.17
-     ],
-     "long_run_roe": [
-      0.1,
-      0.18
-     ],
-     "terminal_growth": [
-      0.02,
-      0.04
-     ]
-    },
-    "reasons": {
-     "book_growth": {
-      "quotes": [
-       {
-        "id": "P6",
-        "quote": "Book value per share of $23.37, up 32.4% year-over-year"
-       },
-       {
-        "id": "P7",
-        "quote": "brings total dividends declared in 2026 to 77 cents per share of common stock"
-       },
-       {
-        "id": "F3",
-        "quote": "Purchases of treasury stock inclusive of excise taxes paid | (19,179) | (15,501)"
-       }
-      ],
-      "quotes_given": 3,
-      "why": "Year 1 growth is high because equity was $646M at 9/30/26 against $551M at year-end, with payouts small relative to earnings. Growth then slows as ROE falls and the payout (dividends and buybacks) rises, with growth ultimately limited by statutory surplus needs and the cat tail."
-     },
-     "fade_years": {
-      "quotes": [
-       {
-        "id": "P4",
-        "quote": "market improvements due to statutory reforms in 2022 have resulted in increased competition and are moderating or reducing pricing"
-       }
-      ],
-      "quotes_given": 1,
-      "why": "The elevated return takes several years to compete away through lower rates and normalizing cat and reinsurance costs, so I use a 10-year fade to the long-run ROE."
+      "why": "A 10-year fade captures the multi-year cycle over which Florida post-reform excess returns erode through new entrant competition and rate cuts, balanced against gradual non-Florida seasoning and fee-income persistence."
      },
      "long_run_roe": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Cost of equity r 0.0936; long-run nominal growth anchor g_anchor 0.0375."
+        "id": "P1",
+        "quote": "The personal residential homeowners insurance industry is strictly regulated. As a result, it is difficult for insurance companies to differentiate their products, which creates low barriers to entry (other than regulatory capital and other requirements) and in typical circumstances results in a highly competitive market based largely on price and the customer experience."
        },
        {
-        "id": "P2",
-        "quote": "Catastrophes have eroded, and in the future may erode, our statutory surplus or ability to obtain adequate reinsurance which could negatively affect our ability to write new or renewal business."
-       }
-      ],
-      "quotes_given": 2,
-      "why": "A Florida-concentrated homeowners writer earns attractive returns only between catastrophe years, and the 2021-22 results show the downside. Through-cycle ROE of about 14% is above the 9.36% cost of equity, reflecting a vertically integrated fee stream, but below the recent peak."
-     },
-     "roe": {
-      "quotes": [
-       {
-        "id": "P6",
-        "quote": "claims activity to date has been less significant than initially anticipated"
-       },
-       {
-        "id": "P4",
-        "quote": "market improvements due to statutory reforms in 2022 have resulted in increased competition and are moderating or reducing pricing"
+        "id": "P1",
+        "quote": "our strategy includes generating non-risk bearing income that enhances returns in profitable underwriting periods, while serving as a buffer and potentially still allowing for consolidated profitability in challenging underwriting periods."
        },
        {
         "id": "REC",
@@ -308,38 +124,60 @@
        }
       ],
       "quotes_given": 3,
-      "why": "2026 is mostly booked: 9M annualized ROCE is 37% with a 90.8% combined ratio, and Isaias claims look modest. From 2027 I fade ROE as Florida rates fall, competition moderates pricing, and cat load and reinsurance costs normalize toward the historical median of 0.17."
+      "why": "Low barriers to entry and strict regulation keep homeowners insurance competitive on price, and Florida pricing is already softening after 17 new carriers entered post-reform. However, UVE's vertically integrated non-risk-bearing fee and commission businesses (BARC, ERA, Clovered) buffer cyclical underwriting swings and support a 12.5% long-run ROE modestly above its 9.27% cost of equity."
+     },
+     "roe": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Base year (the last filed fiscal year): ended 2025-12-31; common equity at its end, which opens year 1, $551.0 million; income to common $183.0 million; return on opening common equity 0.4902."
+       },
+       {
+        "id": "P6",
+        "quote": "Net income available to common stockholders | $52,506 | $39,827 | 31.8% | $165,980 | $116,354 | 42.7%"
+       },
+       {
+        "id": "P6",
+        "quote": "While we recognize the challenges this storm has created for those impacted, claims activity to date has been less significant than initially anticipated."
+       },
+       {
+        "id": "P3",
+        "quote": "Florida did not suffer a landfalling hurricane in 2025, which is a favorable consideration as we prepare for the mid-year renewal of our catastrophe reinsurance program."
+       }
+      ],
+      "quotes_given": 4,
+      "why": "Year 1 reflects $166.0 million of 9M 2026 common net income on $551.0 million opening equity plus a seasonally modest Q4 with manageable Hurricane Isaias claims. Years 2-5 normalize downward from 36% toward 16% as typical Florida weather returns, rate decreases and 17 new Florida entrants compress margins, and retained equity lowers underwriting leverage."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "P3",
-        "quote": "UPCIC implemented new homeowners policy rates for new and renewal business policies, resulting in an average rate decrease of 5.1% compared to previous rates"
+        "quote": "Direct premiums written for states outside of Florida increased 24.3%, representing a $114.7 million increase during 2025. Direct premiums written for Florida decreased 2.8%, representing a $44.1 million decrease during 2025."
        },
        {
-        "id": "P6",
-        "quote": "Policies in force | 953,611 | 883,888 | 7.9% | 953,611 | 883,888 | 7.9%"
+        "id": "P4",
+        "quote": "In Florida, market improvements due to statutory reforms in 2022 have resulted in increased competition and are moderating or reducing pricing."
        }
       ],
       "quotes_given": 2,
-      "why": "Growth is set slightly below the nominal anchor because a mature, cyclical, rate-regulated Florida homeowners franchise with new competition should grow roughly with nominal property values."
+      "why": "UVE is shrinking direct premiums in Florida amid rate decreases while expanding outside Florida at double-digit rates across 18 other states. Once geographic diversification matures, equity needed to support insured property values should grow in line with the 3.75% nominal anchor."
      }
     },
     "risks": [
      {
-      "bear_value": 0.09,
-      "input_hit": "long_run_roe",
-      "risk": "A major Florida hurricane or a reversal of the 2022 reforms exceeds reinsurance and drives a loss year, resetting returns to the 2021-22 range"
-     },
-     {
-      "bear_value": 0.15,
+      "bear_value": -0.08,
       "input_hit": "roe",
-      "risk": "Rate cuts, competition and reserve strengthening on pre-reform claims compress margins faster than assumed in 2027"
+      "risk": "A severe South Florida hurricane or multiple landfalling storms exceeding reinsurance retention levels or exhausting layers, eroding earnings and statutory surplus."
      },
      {
-      "bear_value": 0.05,
-      "input_hit": "book_growth",
-      "risk": "Statutory surplus and reinsurance cost constrain growth, or a bad year erodes equity"
+      "bear_value": 0.07,
+      "input_hit": "long_run_roe",
+      "risk": "Political reversal of Florida's December 2022 tort reforms combined with soft-market rate cuts from new entrants and Citizens' statutory rate caps."
+     },
+     {
+      "bear_value": 0.015,
+      "input_hit": "terminal_growth",
+      "risk": "Reinsurance market hardening or regulatory restrictions on affiliate service fees and subsidiary dividends forcing capital retention and curbing premium growth."
      }
     ],
     "route": "financial",
@@ -347,58 +185,255 @@
      "bear": {
       "book_growth": [
        0.16,
-       0.10999999999999999,
-       0.06,
-       0.01999999999999999,
-       0.0
+       0.08000000000000002,
+       0.04,
+       0.019999999999999997,
+       0.0049999999999999975
       ],
-      "long_run_roe": 0.1,
+      "long_run_roe": 0.09,
       "terminal_growth": 0.02
      },
      "bull": {
       "book_growth": [
        0.27,
-       0.22,
-       0.17,
+       0.19,
+       0.15,
        0.13,
-       0.11000000000000001
+       0.11499999999999999
       ],
-      "long_run_roe": 0.18,
-      "terminal_growth": 0.04
+      "long_run_roe": 0.16,
+      "terminal_growth": 0.05
      }
     },
     "situation": {
      "base_year_representative": "no",
-     "capital_constrained": "yes",
+     "capital_constrained": "no",
      "institution": "insurer",
-     "roe_note": "Year 1 is FY2026: 9M net income of $166.0M plus an assumed Q4 of about $45M gives about $211M on $551M opening equity.",
-     "roe_position": "ROE is very high because 2025 and 2026 were benign, post-reform Florida years. The net combined ratio fell to 90.8% from 96.4%, there was no Florida landfall in 2025, and net investment income grew. Earlier years were weak (2021 and 2022 had low or negative ROE), and Florida homeowners property is catastrophe-exposed, so current returns are well above the through-cycle level. Rates are being cut (Florida -5.1%), competition is rising, and Hurricane Isaias hit after quarter-end.",
-     "why": "FY2025 ROE of 0.49 and a 9-month 2026 annualized ROCE of 37.0% are cyclical peaks produced by a favorable loss and cat environment, not a steady state. Book equity compounds quickly because payouts are small (about 77 cents per share declared against roughly $6 per share of earnings). Growth needs statutory surplus (about $509M at the insurance entities) and reinsurance, and the holding company depends on subsidiary dividends. Over the fade I expect ROE to revert toward the mid-teens, with payout rising as growth slows."
+     "roe_position": "ROE surged to 49.0% in 2025 and stayed above 30% in 9M 2026 due to Florida's December 2022 statutory tort reforms lowering loss ratios, zero Florida landfalling hurricanes in 2025, a lower ceded premium ratio under the June 2026 reinsurance program, and rising fixed-income reinvestment yields alongside non-risk-bearing fee income.",
+     "why": "Universal Insurance Holdings is a personal residential P&C insurer concentrated in Florida (72.6% of 2025 direct premiums written) whose 49.02% base-year ROE benefited from no Florida landfalling hurricanes in 2025 and post-2022 legal reforms, compared with a 17.27% five-year median and -5.18% in 2022. UVE is not currently capital-constrained: strong underwriting cash flow and $569.5 million of unrestricted cash support regular and special dividends plus share repurchases while still expanding book equity, though a major South Florida catastrophe or stricter regulatory limits on affiliate distributions could strain statutory surplus."
     },
-    "value_at_old_defaults": 49.58700313402054,
+    "value_at_old_defaults": 50.62660047609281,
     "values": {
-     "base": 59.017722920185484,
-     "bear": 39.92553692723812,
-     "bull": 96.28643858928818
+     "base": 53.45008830244273,
+     "bear": 37.82640631063694,
+     "bull": 94.39100831667369
+    }
+   },
+   "3000": {
+    "confidence": "medium",
+    "diagnostics": {
+     "equity_value": 1287773776.4929018,
+     "implied_pb": 2.5387892612925875,
+     "seam_ratio": 1.0389473684210528,
+     "tv_share": 0.5027900834504608
+    },
+    "flags": [
+     "base_year_not_representative",
+     "quotes_verified: 15 of 15"
+    ],
+    "inputs": {
+     "book_growth": [
+      0.21,
+      0.13,
+      0.09,
+      0.065,
+      0.05
+     ],
+     "fade_years": 8,
+     "long_run_roe": 0.125,
+     "roe": [
+      0.36,
+      0.24,
+      0.19,
+      0.16,
+      0.145
+     ],
+     "terminal_growth": 0.038
+    },
+    "old_defaults_inputs": "roe 0.1727, growth 0.0375, r 0.0927, F 10",
+    "prior_read_claims": {
+     "dropped_unsupported": 1,
+     "kept": 101
+    },
+    "ranges": {
+     "book_growth_y3": [
+      0.03,
+      0.14
+     ],
+     "long_run_roe": [
+      0.09,
+      0.16
+     ],
+     "terminal_growth": [
+      0.02,
+      0.055
+     ]
+    },
+    "reasons": {
+     "book_growth": {
+      "quotes": [
+       {
+        "id": "F3",
+        "quote": "Purchases of treasury stock inclusive of excise taxes paid | (19,179) | (15,501)"
+       },
+       {
+        "id": "F3",
+        "quote": "Common stock dividend | (13,804) | (13,813)"
+       },
+       {
+        "id": "P6",
+        "quote": "During the third quarter, the Company repurchased approximately 174 thousand shares at an aggregate cost of $7.4 million."
+       },
+       {
+        "id": "P4",
+        "quote": "Outside of Florida, we expect to continue expanding selectively as we develop agent relationships, refine pricing and underwriting criteria and gain market experience."
+       }
+      ],
+      "quotes_given": 4,
+      "why": "Year 1 book equity reached $646.0M (+17.2%) through 9M 2026 despite $(19.2)M in buybacks, $(13.8)M in common dividends, and a $(43.8)M AOCI drag, putting full-year 2026 growth near 21% after Q4 earnings and the $0.29/share regular and special dividend. Over Years 2-5, UVE retains capital to support selective non-Florida expansion while returning a rising share of normalizing earnings via dividends and buybacks, slowing equity growth from 13% to 5%."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "P3",
+        "quote": "Other established insurers also are expanding new business writings. In addition, a reported 17 new insurers have entered the Florida market in recent years."
+       },
+       {
+        "id": "P1",
+        "quote": "We also strive to provide excellent service to our independent agents and brokers, which has yielded long-standing partnerships with our independent agents (a number of which have relationships with us that span more than a decade) that benefit the Company in our target markets through hard and soft market cycles."
+       }
+      ],
+      "quotes_given": 2,
+      "why": "Annual policy re-pricing and 17 recent Florida market entrants accelerate margin convergence relative to wide-moat industries, but UVE's decade-plus independent agency relationships (~9,500 agents) and integrated claims/underwriting infrastructure preserve a moderate excess-return runway of 8 years past Year 5."
+     },
+     "long_run_roe": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Return on opening common equity over the years above: min -0.0518, p25 0.0454, median 0.1727, p75 0.2321, max 0.4902, last 0.4902."
+       },
+       {
+        "id": "P1",
+        "quote": "While weather-related volatility is an inherent part of property insurance, particularly in coastal markets such as Florida, our strategy includes generating non-risk bearing income that enhances returns in profitable underwriting periods, while serving as a buffer and potentially still allowing for consolidated profitability in challenging underwriting periods."
+       },
+       {
+        "id": "P1",
+        "quote": "The personal residential homeowners insurance industry is strictly regulated. As a result, it is difficult for insurance companies to differentiate their products, which creates low barriers to entry (other than regulatory capital and other requirements) and in typical circumstances results in a highly competitive market based largely on price and the customer experience."
+       }
+      ],
+      "quotes_given": 3,
+      "why": "Homeowners insurance has low barriers to entry and strict regulation that limit product differentiation, pushing underwriting returns down over the cycle toward the 9.27% cost of equity. However, UVE's vertically integrated non-risk-bearing fee streams (MGA, reinsurance brokerage, agency, claims) and substantial float/invested assets (~3.5x equity) support a normalized long-run ROE around 12.5%, below its 2021-2025 historical median of 17.27% to account for normalized Florida competition."
+     },
+     "roe": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Base year (the last filed fiscal year): ended 2025-12-31; common equity at its end, which opens year 1, $551.0 million; income to common $183.0 million; return on opening common equity 0.4902."
+       },
+       {
+        "id": "P3",
+        "quote": "Florida did not suffer a landfalling hurricane in 2025, which is a favorable consideration as we prepare for the mid-year renewal of our catastrophe reinsurance program."
+       },
+       {
+        "id": "P4",
+        "quote": "In Florida, market improvements due to statutory reforms in 2022 have resulted in increased competition and are moderating or reducing pricing."
+       },
+       {
+        "id": "P6",
+        "quote": "While we recognize the challenges this storm has created for those impacted, claims activity to date has been less significant than initially anticipated."
+       }
+      ],
+      "quotes_given": 4,
+      "why": "9M 2026 net income to common ($166.0M) already equals 30.1% of opening 2026 equity ($551.0M) and post-quarter Hurricane Isaias claims have been lighter than initially expected, pointing to ~36% ROE in Year 1. Thereafter, normalized hurricane losses (unlike benign 2025), Florida rate decreases and new-entrant competition, and a much larger equity base compress ROE toward mid-teens, partially cushioned by 27.6% ceded premiums under the June 2026 reinsurance treaty, non-Florida growth, and higher investment income."
+     },
+     "terminal_growth": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Cost of equity r 0.0927; long-run nominal growth anchor g_anchor 0.0375. Growth of book equity adds value only where the return on equity is above r."
+       },
+       {
+        "id": "P3",
+        "quote": "Direct premiums written for states outside of Florida increased 24.3%, representing a $114.7 million increase during 2025. Direct premiums written for Florida decreased 2.8%, representing a $44.1 million decrease during 2025."
+       }
+      ],
+      "quotes_given": 2,
+      "why": "A mature Florida footprint (~71% of 9M 2026 direct premiums written, shrinking 2.8% in 2025 amid rate cuts) is offset by strong expansion across 18 other states (+24.3% in 2025) and property replacement-value inflation, anchoring steady-state nominal book equity growth at 3.8%, essentially in line with the 3.75% nominal anchor."
+     }
+    },
+    "risks": [
+     {
+      "bear_value": 0.06,
+      "input_hit": "long_run_roe",
+      "risk": "Severe South Florida hurricanes or climate-driven catastrophe frequency exceeding reinsurance protection, or political reversal of Florida's December 2022 tort reforms reviving litigation-driven loss inflation"
+     },
+     {
+      "bear_value": 0.015,
+      "input_hit": "terminal_growth",
+      "risk": "Hardening catastrophe reinsurance pricing/capacity combined with Citizens' capped rates and new Florida entrants squeezing underwriting capacity and premium expansion"
+     },
+     {
+      "bear_value": 3,
+      "input_hit": "fade_years",
+      "risk": "Faster competitive rate erosion in Florida and unprofitable winter-weather expansion outside Florida compressing excess returns sooner than projected"
+     }
+    ],
+    "route": "financial",
+    "scenarios": {
+     "bear": {
+      "book_growth": [
+       0.15,
+       0.07,
+       0.03,
+       0.0050000000000000044,
+       -0.009999999999999995
+      ],
+      "long_run_roe": 0.09,
+      "terminal_growth": 0.02
+     },
+     "bull": {
+      "book_growth": [
+       0.26,
+       0.18000000000000002,
+       0.14,
+       0.11500000000000002,
+       0.10000000000000002
+      ],
+      "long_run_roe": 0.16,
+      "terminal_growth": 0.055
+     }
+    },
+    "situation": {
+     "base_year_representative": "no",
+     "capital_constrained": "no",
+     "institution": "insurer",
+     "roe_position": "ROE surged to 49.02% in 2025 and 37.0% annualized in 9M 2026 because Florida had no landfalling hurricanes in 2025, post-December 2022 statutory tort reforms sharply reduced loss and LAE ratios, investment yields rose on a $1.61B invested asset base, and non-risk-bearing service fees buffered earnings, though unrealized AFS debt losses widened AOCI to $(69.9)M.",
+     "why": "FY 2025 (49.02% ROE on opening common equity) benefited from a zero-hurricane season in Florida (72.6% of 2025 direct premiums written) and peak post-reform pricing before competitive normalization. With $646.0M of GAAP equity ($715.9M ex-AOCI), $569.5M of unrestricted cash, low debt ($97.3M net), and a special dividend declared in November 2026, UVE is not capital-constrained today, though severe Florida catastrophes or regulatory limits on subsidiary dividends could tighten statutory surplus ($509.1M at year-end 2025) in a stress scenario."
+    },
+    "value_at_old_defaults": 50.62660047609281,
+    "values": {
+     "base": 48.313363054163595,
+     "bear": 34.602195889383985,
+     "bull": 89.19163084076278
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": 49.58700313402054,
-  "value_at_old_defaults_quoted": 49.58700313402054,
+  "value_at_old_defaults": 50.62660047609281,
+  "value_at_old_defaults_quoted": 50.62660047609281,
   "version": "decided.fin.v1 2026-11-18 WO_NC9b"
  },
- "equity_value": 1801364796.2054522,
+ "equity_value": 1473331248.7409463,
  "family": "financial",
  "far_from_price": false,
  "filed_shares": 28956000.0,
  "flags": [
-  "Universal's Board of Directors declared a regular quarterly cash dividend of 16 cents per share and a special cash dividend of 13 cents per share, totaling $0.29 per share of common stock.",
-  "Subsequent to the third quarter end, Hurricane Isaias made landfall near Destin in the western Florida Panhandle as a Category 2 hurricane, and UVE deployed field adjusters to affected communities.",
-  "UVE recorded proceeds from issuance of long-term debt of 100,000 (table in thousands), repayment of debt of (101,103) (table in thousands), and debt issuance costs paid of (2,825) (table in thousands)."
+  "Subsequent to quarter end, Hurricane Isaias made landfall near Destin in the western Florida Panhandle as a Category 2 hurricane before quickly weakening as it moved inland.",
+  "Universal's Board of Directors declared a regular quarterly cash dividend of 16 cents per share and a special cash dividend of 13 cents per share, together totaling $0.29 per share of common stock.",
+  "During the nine-month reporting period, UVE recorded repayment of debt of (101,103), proceeds from issuance of long-term debt of 100,000, and debt issuance costs paid of (2,825) (table in thousands)."
  ],
  "in_code_book": false,
- "ke": 0.09360305732783658,
+ "ke": 0.09269161380463127,
  "market_cap_at_publish": 1304096926,
  "model": "gemini-4-hydrogen-high",
  "news": [],
@@ -406,33 +441,63 @@
  "pending_offer": null,
  "price_at_publish": 47.13,
  "qwen_book": null,
- "screener_commit": "5e8517207b333bd8f05baee491e5c60da4d801cb",
+ "release_truncated": [],
+ "screener_commit": "8023b1dbd138b7ffac80a322966b7460820cb8a8",
  "seed_base": {
-  "1000": 65.4031084242994,
-  "3000": 59.017722920185484
+  "1000": 53.45008830244273,
+  "3000": 48.313363054163595
  },
  "seeds_agree": true,
  "share_unit_note": null,
- "source": "valuation inputs decided by claude-sonnet-5-5 (new valuation method, 2026-11-18)",
+ "source": "screener list refresh",
  "tasks": {
   "business_model": [
    {
-    "basis": "Stated directly in 10-K Item 1 Business.",
-    "claim": "UVE is a holding company that sells personal residential property and casualty insurance\u2014including homeowners, renters/tenants, condo unit owners, dwelling/fire, and related coverages\u2014predominantly to consumers, along with insurance-related services.",
+    "basis": "Stated directly in the Overview sections of P1 and P3.",
+    "claim": "Universal Insurance Holdings, Inc. underwrites and markets personal residential homeowners insurance and related property and casualty coverages for consumers, alongside value-added insurance services.",
     "facts": [
-     "P1"
+     "P1",
+     "P3"
     ],
     "quotes": [
-     "We develop, market, and underwrite insurance products for consumers predominantly in the personal residential homeowners lines of business and perform substantially all other insurance-related services for our primary insurance entities, including risk management, claims management, and distribution.",
-     "UPCIC, our primary risk-bearing insurance entity, which accounts for the substantial majority of our Insurance Entities\u2019 business, primarily distributes policies through our independent agency network and offers the following types of personal residential insurance: homeowners, renters/tenants, condo unit owners, and dwelling/fire."
+     "Universal Insurance Holdings, Inc. (\u201cUVE,\u201d and together with its wholly-owned subsidiaries, \u201cwe,\u201d \u201cour,\u201d \u201cus,\u201d or the \u201cCompany\u201d) is a holding company offering property and casualty insurance and value-added insurance services.",
+     "We develop, market, and underwrite insurance products for consumers predominantly in the personal residential homeowners lines of business and perform substantially all other insurance-related services for our primary insurance entities, including risk management, claims management, and distribution."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in 10-K Item 1 Business and Q3 2026 10-Q Item 2 MD&A.",
-    "claim": "The Insurance Entities sell policies across 19 states and hold an additional license in Tennessee, with Florida generating 72.6% of direct premiums written in 2025 and approximately 70.7% in the 2026 nine-month period.",
+    "basis": "Stated directly in the Products and Services section of P1.",
+    "claim": "Insurance underwriting is conducted through Universal Property & Casualty Insurance Company (UPCIC), which writes the substantial majority of business, and American Platinum Property and Casualty Insurance Company (APPCIC), offering homeowners, renters/tenants, condo unit owners, dwelling/fire, and allied coverages.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "UPCIC, our primary risk-bearing insurance entity, which accounts for the substantial majority of our Insurance Entities\u2019 business, primarily distributes policies through our independent agency network and offers the following types of personal residential insurance: homeowners, renters/tenants, condo unit owners, and dwelling/fire.",
+     "UPCIC also offers allied lines, coverage for other structures, and personal property, liability, and personal articles coverages.",
+     "APPCIC writes similar lines of insurance as UPCIC, but is only licensed in Florida and Georgia."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in the Distribution and Markets sections of P1.",
+    "claim": "Policies are distributed across 19 states (with an additional license in Tennessee) primarily through approximately 9,500 independent insurance agents\u2014including 3,900 in Florida\u2014and online direct-to-consumer channels such as its digital agency Clovered.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "We sell insurance products in the following 19 states: Alabama, Delaware, Florida, Georgia, Illinois, Indiana, Iowa, Maryland, Massachusetts, Michigan, Minnesota, New Hampshire, New Jersey, New York, North Carolina, Pennsylvania, South Carolina, Virginia and Wisconsin.",
+     "We have an additional license to write in Tennessee.",
+     "We market and sell our products primarily through our network of approximately 9,500 licensed independent agents (3,900 in Florida).",
+     "In addition to distributing our products through our independent agency network, we offer direct-to-consumer online distribution, including through our wholly-owned digital insurance agency, Clovered, which is operational across our multi-state footprint."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in P1, P3, and P4.",
+    "claim": "Premium volume is heavily concentrated in Florida, which accounted for 72.6% of 2025 direct premiums written ($1,554,345 out of $2,140,256, table in thousands) and approximately 70.7% of direct premiums written in the nine months ended September 30, 2026, while representing approximately 46.2% of total insured value as of September 30, 2026.",
     "facts": [
      "P1",
+     "P3",
      "P4"
     ],
     "quotes": [
@@ -442,160 +507,178 @@
     "support": "supported"
    },
    {
-    "basis": "Stated directly in 10-K Item 1 Business.",
-    "claim": "Policies are distributed primarily through a network of approximately 9,500 licensed independent agents (3,900 in Florida) and also through direct-to-consumer online channels including wholly-owned digital agency Clovered, which partners with 39 third-party carriers.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "We market and sell our products primarily through our network of approximately 9,500 licensed independent agents (3,900 in Florida).",
-     "As a personal lines property and casualty insurance agency, Clovered also partners with third-party insurance carriers and offers a wide suite of property and casualty insurance products, allowing us to earn non-risk bearing commission revenue for placing insurance on their behalf."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in 10-K Item 1 and Item 7 and Q3 2026 10-Q Item 2.",
-    "claim": "UVE's vertically integrated service subsidiaries\u2014ERA, BARC, Alder, and Wicklow\u2014manage underwriting, inspections, reinsurance placement, and claims handling while generating non-risk-bearing fee and commission revenue.",
-    "facts": [
-     "P1",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "Other sources of revenue include: commissions paid by our reinsurers to our reinsurance intermediary subsidiary BARC on reinsurance it places for the Insurance Entities; policy fees collected from policyholders by our managing general agent subsidiary, ERA; and financing fees charged to policyholders who choose to defer premium payments reflected in other income.",
-     "Our vertically integrated operating model includes the Insurance Entities and affiliated service companies that support key aspects of the insurance value chain, including product design, distribution, underwriting, risk management, claims administration and other operational functions."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Q3 2026 10-Q condensed consolidated statements of income and 10-K Item 7.",
-    "claim": "Net earned premiums are the largest revenue source at 1,137,371 out of 1,259,917 in total revenues (table in thousands) for the 2026 nine-month period, supplemented by net investment income of 61,178, commission revenue of 40,352, policy fees of 16,655, and other revenue of 6,292 (table in thousands).",
+    "basis": "Definitions stated in P3; revenue figures reported in F2 and P6.",
+    "claim": "Its primary revenue stream is net premiums earned ($1,137,371, table in thousands), recognized pro-rata over policy coverage periods from direct premiums written ($1,736,739, table in thousands) less ceded premiums earned ($(495,580), table in thousands) for reinsurance.",
     "facts": [
      "F2",
-     "P3"
+     "P3",
+     "P6"
     ],
     "quotes": [
-     "We generate revenue primarily from the collection of insurance premiums."
+     "Direct premiums written, comprised of renewal premiums, endorsements, and new business, is initially recorded as unearned premium in the balance sheet, which is then earned pro-rata over the next year or remaining policy term.",
+     "Premiums Earned, Net \u2015 the pro-rata portion of current and previously written premiums that the Company recognizes as earned premium during the reporting period, net of ceded premium earned."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in Q3 2026 10-Q condensed consolidated balance sheet and 10-K Item 1.",
-    "claim": "UVE generates investment income on its invested assets of 1,605,981 (table in thousands), operating under fixed-income guidelines for the Insurance Entities that limit duration to 5 years or less and require an average credit rating of A- or better.",
-    "facts": [
-     "F1",
-     "P1"
-    ],
-    "quotes": [
-     "Our investment guidelines for fixed-income investments limit duration to 5 years or less and require a portfolio average credit rating of A- or better."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in 10-K Item 7, Q3 2026 10-Q Item 2, and Q3 2026 earnings release.",
-    "claim": "Premium volume is driven by policies in force (reaching 953,611, up 7.9% year-over-year), state rate changes, insured values, retention, and non-Florida expansion, with direct premiums written seasonally highest in the second and third quarters.",
+    "basis": "Stated directly in P3, P4, and P6.",
+    "claim": "Premium revenue is driven by policies in force (up 7.9% year-over-year to 953,611), renewal retention, insured-value growth, regulatory rate changes (including an average 5.1% Florida rate decrease effective in October 2025 alongside rate increases in other states), and the ceded premium ratio (which declined to 27.6% from 32.7% in the prior-year quarter).",
     "facts": [
      "P3",
      "P4",
      "P6"
     ],
     "quotes": [
-     "The amount of direct premiums written tends to be highest in the second and third quarters of our fiscal year and lowest in the first and fourth quarters.",
-     "Looking ahead, management expects business trends to be shaped by competition for new business and policy growth, retention rates for renewal business, the impact of rate changes, insured-value growth, claim frequency and severity, reinsurance costs, and operating efficiency."
+     "In October 2025, UPCIC implemented new homeowners policy rates for new and renewal business policies, resulting in an average rate decrease of 5.1% compared to previous rates with an effective date of October 16, 2025.",
+     "Looking ahead, management expects business trends to be shaped by competition for new business and policy growth, retention rates for renewal business, the impact of rate changes, insured-value growth, claim frequency and severity, reinsurance costs, and operating efficiency.",
+     "The ceded premium ratio was 27.6%, down from 32.7%, in the prior year quarter.",
+     "The decrease primarily reflects Universal\u2019s new reinsurance program, which incepted on June 1, 2026."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in 10-K Item 1 and Item 1A and Q3 2026 earnings release.",
-    "claim": "Reinsurance is one of UVE's most significant costs, resulting in a 30.3% ceded premium ratio in the 2026 nine-month period and depending on global reinsurance market pricing, weather history, and FHCF coverage.",
+    "basis": "Stated in P1 and P3; figures reported in F2.",
+    "claim": "Non-risk-bearing service revenues\u2014commission revenue (40,352, table in thousands), policy fees (16,655, table in thousands), and other revenue (6,292, table in thousands)\u2014are earned from reinsurance brokerage commissions at BARC, third-party carrier agency commissions at Clovered, managing general agent policy fees at ERA, and policyholder premium financing fees.",
+    "facts": [
+     "F2",
+     "P1",
+     "P3"
+    ],
+    "quotes": [
+     "Other sources of revenue include: commissions paid by our reinsurers to our reinsurance intermediary subsidiary BARC on reinsurance it places for the Insurance Entities; policy fees collected from policyholders by our managing general agent subsidiary, ERA; and financing fees charged to policyholders who choose to defer premium payments reflected in other income.",
+     "As a personal lines property and casualty insurance agency, Clovered also partners with third-party insurance carriers and offers a wide suite of property and casualty insurance products, allowing us to earn non-risk bearing commission revenue for placing insurance on their behalf."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1 and P6; figures reported in F1 and F2.",
+    "claim": "Investment operations generated 61,178 (table in thousands) in net investment income alongside 2,964 in net realized investment gains and (4,895) in net change in unrealized investment losses (table in thousands), driven by invested asset balances (1,605,981 total invested assets, table in thousands) and fixed-income reinvestment yields.",
+    "facts": [
+     "F1",
+     "F2",
+     "P1",
+     "P6"
+    ],
+    "quotes": [
+     "Net investment income was $21.5 million, up from $18.3 million in the prior year quarter.",
+     "The increase stems from higher invested assets and fixed income reinvestment yields.",
+     "Our investment guidelines for fixed-income investments limit duration to 5 years or less and require a portfolio average credit rating of A- or better."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in the Revenues section of P3.",
+    "claim": "Direct premiums written exhibit seasonality tied to the Florida residential real estate market and hurricane season, peaking in the second and third quarters and reaching lows in the first and fourth quarters.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "The nature of our business tends to be seasonal during the year, reflecting consumer behaviors in connection with the Florida residential real estate market and the hurricane season.",
+     "The amount of direct premiums written tends to be highest in the second and third quarters of our fiscal year and lowest in the first and fourth quarters."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Expense definition stated in P4; figures reported in F2 and P6.",
+    "claim": "Operating costs consist of losses and loss adjustment expenses (733,146, table in thousands), policy acquisition costs (204,026, table in thousands), and other operating costs and expenses (95,619, table in thousands), producing a 90.8% combined ratio, alongside 5,671 (table in thousands) in interest and debt issuance amortization.",
+    "facts": [
+     "F2",
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "We evaluate underwriting profitability based on net premiums earned less losses, loss adjustment expenses, policy acquisition costs and other operating costs and expenses.",
+     "Losses and loss adjustment expenses | 260,488 | 252,279 | 733,146 | 763,139",
+     "Policy acquisition costs | 71,486 | 63,594 | 204,026 | 186,046",
+     "Other operating costs and expenses | 35,116 | 30,728 | 95,619 | 87,362",
+     "Combined ratio | 91.0% | 96.4% | 90.8% | 96.4%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in P2 (and corroborated in P3).",
+    "claim": "Losses and LAE are driven by natural catastrophe and severe weather frequency and severity\u2014especially in coastal South Florida\u2014as well as inflation in construction, materials, labor shortages, tariffs, and represented or litigated claims.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Property damage resulting from catastrophes is the greatest risk of loss we face in the ordinary course of our business.",
+     "Because of our concentration in Florida, and in particular, in Broward, Palm Beach and Miami-Dade counties, we are exposed to hurricanes, windstorms, and other catastrophes affecting South Florida.",
+     "Changes in homeowners\u2019 claim severity can be and have been driven by inflation in the construction industry, in building materials, and in home furnishings, as well as by other economic and environmental factors, including increased demand for services and supplies in areas affected by catastrophes, supply chain disruptions, tariffs, labor shortages, and prevailing attitudes towards insurers and the claims process as reflected through litigated claims or claims involving representation including continuing efforts by policyholder representatives to seek large settlements on pre-reform claims."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in P1 and P3.",
+    "claim": "Loss exposure and claim costs are mitigated by purchasing catastrophe reinsurance (one of its most significant costs) and operating in-house claims and litigation subsidiary Alder Adjusting, where approximately 54% of employees work in claims management (and 56% of those in litigation), with ceded claims-handling fees offsetting LAE.",
     "facts": [
      "P1",
-     "P2",
-     "P6"
+     "P3"
     ],
     "quotes": [
      "In most years, reinsurance coverage is one of the most significant costs we incur.",
-     "Market conditions and public policy decisions beyond our control determine the availability and cost of the reinsurance we purchase and the ability of the FHCF to reimburse insurers at levels contemplated by their reimbursement contracts."
+     "Reflecting our efforts to improve and enhance our claims operations and to address emerging claims and litigation trends, approximately 54% of our employees work in our claims management operations.",
+     "Of these employees, 56% comprise our in-house claims litigation team.",
+     "These fees, after expenses, are recorded in the consolidated financial statements as an adjustment to LAE."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in Q3 2026 10-Q income statement, Q3 2026 earnings release, and 10-K Item 1A and Item 7.",
-    "claim": "Losses and loss adjustment expenses represent the largest operating expense at 733,146 out of 1,032,791 in total operating costs and expenses (table in thousands) in the 2026 nine-month period (a 64.5% net loss ratio), driven by weather catastrophes, claims inflation, litigation, and Florida's 2022 statutory reforms.",
+    "basis": "Stated directly in P1 and P6.",
+    "claim": "The net expense ratio (26.4% in the third quarter, up from 26.2% in the prior-year quarter) is driven by policy acquisition costs\u2014including agent commissions and expansion outside Florida\u2014other operating expenses, and shifts in the ceded premium ratio affecting net premiums earned.",
     "facts": [
-     "F2",
-     "P2",
-     "P3",
+     "P1",
      "P6"
     ],
     "quotes": [
-     "We continue to see pressure on claim costs, driven by labor shortages, rising material costs, and the impact of tariffs.",
-     "The Insurance Entities\u2019 loss and LAE experience on Florida claims has improved significantly for policies written after the statutory reforms."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Q3 2026 10-Q income statement, Q3 2026 earnings release, and 10-K Item 1 and Item 7.",
-    "claim": "Policy acquisition costs of 204,026 and other operating costs and expenses of 95,619 (table in thousands)\u2014driven by agent commissions, underwriting costs, facilities, and corporate overhead\u2014produced a 26.3% net expense ratio and a 90.8% combined ratio in the 2026 nine-month period.",
-    "facts": [
-     "F2",
-     "P1",
-     "P3",
-     "P6"
-    ],
-    "quotes": [
-     "Policy acquisition costs and other operating costs and expenses include such items as underwriting costs, facilities, and corporate overhead.",
-     "We utilize an attractive commission-based compensation plan as an incentive for independent agents to place business with us."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in 10-K Item 1 and Q3 2026 10-Q Item 2.",
-    "claim": "As a holding company, UVE's cash flows rely on dividends and permissible intercompany payments from its subsidiaries, which face regulatory oversight of statutory capital, investments, and affiliate transactions.",
-    "facts": [
-     "P1",
-     "P4"
-    ],
-    "quotes": [
-     "UVE is a holding company and, consequently, its cash flow is dependent on dividends and other permissible payments from its subsidiaries.",
-     "Regulatory oversight of the Insurance Entities extends to transactions and arrangements with the affiliated service companies that are part of our vertically integrated group."
+     "We utilize an attractive commission-based compensation plan as an incentive for independent agents to place business with us.",
+     "The net expense ratio was 26.4%, up 0.2 points from 26.2% in the prior year quarter.",
+     "The increase was driven by higher policy acquisition costs associated with growth outside Florida and higher other operating costs and expenses, partly offset by a lower ceded premium ratio."
     ],
     "support": "supported"
    }
   ],
   "competitive_position": [
    {
-    "basis": "Stated in [P1], [P3], and [P4].",
-    "claim": "UPCIC is one of the largest residential property insurers in Florida, where UVE generated 72.6% of direct premiums written in 2025 and 70.7% through September 30, 2026.",
+    "basis": "stated in the cited items P1 and P3",
+    "claim": "UVE's primary risk-bearing subsidiary, UPCIC, is one of the largest residential property insurers in Florida, and the company writes insurance across 19 states with an additional license in Tennessee.",
     "facts": [
      "P1",
-     "P3",
-     "P4"
+     "P3"
     ],
     "quotes": [
      "As a result, UPCIC is one of the largest residential property insurers in Florida.",
-     "During 2025, 72.6% of our overall direct premiums written were in Florida.",
+     "We sell insurance products in the following 19 states: Alabama, Delaware, Florida, Georgia, Illinois, Indiana, Iowa, Maryland, Massachusetts, Michigan, Minnesota, New Hampshire, New Jersey, New York, North Carolina, Pennsylvania, South Carolina, Virginia and Wisconsin.",
+     "We have an additional license to write in Tennessee."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item P6",
+    "claim": "Total policies in force grew 7.9% year-over-year to 953,611 in the third quarter of 2026, reflecting 18.5% direct premiums written growth in states outside Florida partly offset by a 3.3% decrease in Florida.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "The increase stems from 18.5% growth in other states, partly offset by a 3.3% decrease in Florida.",
+     "Overall growth mostly reflects higher policies in force across our multi-state footprint."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item P4",
+    "claim": "Florida accounted for approximately 70.7% of direct premiums written for the nine months ended September 30, 2026, compared with approximately 46.2% of total insured value as of September 30, 2026.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
      "Although Florida represented approximately 70.7% of direct premiums written for the nine months ended September 30, 2026, it represented approximately 46.2% of total insured value as of September 30, 2026."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in [P1], [P3], and [P4].",
-    "claim": "UVE operates a vertically integrated holding company model whose affiliated service companies perform product design, distribution, underwriting, risk management, inspections, reinsurance brokerage, and claims administration.",
-    "facts": [
-     "P1",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "We are a vertically integrated holding company offering property and casualty insurance and value-added insurance services.",
-     "Our vertically integrated operating model includes the Insurance Entities and affiliated service companies that support key aspects of the insurance value chain, including product design, distribution, underwriting, risk management, claims administration and other operational functions."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [P1].",
-    "claim": "UVE distributes its policies through approximately 9,500 licensed independent agents, including 3,900 in Florida, alongside its wholly-owned digital agency Clovered.com, which partners with 39 carriers.",
+    "basis": "stated in the cited item P1",
+    "claim": "UVE distributes policies primarily through approximately 9,500 licensed independent agents, including 3,900 in Florida, supplemented by its wholly owned online agency Clovered.com with 39 carrier partners.",
     "facts": [
      "P1"
     ],
@@ -606,64 +689,47 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in [P1] and [P4].",
-    "claim": "UVE's primary insurance subsidiaries, UPCIC and APPCIC, are rated \"A\" by Demotech and \"A-\" by Kroll, supported by approximately $509.1 million in combined statutory capital and surplus at year-end 2025.",
+    "basis": "stated in the cited items P1 and P4",
+    "claim": "UVE operates a vertically integrated model across underwriting, reinsurance brokerage, distribution, and claims\u2014with approximately 54% of employees in claims management\u2014generating non-risk-bearing income that buffers underwriting volatility.",
     "facts": [
      "P1",
      "P4"
     ],
     "quotes": [
-     "Our Insurance Entities, UPCIC and APPCIC, are both currently rated \u201cA\u201d (\u201cExceptional\u201d) by Demotech, Inc. (\u201cDemotech\u201d) and \u201cA-\u201d by Kroll Bond Rating Agency (\u201cKroll\u201d), which are rating agencies specializing in evaluating insurer financial strength and stability.",
-     "Our combined statutory capital and surplus was approximately $509.1 million at December 31, 2025.",
-     "A downgrade in our financial strength or stability ratings may have an adverse effect on our competitive position, the marketability of our product offerings, and our liquidity, operating results and financial condition."
+     "Our vertically integrated operating model includes the Insurance Entities and affiliated service companies that support key aspects of the insurance value chain, including product design, distribution, underwriting, risk management, claims administration and other operational functions.",
+     "While weather-related volatility is an inherent part of property insurance, particularly in coastal markets such as Florida, our strategy includes generating non-risk bearing income that enhances returns in profitable underwriting periods, while serving as a buffer and potentially still allowing for consolidated profitability in challenging underwriting periods.",
+     "Reflecting our efforts to improve and enhance our claims operations and to address emerging claims and litigation trends, approximately 54% of our employees work in our claims management operations."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in [P6].",
-    "claim": "UVE's policies in force grew 7.9% year-over-year to 953,611 as of September 30, 2026, while its net combined ratio improved to 91.0% from 96.4% in the prior-year quarter.",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "\u201cOur net loss ratio continues to improve and new business trends are solid, including 8% growth in policies in force.\u201d",
-     "Policies in force | 953,611 | 883,888 | 7.9% | 953,611 | 883,888 | 7.9%",
-     "Combined ratio | 91.0% | 96.4% | (5.4) | pts | 90.8% | 96.4% | (5.6) | pts"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [P1] and [P3].",
-    "claim": "UVE has expanded outside Florida across 19 states, with non-Florida direct premiums written increasing 24.3% in 2025 to represent 27.4% of total direct premiums written.",
+    "basis": "stated in the cited items P1 and P3",
+    "claim": "UPCIC and APPCIC hold financial strength ratings of A (Exceptional) from Demotech and A- from Kroll, and have historically maintained a high year-to-year policyholder retention rate.",
     "facts": [
      "P1",
      "P3"
     ],
     "quotes": [
-     "We currently transact insurance in 19 states.",
-     "Direct premiums written for states outside of Florida increased 24.3%, representing a $114.7 million increase during 2025.",
-     "Other states | 585,911 | 27.4% | 471,266 | 22.8% | 114,645 | 24.3%"
+     "Our Insurance Entities, UPCIC and APPCIC, are both currently rated \u201cA\u201d (\u201cExceptional\u201d) by Demotech, Inc. (\u201cDemotech\u201d) and \u201cA-\u201d by Kroll Bond Rating Agency (\u201cKroll\u201d), which are rating agencies specializing in evaluating insurer financial strength and stability.",
+     "The Insurance Entities historically have enjoyed a high policyholder retention rate from year to year, both prior to the reforms and currently."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in [P3] and [P4].",
-    "claim": "UVE maintains high year-over-year policyholder retention and leveraged improved post-2022 Florida claim trends to cut Florida homeowners rates by 1.5% in 2024 and 5.1% in 2025 while expanding writings.",
+    "basis": "stated in the cited item P6",
+    "claim": "In the third quarter of 2026, UVE reported a net combined ratio of 91.0% (down 5.4 points from the prior year quarter) and an annualized return on average common equity of 32.7%.",
     "facts": [
-     "P3",
-     "P4"
+     "P6"
     ],
     "quotes": [
-     "The Insurance Entities historically have enjoyed a high policyholder retention rate from year to year, both prior to the reforms and currently.",
-     "In 2024, for Florida, UPCIC implemented new homeowners policy rates, resulting in an average rate decrease of 1.5% compared to previous rates, effective for new policies August 15, 2024 and renewal policies May 17, 2025.",
-     "In October 2025, UPCIC implemented new homeowners policy rates for new and renewal business policies, resulting in an average rate decrease of 5.1% compared to previous rates with an effective date of October 16, 2025.",
-     "In Florida, the combination of improved claim and litigation trends attributable to the 2022 statutory reforms, increased product availability, and a more competitive authorized market supported our decision to expand new homeowners\u2019 writings in most territories, introduce additional coverage options and adjust rates, resulting in an overall average rate decrease."
+     "The net combined ratio was 91.0%, down 5.4 points compared to the prior year quarter.",
+     "Annualized return on average common equity (\u201cROCE\u201d) of 32.7%, annualized adjusted* ROCE of 32.3%"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in [P1].",
-    "claim": "Strict regulation in personal residential homeowners insurance makes product differentiation difficult, creating low barriers to entry aside from regulatory capital and driving intense competition on price and customer experience.",
+    "basis": "stated in the cited item P1",
+    "claim": "Strict regulation limits product differentiation in personal residential homeowners insurance, creating low barriers to entry beyond capital requirements and driving competition primarily on price and customer experience.",
     "facts": [
      "P1"
     ],
@@ -674,51 +740,61 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in [P1], [P3], and [P4].",
-    "claim": "UVE faces intensifying competition from large national insurers, regional insurers, expanding incumbents, and a reported 17 new insurers that have entered Florida's normalizing market.",
+    "basis": "stated in the cited item P1",
+    "claim": "Florida's state-backed Citizens Property Insurance Corporation faces statutory caps on rate increases, giving it a consumer-subsidized pricing advantage over private insurers during hard markets.",
     "facts": [
-     "P1",
+     "P1"
+    ],
+    "quotes": [
+     "Citizens\u2019 rate changes are limited by law, and accordingly, in times of rising insurance rates its premiums can significantly lag those of the authorized market.",
+     "This in turn causes Citizens to increasingly become the low-cost option for many policyholders; in essence, in hard markets Citizens has a statutorily-created, and ultimately consumer-subsidized, pricing advantage over authorized insurers operating in the state, including the Insurance Entities."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items P2, P3, and P4",
+    "claim": "Following Florida's 2022 statutory reforms, a reported 17 new insurers entered the state and existing carriers expanded, moderating pricing and favoring new entrants that do not carry pre-reform litigated claims.",
+    "facts": [
+     "P2",
      "P3",
      "P4"
     ],
     "quotes": [
-     "In many of the states in which we write business, we compete with small or regional insurers that might have greater familiarity with the local markets than we do.",
-     "We also compete with large national insurers, many of which have substantial brand awareness, experience, and capital resources.",
      "In addition, a reported 17 new insurers have entered the Florida market in recent years.",
-     "In Florida, market improvements due to statutory reforms in 2022 have resulted in increased competition and are moderating or reducing pricing."
+     "In Florida, market improvements due to statutory reforms in 2022 have resulted in increased competition and are moderating or reducing pricing.",
+     "In addition, certain law changes take effect only with respect to new or renewal policies issued after the changes are adopted, which can favor new entrants to the market over insurers like the Insurance Entities that continue to service claims received under pre-reform policies."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in [P1] and [P3].",
-    "claim": "Florida's state-backed insurer Citizens holds a statutorily created, consumer-subsidized pricing advantage in rising-rate environments because its annual rate changes are capped by law.",
+    "basis": "stated in the cited items P1 and P2",
+    "claim": "Outside Florida, UVE competes against regional insurers with greater local familiarity and large national insurers with substantial brand awareness and capital resources, while UVE's unfamiliarity in new states can impair pricing and underwriting.",
     "facts": [
      "P1",
-     "P3"
+     "P2"
     ],
     "quotes": [
-     "Citizens\u2019 rate changes are limited by law, and accordingly, in times of rising insurance rates its premiums can significantly lag those of the authorized market.",
-     "This in turn causes Citizens to increasingly become the low-cost option for many policyholders; in essence, in hard markets Citizens has a statutorily-created, and ultimately consumer-subsidized, pricing advantage over authorized insurers operating in the state, including the Insurance Entities.",
-     "All together, renewed activity among authorized insurers has led to a decrease in Citizens\u2019 policy count by approximately one million policies since the reforms."
+     "In many of the states in which we write business, we compete with small or regional insurers that might have greater familiarity with the local markets than we do.",
+     "We also compete with large national insurers, many of which have substantial brand awareness, experience, and capital resources.",
+     "This lack of experience in certain new markets could affect our ability to price risks adequately and develop effective underwriting standards."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in [P2].",
-    "claim": "UVE relies on independent agents who control the primary customer relationship and are not obligated to promote UVE's policies over competing carriers.",
+    "basis": "stated in the cited item P2",
+    "claim": "Independent agents represent competing insurers and are under no obligation to promote UVE's products, creating share risk if competitors offer higher commissions, better service, or superior ease of use.",
     "facts": [
      "P2"
     ],
     "quotes": [
-     "These independent insurance agents maintain the primary customer relationship.",
      "Independent agents typically represent other insurance companies in addition to representing us, and such agents are not obligated to sell or promote our products.",
-     "Other insurance companies may pay higher commissions than we do, provide services to the agents that we do not provide or adapt to evolving technologies faster than we do."
+     "If other insurance companies are more attractive to the agents than we are, such as due to familiarity, pricing considerations, additional service offerings, ease of use, or perceived reliability, our business could be adversely affected."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in [P2] and [P4].",
-    "claim": "Rapid competitor adoption of artificial intelligence and machine learning in pricing, underwriting, and distribution could place UVE at a competitive disadvantage.",
+    "basis": "stated in the cited items P2 and P4",
+    "claim": "Competitors adopting artificial intelligence and machine learning faster could reshape insurance distribution and pricing, while UVE risks limited adaptation or introducing flawed technology.",
     "facts": [
      "P2",
      "P4"
@@ -730,117 +806,93 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in [P2].",
-    "claim": "Cyclical property and casualty pricing exposes UVE to losing market share if it overprices risks, or suffering underwriting losses and surplus depletion if it underprices risks or faces regulatory rate delays.",
+    "basis": "stated in the cited items P2 and P4",
+    "claim": "Mispricing threatens UVE's position because overpricing erodes market share and underpricing causes underwriting losses, while any financial strength rating downgrade would hurt product marketability and competitive standing.",
     "facts": [
-     "P2"
+     "P2",
+     "P4"
     ],
     "quotes": [
      "We also could overprice our risks, thereby making our products relatively less attractive than other alternatives, thereby negatively impacting our competitive position and potentially leading to a reduction in demand for our products and in our market share.",
-     "As a result, we could underprice risks, which, in the past, has and, in the future, could result in significant underwriting losses negatively impacting the profitability and financial condition of our Insurance Entities and the consolidated group."
+     "A downgrade in our financial strength or stability ratings may have an adverse effect on our competitive position, the marketability of our product offerings, and our liquidity, operating results and financial condition."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in [P2].",
-    "claim": "Concentration in Florida and coastal areas exposes UVE to severe hurricane and climate-related losses, potential erosion of statutory surplus, and dependence on reinsurance availability and pricing.",
+    "basis": "stated in the cited item P2",
+    "claim": "Heavy geographic concentration in South Florida exposes UVE to severe catastrophes, and inability to obtain affordable reinsurance would force reduced writings or rate hikes that could hurt policy retention.",
     "facts": [
      "P2"
     ],
     "quotes": [
      "Because of our concentration in Florida, and in particular, in Broward, Palm Beach and Miami-Dade counties, we are exposed to hurricanes, windstorms, and other catastrophes affecting South Florida.",
-     "Catastrophes have eroded, and in the future may erode, our statutory surplus or ability to obtain adequate reinsurance which could negatively affect our ability to write new or renewal business.",
      "If we are unable to maintain our current level of reinsurance or purchase new reinsurance protection in amounts that we consider sufficient and at prices and terms that we consider acceptable, we would have to either accept an increase in our exposure to catastrophe losses, reduce our insurance writings, seek rate adjustments at levels that might not be approved or might adversely affect policy retention, or develop or seek other alternatives, which could have an adverse effect on our profitability and results of operations."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in [P2], [P3], and [P4].",
-    "claim": "Political risk that Florida could reverse its 2022 statutory reforms, lingering pre-reform litigated claims, and increased regulatory scrutiny of affiliate transactions threaten UVE's cost structure and capital flexibility.",
+    "basis": "stated in the cited items P3 and P4",
+    "claim": "Heightened regulatory scrutiny of affiliate service-company arrangements and potential political reversals of Florida's 2022 statutory reforms threaten UVE's vertically integrated capital flows and market stability.",
     "facts": [
-     "P2",
      "P3",
      "P4"
     ],
     "quotes": [
-     "Over time, these political or external influences can result in policymakers questioning the merits of the reforms, considering proposals to reverse them, or pursuing other law changes or interpretations that could negate improvements in the Florida market and renew concerns with rising costs and reduced availability.",
-     "However, while the number of remaining pre-reform claims has declined substantially, those claims typically involve costly litigation and are difficult to resolve due to Florida\u2019s prior attorneys\u2019 fee statute.",
-     "We continue to observe increased political and regulatory focus on affiliate relationships, protection of policyholders, and transparency of intercompany transactions."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [P2].",
-    "claim": "Geographic expansion into new states carries execution risks from unfamiliar markets, unexpected severe weather such as winter storms, and state-specific regulatory requirements.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "For instance, the presence of major winter storms or other extreme weather events in states into which we have expanded, has, in some cases, constrained the effectiveness of our risk diversification strategy.",
-     "This lack of experience in certain new markets could affect our ability to price risks adequately and develop effective underwriting standards."
+     "We continue to observe increased political and regulatory focus on affiliate relationships, protection of policyholders, and transparency of intercompany transactions.",
+     "Over time, these political or external influences can result in policymakers questioning the merits of the reforms, considering proposals to reverse them, or pursuing other law changes or interpretations that could negate improvements in the Florida market and renew concerns with rising costs and reduced availability."
     ],
     "support": "supported"
    }
   ],
   "financial_health": [
    {
-    "basis": "stated in F1",
-    "claim": "At Sep. 30, 2026, UVE held 569,461 in cash and cash equivalents and 68,635 in restricted cash and cash equivalents (table in thousands), up from 408,868 and 68,970 at Dec. 31, 2025, alongside a 50 book overdraft (versus 0 at Dec. 31, 2025).",
+    "basis": "stated in the cited items (F1 balance sheet and F3 cash flow statement)",
+    "claim": "As of Sep. 30, 2026, UVE held 569,461 in cash and cash equivalents and 68,635 in restricted cash and cash equivalents (table in thousands), up from 408,868 and 68,970 at Dec. 31, 2025, bringing total cash, cash equivalents and restricted cash to $ 638,096 (table in thousands).",
     "facts": [
-     "F1"
+     "F1",
+     "F3"
     ],
     "quotes": [
      "Cash and cash equivalents | 569,461 | 408,868",
      "Restricted Cash and Cash Equivalent | [1] | 68,635 | 68,970",
-     "Book overdraft | 50 | 0"
+     "Balance, end of period | $ 638,096 | $ 474,224"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in F1 and P1",
-    "claim": "At Sep. 30, 2026, UVE held 1,605,981 in total invested assets (table in thousands), predominantly $ 1,474,856 in available-for-sale debt securities (amortized cost $1,568,720), under fixed-income investment guidelines that limit duration to 5 years or less and require an average credit rating of A- or better to preserve capital and provide liquidity for claims payments and other cash needs.",
+    "basis": "stated in the cited items (F1 balance sheet and P1 Item 1 Business)",
+    "claim": "Total invested assets were 1,605,981 at Sep. 30, 2026 (table in thousands), up from 1,532,604 at Dec. 31, 2025, led by $ 1,474,856 in available-for-sale debt securities (table in thousands) managed under guidelines limiting fixed-income duration to 5 years or less and requiring an A- or better portfolio average credit rating to provide adequate liquidity for claims and cash needs.",
     "facts": [
      "F1",
      "P1"
     ],
     "quotes": [
-     "Total invested assets | 1,605,981 | 1,532,604",
      "Available-for-sale debt securities, at fair value, net of allowance for credit loss of $1,473 and $631 (amortized cost: $1,568,720 and $1,466,145) | $ 1,474,856 | $ 1,431,028",
+     "Total invested assets | 1,605,981 | 1,532,604",
      "The primary objectives of our investment portfolio are the preservation of capital and providing adequate liquidity for claims payments and other cash needs.",
      "Our investment guidelines for fixed-income investments limit duration to 5 years or less and require a portfolio average credit rating of A- or better."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P2 and P4",
-    "claim": "While UVE's vertically integrated operating model can enhance holding company liquidity, UVE is a holding company dependent on dividends and permissible payments from its subsidiaries, and regulatory focus on affiliate transactions or severe catastrophes could constrain liquidity.",
+    "basis": "stated in the cited items (F1 balance sheet, P2 Item 1A Risk Factors, and P4 Item 2 MD&A)",
+    "claim": "As a holding company, UVE's cash flow depends on dividends and permissible payments from subsidiaries, while consolidated liquidity and statutory surplus face risks from catastrophes and potential inability to collect reinsurance recoverables of 157,038 (table in thousands) at Sep. 30, 2026.",
     "facts": [
+     "F1",
      "P2",
      "P4"
     ],
     "quotes": [
      "UVE is a holding company and, consequently, its cash flow is dependent on dividends and other permissible payments from its subsidiaries.",
-     "This could affect the timing, structure, terms or availability of transactions between the holding company, the Insurance Entities and other affiliates, including distributions and other sources of capital support.",
-     "Our liquidity could be constrained by a catastrophe, or multiple catastrophes, which could have a negative impact on our business."
+     "We continue to observe increased political and regulatory focus on affiliate relationships, protection of policyholders, and transparency of intercompany transactions.",
+     "Our liquidity could be constrained by a catastrophe, or multiple catastrophes, which could have a negative impact on our business.",
+     "Reinsurance recoverables | 157,038 | 232,918"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P1 and P2",
-    "claim": "UVE's primary insurance subsidiaries (UPCIC and APPCIC) held combined statutory capital and surplus of approximately $509.1 million at Dec. 31, 2025.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "Our combined statutory capital and surplus was approximately $509.1 million at December 31, 2025.",
-     "Catastrophes have eroded, and in the future may erode, our statutory surplus or ability to obtain adequate reinsurance which could negatively affect our ability to write new or renewal business."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F1",
-    "claim": "At Sep. 30, 2026, UVE carried 97,336 in debt, net of issuance costs (down from 100,481 at Dec. 31, 2025), alongside 646,036 in total stockholders' equity (up from 551,035) and 2,537,534 in total liabilities (table in thousands).",
+    "basis": "stated in the cited item (F1 balance sheet)",
+    "claim": "Debt, net of issuance costs declined to 97,336 at Sep. 30, 2026 from 100,481 at Dec. 31, 2025 (table in thousands), while total stockholders' equity rose to 646,036 from 551,035 (table in thousands) against total liabilities of 2,537,534 (table in thousands).",
     "facts": [
      "F1"
     ],
@@ -852,322 +904,250 @@
     "support": "supported"
    },
    {
-    "basis": "stated in F2",
-    "claim": "Interest and amortization of debt issuance costs rose to 5,671 in the nine months ended Sep. 30, 2026 from 4,823 in the prior-year period (and to 2,081 from 1,603 in the third quarter), compared with income before income taxes of 221,455 for the nine-month period and 70,148 for the third quarter (table in thousands).",
+    "basis": "stated in the cited items (F2 income statement and P4 Item 2 MD&A)",
+    "claim": "Interest and amortization of debt issuance costs rose to 5,671 in the nine months ended Sep. 30, 2026 from 4,823 in the prior-year period (table in thousands), compared with income before income taxes of 221,455 (table in thousands), though UVE notes servicing debt requires a significant amount of cash.",
     "facts": [
-     "F2"
+     "F2",
+     "P4"
     ],
     "quotes": [
      "Interest and amortization of debt issuance costs | 2,081 | 1,603 | 5,671 | 4,823",
-     "INCOME (LOSS) BEFORE INCOME TAXES | 70,148 | 52,777 | 221,455 | 154,619"
+     "INCOME (LOSS) BEFORE INCOME TAXES | 70,148 | 52,777 | 221,455 | 154,619",
+     "To service our debt, we will require a significant amount of cash.",
+     "Our indebtedness could adversely affect our financial results and prevent us from fulfilling our obligations under the Notes."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in F3",
-    "claim": "In the nine months ended Sep. 30, 2026, UVE generated $ 338,932 in net cash provided by operating activities (versus $ 355,413 in the prior-year period), spent (3,561) on purchases of property and equipment (versus (3,361)), and used (138,603) in investing activities (table in thousands).",
+    "basis": "stated in the cited item (F3 cash flow statement)",
+    "claim": "UVE generated $ 338,932 in net cash provided by operating activities during the nine months ended Sep. 30, 2026 (table in thousands), compared to $ 355,413 in the prior-year period, while capital expenditures for property and equipment were (3,561) (table in thousands).",
     "facts": [
      "F3"
     ],
     "quotes": [
      "Net cash provided by (used in) operating activities | $ 338,932 | $ 355,413",
      "Purchases of property and equipment | (3,561) | (3,361)",
-     "Net cash provided by (used in) investing activities | (138,603) | (109,201)"
+     "Net cash provided by (used in) investing activities | (138,603) | (109,201)",
+     "Net cash provided by (used in) financing activities | (40,071) | (34,064)"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in F2 and F3",
-    "claim": "Nine-month operating cash flow of $ 338,932 exceeded GAAP net income of $ 165,988 (up from $ 116,362 in the prior-year period), and total cash, cash equivalents, and restricted cash increased by 160,258 to $ 638,096 at Sep. 30, 2026 (tables in thousands).",
+    "basis": "stated in the cited items (F2 income statement, P6 Q3 2026 earnings release, and P1 Item 1 Business)",
+    "claim": "Nine-month earnings quality supporting cash generation included $ 165,988 in net income (table in thousands), a 90.8% net combined ratio (improved from 96.4%), 61,178 in net investment income, 40,352 in commission revenue, and 16,655 in policy fees (table in thousands).",
     "facts": [
      "F2",
-     "F3"
+     "P6",
+     "P1"
     ],
     "quotes": [
      "NET INCOME (LOSS) | $ 52,509 | $ 39,830 | $ 165,988 | $ 116,362",
-     "Net cash provided by (used in) operating activities | $ 338,932 | $ 355,413",
-     "Net increase (decrease) during the period | 160,258 | 212,148",
-     "Balance, end of period | $ 638,096 | $ 474,224"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F2 and P6",
-    "claim": "Cash generation in the nine months ended Sep. 30, 2026 was supported by stronger underwriting profitability\u2014with the net combined ratio improving to 90.8% from 96.4% (91.0% vs. 96.4% in the third quarter) and the net loss ratio falling to 64.5% from 71.0%\u2014alongside 61,178 in net investment income, 40,352 in commission revenue, 16,655 in policy fees, and 6,292 in other revenue (tables in thousands).",
-    "facts": [
-     "F2",
-     "P6"
-    ],
-    "quotes": [
-     "Combined ratio | 91.0% | 96.4% | (5.4) | pts | 90.8% | 96.4% | (5.6) | pts",
-     "Loss ratio | 64.6% | 70.2% | (5.6) | pts | 64.5% | 71.0% | (6.5) | pts",
      "Net investment income | 21,478 | 18,337 | 61,178 | 51,655",
      "Commission revenue | 11,841 | 14,598 | 40,352 | 46,727",
      "Policy fees | 5,634 | 5,389 | 16,655 | 15,485",
-     "Other revenue | 2,161 | 2,030 | 6,292 | 6,366"
+     "Combined ratio | 91.0% | 96.4% | 90.8% | 96.4%",
+     "While weather-related volatility is an inherent part of property insurance, particularly in coastal markets such as Florida, our strategy includes generating non-risk bearing income that enhances returns in profitable underwriting periods, while serving as a buffer and potentially still allowing for consolidated profitability in challenging underwriting periods."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in F1, P1, P2, and P4",
-    "claim": "Operating cash generation quality is affected by insurance working-capital timing and catastrophe concentration: at Sep. 30, 2026, reinsurance payable, net rose to 453,650 (from 257,242) and unearned premiums rose to 1,195,747 (from 1,091,959) (table in thousands), while Florida accounted for approximately 70.7% of direct premiums written in the nine months ended Sep. 30, 2026 (72.6% in 2025).",
+    "basis": "stated in the cited items (P4 Item 2 MD&A, P2 Item 1A Risk Factors, P6 Q3 2026 earnings release, and P7 8-K)",
+    "claim": "Cash generation remains exposed to Florida concentration (70.7% of direct premiums written in the nine months ended September 30, 2026), catastrophe weather, and prior-year reserve increases, while capital returns included $7.4 million in third-quarter share repurchases and a $0.29 per share regular and special dividend declared November 5, 2026.",
     "facts": [
-     "F1",
-     "P1",
+     "P4",
      "P2",
-     "P4"
-    ],
-    "quotes": [
-     "Reinsurance payable, net | 453,650 | 257,242",
-     "Unearned premiums | 1,195,747 | 1,091,959",
-     "Although Florida represented approximately 70.7% of direct premiums written for the nine months ended September 30, 2026, it represented approximately 46.2% of total insured value as of September 30, 2026.",
-     "During 2025, 72.6% of our overall direct premiums written were in Florida."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F3 and P7",
-    "claim": "UVE returned cash through (13,804) in common stock dividends and (19,179) in treasury stock purchases during the nine months ended Sep. 30, 2026 (table in thousands), and on Nov. 5, 2026 declared a regular quarterly dividend of 16 cents per share and a special dividend of 13 cents per share, bringing 2026 declared dividends to 77 cents per share.",
-    "facts": [
-     "F3",
+     "P6",
      "P7"
     ],
     "quotes": [
-     "Common stock dividend | (13,804) | (13,813)",
-     "Purchases of treasury stock inclusive of excise taxes paid | (19,179) | (15,501)",
-     "Fort Lauderdale, Fla., November 5, 2026 \u2013 Universal Insurance Holdings, Inc. (NYSE: UVE) (\u201cUniversal\u201d or the \u201cCompany\u201d) announced today that its Board of Directors has declared a regular quarterly cash dividend of 16 cents per share of common stock and a special cash dividend of 13 cents per share of common stock, together totaling 29 cents per share of common stock, both payable on December 11, 2026 to shareholders of record as of the close of business on December 4, 2026.",
-     "Today\u2019s announcement brings total dividends declared in 2026 to 77 cents per share of common stock."
+     "Although Florida represented approximately 70.7% of direct premiums written for the nine months ended September 30, 2026, it represented approximately 46.2% of total insured value as of September 30, 2026.",
+     "Consequently, we have adjusted both current and prior year estimated losses upward.",
+     "During the third quarter, the Company repurchased approximately 174 thousand shares at an aggregate cost of $7.4 million.",
+     "On November 5, 2026, the Board of Directors declared a cash dividend of $0.29 per share of the Company\u2019s common stock, payable on December 11, 2026 to shareholders of record as of the close of business on December 4, 2026."
     ],
-    "support": "supported"
+    "support": "quote_not_found"
    },
    {
-    "basis": "stated in F1 and F3",
-    "claim": "During the nine months ended Sep. 30, 2026, UVE executed debt refinancing activity consisting of (101,103) in repayment of debt, 100,000 in proceeds from issuance of long-term debt, and (2,825) in debt issuance costs paid, leaving 97,336 in debt, net of issuance costs, at Sep. 30, 2026 (tables in thousands).",
+    "basis": "stated in the cited items (F3 cash flow statement and P4 Item 2 MD&A)",
+    "claim": "During the nine months ended Sep. 30, 2026, UVE issued 100,000 in long-term debt, repaid (101,103) of debt, and paid (2,825) in debt issuance costs (table in thousands), and historically meets capital needs via holding company resources, subsidiary distributions, operating results, and debt capital-raising.",
     "facts": [
-     "F1",
-     "F3"
-    ],
-    "quotes": [
-     "Repayment of debt | (101,103) | (1,103)",
-     "Proceeds from issuance of long-term debt | 100,000 | 0",
-     "Debt issuance costs paid | (2,825) | 0",
-     "Debt, net of issuance costs | 97,336 | 100,481"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F1, F3, and P4",
-    "claim": "UVE notes that servicing its debt requires a significant amount of cash and that it has historically met capital and liquidity needs via holding company resources, operating results and distributions from service companies, and debt capital-raising activities, supported at Sep. 30, 2026 by 569,461 in cash and cash equivalents and $ 338,932 in nine-month operating cash flow (tables in thousands).",
-    "facts": [
-     "F1",
      "F3",
      "P4"
     ],
     "quotes": [
-     "To service our debt, we will require a significant amount of cash.",
-     "Our ability to generate cash depends on many factors.",
-     "Historically, the Company has met these needs through holding company resources, operating results and distributions from the service companies, and debt capital-raising activities.",
-     "Cash and cash equivalents | 569,461 | 408,868",
-     "Net cash provided by (used in) operating activities | $ 338,932 | $ 355,413"
+     "Proceeds from issuance of long-term debt | 100,000 | 0",
+     "Repayment of debt | (101,103) | (1,103)",
+     "Debt issuance costs paid | (2,825) | 0",
+     "Historically, the Company has met these needs through holding company resources, operating results and distributions from the service companies, and debt capital-raising activities."
     ],
     "support": "supported"
    }
   ],
   "growth_thesis": [
    {
-    "basis": "stated in the cited items P3 and P6",
-    "claim": "Expansion outside of Florida is a major growth driver, with direct premiums written in states outside of Florida increasing 24.3%, or $114.7 million, during 2025, and rising year-over-year to $508,225 (table in thousands) from $434,177 (table in thousands) in the period ended September 30, 2026.",
+    "basis": "Stated in P3 and P6.",
+    "claim": "Direct premiums written outside Florida grew 24.3% ($114.7 million) in 2025 and 18.5% in the third quarter of 2026, offsetting Florida decreases of 2.8% in 2025 and 3.3% in the third quarter of 2026.",
     "facts": [
      "P3",
      "P6"
     ],
     "quotes": [
      "Direct premiums written for states outside of Florida increased 24.3%, representing a $114.7 million increase during 2025.",
-     "Our diversification strategy seeks to increase business outside of Florida and to improve geographical distribution within Florida.",
-     "Direct premiums written - Other States | $194,474 | $164,139 | $508,225 | $434,177"
+     "Direct premiums written for Florida decreased 2.8%, representing a $44.1 million decrease during 2025.",
+     "The increase stems from 18.5% growth in other states, partly offset by a 3.3% decrease in Florida."
     ],
-    "support": "quote_not_found"
+    "support": "supported"
    },
    {
-    "basis": "stated in the cited items P2 and P4",
-    "claim": "For selective expansion outside of Florida to continue profitably, the company must navigate local competition, build independent agent relationships, and price unfamiliar risks adequately despite severe non-Florida weather events.",
+    "basis": "Stated in P2 and P4.",
+    "claim": "Continued expansion outside Florida requires retaining and growing independent agent relationships (approximately 5,600 agents outside Florida), pricing unfamiliar weather risks such as winter storms adequately, and meeting underwriting return objectives after catastrophe exposure and reinsurance costs.",
     "facts": [
      "P2",
      "P4"
     ],
     "quotes": [
+     "Outside of Florida, we expect to continue expanding selectively as we develop agent relationships, refine pricing and underwriting criteria and gain market experience.",
      "The pace and profitability of growth will depend on competitive conditions in these markets and whether expected returns continue to meet our underwriting objectives after considering catastrophe exposure and reinsurance costs.",
-     "This lack of experience in certain new markets could affect our ability to price risks adequately and develop effective underwriting standards.",
+     "We currently market our policies to a broad range of prospective policyholders through approximately 3,900 independent insurance agents in Florida as well as approximately 5,600 independent insurance agents outside of Florida.",
      "For instance, the presence of major winter storms or other extreme weather events in states into which we have expanded, has, in some cases, constrained the effectiveness of our risk diversification strategy."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items P3, P4, and P6",
-    "claim": "Broadened underwriting appetite for new business following Florida\u2019s 2022 statutory reforms drove policy-count growth, with total policies in force rising 7.9% year-over-year to 953,611 as of September 30, 2026.",
+    "basis": "Stated in P4 and P6.",
+    "claim": "Total policies in force grew 7.9% year-over-year to 953,611 in the third quarter of 2026 (up from 883,888 in 2025), supported by expanded new homeowners' writings in Florida following the 2022 statutory reforms and growth across other states.",
     "facts": [
-     "P3",
      "P4",
      "P6"
     ],
     "quotes": [
-     "Since 2023, the Insurance Entities have gradually increased their appetite for new business in Florida.",
      "In Florida, the combination of improved claim and litigation trends attributable to the 2022 statutory reforms, increased product availability, and a more competitive authorized market supported our decision to expand new homeowners\u2019 writings in most territories, introduce additional coverage options and adjust rates, resulting in an overall average rate decrease.",
+     "Overall growth mostly reflects higher policies in force across our multi-state footprint.",
      "Policies in force | 953,611 | 883,888 | 7.9% | 953,611 | 883,888 | 7.9%"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items P3 and P4",
-    "claim": "For Florida growth to continue, the 2022 statutory reforms must remain intact and sustain lower claim litigation costs while broader new-business appetite offsets rising competition and moderating rates.",
+    "basis": "Stated in P3 and P4.",
+    "claim": "For Florida policy growth to continue, the 2022 statutory reforms and improved claim trends must not be reversed by policymakers or offset by rising costs, and new-business volume must continue to offset moderating pricing and competition from new entrants (such as a reported 17 new insurers).",
     "facts": [
      "P3",
      "P4"
     ],
     "quotes": [
-     "Nonetheless, the ultimate long-term benefits of Florida\u2019s statutory reforms remain unknown and difficult to predict.",
      "Over time, these political or external influences can result in policymakers questioning the merits of the reforms, considering proposals to reverse them, or pursuing other law changes or interpretations that could negate improvements in the Florida market and renew concerns with rising costs and reduced availability.",
-     "In Florida, market improvements due to statutory reforms in 2022 have resulted in increased competition and are moderating or reducing pricing.",
+     "In addition, a reported 17 new insurers have entered the Florida market in recent years.",
      "Although increased competition can affect renewal retention rates, this effect is offset by a broader underwriting appetite for new business opportunities and by improved claim trends."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item P3",
-    "claim": "Regulator-approved rate increases in states other than Florida have supported premium growth, including +24.8% in Michigan in 2025 and 2026 approvals of +4.6% in Maryland and +7.5% in North Carolina.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Direct premiums written continue to increase across 17 of the 19 states in which we conduct business year-over-year.",
-     "\u2022Michigan: +24.8% effective January 20, 2025, for new business, and March 11, 2025, for renewal business",
-     "\u2022Maryland: +4.6%, effective January 1, 2026, for new business and renewal business",
-     "\u2022North Carolina: +7.5%, effective June 1, 2026, for new business and renewal business"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item P2",
-    "claim": "For rate-driven growth to continue without eroding underwriting margins or market share, state regulators must approve filed rate increases promptly and pricing must cover claim inflation without exceeding competitive market levels.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "\u2022regulatory review periods or delays in reviewing and approving filed rate changes or our failure to gain regulatory approval;",
-     "We also could overprice our risks, thereby making our products relatively less attractive than other alternatives, thereby negatively impacting our competitive position and potentially leading to a reduction in demand for our products and in our market share."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items P3, P4, and P6",
-    "claim": "Growth in total insured property values has expanded the premium base, with total insured value rising to $429,568,277 (table in thousands) as of September 30, 2026 from $385,002,689 (table in thousands) as of September 30, 2025.",
+    "basis": "Stated in P3 and P6.",
+    "claim": "Rate increases outside Florida\u2014including approved 2026 increases of +4.6% in Maryland and +7.5% in North Carolina\u2014and higher insured property values helped lift total insured value to $429,568,277 (table in thousands) and third quarter 2026 direct premiums earned 4.2% to $556.7 million.",
     "facts": [
      "P3",
-     "P4",
      "P6"
     ],
     "quotes": [
      "This can lead to direct effects on our business, such as increasing the values of properties we insure and the corresponding premium levels, as well as indirect effects such as offsetting and diminishing the perceived benefits of the statutory reforms.",
-     "Looking ahead, management expects business trends to be shaped by competition for new business and policy growth, retention rates for renewal business, the impact of rate changes, insured-value growth, claim frequency and severity, reinsurance costs, and operating efficiency.",
+     "\u2022Maryland: +4.6%, effective January 1, 2026, for new business and renewal business",
+     "\u2022North Carolina: +7.5%, effective June 1, 2026, for new business and renewal business",
+     "Direct premiums earned were $556.7 million, up 4.2% from the prior year quarter.",
      "Total | $429,568,277 | $385,002,689"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item P2",
-    "claim": "Continued growth in policies and insured values requires supportive housing market activity, home sales, and household income levels.",
+    "basis": "Stated in P2.",
+    "claim": "Rate-driven and insured-value premium growth requires timely state regulatory approval of rate filings and accurate pricing that keeps pace with claim cost inflation (labor, materials, and tariffs) without overpricing policies and losing market share to competitors.",
     "facts": [
      "P2"
     ],
     "quotes": [
-     "Our performance and ability to issue new policies and retain existing policies is closely tied to home sales, economic activity, construction costs, household income, and employment levels."
+     "Rate adequacy is necessary to generate sufficient premiums to pay losses, LAE, reinsurance costs, and underwriting expenses and to earn a reasonable profit.",
+     "We continue to see pressure on claim costs, driven by labor shortages, rising material costs, and the impact of tariffs.",
+     "We also could overprice our risks, thereby making our products relatively less attractive than other alternatives, thereby negatively impacting our competitive position and potentially leading to a reduction in demand for our products and in our market share."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item P1",
-    "claim": "Distribution reach is driven by a network of approximately 9,500 licensed independent agents and the digital agency Clovered.com with 39 carrier partners.",
+    "basis": "Stated in P6.",
+    "claim": "Universal's new reinsurance program effective June 1, 2026 lowered the ceded premium ratio to 27.6% from 32.7% in the prior-year quarter, helping lift third quarter 2026 net premiums earned 12.1% to $403.2 million and improving the net combined ratio to 91.0% from 96.4%.",
     "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "We market and sell our products primarily through our network of approximately 9,500 licensed independent agents (3,900 in Florida).",
-     "We have made substantial efforts in recent years to innovate across all of our service businesses, including continued development of our digital agency Clovered.com, where we have 39 carrier partners, and utilization of digital applications where applicable to administer claims.",
-     "As a personal lines property and casualty insurance agency, Clovered also partners with third-party insurance carriers and offers a wide suite of property and casualty insurance products, allowing us to earn non-risk bearing commission revenue for placing insurance on their behalf."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item P2",
-    "claim": "For distribution-driven growth to continue, the company must retain independent agent relationships and stay competitive on commissions, service, and emerging AI and machine-learning tools.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Independent agents typically represent other insurance companies in addition to representing us, and such agents are not obligated to sell or promote our products.",
-     "The emergence of AI or other machine learning technologies is likely to change the ways consumers and insurance agents shop for, evaluate and purchase insurance products in ways that are difficult to predict.",
-     "The loss or decline in effectiveness of these marketing relationships could adversely affect our ability to attract new agents, retain our agency network, or more generally write new or renewal insurance policies, which could materially adversely affect our business, financial condition, and results of operations."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items F2 and P6",
-    "claim": "Net premiums earned rose 12.1% to $403,196 (table in thousands) in the 3 Months Ended Sep. 30, 2026 alongside a 27.6% ceded premium ratio, while net investment income rose to 61,178 (table in thousands) from 51,655 (table in thousands) in the 9 Months Ended Sep. 30, 2026.",
-    "facts": [
-     "F2",
      "P6"
     ],
     "quotes": [
-     "Net premiums earned | $403,196 | $359,676 | 12.1% | $1,137,371 | $1,075,590 | 5.7%",
-     "Net investment income | 21,478 | 18,337 | 61,178 | 51,655",
-     "Ceded premium ratio | 27.6% | 32.7% | (5.1) | pts | 30.3% | 31.5% | (1.2) | pts"
+     "The ceded premium ratio was 27.6%, down from 32.7%, in the prior year quarter.",
+     "The decrease primarily reflects Universal\u2019s new reinsurance program, which incepted on June 1, 2026.",
+     "Net premiums earned were $403.2 million, up 12.1% from the prior year quarter.",
+     "The net combined ratio was 91.0%, down 5.4 points compared to the prior year quarter."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item P2",
-    "claim": "For net premiums earned and underwriting capacity to grow without excessive retained catastrophe risk, reinsurance must remain available on acceptable terms and prices.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "No assurances can be made that reinsurance will remain continuously available to us to the same extent and on the same or similar terms and rates as are currently available.",
-     "If we are unable to maintain our current level of reinsurance or purchase new reinsurance protection in amounts that we consider sufficient and at prices and terms that we consider acceptable, we would have to either accept an increase in our exposure to catastrophe losses, reduce our insurance writings, seek rate adjustments at levels that might not be approved or might adversely affect policy retention, or develop or seek other alternatives, which could have an adverse effect on our profitability and results of operations."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items P2 and P6",
-    "claim": "For underwriting earnings growth to persist, catastrophe losses\u2014including from post-quarter-end Hurricane Isaias\u2014and inflation-driven claim costs must remain within modeled pricing and reserve assumptions.",
+    "basis": "Stated in P2 and P6.",
+    "claim": "Sustaining net premium and margin gains from reinsurance requires future catastrophe reinsurance to remain available at acceptable prices and terms, reinsurers and the FHCF to meet their obligations, and catastrophe losses\u2014such as from post-quarter-end Hurricane Isaias or future storms\u2014to remain within retained risk tolerances and coverage limits.",
     "facts": [
      "P2",
      "P6"
     ],
     "quotes": [
-     "Property damage resulting from catastrophes is the greatest risk of loss we face in the ordinary course of our business.",
-     "We continue to see pressure on claim costs, driven by labor shortages, rising material costs, and the impact of tariffs.",
-     "Subsequent to quarter end, Hurricane Isaias made landfall near Destin in the western Florida Panhandle as a Category 2 hurricane before quickly weakening as it moved inland."
+     "No assurances can be made that reinsurance will remain continuously available to us to the same extent and on the same or similar terms and rates as are currently available.",
+     "Our actual losses from catastrophic events might exceed levels protected against by the Insurance Entities\u2019 respective reinsurance programs or might be larger than anticipated if one or more of our reinsurers fail to meet their obligations.",
+     "Subsequent to quarter end, Hurricane Isaias made landfall near Destin in the western Florida Panhandle as a Category 2 hurricane before quickly weakening as it moved inland.",
+     "While we recognize the challenges this storm has created for those impacted, claims activity to date has been less significant than initially anticipated."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item P4",
-    "claim": "To fund continued expansion and support growing insured values, the Insurance Entities must maintain adequate statutory capital and surplus without adverse regulatory limits on affiliate transactions or market-driven drops in investment income.",
+    "basis": "Stated in F1, F2, and P6.",
+    "claim": "Net investment income grew to $21.5 million in third quarter 2026 from $18.3 million a year earlier (and to 61,178 from 51,655 for the nine months ended September 30, 2026, table in thousands), driven by higher invested assets\u2014which reached 1,605,981 (table in thousands)\u2014and fixed-income reinvestment yields.",
     "facts": [
+     "F1",
+     "F2",
+     "P6"
+    ],
+    "quotes": [
+     "Net investment income was $21.5 million, up from $18.3 million in the prior year quarter.",
+     "The increase stems from higher invested assets and fixed income reinvestment yields.",
+     "Total invested assets | 1,605,981 | 1,532,604",
+     "Net investment income | 21,478 | 18,337 | 61,178 | 51,655"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1, P2, and P4.",
+    "claim": "Continued investment income growth depends on supportive interest-rate and market conditions while keeping fixed-income duration at 5 years or less with an A- or better average rating, and avoiding catastrophe-driven liquidity drains that could shrink investable assets.",
+    "facts": [
+     "P1",
+     "P2",
      "P4"
     ],
     "quotes": [
-     "The Insurance Entities\u2019 capital requirements are influenced by market conditions, catastrophe exposure and events, business expansion, changes in insured values, reinsurance costs, rating agency requirements and regulatory requirements.",
-     "We continue to observe increased political and regulatory focus on affiliate relationships, protection of policyholders, and transparency of intercompany transactions.",
-     "We are subject to market risk, which may adversely affect investment income."
+     "The primary objectives of our investment portfolio are the preservation of capital and providing adequate liquidity for claims payments and other cash needs.",
+     "Our investment guidelines for fixed-income investments limit duration to 5 years or less and require a portfolio average credit rating of A- or better.",
+     "We are subject to market risk, which may adversely affect investment income.",
+     "Our liquidity could be constrained by a catastrophe, or multiple catastrophes, which could have a negative impact on our business."
     ],
     "support": "supported"
    }
   ],
   "material_events": [
    {
-    "basis": "stated in P7 (Form 8-K Item 7.01 and Exhibit 99.1 dated November 5, 2026)",
-    "claim": "Universal's Board of Directors declared a regular quarterly cash dividend of 16 cents per share and a special cash dividend of 13 cents per share, totaling $0.29 per share of common stock.",
+    "basis": "stated in [P6]",
+    "claim": "Subsequent to quarter end, Hurricane Isaias made landfall near Destin in the western Florida Panhandle as a Category 2 hurricane before quickly weakening as it moved inland.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Subsequent to quarter end, Hurricane Isaias made landfall near Destin in the western Florida Panhandle as a Category 2 hurricane before quickly weakening as it moved inland.",
+     "While we recognize the challenges this storm has created for those impacted, claims activity to date has been less significant than initially anticipated."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in [P7]",
+    "claim": "Universal's Board of Directors declared a regular quarterly cash dividend of 16 cents per share and a special cash dividend of 13 cents per share, together totaling $0.29 per share of common stock.",
     "facts": [
      "P7"
     ],
@@ -1178,84 +1158,112 @@
     "support": "supported"
    },
    {
-    "basis": "stated in P6 (Form 8-K Exhibit 99.1 earnings release dated October 22, 2026)",
-    "claim": "Subsequent to the third quarter end, Hurricane Isaias made landfall near Destin in the western Florida Panhandle as a Category 2 hurricane, and UVE deployed field adjusters to affected communities.",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "Subsequent to quarter end, Hurricane Isaias made landfall near Destin in the western Florida Panhandle as a Category 2 hurricane before quickly weakening as it moved inland.",
-     "Our claims team responded immediately, deploying field adjusters to affected communities and working directly with policyholders to expedite inspections and claims payments.",
-     "While we recognize the challenges this storm has created for those impacted, claims activity to date has been less significant than initially anticipated."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F3 (Form 10-Q Condensed Consolidated Statements of Cash Flows for the nine months ended Sep. 30, 2026)",
-    "claim": "UVE recorded proceeds from issuance of long-term debt of 100,000 (table in thousands), repayment of debt of (101,103) (table in thousands), and debt issuance costs paid of (2,825) (table in thousands).",
+    "basis": "stated in [F3]",
+    "claim": "During the nine-month reporting period, UVE recorded repayment of debt of (101,103), proceeds from issuance of long-term debt of 100,000, and debt issuance costs paid of (2,825) (table in thousands).",
     "facts": [
      "F3"
     ],
     "quotes": [
-     "Proceeds from issuance of long-term debt | 100,000 | 0",
      "Repayment of debt | (101,103) | (1,103)",
+     "Proceeds from issuance of long-term debt | 100,000 | 0",
      "Debt issuance costs paid | (2,825) | 0"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in [P6]",
+    "claim": "Universal's new reinsurance program incepted, lowering its ceded premium ratio and commissions, policy fees and other revenue.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "The decrease primarily reflects Universal\u2019s new reinsurance program, which incepted on June 1, 2026.",
+     "The decrease primarily reflects Universal\u2019s new reinsurance program."
     ],
     "support": "supported"
    }
   ],
   "risks": [
    {
-    "basis": "Stated directly in 10-K Item 1A Risk Factors (P2) and the Q3 2026 8-K earnings release (P6).",
-    "claim": "Universal Insurance Holdings faces significant loss and surplus erosion risk from catastrophes and severe weather conditions, including hurricanes whose frequency and severity may be affected by climate change.",
+    "basis": "stated in P1, P2, and P6",
+    "claim": "Catastrophic events and severe weather conditions represent the greatest risk of loss to the business and could exceed reinsurance coverage limits or erode statutory surplus.",
     "facts": [
+     "P1",
      "P2",
      "P6"
     ],
     "quotes": [
      "Property damage resulting from catastrophes is the greatest risk of loss we face in the ordinary course of our business.",
-     "Catastrophes have eroded, and in the future may erode, our statutory surplus or ability to obtain adequate reinsurance which could negatively affect our ability to write new or renewal business.",
-     "While we recognize the challenges this storm has created for those impacted, claims activity to date has been less significant than initially anticipated."
+     "Our actual losses from catastrophic events might exceed levels protected against by the Insurance Entities\u2019 respective reinsurance programs or might be larger than anticipated if one or more of our reinsurers fail to meet their obligations.",
+     "Subsequent to quarter end, Hurricane Isaias made landfall near Destin in the western Florida Panhandle as a Category 2 hurricane before quickly weakening as it moved inland."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in 10-K Item 1 (P1), 10-K Item 1A (P2), 10-K Item 7 (P3), and Q3 2026 10-Q Item 2 (P4).",
-    "claim": "Geographic concentration in Florida\u2014which accounted for 72.6% of direct premiums written in 2025 and 70.7% in the first nine months of 2026\u2014exposes results to South Florida weather, legacy pre-reform litigation, and potential reversal of Florida's statutory reforms.",
+    "basis": "stated in P1, P2, P3, P4, and P6",
+    "claim": "The business remains heavily concentrated in Florida, which represented 72.6% of direct premiums written in 2025, exposing it to regional weather, potential reversal of statutory reforms, and intensifying price competition.",
     "facts": [
      "P1",
+     "P2",
+     "P3",
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "During 2025, 72.6% of our overall direct premiums written were in Florida.",
+     "In Florida, market improvements due to statutory reforms in 2022 have resulted in increased competition and are moderating or reducing pricing.",
+     "In October 2025, UPCIC implemented new homeowners policy rates for new and renewal business policies, resulting in an average rate decrease of 5.1% compared to previous rates with an effective date of October 16, 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2 and P4, with cash, debt, and operating cash flow figures from F1 and F3",
+    "claim": "Liquidity could be constrained by catastrophic events, significant debt-service cash needs, and potential regulatory restrictions on subsidiary distributions and affiliate transactions to the holding company.",
+    "facts": [
+     "F1",
+     "F3",
+     "P2",
+     "P4"
+    ],
+    "quotes": [
+     "Our liquidity could be constrained by a catastrophe, or multiple catastrophes, which could have a negative impact on our business.",
+     "UVE is a holding company and, consequently, its cash flow is dependent on dividends and other permissible payments from its subsidiaries.",
+     "We continue to observe increased political and regulatory focus on affiliate relationships, protection of policyholders, and transparency of intercompany transactions."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2, P3, and P4",
+    "claim": "Extensive state insurance regulation, including rate-filing delays or rejections, mandatory loss-sharing assessments, and oversight of affiliate arrangements or artificial intelligence tools, could reduce profitability and capital support.",
+    "facts": [
      "P2",
      "P3",
      "P4"
     ],
     "quotes": [
-     "During 2025, 72.6% of our overall direct premiums written were in Florida.",
-     "Although Florida represented approximately 70.7% of direct premiums written for the nine months ended September 30, 2026, it represented approximately 46.2% of total insured value as of September 30, 2026.",
-     "Because of our concentration in Florida, and in particular, in Broward, Palm Beach and Miami-Dade counties, we are exposed to hurricanes, windstorms, and other catastrophes affecting South Florida.",
-     "Over time, these political or external influences can result in policymakers questioning the merits of the reforms, considering proposals to reverse them, or pursuing other law changes or interpretations that could negate improvements in the Florida market and renew concerns with rising costs and reduced availability."
+     "Regulations limiting rate changes and requiring us to participate in loss sharing or assessments may decrease our profitability.",
+     "This could affect the timing, structure, terms or availability of transactions between the holding company, the Insurance Entities and other affiliates, including distributions and other sources of capital support.",
+     "Our ability to implement or adjust to technological changes, especially regarding artificial intelligence (\u201cAI\u201d), may be limited, or we could introduce technology containing errors, which may trigger regulatory actions or put us at a competitive disadvantage."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in 10-K Item 1 (P1), 10-K Item 1A (P2), and 10-K Item 7 (P3), with balance sheet exposure from Q3 2026 10-Q R2 (F1) and ceded premium trend from the Q3 2026 8-K (P6).",
-    "claim": "Reinsurance may become unavailable or unaffordable at renewal, and uncollected reinsurance recoverables of 157,038 (table in thousands) expose the company to counterparty credit risk and potential losses above coverage limits.",
+    "basis": "stated in P2 and P6, with recoverable balances from F1",
+    "claim": "Reinsurance may become unavailable on acceptable terms or rates, and failure or delay by reinsurers in paying recoverables could impair operating results, liquidity, and statutory surplus.",
     "facts": [
      "F1",
-     "P1",
      "P2",
-     "P3",
      "P6"
     ],
     "quotes": [
-     "In most years, reinsurance coverage is one of the most significant costs we incur.",
      "No assurances can be made that reinsurance will remain continuously available to us to the same extent and on the same or similar terms and rates as are currently available.",
-     "As such, we are subject to credit risk with respect to our reinsurers."
+     "Our inability to collect a material recovery from a reinsurer, or to collect such recovery in a timely fashion, could have a material adverse effect on our operating results, financial condition, liquidity and surplus."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in 10-K Item 1A (P2) and 10-K Item 1/7 (P1, P3), combined with balance sheet and ratio figures from Q3 2026 10-Q R2 (F1) and Q3 2026 8-K (P6).",
-    "claim": "Inflation, tariffs, labor shortages, and litigated claims could push claim settlements above the 616,079 (table in thousands) recorded for unpaid losses and loss adjustment expenses.",
+    "basis": "stated in P2 and P3, with loss ratio from P6 and reserve balance from F1",
+    "claim": "Actual claims incurred may exceed established loss reserves because of labor shortages, rising material costs, tariffs, and costly legacy claims predating Florida's statutory reforms.",
     "facts": [
      "F1",
      "P2",
@@ -1265,27 +1273,322 @@
     "quotes": [
      "We continue to see pressure on claim costs, driven by labor shortages, rising material costs, and the impact of tariffs.",
      "Consequently, we have adjusted both current and prior year estimated losses upward.",
-     "The ultimate settlement of unpaid losses and LAE may vary materially from the recorded liability, and such variance may adversely affect the Company\u2019s financial results."
+     "Although the number of claims subject to pre-reform laws continues to decline, it may be several years before all of them are resolved."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in 10-K Item 1A (P2), with rate-change and underwriting results in 10-K Item 7 (P3) and Q3 2026 8-K (P6).",
-    "claim": "Inaccurate catastrophe models, state-mandated model requirements, or regulatory rate-approval delays could cause the company to underprice risks into underwriting losses or overprice risks and lose market share.",
+    "basis": "stated in P2, P3, and P6",
+    "claim": "Geographic expansion into new states and mispricing of underwritten risks could erode margins through unfamiliar weather perils, compliance costs, and higher acquisition expenses.",
     "facts": [
      "P2",
      "P3",
      "P6"
     ],
     "quotes": [
-     "As a result, we could underprice risks, which, in the past, has and, in the future, could result in significant underwriting losses negatively impacting the profitability and financial condition of our Insurance Entities and the consolidated group.",
-     "For these reasons and other factors that might not be known to us, the accuracy of models in estimating insured losses from prior storms has varied considerably by catastrophe when compared to actual results from those catastrophes."
+     "For instance, the presence of major winter storms or other extreme weather events in states into which we have expanded, has, in some cases, constrained the effectiveness of our risk diversification strategy.",
+     "This lack of experience in certain new markets could affect our ability to price risks adequately and develop effective underwriting standards.",
+     "The increase was driven by higher policy acquisition costs associated with growth outside Florida and higher other operating costs and expenses, partly offset by a lower ceded premium ratio."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in 10-K Item 1 (P1), 10-K Item 7 (P3), and Q3 2026 10-Q Item 2 (P4), with segment premium and policy counts from Q3 2026 8-K (P6).",
-    "claim": "Increased competition in Florida\u2014including 17 reported new entrants and Citizens' statutorily capped rates\u2014is moderating pricing and could compress underwriting margins or renewal retention.",
+    "basis": "stated in P1 and P2",
+    "claim": "Reliance on independent insurance agents who carry competing products and face no obligation to promote UVE policies exposes new and renewal business volume to distributor attrition.",
+    "facts": [
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "Independent agents typically represent other insurance companies in addition to representing us, and such agents are not obligated to sell or promote our products.",
+     "The loss or decline in effectiveness of these marketing relationships could adversely affect our ability to attract new agents, retain our agency network, or more generally write new or renewal insurance policies, which could materially adversely affect our business, financial condition, and results of operations."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2",
+    "claim": "Third-party and state-mandated catastrophe models are inherently uncertain and may fail to predict actual storm losses, demand surge, or litigation costs.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "We rely on models as a tool to evaluate risk, and those models are inherently uncertain and may not accurately predict existing or future losses.",
+     "Further, in accordance with Florida law and regulatory requirements, we must use a model that has been reviewed and deemed acceptable by a state commission in accordance with standards over which we have no control and that might not align with our business."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1 and P4, with portfolio balances and investment results from F1, F2, and P6",
+    "claim": "Market risk and interest-rate movements affect investment returns and have widened unrealized losses in accumulated other comprehensive loss.",
+    "facts": [
+     "F1",
+     "F2",
+     "P1",
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "We are subject to market risk, which may adversely affect investment income.",
+     "Our overall financial performance depends in part on the returns on our investment portfolio."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1 and P4, with Q3 2026 equity from F1",
+    "claim": "A downgrade in the financial strength ratings of the Insurance Entities could impair policy marketability, competitive standing, and liquidity.",
+    "facts": [
+     "F1",
+     "P1",
+     "P4"
+    ],
+    "quotes": [
+     "A downgrade in our financial strength or stability ratings may have an adverse effect on our competitive position, the marketability of our product offerings, and our liquidity, operating results and financial condition.",
+     "Our Insurance Entities, UPCIC and APPCIC, are both currently rated \u201cA\u201d (\u201cExceptional\u201d) by Demotech, Inc. (\u201cDemotech\u201d) and \u201cA-\u201d by Kroll Bond Rating Agency (\u201cKroll\u201d), which are rating agencies specializing in evaluating insurer financial strength and stability."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P4",
+    "claim": "Information system breaches, technical failures, or website denial-of-service attacks could disrupt insurance operations and damage reputation.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Breaches or other failures of our information systems or denial of service on our website could have an adverse impact on our business and reputation."
+    ],
+    "support": "supported"
+   }
+  ],
+  "thesis_change": [
+   {
+    "basis": "Stated in P2 and P4; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "Profitable expansion outside Florida still depends on navigating local competition, building independent agent relationships, and pricing unfamiliar risks despite extreme non-Florida weather events.",
+    "facts": [
+     "P2",
+     "P4"
+    ],
+    "quotes": [
+     "Outside of Florida, we expect to continue expanding selectively as we develop agent relationships, refine pricing and underwriting criteria and gain market experience.",
+     "For instance, the presence of major winter storms or other extreme weather events in states into which we have expanded, has, in some cases, constrained the effectiveness of our risk diversification strategy."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3, P4, and P6; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "Broadened underwriting appetite following Florida's statutory reforms drove policy-count growth, with total policies in force rising 7.9% year-over-year to 953,611.",
+    "facts": [
+     "P3",
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "In Florida, the combination of improved claim and litigation trends attributable to the 2022 statutory reforms, increased product availability, and a more competitive authorized market supported our decision to expand new homeowners\u2019 writings in most territories, introduce additional coverage options and adjust rates, resulting in an overall average rate decrease."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3 and P4; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "Continued Florida growth depends on statutory reforms remaining intact to sustain lower litigation costs while broader new-business appetite offsets rising competition and moderating pricing.",
+    "facts": [
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "In Florida, market improvements due to statutory reforms in 2022 have resulted in increased competition and are moderating or reducing pricing.",
+     "Although increased competition can affect renewal retention rates, this effect is offset by a broader underwriting appetite for new business opportunities and by improved claim trends."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "Regulator-approved rate increases outside Florida have supported premium growth, including +24.8% in Michigan, +4.6% in Maryland, and +7.5% in North Carolina.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "As a result of our business strategy, rate changes and disciplined underwriting initiatives, we have seen an increase in total policy count in 13 out of 19 states, as well as increases in in-force premium in 17 states and total insured value in 16 states."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "Rate-driven growth without margin or market-share erosion requires timely regulatory rate approvals and pricing that covers claim inflation without exceeding competitive levels.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Rate adequacy is necessary to generate sufficient premiums to pay losses, LAE, reinsurance costs, and underwriting expenses and to earn a reasonable profit."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3, P4, and P6; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "Growth in insured property values expanded the premium base, with total insured value rising to $429,568,277 (table in thousands) from $385,002,689 (table in thousands) year-over-year.",
+    "facts": [
+     "P3",
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "This can lead to direct effects on our business, such as increasing the values of properties we insure and the corresponding premium levels, as well as indirect effects such as offsetting and diminishing the perceived benefits of the statutory reforms."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "Continued growth in policies and insured values remains closely tied to home sales, economic activity, and household income levels.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Our performance and ability to issue new policies and retain existing policies is closely tied to home sales, economic activity, construction costs, household income, and employment levels."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "Distribution reach relies on a network of approximately 9,500 licensed independent agents and the Clovered.com digital agency with 39 carrier partners.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "We market and sell our products primarily through our network of approximately 9,500 licensed independent agents (3,900 in Florida)."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "Distribution-driven growth depends on retaining independent agent relationships and staying competitive on commissions, agent service, and emerging AI and machine-learning technologies.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Other insurance companies may pay higher commissions than we do, provide services to the agents that we do not provide or adapt to evolving technologies faster than we do."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in F2 and P6; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "Quarterly net premiums earned grew 12.1% to $403,196 (table in thousands) alongside a 27.6% ceded premium ratio, while nine-month net investment income rose to 61,178 (table in thousands) from 51,655 (table in thousands).",
+    "facts": [
+     "F2",
+     "P6"
+    ],
+    "quotes": [
+     "Net premiums earned were $403.2 million, up 12.1% from the prior year quarter.",
+     "The ceded premium ratio was 27.6%, down from 32.7%, in the prior year quarter."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "Growing net premiums earned and underwriting capacity without excessive retained catastrophe risk requires reinsurance to remain available at acceptable terms and prices.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "If we are unable to maintain our current level of reinsurance or purchase new reinsurance protection in amounts that we consider sufficient and at prices and terms that we consider acceptable, we would have to either accept an increase in our exposure to catastrophe losses, reduce our insurance writings, seek rate adjustments at levels that might not be approved or might adversely affect policy retention, or develop or seek other alternatives, which could have an adverse effect on our profitability and results of operations."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2 and P6; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "Sustaining underwriting earnings growth requires catastrophe losses, including from post-quarter-end Hurricane Isaias, and inflation-driven claim costs to stay within modeled pricing and reserve assumptions.",
+    "facts": [
+     "P2",
+     "P6"
+    ],
+    "quotes": [
+     "While we recognize the challenges this storm has created for those impacted, claims activity to date has been less significant than initially anticipated.",
+     "We continue to see pressure on claim costs, driven by labor shortages, rising material costs, and the impact of tariffs."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P4; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "Funding expansion and growing insured values requires the Insurance Entities to maintain adequate statutory capital without adverse regulatory limits on affiliate transactions or market-driven investment income drops.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "The Insurance Entities\u2019 capital requirements are influenced by market conditions, catastrophe exposure and events, business expansion, changes in insured values, reinsurance costs, rating agency requirements and regulatory requirements."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2 and P6; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "The company faces significant loss and statutory surplus erosion risk from catastrophes and severe weather, including hurricanes affected by climate change.",
+    "facts": [
+     "P2",
+     "P6"
+    ],
+    "quotes": [
+     "Property damage resulting from catastrophes is the greatest risk of loss we face in the ordinary course of our business.",
+     "Catastrophes have eroded, and in the future may erode, our statutory surplus or ability to obtain adequate reinsurance which could negatively affect our ability to write new or renewal business."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1, P2, P3, and P4; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "Concentration in Florida, representing 72.6% of prior-year direct premiums written and approximately 70.7% in the nine-month period, exposes results to South Florida weather, pre-reform litigation, and potential reform reversal.",
+    "facts": [
+     "P1",
+     "P2",
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "During 2025, 72.6% of our overall direct premiums written were in Florida.",
+     "Although Florida represented approximately 70.7% of direct premiums written for the nine months ended September 30, 2026, it represented approximately 46.2% of total insured value as of September 30, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in F1, P1, P2, P3, and P6; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "Reinsurance may become unavailable or unaffordable at renewal, and 157,038 (table in thousands) in reinsurance recoverables exposes the company to reinsurer credit risk and losses above coverage limits.",
+    "facts": [
+     "F1",
+     "P1",
+     "P2",
+     "P3",
+     "P6"
+    ],
+    "quotes": [
+     "Reinsurance may be unavailable in the future at reasonable levels and prices or on reasonable terms, which may limit our ability to write new business or to adequately mitigate our exposure to loss.",
+     "Reinsurance subjects us to the credit risk of our reinsurers, which could have a material adverse effect on our operating results and financial condition."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in F1, P2, P3, and P6; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "Inflation, tariffs, labor shortages, and litigated claims could push ultimate claim settlements above the 616,079 (table in thousands) recorded for unpaid losses and loss adjustment expenses.",
+    "facts": [
+     "F1",
+     "P2",
+     "P3",
+     "P6"
+    ],
+    "quotes": [
+     "The ultimate settlement of unpaid losses and LAE may vary materially from the recorded liability, and such variance may adversely affect the Company\u2019s financial results."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2, P3, and P6; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "Inaccurate catastrophe models, state-mandated model requirements, or rate-approval delays could cause underpricing into underwriting losses or overpricing that reduces market share.",
+    "facts": [
+     "P2",
+     "P3",
+     "P6"
+    ],
+    "quotes": [
+     "We rely on models as a tool to evaluate risk, and those models are inherently uncertain and may not accurately predict existing or future losses."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1, P2, P3, P4, and P6; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "Rising Florida competition\u2014including a reported 17 new entrants and Citizens' statutorily capped rates\u2014is moderating pricing and could pressure margins or renewal retention.",
     "facts": [
      "P1",
      "P2",
@@ -1295,28 +1598,26 @@
     ],
     "quotes": [
      "In addition, a reported 17 new insurers have entered the Florida market in recent years.",
-     "In Florida, market improvements due to statutory reforms in 2022 have resulted in increased competition and are moderating or reducing pricing.",
-     "Although the gap between Citizens\u2019 premiums and admitted market premiums typically narrows as market conditions improve, its premium can remain competitive with those in the admitted market for several years due to cumulative effects of the statutory caps and public policy decisions."
+     "Citizens\u2019 rate changes are limited by law, and accordingly, in times of rising insurance rates its premiums can significantly lag those of the authorized market."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in 10-K Item 1A (P2), with state growth and underwriting metrics from 10-K Item 7 (P3) and Q3 2026 8-K (P6).",
-    "claim": "Expansion into states outside Florida carries underwriting, pricing, and regulatory risks, and extreme winter weather in newer markets has previously constrained diversification benefits.",
+    "basis": "Stated in P2, P3, and P6; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "Expansion outside Florida entails underwriting, pricing, and regulatory compliance risks, with extreme winter weather previously constraining diversification benefits.",
     "facts": [
      "P2",
      "P3",
      "P6"
     ],
     "quotes": [
-     "We have entered new markets and expect that we will continue to do so, but there can be no assurance that our diversification and growth strategy will be effective.",
-     "For instance, the presence of major winter storms or other extreme weather events in states into which we have expanded, has, in some cases, constrained the effectiveness of our risk diversification strategy."
+     "This lack of experience in certain new markets could affect our ability to price risks adequately and develop effective underwriting standards."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in Q3 2026 10-Q Item 2 (P4), with liquidity and dividend actions from Q3 2026 10-Q (F1, F3) and the November 2026 8-K (P7).",
-    "claim": "Increased political and regulatory scrutiny of affiliated service-company arrangements could restrict intercompany transactions and capital distributions to the holding company.",
+    "basis": "Stated in P4 with affiliate/capital context in F1, F3, and P7; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "Heightened political and regulatory scrutiny of affiliated service-company arrangements could restrict intercompany transactions and capital distributions to the holding company.",
     "facts": [
      "F1",
      "F3",
@@ -1330,8 +1631,8 @@
     "support": "supported"
    },
    {
-    "basis": "Stated directly in 10-K Item 1A (P2) and Q3 2026 10-Q Item 2 (P4), paired with debt and cash flow figures in Q3 2026 10-Q R2 and R8 (F1, F3).",
-    "claim": "Catastrophes or limits on subsidiary dividends could constrain liquidity and impair the holding company's ability to service its 97,336 (table in thousands) in net debt.",
+    "basis": "Stated in F1, F3, P1, P2, and P4; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "Catastrophes or limits on subsidiary dividends could constrain holding-company liquidity and impair its ability to service 97,336 (table in thousands) in net debt.",
     "facts": [
      "F1",
      "F3",
@@ -1341,28 +1642,26 @@
     ],
     "quotes": [
      "Our liquidity could be constrained by a catastrophe, or multiple catastrophes, which could have a negative impact on our business.",
-     "UVE is a holding company and, consequently, its cash flow is dependent on dividends and other permissible payments from its subsidiaries.",
-     "To service our debt, we will require a significant amount of cash."
+     "UVE is a holding company and, consequently, its cash flow is dependent on dividends and other permissible payments from its subsidiaries."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in 10-K Item 1A (P2), with agency longevity, Clovered.com, and policy growth from 10-K Item 1 (P1) and Q3 2026 8-K (P6).",
-    "claim": "Reliance on approximately 3,900 independent agents in Florida and 5,600 outside Florida creates distribution risk because those agents also represent competitors and are not obligated to sell the company's products.",
+    "basis": "Stated in P1, P2, and P6; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "Reliance on approximately 3,900 independent agents in Florida and 5,600 outside Florida poses distribution risk because those agents represent competitors and have no obligation to sell the company's products.",
     "facts": [
      "P1",
      "P2",
      "P6"
     ],
     "quotes": [
-     "Independent agents typically represent other insurance companies in addition to representing us, and such agents are not obligated to sell or promote our products.",
-     "The loss or decline in effectiveness of these marketing relationships could adversely affect our ability to attract new agents, retain our agency network, or more generally write new or renewal insurance policies, which could materially adversely affect our business, financial condition, and results of operations."
+     "Independent agents typically represent other insurance companies in addition to representing us, and such agents are not obligated to sell or promote our products."
     ],
     "support": "supported"
    },
    {
-    "basis": "Market risk stated in Q3 2026 10-Q Item 2 (P4) and unrealized/AOCI figures directly observed in Q3 2026 10-Q R2 and R4 (F1, F2).",
-    "claim": "Market and credit risks in the investment portfolio could further erode earnings and equity, as accumulated other comprehensive loss widened to (69,938) (table in thousands) and unrealized investment losses were (4,895) (table in thousands) for the nine-month period.",
+    "basis": "Stated in F1, F2, P1, and P4; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "Investment portfolio market and credit risks could erode earnings and equity, as accumulated other comprehensive loss widened to (69,938) (table in thousands) and nine-month unrealized investment losses were (4,895) (table in thousands).",
     "facts": [
      "F1",
      "F2",
@@ -1370,27 +1669,25 @@
      "P4"
     ],
     "quotes": [
-     "We are subject to market risk, which may adversely affect investment income.",
      "Our overall financial performance depends in part on the returns on our investment portfolio."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in Q3 2026 10-Q Item 2 (P4) and 10-K Item 1 (P1).",
-    "claim": "A downgrade of the Insurance Entities' financial strength ratings could impair product marketability, competitive position, liquidity, and results of operations.",
+    "basis": "Stated in P1 and P4; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "A financial strength or stability rating downgrade for the Insurance Entities could harm product marketability, competitive position, liquidity, and financial condition.",
     "facts": [
      "P1",
      "P4"
     ],
     "quotes": [
-     "A downgrade in our financial strength or stability ratings may have an adverse effect on our competitive position, the marketability of our product offerings, and our liquidity, operating results and financial condition.",
-     "Our Insurance Entities, UPCIC and APPCIC, are both currently rated \u201cA\u201d (\u201cExceptional\u201d) by Demotech, Inc. (\u201cDemotech\u201d) and \u201cA-\u201d by Kroll Bond Rating Agency (\u201cKroll\u201d), which are rating agencies specializing in evaluating insurer financial strength and stability."
+     "A downgrade in our financial strength or stability ratings may have an adverse effect on our competitive position, the marketability of our product offerings, and our liquidity, operating results and financial condition."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in Q3 2026 10-Q Item 2 (P4), with existing technology initiatives described in 10-K Item 1 (P1) and Item 7 (P3).",
-    "claim": "Information system failures, cybersecurity breaches, or errors and delays in adopting artificial intelligence and other technologies could disrupt operations, trigger regulatory action, or create a competitive disadvantage.",
+    "basis": "Stated in P1, P2, P3, and P4; no evidence items became effective after 2026-11-16T09:54:07Z to alter this point.",
+    "claim": "Information system failures, cybersecurity breaches, or errors and delays in adopting AI and other technologies could disrupt operations, trigger regulatory action, or create competitive disadvantage.",
     "facts": [
      "P1",
      "P2",
@@ -1398,17 +1695,15 @@
      "P4"
     ],
     "quotes": [
-     "Breaches or other failures of our information systems or denial of service on our website could have an adverse impact on our business and reputation.",
      "Our ability to implement or adjust to technological changes, especially regarding artificial intelligence (\u201cAI\u201d), may be limited, or we could introduce technology containing errors, which may trigger regulatory actions or put us at a competitive disadvantage."
     ],
     "support": "supported"
    }
   ],
-  "thesis_change": [],
   "unresolved_questions": [
    {
-    "basis": "Stated in [P6] that Hurricane Isaias made landfall subsequent to quarter-end with claims activity less significant than initially anticipated, without any dollar loss estimate.",
-    "claim": "What will be the ultimate losses, loss adjustment expenses, and reinsurance recoveries from Hurricane Isaias, which made landfall after quarter-end?",
+    "basis": "Stated in [P6] that Hurricane Isaias made landfall subsequent to quarter end and that only initial claims activity was known as of October 22, 2026.",
+    "claim": "What are the ultimate gross and net losses and LAE from Hurricane Isaias following its Category 2 landfall near Destin, Florida?",
     "facts": [
      "P6"
     ],
@@ -1419,64 +1714,91 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in [F3] and [F1] via the cash flow and balance sheet debt lines and in [P4] regarding obligations under the Notes, while the debt footnote is absent from the packet.",
-    "claim": "What are the interest rate, maturity date, and covenants of the 100,000 (table in thousands) of long-term debt issued and the (101,103) (table in thousands) of debt repaid, leaving 97,336 (table in thousands) of debt net of issuance costs?",
+    "basis": "Stated in [P6] that the new program incepted on June 1, 2026 and in [F1] that prepaid reinsurance premiums increased, while detailed reinsurance terms in [P3] and [P4] are omitted.",
+    "claim": "What are the coverage limits, net retention levels, and reinsurer counterparties under Universal's new reinsurance program that incepted on June 1, 2026?",
     "facts": [
-     "F1",
+     "P6",
+     "P3",
+     "F1"
+    ],
+    "quotes": [
+     "The decrease primarily reflects Universal\u2019s new reinsurance program, which incepted on June 1, 2026.",
+     "To limit the Insurance Entities\u2019 potential exposure to catastrophic events, we purchase significant reinsurance from third-party reinsurers and the FHCF.",
+     "Prepaid reinsurance premiums | 409,251 | 291,031"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in [F3], [F1], and [F2] via debt proceeds, repayments, carrying value, and interest expense; the Debt footnote is not in the packet.",
+    "claim": "What are the interest rate, maturity date, and covenants of the 100,000 (table in thousands) of long-term debt issued alongside the (101,103) (table in thousands) repayment of debt?",
+    "facts": [
      "F3",
-     "P4"
+     "F1",
+     "F2"
     ],
     "quotes": [
      "Proceeds from issuance of long-term debt | 100,000 | 0",
      "Repayment of debt | (101,103) | (1,103)",
      "Debt, net of issuance costs | 97,336 | 100,481",
-     "Our indebtedness could adversely affect our financial results and prevent us from fulfilling our obligations under the Notes."
+     "Interest and amortization of debt issuance costs | 2,081 | 1,603 | 5,671 | 4,823"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in [P3] that the mid-year catastrophe reinsurance renewal was upcoming, while [F1] and [P6] show subsequent balance-sheet and ceded-premium figures without program terms because the 10-Q reinsurance disclosures are omitted.",
-    "claim": "What are the coverage limits, retentions, and full-year cost of the mid-year catastrophe reinsurance program renewal, given that prepaid reinsurance premiums rose to 409,251 (table in thousands) from 291,031 (table in thousands) while third-quarter ceded premiums earned were $(153,528) (table in thousands)?",
+    "basis": "Stated in [P3] as of March 3, 2026 that these four filings were pending approval; subsequent approval status is absent from the packet.",
+    "claim": "Were the pending UPCIC rate filings in New Jersey (+18.9%), Massachusetts (+6.1%), South Carolina (+6.9%), and Georgia (+7.9%) approved by state regulators?",
     "facts": [
-     "F1",
-     "P3",
-     "P6"
-    ],
-    "quotes": [
-     "Florida did not suffer a landfalling hurricane in 2025, which is a favorable consideration as we prepare for the mid-year renewal of our catastrophe reinsurance program.",
-     "Prepaid reinsurance premiums | 409,251 | 291,031",
-     "Ceded premiums earned | $(153,528) | $(174,430) | (12.0)% | $(495,580) | $(495,198) | 0.1%"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [P3] that those four state rate filings were pending regulatory approval, while the rate-changes section of [P4] is omitted from the packet.",
-    "claim": "Were the pending rate filings of +18.9% in New Jersey, +6.1% in Massachusetts, +6.9% in South Carolina, and +7.9% in Georgia approved as requested, modified, or denied, and on what effective dates?",
-    "facts": [
-     "P3",
-     "P4"
+     "P3"
     ],
     "quotes": [
      "The following rate filings are pending approval by state regulators:",
-     "Outside of Florida, we continued to refine the Insurance Entities\u2019 rates, coverage offerings and underwriting criteria in response to inflation, weather risk, reinsurance costs and other market conditions."
+     "\u2022New Jersey: +18.9%, the effective date for new business and renewal business.",
+     "\u2022Massachusetts: +6.1%, the effective date for new business and renewal business.",
+     "\u2022South Carolina: +6.9%, the effective date for new business and renewal business.",
+     "\u2022Georgia: +7.9%, the effective date for new business and renewal business."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in [F1] footnote [1], which cross-references Note 5 and Note 14 that are omitted from this packet.",
-    "claim": "What restrictions govern the 68,635 (table in thousands) of restricted cash and cash equivalents, and what Variable Interest Entities and trust account arrangements are involved?",
+    "basis": "Stated in [P4] that rate adjustments during 2026 resulted in an overall average rate decrease in Florida, without specifying the percentage or effective date in the included excerpt.",
+    "claim": "What was the percentage magnitude and effective date of Florida's 2026 overall average homeowners rate decrease?",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "In Florida, the combination of improved claim and litigation trends attributable to the 2022 statutory reforms, increased product availability, and a more competitive authorized market supported our decision to expand new homeowners\u2019 writings in most territories, introduce additional coverage options and adjust rates, resulting in an overall average rate decrease."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in [F1] balance sheet figures, while the Investments footnote and comprehensive income statement are omitted from the packet.",
+    "claim": "What drove accumulated other comprehensive income (loss), net of taxes, to widen from (26,151) to (69,938) (table in thousands) and the allowance for credit loss on available-for-sale debt securities to rise from $631 to $1,473 (table in thousands)?",
+    "facts": [
+     "F1",
+     "P6"
+    ],
+    "quotes": [
+     "Available-for-sale debt securities, at fair value, net of allowance for credit loss of $1,473 and $631 (amortized cost: $1,568,720 and $1,466,145) | $ 1,474,856 | $ 1,431,028",
+     "Accumulated other comprehensive income (loss), net of taxes | (69,938) | (26,151)",
+     "Adjusted book value per share excludes accumulated other comprehensive income (loss), net of taxes."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in [F1] footnote [1], which cross-references Note 5 and Note 14 that are not included in the packet.",
+    "claim": "What restrictions govern the 68,635 (table in thousands) of restricted cash and cash equivalents, including the portion held in a variable interest entity trust account?",
     "facts": [
      "F1"
     ],
     "quotes": [
      "Restricted Cash and Cash Equivalent | [1] | 68,635 | 68,970",
-     "[1] | See \u201c\u2014Note 5 (Insurance Operations)\u201d for a discussion of the nature of the restrictions for restricted cash and cash equivalents and \u201cNote 14 (Variable Interest Entities)\u201d for a discussion of restricted cash held in a trust account."
+     "See \u201c\u2014Note 5 (Insurance Operations)\u201d for a discussion of the nature of the restrictions for restricted cash and cash equivalents and \u201cNote 14 (Variable Interest Entities)\u201d for a discussion of restricted cash held in a trust account."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in [P2] and [P3] that pre-reform litigated claims remain unresolved and prior-year estimates were previously adjusted upward, while [F1] reports only total unpaid losses and LAE and references omitted Note 12.",
-    "claim": "How much of the 616,079 (table in thousands) in unpaid losses and loss adjustment expenses relates to pre-reform Florida litigated claims, what prior-year reserve development occurred year-to-date, and what contingent liabilities exist?",
+    "basis": "Stated in [F1], [P2], and [P3]; 2026 reserve development and pre-reform claim counts are omitted from the packet.",
+    "claim": "How much prior-year reserve development and remaining exposure from pre-reform Florida claims sits within the 616,079 (table in thousands) of unpaid losses and loss adjustment expenses?",
     "facts": [
      "F1",
      "P2",
@@ -1484,49 +1806,57 @@
     ],
     "quotes": [
      "Unpaid losses and loss adjustment expenses | 616,079 | 680,712",
-     "Commitments and Contingencies (Note 12)",
-     "Consequently, we have adjusted both current and prior year estimated losses upward.",
-     "Although the number of claims subject to pre-reform laws continues to decline, it may be several years before all of them are resolved."
+     "Although the number of claims subject to pre-reform laws continues to decline, it may be several years before all of them are resolved.",
+     "Consequently, we have adjusted both current and prior year estimated losses upward."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in [F1] that both the allowance for credit loss and accumulated other comprehensive loss increased between period-ends, without the underlying investment and credit-loss schedules from the omitted Note 3.",
-    "claim": "What securities and credit events drove the increase in the allowance for credit loss on available-for-sale debt securities from $631 (table in thousands) to $1,473 (table in thousands) and the change in accumulated other comprehensive loss from (26,151) (table in thousands) to (69,938) (table in thousands)?",
-    "facts": [
-     "F1"
-    ],
-    "quotes": [
-     "Available-for-sale debt securities, at fair value, net of allowance for credit loss of $1,473 and $631 (amortized cost: $1,568,720 and $1,466,145) | $ 1,474,856 | $ 1,431,028",
-     "Accumulated other comprehensive income (loss), net of taxes | (69,938) | (26,151)"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [P1] for the prior year-end combined statutory surplus and in [P4] regarding regulatory focus on affiliate transactions, with no current-period statutory surplus or intercompany fee details in the packet.",
-    "claim": "What is the combined statutory capital and surplus of UPCIC and APPCIC as of the latest quarter-end compared with approximately $509.1 million at prior year-end, and has increased regulatory scrutiny of affiliate relationships affected intercompany fees or subsidiary distributions?",
+    "basis": "Stated in [P1] as of December 31, 2025 and in [P4] that statutory surplus varies; no September 30, 2026 statutory surplus figure appears in the packet.",
+    "claim": "What is the combined statutory capital and surplus of UPCIC and APPCIC as of September 30, 2026 compared with approximately $509.1 million at December 31, 2025?",
     "facts": [
      "P1",
      "P4"
     ],
     "quotes": [
      "Our combined statutory capital and surplus was approximately $509.1 million at December 31, 2025.",
+     "The amount of statutory capital and surplus that each of the Insurance Entities has and the amount of statutory capital and surplus it must hold vary and are sensitive to a number of factors outside of our control, including market conditions and the regulatory environment and rules."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in [P4] as an ongoing regulatory risk without specifying any concrete regulatory actions or quantified financial impact.",
+    "claim": "How could increased political and regulatory focus on affiliate relationships affect intercompany arrangements and distributions between the holding company, the Insurance Entities, and service affiliates?",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
      "We continue to observe increased political and regulatory focus on affiliate relationships, protection of policyholders, and transparency of intercompany transactions.",
      "This could affect the timing, structure, terms or availability of transactions between the holding company, the Insurance Entities and other affiliates, including distributions and other sources of capital support."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in [F2] and [F3] that diluted shares exceed basic shares and treasury stock was purchased, while the supporting footnotes and Item 2 repurchase disclosures are omitted from the packet.",
-    "claim": "What equity awards or convertible instruments explain the gap between 27,607 (table in thousands) basic and 29,185 (table in thousands) diluted weighted average common shares, and what share repurchase authorization remains after (19,179) (table in thousands) in treasury stock purchases?",
+    "basis": "Stated in [P6] that approximately $1.1 million remained as of Q3 2026 and in [P7] that dividends were declared on November 5, 2026, with no new buyback announcement in the packet.",
+    "claim": "Will the Board approve a new share repurchase authorization given that approximately $1.1 million remained under the existing program as of the third quarter of 2026?",
     "facts": [
-     "F2",
-     "F3"
+     "P6",
+     "P7"
     ],
     "quotes": [
-     "Weighted average common shares outstanding - Basic (in shares) | 27,607 | 27,851 | 27,546 | 27,971",
-     "Weighted average common shares outstanding - Diluted (in shares) | 29,185 | 28,808 | 28,968 | 28,903",
-     "Purchases of treasury stock inclusive of excise taxes paid | (19,179) | (15,501)"
+     "The Company\u2019s current share repurchase authorization program has approximately $1.1 million remaining.",
+     "On November 5, 2026, Universal Insurance Holdings, Inc. (the \u201cCompany\u201d) announced that its Board of Directors declared a cash dividend of $0.29 per share of the Company\u2019s common stock, payable on December 11, 2026 to shareholders of record as of the close of business on December 4, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in [F1] via balance sheet reference to Note 12, which is omitted from the packet.",
+    "claim": "What legal proceedings, contractual obligations, or contingent liabilities are disclosed in Note 12?",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Commitments and Contingencies (Note 12)"
     ],
     "support": "supported"
    }
@@ -1534,17 +1864,17 @@
  },
  "ticker": "UVE",
  "under_review": null,
- "upside": 0.3813120484308634,
+ "upside": 0.12977127648021636,
  "valuation": null,
- "value_base": 62.21041567224245,
- "value_bear": 41.28530237839139,
- "value_bull": 103.27757739339762,
+ "value_base": 50.88172567830316,
+ "value_bear": 36.21430110001046,
+ "value_bull": 91.79131957871823,
  "value_per_filed_share": {
-  "base": 62.21041567224245,
-  "bear": 41.28530237839139,
-  "bull": 103.27757739339762
+  "base": 50.88172567830316,
+  "bear": 36.21430110001046,
+  "bull": 91.79131957871823
  },
  "valued": true,
- "verdict": "BUY",
- "verdict_reason": "expected return +13.8 points a year against the required return over 3 years"
+ "verdict": "WATCH",
+ "verdict_reason": "expected return +7.5 points a year against the required return over 3 years; the two runs do not both reach BUY"
 }
