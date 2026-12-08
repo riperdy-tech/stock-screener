@@ -1,22 +1,22 @@
 {
   "anchor_id": "cost_of_capital",
-  "asof": "2026-12-06",
-  "built_at": "2026-12-06T21:34:12.551183+00:00",
+  "asof": "2026-12-07",
+  "built_at": "2026-12-07T21:34:34.778234+00:00",
   "degraded": false,
   "equity_aggregate": {
     "basis": "universe",
-    "coverage_share": 0.784,
+    "coverage_share": 0.7857,
     "path": "data/anchors/equity_aggregate.json",
     "source": "Screener corpus (public/data): market caps from financials/*.json, owner earnings NI+D&A-capex and revenue CAGR from fundamentals_history.json. US-dollar reporters only; share classes collapsed by CIK.",
     "universe_stats": {
-      "collapsed_market_cap_usd_t": 81.81,
-      "constituent_market_cap_usd_t": 64.14,
-      "constituents": 1862,
-      "corpus_market_cap_usd_t": 86.79,
-      "coverage_share": 0.784,
+      "collapsed_market_cap_usd_t": 81.26,
+      "constituent_market_cap_usd_t": 63.85,
+      "constituents": 1861,
+      "corpus_market_cap_usd_t": 86.28,
+      "coverage_share": 0.7857,
       "excluded_non_usd_reporters": 505,
-      "names_with_market_cap": 5067,
-      "share_classes_collapsed": 154
+      "names_with_market_cap": 5065,
+      "share_classes_collapsed": 153
     }
   },
   "erp_basis": "universe",
@@ -34,10 +34,10 @@
     "start": "1961-12-31"
   },
   "erp_history_source": "Damodaran implied ERP (FCFE), annual 1961-2025",
-  "erp_percentile_vs_history": 0.7538461538461538,
+  "erp_percentile_vs_history": 0.8,
   "erp_source": "implied",
-  "implied_cost_of_equity": 0.1018,
-  "implied_erp": 0.051,
+  "implied_cost_of_equity": 0.1021,
+  "implied_erp": 0.052,
   "inflation": {
     "cpi_yoy": null,
     "pce_yoy": 0.0384
@@ -50,68 +50,68 @@
   "loading_source": "beta_vs_SPY_5y",
   "market_implied_coe": null,
   "market_implied_erp": null,
-  "oldest_leg_age_days": 66,
+  "oldest_leg_age_days": 67,
   "provenance": {
     "degradation_reasons": [
       "inflation: CPIAUCSL yoy unavailable"
     ],
     "input_dates": {
       "CPIAUCSL": "2026-10-01",
-      "DFII10": "2026-12-03",
-      "DGS10": "2026-12-03",
+      "DFII10": "2026-12-04",
+      "DGS10": "2026-12-04",
       "PCEPI": "2026-10-01",
       "T10YIE": "2026-12-04",
       "THREEFYTP10": "2026-11-27",
-      "sector_proxy_prices": "2026-12-04"
+      "sector_proxy_prices": "2026-12-07"
     },
     "notes": [
       "Cost of EQUITY, not WACC: the downstream cash flow (NI + D&A - capex) is levered and is compared against market cap, so a firm-level WACC would double-count the debt claim.",
-      "erp: solved over a universe aggregate (0.784 of the collapsed universe's capitalisation), NOT an index. Published as implied_erp / implied_cost_of_equity; market_implied_* stays null.",
-      "erp: implied from 1862 constituents covering 78% of the aggregate's own capitalisation"
+      "erp: solved over a universe aggregate (0.7857 of the collapsed universe's capitalisation), NOT an index. Published as implied_erp / implied_cost_of_equity; market_implied_* stays null.",
+      "erp: implied from 1861 constituents covering 79% of the aggregate's own capitalisation"
     ],
     "regime_leg": null,
     "scoring_mode": "point_in_time"
   },
   "risk_free": {
     "breakeven_10y": 0.0211,
-    "nominal_10y": 0.0508,
-    "real_10y": 0.0295,
+    "nominal_10y": 0.0501,
+    "real_10y": 0.029,
     "term_premium": 0.008733
   },
   "sector_loadings": {
-    "banks": 0.974,
-    "biotech": 1.133,
+    "banks": 0.976,
+    "biotech": 1.13,
     "communication_services": 0.979,
-    "consumer_discretionary": 1.205,
+    "consumer_discretionary": 1.206,
     "consumer_staples": 0.334,
-    "energy": 0.529,
-    "financials": 0.818,
-    "health_care": 0.517,
-    "homebuilders": 1.097,
-    "industrials": 0.863,
+    "energy": 0.528,
+    "financials": 0.817,
+    "health_care": 0.516,
+    "homebuilders": 1.098,
+    "industrials": 0.865,
     "information_technology": 1.408,
     "materials": 0.833,
-    "oil_gas_ep": 0.763,
-    "real_estate": 0.671,
+    "oil_gas_ep": 0.76,
+    "real_estate": 0.67,
     "semiconductors": 1.806,
-    "software": 1.302,
-    "utilities": 0.422
+    "software": 1.301,
+    "utilities": 0.423
   },
   "sector_loadings_adjusted": {
-    "banks": 0.983,
-    "biotech": 1.089,
+    "banks": 0.984,
+    "biotech": 1.087,
     "communication_services": 0.986,
-    "consumer_discretionary": 1.137,
+    "consumer_discretionary": 1.138,
     "consumer_staples": 0.554,
     "energy": 0.684,
-    "financials": 0.878,
+    "financials": 0.877,
     "health_care": 0.676,
-    "homebuilders": 1.065,
-    "industrials": 0.908,
+    "homebuilders": 1.066,
+    "industrials": 0.91,
     "information_technology": 1.273,
     "materials": 0.888,
-    "oil_gas_ep": 0.841,
-    "real_estate": 0.78,
+    "oil_gas_ep": 0.839,
+    "real_estate": 0.779,
     "semiconductors": 1.54,
     "software": 1.202,
     "utilities": 0.613
