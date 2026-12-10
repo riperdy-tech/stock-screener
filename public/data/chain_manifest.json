@@ -1,19 +1,19 @@
 {
   "counts": {
-    "stocks": 7077
+    "stocks": 7080
   },
   "fetch_run": {
-    "newest_last_updated_age_days": 0.74,
-    "processed": 6526,
-    "refreshed": 6526,
-    "scan_logged_at": "2026-12-10 00:53:23",
+    "newest_last_updated_age_days": 0.01,
+    "processed": 6522,
+    "refreshed": 6522,
+    "scan_logged_at": "2026-12-11 00:57:49",
     "skipped": 0,
     "skipped_share": 0.0
   },
-  "finished_at": "2026-12-10T09:46:44Z",
+  "finished_at": "2026-12-10T16:20:39Z",
   "invariants": [
     {
-      "detail": "newest row Last_Updated is 0.7 days old (max 8)",
+      "detail": "newest row Last_Updated is 0.0 days old (max 8)",
       "level": "soft",
       "name": "stocks_json_fresh",
       "ok": true
@@ -25,7 +25,7 @@
       "ok": false
     },
     {
-      "detail": "last scan (2026-12-10 00:53:23) refreshed 6526, skipped 0 of 6526 (0.0%, max 8%)",
+      "detail": "last scan (2026-12-11 00:57:49) refreshed 6522, skipped 0 of 6522 (0.0%, max 8%)",
       "level": "hard",
       "name": "fetch_skipped_share",
       "ok": true
@@ -37,13 +37,13 @@
       "ok": true
     },
     {
-      "detail": "universe 7077 -> 7077 (0.0% drift, max 10%)",
+      "detail": "universe 7077 -> 7080 (0.0% drift, max 10%)",
       "level": "soft",
       "name": "universe_drift",
       "ok": true
     },
     {
-      "detail": "7077/7077 stocks carry reverse object (100.0%, min 90%)",
+      "detail": "7080/7080 stocks carry reverse object (100.0%, min 90%)",
       "level": "hard",
       "name": "reverse_coverage",
       "ok": true
@@ -61,7 +61,7 @@
       "ok": true
     },
     {
-      "detail": "2770 stocks carry a Factor Lab score (min 500)",
+      "detail": "2771 stocks carry a Factor Lab score (min 500)",
       "level": "hard",
       "name": "factor_scored",
       "ok": true
@@ -85,7 +85,7 @@
       "ok": true
     },
     {
-      "detail": "2746/2770 scored names carry momentum (99.1%, min 95.0%)",
+      "detail": "2747/2771 scored names carry momentum (99.1%, min 95.0%)",
       "level": "soft",
       "name": "momentum_coverage",
       "ok": true
@@ -97,7 +97,7 @@
       "ok": true
     },
     {
-      "detail": "149 reverse-DCF models built",
+      "detail": "150 reverse-DCF models built",
       "level": "soft",
       "name": "valuation_models",
       "ok": true
@@ -117,25 +117,25 @@
   ],
   "ok": true,
   "price_asof": "2026-12-09",
-  "run_id": "20261210T094316Z",
+  "run_id": "20261210T161741Z",
   "steps": [
     {
-      "duration_s": 4.6,
+      "duration_s": 4.2,
       "name": "fetch_macro_state",
       "returncode": 0
     },
     {
-      "duration_s": 2.9,
+      "duration_s": 49.8,
       "name": "score_reverse",
       "returncode": 0
     },
     {
-      "duration_s": 1.3,
+      "duration_s": 1.0,
       "name": "filter_tier1_hygiene",
       "returncode": 0
     },
     {
-      "duration_s": 36.1,
+      "duration_s": 42.7,
       "name": "build_daily_price_history",
       "returncode": 0
     },
@@ -145,32 +145,32 @@
       "returncode": 0
     },
     {
-      "duration_s": 0.8,
+      "duration_s": 0.7,
       "name": "build_momentum_state",
       "returncode": 0
     },
     {
-      "duration_s": 3.9,
+      "duration_s": 7.8,
       "name": "score_factors_dual_door",
       "returncode": 0
     },
     {
-      "duration_s": 147.6,
+      "duration_s": 60.6,
       "name": "fetch_analyst_targets",
       "returncode": 0
     },
     {
-      "duration_s": 1.2,
+      "duration_s": 0.8,
       "name": "build_valuation_models",
       "returncode": 0
     },
     {
-      "duration_s": 0.0,
+      "duration_s": 0.4,
       "name": "build_macro_events",
       "returncode": 0
     },
     {
-      "duration_s": 8.7,
+      "duration_s": 9.1,
       "name": "track_paper_portfolios",
       "returncode": 0
     }
