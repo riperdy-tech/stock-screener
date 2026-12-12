@@ -1,0 +1,1414 @@
+{
+ "alpha_pts": 11.863785951682573,
+ "analysis": "complete",
+ "authority": "diagnostic: paper only, not investment advice",
+ "based_on": {
+  "accepted": "2026-11-10T21:02:38.000Z",
+  "accepted_utc": "2026-11-11T02:02:38Z",
+  "accession": "0001368458-26-000020",
+  "decision_time": "2026-12-12T00:42:56Z",
+  "form": "10-K",
+  "period": "2026-09-30"
+ },
+ "claims": 73,
+ "claims_supported": 68,
+ "date": "2026-12-12T00:42:56Z",
+ "decided": {
+  "flags": [
+   "run 1000: quotes_verified: 13 of 13",
+   "run 3000: quotes_verified: 12 of 12"
+  ],
+  "method": "decided.v1",
+  "old_defaults_inputs": "margin 0.0874 (persist), growth 0.0375, terminal RONIC 0.0812 (equity return r 0.1035), F 10",
+  "run_gap": 0.014201144834542786,
+  "runs": {
+   "1000": {
+    "adjustments": {
+     "base_year_one_offs": [
+      {
+       "amount": 551000.0,
+       "printed": 551,
+       "quotes": [
+        {
+         "id": "F3",
+         "quote": "Loss on extinguishment of debt | 551 | 1,120 | 3,734"
+        }
+       ],
+       "quotes_given": 1,
+       "scale": "thousands",
+       "sign": "charge",
+       "what": "Loss on extinguishment of debt, which sits within interest expense below operating income and will not recur"
+      }
+     ],
+     "capital_events": null,
+     "cash_interest_returned": 0.0,
+     "cash_not_free": null,
+     "excess_cash_after": 158163000.0,
+     "excess_cash_before": 158163000.0,
+     "k0_after": 61631647.362399995,
+     "k0_before": 62182647.362399995,
+     "k0_interest": 55701000.0,
+     "one_offs_charge": 551000.0,
+     "one_offs_gain": 0,
+     "stamps": [
+      "base_year_one_offs_taken_out_of_k0",
+      "ronic0_not_readjusted"
+     ],
+     "w_after": 0.16051044204053644,
+     "w_before": 0.16051044204053644,
+     "x0_after": 198093044.42792043,
+     "x0_before": 197684889.78206572
+    },
+    "confidence": "medium",
+    "diagnostics": {
+     "da_rule": "vintages",
+     "depreciation_kept_rate": 0.0,
+     "equity_value": 2110358121.6069472,
+     "seam_ratio": 1.030220448359905,
+     "tv_share": 0.38314636544465863,
+     "wedge_rate_5": 0.008467959631837082
+    },
+    "flags": [
+     "quotes_verified: 13 of 13"
+    ],
+    "inputs": {
+     "capex_to_revenue": 0.032,
+     "fade_years": 8,
+     "long_run_op_margin": 0.088,
+     "op_margin": [
+      0.0885,
+      0.089,
+      0.089,
+      0.0888,
+      0.0885
+     ],
+     "return_on_new_investment_long_run": 0.15,
+     "rev_growth": [
+      0.014,
+      0.015,
+      0.015,
+      0.015,
+      0.015
+     ],
+     "terminal_growth": 0.025
+    },
+    "old_defaults_inputs": "margin 0.0874 (persist), growth 0.0375, terminal RONIC 0.0812 (equity return r 0.1035), F 10",
+    "prior_read_claims": {
+     "dropped_unsupported": 5,
+     "kept": 68
+    },
+    "ranges": {
+     "long_run_op_margin": [
+      0.08,
+      0.095
+     ],
+     "rev_growth_y3": [
+      0.005,
+      0.022
+     ],
+     "terminal_growth": [
+      0.015,
+      0.032
+     ]
+    },
+    "reasons": {
+     "capex_to_revenue": {
+      "quotes": [
+       {
+        "id": "P4",
+        "quote": "Capital Expenditures Approximately $140"
+       },
+       {
+        "id": "REC",
+        "quote": "capital expenditure / revenue 0.0270"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "Capex was 3.0% of revenue in fiscal 2026 against a pooled 2.7%. Fiscal 2027 is guided to about $140 million (about 3.7%) for Ignited and the new headquarters. I use 3.2% as a blend, assuming some normalization."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "P1",
+        "quote": "Although the FFG program is largely complete, we remain focused on sustaining these efficiencies"
+       }
+      ],
+      "quotes_given": 1,
+      "why": "Growth and margins are already near steady state, with cost savings largely complete, so a moderate fade of 8 years is enough."
+     },
+     "long_run_op_margin": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "2025-09-30 | $3,701.4 million | -0.0042 | 0.0886"
+       },
+       {
+        "id": "P2",
+        "quote": "Competitive conditions may limit our ability to maintain prices or may require us to reduce prices to retain business or channel share"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "The 5-year median margin is about 8.7%, so there is no gap to mean-revert. I allow slight improvement from owned-brand mix and the Ignited refresh, offset by competition and supplier leverage, and settle at 8.8%."
+     },
+     "op_margin": {
+      "quotes": [
+       {
+        "id": "P4",
+        "quote": "Adjusted Operating Earnings $334 million to $347 million"
+       },
+       {
+        "id": "P3",
+        "quote": "Operating margin was 8.7% compared to 8.9% in fiscal 2025"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "Adjusted operating earnings guidance of $334-347 million on about $3.79 billion of sales implies roughly 8.8-9.2% adjusted, with GAAP a little below because of charges. I hold GAAP margin near 8.9%. The Fuel for Growth savings are done, and tariffs and rent limit further expansion."
+     },
+     "return_on_new_investment_long_run": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Base year: return on tangible capital 0.2605"
+       },
+       {
+        "id": "REC",
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0812."
+       }
+      ],
+      "quotes_given": 2,
+      "why": "The base-year return on tangible capital is high at 0.26 because of the low-asset retail model. New remodel and growth capital faces competition and has no quantified payback, so I take 15%, well above the 8.1% value-neutral level but far below the current return."
+     },
+     "rev_growth": {
+      "quotes": [
+       {
+        "id": "P4",
+        "quote": "Consolidated Net Sales $3.77 billion to $3.81 billion Comparable Sales Growth of 1% to 2%"
+       },
+       {
+        "id": "P3",
+        "quote": "Consolidated comparable sales increased 0.5% compared to the prior fiscal year"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "Fiscal 2026 growth was 0.9%, helped by 0.7% from currency, and comparable sales were only 0.5%. Guidance implies 1-2% growth, but BSG is shrinking and Sally's store count is falling. I haircut the guide slightly, at 1.4-1.5% a year, for a sustained modest recovery."
+     },
+     "terminal_growth": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "long-run nominal growth anchor g_anchor 0.0375"
+       },
+       {
+        "id": "P2",
+        "quote": "there are few significant barriers to entry into the marketplace for most of the products we sell"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "This is a mature specialty retailer and distributor with flat revenue for a decade, low barriers to entry and a shrinking store base. I use 2.5%, below the 3.75% anchor."
+     }
+    },
+    "risks": [
+     {
+      "bear_value": 0.005,
+      "input_hit": "rev_growth",
+      "risk": "BSG's comparable sales decline is structural (stylist spending, loss of exclusive distribution rights, supplier direct selling), and Sally's gains do not offset it, so growth stalls near zero"
+     },
+     {
+      "bear_value": 0.08,
+      "input_hit": "long_run_op_margin",
+      "risk": "Tariffs, supplier cost pass-through, price competition and rent/labor inflation compress margins as the Fuel for Growth savings are exhausted"
+     },
+     {
+      "bear_value": 0.09,
+      "input_hit": "return_on_new_investment_long_run",
+      "risk": "Ignited and Happy Beauty Co. spending fails to lift sales, so returns on new capital fall toward the cost of capital"
+     }
+    ],
+    "scenarios": {
+     "bear": {
+      "long_run_op_margin": 0.08,
+      "rev_growth": [
+       0.004000000000000002,
+       0.005000000000000001,
+       0.005000000000000001,
+       0.005000000000000001,
+       0.005000000000000001
+      ],
+      "terminal_growth": 0.015
+     },
+     "bull": {
+      "long_run_op_margin": 0.095,
+      "rev_growth": [
+       0.020999999999999998,
+       0.022,
+       0.022,
+       0.022,
+       0.022
+      ],
+      "terminal_growth": 0.032
+     }
+    },
+    "situation": {
+     "base_year_representative": "yes",
+     "cyclical": "no",
+     "debt_level_representative": {
+      "answer": "yes",
+      "why": "Debt of about $788 million is about 1.4x net leverage, with $80 million repaid in the year and the remainder in 2032 notes and a term loan that is being paid down."
+     },
+     "margin_position": "The 8.74% operating margin sits at the company's own 5-year median of about 0.0874. It is well below the 11-13% margins of 2016-2019. The gap reflects years of flat sales, inflation in labor and rent, and a price-sensitive consumer. The Fuel for Growth savings are now largely realized, so the cost tailwind is fading.",
+     "tax_rate_representative": {
+      "answer": "yes",
+      "why": "The effective rate was 25.9% against 25.6% a year earlier, a stable level consistent with a US-centered business."
+     },
+     "why": "Fiscal 2026 GAAP operating margin of 8.7% is in line with the last five years (8.9% in 2025, 8.7% in 2023, 8.85% in 2022), apart from a 7.6% trough in 2024. The prior year included a $26.6 million headquarters gain, so 2026 is the cleaner base. Sales growth is only 0.9%, with comparable sales at 0.5%, and management guides to a modest 1-2% pickup."
+    },
+    "value_at_old_defaults": 24.655215599065105,
+    "values": {
+     "base": 23.382198897443196,
+     "bear": 20.32928957444766,
+     "bull": 26.324929937369205
+    }
+   },
+   "3000": {
+    "adjustments": {
+     "base_year_one_offs": [],
+     "capital_events": null,
+     "cash_interest_returned": 0.0,
+     "cash_not_free": null,
+     "excess_cash_after": 158163000.0,
+     "excess_cash_before": 158163000.0,
+     "k0_after": 62182647.362399995,
+     "k0_before": 62182647.362399995,
+     "k0_interest": 55701000.0,
+     "one_offs_charge": 0,
+     "one_offs_gain": 0,
+     "stamps": [],
+     "w_after": 0.16051044204053644,
+     "w_before": 0.16051044204053644,
+     "x0_after": 197684889.78206572,
+     "x0_before": 197684889.78206572
+    },
+    "confidence": "medium",
+    "diagnostics": {
+     "da_rule": "vintages",
+     "depreciation_kept_rate": 0.0,
+     "equity_value": 2142759994.5890818,
+     "seam_ratio": 1.0311432717149223,
+     "tv_share": 0.319316267032585,
+     "wedge_rate_5": 0.008433826862726602
+    },
+    "flags": [
+     "quotes_verified: 12 of 12"
+    ],
+    "inputs": {
+     "capex_to_revenue": 0.032,
+     "fade_years": 10,
+     "long_run_op_margin": 0.092,
+     "op_margin": [
+      0.0885,
+      0.0895,
+      0.09,
+      0.091,
+      0.0915
+     ],
+     "return_on_new_investment_long_run": 0.14,
+     "rev_growth": [
+      0.015,
+      0.015,
+      0.015,
+      0.015,
+      0.0175
+     ],
+     "terminal_growth": 0.02
+    },
+    "old_defaults_inputs": "margin 0.0874 (persist), growth 0.0375, terminal RONIC 0.0812 (equity return r 0.1035), F 10",
+    "prior_read_claims": {
+     "dropped_unsupported": 5,
+     "kept": 68
+    },
+    "ranges": {
+     "long_run_op_margin": [
+      0.08,
+      0.105
+     ],
+     "rev_growth_y3": [
+      0.0,
+      0.03
+     ],
+     "terminal_growth": [
+      0.01,
+      0.03
+     ]
+    },
+    "reasons": {
+     "capex_to_revenue": {
+      "quotes": [
+       {
+        "id": "P4",
+        "quote": "Capital Expenditures Approximately $140"
+       },
+       {
+        "id": "REC",
+        "quote": "capital expenditure / revenue 0.0270"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "Capex rose to 3.0% of revenue in fiscal 2026 and guidance is about $140 million (roughly 3.7%) for the Sally Ignited rollout and the new headquarters. That is above the 2.7% pooled average, so I hold 3.2% over the five years as the spending eases."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "P1",
+        "quote": "we plan to expand Sally Ignited to 100 additional stores during fiscal year 2027"
+       }
+      ],
+      "quotes_given": 1,
+      "why": "The margin and growth fade is modest, so a ten-year fade is a middle choice. Evidence on whether Sally Ignited and BSG can change the trajectory is limited."
+     },
+     "long_run_op_margin": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "2019-09-30 | $3,876.4 million | -0.0143 | 0.1183"
+       },
+       {
+        "id": "REC",
+        "quote": "2024-09-30 | $3,717.0 million | -0.0030 | 0.0761"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "Margins were 11-12% before 2020 but have been 7.6-8.9% for the last four years amid competitive pressure and low barriers to entry. I fade only partway above today's level, to about 9.2%, because the cost program is done and growth is thin."
+     },
+     "op_margin": {
+      "quotes": [
+       {
+        "id": "P4",
+        "quote": "Adjusted Operating Earnings $334 million to $347 million"
+       },
+       {
+        "id": "P3",
+        "quote": "Operating margin was 8.7% compared to 8.9% in fiscal 2025"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "Guided adjusted operating earnings of $334-347 million on $3.77-3.81 billion of sales imply about 8.9-9.1% adjusted and roughly 8.85% GAAP in year 1. I assume slow gains from Sally Ignited and owned-brand mix, partly offset by wage, rent and tariff pressure and the fading Fuel for Growth savings."
+     },
+     "return_on_new_investment_long_run": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "return on tangible capital 0.2605"
+       },
+       {
+        "id": "P2",
+        "quote": "there are few significant barriers to entry into the marketplace for most of the products we sell"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "The base-year return on tangible capital of 26% is high because the asset base is lean (leased stores). New investment in a competitive, low-barrier industry should earn much less, but still above the 8.1% break-even, so I use about 14%."
+     },
+     "rev_growth": {
+      "quotes": [
+       {
+        "id": "P4",
+        "quote": "Consolidated Net Sales $3.77 billion to $3.81 billion"
+       },
+       {
+        "id": "P3",
+        "quote": "Consolidated comparable sales increased 0.5% compared to the prior fiscal year;"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "Fiscal 2026 growth was 0.9% with comparable sales up only 0.5%, and BSG is shrinking while Sally's store count falls. Guidance of 1-2% comparable sales is a modest pickup, so I use about 1.5% a year, a little above the recent flat history but far below the nominal anchor."
+     },
+     "terminal_growth": {
+      "quotes": [
+       {
+        "id": "P3",
+        "quote": "Consolidated net sales increased $33.1 million, or 0.9%, to $3,734.6 million"
+       }
+      ],
+      "quotes_given": 1,
+      "why": "Revenue has been flat to declining for a decade, with a shrinking store base in a competitive, consolidating industry. I set long-run growth near 2%, well below the 3.75% nominal anchor."
+     }
+    },
+    "risks": [
+     {
+      "bear_value": 0.0,
+      "input_hit": "rev_growth",
+      "risk": "BSG stylist demand and hair-care softness persist and comparable sales stay near zero, so guidance is missed"
+     },
+     {
+      "bear_value": 0.08,
+      "input_hit": "long_run_op_margin",
+      "risk": "Tariffs, supplier price increases and wage and rent inflation compress margins, with no more Fuel for Growth savings to offset them"
+     },
+     {
+      "bear_value": 0.1,
+      "input_hit": "return_on_new_investment_long_run",
+      "risk": "Sally Ignited refreshes do not pay back and the capex burden stays high"
+     }
+    ],
+    "scenarios": {
+     "bear": {
+      "long_run_op_margin": 0.08,
+      "rev_growth": [
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0025000000000000022
+      ],
+      "terminal_growth": 0.01
+     },
+     "bull": {
+      "long_run_op_margin": 0.105,
+      "rev_growth": [
+       0.03,
+       0.03,
+       0.03,
+       0.03,
+       0.0325
+      ],
+      "terminal_growth": 0.03
+     }
+    },
+    "situation": {
+     "base_year_representative": "yes",
+     "cyclical": "no",
+     "debt_level_representative": {
+      "answer": "yes",
+      "why": "Debt of about $795 million is 1.4x net leverage, with the term loan being paid down and buybacks funded from cash flow, so it is a manageable and stable level."
+     },
+     "margin_position": "The 8.7% GAAP operating margin sits below the 2016-2019 level of roughly 11-12% and near the last five-year range of 7.6-8.9%. Competition, a price-sensitive consumer and fixed lease and labor costs squeezed it, and the Fuel for Growth cost program has now delivered its targeted savings. The fiscal 2025 base was flattered by a $26.6 million headquarters sale gain, so the 8.7% for fiscal 2026 is a fair run-rate. Adjusted margin was 9.0%.",
+     "tax_rate_representative": {
+      "answer": "yes",
+      "why": "The effective rate of 25.9% (25.6% prior year) is a normal blended U.S. and foreign rate with no unusual items cited."
+     },
+     "why": "Fiscal 2026 has no large one-offs. Adjusted and GAAP operating earnings differ by only about $8 million, and revenue is flat to slightly up. Growth is thin at 0.5% comparable sales, and the cost-savings tailwind is largely used up. The guidance for fiscal 2027 points to small gains in sales and margin."
+    },
+    "value_at_old_defaults": 24.655215599065105,
+    "values": {
+     "base": 23.716627525225853,
+     "bear": 19.866034594039675,
+     "bull": 29.140722133402832
+    }
+   }
+  },
+  "situation_unclear": false,
+  "value_at_old_defaults": 24.655215599065105,
+  "value_at_old_defaults_quoted": 24.655215599065105,
+  "version": "decided.v3.1 2026-11-20 WO_NC10a"
+ },
+ "equity_value": 2327011717.06481,
+ "family": "operating",
+ "far_from_price": false,
+ "filed_shares": 98814000.0,
+ "flags": [
+  "With its fourth-quarter and full-year results, the company published fiscal 2027 guidance that includes consolidated net sales of $3.77 billion to $3.81 billion.",
+  "The company strategically exited the majority of its full-service operations across Europe. The 10-K MD&A cites this exit as a partial offset to Sally's comparable sales growth in fiscal 2026."
+ ],
+ "in_code_book": false,
+ "ke": 0.10346625836155851,
+ "market_cap_at_publish": 1600374675,
+ "model": "claude-sonnet-5-5",
+ "news": [],
+ "no_value_reason": null,
+ "pending_offer": null,
+ "price_at_publish": 17.47,
+ "qwen_book": null,
+ "release_truncated": [],
+ "screener_commit": "afb691b1ebe42158b57548370643e333316e51c1",
+ "seed_base": {
+  "1000": 23.382198897443196,
+  "3000": 23.716627525225853
+ },
+ "seeds_agree": true,
+ "share_unit_note": null,
+ "source": "screener list refresh",
+ "tasks": {
+  "business_model": [
+   {
+    "basis": "Stated in the 10-K business description.",
+    "claim": "Sally Beauty sells professional beauty supplies, mainly hair color, hair care, styling tools and nails, as a specialty retailer and distributor.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Sally Beauty Holdings, Inc. is a leading international specialty retailer and distributor of professional beauty supplies."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K.",
+    "claim": "Hair color and care are the core categories, at more than 70% of consolidated sales over the past three fiscal years.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "During the past three fiscal years, our hair color and care products accounted for more than 70% of our total consolidated sales."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K business and MD&A sections.",
+    "claim": "Sally serves retail consumers (do-it-yourself, DIY) and salon professionals through its own stores and digital platforms, including marketplaces.",
+    "facts": [
+     "P1",
+     "P3"
+    ],
+    "quotes": [
+     "An omni-channel retailer that offers professional-quality beauty supplies at attractive prices and provides education to retail consumers and salon professionals throughout North America, South America, and Europe."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K business and risk sections; the franchisee dependence is stated in the risk factors.",
+    "claim": "BSG is a distributor that sells exclusively to salons and licensed beauty professionals, through company-operated and franchised stores, salon business consultants and digital platforms.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "A leading full-service omni-channel distributor that offers professional beauty supplies exclusively to salons and licensed beauty professionals throughout the U.S., including Puerto Rico, and Canada."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the MD&A segment table and the income statement.",
+    "claim": "Sally is the larger segment by sales, with net sales of $2,141,722 (table in thousands), up 2.3%. BSG had $1,592,845 (table in thousands), down (0.9)%. Consolidated net sales were $3,734,567 (table in thousands).",
+    "facts": [
+     "P3",
+     "F2"
+    ],
+    "quotes": [],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Margins are stated; the reason is inferred from the segment descriptions.",
+    "claim": "Sally earns a much higher gross margin than BSG (60.8% against 40.3%), consistent with a retail model against a distribution model. The consolidated gross margin was 52.0%.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the MD&A table.",
+    "claim": "Segment operating earnings of $535,979 (table in thousands) are reduced by unallocated corporate costs of 209,526 (table in thousands), leaving consolidated operating earnings of 326,453 (table in thousands). Sally contributed $333,835 (table in thousands) and BSG $202,144 (table in thousands).",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Percentages stated in the 10-K; the margin link is inferred.",
+    "claim": "Sally's owned brands are a margin and differentiation lever, at about 36% of Sally sales, up from 35% and 34% in the two prior fiscal years.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "our Sally owned brand sales have been approximately 36%, 35%, and 34%, respectively, of total Sally sales."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the MD&A.",
+    "claim": "Revenue growth was small and driven by comparable sales. Consolidated comparable sales rose 0.5%, with Sally up 1.5% and BSG down (0.8)%. Sally's gain came from higher average unit retail prices and more transactions, partly offset by fewer units per transaction.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "comparable sales increase was primarily driven by higher average unit retail prices resulting from favorable product mix, as well as an increase in the number of transactions, partially offset by a lower average number of units per transaction."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the MD&A.",
+    "claim": "Foreign exchange and store count also move reported sales. Favorable currency added $27.0 million, or 0.7% of consolidated net sales, while net store closures reduced Sally's store count from 3,096 to 3,062.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "net sales increase was primarily driven by higher comparable sales and favorable foreign currency exchange rates, partially offset by the impact of store closures, net of new store openings."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the MD&A and the risk factors.",
+    "claim": "E-commerce is a meaningful but minority channel, at 11.8% of consolidated net sales. Digital marketplaces such as Amazon, DoorDash and Instacart are named as sales channels.",
+    "facts": [
+     "P3",
+     "P1"
+    ],
+    "quotes": [
+     "Global e-commerce sales accounted for 11.8% of our consolidated net sales;"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the MD&A.",
+    "claim": "Consumer demand is sensitive to price and the economy. The company cites inflation, borrowing costs, tariffs and value-oriented purchasing, especially for discretionary items and basket add-ons.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "These conditions continue to contribute to price sensitivity and value-oriented purchasing behavior, particularly with respect to discretionary products and additions to the shopping basket."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the income statement.",
+    "claim": "The largest cost line is selling, general and administrative expense (SG&A) of 1,617,273 (table in thousands). Cost of goods sold was 1,790,841 (table in thousands), and gross profit was 1,943,726 (table in thousands).",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the MD&A; the fixed-cost framing is inferred.",
+    "claim": "Labor, compensation and rent are the stated SG&A cost drivers for Sally.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "SG&A expenses as a percent of sales were flat compared to the prior year and reflected higher labor and other compensation-related expenses and rent expenses"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Lease terms are stated in the risk factors; the obligation total is stated in the MD&A contractual obligations table.",
+    "claim": "All stores are leased, which creates a large fixed lease commitment. Operating lease obligations total 928,387 (table in thousands).",
+    "facts": [
+     "P2",
+     "P3"
+    ],
+    "quotes": [
+     "All of our stores are leased and generally have initial terms between five and ten years"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the risk factors.",
+    "claim": "Product cost depends on third-party suppliers. The company does not manufacture what it sells, buying from brand manufacturers and private label fillers, and many contracts can be ended on 90 days' notice or less.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "We do not manufacture any products that we sell, but instead purchase our products from recognized brand manufacturers and private label fillers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the critical accounting estimates.",
+    "claim": "Vendor rebates and concessions reduce the cost of inventory and cost of goods sold, so vendor terms feed directly into gross margin.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "The majority of cash consideration we receive is considered to be a reduction of the cost of inventory and a subsequent reduction in cost of goods sold as the related products are sold."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K business section; the counter is inferred from 'largely complete'.",
+    "claim": "The Fuel for Growth cost program is a stated driver of margin. Its savings run across gross margin and SG&A, and the program is described as largely complete.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "These savings have been realized across gross margin and selling, general, and administrative expenses through initiatives designed to streamline operations, reduce costs and modernize key business processes."
+    ],
+    "support": "quote_not_found"
+   },
+   {
+    "basis": "Balance sheet figures stated; the working-capital link is inferred.",
+    "claim": "Inventory is the largest current asset, at 1,001,222 of total current assets of 1,303,855 (table in thousands). BSG customers rely on just-in-time supply.",
+    "facts": [
+     "F1",
+     "P1"
+    ],
+    "quotes": [
+     "These salon professionals primarily rely on just-in-time inventory due to capital constraints and limited warehouse and shelf space."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the income statement and MD&A.",
+    "claim": "Financing costs sit below operating earnings. Interest expense fell to 56,352 from 64,393 (table in thousands) on lower debt and lower Term Loan B rates, leaving net earnings of $200,078 (table in thousands).",
+    "facts": [
+     "F2",
+     "P3"
+    ],
+    "quotes": [
+     "The decrease in interest expense was primarily due to a lower average outstanding principal balance and lower interest rates on our Term Loan B."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cash flow statement.",
+    "claim": "The business converts earnings into cash well. Operating cash flow was 322,556 (table in thousands) against capital expenditures of 112,442. Cash went to share repurchases of 113,859 and debt repayment of 80,000.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   }
+  ],
+  "competitive_position": [
+   {
+    "basis": "stated in the cited item (company self-description, not independent market-share evidence)",
+    "claim": "The company describes itself as a leading international specialty retailer and distributor of professional beauty supplies. It runs two segments: Sally, an omni-channel retailer, and BSG, a distributor to salons and licensed professionals.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Sally Beauty Holdings, Inc. is a leading international specialty retailer and distributor of professional beauty supplies."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the income statement and the MD&A key operating metrics table",
+    "claim": "The company has a large physical network and sales base. Fiscal 2026 net sales were 3,734,567 (table in thousands). The year ended with 4,390 stores including franchises: 3,062 Sally and 1,328 BSG.",
+    "facts": [
+     "F2",
+     "P3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Sales are concentrated in hair color and hair care, the categories where the company says it has a competitive advantage.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "During the past three fiscal years, our hair color and care products accounted for more than 70% of our total consolidated sales."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Owned brands are presented as a differentiator at Sally, and their share of Sally sales has risen each year.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Our owned brands are a key differentiator relative to competitors, and we continued expanding our owned brand portfolio during the fiscal year.",
+     "During the fiscal years 2026, 2025, and 2024, our Sally owned brand sales have been approximately 36%, 35%, and 34%, respectively, of total Sally sales."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "BSG's position rests on its role as a large North American distributor of professional hair color and care products, with exclusive distribution rights from several key vendors. Losing those rights is named as a material risk.",
+    "facts": [
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "At BSG, we are one of the largest distributors of professional hair color and care products in North America, with an extensive portfolio of third-party brands servicing stylists and salons.",
+     "The loss of exclusive distribution rights with key vendors could have a material adverse effect on our business, financial condition, and results of operations."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the MD&A",
+    "claim": "Margins give some evidence of pricing and cost strength. Consolidated gross margin rose 40 basis points to 52.0% from 51.6%, and BSG's gross margin improvement is attributed partly to the Fuel for Growth program. Consolidated operating earnings still edged down 0.4% to $326.5 million. The prior year included a $26.6 million gain on the sale of the former headquarters.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Consolidated operating earnings decreased $1.4 million, or 0.4%, to $326.5 million.",
+     "BSG\u2019s gross margin improvement was driven by higher product margins including benefits from our Fuel for Growth program."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the MD&A; the guidance is from the earnings release and is a company expectation, not a result",
+    "claim": "Top-line growth is weak. Consolidated net sales rose 0.9% and comparable sales rose 0.5%, with currency adding a favorable $27.0 million.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Consolidated comparable sales increased 0.5% compared to the prior fiscal year;"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the MD&A tables and discussion",
+    "claim": "The two segments diverge. Sally net sales rose 2.3% with comparable sales up 1.5%, while BSG net sales moved (0.9)% with comparable sales at (0.8)%. BSG was hurt by lower transactions and softness in hair care.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "BSG's net sales decrease was from lower comparable sales and the impacts of net store closures over the past 12 months, partially offset by the positive impacts from foreign exchange rates."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items; the benefits of Sally Ignited are management's characterization, with no figures given",
+    "claim": "The Sally store base is shrinking while the company refreshes stores. Sally ended fiscal 2026 with 3,062 stores versus 3,096. The Sally Ignited format had reached 80 stores, with 100 more planned in fiscal 2027.",
+    "facts": [
+     "P1",
+     "P3"
+    ],
+    "quotes": [
+     "At the end of the fiscal year, 80 stores in various markets throughout the U.S. have been refreshed or opened, and we plan to expand Sally Ignited to 100 additional stores during fiscal year 2027."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item; the counter is inferred",
+    "claim": "The Fuel for Growth cost program has reached its targeted run-rate savings and is largely complete. The company says it is now focused on sustaining the efficiencies rather than adding new ones.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Although the FFG program is largely complete, we remain focused on sustaining these efficiencies and identifying additional opportunities for improvement."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items; the margin and cannibalization points are risks the filing names, not measured outcomes",
+    "claim": "E-commerce is a meaningful but not dominant channel, at 11.8% of consolidated net sales. The company's e-commerce businesses face competition from larger retailers and online platforms such as Amazon and Shopify.",
+    "facts": [
+     "P3",
+     "P2"
+    ],
+    "quotes": [
+     "Global e-commerce sales accounted for 11.8% of our consolidated net sales;",
+     "Furthermore, our e-commerce businesses face significant competition from larger retailers with more established e-commerce platforms, as well as online retailers, including Amazon, and online store e-commerce platforms, such as Shopify."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the risk factors",
+    "claim": "Threat: the industry is highly competitive, with many channels competing and low barriers to entry.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "We face significant competition from other beauty stores and outlets, salons, mass merchandisers, online retailers, drug stores, and supermarkets.",
+     "Furthermore, there are few significant barriers to entry into the marketplace for most of the products we sell, making it easy for new market entrants to compete with us."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "Threat: some competitors are described as better resourced and less leveraged than the company. At September 30, 2026 the company had $795.0 million of outstanding debt principal.",
+    "facts": [
+     "P2",
+     "P3"
+    ],
+    "quotes": [
+     "Some of our competitors have greater financial and other resources than we do and are less leveraged than our business and may therefore be able to spend more aggressively on advertising and promotional activities and may respond more effectively to changing business and economic conditions.",
+     "At September 30, 2026, we had $795.0 million in outstanding debt principal and $7.0 million of unamortized debt issuance costs and discounts."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the risk factors; no supplier concentration figures appear in the evidence",
+    "claim": "Threat: the company depends on a limited number of suppliers on short-notice contracts, and supplier consolidation or direct-channel moves could raise its costs or divert volume.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "We depend on a limited number of manufacturers for a significant percentage of the products we sell.",
+     "Some of our suppliers may seek to decrease their reliance on distribution intermediaries, including full-service/exclusive and open-line distributors like Sally and BSG, by promoting their own distribution channels."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the MD&A",
+    "claim": "Threat: management describes a price-sensitive, value-oriented consumer and an uncertain macro and trade-policy backdrop, which pressured discretionary purchases and stylist spending in fiscal 2026.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "These conditions continue to contribute to price sensitivity and value-oriented purchasing behavior, particularly with respect to discretionary products and additions to the shopping basket."
+    ],
+    "support": "supported"
+   }
+  ],
+  "financial_health": [
+   {
+    "basis": "Stated in the MD&A liquidity section; the nil ABL drawing is stated in the debt discussion and the earnings release.",
+    "claim": "Liquidity at 30 September 2026 was $640.6 million: $158.2 million of cash plus $482.4 million available under the ABL facility, with nothing drawn on the ABL.",
+    "facts": [
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "At September 30, 2026, we had total available liquidity of $640.6 million consisting of $482.4 million available under our ABL facility and $158.2 million of cash and cash equivalents."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Ratio stated in the MD&A; the inventory share is inferred from the balance sheet lines.",
+    "claim": "Short-term balance sheet coverage is comfortable: current assets of 1,303,855 against current liabilities of 550,255 (table in thousands), a current ratio of 2.4 to 1.0 against 2.3 to 1.0 a year earlier. Inventory of 1,001,222 is most of current assets, so this coverage depends on selling stock.",
+    "facts": [
+     "F1",
+     "P3"
+    ],
+    "quotes": [
+     "The ratio of current assets to current liabilities was 2.4 to 1.0 at September 30, 2026, compared to 2.3 to 1.0 at September 30, 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Debt composition and ratio are stated in the cited items; the balance sheet figures come from F1.",
+    "claim": "Debt principal was $795.0 million at year end, made up of $600.0 million of 2032 Senior Notes and $195.0 million of term loan B. Management reports a net debt leverage ratio of 1.4x.",
+    "facts": [
+     "P3",
+     "P4",
+     "F1"
+    ],
+    "quotes": [
+     "Our debt consisted of $600.0 million in 2032 Senior Notes outstanding and $195.0 million remaining on our term loan B.",
+     "The Company ended the fourth quarter with a net debt leverage ratio of 1.4x."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the financial statements and MD&A.",
+    "claim": "Leverage fell during fiscal 2026. Long-term debt dropped from 861,974 to 784,043 (table in thousands) after $80.0 million of repayments, and interest expense fell from 64,393 to 56,352.",
+    "facts": [
+     "F1",
+     "F2",
+     "F3",
+     "P3"
+    ],
+    "quotes": [
+     "The decrease in interest expense was primarily due to a lower average outstanding principal balance and lower interest rates on our Term Loan B."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Statement figures are reported; free cash flow is a non-GAAP measure defined by the company.",
+    "claim": "The company generates substantial operating cash flow. It was 322,556 in fiscal 2026 against 274,831 in 2025 (table in thousands). After capex of 112,442, management-defined free cash flow was $210 million (210,114 in the reconciliation).",
+    "facts": [
+     "F3",
+     "P4"
+    ],
+    "quotes": [
+     "Cash flow from operations of $323 million and Free Cash Flow of $210 million"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the cash flow statement line items.",
+    "claim": "Cash conversion looks sound. Operating cash flow of 322,556 exceeded net earnings of 200,078 (table in thousands), helped by non-cash depreciation and amortization of 100,855 and share-based compensation of 23,568. Working capital was a modest net drag, including a (18,085) inventory outflow.",
+    "facts": [
+     "F3",
+     "F2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Actuals are stated in the filings. The guidance is a management projection, not a certainty.",
+    "claim": "Cash is being used for debt repayment and buybacks. In fiscal 2026 the company repaid $80.0 million of debt and repurchased 7.5 million shares for $113.9 million, with about $354.4 million of repurchase authorization left. FY27 guidance assumes free cash flow of about $200 million, with 50% going to repurchases.",
+    "facts": [
+     "P3",
+     "P4",
+     "F3"
+    ],
+    "quotes": [
+     "Cash generated from operations supported the repayment of $80.0 million of debt and the repurchase of 7.5 million shares for $113.9 million under our Share Repurchase Program"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Table figures are stated; the reading of where the notes fall is inferred from the '2032' name.",
+    "claim": "Debt falls due late. Contractual long-term debt obligations including interest are 55,435 within one year and 110,191 in years 1-3. The remainder is 269,156 in years 3-5 and 620,250 beyond five years, 1,055,032 in total (table in thousands). Current maturities of principal are 4,000.",
+    "facts": [
+     "P3",
+     "F1"
+    ],
+    "quotes": [],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated by management in the MD&A; the refinancing reading is inferred.",
+    "claim": "Management says existing cash, operating cash flow and the ABL facility will cover working capital, capex and debt service for at least the next 12 months and longer. The company was in covenant compliance at year end.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "will be sufficient to fund our working capital requirements, potential acquisitions, anticipated capital expenditures (including information technology investments and store projects), and debt service obligations for at least the next 12 months and over the longer term",
+     "As of September 30, 2026, we were in compliance with the agreements and instruments governing our debt, including our financial covenants."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the contractual obligations table and balance sheet; the interpretation is inferred.",
+    "claim": "Operating leases are a large fixed commitment on top of the debt. Lease obligations total 928,387 (189,452 due within one year), and the balance sheet shows current lease liabilities of 159,544 and long-term lease liabilities of 567,070 (tables in thousands).",
+    "facts": [
+     "P3",
+     "F1",
+     "P2"
+    ],
+    "quotes": [
+     "We depend on cash flow from operations to pay our lease expenses."
+    ],
+    "support": "supported"
+   }
+  ],
+  "growth_thesis": [
+   {
+    "basis": "Stated in the MD&A (P3).",
+    "claim": "Sally segment comparable sales are the main top-line driver: Sally net sales rose 2.3% on comparable sales growth of 1.5%.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "primarily driven by growth in hair color and digital marketplaces"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The macro pressure is stated in P3; the link to continued comparable growth is inferred.",
+    "claim": "For Sally comparable growth to continue, hair color and digital marketplace strength must keep outweighing hair-care softness, and consumer value-seeking must not deepen.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "These conditions continue to contribute to price sensitivity and value-oriented purchasing behavior, particularly with respect to discretionary products and additions to the shopping basket."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Plan and early indicators are stated in P1 (management's own view); the contribution to sales is not quantified.",
+    "claim": "The Sally Ignited store refresh is a stated growth path, with 80 stores refreshed or opened so far and 100 more planned.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "we plan to expand Sally Ignited to 100 additional stores during fiscal year 2027"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Capex and guidance figures are stated in P3 and P4; the funding link is inferred.",
+    "claim": "Capital spending and cash generation must continue to fund the store refresh. Fiscal 2026 capex rose, and the fiscal 2027 outlook calls for approximately $140 million.",
+    "facts": [
+     "F3",
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "Cash used in investing activities increased in fiscal 2026 primarily due to higher capital expenditures, including the build out of our new corporate headquarters and investments in stores through our Sally Ignited initiative"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Growth figures are stated in P4; margin impact is a risk stated in P2, not measured.",
+    "claim": "E-commerce is growing faster than total sales, reaching 12% of net sales.",
+    "facts": [
+     "P4",
+     "P3"
+    ],
+    "quotes": [
+     "Global e-commerce sales increased 10% to $441 million, representing 12% of net sales"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1, P3 and P4.",
+    "claim": "Gross margin expansion and the Fuel for Growth savings program supported profit growth. Consolidated gross margin rose 40 basis points to 52.0%.",
+    "facts": [
+     "P3",
+     "P1"
+    ],
+    "quotes": [
+     "achieving its targeted annualized run-rate savings in fiscal 2026"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Reported figures are stated in F2 and P3; the condition is inferred.",
+    "claim": "Operating profit growth was flat, so earnings growth depends on sales growth outpacing SG&A. Operating earnings fell 0.4% and SG&A rose to $1,617,273 (table in thousands) from $1,582,938 (table in thousands).",
+    "facts": [
+     "F2",
+     "P3"
+    ],
+    "quotes": [
+     "Consolidated operating earnings decreased $1.4 million, or 0.4%, to $326.5 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in F2 and P3; the causal split is inferred from the figures.",
+    "claim": "Share repurchases and lower interest expense drive per-share growth faster than net earnings. Diluted EPS was $2.02 versus $1.89 while net earnings rose 2.1%.",
+    "facts": [
+     "F2",
+     "P3"
+    ],
+    "quotes": [
+     "Cash generated from operations supported the repayment of $80.0 million of debt and the repurchase of 7.5 million shares for $113.9 million under our Share Repurchase Program."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated in P3, F3 and P4; the dependency is inferred.",
+    "claim": "Continued buybacks and deleveraging require sustained operating cash flow, which was $322.6 million in fiscal 2026 (against $274.8 million the prior year) and sits alongside $640.6 million of available liquidity.",
+    "facts": [
+     "F3",
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "Share repurchases are funded primarily with cash from operations and, occasionally, with borrowings under the ABL Facility."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3; the condition is inferred from the stated sales pressures and the brand plans in P1.",
+    "claim": "BSG profit grew without sales growth. Segment operating earnings rose 2.9% while net sales fell (0.9)%. Further profit growth needs new brand distribution and a stylist spending recovery.",
+    "facts": [
+     "P3",
+     "P1"
+    ],
+    "quotes": [
+     "BSG\u2019s gross margin improvement was driven by higher product margins including benefits from our Fuel for Growth program."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1; the margin benefit is inferred, as owned-brand margins are not given.",
+    "claim": "Owned-brand penetration at Sally is rising and helps mix. Owned brands were approximately 36% of Sally sales, up from 35% and 34%.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "During the fiscal years 2026, 2025, and 2024, our Sally owned brand sales have been approximately 36%, 35%, and 34%, respectively, of total Sally sales."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated guidance in P4; it is management's expectation, not a result.",
+    "claim": "Management guides to modest growth in fiscal 2027, which requires comparable sales of 1% to 2% and adjusted diluted EPS of $2.20 to $2.30.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Company Provides Fiscal 2027 Guidance In line with Financial Algorithm"
+    ],
+    "support": "supported"
+   }
+  ],
+  "material_events": [
+   {
+    "basis": "stated in the cited 8-K earnings release",
+    "claim": "With its fourth-quarter and full-year results, the company published fiscal 2027 guidance that includes consolidated net sales of $3.77 billion to $3.81 billion.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Company Provides Fiscal 2027 Guidance In line with Financial Algorithm"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K risk factors and MD&A; the occurrence is inferred from the MD&A describing it as a past driver of fiscal 2026 results",
+    "claim": "The company strategically exited the majority of its full-service operations across Europe. The 10-K MD&A cites this exit as a partial offset to Sally's comparable sales growth in fiscal 2026.",
+    "facts": [
+     "P2",
+     "P3"
+    ],
+    "quotes": [
+     "the exit of the majority of our full-service operations across Europe",
+     "the strategic exit of the majority of our full-service operations across Europe"
+    ],
+    "support": "supported"
+   }
+  ],
+  "risks": [
+   {
+    "basis": "Stated in MD&A and the earnings release; the causal link to future results is inferred.",
+    "claim": "Top-line growth is thin and BSG is shrinking: consolidated comparable sales rose only 0.5% in fiscal 2026, while BSG net sales fell 0.9% and its comparable sales fell (0.8)%.",
+    "facts": [
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "Consolidated comparable sales increased 0.5% compared to the prior fiscal year",
+     "Comparable sales reflect pressure on stylist spending associated with the U.S. government shutdown early in the fiscal year and softness in the hair care category, partially offset by strong performance in the color category."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Guidance figures are stated in the release; the risk of a miss is inferred from the gap versus fiscal 2026 results.",
+    "claim": "Fiscal 2027 guidance (net sales $3.77 billion to $3.81 billion, comparable sales growth of 1% to 2%, adjusted diluted EPS $2.20 to $2.30) needs faster growth than fiscal 2026's 0.5% comparable sales; missing it would undercut the recovery narrative.",
+    "facts": [
+     "P4",
+     "P3"
+    ],
+    "quotes": [
+     "Comparable Sales Growth of 1% to 2%",
+     "Adjusted Diluted EPS $2.20 to $2.30"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Margins and the program status are stated; the fading-tailwind reading is inferred.",
+    "claim": "Operating profit growth has stalled: operating margin was 8.7% versus 8.9% and operating earnings fell 0.4%, while the Fuel for Growth savings program is largely complete, so a cost tailwind is fading.",
+    "facts": [
+     "P3",
+     "P1"
+    ],
+    "quotes": [
+     "Operating margin was 8.7% compared to 8.9% in fiscal 2025, which included a $26.6 million gain on the sale of our former corporate headquarters",
+     "Although the FFG program is largely complete, we remain focused on sustaining these efficiencies and identifying additional opportunities for improvement."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Debt, liquidity and covenant compliance are stated; the rupture scenario is a hypothetical drawn from the risk factors.",
+    "claim": "Fixed claims on cash are significant: $795.0 million of debt principal ($600.0 million 2032 Senior Notes and $195.0 million term loan B) plus large operating lease commitments that depend on operating cash flow.",
+    "facts": [
+     "P3",
+     "P2"
+    ],
+    "quotes": [
+     "Our debt consisted of $600.0 million in 2032 Senior Notes outstanding and $195.0 million remaining on our term loan B.",
+     "We depend on cash flow from operations to pay our lease expenses."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Risk-factor language is stated; no realised event is cited.",
+    "claim": "Supplier dependence: many supply contracts can be ended on short notice, and loss of exclusive distribution rights with key vendors could hurt results.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "The loss of exclusive distribution rights with key vendors could have a material adverse effect on our business, financial condition, and results of operations.",
+     "can be terminated without cause upon 90 days\u2019 notice or less"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Plans and risk language are stated; the payback uncertainty is inferred, and the performance claims are management's own.",
+    "claim": "The store-format turnaround may not pay back: Sally's store count fell from 3,096 to 3,062, and the company plans to extend the Sally Ignited refresh from 80 stores to 100 additional stores in fiscal 2027 while the risk factors warn costs may outweigh benefits.",
+    "facts": [
+     "P1",
+     "P2",
+     "P3"
+    ],
+    "quotes": [
+     "There can be no assurance that these or future strategic initiatives will be successful.",
+     "we plan to expand Sally Ignited to 100 additional stores during fiscal year 2027"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Share counts and the funding statement are stated; the dependence on buybacks is inferred from the figures.",
+    "claim": "EPS growth leans on buybacks: net earnings rose 2.1% but diluted EPS rose from $1.89 to $2.02 as diluted weighted average shares fell from 103,821 to 98,814 (table in thousands). Repurchases are funded mainly from operating cash flow and occasionally ABL borrowings.",
+    "facts": [
+     "F2",
+     "P3"
+    ],
+    "quotes": [
+     "Share repurchases are funded primarily with cash from operations and, occasionally, with borrowings under the ABL Facility."
+    ],
+    "support": "supported"
+   }
+  ],
+  "thesis_change": [],
+  "unresolved_questions": [
+   {
+    "basis": "Guidance is stated in the earnings release. The achievability is inferred from the gap to reported fiscal 2026 results. Only later filings can settle it.",
+    "claim": "Will fiscal 2027 net sales reach the guided $3.77 billion to $3.81 billion, with comparable sales growth of 1% to 2%, after fiscal 2026 comparable sales grew only 0.5%?",
+    "facts": [
+     "P4",
+     "P3"
+    ],
+    "quotes": [
+     "Comparable Sales Growth of 1% to 2%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The causes are stated by management in the 10-K MD&A. Whether they persist is inferred as open because the packet has no data after fiscal 2026.",
+    "claim": "Is BSG's comparable sales decline of (0.8)% a temporary effect of the government shutdown and hair care softness, or a lasting trend in stylist demand?",
+    "facts": [
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "Comparable sales reflect pressure on stylist spending associated with the U.S. government shutdown early in the fiscal year and softness in the hair care category, partially offset by strong performance in the color category."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The program and plan are stated in the 10-K. The lack of quantified returns is inferred from the excerpts provided, though the omitted text may contain more.",
+    "claim": "Will the Sally Ignited store refreshes (80 stores done, 100 more planned) produce sales and returns that justify the capital spending and spread beyond the early cohort?",
+    "facts": [
+     "P1",
+     "P3"
+    ],
+    "quotes": [
+     "we plan to expand Sally Ignited to 100 additional stores during fiscal year 2027"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Debt balances, the authorization and the 50% assumption are stated. The actual allocation and any refinancing are inferred as unresolved.",
+    "claim": "How will free cash flow be split between share repurchases and debt reduction in fiscal 2027, and what happens to the remaining $195.0 million term loan B?",
+    "facts": [
+     "P3",
+     "P4",
+     "F3"
+    ],
+    "quotes": [
+     "we had approximately $354.4 million of additional share repurchase authorization remaining under our Share Repurchase Program"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The quarterly and annual margin figures are stated. The sustainability question is inferred from the divergence between the quarter and the year.",
+    "claim": "Can the fiscal 2026 gross margin gain of 40 basis points be sustained, given that fourth-quarter gross margin fell 30 basis points and Sally's fell 70 basis points?",
+    "facts": [
+     "P4",
+     "P3"
+    ],
+    "quotes": [
+     "GAAP gross margin of 51.9%, a decrease of 30 basis points compared to the prior year"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "The cash flow figures are stated. The repeatability question is inferred from the fourth-quarter comparison and the guidance.",
+    "claim": "Was the fiscal 2026 operating cash flow of $322.6 million repeatable, or did it benefit from timing, given the weaker fourth quarter and free cash flow guidance of about $200 million?",
+    "facts": [
+     "P3",
+     "P4",
+     "F3"
+    ],
+    "quotes": [
+     "Cash provided by operations was $322.6 million compared to $274.8 million in 2025"
+    ],
+    "support": "supported"
+   }
+  ]
+ },
+ "ticker": "SBH",
+ "under_review": null,
+ "upside": 0.45404182746444044,
+ "valuation": null,
+ "value_base": 23.549413211334524,
+ "value_bear": 20.097662084243666,
+ "value_bull": 27.73282603538602,
+ "value_per_filed_share": {
+  "base": 23.549413211334524,
+  "bear": 20.097662084243666,
+  "bull": 27.73282603538602
+ },
+ "valued": true,
+ "verdict": "BUY",
+ "verdict_reason": "expected return +11.9 points a year against the required return over 3 years"
+}
