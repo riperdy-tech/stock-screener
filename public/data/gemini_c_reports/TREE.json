@@ -1,0 +1,1298 @@
+{
+ "alpha_pts": -5.2598465823631715,
+ "analysis": "complete",
+ "authority": "diagnostic: paper only, not investment advice",
+ "based_on": {
+  "accepted": "2026-11-06T21:10:38.000Z",
+  "accepted_utc": "2026-11-07T02:10:38Z",
+  "accession": "0001628280-26-071681",
+  "decision_time": "2026-12-12T00:26:58Z",
+  "form": "10-Q",
+  "period": "2026-09-30"
+ },
+ "claims": 73,
+ "claims_supported": 68,
+ "date": "2026-12-12T00:26:58Z",
+ "decided": {
+  "flags": [
+   "run 1000: base_year_not_representative",
+   "run 1000: confidence_low",
+   "run 1000: quotes_verified: 9 of 9",
+   "run 3000: base_year_not_representative",
+   "run 3000: confidence_low",
+   "run 3000: quotes_verified: 9 of 9"
+  ],
+  "method": "decided.v1",
+  "old_defaults_inputs": "record_neutral_unavailable: no growth anchor or a median ROE <= 0",
+  "route": "financial",
+  "run_gap": 0.26474366324200527,
+  "runs": {
+   "1000": {
+    "confidence": "low",
+    "diagnostics": {
+     "equity_value": 337692428.9534143,
+     "implied_pb": 1.2790125607879193,
+     "seam_ratio": 1.0687499999999996,
+     "tv_share": 0.5681216324868876
+    },
+    "flags": [
+     "base_year_not_representative",
+     "confidence_low",
+     "quotes_verified: 9 of 9"
+    ],
+    "inputs": {
+     "book_growth": [
+      -0.07,
+      0.06,
+      0.07,
+      0.06,
+      0.05
+     ],
+     "fade_years": 8,
+     "long_run_roe": 0.11,
+     "roe": [
+      -0.12,
+      0.12,
+      0.13,
+      0.13,
+      0.12
+     ],
+     "terminal_growth": 0.03
+    },
+    "old_defaults_inputs": "record_neutral_unavailable: no growth anchor or a median ROE <= 0",
+    "prior_read_claims": {
+     "dropped_unsupported": 5,
+     "kept": 68
+    },
+    "ranges": {
+     "book_growth_y3": [
+      0.02,
+      0.1
+     ],
+     "long_run_roe": [
+      0.07,
+      0.16
+     ],
+     "terminal_growth": [
+      0.02,
+      0.04
+     ]
+    },
+    "reasons": {
+     "book_growth": {
+      "quotes": [
+       {
+        "id": "F1",
+        "quote": "Total shareholders' equity | 253,159 | 286,797"
+       },
+       {
+        "id": "P6",
+        "quote": "intend to repurchase shares during the the fourth quarter for the first time since 1Q22"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "Equity fell from $286.8M to $253.2M in nine months and Q4 earnings will not restore it, so year 1 growth is negative. After that, retained earnings plus non-cash stock compensation are partly offset by buybacks and net-share settlement, giving mid-single-digit growth."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "P4",
+        "quote": "a 36% increase in revenue earned per consumer, representing $73.9 million of the increase, offset by a 15% decrease in volume"
+       }
+      ],
+      "quotes_given": 1,
+      "why": "The business is cyclical and concentrated. Its above-cost-of-equity returns should erode gradually rather than hold, so I use a moderate fade of about 8 years."
+     },
+     "long_run_roe": {
+      "quotes": [
+       {
+        "id": "P6",
+        "quote": "Variable marketing margin % of revenue (2) | 28% | 30% | 28%"
+       },
+       {
+        "id": "P1",
+        "quote": "Progressive Casualty Insurance, accounted for 27% of total consolidated revenue"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "A performance-marketing intermediary with non-exclusive partners and a heavy dependence on online traffic should earn above the 9.1% cost of equity only modestly. Margin on revenue is being squeezed, and partner disintermediation and AI-driven search changes put the margin at risk. I fade to 11%."
+     },
+     "roe": {
+      "quotes": [
+       {
+        "id": "F2",
+        "quote": "Goodwill impairment | 98,823 | 0 | 98,823 | 0"
+       },
+       {
+        "id": "P3",
+        "quote": "the $149.5 million tax benefit to reduce the valuation allowance against our net deferred tax assets"
+       },
+       {
+        "id": "P6",
+        "quote": "Adjusted EBITDA of $151 - $153 million"
+       }
+      ],
+      "quotes_given": 3,
+      "why": "Year 1 is negative because of the $98.8M goodwill impairment, with roughly $9M of Q4 income not enough to offset it. Later years assume adjusted EBITDA of about $150M, after stock compensation, D&A and interest, yields net income of about $30-38M on roughly $265-285M of equity. I haircut this for rate-hike risk, thinner marketing margins and the 2025 tax release, which is not recurring."
+     },
+     "terminal_growth": {
+      "quotes": [
+       {
+        "id": "F3",
+        "quote": "Net cash provided by operating activities | 76,448 | 56,575"
+       }
+      ],
+      "quotes_given": 1,
+      "why": "A mature marketplace whose growth tracks nominal consumer-finance and insurance advertising demand, and with buybacks beginning, should grow book equity a bit below the 3.75% nominal anchor."
+     }
+    },
+    "risks": [
+     {
+      "bear_value": 0.05,
+      "input_hit": "roe",
+      "risk": "Insurance carrier budgets or pricing normalise, or Progressive cuts spend, while volume is already falling"
+     },
+     {
+      "bear_value": 0.07,
+      "input_hit": "long_run_roe",
+      "risk": "Further Fed rate increases depress mortgage and consumer-loan demand and more goodwill is impaired"
+     },
+     {
+      "bear_value": 0.02,
+      "input_hit": "book_growth",
+      "risk": "Marketing cost keeps outgrowing revenue, so margin and returns stay compressed"
+     }
+    ],
+    "route": "financial",
+    "scenarios": {
+     "bear": {
+      "book_growth": [
+       -0.12000000000000001,
+       0.009999999999999995,
+       0.020000000000000004,
+       0.009999999999999995,
+       0.0
+      ],
+      "long_run_roe": 0.07,
+      "terminal_growth": 0.02
+     },
+     "bull": {
+      "book_growth": [
+       -0.04000000000000001,
+       0.09,
+       0.1,
+       0.09,
+       0.08
+      ],
+      "long_run_roe": 0.16,
+      "terminal_growth": 0.04
+     }
+    },
+    "situation": {
+     "base_year_representative": "no",
+     "capital_constrained": "no",
+     "institution": "other",
+     "roe_position": "LendingTree is an online lead-generation marketplace, not a bank or insurer. The 2025 return of 1.39 is not usable: it comes from a one-off tax benefit of about $149.5M on pre-tax income of only $21.0M. For 2026 the Q3 goodwill write-down of $98.8M turns the nine-month result into a loss. Underlying quarterly earnings are positive, with Q2 net income of $9.6M and Q3 pre-tax income of about $20M before the impairment. Equity is small relative to revenue, and debt of about $330M and interest cost weigh on the return.",
+     "why": "The base year's net income is mostly a deferred-tax valuation allowance release, so it says little about earning power. Year 1 (2026) carries the non-cash impairment and should be negative, then returns normalize to low-to-mid teens as interest falls and adjusted EBITDA holds near $150M. No regulatory capital applies. Book equity growth is limited by earnings, stock compensation and the planned buybacks, and debt paydown is funded from operating cash."
+    },
+    "value_at_old_defaults": null,
+    "values": {
+     "base": 26.08568947491771,
+     "bear": 17.96801311832308,
+     "bull": 47.193150904410466
+    }
+   },
+   "3000": {
+    "confidence": "low",
+    "diagnostics": {
+     "equity_value": 440734185.7203119,
+     "implied_pb": 1.669283973146698,
+     "seam_ratio": 1.0929285714285712,
+     "tv_share": 0.5607973159246943
+    },
+    "flags": [
+     "base_year_not_representative",
+     "confidence_low",
+     "quotes_verified: 9 of 9"
+    ],
+    "inputs": {
+     "book_growth": [
+      -0.08,
+      0.1,
+      0.1,
+      0.08,
+      0.07
+     ],
+     "fade_years": 10,
+     "long_run_roe": 0.12,
+     "roe": [
+      -0.12,
+      0.15,
+      0.16,
+      0.15,
+      0.14
+     ],
+     "terminal_growth": 0.035
+    },
+    "old_defaults_inputs": "record_neutral_unavailable: no growth anchor or a median ROE <= 0",
+    "prior_read_claims": {
+     "dropped_unsupported": 5,
+     "kept": 68
+    },
+    "ranges": {
+     "book_growth_y3": [
+      0.03,
+      0.15
+     ],
+     "long_run_roe": [
+      0.08,
+      0.16
+     ],
+     "terminal_growth": [
+      0.025,
+      0.045
+     ]
+    },
+    "reasons": {
+     "book_growth": {
+      "quotes": [
+       {
+        "id": "F1",
+        "quote": "Total shareholders' equity | 253,159 | 286,797"
+       },
+       {
+        "id": "P6",
+        "quote": "we intend to repurchase shares during the the fourth quarter for the first time since 1Q22"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "Year 1 equity shrinks because of the impairment: it was $253.2 million at Q3 against $286.8 million at year end. Afterwards, retained earnings grow equity, partly offset by debt repayment and the first buybacks since 1Q22. That leaves growth below the return on equity, so some earnings are paid out."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "P2",
+        "quote": "concentration of customers with large insurance carriers creates exposure to significant budget reductions from these customers that could negatively impact our business;"
+       }
+      ],
+      "quotes_given": 1,
+      "why": "The high returns come from marketing efficiency and carrier pricing, which competition and cycles should wear down over about ten years."
+     },
+     "long_run_roe": {
+      "quotes": [
+       {
+        "id": "P6",
+        "quote": "Variable marketing margin % of revenue (2) | 28% | 30% | 28%"
+       },
+       {
+        "id": "P2",
+        "quote": "because our businesses do not have exclusive relationships with Network Partners"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "The model is asset-light and carries a small equity base, so returns above the 9.1% cost of equity are plausible. They should erode, though, because partners are non-exclusive, traffic costs are rising and variable marketing margin is falling. I fade to 12%, with a wide range."
+     },
+     "roe": {
+      "quotes": [
+       {
+        "id": "P3",
+        "quote": "the $149.5 million tax benefit to reduce the valuation allowance against our net deferred tax assets"
+       },
+       {
+        "id": "P6",
+        "quote": "GAAP net loss of $(72.4) million or $(5.15) per diluted share due to $98.8 million non-cash goodwill charge"
+       },
+       {
+        "id": "P6",
+        "quote": "Adjusted EBITDA of $151 - $153 million"
+       }
+      ],
+      "quotes_given": 3,
+      "why": "The 2025 base return is inflated by a tax benefit and is not a guide. In 2026 the $98.8 million impairment turns the year into a loss of about -12% on opening equity, after a modest positive Q4. Underlying earnings are about 20 million pre-tax per quarter, which supports mid-teens returns from 2027. I haircut that for rising rates, margin compression and carrier concentration."
+     },
+     "terminal_growth": {
+      "quotes": [
+       {
+        "id": "P4",
+        "quote": "increased the federal funds rate by 25 basis points and signaled the potential for additional increases"
+       }
+      ],
+      "quotes_given": 1,
+      "why": "A mature, cyclical online-marketing business tied to lending and insurance volumes, with a rate-hiking backdrop. I set growth near the nominal anchor of 3.75%, slightly below it."
+     }
+    },
+    "risks": [
+     {
+      "bear_value": 0.07,
+      "input_hit": "long_run_roe",
+      "risk": "A large insurance carrier, such as Progressive (27% of 2025 revenue), cuts its advertising budget, or per-consumer pricing reverses while volume keeps falling. This would cut returns across the forecast."
+     },
+     {
+      "bear_value": 0.03,
+      "input_hit": "book_growth",
+      "risk": "Further goodwill impairment, or rate-driven weakness in Home and Consumer demand, depresses near-term returns and equity."
+     },
+     {
+      "bear_value": 0.06,
+      "input_hit": "roe",
+      "risk": "Marketing costs outgrow revenue and AI or search changes disintermediate the platform, so profit stays near the 2025 pre-tax level of about 5% on equity."
+     }
+    ],
+    "route": "financial",
+    "scenarios": {
+     "bear": {
+      "book_growth": [
+       -0.15000000000000002,
+       0.03,
+       0.03,
+       0.009999999999999995,
+       0.0
+      ],
+      "long_run_roe": 0.08,
+      "terminal_growth": 0.025
+     },
+     "bull": {
+      "book_growth": [
+       -0.030000000000000013,
+       0.15,
+       0.15,
+       0.13,
+       0.12
+      ],
+      "long_run_roe": 0.16,
+      "terminal_growth": 0.045
+     }
+    },
+    "situation": {
+     "base_year_representative": "no",
+     "capital_constrained": "no",
+     "institution": "other",
+     "roe_position": "Not a bank or insurer: an asset-light online lead-generation marketplace, so book equity is small and returns on it can be high. The 2025 return of 1.39 is not repeatable because it comes from a one-off tax gain. Year 1 (2026) is depressed by a non-cash goodwill write-down. Before the write-down, operations earn roughly mid-teens to high-teens on equity.",
+     "why": "2025 income to common of $151.3 million was driven by a $149.5 million valuation-allowance release, while pre-tax income was only $21.0 million. 2026 includes a $98.8 million non-cash goodwill impairment, so the nine-month net result is a loss. There is no regulatory capital limit; growth in book equity is set by earnings less buybacks and debt repayment, and management is repaying debt and starting buybacks."
+    },
+    "value_at_old_defaults": null,
+    "values": {
+     "base": 34.04534459156262,
+     "bear": 21.911846286501298,
+     "bull": 66.03272278069606
+    }
+   }
+  },
+  "situation_unclear": false,
+  "value_at_old_defaults": null,
+  "version": "decided.fin.v1 2026-11-18 WO_NC9b"
+ },
+ "equity_value": 422781300.52142316,
+ "family": "financial",
+ "far_from_price": false,
+ "filed_shares": 14062000.0,
+ "flags": [
+  "In the quarter ended September 30, 2026, LendingTree recorded a non-cash goodwill charge of $98.8 million. The release attributes the GAAP net loss of $(72.4) million to this charge.",
+  "The CFO said the company used excess cash to voluntarily repay $60 million of long-term debt during the third quarter of 2026.",
+  "Management said in the earnings release that it intends to repurchase shares in the fourth quarter of 2026, the first repurchases since 1Q22."
+ ],
+ "in_code_book": false,
+ "ke": 0.09119161380463127,
+ "market_cap_at_publish": 556571162,
+ "model": "claude-sonnet-5-5",
+ "news": [],
+ "no_value_reason": null,
+ "pending_offer": null,
+ "price_at_publish": 39.63,
+ "qwen_book": null,
+ "release_truncated": [],
+ "screener_commit": "afb691b1ebe42158b57548370643e333316e51c1",
+ "seed_base": {
+  "1000": 26.08568947491771,
+  "3000": 34.04534459156262
+ },
+ "seeds_agree": true,
+ "share_unit_note": null,
+ "source": "screener list refresh",
+ "tasks": {
+  "business_model": [
+   {
+    "basis": "stated in the 10-K Item 1 business description",
+    "claim": "LendingTree runs an online marketplace that matches consumers shopping for financial products with a network of about 770 lenders, insurers and other providers it calls Network Partners.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "leading online consumer platform that connects consumers with the choices they need to be confident in their financial decisions"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K Item 1 business description",
+    "claim": "Consumers are not charged. Revenue comes from the Network Partners, mainly as an upfront match fee when a consumer request is sent to them, with some other fees such as closed-loan fees, click fees and call fees.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "LendingTree does not charge consumers for the use of our services.",
+     "We generate revenue from our Network Partners, generally at the time of transmitting a consumer request to them, in the form of a match fee."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K, the 10-Q and the earnings release segment descriptions",
+    "claim": "The company reports three segments: Home (purchase and refinance mortgages, home equity), Consumer (credit cards, personal loans, small business loans, auto loans, deposit accounts, debt settlement) and Insurance (insurance quote products).",
+    "facts": [
+     "P1",
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "We have three reportable segments: Home, Consumer, and Insurance."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "figures stated in the 10-Q MD&A table; the weighting is inferred from them",
+    "claim": "Insurance is by far the largest revenue source. In the nine months to September 30, 2026 it brought in 666,053 of total revenue of 984,277 (table in thousands of dollars).",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K Item 1 and the risk factors",
+    "claim": "Revenue is concentrated in a few large insurance carriers. One Network Partner, Progressive Casualty Insurance, accounted for 27% of consolidated revenue in the 2025 10-K year, all of it in the Insurance segment.",
+    "facts": [
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "concentration of customers with large insurance carriers creates exposure to significant budget reductions from these customers that could negatively impact our business;"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-Q MD&A",
+    "claim": "Insurance revenue is driven by carrier demand, which shows up in volume (consumer request forms) and in revenue earned per consumer. In the third quarter, revenue earned per consumer rose 36% while volume fell 15%, and Insurance revenue rose 15%.",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "The increase in revenue was due to a 36% increase in revenue earned per consumer, representing $73.9 million of the increase, offset by a 15% decrease in volume, representing $42.5 million of a decrease."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-Q and the release; the rate mechanism is stated in the 10-K and 10-Q MD&A",
+    "claim": "Home segment revenue depends on mortgage rates and the housing market. Management says higher rates leave few in-the-money refinance borrowers and suppress purchase demand, while home equity products drove the growth.",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "A shortage of in-the-money refinance borrowers persists given the current higher level of mortgage rates, and historically low existing home sales are suppressing consumer demand for purchase loans."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the earnings release; the rate-pressure comment is in the 10-Q MD&A",
+    "claim": "Consumer segment revenue depends on lenders' credit appetite and on borrowing demand. Third-quarter revenue rose only 2% and segment profit fell 16%, and management flags that a Federal Reserve rate increase could pressure demand for new borrowing.",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "Consumer segment revenue of $67.2 million increased 2% from third quarter 2025, while segment profit declined 16% over the same period."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "figures stated in the income statement; the mechanism is stated in the 10-Q",
+    "claim": "The main cost is selling and marketing, mostly paid online advertising to attract consumers. Management says it adjusts that spend dynamically against anticipated revenue. In the third quarter it was 260,508 of total costs and expenses of 413,865 (table in thousands of dollars); the total includes the goodwill impairment.",
+    "facts": [
+     "F2",
+     "P4"
+    ],
+    "quotes": [
+     "We dynamically adjust selling and marketing expenditures in all interest rate environments to optimize our results against these variables."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the earnings release tables",
+    "claim": "Profit after marketing is the key measure of the model. In the third quarter, revenue grew 12% but variable marketing expense grew 16%, so variable marketing margin fell to 28% of revenue from 30%.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Variable marketing margin is defined as revenue less variable marketing expense."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the release segment table; the mix effect is inferred",
+    "claim": "Segment profit as a share of revenue differs widely, which affects how mix changes move total profit. In the third quarter, Insurance was 23%, Home 30% and Consumer 44%, down from 53% a year earlier.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the income statement, cash flow statement and release; the causal link between repayment and lower interest is inferred, and the refinancing is described in the 10-K",
+    "claim": "Debt service is a further cost. Net interest expense fell to 9,129 in the third quarter from 17,907 a year earlier (table in thousands of dollars), after the company repaid 62,700 of term loan in the nine months.",
+    "facts": [
+     "F2",
+     "F3",
+     "P6"
+    ],
+    "quotes": [
+     "we used excess cash to voluntarily repay $60 million of long-term debt during the quarter"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the income statement and the release",
+    "claim": "The third-quarter GAAP net loss of 72,364 (table in thousands of dollars) came from a non-cash goodwill impairment of 98,823, not from a drop in operating revenue.",
+    "facts": [
+     "F2",
+     "P6"
+    ],
+    "quotes": [
+     "GAAP net loss of $(72.4) million or $(5.15) per diluted share due to $98.8 million non-cash goodwill charge"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "seasonality is stated in the 10-K; the comparison with the outlook is made from two cited figures and is inferred",
+    "claim": "Revenue is seasonal. The Insurance segment typically dips in December and rises in spring, and Home purchase activity is stronger in spring and summer. Management's fourth-quarter revenue outlook of $315 - $325 million is below the third-quarter result of 343,588 (table in thousands of dollars).",
+    "facts": [
+     "P1",
+     "P6",
+     "F2"
+    ],
+    "quotes": [
+     "Our insurance segment typically experiences a decline in December around the holidays and an increase in the spring around tax season."
+    ],
+    "support": "supported"
+   }
+  ],
+  "competitive_position": [
+   {
+    "basis": "Stated in the 10-K business section as management belief.",
+    "claim": "The company describes itself as the leading online consumer platform for comparing financial products. It cites a network of approximately 770 partners and a product range broader than rival marketplaces. These are management beliefs, not independently measured.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "operates what we believe to be the leading online consumer platform that connects consumers with the choices they need to be confident in their financial decisions",
+     "differentiates us from other loan or insurance comparison-shopping marketplaces which may focus on fewer product offerings or partner with fewer service providers"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q income statement and the earnings release.",
+    "claim": "Revenue is growing. Q3 2026 revenue was 343,588 against 307,792 a year earlier (table in thousands). Nine-month revenue was 984,277 against 797,636. Management reports growth in all three segments.",
+    "facts": [
+     "F2",
+     "P6"
+    ],
+    "quotes": [
+     "Revenue Grew 12% YoY With Increases Across All Three Segments",
+     "our tenth straight quarter of double-digit revenue growth"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K segment table and concentration paragraph. The 2026 concentration is not in the packet.",
+    "claim": "Insurance is the dominant revenue source and is concentrated in one partner. In 2025 Insurance revenue was 711,880 of total revenue of 1,117,324 (table in thousands). Progressive alone was 27% of consolidated revenue.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "one Network Partner, Progressive Casualty Insurance, accounted for 27% of total consolidated revenue"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A.",
+    "claim": "In Q3 2026 Insurance revenue growth came from higher revenue per consumer, while consumer volume fell. This is a mixed sign for competitive strength.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "offset by a 15% decrease in volume"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the earnings release non-GAAP reconciliation.",
+    "claim": "Marketing efficiency is under pressure. Q3 variable marketing margin was 94,948 against 93,224 (table in thousands) on 12% revenue growth. Its share of revenue fell to 28% from 30%.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Variable marketing margin is a measure of the efficiency of the Company\u2019s operating model, measuring revenue after subtracting variable marketing expense."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Table figures stated in the 10-Q. The mechanism is stated in the 10-K MD&A.",
+    "claim": "Selling and marketing expense is growing faster than revenue. Over nine months it rose 28% to 735,529 from 574,555 (table in thousands), while revenue rose 23%. Management says marketing spend moves with revenue.",
+    "facts": [
+     "F2",
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "An increase in a product\u2019s revenue is generally met by a corresponding increase in marketing spend"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the earnings release. The cause is not given.",
+    "claim": "The Consumer segment is losing profitability. Q3 revenue of $67.2 million was up 2%, but segment profit fell 16%.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Consumer segment revenue of $67.2 million increased 2% from third quarter 2025, while segment profit declined 16% over the same period."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the earnings release and 10-Q MD&A.",
+    "claim": "The Home segment is growing despite rate headwinds, helped by home equity. Q3 Home revenue was $41.5 million, up 9%. Home Equity revenue was $34.0 million, up 20%. Management says mortgage rates and weak existing-home sales continue to hurt.",
+    "facts": [
+     "P6",
+     "P4"
+    ],
+    "quotes": [
+     "despite ongoing interest rate related headwinds impacting our Home segment",
+     "A shortage of in-the-money refinance borrowers persists given the current higher level of mortgage rates"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A.",
+    "claim": "Macro and rate conditions are a named threat. The Federal Reserve raised the funds rate in September 2026. Management says this and the rise in the 10-year treasury rate could pressure Consumer-segment borrowing demand.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "In September 2026 we saw a shift in the Federal Reserve stance on interest rates as they increased the federal funds rate by 25 basis points and signaled the potential for additional increases"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the 10-K risk factors.",
+    "claim": "Partner disintermediation is a named threat. Partners are not exclusive and can reach consumers directly or through competitors.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "because our businesses do not have exclusive relationships with Network Partners, consumers may obtain loans, insurance and other financial products from these third-party service providers without having to use our marketplaces"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K risk factors and the earnings release safe-harbor language.",
+    "claim": "Dependence on search and online traffic sources, including AI-driven changes, is a named threat. The company also points to its illegal monopolization claims against Google.",
+    "facts": [
+     "P2",
+     "P6"
+    ],
+    "quotes": [
+     "We depend on search engines, online advertising and other online sources to attract visitors to our websites, and if we are unable to attract these visitors and convert them into consumer requests for our Network Partners in a cost-effective manner, our business and financial results may be harmed.",
+     "uncertainties relating to our illegal monopolization claims against Google"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated by the CEO in the release. The benefit is management expectation only.",
+    "claim": "Management is investing in AI features to differentiate the shopping experience. The 10-K also lists AI-enabled disintermediation as a risk to the business.",
+    "facts": [
+     "P6",
+     "P2"
+    ],
+    "quotes": [
+     "This quarter we rolled-out AI features and distribution improvements to our shopping experience across multiple product lines."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the statements and release. Any link to competitive position is inferred and not confirmed.",
+    "claim": "The Q3 loss came from a non-cash goodwill impairment of 98,823 (table in thousands). Goodwill fell to 282,716 from 381,539. The packet gives no reason for the write-down.",
+    "facts": [
+     "F2",
+     "F1",
+     "P6"
+    ],
+    "quotes": [
+     "GAAP net loss of $(72.4) million or $(5.15) per diluted share due to $98.8 million non-cash goodwill charge"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the balance sheet and release.",
+    "claim": "Financial capacity supports staying power. Management voluntarily repaid $60 million of long-term debt in Q3 and plans share repurchases in Q4. Long-term debt was 326,659 against 387,694 at year-end 2025 (table in thousands).",
+    "facts": [
+     "F1",
+     "F3",
+     "P6"
+    ],
+    "quotes": [
+     "we used excess cash to voluntarily repay $60 million of long-term debt during the quarter"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Guidance is stated in the release. The seasonality link is inferred from the 10-K.",
+    "claim": "Guidance points to a lower Q4 than Q3, after the latest quarter's 343.6 million of revenue. Q4 revenue is guided to $315 - $325 million and adjusted EBITDA to $34 - $36 million. The 10-K notes insurance seasonally declines in December.",
+    "facts": [
+     "P6",
+     "P1"
+    ],
+    "quotes": [
+     "Revenue: $315 - $325 million"
+    ],
+    "support": "number_not_listed"
+   }
+  ],
+  "financial_health": [
+   {
+    "basis": "Stated in the 10-Q balance sheet; the interpretation is inferred.",
+    "claim": "Liquidity at 30 Sep 2026 was modest but covered current obligations. Cash was $82,709 (table in thousands), against $81,073 at year-end 2025. Total current assets were 285,375 against total current liabilities of 182,170.",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the balance sheet; the causal link to repayment is inferred from the cash flow statement.",
+    "claim": "Debt fell over the nine months. Long-term debt was 326,659 (table in thousands) against 387,694 at year-end 2025, and the current portion was 3,936 against 3,926. Total liabilities were 551,082 and shareholders' equity was 253,159.",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cash flow statement and the earnings release.",
+    "claim": "The company repaid term loan debt from operating cash. It repaid 62,700 (table in thousands) of term loan in the nine months, and management says it voluntarily repaid $60 million in the third quarter using excess cash. No term loan proceeds were drawn in 2026, against 450,000 in the prior-year period.",
+    "facts": [
+     "F3",
+     "P6"
+    ],
+    "quotes": [
+     "we used excess cash to voluntarily repay $60 million of long-term debt during the quarter"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cash flow statement; no free cash flow figure is printed, so none is computed.",
+    "claim": "Operating cash generation improved. Net cash provided by operating activities was 76,448 (table in thousands) in the nine months against 56,575 a year earlier. Capital expenditures were 8,877 against 9,423.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the income statement and cash flow reconciliation; the quality judgment is inferred.",
+    "claim": "Cash flow was much stronger than the reported loss. The net loss of (45,524) (table in thousands) includes a non-cash goodwill impairment of 98,823 and non-cash compensation of 15,172. The impairment explains the swing from prior-year net income of 6,652.",
+    "facts": [
+     "F2",
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the statements; the persistence and reversal risk are inferred.",
+    "claim": "Working capital supported operating cash flow. Accounts receivable rose, a use of (54,937) (table in thousands). Accounts payable, accrued expenses and other current liabilities were a source of 45,856. Trade payables on the balance sheet rose to 69,433 from 6,735.",
+    "facts": [
+     "F3",
+     "F1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the statements; the explanation is partly inferred.",
+    "claim": "Interest cost fell. Net interest expense was (26,178) (table in thousands) for the nine months against (37,393). It was (9,129) in the third quarter against (17,907). Cash interest paid was 24,223 against 28,424.",
+    "facts": [
+     "F2",
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K MD&A; the current portion is from the 10-Q balance sheet.",
+    "claim": "The debt maturity is distant. The 2025 Facility is a $475.0 million first lien facility made up of a $75 million revolver and a $400.0 million term loan, both maturing August 21, 2030. The 0.50% Convertible Senior Notes were repaid in cash at maturity on July 15, 2025.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "On August 21, 2025, we entered into a $475.0 million first lien term loan facility",
+     "both with maturities of August 21, 2030"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the earnings release; the trade-off is inferred.",
+    "claim": "Cash use after the quarter may compete with deleveraging. Management intends to repurchase shares in the fourth quarter for the first time since 1Q22. Fourth-quarter Adjusted EBITDA guidance is $34 - $36 million, and full-year guidance is $151 - $153 million.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "we intend to repurchase shares during the the fourth quarter for the first time since 1Q22"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A; the effect on cash generation is inferred.",
+    "claim": "Rising interest rates are a stated risk to demand and therefore to future cash generation. The 10-Q says the Federal Reserve raised the federal funds rate by 25 basis points in September 2026 and signaled the potential for additional increases.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "In September 2026 we saw a shift in the Federal Reserve stance on interest rates as they increased the federal funds rate by 25 basis points"
+    ],
+    "support": "supported"
+   }
+  ],
+  "growth_thesis": [
+   {
+    "basis": "Stated in the 10-Q MD&A.",
+    "claim": "Insurance is the main growth driver: nine-month Insurance revenue rose 34% to $666.1 million from $497.3 million, and it is the largest segment.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Revenue from our Insurance segment increased $168.7 million, or 34%, to $666.1 million in the first nine months of 2026 from $497.3 million in the first nine months of 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A. The condition is inferred from the price/volume split.",
+    "claim": "For Insurance growth to continue, carriers must keep paying more per consumer, or volume must recover. In Q3 revenue per consumer rose 36% while volume fell 15%.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "The increase in revenue was due to a 36% increase in revenue earned per consumer, representing $73.9 million of the increase, offset by a 15% decrease in volume, representing $42.5 million of a decrease."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated by management in the 10-Q. The conditional framing is inferred from the 10-K risk factors.",
+    "claim": "Insurance demand depends on carriers' strong auto underwriting results. Management cites them as the reason it remains optimistic about the rest of 2026.",
+    "facts": [
+     "P4",
+     "P2"
+    ],
+    "quotes": [
+     "In our Insurance segment, carriers are broadly experiencing strong automotive underwriting results following multiple quarters of premium increases and stable loss cost trends, and we continue to be optimistic about the remainder of 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K. Its relevance as a condition is inferred.",
+    "claim": "Insurance growth also depends on one partner continuing to spend. Progressive Casualty Insurance alone was 27% of 2025 consolidated revenue, all in Insurance.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "For the year ended December 31, 2025, one Network Partner, Progressive Casualty Insurance, accounted for 27% of total consolidated revenue, all of which was recorded within our Insurance segment."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the earnings release and 10-Q. The condition that home equity must keep offsetting mortgage declines is inferred.",
+    "claim": "Home equity is the driver of Home segment growth. Home Equity revenue was $34.0 million in Q3, up 20% on the prior year, while mortgage products declined.",
+    "facts": [
+     "P6",
+     "P4"
+    ],
+    "quotes": [
+     "Within Home, revenue from Home Equity of $34.0 million increased 20% over prior year.",
+     "primarily due to increases in revenue from our home equity loans, partially offset by decreases in mortgage products."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q. The Q3 segment profit decline is in the earnings release.",
+    "claim": "Consumer is a smaller, slower driver. Nine-month Consumer revenue rose 5%, helped by small business and personal loans and partly offset by credit cards.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Revenue from our Consumer segment increased $9.1 million, or 5%, in the first nine months of 2026 from the first nine months of 2025 primarily due to increases in our small business loans and personal loans, partially offset by a decrease in credit cards."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated by management. It is framed as a condition by inference.",
+    "claim": "Consumer growth needs lender credit appetite and borrower demand to hold. A September 2026 Federal Reserve rate increase and signaled further increases could pressure it.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "In September 2026 we saw a shift in the Federal Reserve stance on interest rates as they increased the federal funds rate by 25 basis points and signaled the potential for additional increases which, with other continuing geopolitical events, could continue to pressure demand for new borrowing in the Consumer segment."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Mechanism stated in the 10-K. The margin comparison is from the earnings release. The condition is inferred.",
+    "claim": "Revenue growth is bought with marketing spend, so it needs marketing efficiency to hold. Nine-month selling and marketing expense rose 28% against revenue growth of 23%, and Q3 variable marketing margin was 28% of revenue versus 30% a year earlier.",
+    "facts": [
+     "P3",
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "An increase in a product\u2019s revenue is generally met by a corresponding increase in marketing spend, and conversely a decrease in a product\u2019s revenue is generally met by a corresponding decrease in marketing spend."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 8-K earnings release outlook.",
+    "claim": "Management guides to continued growth. Full-year 2026 revenue is guided at $1.30 to $1.31 billion and Q4 revenue at $315 - $325 million, against Q3 revenue of $343.6 million.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Revenue of $1.30 to $1.31 billion"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated by the CFO in the earnings release. The link to earnings is inferred.",
+    "claim": "Lower debt service supports earnings growth. Management used excess cash to repay long-term debt and intends to start share repurchases in Q4, which depends on continued cash generation.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Our strong results continue to fortify our balance sheet, as we used excess cash to voluntarily repay $60 million of long-term debt during the quarter to improve free cashflow generation for shareholders going forward."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Management's forward-looking statement in the earnings release. Its effect is not quantified.",
+    "claim": "Management expects new AI features and distribution changes to raise monetization of traffic. This is a stated expectation with no results shown in the evidence.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Successful expansion of these types of features should ultimately improve consumer satisfaction and drive increased monetization of our traffic."
+    ],
+    "support": "supported"
+   }
+  ],
+  "material_events": [
+   {
+    "basis": "stated in the earnings release; the income statement and balance sheet show the same goodwill impairment and the lower goodwill balance. The excerpt does not state the reason for the impairment.",
+    "claim": "In the quarter ended September 30, 2026, LendingTree recorded a non-cash goodwill charge of $98.8 million. The release attributes the GAAP net loss of $(72.4) million to this charge.",
+    "facts": [
+     "P6",
+     "F2"
+    ],
+    "quotes": [
+     "GAAP net loss of $(72.4) million or $(5.15) per diluted share due to $98.8 million non-cash goodwill charge"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the earnings release; the nine-month cash flow statement shows a term loan repayment and a lower long-term debt balance.",
+    "claim": "The CFO said the company used excess cash to voluntarily repay $60 million of long-term debt during the third quarter of 2026.",
+    "facts": [
+     "P6",
+     "F3"
+    ],
+    "quotes": [
+     "we used excess cash to voluntarily repay $60 million of long-term debt during the quarter"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the CFO's comment in the earnings release.",
+    "claim": "Management said in the earnings release that it intends to repurchase shares in the fourth quarter of 2026, the first repurchases since 1Q22.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "we intend to repurchase shares during the the fourth quarter for the first time since 1Q22"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 8-K Item 5.02 filing.",
+    "claim": "An 8-K reports that the General Counsel of LendingTree, LLC is leaving that role. She will then stay on as a non-executive employee giving transition services until March 12, 2027, when her employment ends without cause, and she will receive Tier A severance benefits.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "Heather Novitsky will be leaving her role as General Counsel of LendingTree, LLC"
+    ],
+    "support": "supported"
+   }
+  ],
+  "risks": [
+   {
+    "basis": "The 27% share is stated in P1. The risk mechanism is stated in the P2 risk factor. Any near-term rupture is inferred and not evidenced.",
+    "claim": "One Network Partner, Progressive Casualty Insurance, accounted for 27% of 2025 consolidated revenue, all in the Insurance segment. Losing or cutting back that relationship would hit revenue directly.",
+    "facts": [
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "concentration of customers with large insurance carriers creates exposure to significant budget reductions from these customers that could negatively impact our business;"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The Q3 volume and price split is stated in P4. The reversal risk is inferred from the P2 risk factors.",
+    "claim": "Insurance growth in Q3 2026 came from higher revenue per consumer (up 36%, $73.9 million) while volume fell 15% ($42.5 million). Growth that rests on pricing rather than volume could reverse if carrier demand or pricing normalises.",
+    "facts": [
+     "P4",
+     "P2"
+    ],
+    "quotes": [
+     "The increase in revenue was due to a 36% increase in revenue earned per consumer, representing $73.9 million of the increase, offset by a 15% decrease in volume, representing $42.5 million of a decrease."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P4 and P6. The forward effect is the company's own language and is not quantified.",
+    "claim": "Rising rates pressure the Home and Consumer segments. The Fed raised rates by 25 basis points in September 2026 and signalled more, the monthly average 30-year mortgage rate was 6.9% in September 2026, and Consumer segment profit fell 16% in Q3.",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "In September 2026 we saw a shift in the Federal Reserve stance on interest rates as they increased the federal funds rate by 25 basis points and signaled the potential for additional increases which, with other continuing geopolitical events, could continue to pressure demand for new borrowing in the Consumer segment.",
+     "Consumer segment revenue of $67.2 million increased 2% from third quarter 2025, while segment profit declined 16% over the same period."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "The figures are stated in P6. The causal link to media costs is inferred from the P2 risk factor, and the 10-Q MD&A excerpt does not attribute the margin change.",
+    "claim": "Revenue is growing faster than margin. Q3 2026 revenue rose 12% while variable marketing margin rose only 2%, and variable marketing margin as a share of revenue fell to 28% from 30%. Rising media costs could keep compressing profitability.",
+    "facts": [
+     "P6",
+     "P2"
+    ],
+    "quotes": [
+     "the cost of media may rise at a faster pace than QuoteWizard's monetization of traffic;"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The impairment and balance figures are stated in F1 to F3. The possibility of further charges is inferred, and the evidence does not give the reason for this one.",
+    "claim": "Q3 2026 included a goodwill impairment of 98,823 (table in thousands). It cut goodwill from 381,539 to 282,716 and drove a Q3 net loss. Remaining goodwill is still large relative to equity of 253,159, so further impairments are possible if conditions worsen.",
+    "facts": [
+     "F1",
+     "F2",
+     "F3",
+     "P6"
+    ],
+    "quotes": [
+     "due to $98.8 million non-cash goodwill charge"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The balances are stated in F1. The stress scenario is inferred, and the evidence shows deleveraging rather than distress.",
+    "claim": "The company carries meaningful debt against modest cash. Long-term debt was 326,659 plus a current portion of 3,936, against cash of 82,709 (table in thousands). The risk is limited by repayments and a maturity several years out.",
+    "facts": [
+     "F1",
+     "F3",
+     "P3"
+    ],
+    "quotes": [
+     "both with maturities of August 21, 2030"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The litigation expense is stated in P3. Future regulatory action is a general risk, and no specific pending action is evidenced.",
+    "claim": "Litigation and regulatory exposure remain. The company recorded $15.2 million of Mantha litigation contingencies in 2025 and $3.8 million in 2024, and it operates in heavily regulated lending and insurance lead-generation markets.",
+    "facts": [
+     "P3",
+     "P1",
+     "F2"
+    ],
+    "quotes": [
+     "In 2025 and 2024, we incurred $15.2 million and $3.8 million, respectively, of expenses for litigation contingencies due to the Mantha litigation."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The dependency is stated in P2 and P3. The harm is a risk-factor possibility, not an observed result.",
+    "claim": "The business depends on search engines and online advertising for traffic, and AI overviews and AI-driven disintermediation are named risks. Changes in how search surfaces its sites could raise acquisition costs or cut traffic.",
+    "facts": [
+     "P2",
+     "P3",
+     "P6"
+    ],
+    "quotes": [
+     "We depend on search engines, online advertising and other online sources to attract visitors to our websites, and if we are unable to attract these visitors and convert them into consumer requests for our Network Partners in a cost-effective manner, our business and financial results may be harmed."
+    ],
+    "support": "supported"
+   }
+  ],
+  "thesis_change": [],
+  "unresolved_questions": [
+   {
+    "basis": "The charge and the balance sheet change are stated in the cited items. The cause is not stated in any provided item, so the question is inferred.",
+    "claim": "What triggered the goodwill impairment of 98,823 (table in thousands), which reporting unit it relates to, and what it implies about expected cash flows? Goodwill fell from 381,539 to 282,716 (table in thousands) while revenue grew.",
+    "facts": [
+     "F1",
+     "F2",
+     "P6"
+    ],
+    "quotes": [
+     "GAAP net loss of $(72.4) million or $(5.15) per diluted share due to $98.8 million non-cash goodwill charge"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The figures are stated in the cited items. Whether the mix shift persists is inferred from the change in direction between the quarter and the nine months.",
+    "claim": "Is the third-quarter Insurance revenue growth durable when it came from higher revenue per consumer while volume fell? Revenue per consumer rose 36% and volume fell 15%. Progressive was 27% of 2025 consolidated revenue, so the question includes partner concentration.",
+    "facts": [
+     "P4",
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "offset by a 15% decrease in volume, representing $42.5 million of a decrease"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The figures are stated in the cited items. The cause is not given in the visible text.",
+    "claim": "Why did Consumer segment profit fall 16% on revenue growth of only 2%, and does the 44% margin (against 53% a year earlier) reflect a lasting cost or mix change?",
+    "facts": [
+     "P6",
+     "P4"
+    ],
+    "quotes": [
+     "Consumer segment revenue of $67.2 million increased 2% from third quarter 2025, while segment profit declined 16% over the same period."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The macro statements are in P4. Their effect on future results is inferred and not quantified.",
+    "claim": "How much will the Federal Reserve rate increase and the highest treasury rate in decades hurt Home and Consumer demand? The filing says further increases could pressure new borrowing in the Consumer segment.",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "signaled the potential for additional increases"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The guidance and third-quarter revenue are stated. The explanation is inferred and not given by management in the provided items.",
+    "claim": "Why is fourth-quarter revenue guided to $315 - $325 million, below the third quarter's $343.6 million? Is it Insurance seasonality (the 10-K notes a December decline), caution about carrier demand, or something else?",
+    "facts": [
+     "P6",
+     "P1"
+    ],
+    "quotes": [
+     "Revenue: $315 - $325 million"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The figures are stated in the cited items. The split between one-off and run-rate effects is inferred.",
+    "claim": "How much of the drop in interest expense is run-rate rather than the absence of a one-off loss in the prior-year period? Quarterly net interest expense was 9,129 against 17,907 (table in thousands). The 2025 refinancing had a loss of $7.9 million, and the company repaid debt in 2026. Remaining long-term debt is 326,659 plus a current portion of 3,936 (table in thousands).",
+    "facts": [
+     "F1",
+     "F2",
+     "P3",
+     "P6"
+    ],
+    "quotes": [
+     "we recognized a loss on the extinguishment of $7.9 million",
+     "we used excess cash to voluntarily repay $60 million of long-term debt during the quarter"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "The intent is stated in the release. The size and authorization are not given in any provided item.",
+    "claim": "How large will the planned share repurchase be, what authorization supports it, and how will it be funded given the debt repayment and 82,709 (table in thousands) of cash?",
+    "facts": [
+     "P6",
+     "F1"
+    ],
+    "quotes": [
+     "we intend to repurchase shares during the the fourth quarter for the first time since 1Q22"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The balances are stated. The cause is inferred and not stated.",
+    "claim": "Are the jump in accounts payable and the rise in accounts receivable seasonal timing, or a change in payment terms and marketing spend? Payables went from 6,735 to 69,433 and receivables from 110,582 to 165,004 (table in thousands).",
+    "facts": [
+     "F1",
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "The existence of the matters is stated. Their outcomes and amounts are not given in the provided items.",
+    "claim": "What are the status and potential size of the litigation exposures (Mantha) and of the Google monopolization claims, which the company says could bring a recovery?",
+    "facts": [
+     "P3",
+     "P6",
+     "F1"
+    ],
+    "quotes": [
+     "uncertainties relating to our illegal monopolization claims against Google, including the timing, amount and likelihood of recovery"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The amounts are stated. The tax treatment of the impairment is inferred and not disclosed in the provided items.",
+    "claim": "Why is the third-quarter tax benefit of 6,033 small relative to the pre-tax loss of 78,397 (table in thousands)? Is the goodwill impairment largely non-deductible, and how realizable are deferred tax assets of 120,939 (table in thousands), given the 2025 valuation allowance release?",
+    "facts": [
+     "F2",
+     "F1",
+     "P3"
+    ],
+    "quotes": [],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "The departure is stated. Any link to other matters is speculation and not supported by the item.",
+    "claim": "Is the General Counsel's departure connected to the company's litigation or compliance matters, or is it routine, and who will succeed her?",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "Heather Novitsky will be leaving her role as General Counsel of LendingTree, LLC"
+    ],
+    "support": "supported"
+   }
+  ]
+ },
+ "ticker": "TREE",
+ "under_review": null,
+ "upside": -0.24038230978014063,
+ "valuation": null,
+ "value_base": 30.065517033240162,
+ "value_bear": 19.939929702412186,
+ "value_bull": 56.61293684255327,
+ "value_per_filed_share": {
+  "base": 30.065517033240162,
+  "bear": 19.939929702412186,
+  "bull": 56.61293684255327
+ },
+ "valued": true,
+ "verdict": "AVOID",
+ "verdict_reason": "expected return -5.3 points a year against the required return over 3 years"
+}
