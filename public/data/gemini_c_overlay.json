@@ -2,10 +2,10 @@
  "count": 292,
  "effort": "high",
  "fill_complete": true,
- "generated_at": "2026-12-15T05:47:53Z",
+ "generated_at": "2026-12-15T07:23:01Z",
  "list_covered": 159,
  "list_names": 159,
- "model": "gemini-4-hydrogen-high",
+ "model": "claude-sonnet-5-5",
  "note": "Gemini reading of SEC filings in the place of the local model; values per share from code using Gemini's choices, where both seeds agree. Paper only, not investment advice.",
  "schema": "gemini_c_site_v1",
  "tickers": {
@@ -2655,65 +2655,90 @@
    "verdict_reason": "too little filed history (fewer than 3 fiscal years, or no revenue in SEC's company facts)"
   },
   "BTSG": {
-   "alpha_pts": -9.484146047607291,
+   "alpha_pts": -23.71987871551428,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-10-30T12:45:43.000Z",
     "accepted_utc": "2026-10-30T16:45:43Z",
     "accession": "0001865782-26-000012",
-    "decision_time": "2026-12-12T22:36:21Z",
+    "decision_time": "2026-12-15T03:25:49Z",
     "form": "10-Q",
     "period": "2026-09-30"
    },
-   "claims": 88,
-   "claims_supported": 84,
-   "date": "2026-12-12T22:36:21Z",
+   "claims": 59,
+   "claims_supported": 56,
+   "date": "2026-12-15T03:25:49Z",
    "decided": {
     "method": "decided.v1",
-    "version": "decided.v3.1 2026-11-20 WO_NC10a"
+    "version": "decided.v3.4 2026-12-15 DA1+B3"
    },
-   "equity_value": 9308519470.189323,
+   "equity_value": 6381705560.791107,
    "family": "operating",
-   "far_from_price": false,
+   "far_from_price": true,
    "filed_shares": 198984612.0,
    "flags": [
-    "BrightSpring completed the divestiture of its Community Living business to National Mentor Holding, Inc. under a purchase agreement for $835 million, receiving proceeds of 810,908 (table in thousands).",
-    "BrightSpring repurchased 1,500,000 shares of common stock in connection with the secondary offering.",
-    "BrightSpring repurchased shares of common stock with a cash outflow of (120,000) (table in thousands)."
+    "BrightSpring completed the sale of its Community Living business. This business is now reported as discontinued operations. The nine-month cash flow statement shows cash proceeds from the sale of 810,908 (table in thousands).",
+    "The company published its third-quarter 2026 results and raised full-year 2026 guidance. Revenue is now guided to $15,900 million to $16,125 million and Adjusted EBITDA to $850 million to $860 million. Guidance excludes the Community Living business and any future closed acquisitions."
    ],
    "in_code_book": false,
-   "ke": 0.08163401296473219,
+   "ke": 0.10413042409678536,
    "market_cap_at_publish": 13646365391,
-   "model": "gemini-4-hydrogen-high",
+   "model": "claude-sonnet-5-5",
    "news_count": 0,
    "no_value_reason": null,
    "pending_offer": null,
    "price_at_publish": 68.58,
    "qwen_book": null,
-   "rate_band_verdicts": null,
+   "rate": {
+    "beta": {
+     "beta_own": 0.9805195052063161,
+     "beta_se": 0.05998013808318288,
+     "beta_used": 0.9700045851481689,
+     "beta_used_unclamped": 0.9700045851481689,
+     "days": 723,
+     "first_day": "2024-01-29",
+     "last_day": "2026-12-14",
+     "sector_loading": 0.67773,
+     "source": "own_vasicek",
+     "tau2": 0.1,
+     "ticker": "BTSG",
+     "version": "m3q.beta.v3",
+     "weight_own": 0.9652731687282801,
+     "why": null
+    },
+    "closure_erp": 0.057041404694322756,
+    "ke": 0.10413042409678536,
+    "loading_adjusted": 0.67773,
+    "rf": 0.0488,
+    "version": "m3q.coe.v4"
+   },
+   "rate_band_verdicts": {
+    "high": "AVOID",
+    "low": "AVOID"
+   },
    "release_truncated": [],
-   "screener_commit": "afb691b1ebe42158b57548370643e333316e51c1",
+   "screener_commit": "09574b81d8cc9ac87692339a29d2d0fb0f64815f",
    "seed_base": {
-    "1000": 43.674207935192996,
-    "3000": 49.88598625901257
+    "1000": 31.916607183672543,
+    "3000": 32.22609708524959
    },
    "seeds_agree": true,
    "share_unit_note": null,
-   "source": "screener list refresh",
+   "source": "on request (method_changed)",
    "under_review": null,
-   "upside": -0.3178755512197817,
-   "value_base": 46.78009709710278,
-   "value_bear": 25.958517765032404,
-   "value_bull": 88.78358295512484,
+   "upside": -0.5323512614575053,
+   "value_base": 32.071352134461065,
+   "value_bear": 22.691048237658414,
+   "value_bull": 45.95182206263752,
    "value_per_filed_share": {
-    "base": 46.78009709710278,
-    "bear": 25.958517765032404,
-    "bull": 88.78358295512484
+    "base": 32.071352134461065,
+    "bear": 22.691048237658414,
+    "bull": 45.95182206263752
    },
    "valued": true,
    "verdict": "AVOID",
-   "verdict_depends_on_rate": null,
-   "verdict_reason": "expected return -9.5 points a year against the required return over 3 years"
+   "verdict_depends_on_rate": false,
+   "verdict_reason": "expected return -23.7 points a year against the required return over 3 years"
   },
   "BUD": {
    "alpha_pts": 19.76764676592675,
