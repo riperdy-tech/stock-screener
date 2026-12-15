@@ -1,9 +1,9 @@
 {
- "count": 290,
+ "count": 291,
  "effort": "high",
  "fill_complete": false,
- "generated_at": "2026-12-15T00:52:51Z",
- "list_covered": 157,
+ "generated_at": "2026-12-15T01:03:05Z",
+ "list_covered": 158,
  "list_names": 159,
  "model": "gemini-4-hydrogen-high",
  "note": "Gemini reading of SEC filings in the place of the local model; values per share from code using Gemini's choices, where both seeds agree. Paper only, not investment advice.",
@@ -9866,6 +9866,80 @@
    "verdict": "NO_CALL",
    "verdict_reason": "preferred stock is not filed for every year needed"
   },
+  "MGNI": {
+   "alpha_pts": null,
+   "analysis": "complete",
+   "based_on": {
+    "accepted": "2026-11-04T21:29:02.000Z",
+    "accepted_utc": "2026-11-05T02:29:02Z",
+    "accession": "0001595974-26-000041",
+    "decision_time": "2026-12-15T00:53:14Z",
+    "form": "10-Q",
+    "period": "2026-09-30"
+   },
+   "claims": 87,
+   "claims_supported": 82,
+   "date": "2026-12-15T00:53:14Z",
+   "family": "operating",
+   "flags": [
+    "Magnite repaid its Convertible Senior Notes with a cash outflow of (205,067) (table in thousands), reducing current debt from 208,447 to 3,632 (table in thousands).",
+    "Magnite raised its full-year 2026 expectations for Contribution ex-TAC growth to approximately 17%, Adjusted EBITDA growth to approximately 30%, Adjusted EBITDA margin to approximately 38.5%, and free cash flow growth to above 60%.",
+    "Magnite filed an antitrust lawsuit against Google LLC in the U.S. District Court of the Eastern District of Virginia seeking damages and other remedies."
+   ],
+   "in_code_book": false,
+   "ke": null,
+   "loss_record": {
+    "cause": "operating_losses",
+    "explanation": "From 2020 through 2023, Magnite's continuing operations lost money before interest and taxes, with operating losses widening from $54,234 thousand in 2020 to $155,009 thousand in 2023 as operating expenses exceeded revenue. Operating income turned positive only in 2024 ($51,087 thousand) and 2025 ($97,601 thousand) after certain acquired intangible assets became fully amortized in the third quarter of 2023.",
+    "label": "the continuing operations themselves lose money",
+    "loss_year_notes": [],
+    "loss_years_read": [
+     {
+      "accession": "0001595974-24-000014",
+      "form": "10-K",
+      "id": "L1",
+      "period": "2023-12-31"
+     },
+     {
+      "accession": "0001595974-23-000010",
+      "form": "10-K",
+      "id": "L2",
+      "period": "2022-12-31"
+     }
+    ],
+    "quotes": [
+     {
+      "id": "L2",
+      "quote": "Loss from operations | (112,784) | (81,070) | (54,234) | (39)% | (49)%"
+     },
+     {
+      "id": "L1",
+      "quote": "Loss from operations | (155,009) | (112,784) | (81,070) | 37% | 39%"
+     },
+     {
+      "id": "P3",
+      "quote": "Income (loss) from operations | 97,601 | 51,087 | (155,009) | 91% | NM"
+     },
+     {
+      "id": "P3",
+      "quote": "Cost of revenue decreased $151.1 million, or 37%, for the year ended December 31, 2024 compared to the prior year, primarily due to decreases of $164.4 million in depreciation and amortization, which was primarily driven by certain acquired intangible assets becoming fully amortized in the third quarter of 2023."
+     }
+    ],
+    "version": "why_losses.v2 2026-12-06 loss years"
+   },
+   "model": "gemini-4-hydrogen-high",
+   "news_count": 0,
+   "no_value_reason": "the filings show the continuing operations themselves losing money, so no value is given",
+   "pending_offer": null,
+   "qwen_book": null,
+   "release_truncated": [],
+   "screener_commit": "09574b81d8cc9ac87692339a29d2d0fb0f64815f",
+   "source": "screener list refresh",
+   "under_review": null,
+   "valued": false,
+   "verdict": "NO_CALL",
+   "verdict_reason": "the filings show the continuing operations themselves losing money, so no value is given"
+  },
   "MHO": {
    "alpha_pts": 18.797059556661846,
    "analysis": "complete",
@@ -17380,7 +17454,7 @@
  "verdict_counts": {
   "AVOID": 91,
   "BUY": 68,
-  "NO_CALL": 106,
+  "NO_CALL": 107,
   "WATCH": 25
  },
  "verdict_rule": "Expected value = the bear, base and bull values weighted by the valuation's probabilities. BUY: its return over 3 years is 4 points a year or more above the required return, in both runs. WATCH: above zero. AVOID: zero or less. NO_CALL: not valued."
