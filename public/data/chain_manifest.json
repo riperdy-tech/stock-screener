@@ -1,19 +1,19 @@
 {
   "counts": {
-    "stocks": 7087
+    "stocks": 7090
   },
   "fetch_run": {
-    "newest_last_updated_age_days": 0.49,
-    "processed": 6521,
-    "refreshed": 6521,
-    "scan_logged_at": "2026-12-16 00:57:48",
+    "newest_last_updated_age_days": 0.01,
+    "processed": 6525,
+    "refreshed": 6525,
+    "scan_logged_at": "2026-12-17 00:55:21",
     "skipped": 0,
     "skipped_share": 0.0
   },
-  "finished_at": "2026-12-16T03:37:36Z",
+  "finished_at": "2026-12-16T16:18:09Z",
   "invariants": [
     {
-      "detail": "newest row Last_Updated is 0.5 days old (max 8)",
+      "detail": "newest row Last_Updated is 0.0 days old (max 8)",
       "level": "soft",
       "name": "stocks_json_fresh",
       "ok": true
@@ -25,7 +25,7 @@
       "ok": false
     },
     {
-      "detail": "last scan (2026-12-16 00:57:48) refreshed 6521, skipped 0 of 6521 (0.0%, max 8%)",
+      "detail": "last scan (2026-12-17 00:55:21) refreshed 6525, skipped 0 of 6525 (0.0%, max 8%)",
       "level": "hard",
       "name": "fetch_skipped_share",
       "ok": true
@@ -37,13 +37,13 @@
       "ok": true
     },
     {
-      "detail": "universe 7087 -> 7087 (0.0% drift, max 10%)",
+      "detail": "universe 7087 -> 7090 (0.0% drift, max 10%)",
       "level": "soft",
       "name": "universe_drift",
       "ok": true
     },
     {
-      "detail": "7087/7087 stocks carry reverse object (100.0%, min 90%)",
+      "detail": "7090/7090 stocks carry reverse object (100.0%, min 90%)",
       "level": "hard",
       "name": "reverse_coverage",
       "ok": true
@@ -61,7 +61,7 @@
       "ok": true
     },
     {
-      "detail": "2751 stocks carry a Factor Lab score (min 500)",
+      "detail": "2744 stocks carry a Factor Lab score (min 500)",
       "level": "hard",
       "name": "factor_scored",
       "ok": true
@@ -85,7 +85,7 @@
       "ok": true
     },
     {
-      "detail": "2726/2751 scored names carry momentum (99.1%, min 95.0%)",
+      "detail": "2719/2744 scored names carry momentum (99.1%, min 95.0%)",
       "level": "soft",
       "name": "momentum_coverage",
       "ok": true
@@ -97,13 +97,13 @@
       "ok": true
     },
     {
-      "detail": "151 reverse-DCF models built",
+      "detail": "150 reverse-DCF models built",
       "level": "soft",
       "name": "valuation_models",
       "ok": true
     },
     {
-      "detail": "paper ledger latest row 2026-12-14 (expect >= price session 2026-12-14)",
+      "detail": "paper ledger latest row 2026-12-15 (expect >= price session 2026-12-15)",
       "level": "soft",
       "name": "paper_ledger_updated",
       "ok": true
@@ -116,61 +116,61 @@
     }
   ],
   "ok": true,
-  "price_asof": "2026-12-14",
-  "run_id": "20261216T033634Z",
+  "price_asof": "2026-12-15",
+  "run_id": "20261216T161506Z",
   "steps": [
     {
-      "duration_s": 2.5,
+      "duration_s": 6.2,
       "name": "fetch_macro_state",
       "returncode": 0
     },
     {
-      "duration_s": 2.2,
+      "duration_s": 48.1,
       "name": "score_reverse",
       "returncode": 0
     },
     {
-      "duration_s": 1.0,
+      "duration_s": 1.1,
       "name": "filter_tier1_hygiene",
       "returncode": 0
     },
     {
-      "duration_s": 22.1,
+      "duration_s": 42.8,
       "name": "build_daily_price_history",
       "returncode": 0
     },
     {
-      "duration_s": 0.4,
+      "duration_s": 0.5,
       "name": "build_stock_driver_flags",
       "returncode": 0
     },
     {
-      "duration_s": 0.6,
+      "duration_s": 0.7,
       "name": "build_momentum_state",
       "returncode": 0
     },
     {
-      "duration_s": 2.6,
+      "duration_s": 7.3,
       "name": "score_factors_dual_door",
       "returncode": 0
     },
     {
-      "duration_s": 0.9,
+      "duration_s": 66.9,
       "name": "fetch_analyst_targets",
       "returncode": 0
     },
     {
-      "duration_s": 0.9,
+      "duration_s": 0.8,
       "name": "build_valuation_models",
       "returncode": 0
     },
     {
-      "duration_s": 0.0,
+      "duration_s": 0.4,
       "name": "build_macro_events",
       "returncode": 0
     },
     {
-      "duration_s": 28.1,
+      "duration_s": 7.2,
       "name": "track_paper_portfolios",
       "returncode": 0
     }

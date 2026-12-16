@@ -1,20 +1,6 @@
 {
  "alerts": [
   {
-   "date": "2026-12-07",
-   "detail": "gemini_overlay.json missing or empty",
-   "kind": "held",
-   "scope": "rn_gemini",
-   "severity": "error"
-  },
-  {
-   "date": "2026-12-07",
-   "detail": "deferred: ['PYPL', 'SM']",
-   "kind": "underfunded",
-   "scope": "ai_book",
-   "severity": "warn"
-  },
-  {
    "date": "2026-12-08",
    "detail": "gemini_overlay.json missing or empty",
    "kind": "held",
@@ -76,6 +62,41 @@
    "kind": "underfunded",
    "scope": "ai_book",
    "severity": "warn"
+  },
+  {
+   "date": "2026-12-15",
+   "detail": "stocks.json snapshot 2026-12-16 > as_of 2026-12-15",
+   "kind": "snapshot_ahead",
+   "scope": "prices",
+   "severity": "error"
+  },
+  {
+   "date": "2026-12-15",
+   "detail": "gemini_overlay.json missing or empty",
+   "kind": "held",
+   "scope": "rn_gemini",
+   "severity": "error"
+  },
+  {
+   "date": "2026-12-15",
+   "detail": "deferred: ['WTM']",
+   "kind": "underfunded",
+   "scope": "rn_opus",
+   "severity": "warn"
+  },
+  {
+   "date": "2026-12-15",
+   "detail": "carried: ['APLE']",
+   "kind": "unevaluated_held",
+   "scope": "rn_opus",
+   "severity": "info"
+  },
+  {
+   "date": "2026-12-15",
+   "detail": "carried: ['APLE']",
+   "kind": "unevaluated_held",
+   "scope": "rn_opus_watch",
+   "severity": "info"
   }
  ],
  "config": {
@@ -94,11 +115,11 @@
   "start_nav": 100.0
  },
  "health": {
-  "factor_checked_at": "2026-12-14",
-  "factor_scored_count": 2752
+  "factor_checked_at": "2026-12-15",
+  "factor_scored_count": 2744
  },
  "inception": "2026-06-12",
- "last_updated": "2026-12-16T03:37:29Z",
+ "last_updated": "2026-12-16T16:18:04Z",
  "ledgers": {
   "ai_book": {
    "closed": [
@@ -244,9 +265,31 @@
      "post_exit_return_pct": null,
      "return_pct": 26.79,
      "ticker": "BNED"
+    },
+    {
+     "entry_date": "2026-12-11",
+     "entry_price": 19.86,
+     "exit_date": "2026-12-15",
+     "exit_price": 18.93,
+     "hold_days": 4,
+     "post_exit_days": null,
+     "post_exit_return_pct": null,
+     "return_pct": -4.92,
+     "ticker": "APLE"
+    },
+    {
+     "entry_date": "2026-11-27",
+     "entry_price": 72.85,
+     "exit_date": "2026-12-15",
+     "exit_price": 77.89,
+     "hold_days": 18,
+     "post_exit_days": null,
+     "post_exit_return_pct": null,
+     "return_pct": 6.65,
+     "ticker": "GMED"
     }
    ],
-   "current_date": "2026-12-14",
+   "current_date": "2026-12-15",
    "exit_pending": {
     "APLE": "2026-12-14",
     "BNED": "2026-12-10",
@@ -259,84 +302,87 @@
     "UVE": "2026-12-07"
    },
    "last_marks": {
-    "ALL": 249.8,
-    "AMPH": 28.98,
-    "ANIP": 72.95,
-    "APLE": 19.22,
-    "ARLP": 22.79,
-    "BBWI": 15.69,
-    "BFH": 83.2,
-    "BLBD": 37.75,
-    "BLMN": 10.61,
+    "ALL": 246.67,
+    "AMPH": 28.67,
+    "ANIP": 70.33,
+    "APLE": 18.93,
+    "ARLP": 22.17,
+    "BBWI": 14.95,
+    "BFH": 80.44,
+    "BLBD": 38.13,
+    "BLMN": 9.63,
     "BNED": 15.85,
-    "BUD": 76.38,
-    "BWLP": 21.24,
-    "CAAP": 23.31,
-    "CCSI": 39.01,
-    "CE": 41.56,
-    "CENT": 35.39,
+    "BUD": 76.82,
+    "BWLP": 20.81,
+    "CAAP": 23.56,
+    "CCSI": 37.16,
+    "CE": 40.46,
+    "CENT": 35.46,
     "CENTA": 31.04,
-    "CF": 108.24,
-    "CMCSA": 26.11,
+    "CF": 106.04,
+    "CMCSA": 25.79,
+    "CROX": 142.13,
     "CRTO": 19.76,
-    "CTVA": 7.77,
-    "CWEN": 31.55,
-    "CWK": 12.55,
-    "CXW": 31.38,
-    "DAC": 143.61,
-    "DAR": 46.96,
-    "DVA": 161.13,
-    "DXC": 14.32,
-    "ECPG": 99.9,
-    "EEFT": 68.67,
+    "CTVA": 7.65,
+    "CWEN": 31.48,
+    "CWK": 12.37,
+    "CXW": 30.3,
+    "DAC": 138.76,
+    "DAR": 46.33,
+    "DVA": 157.44,
+    "DXC": 13.82,
+    "ECPG": 97.27,
+    "EEFT": 65.74,
     "EFOR": 38.77,
     "EFXT": 21.19,
-    "FSM": 8.15,
-    "GASS": 6.8,
-    "GMED": 77.98,
-    "GSL": 39.87,
-    "HG": 35.23,
-    "HOG": 28.15,
-    "HRMY": 34.75,
-    "HRTG": 30.43,
-    "IRWD": 5.93,
-    "KFY": 67.92,
-    "KINS": 19.68,
-    "KMT": 23.91,
-    "KSS": 22.75,
-    "LPG": 44.96,
-    "LW": 50.53,
-    "MHO": 121.0,
-    "MRX": 61.13,
-    "MTCH": 42.29,
-    "OMF": 52.96,
-    "OPY": 81.62,
-    "OVV": 54.63,
-    "PMTS": 25.6,
-    "PRG": 43.43,
-    "PRI": 262.25,
-    "PTCT": 61.19,
-    "PYPL": 54.39,
-    "RNR": 321.14,
-    "SBH": 17.59,
-    "SFD": 18.68,
-    "SIRI": 31.84,
-    "SM": 26.78,
+    "FSM": 8.2,
+    "GASS": 6.61,
+    "GMED": 77.89,
+    "GSL": 38.59,
+    "HG": 34.75,
+    "HOG": 27.12,
+    "HRMY": 35.48,
+    "HRTG": 29.89,
+    "IRWD": 6.06,
+    "KFY": 65.71,
+    "KINS": 19.36,
+    "KMT": 23.5,
+    "KSS": 21.01,
+    "LPG": 42.9,
+    "LW": 49.88,
+    "MA": 639.88,
+    "MHO": 116.71,
+    "MRX": 59.76,
+    "MTCH": 41.54,
+    "OMF": 51.38,
+    "OPY": 79.78,
+    "OVV": 52.42,
+    "PMTS": 25.55,
+    "PRG": 42.74,
+    "PRI": 254.66,
+    "PTCT": 60.62,
+    "PYPL": 53.05,
+    "RNR": 316.89,
+    "SBH": 16.78,
+    "SFD": 18.25,
+    "SIRI": 31.31,
+    "SM": 26.28,
     "SNDK": 102.46,
-    "SPH": 17.23,
-    "TASK": 9.58,
-    "TGT": 162.87,
-    "TRMD": 33.31,
-    "TTAM": 9.87,
-    "TX": 49.29,
-    "UGI": 31.86,
+    "SPH": 17.19,
+    "TASK": 9.32,
+    "TGT": 158.61,
+    "TRMD": 33.56,
+    "TTAM": 9.5,
+    "TX": 48.72,
+    "UGI": 31.07,
     "UVE": 47.6,
-    "VEON": 77.25,
-    "VG": 10.53,
-    "VITL": 8.84,
-    "WNC": 10.14,
-    "WSE": 11.75,
-    "YALA": 5.75
+    "VEON": 72.73,
+    "VG": 10.15,
+    "VITL": 9.1,
+    "WNC": 9.52,
+    "WSE": 11.6,
+    "WTM": 1958.9301,
+    "YALA": 5.7
    },
    "nav_series": [
     {
@@ -597,355 +643,30 @@
      "nav": 95.7615,
      "price_session": "2026-12-14",
      "stale_marks": []
+    },
+    {
+     "bench": 256.57,
+     "benches": {
+      "AGG": 96.47,
+      "DRAM": 38.5,
+      "IWM": 256.57,
+      "QQQ": 626.53,
+      "SOXL": 30.14,
+      "SOXX": 128.4,
+      "SPY": 688.57
+     },
+     "date": "2026-12-15",
+     "market_state": {
+      "as_of": "2026-12-15",
+      "driver": "sector_led:information_technology",
+      "step": "stress"
+     },
+     "nav": 93.6645,
+     "price_session": "2026-12-15",
+     "stale_marks": []
     }
    ],
    "prev_day_state": {
-    "cash": 0.0,
-    "holdings": {
-     "AMPH": {
-      "entry_date": "2026-11-27",
-      "entry_price": 30.2,
-      "shares": 0.04905903482111253
-     },
-     "ANIP": {
-      "entry_date": "2026-11-27",
-      "entry_price": 70.47,
-      "shares": 0.02010934694647583
-     },
-     "APLE": {
-      "entry_date": "2026-12-11",
-      "entry_price": 19.86,
-      "shares": 0.07140868590347692
-     },
-     "ARLP": {
-      "entry_date": "2026-11-27",
-      "entry_price": 23.15,
-      "shares": 0.06355524493141891
-     },
-     "BBWI": {
-      "entry_date": "2026-12-02",
-      "entry_price": 18.0,
-      "shares": 0.08952964918865497
-     },
-     "BFH": {
-      "entry_date": "2026-11-27",
-      "entry_price": 94.17,
-      "shares": 0.016797386922446138
-     },
-     "BLBD": {
-      "entry_date": "2026-11-27",
-      "entry_price": 56.98,
-      "shares": 0.028698594272364767
-     },
-     "BLMN": {
-      "entry_date": "2026-12-03",
-      "entry_price": 11.13,
-      "shares": 0.1421730829115841
-     },
-     "BUD": {
-      "entry_date": "2026-11-27",
-      "entry_price": 78.46,
-      "shares": 0.01861635235191621
-     },
-     "BWLP": {
-      "entry_date": "2026-12-03",
-      "entry_price": 23.44,
-      "shares": 0.06424450199348582
-     },
-     "CAAP": {
-      "entry_date": "2026-11-27",
-      "entry_price": 23.0,
-      "shares": 0.05966138603087877
-     },
-     "CCSI": {
-      "entry_date": "2026-11-27",
-      "entry_price": 41.66,
-      "shares": 0.03512180901966011
-     },
-     "CE": {
-      "entry_date": "2026-11-27",
-      "entry_price": 46.6,
-      "shares": 0.034151593300884964
-     },
-     "CENT": {
-      "entry_date": "2026-11-27",
-      "entry_price": 37.23,
-      "shares": 0.04055136420752541
-     },
-     "CF": {
-      "entry_date": "2026-11-27",
-      "entry_price": 119.5,
-      "shares": 0.013283479670333933
-     },
-     "CMCSA": {
-      "entry_date": "2026-11-27",
-      "entry_price": 26.08,
-      "shares": 0.05409934661780216
-     },
-     "CTVA": {
-      "entry_date": "2026-11-27",
-      "entry_price": 8.26,
-      "shares": 0.18344913924075368
-     },
-     "CWEN": {
-      "entry_date": "2026-11-27",
-      "entry_price": 30.69,
-      "shares": 0.04617508376472365
-     },
-     "CWK": {
-      "entry_date": "2026-11-27",
-      "entry_price": 14.32,
-      "shares": 0.10689705482073993
-     },
-     "CXW": {
-      "entry_date": "2026-11-27",
-      "entry_price": 30.3,
-      "shares": 0.045612153645038206
-     },
-     "DAC": {
-      "entry_date": "2026-12-07",
-      "entry_price": 151.41,
-      "shares": 0.009606938503384288
-     },
-     "DAR": {
-      "entry_date": "2026-11-27",
-      "entry_price": 48.89,
-      "shares": 0.03021102484309054
-     },
-     "DVA": {
-      "entry_date": "2026-11-27",
-      "entry_price": 164.49,
-      "shares": 0.0088575841325515
-     },
-     "DXC": {
-      "entry_date": "2026-11-27",
-      "entry_price": 15.23,
-      "shares": 0.09751240254566812
-     },
-     "ECPG": {
-      "entry_date": "2026-11-27",
-      "entry_price": 103.69,
-      "shares": 0.014077936717653639
-     },
-     "EEFT": {
-      "entry_date": "2026-11-27",
-      "entry_price": 71.76,
-      "shares": 0.020935515080486543
-     },
-     "FSM": {
-      "entry_date": "2026-12-07",
-      "entry_price": 8.79,
-      "shares": 0.16965761683959915
-     },
-     "GASS": {
-      "entry_date": "2026-11-27",
-      "entry_price": 7.22,
-      "shares": 0.20456558692314258
-     },
-     "GMED": {
-      "entry_date": "2026-11-27",
-      "entry_price": 72.85,
-      "shares": 0.019324871946660882
-     },
-     "GSL": {
-      "entry_date": "2026-11-27",
-      "entry_price": 40.17,
-      "shares": 0.03470175321249307
-     },
-     "HG": {
-      "entry_date": "2026-11-27",
-      "entry_price": 38.8,
-      "shares": 0.040298492888771
-     },
-     "HOG": {
-      "entry_date": "2026-11-27",
-      "entry_price": 35.05,
-      "shares": 0.04665466195832652
-     },
-     "HRMY": {
-      "entry_date": "2026-11-27",
-      "entry_price": 35.5,
-      "shares": 0.04131737370287245
-     },
-     "HRTG": {
-      "entry_date": "2026-11-27",
-      "entry_price": 31.36,
-      "shares": 0.047249279797801295
-     },
-     "IRWD": {
-      "entry_date": "2026-12-04",
-      "entry_price": 6.07,
-      "shares": 0.24303091095997284
-     },
-     "KFY": {
-      "entry_date": "2026-11-27",
-      "entry_price": 75.26,
-      "shares": 0.021191397065372496
-     },
-     "KMT": {
-      "entry_date": "2026-11-27",
-      "entry_price": 22.98,
-      "shares": 0.05807723975146409
-     },
-     "KSS": {
-      "entry_date": "2026-11-27",
-      "entry_price": 27.77,
-      "shares": 0.05870990973638391
-     },
-     "LPG": {
-      "entry_date": "2026-11-27",
-      "entry_price": 45.83,
-      "shares": 0.029619392273246687
-     },
-     "LW": {
-      "entry_date": "2026-12-03",
-      "entry_price": 52.13,
-      "shares": 0.028053094497155505
-     },
-     "MHO": {
-      "entry_date": "2026-12-11",
-      "entry_price": 124.94,
-      "shares": 0.0113508604293505
-     },
-     "MRX": {
-      "entry_date": "2026-11-27",
-      "entry_price": 62.06,
-      "shares": 0.022667902249933692
-     },
-     "MTCH": {
-      "entry_date": "2026-11-27",
-      "entry_price": 42.57,
-      "shares": 0.03269850112961917
-     },
-     "OMF": {
-      "entry_date": "2026-11-27",
-      "entry_price": 58.38,
-      "shares": 0.026921621456463568
-     },
-     "OPY": {
-      "entry_date": "2026-11-27",
-      "entry_price": 87.5,
-      "shares": 0.01743813110653552
-     },
-     "OVV": {
-      "entry_date": "2026-12-04",
-      "entry_price": 62.22,
-      "shares": 0.025602932272930683
-     },
-     "PMTS": {
-      "entry_date": "2026-11-27",
-      "entry_price": 25.59,
-      "shares": 0.05252053302976878
-     },
-     "PRG": {
-      "entry_date": "2026-12-11",
-      "entry_price": 44.76,
-      "shares": 0.0316840147909529
-     },
-     "PRI": {
-      "entry_date": "2026-12-03",
-      "entry_price": 283.53,
-      "shares": 0.005353305328397624
-     },
-     "PTCT": {
-      "entry_date": "2026-11-27",
-      "entry_price": 62.13,
-      "shares": 0.022945946241378967
-     },
-     "PYPL": {
-      "entry_date": "2026-12-08",
-      "entry_price": 57.11,
-      "shares": 0.025621388162116437
-     },
-     "RNR": {
-      "entry_date": "2026-12-11",
-      "entry_price": 319.36,
-      "shares": 0.004440682934754044
-     },
-     "SBH": {
-      "entry_date": "2026-12-11",
-      "entry_price": 17.57,
-      "shares": 0.08071579408326986
-     },
-     "SFD": {
-      "entry_date": "2026-11-27",
-      "entry_price": 19.08,
-      "shares": 0.07859208563382206
-     },
-     "SM": {
-      "entry_date": "2026-12-08",
-      "entry_price": 31.56,
-      "shares": 0.0508288763624297
-     },
-     "SPH": {
-      "entry_date": "2026-11-27",
-      "entry_price": 16.76,
-      "shares": 0.08447598509303869
-     },
-     "TASK": {
-      "entry_date": "2026-11-27",
-      "entry_price": 9.44,
-      "shares": 0.14596825760942927
-     },
-     "TGT": {
-      "entry_date": "2026-12-11",
-      "entry_price": 164.3,
-      "shares": 0.008631628131728858
-     },
-     "TRMD": {
-      "entry_date": "2026-11-27",
-      "entry_price": 33.76,
-      "shares": 0.040048755749742
-     },
-     "TTAM": {
-      "entry_date": "2026-12-08",
-      "entry_price": 10.45,
-      "shares": 0.13816626133292917
-     },
-     "TX": {
-      "entry_date": "2026-11-27",
-      "entry_price": 50.82,
-      "shares": 0.02774650330046528
-     },
-     "UGI": {
-      "entry_date": "2026-12-11",
-      "entry_price": 32.05,
-      "shares": 0.04371004881116663
-     },
-     "VEON": {
-      "entry_date": "2026-11-27",
-      "entry_price": 82.42,
-      "shares": 0.018763769686100582
-     },
-     "VG": {
-      "entry_date": "2026-11-27",
-      "entry_price": 12.07,
-      "shares": 0.12823755559815359
-     },
-     "VITL": {
-      "entry_date": "2026-11-27",
-      "entry_price": 8.8,
-      "shares": 0.16740588005062987
-     },
-     "WNC": {
-      "entry_date": "2026-11-27",
-      "entry_price": 11.41,
-      "shares": 0.14331690636628786
-     },
-     "WSE": {
-      "entry_date": "2026-11-27",
-      "entry_price": 11.81,
-      "shares": 0.13846281978317904
-     },
-     "YALA": {
-      "entry_date": "2026-11-27",
-      "entry_price": 5.84,
-      "shares": 0.2789635228512216
-     }
-    },
-    "units": null
-   },
-   "state": {
     "cash": 0.7251426012222211,
     "holdings": {
      "ALL": {
@@ -1296,28 +1017,394 @@
     },
     "units": null
    },
-   "summary": {
-    "avg_hold_days": 7.7,
-    "cagr_pct": -8.19,
-    "closed_trades": 13,
-    "cumulative_return_pct": -4.24,
-    "excess_vs": {
-     "AGG": -4.43,
-     "DRAM": -9.08,
-     "IWM": 0.46,
-     "QQQ": -1.29,
-     "SOXL": 11.79,
-     "SOXX": -0.73,
-     "SPY": 0.0
+   "state": {
+    "cash": 0.0,
+    "holdings": {
+     "ALL": {
+      "entry_date": "2026-12-14",
+      "entry_price": 249.8,
+      "shares": 0.0052751575095654315
+     },
+     "AMPH": {
+      "entry_date": "2026-11-27",
+      "entry_price": 30.2,
+      "shares": 0.04538622612084077
+     },
+     "ANIP": {
+      "entry_date": "2026-11-27",
+      "entry_price": 70.47,
+      "shares": 0.018501679267517487
+     },
+     "ARLP": {
+      "entry_date": "2026-11-27",
+      "entry_price": 23.15,
+      "shares": 0.05869296810484911
+     },
+     "BBWI": {
+      "entry_date": "2026-12-02",
+      "entry_price": 18.0,
+      "shares": 0.08703833464110401
+     },
+     "BFH": {
+      "entry_date": "2026-11-27",
+      "entry_price": 94.17,
+      "shares": 0.016176319031383703
+     },
+     "BLBD": {
+      "entry_date": "2026-11-27",
+      "entry_price": 56.98,
+      "shares": 0.028698594272364767
+     },
+     "BLMN": {
+      "entry_date": "2026-12-03",
+      "entry_price": 11.13,
+      "shares": 0.13081764201195958
+     },
+     "BUD": {
+      "entry_date": "2026-11-27",
+      "entry_price": 78.46,
+      "shares": 0.016938598058897487
+     },
+     "BWLP": {
+      "entry_date": "2026-12-03",
+      "entry_price": 23.44,
+      "shares": 0.06252874112852018
+     },
+     "CAAP": {
+      "entry_date": "2026-11-27",
+      "entry_price": 23.0,
+      "shares": 0.05523018263516575
+     },
+     "CCSI": {
+      "entry_date": "2026-11-27",
+      "entry_price": 41.66,
+      "shares": 0.03501676810776386
+     },
+     "CE": {
+      "entry_date": "2026-11-27",
+      "entry_price": 46.6,
+      "shares": 0.032160729186468236
+     },
+     "CENT": {
+      "entry_date": "2026-11-27",
+      "entry_price": 37.23,
+      "shares": 0.036695518975874364
+     },
+     "CF": {
+      "entry_date": "2026-11-27",
+      "entry_price": 119.5,
+      "shares": 0.012271059061528714
+     },
+     "CMCSA": {
+      "entry_date": "2026-11-27",
+      "entry_price": 26.08,
+      "shares": 0.050454560018786544
+     },
+     "CROX": {
+      "entry_date": "2026-12-15",
+      "entry_price": 142.13,
+      "shares": 0.009132273588456299
+     },
+     "CTVA": {
+      "entry_date": "2026-11-27",
+      "entry_price": 8.26,
+      "shares": 0.17009452325287644
+     },
+     "CWEN": {
+      "entry_date": "2026-11-27",
+      "entry_price": 30.69,
+      "shares": 0.0413349143228877
+     },
+     "CWK": {
+      "entry_date": "2026-11-27",
+      "entry_price": 14.32,
+      "shares": 0.10519184340214269
+     },
+     "CXW": {
+      "entry_date": "2026-11-27",
+      "entry_price": 30.3,
+      "shares": 0.04294465686087475
+     },
+     "DAC": {
+      "entry_date": "2026-12-07",
+      "entry_price": 151.41,
+      "shares": 0.009377508668813095
+     },
+     "DAR": {
+      "entry_date": "2026-11-27",
+      "entry_price": 48.89,
+      "shares": 0.028085972434373083
+     },
+     "DVA": {
+      "entry_date": "2026-11-27",
+      "entry_price": 164.49,
+      "shares": 0.008264882513239995
+     },
+     "DXC": {
+      "entry_date": "2026-11-27",
+      "entry_price": 15.23,
+      "shares": 0.09415507256761975
+     },
+     "ECPG": {
+      "entry_date": "2026-11-27",
+      "entry_price": 103.69,
+      "shares": 0.013377435004467
+     },
+     "EEFT": {
+      "entry_date": "2026-11-27",
+      "entry_price": 71.76,
+      "shares": 0.01979347585768946
+     },
+     "FSM": {
+      "entry_date": "2026-12-07",
+      "entry_price": 8.79,
+      "shares": 0.15868574425420795
+     },
+     "GASS": {
+      "entry_date": "2026-11-27",
+      "entry_price": 7.22,
+      "shares": 0.1968567477888812
+     },
+     "GSL": {
+      "entry_date": "2026-11-27",
+      "entry_price": 40.17,
+      "shares": 0.03371917861841163
+     },
+     "HG": {
+      "entry_date": "2026-11-27",
+      "entry_price": 38.8,
+      "shares": 0.03744526914775553
+     },
+     "HOG": {
+      "entry_date": "2026-11-27",
+      "entry_price": 35.05,
+      "shares": 0.04665466195832652
+     },
+     "HRMY": {
+      "entry_date": "2026-11-27",
+      "entry_price": 35.5,
+      "shares": 0.03667483379043137
+     },
+     "HRTG": {
+      "entry_date": "2026-11-27",
+      "entry_price": 31.36,
+      "shares": 0.04353372709550033
+     },
+     "IRWD": {
+      "entry_date": "2026-12-04",
+      "entry_price": 6.07,
+      "shares": 0.21472328430437376
+     },
+     "KFY": {
+      "entry_date": "2026-11-27",
+      "entry_price": 75.26,
+      "shares": 0.019802512599064147
+     },
+     "KINS": {
+      "entry_date": "2026-12-15",
+      "entry_price": 19.36,
+      "shares": 0.06704390728963294
+     },
+     "KMT": {
+      "entry_date": "2026-11-27",
+      "entry_price": 22.98,
+      "shares": 0.05537119586742575
+     },
+     "KSS": {
+      "entry_date": "2026-11-27",
+      "entry_price": 27.77,
+      "shares": 0.05870990973638391
+     },
+     "LPG": {
+      "entry_date": "2026-11-27",
+      "entry_price": 45.83,
+      "shares": 0.029619392273246687
+     },
+     "LW": {
+      "entry_date": "2026-12-03",
+      "entry_price": 52.13,
+      "shares": 0.026087071028157674
+     },
+     "MA": {
+      "entry_date": "2026-12-15",
+      "entry_price": 639.88,
+      "shares": 0.00202845853148605
+     },
+     "MHO": {
+      "entry_date": "2026-12-11",
+      "entry_price": 124.94,
+      "shares": 0.011149199750531275
+     },
+     "MRX": {
+      "entry_date": "2026-11-27",
+      "entry_price": 62.06,
+      "shares": 0.021774148307973643
+     },
+     "MTCH": {
+      "entry_date": "2026-11-27",
+      "entry_price": 42.57,
+      "shares": 0.031324581196064155
+     },
+     "OMF": {
+      "entry_date": "2026-11-27",
+      "entry_price": 58.38,
+      "shares": 0.025325478841660275
+     },
+     "OPY": {
+      "entry_date": "2026-11-27",
+      "entry_price": 87.5,
+      "shares": 0.01631014167566439
+     },
+     "OVV": {
+      "entry_date": "2026-12-04",
+      "entry_price": 62.22,
+      "shares": 0.024823027525457935
+     },
+     "PMTS": {
+      "entry_date": "2026-11-27",
+      "entry_price": 25.59,
+      "shares": 0.05092849717747573
+     },
+     "PRG": {
+      "entry_date": "2026-12-11",
+      "entry_price": 44.76,
+      "shares": 0.03044508897717606
+     },
+     "PRI": {
+      "entry_date": "2026-12-03",
+      "entry_price": 283.53,
+      "shares": 0.005109648562336075
+     },
+     "PTCT": {
+      "entry_date": "2026-11-27",
+      "entry_price": 62.13,
+      "shares": 0.021465244191430304
+     },
+     "PYPL": {
+      "entry_date": "2026-12-08",
+      "entry_price": 57.11,
+      "shares": 0.024528239451168804
+     },
+     "RNR": {
+      "entry_date": "2026-12-11",
+      "entry_price": 319.36,
+      "shares": 0.0041062296155906
+     },
+     "SBH": {
+      "entry_date": "2026-12-11",
+      "entry_price": 17.57,
+      "shares": 0.07754607287750327
+     },
+     "SFD": {
+      "entry_date": "2026-11-27",
+      "entry_price": 19.08,
+      "shares": 0.07129989604846602
+     },
+     "SIRI": {
+      "entry_date": "2026-12-15",
+      "entry_price": 31.31,
+      "shares": 0.041455446985860546
+     },
+     "SM": {
+      "entry_date": "2026-12-08",
+      "entry_price": 31.56,
+      "shares": 0.04951381670032362
+     },
+     "SPH": {
+      "entry_date": "2026-11-27",
+      "entry_price": 16.76,
+      "shares": 0.07569651558374084
+     },
+     "TASK": {
+      "entry_date": "2026-11-27",
+      "entry_price": 9.44,
+      "shares": 0.13961621275584818
+     },
+     "TGT": {
+      "entry_date": "2026-12-11",
+      "entry_price": 164.3,
+      "shares": 0.008203915912518157
+     },
+     "TRMD": {
+      "entry_date": "2026-11-27",
+      "entry_price": 33.76,
+      "shares": 0.038773036438751636
+     },
+     "TTAM": {
+      "entry_date": "2026-12-08",
+      "entry_price": 10.45,
+      "shares": 0.13703356374890188
+     },
+     "TX": {
+      "entry_date": "2026-11-27",
+      "entry_price": 50.82,
+      "shares": 0.02774650330046528
+     },
+     "UGI": {
+      "entry_date": "2026-12-11",
+      "entry_price": 32.05,
+      "shares": 0.04356482051936256
+     },
+     "VEON": {
+      "entry_date": "2026-11-27",
+      "entry_price": 82.42,
+      "shares": 0.017967316268568168
+     },
+     "VG": {
+      "entry_date": "2026-11-27",
+      "entry_price": 12.07,
+      "shares": 0.12823755559815359
+     },
+     "VITL": {
+      "entry_date": "2026-11-27",
+      "entry_price": 8.8,
+      "shares": 0.1570107671659379
+     },
+     "WNC": {
+      "entry_date": "2026-11-27",
+      "entry_price": 11.41,
+      "shares": 0.1368811816318433
+     },
+     "WSE": {
+      "entry_date": "2026-11-27",
+      "entry_price": 11.81,
+      "shares": 0.11812554738271412
+     },
+     "WTM": {
+      "entry_date": "2026-12-15",
+      "entry_price": 1958.9301,
+      "shares": 0.0006588599195329987
+     },
+     "YALA": {
+      "entry_date": "2026-11-27",
+      "entry_price": 5.84,
+      "shares": 0.24138698812989412
+     }
     },
-    "excess_vs_bench_pct": 0.46,
+    "units": null
+   },
+   "summary": {
+    "avg_hold_days": 8.1,
+    "cagr_pct": -12.05,
+    "closed_trades": 15,
+    "cumulative_return_pct": -6.34,
+    "excess_vs": {
+     "AGG": -6.57,
+     "DRAM": -8.81,
+     "IWM": -0.05,
+     "QQQ": -2.58,
+     "SOXL": 11.25,
+     "SOXX": -2.11,
+     "SPY": -0.88
+    },
+    "excess_vs_bench_pct": -0.05,
     "inception": "2026-06-12",
-    "max_drawdown_pct": -4.55,
-    "observations": 12,
-    "open_positions": 69,
+    "max_drawdown_pct": -6.64,
+    "observations": 13,
+    "open_positions": 72,
     "sharpe": null,
-    "total_traded_value": 166.57,
-    "win_rate_pct": 69.2
+    "total_traded_value": 178.84,
+    "win_rate_pct": 66.7
    },
    "trades": [
     {
@@ -3407,15 +3494,496 @@
      "side": "buy",
      "ticker": "ALL",
      "value": 1.388
+    },
+    {
+     "date": "2026-12-15",
+     "price": 18.93,
+     "reason": "left_verdict",
+     "side": "sell",
+     "ticker": "APLE",
+     "value": 1.3484
+    },
+    {
+     "date": "2026-12-15",
+     "price": 77.89,
+     "reason": "left_verdict",
+     "side": "sell",
+     "ticker": "GMED",
+     "value": 1.5015
+    },
+    {
+     "date": "2026-12-15",
+     "price": 246.67,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "ALL",
+     "value": 0.0658
+    },
+    {
+     "date": "2026-12-15",
+     "price": 28.67,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "AMPH",
+     "value": 0.0717
+    },
+    {
+     "date": "2026-12-15",
+     "price": 70.33,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "ANIP",
+     "value": 0.0368
+    },
+    {
+     "date": "2026-12-15",
+     "price": 22.17,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "ARLP",
+     "value": 0.0489
+    },
+    {
+     "date": "2026-12-15",
+     "price": 14.95,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "BBWI",
+     "value": 0.0212
+    },
+    {
+     "date": "2026-12-15",
+     "price": 80.44,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "BFH",
+     "value": 0.0406
+    },
+    {
+     "date": "2026-12-15",
+     "price": 76.82,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "BUD",
+     "value": 0.0945
+    },
+    {
+     "date": "2026-12-15",
+     "price": 20.81,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "BWLP",
+     "value": 0.0356
+    },
+    {
+     "date": "2026-12-15",
+     "price": 23.56,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "CAAP",
+     "value": 0.1014
+    },
+    {
+     "date": "2026-12-15",
+     "price": 37.16,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "CCSI",
+     "value": 0.0039
+    },
+    {
+     "date": "2026-12-15",
+     "price": 40.46,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "CE",
+     "value": 0.0499
+    },
+    {
+     "date": "2026-12-15",
+     "price": 35.46,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "CENT",
+     "value": 0.0893
+    },
+    {
+     "date": "2026-12-15",
+     "price": 106.04,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "CF",
+     "value": 0.0584
+    },
+    {
+     "date": "2026-12-15",
+     "price": 25.79,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "CMCSA",
+     "value": 0.0696
+    },
+    {
+     "date": "2026-12-15",
+     "price": 7.65,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "CTVA",
+     "value": 0.0652
+    },
+    {
+     "date": "2026-12-15",
+     "price": 31.48,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "CWEN",
+     "value": 0.0835
+    },
+    {
+     "date": "2026-12-15",
+     "price": 12.37,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "CWK",
+     "value": 0.021
+    },
+    {
+     "date": "2026-12-15",
+     "price": 30.3,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "CXW",
+     "value": 0.0389
+    },
+    {
+     "date": "2026-12-15",
+     "price": 138.76,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "DAC",
+     "value": 0.0318
+    },
+    {
+     "date": "2026-12-15",
+     "price": 46.33,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "DAR",
+     "value": 0.068
+    },
+    {
+     "date": "2026-12-15",
+     "price": 157.44,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "DVA",
+     "value": 0.0548
+    },
+    {
+     "date": "2026-12-15",
+     "price": 13.82,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "DXC",
+     "value": 0.0382
+    },
+    {
+     "date": "2026-12-15",
+     "price": 97.27,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "ECPG",
+     "value": 0.0501
+    },
+    {
+     "date": "2026-12-15",
+     "price": 65.74,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "EEFT",
+     "value": 0.0275
+    },
+    {
+     "date": "2026-12-15",
+     "price": 8.2,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "FSM",
+     "value": 0.0897
+    },
+    {
+     "date": "2026-12-15",
+     "price": 6.61,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "GASS",
+     "value": 0.0479
+    },
+    {
+     "date": "2026-12-15",
+     "price": 38.59,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "GSL",
+     "value": 0.0378
+    },
+    {
+     "date": "2026-12-15",
+     "price": 34.75,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "HG",
+     "value": 0.0677
+    },
+    {
+     "date": "2026-12-15",
+     "price": 35.48,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "HRMY",
+     "value": 0.1156
+    },
+    {
+     "date": "2026-12-15",
+     "price": 29.89,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "HRTG",
+     "value": 0.062
+    },
+    {
+     "date": "2026-12-15",
+     "price": 6.06,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "IRWD",
+     "value": 0.1169
+    },
+    {
+     "date": "2026-12-15",
+     "price": 65.71,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "KFY",
+     "value": 0.0415
+    },
+    {
+     "date": "2026-12-15",
+     "price": 23.5,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "KMT",
+     "value": 0.0628
+    },
+    {
+     "date": "2026-12-15",
+     "price": 49.88,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "LW",
+     "value": 0.0687
+    },
+    {
+     "date": "2026-12-15",
+     "price": 116.71,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "MHO",
+     "value": 0.0235
+    },
+    {
+     "date": "2026-12-15",
+     "price": 59.76,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "MRX",
+     "value": 0.0533
+    },
+    {
+     "date": "2026-12-15",
+     "price": 41.54,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "MTCH",
+     "value": 0.0569
+    },
+    {
+     "date": "2026-12-15",
+     "price": 51.38,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "OMF",
+     "value": 0.0452
+    },
+    {
+     "date": "2026-12-15",
+     "price": 79.78,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "OPY",
+     "value": 0.0553
+    },
+    {
+     "date": "2026-12-15",
+     "price": 52.42,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "OVV",
+     "value": 0.0305
+    },
+    {
+     "date": "2026-12-15",
+     "price": 25.55,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "PMTS",
+     "value": 0.0406
+    },
+    {
+     "date": "2026-12-15",
+     "price": 42.74,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "PRG",
+     "value": 0.0528
+    },
+    {
+     "date": "2026-12-15",
+     "price": 254.66,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "PRI",
+     "value": 0.0465
+    },
+    {
+     "date": "2026-12-15",
+     "price": 60.62,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "PTCT",
+     "value": 0.0736
+    },
+    {
+     "date": "2026-12-15",
+     "price": 53.05,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "PYPL",
+     "value": 0.0524
+    },
+    {
+     "date": "2026-12-15",
+     "price": 316.89,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "RNR",
+     "value": 0.0682
+    },
+    {
+     "date": "2026-12-15",
+     "price": 16.78,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "SBH",
+     "value": 0.0228
+    },
+    {
+     "date": "2026-12-15",
+     "price": 18.25,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "SFD",
+     "value": 0.0547
+    },
+    {
+     "date": "2026-12-15",
+     "price": 26.28,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "SM",
+     "value": 0.0345
+    },
+    {
+     "date": "2026-12-15",
+     "price": 17.19,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "SPH",
+     "value": 0.0833
+    },
+    {
+     "date": "2026-12-15",
+     "price": 9.32,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "TASK",
+     "value": 0.049
+    },
+    {
+     "date": "2026-12-15",
+     "price": 158.61,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "TGT",
+     "value": 0.0503
+    },
+    {
+     "date": "2026-12-15",
+     "price": 33.56,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "TRMD",
+     "value": 0.0427
+    },
+    {
+     "date": "2026-12-15",
+     "price": 9.5,
+     "reason": "rebalance_verdict",
+     "side": "sell",
+     "ticker": "TTAM",
+     "value": 0.0107
+    },
+    {
+     "date": "2026-12-15",
+     "price": 142.13,
+     "reason": "entered_verdict",
+     "side": "buy",
+     "ticker": "CROX",
+     "value": 1.3012
+    },
+    {
+     "date": "2026-12-15",
+     "price": 19.36,
+     "reason": "entered_verdict",
+     "side": "buy",
+     "ticker": "KINS",
+     "value": 1.3012
+    },
+    {
+     "date": "2026-12-15",
+     "price": 639.88,
+     "reason": "entered_verdict",
+     "side": "buy",
+     "ticker": "MA",
+     "value": 1.3012
+    },
+    {
+     "date": "2026-12-15",
+     "price": 31.31,
+     "reason": "entered_verdict",
+     "side": "buy",
+     "ticker": "SIRI",
+     "value": 1.3012
+    },
+    {
+     "date": "2026-12-15",
+     "price": 1958.9301,
+     "reason": "entered_verdict",
+     "side": "buy",
+     "ticker": "WTM",
+     "value": 1.2939
     }
-   ],
-   "underfunded_entrants": {
-    "date": "2026-12-14",
-    "tickers": [
-     "KINS",
-     "SIRI"
-    ]
-   }
+   ]
   },
   "code_book": {
    "closed": [],
@@ -8551,9 +9119,20 @@
      "post_exit_return_pct": null,
      "return_pct": 2.53,
      "ticker": "KNSA"
+    },
+    {
+     "entry_date": "2026-12-02",
+     "entry_price": 111.04,
+     "exit_date": "2026-12-15",
+     "exit_price": 103.38,
+     "hold_days": 13,
+     "post_exit_days": null,
+     "post_exit_return_pct": null,
+     "return_pct": -7.13,
+     "ticker": "ATEX"
     }
    ],
-   "current_date": "2026-12-14",
+   "current_date": "2026-12-15",
    "dividends": [
     {
      "amount": 0.0148,
@@ -8581,7 +9160,6 @@
     "ATLCP": "2026-10-05",
     "AVGO": "2026-09-22",
     "AZN": "2026-09-22",
-    "BFH": "2026-12-11",
     "BLBD": "2026-08-08",
     "BMRN": "2026-09-22",
     "BTG": "2026-11-19",
@@ -8590,6 +9168,7 @@
     "CAKE": "2026-12-02",
     "CART": "2026-09-22",
     "CF": "2026-12-11",
+    "CHA": "2026-12-15",
     "CI": "2026-10-08",
     "CIEN": "2026-09-04",
     "CLS": "2026-09-22",
@@ -8684,7 +9263,6 @@
     "PRTH": "2026-10-04",
     "PSMT": "2026-08-07",
     "RMD": "2026-09-22",
-    "RNR": "2026-12-14",
     "ROST": "2026-09-18",
     "SAP": "2026-09-22",
     "SENEB": "2026-11-13",
@@ -8698,6 +9276,7 @@
     "TCBIO": "2026-10-05",
     "TK": "2026-10-03",
     "TSM": "2026-09-22",
+    "TWFG": "2026-12-15",
     "TYL": "2026-09-22",
     "UMBFO": "2026-10-05",
     "UMC": "2026-10-05",
@@ -8717,7 +9296,7 @@
    },
    "last_marks": {
     "AAPL": 337.02,
-    "AAUC": 21.13,
+    "AAUC": 21.27,
     "ABG": 207.94,
     "ABNB": 149.58,
     "ADAM": 4.84,
@@ -8729,27 +9308,27 @@
     "AFGD": 22.45,
     "AFGE": 16.81,
     "AGX": 450.46,
-    "AII": 28.46,
+    "AII": 27.63,
     "ALKS": 49.67,
-    "ALL": 249.8,
+    "ALL": 246.67,
     "AMD": 610.705,
-    "AMT": 189.51,
+    "AMT": 191.53,
     "AMZN": 249.27,
     "ANET": 203.47,
-    "APA": 39.61,
+    "APA": 38.05,
     "ARX": 20.04,
-    "ATEX": 98.575,
+    "ATEX": 103.38,
     "ATI": 184.18,
     "ATLCP": 23.5,
     "AU": 104.17,
-    "AVAL": 3.22,
+    "AVAL": 3.27,
     "AVGO": 354.99,
     "AZN": 163.33,
-    "BB": 10.66,
+    "BB": 11.16,
     "BBUC": 25.6,
-    "BCRX": 7.12,
-    "BFH": 83.2,
-    "BHC": 8.73,
+    "BCRX": 7.25,
+    "BFH": 80.44,
+    "BHC": 8.6,
     "BIP": 35.7,
     "BLBD": 68.76,
     "BMRN": 62.21,
@@ -8761,35 +9340,35 @@
     "CAAP": 24.78,
     "CAKE": 106.89,
     "CART": 42.96,
-    "CBL": 48.26,
+    "CBL": 47.59,
     "CBOE": 297.525,
     "CDNA": 55.78,
     "CF": 108.24,
-    "CHA": 13.87,
+    "CHA": 13.88,
     "CI": 282.1,
     "CIEN": 321.0,
     "CLS": 361.84,
     "CMI": 550.9,
-    "CMRE": 12.88,
-    "CON": 43.0,
+    "CMRE": 12.59,
+    "CON": 42.77,
     "CPA": 138.32,
     "CPRX": 31.49,
     "CRS": 519.66,
-    "CRTO": 25.52,
-    "CTVA": 7.77,
+    "CRTO": 25.04,
+    "CTVA": 7.65,
     "CW": 634.99,
     "CYH": 3.0157,
     "DAC": 147.64,
     "DAO": 19.71,
     "DDI": 15.76,
-    "DEA": 20.56,
+    "DEA": 20.69,
     "DELL": 424.3,
     "DFIN": 47.72,
     "DGII": 83.34,
     "DINO": 121.66,
     "DT": 58.51,
     "DVA": 174.22,
-    "DXC": 14.32,
+    "DXC": 13.82,
     "ECO": 80.21,
     "ECPG": 100.985,
     "EEFT": 71.53,
@@ -8797,7 +9376,7 @@
     "ELMD": 41.22,
     "EMBJ": 19.495,
     "ENVA": 173.83,
-    "EQNR": 36.42,
+    "EQNR": 35.68,
     "ESEA": 58.59,
     "ESLT": 782.84,
     "EXEL": 56.73,
@@ -8815,25 +9394,25 @@
     "GEV": 951.82,
     "GILD": 151.37,
     "GMED": 81.37,
-    "GNE": 19.12,
+    "GNE": 19.25,
     "GOLD": 40.3132,
     "GOOG": 334.98,
     "GOOGL": 337.83,
     "GRDN": 41.16,
     "GSAT": 83.4,
-    "GSL": 39.87,
-    "GTE": 9.53,
+    "GSL": 38.59,
+    "GTE": 9.37,
     "HAE": 120.6425,
-    "HAFN": 8.46,
-    "HCI": 182.92,
+    "HAFN": 8.72,
+    "HCI": 180.12,
     "HCSG": 25.76,
-    "HG": 35.23,
-    "HNGE": 117.56,
-    "HOG": 28.15,
+    "HG": 34.75,
+    "HNGE": 119.69,
+    "HOG": 27.12,
     "HRMY": 38.6,
-    "HRTG": 30.43,
+    "HRTG": 29.89,
     "HWM": 254.89,
-    "IHS": 8.51,
+    "IHS": 8.62,
     "ILMN": 235.99,
     "IMOS": 61.415,
     "INCY": 124.64,
@@ -8843,7 +9422,7 @@
     "IRWD": 3.695,
     "ISRG": 398.3,
     "JBS": 12.26,
-    "JCAP": 19.0,
+    "JCAP": 18.63,
     "JKHY": 148.33,
     "JLHL": 7.33,
     "KFY": 73.42,
@@ -8851,17 +9430,17 @@
     "KNSA": 103.99,
     "KRT": 52.0925,
     "KRYS": 341.75,
-    "KSS": 22.75,
-    "LAMR": 151.67,
+    "KSS": 21.01,
+    "LAMR": 149.11,
     "LAUR": 36.72,
     "LFST": 13.82,
-    "LIND": 40.35,
+    "LIND": 40.33,
     "LITE": 1103.355,
     "LLY": 1150.99,
     "LPG": 54.135,
     "LPL": 3.11,
     "LQDT": 42.72,
-    "MA": 656.65,
+    "MA": 639.88,
     "MAMA": 15.16,
     "MANH": 210.37,
     "MATX": 211.44,
@@ -8885,7 +9464,7 @@
     "NEM": 110.31,
     "NESR": 25.38,
     "NEXA": 12.52,
-    "NGVT": 53.84,
+    "NGVT": 51.7,
     "NHC": 213.99,
     "NJR": 52.18,
     "NOVT": 166.58,
@@ -8897,57 +9476,57 @@
     "OKTA": 189.68,
     "OPY": 87.38,
     "PACS": 46.59,
-    "PANW": 430.13,
+    "PANW": 439.64,
     "PCTY": 143.58,
     "PENG": 60.06,
-    "PGR": 220.11,
+    "PGR": 220.33,
     "PKE": 34.5,
     "PLSE": 52.675,
-    "PNRG": 231.34,
+    "PNRG": 227.53,
     "POWL": 211.38,
-    "PRCH": 23.15,
+    "PRCH": 22.81,
     "PRTH": 7.795,
     "PSMT": 177.05,
-    "PXED": 20.15,
-    "PYPL": 54.39,
+    "PXED": 19.81,
+    "PYPL": 53.05,
     "QTWO": 64.485,
     "QUAD": 9.615,
-    "R": 278.07,
+    "R": 268.22,
     "REGN": 784.41,
-    "RHLD": 166.46,
-    "RHP": 135.65,
+    "RHLD": 164.55,
+    "RHP": 133.04,
     "RMBS": 102.96,
     "RMD": 222.3,
-    "RNG": 67.8,
-    "RNR": 321.14,
+    "RNG": 67.6,
+    "RNR": 316.89,
     "ROST": 226.61,
     "SAP": 210.62,
     "SBH": 17.47,
-    "SENEA": 35.85,
+    "SENEA": 35.31,
     "SENEB": 34.052,
-    "SEZL": 150.39,
+    "SEZL": 141.85,
     "SGU": 13.15,
     "SIMO": 276.53,
-    "SLDE": 25.09,
-    "SM": 26.78,
+    "SLDE": 25.55,
+    "SM": 26.28,
     "SMTC": 171.22,
     "SN": 264.23,
-    "STGW": 10.74,
+    "STGW": 10.48,
     "STRL": 700.75,
-    "STRW": 12.22,
-    "STT": 153.62,
+    "STRW": 12.35,
+    "STT": 149.22,
     "STX": 923.86,
-    "TASK": 9.58,
+    "TASK": 9.32,
     "TBPH": 17.03,
     "TCBI": 90.7,
     "TCBIO": 18.5,
-    "TGTX": 64.11,
+    "TGTX": 62.36,
     "TIGR": 4.875,
     "TK": 14.84,
-    "TOP": 17.31,
-    "TRN": 27.39,
+    "TOP": 15.09,
+    "TRN": 26.79,
     "TSM": 446.57,
-    "TWFG": 23.5,
+    "TWFG": 21.39,
     "TWLO": 299.66,
     "TWST": 159.395,
     "TYL": 332.53,
@@ -8955,18 +9534,18 @@
     "UMC": 23.19,
     "UNIT": 4.94,
     "UTHR": 487.61,
-    "UVE": 44.54,
-    "V": 428.69,
-    "VALE": 9.57,
+    "UVE": 43.78,
+    "V": 417.06,
+    "VALE": 9.51,
     "VCYT": 46.32,
-    "VEON": 77.25,
+    "VEON": 72.73,
     "VICR": 253.5,
     "VIK": 80.3,
     "VLO": 444.505,
-    "VLRS": 8.5,
+    "VLRS": 8.55,
     "VMI": 497.0,
     "VRTX": 516.34,
-    "VSNT": 36.47,
+    "VSNT": 36.32,
     "VSTS": 15.21,
     "VSXY": 69.26,
     "WDC": 473.69,
@@ -8975,7 +9554,7 @@
     "WTFCN": 25.6,
     "WTI": 3.06,
     "WWD": 403.48,
-    "ZIM": 31.95
+    "ZIM": 32.19
    },
    "nav_series": [
     {
@@ -11678,355 +12257,30 @@
      "nav": 86.7834,
      "price_session": "2026-12-14",
      "stale_marks": []
+    },
+    {
+     "bench": 256.57,
+     "benches": {
+      "AGG": 96.47,
+      "DRAM": 38.5,
+      "IWM": 256.57,
+      "QQQ": 626.53,
+      "SOXL": 30.14,
+      "SOXX": 128.4,
+      "SPY": 688.57
+     },
+     "date": "2026-12-15",
+     "market_state": {
+      "as_of": "2026-12-15",
+      "driver": "sector_led:information_technology",
+      "step": "stress"
+     },
+     "nav": 85.5715,
+     "price_session": "2026-12-15",
+     "stale_marks": []
     }
    ],
    "prev_day_state": {
-    "cash": 1.3948276082449376,
-    "holdings": {
-     "AAUC": {
-      "entry_date": "2026-12-02",
-      "entry_price": 20.82,
-      "shares": 0.05965567198615898
-     },
-     "ADT": {
-      "entry_date": "2026-11-09",
-      "entry_price": 9.92,
-      "shares": 0.13029422925749615
-     },
-     "AII": {
-      "entry_date": "2026-09-23",
-      "entry_price": 24.97,
-      "shares": 0.04455193115994191
-     },
-     "ALL": {
-      "entry_date": "2026-11-13",
-      "entry_price": 267.64,
-      "shares": 0.0049711151837389615
-     },
-     "AMT": {
-      "entry_date": "2026-10-06",
-      "entry_price": 164.78,
-      "shares": 0.006888228054566065
-     },
-     "APA": {
-      "entry_date": "2026-09-23",
-      "entry_price": 43.7,
-      "shares": 0.02966022331480102
-     },
-     "ARX": {
-      "entry_date": "2026-09-23",
-      "entry_price": 19.72,
-      "shares": 0.06469154040057501
-     },
-     "ATEX": {
-      "entry_date": "2026-12-02",
-      "entry_price": 111.04,
-      "shares": 0.011917959315537971
-     },
-     "AVAL": {
-      "entry_date": "2026-11-24",
-      "entry_price": 3.41,
-      "shares": 0.4009673804394772
-     },
-     "BCRX": {
-      "entry_date": "2026-10-28",
-      "entry_price": 8.35,
-      "shares": 0.17155246305634178
-     },
-     "BFH": {
-      "entry_date": "2026-12-10",
-      "entry_price": 83.88,
-      "shares": 0.015401607382242046
-     },
-     "BHC": {
-      "entry_date": "2026-11-03",
-      "entry_price": 8.045,
-      "shares": 0.1516414650959922
-     },
-     "CBL": {
-      "entry_date": "2026-09-23",
-      "entry_price": 53.06,
-      "shares": 0.026561210804337806
-     },
-     "CF": {
-      "entry_date": "2026-11-05",
-      "entry_price": 119.68,
-      "shares": 0.011206408573327954
-     },
-     "CHA": {
-      "entry_date": "2026-11-20",
-      "entry_price": 13.13,
-      "shares": 0.10039725882321794
-     },
-     "CMRE": {
-      "entry_date": "2026-09-23",
-      "entry_price": 14.68,
-      "shares": 0.09694046697750834
-     },
-     "CON": {
-      "entry_date": "2026-11-17",
-      "entry_price": 42.38,
-      "shares": 0.029508421937104384
-     },
-     "CRTO": {
-      "entry_date": "2026-11-13",
-      "entry_price": 18.03,
-      "shares": 0.056828637069746
-     },
-     "CTVA": {
-      "entry_date": "2026-12-04",
-      "entry_price": 8.17,
-      "shares": 0.16582901905499509
-     },
-     "DEA": {
-      "entry_date": "2026-11-17",
-      "entry_price": 21.75,
-      "shares": 0.06220579437173445
-     },
-     "DXC": {
-      "entry_date": "2026-10-06",
-      "entry_price": 11.83,
-      "shares": 0.08816369222733231
-     },
-     "EQNR": {
-      "entry_date": "2026-11-04",
-      "entry_price": 42.605,
-      "shares": 0.03286284290331164
-     },
-     "GNE": {
-      "entry_date": "2026-12-10",
-      "entry_price": 19.05,
-      "shares": 0.06781558148149411
-     },
-     "GSL": {
-      "entry_date": "2026-12-10",
-      "entry_price": 41.73,
-      "shares": 0.030958227347770498
-     },
-     "HAFN": {
-      "entry_date": "2026-09-23",
-      "entry_price": 9.1,
-      "shares": 0.13215557538974607
-     },
-     "HG": {
-      "entry_date": "2026-09-23",
-      "entry_price": 33.47,
-      "shares": 0.03586609357018863
-     },
-     "HNGE": {
-      "entry_date": "2026-11-04",
-      "entry_price": 119.735,
-      "shares": 0.010927477546570296
-     },
-     "HOG": {
-      "entry_date": "2026-09-23",
-      "entry_price": 25.98,
-      "shares": 0.04122724506132964
-     },
-     "HRTG": {
-      "entry_date": "2026-09-23",
-      "entry_price": 33.07,
-      "shares": 0.04133967833515541
-     },
-     "IHS": {
-      "entry_date": "2026-09-23",
-      "entry_price": 8.42,
-      "shares": 0.15272696212494238
-     },
-     "JCAP": {
-      "entry_date": "2026-10-02",
-      "entry_price": 19.51,
-      "shares": 0.06770675106138045
-     },
-     "KNSA": {
-      "entry_date": "2026-12-10",
-      "entry_price": 101.17,
-      "shares": 0.012769465525575396
-     },
-     "KSS": {
-      "entry_date": "2026-12-10",
-      "entry_price": 23.3,
-      "shares": 0.05544578657607137
-     },
-     "LAMR": {
-      "entry_date": "2026-09-23",
-      "entry_price": 144.22,
-      "shares": 0.008320749366010353
-     },
-     "LIND": {
-      "entry_date": "2026-11-30",
-      "entry_price": 40.56,
-      "shares": 0.0320734184947873
-     },
-     "MA": {
-      "entry_date": "2026-09-23",
-      "entry_price": 559.92,
-      "shares": 0.0019524295818426618
-     },
-     "MRP": {
-      "entry_date": "2026-09-23",
-      "entry_price": 26.81,
-      "shares": 0.05396352661747964
-     },
-     "NGVT": {
-      "entry_date": "2026-09-23",
-      "entry_price": 71.75,
-      "shares": 0.01958714635877341
-     },
-     "PANW": {
-      "entry_date": "2026-12-04",
-      "entry_price": 466.61,
-      "shares": 0.00300184193838948
-     },
-     "PGR": {
-      "entry_date": "2026-11-02",
-      "entry_price": 231.97,
-      "shares": 0.005697112738395774
-     },
-     "PNRG": {
-      "entry_date": "2026-11-25",
-      "entry_price": 225.6,
-      "shares": 0.005272450084756195
-     },
-     "PRCH": {
-      "entry_date": "2026-10-03",
-      "entry_price": 17.31,
-      "shares": 0.05518213203321311
-     },
-     "PXED": {
-      "entry_date": "2026-12-07",
-      "entry_price": 19.4,
-      "shares": 0.06456254430805143
-     },
-     "PYPL": {
-      "entry_date": "2026-11-24",
-      "entry_price": 56.17,
-      "shares": 0.023737621679243242
-     },
-     "R": {
-      "entry_date": "2026-10-24",
-      "entry_price": 270.9,
-      "shares": 0.004655989809970118
-     },
-     "RHLD": {
-      "entry_date": "2026-09-23",
-      "entry_price": 125.59,
-      "shares": 0.007734858091373098
-     },
-     "RHP": {
-      "entry_date": "2026-11-20",
-      "entry_price": 132.95,
-      "shares": 0.009367990154209848
-     },
-     "RNG": {
-      "entry_date": "2026-09-23",
-      "entry_price": 79.23,
-      "shares": 0.01767543368938137
-     },
-     "RNR": {
-      "entry_date": "2026-10-06",
-      "entry_price": 324.42,
-      "shares": 0.004001868302751634
-     },
-     "SENEA": {
-      "entry_date": "2026-09-23",
-      "entry_price": 179.15,
-      "shares": 0.008279036541537017
-     },
-     "SEZL": {
-      "entry_date": "2026-09-23",
-      "entry_price": 106.89,
-      "shares": 0.00923570581531498
-     },
-     "SLDE": {
-      "entry_date": "2026-09-23",
-      "entry_price": 22.96,
-      "shares": 0.052970332876053634
-     },
-     "SM": {
-      "entry_date": "2026-11-20",
-      "entry_price": 28.57,
-      "shares": 0.0435628872794992
-     },
-     "STGW": {
-      "entry_date": "2026-11-25",
-      "entry_price": 11.01,
-      "shares": 0.11688850530862016
-     },
-     "STRW": {
-      "entry_date": "2026-09-23",
-      "entry_price": 13.6,
-      "shares": 0.10452983364160705
-     },
-     "STT": {
-      "entry_date": "2026-10-04",
-      "entry_price": 175.96,
-      "shares": 0.008324493114921656
-     },
-     "TASK": {
-      "entry_date": "2026-10-04",
-      "entry_price": 8.06,
-      "shares": 0.13407087358380035
-     },
-     "TGTX": {
-      "entry_date": "2026-12-03",
-      "entry_price": 70.48,
-      "shares": 0.019181348323748692
-     },
-     "TOP": {
-      "entry_date": "2026-11-17",
-      "entry_price": 16.92,
-      "shares": 0.0762735358550949
-     },
-     "TRN": {
-      "entry_date": "2026-10-13",
-      "entry_price": 26.225,
-      "shares": 0.044783009641061945
-     },
-     "TWFG": {
-      "entry_date": "2026-11-19",
-      "entry_price": 25.44,
-      "shares": 0.054531563739768904
-     },
-     "UVE": {
-      "entry_date": "2026-09-23",
-      "entry_price": 42.47,
-      "shares": 0.028831804069891172
-     },
-     "V": {
-      "entry_date": "2026-12-08",
-      "entry_price": 437.47,
-      "shares": 0.003008349722003
-     },
-     "VALE": {
-      "entry_date": "2026-11-20",
-      "entry_price": 9.49,
-      "shares": 0.13029422925749615
-     },
-     "VEON": {
-      "entry_date": "2026-11-16",
-      "entry_price": 78.94,
-      "shares": 0.017333038528098386
-     },
-     "VLRS": {
-      "entry_date": "2026-09-23",
-      "entry_price": 6.73,
-      "shares": 0.16754523141261468
-     },
-     "VSNT": {
-      "entry_date": "2026-11-23",
-      "entry_price": 34.07,
-      "shares": 0.03433522372268058
-     },
-     "ZIM": {
-      "entry_date": "2026-09-27",
-      "entry_price": 29.19,
-      "shares": 0.03976434261036265
-     }
-    },
-    "units": null
-   },
-   "state": {
     "cash": 1.2624175404249462,
     "holdings": {
      "AAUC": {
@@ -12372,28 +12626,374 @@
     },
     "units": null
    },
+   "state": {
+    "cash": 1.1948285010826476,
+    "holdings": {
+     "AAUC": {
+      "entry_date": "2026-12-02",
+      "entry_price": 20.82,
+      "shares": 0.05965567198615898
+     },
+     "ADT": {
+      "entry_date": "2026-11-09",
+      "entry_price": 9.92,
+      "shares": 0.13029422925749615
+     },
+     "AII": {
+      "entry_date": "2026-09-23",
+      "entry_price": 24.97,
+      "shares": 0.04455193115994191
+     },
+     "ALL": {
+      "entry_date": "2026-11-13",
+      "entry_price": 267.64,
+      "shares": 0.0049711151837389615
+     },
+     "AMT": {
+      "entry_date": "2026-10-06",
+      "entry_price": 164.78,
+      "shares": 0.006888228054566065
+     },
+     "APA": {
+      "entry_date": "2026-09-23",
+      "entry_price": 43.7,
+      "shares": 0.02966022331480102
+     },
+     "ARX": {
+      "entry_date": "2026-09-23",
+      "entry_price": 19.72,
+      "shares": 0.06469154040057501
+     },
+     "AVAL": {
+      "entry_date": "2026-11-24",
+      "entry_price": 3.41,
+      "shares": 0.4009673804394772
+     },
+     "BB": {
+      "entry_date": "2026-12-14",
+      "entry_price": 10.66,
+      "shares": 0.12305452124982492
+     },
+     "BCRX": {
+      "entry_date": "2026-10-28",
+      "entry_price": 8.35,
+      "shares": 0.17155246305634178
+     },
+     "BFH": {
+      "entry_date": "2026-12-15",
+      "entry_price": 80.44,
+      "shares": 0.01607839393467826
+     },
+     "BHC": {
+      "entry_date": "2026-11-03",
+      "entry_price": 8.045,
+      "shares": 0.1516414650959922
+     },
+     "CBL": {
+      "entry_date": "2026-09-23",
+      "entry_price": 53.06,
+      "shares": 0.026561210804337806
+     },
+     "CHA": {
+      "entry_date": "2026-11-20",
+      "entry_price": 13.13,
+      "shares": 0.10039725882321794
+     },
+     "CMRE": {
+      "entry_date": "2026-09-23",
+      "entry_price": 14.68,
+      "shares": 0.09694046697750834
+     },
+     "CON": {
+      "entry_date": "2026-11-17",
+      "entry_price": 42.38,
+      "shares": 0.029508421937104384
+     },
+     "CRTO": {
+      "entry_date": "2026-11-13",
+      "entry_price": 18.03,
+      "shares": 0.056828637069746
+     },
+     "CTVA": {
+      "entry_date": "2026-12-04",
+      "entry_price": 8.17,
+      "shares": 0.16582901905499509
+     },
+     "DEA": {
+      "entry_date": "2026-11-17",
+      "entry_price": 21.75,
+      "shares": 0.06220579437173445
+     },
+     "DXC": {
+      "entry_date": "2026-10-06",
+      "entry_price": 11.83,
+      "shares": 0.08816369222733231
+     },
+     "EQNR": {
+      "entry_date": "2026-11-04",
+      "entry_price": 42.605,
+      "shares": 0.03286284290331164
+     },
+     "GNE": {
+      "entry_date": "2026-12-10",
+      "entry_price": 19.05,
+      "shares": 0.06781558148149411
+     },
+     "GSL": {
+      "entry_date": "2026-12-10",
+      "entry_price": 41.73,
+      "shares": 0.030958227347770498
+     },
+     "GTE": {
+      "entry_date": "2026-12-14",
+      "entry_price": 9.53,
+      "shares": 0.13764545608847154
+     },
+     "HAFN": {
+      "entry_date": "2026-09-23",
+      "entry_price": 9.1,
+      "shares": 0.13215557538974607
+     },
+     "HCI": {
+      "entry_date": "2026-12-14",
+      "entry_price": 182.92,
+      "shares": 0.007171228933539984
+     },
+     "HG": {
+      "entry_date": "2026-09-23",
+      "entry_price": 33.47,
+      "shares": 0.03586609357018863
+     },
+     "HNGE": {
+      "entry_date": "2026-11-04",
+      "entry_price": 119.735,
+      "shares": 0.010927477546570296
+     },
+     "HOG": {
+      "entry_date": "2026-09-23",
+      "entry_price": 25.98,
+      "shares": 0.04122724506132964
+     },
+     "HRTG": {
+      "entry_date": "2026-09-23",
+      "entry_price": 33.07,
+      "shares": 0.04133967833515541
+     },
+     "IHS": {
+      "entry_date": "2026-09-23",
+      "entry_price": 8.42,
+      "shares": 0.15272696212494238
+     },
+     "JCAP": {
+      "entry_date": "2026-10-02",
+      "entry_price": 19.51,
+      "shares": 0.06770675106138045
+     },
+     "KSS": {
+      "entry_date": "2026-12-10",
+      "entry_price": 23.3,
+      "shares": 0.05544578657607137
+     },
+     "LAMR": {
+      "entry_date": "2026-09-23",
+      "entry_price": 144.22,
+      "shares": 0.008320749366010353
+     },
+     "LIND": {
+      "entry_date": "2026-11-30",
+      "entry_price": 40.56,
+      "shares": 0.0320734184947873
+     },
+     "MA": {
+      "entry_date": "2026-09-23",
+      "entry_price": 559.92,
+      "shares": 0.0019524295818426618
+     },
+     "MRP": {
+      "entry_date": "2026-09-23",
+      "entry_price": 26.81,
+      "shares": 0.05396352661747964
+     },
+     "NGVT": {
+      "entry_date": "2026-09-23",
+      "entry_price": 71.75,
+      "shares": 0.01958714635877341
+     },
+     "PANW": {
+      "entry_date": "2026-12-04",
+      "entry_price": 466.61,
+      "shares": 0.00300184193838948
+     },
+     "PGR": {
+      "entry_date": "2026-11-02",
+      "entry_price": 231.97,
+      "shares": 0.005697112738395774
+     },
+     "PNRG": {
+      "entry_date": "2026-11-25",
+      "entry_price": 225.6,
+      "shares": 0.005272450084756195
+     },
+     "PRCH": {
+      "entry_date": "2026-10-03",
+      "entry_price": 17.31,
+      "shares": 0.05518213203321311
+     },
+     "PXED": {
+      "entry_date": "2026-12-07",
+      "entry_price": 19.4,
+      "shares": 0.06456254430805143
+     },
+     "PYPL": {
+      "entry_date": "2026-11-24",
+      "entry_price": 56.17,
+      "shares": 0.023737621679243242
+     },
+     "R": {
+      "entry_date": "2026-10-24",
+      "entry_price": 270.9,
+      "shares": 0.004655989809970118
+     },
+     "RHLD": {
+      "entry_date": "2026-09-23",
+      "entry_price": 125.59,
+      "shares": 0.007734858091373098
+     },
+     "RHP": {
+      "entry_date": "2026-11-20",
+      "entry_price": 132.95,
+      "shares": 0.009367990154209848
+     },
+     "RNG": {
+      "entry_date": "2026-09-23",
+      "entry_price": 79.23,
+      "shares": 0.01767543368938137
+     },
+     "RNR": {
+      "entry_date": "2026-10-06",
+      "entry_price": 324.42,
+      "shares": 0.004001868302751634
+     },
+     "SENEA": {
+      "entry_date": "2026-09-23",
+      "entry_price": 179.15,
+      "shares": 0.008279036541537017
+     },
+     "SEZL": {
+      "entry_date": "2026-09-23",
+      "entry_price": 106.89,
+      "shares": 0.00923570581531498
+     },
+     "SLDE": {
+      "entry_date": "2026-09-23",
+      "entry_price": 22.96,
+      "shares": 0.052970332876053634
+     },
+     "SM": {
+      "entry_date": "2026-11-20",
+      "entry_price": 28.57,
+      "shares": 0.0435628872794992
+     },
+     "STGW": {
+      "entry_date": "2026-11-25",
+      "entry_price": 11.01,
+      "shares": 0.11688850530862016
+     },
+     "STRW": {
+      "entry_date": "2026-09-23",
+      "entry_price": 13.6,
+      "shares": 0.10452983364160705
+     },
+     "STT": {
+      "entry_date": "2026-10-04",
+      "entry_price": 175.96,
+      "shares": 0.008324493114921656
+     },
+     "TASK": {
+      "entry_date": "2026-10-04",
+      "entry_price": 8.06,
+      "shares": 0.13407087358380035
+     },
+     "TGTX": {
+      "entry_date": "2026-12-03",
+      "entry_price": 70.48,
+      "shares": 0.019181348323748692
+     },
+     "TOP": {
+      "entry_date": "2026-11-17",
+      "entry_price": 16.92,
+      "shares": 0.0762735358550949
+     },
+     "TRN": {
+      "entry_date": "2026-10-13",
+      "entry_price": 26.225,
+      "shares": 0.044783009641061945
+     },
+     "TWFG": {
+      "entry_date": "2026-11-19",
+      "entry_price": 25.44,
+      "shares": 0.054531563739768904
+     },
+     "UVE": {
+      "entry_date": "2026-09-23",
+      "entry_price": 42.47,
+      "shares": 0.028831804069891172
+     },
+     "V": {
+      "entry_date": "2026-12-08",
+      "entry_price": 437.47,
+      "shares": 0.003008349722003
+     },
+     "VALE": {
+      "entry_date": "2026-11-20",
+      "entry_price": 9.49,
+      "shares": 0.13029422925749615
+     },
+     "VEON": {
+      "entry_date": "2026-11-16",
+      "entry_price": 78.94,
+      "shares": 0.017333038528098386
+     },
+     "VLRS": {
+      "entry_date": "2026-09-23",
+      "entry_price": 6.73,
+      "shares": 0.16754523141261468
+     },
+     "VSNT": {
+      "entry_date": "2026-11-23",
+      "entry_price": 34.07,
+      "shares": 0.03433522372268058
+     },
+     "ZIM": {
+      "entry_date": "2026-09-27",
+      "entry_price": 29.19,
+      "shares": 0.03976434261036265
+     }
+    },
+    "units": null
+   },
    "summary": {
     "avg_hold_days": 21.7,
-    "cagr_pct": -24.4,
-    "closed_trades": 342,
-    "cumulative_return_pct": -13.22,
+    "cagr_pct": -26.34,
+    "closed_trades": 343,
+    "cumulative_return_pct": -14.43,
     "excess_vs": {
-     "AGG": -12.56,
-     "DRAM": 26.19,
-     "IWM": -2.49,
-     "QQQ": -0.9,
-     "SOXL": 73.69,
-     "SOXX": 65.08,
-     "SPY": -7.48
+     "AGG": -13.82,
+     "DRAM": 26.35,
+     "IWM": -2.22,
+     "QQQ": -1.38,
+     "SOXL": 72.72,
+     "SOXX": 64.03,
+     "SPY": -7.5
     },
-    "excess_vs_bench_pct": -2.49,
+    "excess_vs_bench_pct": -2.22,
     "inception": "2026-06-12",
-    "max_drawdown_pct": -17.69,
-    "observations": 166,
+    "max_drawdown_pct": -18.56,
+    "observations": 167,
     "open_positions": 68,
-    "sharpe": -1.53,
-    "total_traded_value": 1273.85,
-    "win_rate_pct": 35.4
+    "sharpe": -1.67,
+    "total_traded_value": 1276.38,
+    "win_rate_pct": 35.3
    },
    "trades": [
     {
@@ -25059,6 +25659,22 @@
      "side": "buy",
      "ticker": "HCI",
      "value": 1.315
+    },
+    {
+     "date": "2026-12-15",
+     "price": 103.38,
+     "reason": "left_rank",
+     "side": "sell",
+     "ticker": "ATEX",
+     "value": 1.229
+    },
+    {
+     "date": "2026-12-15",
+     "price": 80.44,
+     "reason": "entered_rank",
+     "side": "buy",
+     "ticker": "BFH",
+     "value": 1.2966
     }
    ]
   },
@@ -25448,17 +26064,28 @@
      "post_exit_return_pct": null,
      "return_pct": 0.44,
      "ticker": "SBH"
+    },
+    {
+     "entry_date": "2026-12-02",
+     "entry_price": 111.04,
+     "exit_date": "2026-12-15",
+     "exit_price": 103.38,
+     "hold_days": 13,
+     "post_exit_days": null,
+     "post_exit_return_pct": null,
+     "return_pct": -7.13,
+     "ticker": "ATEX"
     }
    ],
-   "current_date": "2026-12-14",
+   "current_date": "2026-12-15",
    "exit_pending": {
     "ADAM": "2026-12-02",
     "ATEX": "2026-12-14",
-    "BFH": "2026-12-11",
     "BTG": "2026-11-19",
     "BWLP": "2026-12-02",
     "CAKE": "2026-12-02",
     "CF": "2026-12-11",
+    "CHA": "2026-12-15",
     "DDI": "2026-12-04",
     "ECO": "2026-11-23",
     "ESEA": "2026-11-19",
@@ -25472,107 +26099,107 @@
     "KNSA": "2026-12-11",
     "LFST": "2026-11-19",
     "MEOH": "2026-11-18",
-    "RNR": "2026-12-14",
     "SBH": "2026-12-11",
     "SGU": "2026-11-16",
     "SN": "2026-12-04",
+    "TWFG": "2026-12-15",
     "VSXY": "2026-12-02",
     "WTI": "2026-12-03"
    },
    "last_marks": {
-    "AAUC": 21.13,
+    "AAUC": 21.27,
     "ADAM": 4.84,
     "ADT": 9.94,
-    "AII": 28.46,
-    "ALL": 249.8,
-    "AMT": 189.51,
-    "APA": 39.61,
+    "AII": 27.63,
+    "ALL": 246.67,
+    "AMT": 191.53,
+    "APA": 38.05,
     "ARX": 20.04,
-    "ATEX": 98.575,
-    "AVAL": 3.22,
-    "BB": 10.66,
-    "BCRX": 7.12,
-    "BFH": 83.2,
-    "BHC": 8.73,
+    "ATEX": 103.38,
+    "AVAL": 3.27,
+    "BB": 11.16,
+    "BCRX": 7.25,
+    "BFH": 80.44,
+    "BHC": 8.6,
     "BTG": 4.12,
     "BWLP": 23.44,
     "CAKE": 106.89,
-    "CBL": 48.26,
+    "CBL": 47.59,
     "CF": 108.24,
-    "CHA": 13.87,
-    "CMRE": 12.88,
-    "CON": 43.0,
-    "CRTO": 25.52,
-    "CTVA": 7.77,
+    "CHA": 13.88,
+    "CMRE": 12.59,
+    "CON": 42.77,
+    "CRTO": 25.04,
+    "CTVA": 7.65,
     "DDI": 15.76,
-    "DEA": 20.56,
-    "DXC": 14.32,
+    "DEA": 20.69,
+    "DXC": 13.82,
     "ECO": 80.21,
     "EMBJ": 19.495,
-    "EQNR": 36.42,
+    "EQNR": 35.68,
     "ESEA": 58.59,
     "FLXS": 68.25,
     "FRO": 48.84,
     "FSM": 7.31,
     "GASS": 7.79,
-    "GNE": 19.12,
-    "GSL": 39.87,
-    "GTE": 9.53,
-    "HAFN": 8.46,
-    "HCI": 182.92,
-    "HG": 35.23,
-    "HNGE": 117.56,
-    "HOG": 28.15,
-    "HRTG": 30.43,
-    "IHS": 8.51,
+    "GNE": 19.25,
+    "GSL": 38.59,
+    "GTE": 9.37,
+    "HAFN": 8.72,
+    "HCI": 180.12,
+    "HG": 34.75,
+    "HNGE": 119.69,
+    "HOG": 27.12,
+    "HRTG": 29.89,
+    "IHS": 8.62,
     "INSW": 102.39,
-    "JCAP": 19.0,
+    "JCAP": 18.63,
     "KFY": 73.42,
     "KINS": 20.09,
     "KNSA": 103.99,
-    "KSS": 22.75,
-    "LAMR": 151.67,
+    "KSS": 21.01,
+    "LAMR": 149.11,
     "LFST": 13.82,
-    "LIND": 40.35,
-    "MA": 656.65,
+    "LIND": 40.33,
+    "MA": 639.88,
     "MEOH": 63.08,
     "MRP": 23.99,
-    "NGVT": 53.84,
-    "PANW": 430.13,
-    "PGR": 220.11,
-    "PNRG": 231.34,
-    "PRCH": 23.15,
-    "PXED": 20.15,
-    "PYPL": 54.39,
-    "R": 278.07,
-    "RHLD": 166.46,
-    "RHP": 135.65,
-    "RNG": 67.8,
-    "RNR": 321.14,
+    "NGVT": 51.7,
+    "PANW": 439.64,
+    "PGR": 220.33,
+    "PNRG": 227.53,
+    "PRCH": 22.81,
+    "PXED": 19.81,
+    "PYPL": 53.05,
+    "R": 268.22,
+    "RHLD": 164.55,
+    "RHP": 133.04,
+    "RNG": 67.6,
+    "RNR": 316.89,
     "SBH": 17.59,
-    "SENEA": 35.85,
-    "SEZL": 150.39,
+    "SENEA": 35.31,
+    "SEZL": 141.85,
     "SGU": 13.15,
-    "SLDE": 25.09,
-    "SM": 26.78,
+    "SLDE": 25.55,
+    "SM": 26.28,
     "SN": 264.23,
-    "STGW": 10.74,
-    "STRW": 12.22,
-    "STT": 153.62,
-    "TASK": 9.58,
-    "TGTX": 64.11,
-    "TOP": 17.31,
-    "TRN": 27.39,
-    "TWFG": 23.5,
-    "UVE": 44.54,
-    "V": 428.69,
-    "VALE": 9.57,
-    "VEON": 77.25,
-    "VLRS": 8.5,
-    "VSNT": 36.47,
+    "STGW": 10.48,
+    "STRW": 12.35,
+    "STT": 149.22,
+    "TASK": 9.32,
+    "TGTX": 62.36,
+    "TOP": 15.09,
+    "TRN": 26.79,
+    "TWFG": 21.39,
+    "UVE": 43.78,
+    "V": 417.06,
+    "VALE": 9.51,
+    "VEON": 72.73,
+    "VLRS": 8.55,
+    "VSNT": 36.32,
     "VSXY": 69.26,
     "WTI": 2.9,
-    "ZIM": 31.95
+    "ZIM": 32.19
    },
    "nav_series": [
     {
@@ -26020,367 +26647,32 @@
      "nav": 94.8059,
      "price_session": "2026-12-14",
      "stale_marks": []
+    },
+    {
+     "bench": 256.57,
+     "benches": {
+      "AGG": 96.47,
+      "DRAM": 38.5,
+      "IWM": 256.57,
+      "QQQ": 626.53,
+      "SOXL": 30.14,
+      "SOXX": 128.4,
+      "SPY": 688.57
+     },
+     "date": "2026-12-15",
+     "dial_note": "kept_month_already_decided",
+     "gross": 0.5,
+     "market_state": {
+      "as_of": "2026-12-15",
+      "driver": "sector_led:information_technology",
+      "step": "stress"
+     },
+     "nav": 94.1153,
+     "price_session": "2026-12-15",
+     "stale_marks": []
     }
    ],
    "prev_day_state": {
-    "cash": 44.515726101796844,
-    "dial_state": {
-     "decided_on": "2026-11-30",
-     "dial": "half",
-     "gross": 0.5,
-     "month": "2026-12",
-     "read_at_session": "2026-12-02"
-    },
-    "holdings": {
-     "AAUC": {
-      "entry_date": "2026-12-02",
-      "entry_price": 20.82,
-      "shares": 0.03681754443947251
-     },
-     "ADT": {
-      "entry_date": "2026-11-13",
-      "entry_price": 9.9,
-      "shares": 0.07698891627506965
-     },
-     "AII": {
-      "entry_date": "2026-11-13",
-      "entry_price": 27.92,
-      "shares": 0.02573499846072435
-     },
-     "ALL": {
-      "entry_date": "2026-11-13",
-      "entry_price": 267.64,
-      "shares": 0.00283533268295787
-     },
-     "AMT": {
-      "entry_date": "2026-11-13",
-      "entry_price": 191.64,
-      "shares": 0.0041295458152635295
-     },
-     "APA": {
-      "entry_date": "2026-11-13",
-      "entry_price": 48.44,
-      "shares": 0.016296563419354062
-     },
-     "ARX": {
-      "entry_date": "2026-11-13",
-      "entry_price": 19.85,
-      "shares": 0.038262563811405095
-     },
-     "ATEX": {
-      "entry_date": "2026-12-02",
-      "entry_price": 111.04,
-      "shares": 0.006903289582401095
-     },
-     "AVAL": {
-      "entry_date": "2026-11-24",
-      "entry_price": 3.41,
-      "shares": 0.21230926772233696
-     },
-     "BCRX": {
-      "entry_date": "2026-11-13",
-      "entry_price": 7.61,
-      "shares": 0.10021511165293835
-     },
-     "BFH": {
-      "entry_date": "2026-12-10",
-      "entry_price": 83.88,
-      "shares": 0.008354546956373133
-     },
-     "BHC": {
-      "entry_date": "2026-11-13",
-      "entry_price": 8.35,
-      "shares": 0.0890409195237371
-     },
-     "CBL": {
-      "entry_date": "2026-11-13",
-      "entry_price": 54.61,
-      "shares": 0.01492150100084553
-     },
-     "CF": {
-      "entry_date": "2026-11-13",
-      "entry_price": 125.09,
-      "shares": 0.006422771308023844
-     },
-     "CHA": {
-      "entry_date": "2026-11-20",
-      "entry_price": 13.13,
-      "shares": 0.05975278383449062
-     },
-     "CMRE": {
-      "entry_date": "2026-11-13",
-      "entry_price": 13.39,
-      "shares": 0.06063566198275176
-     },
-     "CON": {
-      "entry_date": "2026-11-17",
-      "entry_price": 42.38,
-      "shares": 0.017712997237350443
-     },
-     "CRTO": {
-      "entry_date": "2026-11-13",
-      "entry_price": 18.03,
-      "shares": 0.03966092106285455
-     },
-     "CTVA": {
-      "entry_date": "2026-12-04",
-      "entry_price": 8.17,
-      "shares": 0.09211272146217037
-     },
-     "DEA": {
-      "entry_date": "2026-11-17",
-      "entry_price": 21.75,
-      "shares": 0.03484752746113538
-     },
-     "DXC": {
-      "entry_date": "2026-11-13",
-      "entry_price": 14.73,
-      "shares": 0.05084658246318809
-     },
-     "EQNR": {
-      "entry_date": "2026-11-13",
-      "entry_price": 42.95,
-      "shares": 0.019295956230966825
-     },
-     "GNE": {
-      "entry_date": "2026-12-10",
-      "entry_price": 19.05,
-      "shares": 0.03678632014176264
-     },
-     "GSL": {
-      "entry_date": "2026-12-10",
-      "entry_price": 41.73,
-      "shares": 0.016793179935312208
-     },
-     "HAFN": {
-      "entry_date": "2026-11-13",
-      "entry_price": 9.59,
-      "shares": 0.0836652328345982
-     },
-     "HG": {
-      "entry_date": "2026-11-13",
-      "entry_price": 38.4,
-      "shares": 0.01955728582002496
-     },
-     "HNGE": {
-      "entry_date": "2026-11-13",
-      "entry_price": 115.39,
-      "shares": 0.0069539591782886625
-     },
-     "HOG": {
-      "entry_date": "2026-11-13",
-      "entry_price": 32.38,
-      "shares": 0.022450376174468028
-     },
-     "HRTG": {
-      "entry_date": "2026-11-13",
-      "entry_price": 33.68,
-      "shares": 0.023574588073338815
-     },
-     "IHS": {
-      "entry_date": "2026-11-13",
-      "entry_price": 8.42,
-      "shares": 0.09030690416151536
-     },
-     "JCAP": {
-      "entry_date": "2026-11-13",
-      "entry_price": 20.88,
-      "shares": 0.036191370898537016
-     },
-     "KNSA": {
-      "entry_date": "2026-12-10",
-      "entry_price": 101.17,
-      "shares": 0.006926751000302247
-     },
-     "KSS": {
-      "entry_date": "2026-12-10",
-      "entry_price": 23.3,
-      "shares": 0.030076369042943276
-     },
-     "LAMR": {
-      "entry_date": "2026-11-13",
-      "entry_price": 161.76,
-      "shares": 0.004897442213779088
-     },
-     "LIND": {
-      "entry_date": "2026-11-30",
-      "entry_price": 40.56,
-      "shares": 0.01874469416778554
-     },
-     "MA": {
-      "entry_date": "2026-11-13",
-      "entry_price": 661.19,
-      "shares": 0.0011482746600828444
-     },
-     "MRP": {
-      "entry_date": "2026-11-13",
-      "entry_price": 25.87,
-      "shares": 0.029576650024182756
-     },
-     "NGVT": {
-      "entry_date": "2026-11-13",
-      "entry_price": 61.72,
-      "shares": 0.012971243552130524
-     },
-     "PANW": {
-      "entry_date": "2026-12-04",
-      "entry_price": 466.61,
-      "shares": 0.0016128264168061804
-     },
-     "PGR": {
-      "entry_date": "2026-11-13",
-      "entry_price": 235.78,
-      "shares": 0.00325290904677944
-     },
-     "PNRG": {
-      "entry_date": "2026-11-25",
-      "entry_price": 225.6,
-      "shares": 0.0032653169013931527
-     },
-     "PRCH": {
-      "entry_date": "2026-11-13",
-      "entry_price": 21.05,
-      "shares": 0.03481587666416795
-     },
-     "PXED": {
-      "entry_date": "2026-12-04",
-      "entry_price": 19.97,
-      "shares": 0.03768457357766309
-     },
-     "PYPL": {
-      "entry_date": "2026-11-24",
-      "entry_price": 56.17,
-      "shares": 0.012883540755970075
-     },
-     "R": {
-      "entry_date": "2026-11-13",
-      "entry_price": 282.0,
-      "shares": 0.0026560854165151577
-     },
-     "RHLD": {
-      "entry_date": "2026-11-13",
-      "entry_price": 149.01,
-      "shares": 0.004947359931995259
-     },
-     "RHP": {
-      "entry_date": "2026-11-20",
-      "entry_price": 132.95,
-      "shares": 0.005621393196546256
-     },
-     "RNG": {
-      "entry_date": "2026-11-13",
-      "entry_price": 75.39,
-      "shares": 0.01091337730703307
-     },
-     "RNR": {
-      "entry_date": "2026-11-13",
-      "entry_price": 353.62,
-      "shares": 0.002230844322200988
-     },
-     "SBH": {
-      "entry_date": "2026-12-10",
-      "entry_price": 17.47,
-      "shares": 0.04011330273042807
-     },
-     "SENEA": {
-      "entry_date": "2026-11-13",
-      "entry_price": 176.47,
-      "shares": 0.004710432368107894
-     },
-     "SEZL": {
-      "entry_date": "2026-11-13",
-      "entry_price": 154.6,
-      "shares": 0.005168793375309844
-     },
-     "SLDE": {
-      "entry_date": "2026-11-13",
-      "entry_price": 25.77,
-      "shares": 0.030008407196811634
-     },
-     "SM": {
-      "entry_date": "2026-11-20",
-      "entry_price": 28.57,
-      "shares": 0.02576708151194015
-     },
-     "STGW": {
-      "entry_date": "2026-11-24",
-      "entry_price": 10.8,
-      "shares": 0.06674170500203061
-     },
-     "STRW": {
-      "entry_date": "2026-11-13",
-      "entry_price": 12.3,
-      "shares": 0.061220102098248165
-     },
-     "STT": {
-      "entry_date": "2026-11-13",
-      "entry_price": 173.45,
-      "shares": 0.004652608174357158
-     },
-     "TASK": {
-      "entry_date": "2026-11-13",
-      "entry_price": 9.21,
-      "shares": 0.08177011263439893
-     },
-     "TGTX": {
-      "entry_date": "2026-12-02",
-      "entry_price": 70.4,
-      "shares": 0.010888370386787182
-     },
-     "TOP": {
-      "entry_date": "2026-11-18",
-      "entry_price": 17.06,
-      "shares": 0.04393384550974088
-     },
-     "TRN": {
-      "entry_date": "2026-11-13",
-      "entry_price": 30.54,
-      "shares": 0.02657350447642906
-     },
-     "TWFG": {
-      "entry_date": "2026-11-20",
-      "entry_price": 25.66,
-      "shares": 0.028826081329153822
-     },
-     "UVE": {
-      "entry_date": "2026-11-13",
-      "entry_price": 48.57,
-      "shares": 0.015639445208995885
-     },
-     "V": {
-      "entry_date": "2026-12-08",
-      "entry_price": 437.47,
-      "shares": 0.001719816405608728
-     },
-     "VALE": {
-      "entry_date": "2026-11-23",
-      "entry_price": 9.8,
-      "shares": 0.07975877850918954
-     },
-     "VEON": {
-      "entry_date": "2026-11-13",
-      "entry_price": 79.17,
-      "shares": 0.009607589712265675
-     },
-     "VLRS": {
-      "entry_date": "2026-11-13",
-      "entry_price": 7.99,
-      "shares": 0.09062004777127403
-     },
-     "VSNT": {
-      "entry_date": "2026-11-25",
-      "entry_price": 35.31,
-      "shares": 0.022120993683348744
-     },
-     "ZIM": {
-      "entry_date": "2026-11-13",
-      "entry_price": 29.34,
-      "shares": 0.025144165436043895
-     }
-    },
-    "units": null
-   },
-   "state": {
     "cash": 45.17008828057058,
     "dial_state": {
      "decided_on": "2026-11-30",
@@ -26733,28 +27025,381 @@
     },
     "units": null
    },
-   "summary": {
-    "avg_hold_days": 8.8,
-    "cagr_pct": -9.99,
-    "closed_trades": 35,
-    "cumulative_return_pct": -5.19,
-    "excess_vs": {
-     "AGG": -6.59,
-     "DRAM": 1.9,
-     "IWM": 0.79,
-     "QQQ": 1.88,
-     "SOXL": 42.15,
-     "SOXX": 8.16,
-     "SPY": 2.35
+   "state": {
+    "cash": 45.168958335068474,
+    "dial_state": {
+     "decided_on": "2026-11-30",
+     "dial": "half",
+     "gross": 0.5,
+     "month": "2026-12",
+     "read_at_session": "2026-12-02"
     },
-    "excess_vs_bench_pct": 0.79,
+    "holdings": {
+     "AAUC": {
+      "entry_date": "2026-12-02",
+      "entry_price": 20.82,
+      "shares": 0.03681754443947251
+     },
+     "ADT": {
+      "entry_date": "2026-11-13",
+      "entry_price": 9.9,
+      "shares": 0.07698891627506965
+     },
+     "AII": {
+      "entry_date": "2026-11-13",
+      "entry_price": 27.92,
+      "shares": 0.02573499846072435
+     },
+     "ALL": {
+      "entry_date": "2026-11-13",
+      "entry_price": 267.64,
+      "shares": 0.00283533268295787
+     },
+     "AMT": {
+      "entry_date": "2026-11-13",
+      "entry_price": 191.64,
+      "shares": 0.0041295458152635295
+     },
+     "APA": {
+      "entry_date": "2026-11-13",
+      "entry_price": 48.44,
+      "shares": 0.016296563419354062
+     },
+     "ARX": {
+      "entry_date": "2026-11-13",
+      "entry_price": 19.85,
+      "shares": 0.038262563811405095
+     },
+     "AVAL": {
+      "entry_date": "2026-11-24",
+      "entry_price": 3.41,
+      "shares": 0.21230926772233696
+     },
+     "BB": {
+      "entry_date": "2026-12-14",
+      "entry_price": 10.66,
+      "shares": 0.06721123227425736
+     },
+     "BCRX": {
+      "entry_date": "2026-11-13",
+      "entry_price": 7.61,
+      "shares": 0.10021511165293835
+     },
+     "BFH": {
+      "entry_date": "2026-12-15",
+      "entry_price": 80.44,
+      "shares": 0.0088416875642692
+     },
+     "BHC": {
+      "entry_date": "2026-11-13",
+      "entry_price": 8.35,
+      "shares": 0.0890409195237371
+     },
+     "CBL": {
+      "entry_date": "2026-11-13",
+      "entry_price": 54.61,
+      "shares": 0.01492150100084553
+     },
+     "CHA": {
+      "entry_date": "2026-11-20",
+      "entry_price": 13.13,
+      "shares": 0.05975278383449062
+     },
+     "CMRE": {
+      "entry_date": "2026-11-13",
+      "entry_price": 13.39,
+      "shares": 0.06063566198275176
+     },
+     "CON": {
+      "entry_date": "2026-11-17",
+      "entry_price": 42.38,
+      "shares": 0.017712997237350443
+     },
+     "CRTO": {
+      "entry_date": "2026-11-13",
+      "entry_price": 18.03,
+      "shares": 0.03966092106285455
+     },
+     "CTVA": {
+      "entry_date": "2026-12-04",
+      "entry_price": 8.17,
+      "shares": 0.09211272146217037
+     },
+     "DEA": {
+      "entry_date": "2026-11-17",
+      "entry_price": 21.75,
+      "shares": 0.03484752746113538
+     },
+     "DXC": {
+      "entry_date": "2026-11-13",
+      "entry_price": 14.73,
+      "shares": 0.05084658246318809
+     },
+     "EQNR": {
+      "entry_date": "2026-11-13",
+      "entry_price": 42.95,
+      "shares": 0.019295956230966825
+     },
+     "GNE": {
+      "entry_date": "2026-12-10",
+      "entry_price": 19.05,
+      "shares": 0.03678632014176264
+     },
+     "GSL": {
+      "entry_date": "2026-12-10",
+      "entry_price": 41.73,
+      "shares": 0.016793179935312208
+     },
+     "GTE": {
+      "entry_date": "2026-12-14",
+      "entry_price": 9.53,
+      "shares": 0.0751806648524222
+     },
+     "HAFN": {
+      "entry_date": "2026-11-13",
+      "entry_price": 9.59,
+      "shares": 0.0836652328345982
+     },
+     "HCI": {
+      "entry_date": "2026-12-14",
+      "entry_price": 182.92,
+      "shares": 0.003916858386418016
+     },
+     "HG": {
+      "entry_date": "2026-11-13",
+      "entry_price": 38.4,
+      "shares": 0.01955728582002496
+     },
+     "HNGE": {
+      "entry_date": "2026-11-13",
+      "entry_price": 115.39,
+      "shares": 0.0069539591782886625
+     },
+     "HOG": {
+      "entry_date": "2026-11-13",
+      "entry_price": 32.38,
+      "shares": 0.022450376174468028
+     },
+     "HRTG": {
+      "entry_date": "2026-11-13",
+      "entry_price": 33.68,
+      "shares": 0.023574588073338815
+     },
+     "IHS": {
+      "entry_date": "2026-11-13",
+      "entry_price": 8.42,
+      "shares": 0.09030690416151536
+     },
+     "JCAP": {
+      "entry_date": "2026-11-13",
+      "entry_price": 20.88,
+      "shares": 0.036191370898537016
+     },
+     "KSS": {
+      "entry_date": "2026-12-10",
+      "entry_price": 23.3,
+      "shares": 0.030076369042943276
+     },
+     "LAMR": {
+      "entry_date": "2026-11-13",
+      "entry_price": 161.76,
+      "shares": 0.004897442213779088
+     },
+     "LIND": {
+      "entry_date": "2026-11-30",
+      "entry_price": 40.56,
+      "shares": 0.01874469416778554
+     },
+     "MA": {
+      "entry_date": "2026-11-13",
+      "entry_price": 661.19,
+      "shares": 0.0011482746600828444
+     },
+     "MRP": {
+      "entry_date": "2026-11-13",
+      "entry_price": 25.87,
+      "shares": 0.029576650024182756
+     },
+     "NGVT": {
+      "entry_date": "2026-11-13",
+      "entry_price": 61.72,
+      "shares": 0.012971243552130524
+     },
+     "PANW": {
+      "entry_date": "2026-12-04",
+      "entry_price": 466.61,
+      "shares": 0.0016128264168061804
+     },
+     "PGR": {
+      "entry_date": "2026-11-13",
+      "entry_price": 235.78,
+      "shares": 0.00325290904677944
+     },
+     "PNRG": {
+      "entry_date": "2026-11-25",
+      "entry_price": 225.6,
+      "shares": 0.0032653169013931527
+     },
+     "PRCH": {
+      "entry_date": "2026-11-13",
+      "entry_price": 21.05,
+      "shares": 0.03481587666416795
+     },
+     "PXED": {
+      "entry_date": "2026-12-04",
+      "entry_price": 19.97,
+      "shares": 0.03768457357766309
+     },
+     "PYPL": {
+      "entry_date": "2026-11-24",
+      "entry_price": 56.17,
+      "shares": 0.012883540755970075
+     },
+     "R": {
+      "entry_date": "2026-11-13",
+      "entry_price": 282.0,
+      "shares": 0.0026560854165151577
+     },
+     "RHLD": {
+      "entry_date": "2026-11-13",
+      "entry_price": 149.01,
+      "shares": 0.004947359931995259
+     },
+     "RHP": {
+      "entry_date": "2026-11-20",
+      "entry_price": 132.95,
+      "shares": 0.005621393196546256
+     },
+     "RNG": {
+      "entry_date": "2026-11-13",
+      "entry_price": 75.39,
+      "shares": 0.01091337730703307
+     },
+     "RNR": {
+      "entry_date": "2026-11-13",
+      "entry_price": 353.62,
+      "shares": 0.002230844322200988
+     },
+     "SENEA": {
+      "entry_date": "2026-11-13",
+      "entry_price": 176.47,
+      "shares": 0.004710432368107894
+     },
+     "SEZL": {
+      "entry_date": "2026-11-13",
+      "entry_price": 154.6,
+      "shares": 0.005168793375309844
+     },
+     "SLDE": {
+      "entry_date": "2026-11-13",
+      "entry_price": 25.77,
+      "shares": 0.030008407196811634
+     },
+     "SM": {
+      "entry_date": "2026-11-20",
+      "entry_price": 28.57,
+      "shares": 0.02576708151194015
+     },
+     "STGW": {
+      "entry_date": "2026-11-24",
+      "entry_price": 10.8,
+      "shares": 0.06674170500203061
+     },
+     "STRW": {
+      "entry_date": "2026-11-13",
+      "entry_price": 12.3,
+      "shares": 0.061220102098248165
+     },
+     "STT": {
+      "entry_date": "2026-11-13",
+      "entry_price": 173.45,
+      "shares": 0.004652608174357158
+     },
+     "TASK": {
+      "entry_date": "2026-11-13",
+      "entry_price": 9.21,
+      "shares": 0.08177011263439893
+     },
+     "TGTX": {
+      "entry_date": "2026-12-02",
+      "entry_price": 70.4,
+      "shares": 0.010888370386787182
+     },
+     "TOP": {
+      "entry_date": "2026-11-18",
+      "entry_price": 17.06,
+      "shares": 0.04393384550974088
+     },
+     "TRN": {
+      "entry_date": "2026-11-13",
+      "entry_price": 30.54,
+      "shares": 0.02657350447642906
+     },
+     "TWFG": {
+      "entry_date": "2026-11-20",
+      "entry_price": 25.66,
+      "shares": 0.028826081329153822
+     },
+     "UVE": {
+      "entry_date": "2026-11-13",
+      "entry_price": 48.57,
+      "shares": 0.015639445208995885
+     },
+     "V": {
+      "entry_date": "2026-12-08",
+      "entry_price": 437.47,
+      "shares": 0.001719816405608728
+     },
+     "VALE": {
+      "entry_date": "2026-11-23",
+      "entry_price": 9.8,
+      "shares": 0.07975877850918954
+     },
+     "VEON": {
+      "entry_date": "2026-11-13",
+      "entry_price": 79.17,
+      "shares": 0.009607589712265675
+     },
+     "VLRS": {
+      "entry_date": "2026-11-13",
+      "entry_price": 7.99,
+      "shares": 0.09062004777127403
+     },
+     "VSNT": {
+      "entry_date": "2026-11-25",
+      "entry_price": 35.31,
+      "shares": 0.022120993683348744
+     },
+     "ZIM": {
+      "entry_date": "2026-11-13",
+      "entry_price": 29.34,
+      "shares": 0.025144165436043895
+     }
+    },
+    "units": null
+   },
+   "summary": {
+    "avg_hold_days": 8.9,
+    "cagr_pct": -11.22,
+    "closed_trades": 36,
+    "cumulative_return_pct": -5.88,
+    "excess_vs": {
+     "AGG": -7.34,
+     "DRAM": 3.31,
+     "IWM": 1.67,
+     "QQQ": 1.96,
+     "SOXL": 42.43,
+     "SOXX": 8.11,
+     "SPY": 2.84
+    },
+    "excess_vs_bench_pct": 1.67,
     "inception": "2026-06-12",
     "max_drawdown_pct": -6.98,
-    "observations": 20,
+    "observations": 21,
     "open_positions": 68,
-    "sharpe": null,
-    "total_traded_value": 246.57,
-    "win_rate_pct": 37.1
+    "sharpe": -4.67,
+    "total_traded_value": 247.99,
+    "win_rate_pct": 36.1
    },
    "trades": [
     {
@@ -29780,6 +30425,22 @@
      "side": "buy",
      "ticker": "HCI",
      "value": 0.7183
+    },
+    {
+     "date": "2026-12-15",
+     "price": 103.38,
+     "reason": "left_rank",
+     "side": "sell",
+     "ticker": "ATEX",
+     "value": 0.7119
+    },
+    {
+     "date": "2026-12-15",
+     "price": 80.44,
+     "reason": "entered_rank",
+     "side": "buy",
+     "ticker": "BFH",
+     "value": 0.713
     }
    ]
   },
@@ -54061,7 +54722,7 @@
      "ticker": "VRSK"
     }
    ],
-   "current_date": "2026-12-14",
+   "current_date": "2026-12-15",
    "dividends": [
     {
      "amount": 0.0378,
@@ -55673,6 +56334,27 @@
      "nav": 95.7626,
      "price_session": "2026-12-14",
      "stale_marks": []
+    },
+    {
+     "bench": 256.57,
+     "benches": {
+      "AGG": 96.47,
+      "DRAM": 38.5,
+      "IWM": 256.57,
+      "QQQ": 626.53,
+      "SOXL": 30.14,
+      "SOXX": 128.4,
+      "SPY": 688.57
+     },
+     "date": "2026-12-15",
+     "market_state": {
+      "as_of": "2026-12-15",
+      "driver": "sector_led:information_technology",
+      "step": "stress"
+     },
+     "nav": 95.7626,
+     "price_session": "2026-12-15",
+     "stale_marks": []
     }
    ],
    "prev_day_state": {
@@ -55687,24 +56369,24 @@
    },
    "summary": {
     "avg_hold_days": 18.0,
-    "cagr_pct": -8.19,
+    "cagr_pct": -8.15,
     "closed_trades": 52,
     "cumulative_return_pct": -4.24,
     "excess_vs": {
-     "AGG": -3.66,
-     "DRAM": 25.72,
-     "IWM": 8.57,
-     "QQQ": 6.87,
-     "SOXL": 69.2,
-     "SOXX": 70.6,
-     "SPY": 4.7
+     "AGG": -3.71,
+     "DRAM": 27.31,
+     "IWM": 10.02,
+     "QQQ": 7.61,
+     "SOXL": 69.69,
+     "SOXX": 70.78,
+     "SPY": 5.86
     },
-    "excess_vs_bench_pct": 8.57,
+    "excess_vs_bench_pct": 10.02,
     "inception": "2026-06-12",
     "max_drawdown_pct": -4.4,
-    "observations": 95,
+    "observations": 96,
     "open_positions": 0,
-    "sharpe": -2.04,
+    "sharpe": -2.03,
     "total_traded_value": 387.75,
     "win_rate_pct": 38.5
    },
@@ -57926,97 +58608,97 @@
      "ticker": "NREF"
     }
    ],
-   "current_date": "2026-12-14",
+   "current_date": "2026-12-15",
    "dividends": [],
    "exit_pending": {
     "MSGS": "2026-11-02",
     "NREF": "2026-11-12"
    },
    "last_marks": {
-    "AAUC": 21.13,
-    "ACIC": 9.59,
-    "AII": 28.46,
-    "ALL": 249.8,
-    "AMT": 189.51,
+    "AAUC": 21.27,
+    "ACIC": 9.37,
+    "AII": 27.63,
+    "ALL": 246.67,
+    "AMT": 191.53,
     "ARX": 20.04,
-    "BCRX": 7.12,
-    "BFH": 83.2,
-    "BHC": 8.73,
-    "BIP": 46.99,
-    "BTG": 4.75,
-    "BUD": 76.38,
-    "CBL": 48.26,
-    "CHA": 13.87,
-    "CI": 255.42,
-    "CIM": 6.96,
-    "CMRE": 12.88,
-    "CPA": 153.29,
-    "CWEN": 31.55,
-    "CX": 9.19,
-    "DAC": 143.61,
-    "DAR": 46.96,
-    "DDI": 16.17,
-    "DEA": 20.56,
-    "DEC": 12.23,
-    "DVA": 161.13,
-    "DXC": 14.32,
-    "EAT": 216.72,
-    "ECPG": 99.9,
-    "EFXT": 20.1,
-    "ESEA": 59.32,
-    "GASS": 6.8,
-    "GOLD": 38.24,
-    "GSL": 39.87,
-    "GTE": 9.53,
-    "HG": 35.23,
-    "HNGE": 117.56,
-    "HRMY": 34.75,
-    "HRTG": 30.43,
-    "IRWD": 5.93,
-    "JBS": 13.01,
-    "JCAP": 19.0,
-    "MA": 656.65,
-    "MFA": 6.5,
+    "BCRX": 7.25,
+    "BFH": 80.44,
+    "BHC": 8.6,
+    "BIP": 46.52,
+    "BTG": 4.78,
+    "BUD": 76.82,
+    "CBL": 47.59,
+    "CHA": 13.88,
+    "CI": 249.53,
+    "CIM": 6.63,
+    "CMRE": 12.59,
+    "CPA": 157.27,
+    "CWEN": 31.48,
+    "CX": 8.94,
+    "DAC": 138.76,
+    "DAR": 46.33,
+    "DDI": 16.18,
+    "DEA": 20.69,
+    "DEC": 12.09,
+    "DVA": 157.44,
+    "DXC": 13.82,
+    "EAT": 206.83,
+    "ECPG": 97.27,
+    "EFXT": 20.4,
+    "ESEA": 58.04,
+    "GASS": 6.61,
+    "GOLD": 37.56,
+    "GSL": 38.59,
+    "GTE": 9.37,
+    "HG": 34.75,
+    "HNGE": 119.69,
+    "HRMY": 35.48,
+    "HRTG": 29.89,
+    "IRWD": 6.06,
+    "JBS": 13.43,
+    "JCAP": 18.63,
+    "MA": 639.88,
+    "MFA": 6.18,
     "MRP": 23.99,
     "MSGS": 310.15,
-    "MTCH": 42.29,
-    "MU": 739.65,
-    "NJR": 53.06,
+    "MTCH": 41.54,
+    "MU": 743.26,
+    "NJR": 51.59,
     "NREF": 12.27,
-    "NUTX": 151.89,
-    "NXT": 72.31,
-    "OPY": 81.62,
-    "PEBO": 33.06,
-    "PGR": 220.11,
-    "PGY": 14.46,
-    "PNRG": 231.34,
-    "PTCT": 61.19,
-    "QUAD": 6.67,
-    "R": 278.07,
-    "RHP": 135.65,
-    "RNG": 67.8,
-    "RNR": 321.14,
+    "NUTX": 149.39,
+    "NXT": 70.25,
+    "OPY": 79.78,
+    "PEBO": 32.19,
+    "PGR": 220.33,
+    "PGY": 14.26,
+    "PNRG": 227.53,
+    "PTCT": 60.62,
+    "QUAD": 6.58,
+    "R": 268.22,
+    "RHP": 133.04,
+    "RNG": 67.6,
+    "RNR": 316.89,
     "RNW": 6.95,
-    "SAH": 57.4,
-    "SEZL": 150.39,
-    "SGU": 12.88,
-    "STRW": 12.22,
-    "TASK": 9.58,
-    "TLK": 11.49,
-    "TRN": 27.39,
-    "TTAM": 9.87,
-    "TWFG": 23.5,
-    "UFCS": 46.92,
-    "UGI": 31.86,
-    "UVE": 44.54,
-    "VEON": 77.25,
-    "VLGEA": 33.12,
-    "VLRS": 8.5,
-    "VSNT": 36.47,
-    "WLKP": 20.04,
-    "WNC": 10.14,
-    "WSE": 11.75,
-    "WTM": 2031.03
+    "SAH": 55.04,
+    "SEZL": 141.85,
+    "SGU": 12.84,
+    "STRW": 12.35,
+    "TASK": 9.32,
+    "TLK": 11.4,
+    "TRN": 26.79,
+    "TTAM": 9.5,
+    "TWFG": 21.39,
+    "UFCS": 46.36,
+    "UGI": 31.07,
+    "UVE": 43.78,
+    "VEON": 72.73,
+    "VLGEA": 33.32,
+    "VLRS": 8.55,
+    "VSNT": 36.32,
+    "WLKP": 19.88,
+    "WNC": 9.52,
+    "WSE": 11.6,
+    "WTM": 1958.9301
    },
    "nav_series": [
     {
@@ -58938,6 +59620,27 @@
      "nav": 96.4535,
      "price_session": "2026-12-14",
      "stale_marks": []
+    },
+    {
+     "bench": 256.57,
+     "benches": {
+      "AGG": 96.47,
+      "DRAM": 38.5,
+      "IWM": 256.57,
+      "QQQ": 626.53,
+      "SOXL": 30.14,
+      "SOXX": 128.4,
+      "SPY": 688.57
+     },
+     "date": "2026-12-15",
+     "market_state": {
+      "as_of": "2026-12-15",
+      "driver": "sector_led:information_technology",
+      "step": "stress"
+     },
+     "nav": 95.0686,
+     "price_session": "2026-12-15",
+     "stale_marks": []
     }
    ],
    "prev_day_state": {
@@ -59774,24 +60477,24 @@
    },
    "summary": {
     "avg_hold_days": 23.8,
-    "cagr_pct": -6.88,
+    "cagr_pct": -9.45,
     "closed_trades": 4,
-    "cumulative_return_pct": -3.55,
+    "cumulative_return_pct": -4.93,
     "excess_vs": {
-     "AGG": -4.97,
-     "DRAM": 15.41,
-     "IWM": 1.15,
-     "QQQ": 9.48,
-     "SOXL": 67.85,
-     "SOXX": 71.09,
-     "SPY": 6.06
+     "AGG": -6.4,
+     "DRAM": 15.86,
+     "IWM": 1.35,
+     "QQQ": 8.82,
+     "SOXL": 66.99,
+     "SOXX": 69.89,
+     "SPY": 5.82
     },
-    "excess_vs_bench_pct": 1.15,
+    "excess_vs_bench_pct": 1.35,
     "inception": "2026-06-12",
     "max_drawdown_pct": -7.09,
-    "observations": 49,
+    "observations": 50,
     "open_positions": 82,
-    "sharpe": -1.01,
+    "sharpe": -1.44,
     "total_traded_value": 106.46,
     "win_rate_pct": 0.0
    },
@@ -60805,11 +61508,32 @@
      "post_exit_return_pct": null,
      "return_pct": 29.91,
      "ticker": "BNED"
+    },
+    {
+     "entry_date": "2026-11-24",
+     "entry_price": 70.55,
+     "exit_date": "2026-12-15",
+     "exit_price": 77.89,
+     "hold_days": 21,
+     "post_exit_days": null,
+     "post_exit_return_pct": null,
+     "return_pct": 10.13,
+     "ticker": "GMED"
+    },
+    {
+     "entry_date": "2026-11-19",
+     "entry_price": 25.91,
+     "exit_date": "2026-12-15",
+     "exit_price": 25.55,
+     "hold_days": 26,
+     "post_exit_days": null,
+     "post_exit_return_pct": null,
+     "return_pct": -1.64,
+     "ticker": "PMTS"
     }
    ],
-   "current_date": "2026-12-14",
+   "current_date": "2026-12-15",
    "exit_pending": {
-    "APLE": "2026-12-14",
     "BHC": "2026-11-19",
     "BNED": "2026-12-10",
     "CRTO": "2026-12-02",
@@ -60828,101 +61552,102 @@
     "SAH": "2026-11-18",
     "SNDK": "2026-12-03",
     "UVE": "2026-12-07",
-    "WTM": "2026-11-18",
     "ZIM": "2026-11-18"
    },
    "last_marks": {
-    "AII": 28.46,
-    "ALL": 249.8,
-    "AMPH": 28.98,
-    "ANIP": 72.95,
-    "APLE": 19.22,
-    "ARLP": 22.79,
-    "BBWI": 15.69,
-    "BFH": 83.2,
+    "AII": 27.63,
+    "ALL": 246.67,
+    "AMPH": 28.67,
+    "ANIP": 70.33,
+    "APLE": 18.93,
+    "ARLP": 22.17,
+    "BBWI": 14.95,
+    "BFH": 80.44,
     "BHC": 8.22,
-    "BLBD": 37.75,
-    "BLMN": 10.61,
+    "BLBD": 38.13,
+    "BLMN": 9.63,
     "BNED": 15.85,
-    "BUD": 76.38,
-    "BWLP": 21.24,
-    "CAAP": 23.31,
-    "CCSI": 39.01,
-    "CE": 41.56,
-    "CENT": 35.39,
-    "CENTA": 31.91,
-    "CF": 108.24,
-    "CMCSA": 26.11,
-    "CMRE": 12.88,
+    "BUD": 76.82,
+    "BWLP": 20.81,
+    "CAAP": 23.56,
+    "CCSI": 37.16,
+    "CE": 40.46,
+    "CENT": 35.46,
+    "CENTA": 31.64,
+    "CF": 106.04,
+    "CMCSA": 25.79,
+    "CMRE": 12.59,
+    "CROX": 142.13,
     "CRTO": 19.76,
-    "CTVA": 7.77,
-    "CWEN": 31.55,
-    "CWK": 12.55,
-    "CXW": 31.38,
-    "DAC": 143.61,
-    "DAR": 46.96,
+    "CTVA": 7.65,
+    "CWEN": 31.48,
+    "CWK": 12.37,
+    "CXW": 30.3,
+    "DAC": 138.76,
+    "DAR": 46.33,
     "DDI": 15.35,
     "DEC": 12.87,
     "DHT": 22.21,
-    "DVA": 161.13,
-    "DXC": 14.32,
-    "ECPG": 99.9,
-    "EEFT": 68.67,
+    "DVA": 157.44,
+    "DXC": 13.82,
+    "ECPG": 97.27,
+    "EEFT": 65.74,
     "EFOR": 38.77,
     "EFXT": 21.19,
     "EQNR": 39.69,
-    "ESEA": 59.32,
-    "FSM": 8.15,
-    "GMED": 77.98,
-    "GSL": 39.87,
+    "ESEA": 58.04,
+    "FSM": 8.2,
+    "GMED": 77.89,
+    "GSL": 38.59,
     "HCI": 188.72,
-    "HG": 35.23,
-    "HOG": 28.15,
-    "HRMY": 34.75,
-    "HRTG": 30.43,
+    "HG": 34.75,
+    "HOG": 27.12,
+    "HRMY": 35.48,
+    "HRTG": 29.89,
     "IHS": 8.43,
     "INSW": 97.42,
-    "IRWD": 5.93,
-    "KFY": 67.92,
+    "IRWD": 6.06,
+    "KFY": 65.71,
     "KINS": 21.34,
-    "KMT": 23.91,
-    "KSS": 22.75,
-    "LPG": 44.96,
-    "LW": 50.53,
-    "MHO": 121.0,
+    "KMT": 23.5,
+    "KSS": 21.01,
+    "LPG": 42.9,
+    "LW": 49.88,
+    "MA": 639.88,
+    "MHO": 116.71,
     "MRP": 23.99,
-    "MRX": 61.13,
-    "MTCH": 42.29,
-    "OMF": 52.96,
-    "OPY": 81.62,
-    "OVV": 54.63,
-    "PMTS": 25.6,
-    "PRG": 43.43,
-    "PRI": 262.25,
-    "PTCT": 61.19,
-    "PYPL": 54.39,
-    "RNR": 321.14,
+    "MRX": 59.76,
+    "MTCH": 41.54,
+    "OMF": 51.38,
+    "OPY": 79.78,
+    "OVV": 52.42,
+    "PMTS": 25.55,
+    "PRG": 42.74,
+    "PRI": 254.66,
+    "PTCT": 60.62,
+    "PYPL": 53.05,
+    "RNR": 316.89,
     "SAH": 59.21,
-    "SBH": 17.59,
-    "SFD": 18.68,
-    "SIRI": 31.84,
-    "SM": 26.78,
+    "SBH": 16.78,
+    "SFD": 18.25,
+    "SIRI": 31.31,
+    "SM": 26.28,
     "SNDK": 102.46,
-    "SPH": 17.23,
-    "TASK": 9.58,
-    "TGT": 162.87,
-    "TRMD": 33.31,
-    "TTAM": 9.87,
-    "TX": 49.29,
-    "UGI": 31.86,
+    "SPH": 17.19,
+    "TASK": 9.32,
+    "TGT": 158.61,
+    "TRMD": 33.56,
+    "TTAM": 9.5,
+    "TX": 48.72,
+    "UGI": 31.07,
     "UVE": 47.6,
-    "VEON": 77.25,
-    "VG": 10.53,
-    "VITL": 8.84,
-    "WNC": 10.14,
-    "WSE": 11.75,
-    "WTM": 2222.5,
-    "YALA": 5.75,
+    "VEON": 72.73,
+    "VG": 10.15,
+    "VITL": 9.1,
+    "WNC": 9.52,
+    "WSE": 11.6,
+    "WTM": 1958.9301,
+    "YALA": 5.7,
     "ZIM": 29.62
    },
    "nav_series": [
@@ -61316,375 +62041,30 @@
      "nav": 94.1575,
      "price_session": "2026-12-14",
      "stale_marks": []
+    },
+    {
+     "bench": 256.57,
+     "benches": {
+      "AGG": 96.47,
+      "DRAM": 38.5,
+      "IWM": 256.57,
+      "QQQ": 626.53,
+      "SOXL": 30.14,
+      "SOXX": 128.4,
+      "SPY": 688.57
+     },
+     "date": "2026-12-15",
+     "market_state": {
+      "as_of": "2026-12-15",
+      "driver": "sector_led:information_technology",
+      "step": "stress"
+     },
+     "nav": 92.1499,
+     "price_session": "2026-12-15",
+     "stale_marks": []
     }
    ],
    "prev_day_state": {
-    "cash": 0.0,
-    "holdings": {
-     "AII": {
-      "entry_date": "2026-11-16",
-      "entry_price": 28.31,
-      "shares": 0.045842981485062814
-     },
-     "AMPH": {
-      "entry_date": "2026-11-20",
-      "entry_price": 28.25,
-      "shares": 0.045558242469627634
-     },
-     "ANIP": {
-      "entry_date": "2026-11-27",
-      "entry_price": 70.47,
-      "shares": 0.01867436869547113
-     },
-     "APLE": {
-      "entry_date": "2026-12-11",
-      "entry_price": 19.86,
-      "shares": 0.06631304995482802
-     },
-     "ARLP": {
-      "entry_date": "2026-11-18",
-      "entry_price": 24.51,
-      "shares": 0.059020020865883274
-     },
-     "BBWI": {
-      "entry_date": "2026-12-02",
-      "entry_price": 18.0,
-      "shares": 0.08114041479535697
-     },
-     "BFH": {
-      "entry_date": "2026-11-18",
-      "entry_price": 96.7,
-      "shares": 0.01521431903189456
-     },
-     "BLBD": {
-      "entry_date": "2026-11-23",
-      "entry_price": 57.39,
-      "shares": 0.02514447917222729
-     },
-     "BLMN": {
-      "entry_date": "2026-12-03",
-      "entry_price": 11.13,
-      "shares": 0.1320277866769809
-     },
-     "BUD": {
-      "entry_date": "2026-11-18",
-      "entry_price": 82.98,
-      "shares": 0.017287912357860532
-     },
-     "BWLP": {
-      "entry_date": "2026-11-18",
-      "entry_price": 21.46,
-      "shares": 0.059660093392219116
-     },
-     "CAAP": {
-      "entry_date": "2026-11-18",
-      "entry_price": 23.65,
-      "shares": 0.055404022944599625
-     },
-     "CCSI": {
-      "entry_date": "2026-11-17",
-      "entry_price": 40.62,
-      "shares": 0.032615559949847064
-     },
-     "CE": {
-      "entry_date": "2026-11-27",
-      "entry_price": 46.6,
-      "shares": 0.030090809879622975
-     },
-     "CENT": {
-      "entry_date": "2026-11-20",
-      "entry_price": 45.73,
-      "shares": 0.035087647637838115
-     },
-     "CENTA": {
-      "entry_date": "2026-11-16",
-      "entry_price": 40.18,
-      "shares": 0.040620696348911085
-     },
-     "CF": {
-      "entry_date": "2026-11-17",
-      "entry_price": 119.34,
-      "shares": 0.011989392663041932
-     },
-     "CMCSA": {
-      "entry_date": "2026-11-18",
-      "entry_price": 25.24,
-      "shares": 0.05023888381924692
-     },
-     "CMRE": {
-      "entry_date": "2026-11-16",
-      "entry_price": 13.28,
-      "shares": 0.1002488888967205
-     },
-     "CTVA": {
-      "entry_date": "2026-11-17",
-      "entry_price": 8.82,
-      "shares": 0.17035843442191084
-     },
-     "CWEN": {
-      "entry_date": "2026-11-18",
-      "entry_price": 32.01,
-      "shares": 0.04288008661155599
-     },
-     "CWK": {
-      "entry_date": "2026-11-20",
-      "entry_price": 12.59,
-      "shares": 0.09926901253908338
-     },
-     "CXW": {
-      "entry_date": "2026-11-23",
-      "entry_price": 29.13,
-      "shares": 0.042357326492454564
-     },
-     "DAC": {
-      "entry_date": "2026-11-16",
-      "entry_price": 147.64,
-      "shares": 0.008921399194336165
-     },
-     "DAR": {
-      "entry_date": "2026-11-20",
-      "entry_price": 50.62,
-      "shares": 0.028055203288776222
-     },
-     "DVA": {
-      "entry_date": "2026-11-20",
-      "entry_price": 161.03,
-      "shares": 0.008225517829230634
-     },
-     "DXC": {
-      "entry_date": "2026-11-17",
-      "entry_price": 14.26,
-      "shares": 0.09055403750135864
-     },
-     "ECPG": {
-      "entry_date": "2026-11-19",
-      "entry_price": 101.81,
-      "shares": 0.013073352478164265
-     },
-     "EEFT": {
-      "entry_date": "2026-11-16",
-      "entry_price": 69.58,
-      "shares": 0.019441582488143264
-     },
-     "ESEA": {
-      "entry_date": "2026-11-16",
-      "entry_price": 65.36,
-      "shares": 0.021346448937264496
-     },
-     "FSM": {
-      "entry_date": "2026-11-19",
-      "entry_price": 7.95,
-      "shares": 0.15755105808708936
-     },
-     "GMED": {
-      "entry_date": "2026-11-24",
-      "entry_price": 70.55,
-      "shares": 0.017945872866247235
-     },
-     "GSL": {
-      "entry_date": "2026-11-19",
-      "entry_price": 40.52,
-      "shares": 0.03222547880814764
-     },
-     "HG": {
-      "entry_date": "2026-11-19",
-      "entry_price": 37.79,
-      "shares": 0.03692609338230698
-     },
-     "HOG": {
-      "entry_date": "2026-11-17",
-      "entry_price": 33.27,
-      "shares": 0.04087681664004311
-     },
-     "HRMY": {
-      "entry_date": "2026-11-19",
-      "entry_price": 32.98,
-      "shares": 0.03836901676169163
-     },
-     "HRTG": {
-      "entry_date": "2026-11-17",
-      "entry_price": 33.46,
-      "shares": 0.043877629337647356
-     },
-     "IRWD": {
-      "entry_date": "2026-12-04",
-      "entry_price": 6.07,
-      "shares": 0.2256885242341554
-     },
-     "KFY": {
-      "entry_date": "2026-11-17",
-      "entry_price": 75.0,
-      "shares": 0.01903710368367673
-     },
-     "KMT": {
-      "entry_date": "2026-11-19",
-      "entry_price": 22.25,
-      "shares": 0.053932919394191536
-     },
-     "KSS": {
-      "entry_date": "2026-11-19",
-      "entry_price": 22.99,
-      "shares": 0.051489683692322756
-     },
-     "LPG": {
-      "entry_date": "2026-11-19",
-      "entry_price": 44.98,
-      "shares": 0.027505788891037684
-     },
-     "LW": {
-      "entry_date": "2026-12-03",
-      "entry_price": 52.13,
-      "shares": 0.026051260196720778
-     },
-     "MHO": {
-      "entry_date": "2026-12-10",
-      "entry_price": 124.57,
-      "shares": 0.010567295235871691
-     },
-     "MRP": {
-      "entry_date": "2026-11-16",
-      "entry_price": 25.7,
-      "shares": 0.05464726269742586
-     },
-     "MRX": {
-      "entry_date": "2026-11-27",
-      "entry_price": 62.06,
-      "shares": 0.021050348641100274
-     },
-     "MTCH": {
-      "entry_date": "2026-11-19",
-      "entry_price": 39.14,
-      "shares": 0.030365176328652464
-     },
-     "OMF": {
-      "entry_date": "2026-11-19",
-      "entry_price": 55.94,
-      "shares": 0.024541494060183466
-     },
-     "OPY": {
-      "entry_date": "2026-11-19",
-      "entry_price": 85.11,
-      "shares": 0.016193767530599888
-     },
-     "OVV": {
-      "entry_date": "2026-12-04",
-      "entry_price": 62.22,
-      "shares": 0.023173931846277186
-     },
-     "PMTS": {
-      "entry_date": "2026-11-19",
-      "entry_price": 25.91,
-      "shares": 0.048772732425925704
-     },
-     "PRG": {
-      "entry_date": "2026-12-11",
-      "entry_price": 44.76,
-      "shares": 0.02942308248665962
-     },
-     "PRI": {
-      "entry_date": "2026-12-03",
-      "entry_price": 283.53,
-      "shares": 0.004971300048082721
-     },
-     "PTCT": {
-      "entry_date": "2026-11-27",
-      "entry_price": 62.13,
-      "shares": 0.021366669482754362
-     },
-     "PYPL": {
-      "entry_date": "2026-11-16",
-      "entry_price": 58.83,
-      "shares": 0.024134701297973467
-     },
-     "RNR": {
-      "entry_date": "2026-12-11",
-      "entry_price": 319.36,
-      "shares": 0.004123801265352218
-     },
-     "SBH": {
-      "entry_date": "2026-12-11",
-      "entry_price": 17.57,
-      "shares": 0.07495601434848517
-     },
-     "SFD": {
-      "entry_date": "2026-11-25",
-      "entry_price": 19.03,
-      "shares": 0.07509079786339155
-     },
-     "SM": {
-      "entry_date": "2026-11-19",
-      "entry_price": 29.34,
-      "shares": 0.04775564044868941
-     },
-     "SPH": {
-      "entry_date": "2026-11-17",
-      "entry_price": 17.14,
-      "shares": 0.08497898642813798
-     },
-     "TASK": {
-      "entry_date": "2026-11-17",
-      "entry_price": 9.09,
-      "shares": 0.14955954404053293
-     },
-     "TGT": {
-      "entry_date": "2026-12-10",
-      "entry_price": 164.99,
-      "shares": 0.008908221066295277
-     },
-     "TRMD": {
-      "entry_date": "2026-11-17",
-      "entry_price": 33.725,
-      "shares": 0.04071311459333077
-     },
-     "TTAM": {
-      "entry_date": "2026-12-08",
-      "entry_price": 10.45,
-      "shares": 0.1416011658715721
-     },
-     "TX": {
-      "entry_date": "2026-11-30",
-      "entry_price": 51.25,
-      "shares": 0.027790037199339316
-     },
-     "UGI": {
-      "entry_date": "2026-12-11",
-      "entry_price": 32.05,
-      "shares": 0.04082920916588778
-     },
-     "VEON": {
-      "entry_date": "2026-11-17",
-      "entry_price": 76.85,
-      "shares": 0.017383310158135292
-     },
-     "VG": {
-      "entry_date": "2026-11-30",
-      "entry_price": 12.28,
-      "shares": 0.11228435093227128
-     },
-     "VITL": {
-      "entry_date": "2026-11-24",
-      "entry_price": 8.58,
-      "shares": 0.15448083613349717
-     },
-     "WNC": {
-      "entry_date": "2026-11-30",
-      "entry_price": 11.12,
-      "shares": 0.12807908331530035
-     },
-     "WSE": {
-      "entry_date": "2026-12-03",
-      "entry_price": 11.66,
-      "shares": 0.12673821101834798
-     },
-     "YALA": {
-      "entry_date": "2026-12-04",
-      "entry_price": 5.77,
-      "shares": 0.24989290112224724
-     }
-    },
-    "units": null
-   },
-   "state": {
     "cash": 1.1139046551481304,
     "holdings": {
      "AII": {
@@ -62050,28 +62430,404 @@
     },
     "units": null
    },
-   "summary": {
-    "avg_hold_days": 8.9,
-    "cagr_pct": -11.2,
-    "closed_trades": 26,
-    "cumulative_return_pct": -5.84,
-    "excess_vs": {
-     "AGG": -7.18,
-     "DRAM": -6.15,
-     "IWM": -1.44,
-     "QQQ": -1.32,
-     "SOXL": 31.18,
-     "SOXX": 2.56,
-     "SPY": -0.1
+   "state": {
+    "cash": 1.008906209710041,
+    "holdings": {
+     "AII": {
+      "entry_date": "2026-11-16",
+      "entry_price": 28.31,
+      "shares": 0.04507829180755454
+     },
+     "ALL": {
+      "entry_date": "2026-12-15",
+      "entry_price": 246.67,
+      "shares": 0.00503668634060131
+     },
+     "AMPH": {
+      "entry_date": "2026-11-20",
+      "entry_price": 28.25,
+      "shares": 0.04344308345457732
+     },
+     "ANIP": {
+      "entry_date": "2026-11-27",
+      "entry_price": 70.47,
+      "shares": 0.017709557836523983
+     },
+     "APLE": {
+      "entry_date": "2026-12-11",
+      "entry_price": 19.86,
+      "shares": 0.06631304995482802
+     },
+     "ARLP": {
+      "entry_date": "2026-11-18",
+      "entry_price": 24.51,
+      "shares": 0.05618011739480071
+     },
+     "BBWI": {
+      "entry_date": "2026-12-02",
+      "entry_price": 18.0,
+      "shares": 0.08114041479535697
+     },
+     "BFH": {
+      "entry_date": "2026-11-18",
+      "entry_price": 96.7,
+      "shares": 0.01521431903189456
+     },
+     "BLBD": {
+      "entry_date": "2026-11-23",
+      "entry_price": 57.39,
+      "shares": 0.02514447917222729
+     },
+     "BLMN": {
+      "entry_date": "2026-12-03",
+      "entry_price": 11.13,
+      "shares": 0.12499542756253537
+     },
+     "BUD": {
+      "entry_date": "2026-11-18",
+      "entry_price": 82.98,
+      "shares": 0.016213397587122258
+     },
+     "BWLP": {
+      "entry_date": "2026-11-18",
+      "entry_price": 21.46,
+      "shares": 0.059660093392219116
+     },
+     "CAAP": {
+      "entry_date": "2026-11-18",
+      "entry_price": 23.65,
+      "shares": 0.05286558585071018
+     },
+     "CCSI": {
+      "entry_date": "2026-11-17",
+      "entry_price": 40.62,
+      "shares": 0.032615559949847064
+     },
+     "CE": {
+      "entry_date": "2026-11-27",
+      "entry_price": 46.6,
+      "shares": 0.030090809879622975
+     },
+     "CENT": {
+      "entry_date": "2026-11-20",
+      "entry_price": 45.73,
+      "shares": 0.035087647637838115
+     },
+     "CENTA": {
+      "entry_date": "2026-11-16",
+      "entry_price": 40.18,
+      "shares": 0.03936514546911289
+     },
+     "CF": {
+      "entry_date": "2026-11-17",
+      "entry_price": 119.34,
+      "shares": 0.011745692216547829
+     },
+     "CMCSA": {
+      "entry_date": "2026-11-18",
+      "entry_price": 25.24,
+      "shares": 0.048294424297895766
+     },
+     "CMRE": {
+      "entry_date": "2026-11-16",
+      "entry_price": 13.28,
+      "shares": 0.09892876907408514
+     },
+     "CROX": {
+      "entry_date": "2026-12-15",
+      "entry_price": 142.13,
+      "shares": 0.008741289098966615
+     },
+     "CTVA": {
+      "entry_date": "2026-11-17",
+      "entry_price": 8.82,
+      "shares": 0.16281218335199107
+     },
+     "CWEN": {
+      "entry_date": "2026-11-18",
+      "entry_price": 32.01,
+      "shares": 0.039565222447354886
+     },
+     "CWK": {
+      "entry_date": "2026-11-20",
+      "entry_price": 12.59,
+      "shares": 0.09926901253908338
+     },
+     "CXW": {
+      "entry_date": "2026-11-23",
+      "entry_price": 29.13,
+      "shares": 0.04110604629183933
+     },
+     "DAC": {
+      "entry_date": "2026-11-16",
+      "entry_price": 147.64,
+      "shares": 0.008921399194336165
+     },
+     "DAR": {
+      "entry_date": "2026-11-20",
+      "entry_price": 50.62,
+      "shares": 0.026883513978906363
+     },
+     "DVA": {
+      "entry_date": "2026-11-20",
+      "entry_price": 161.03,
+      "shares": 0.007911034061501091
+     },
+     "DXC": {
+      "entry_date": "2026-11-17",
+      "entry_price": 14.26,
+      "shares": 0.0901239654589531
+     },
+     "ECPG": {
+      "entry_date": "2026-11-19",
+      "entry_price": 101.81,
+      "shares": 0.012804700345869557
+     },
+     "EEFT": {
+      "entry_date": "2026-11-16",
+      "entry_price": 69.58,
+      "shares": 0.018946048108347
+     },
+     "ESEA": {
+      "entry_date": "2026-11-16",
+      "entry_price": 65.36,
+      "shares": 0.021346448937264496
+     },
+     "FSM": {
+      "entry_date": "2026-11-19",
+      "entry_price": 7.95,
+      "shares": 0.15189185398082097
+     },
+     "GSL": {
+      "entry_date": "2026-11-19",
+      "entry_price": 40.52,
+      "shares": 0.03222547880814764
+     },
+     "HG": {
+      "entry_date": "2026-11-19",
+      "entry_price": 37.79,
+      "shares": 0.03584210655086998
+     },
+     "HOG": {
+      "entry_date": "2026-11-17",
+      "entry_price": 33.27,
+      "shares": 0.04087681664004311
+     },
+     "HRMY": {
+      "entry_date": "2026-11-19",
+      "entry_price": 32.98,
+      "shares": 0.03510465621879177
+     },
+     "HRTG": {
+      "entry_date": "2026-11-17",
+      "entry_price": 33.46,
+      "shares": 0.041669896374798655
+     },
+     "IRWD": {
+      "entry_date": "2026-12-04",
+      "entry_price": 6.07,
+      "shares": 0.2055302314591967
+     },
+     "KFY": {
+      "entry_date": "2026-11-17",
+      "entry_price": 75.0,
+      "shares": 0.018954697955299527
+     },
+     "KMT": {
+      "entry_date": "2026-11-19",
+      "entry_price": 22.25,
+      "shares": 0.05300056181458433
+     },
+     "KSS": {
+      "entry_date": "2026-11-19",
+      "entry_price": 22.99,
+      "shares": 0.051489683692322756
+     },
+     "LPG": {
+      "entry_date": "2026-11-19",
+      "entry_price": 44.98,
+      "shares": 0.027505788891037684
+     },
+     "LW": {
+      "entry_date": "2026-12-03",
+      "entry_price": 52.13,
+      "shares": 0.024970192514890372
+     },
+     "MA": {
+      "entry_date": "2026-12-15",
+      "entry_price": 639.88,
+      "shares": 0.001941613145646254
+     },
+     "MHO": {
+      "entry_date": "2026-12-10",
+      "entry_price": 124.57,
+      "shares": 0.010567295235871691
+     },
+     "MRP": {
+      "entry_date": "2026-11-16",
+      "entry_price": 25.7,
+      "shares": 0.05191801595009304
+     },
+     "MRX": {
+      "entry_date": "2026-11-27",
+      "entry_price": 62.06,
+      "shares": 0.020841921061625367
+     },
+     "MTCH": {
+      "entry_date": "2026-11-19",
+      "entry_price": 39.14,
+      "shares": 0.029983466601895326
+     },
+     "OMF": {
+      "entry_date": "2026-11-19",
+      "entry_price": 55.94,
+      "shares": 0.024241206746647172
+     },
+     "OPY": {
+      "entry_date": "2026-11-19",
+      "entry_price": 85.11,
+      "shares": 0.015611847613972572
+     },
+     "OVV": {
+      "entry_date": "2026-12-04",
+      "entry_price": 62.22,
+      "shares": 0.023173931846277186
+     },
+     "PRG": {
+      "entry_date": "2026-12-11",
+      "entry_price": 44.76,
+      "shares": 0.02914162851293242
+     },
+     "PRI": {
+      "entry_date": "2026-12-03",
+      "entry_price": 283.53,
+      "shares": 0.0048908866828034706
+     },
+     "PTCT": {
+      "entry_date": "2026-11-27",
+      "entry_price": 62.13,
+      "shares": 0.020546242207897258
+     },
+     "PYPL": {
+      "entry_date": "2026-11-16",
+      "entry_price": 58.83,
+      "shares": 0.023478099955565164
+     },
+     "RNR": {
+      "entry_date": "2026-12-11",
+      "entry_price": 319.36,
+      "shares": 0.003930427601510719
+     },
+     "SBH": {
+      "entry_date": "2026-12-11",
+      "entry_price": 17.57,
+      "shares": 0.07422605498466817
+     },
+     "SFD": {
+      "entry_date": "2026-11-25",
+      "entry_price": 19.03,
+      "shares": 0.0682472987749442
+     },
+     "SIRI": {
+      "entry_date": "2026-12-15",
+      "entry_price": 31.31,
+      "shares": 0.03968059468655781
+     },
+     "SM": {
+      "entry_date": "2026-11-19",
+      "entry_price": 29.34,
+      "shares": 0.04739395748260014
+     },
+     "SPH": {
+      "entry_date": "2026-11-17",
+      "entry_price": 17.14,
+      "shares": 0.07245568369067665
+     },
+     "TASK": {
+      "entry_date": "2026-11-17",
+      "entry_price": 9.09,
+      "shares": 0.13363875564836178
+     },
+     "TGT": {
+      "entry_date": "2026-12-10",
+      "entry_price": 164.99,
+      "shares": 0.00785267765363301
+     },
+     "TRMD": {
+      "entry_date": "2026-11-17",
+      "entry_price": 33.725,
+      "shares": 0.037113027492334076
+     },
+     "TTAM": {
+      "entry_date": "2026-12-08",
+      "entry_price": 10.45,
+      "shares": 0.13110665290976123
+     },
+     "TX": {
+      "entry_date": "2026-11-30",
+      "entry_price": 51.25,
+      "shares": 0.02556472090810205
+     },
+     "UGI": {
+      "entry_date": "2026-12-11",
+      "entry_price": 32.05,
+      "shares": 0.040087325479328355
+     },
+     "VEON": {
+      "entry_date": "2026-11-17",
+      "entry_price": 76.85,
+      "shares": 0.01712516434267471
+     },
+     "VG": {
+      "entry_date": "2026-11-30",
+      "entry_price": 12.28,
+      "shares": 0.11228435093227128
+     },
+     "VITL": {
+      "entry_date": "2026-11-24",
+      "entry_price": 8.58,
+      "shares": 0.13686958270799252
+     },
+     "WNC": {
+      "entry_date": "2026-11-30",
+      "entry_price": 11.12,
+      "shares": 0.12807908331530035
+     },
+     "WSE": {
+      "entry_date": "2026-12-03",
+      "entry_price": 11.66,
+      "shares": 0.1073718278140286
+     },
+     "YALA": {
+      "entry_date": "2026-12-04",
+      "entry_price": 5.77,
+      "shares": 0.2185110881829354
+     }
     },
-    "excess_vs_bench_pct": -1.44,
+    "units": null
+   },
+   "summary": {
+    "avg_hold_days": 9.9,
+    "cagr_pct": -14.82,
+    "closed_trades": 28,
+    "cumulative_return_pct": -7.85,
+    "excess_vs": {
+     "AGG": -9.24,
+     "DRAM": -5.89,
+     "IWM": -1.85,
+     "QQQ": -2.53,
+     "SOXL": 30.34,
+     "SOXX": 1.23,
+     "SPY": -0.91
+    },
+    "excess_vs_bench_pct": -1.85,
     "inception": "2026-06-12",
-    "max_drawdown_pct": -6.54,
-    "observations": 19,
-    "open_positions": 72,
+    "max_drawdown_pct": -7.62,
+    "observations": 20,
+    "open_positions": 74,
     "sharpe": null,
-    "total_traded_value": 467.24,
-    "win_rate_pct": 57.7
+    "total_traded_value": 477.1,
+    "win_rate_pct": 57.1
    },
    "trades": [
     {
@@ -66129,13 +66885,460 @@
      "side": "sell",
      "ticker": "YALA",
      "value": 0.1104
+    },
+    {
+     "date": "2026-12-15",
+     "price": 77.89,
+     "reason": "left_rank",
+     "side": "sell",
+     "ticker": "GMED",
+     "value": 1.3943
+    },
+    {
+     "date": "2026-12-15",
+     "price": 25.55,
+     "reason": "left_rank",
+     "side": "sell",
+     "ticker": "PMTS",
+     "value": 1.243
+    },
+    {
+     "date": "2026-12-15",
+     "price": 27.63,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "AII",
+     "value": 0.0211
+    },
+    {
+     "date": "2026-12-15",
+     "price": 28.67,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "AMPH",
+     "value": 0.0605
+    },
+    {
+     "date": "2026-12-15",
+     "price": 70.33,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "ANIP",
+     "value": 0.033
+    },
+    {
+     "date": "2026-12-15",
+     "price": 22.17,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "ARLP",
+     "value": 0.0445
+    },
+    {
+     "date": "2026-12-15",
+     "price": 76.82,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "BUD",
+     "value": 0.0823
+    },
+    {
+     "date": "2026-12-15",
+     "price": 23.56,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "CAAP",
+     "value": 0.0597
+    },
+    {
+     "date": "2026-12-15",
+     "price": 31.64,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "CENTA",
+     "value": 0.0396
+    },
+    {
+     "date": "2026-12-15",
+     "price": 106.04,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "CF",
+     "value": 0.0258
+    },
+    {
+     "date": "2026-12-15",
+     "price": 25.79,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "CMCSA",
+     "value": 0.05
+    },
+    {
+     "date": "2026-12-15",
+     "price": 12.59,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "CMRE",
+     "value": 0.0166
+    },
+    {
+     "date": "2026-12-15",
+     "price": 7.65,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "CTVA",
+     "value": 0.0576
+    },
+    {
+     "date": "2026-12-15",
+     "price": 31.48,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "CWEN",
+     "value": 0.0776
+    },
+    {
+     "date": "2026-12-15",
+     "price": 30.3,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "CXW",
+     "value": 0.035
+    },
+    {
+     "date": "2026-12-15",
+     "price": 46.33,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "DAR",
+     "value": 0.0541
+    },
+    {
+     "date": "2026-12-15",
+     "price": 157.44,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "DVA",
+     "value": 0.0494
+    },
+    {
+     "date": "2026-12-15",
+     "price": 13.82,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "DXC",
+     "value": 0.0059
+    },
+    {
+     "date": "2026-12-15",
+     "price": 97.27,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "ECPG",
+     "value": 0.0261
+    },
+    {
+     "date": "2026-12-15",
+     "price": 65.74,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "EEFT",
+     "value": 0.024
+    },
+    {
+     "date": "2026-12-15",
+     "price": 8.2,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "FSM",
+     "value": 0.0463
+    },
+    {
+     "date": "2026-12-15",
+     "price": 34.75,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "HG",
+     "value": 0.0376
+    },
+    {
+     "date": "2026-12-15",
+     "price": 35.48,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "HRMY",
+     "value": 0.1083
+    },
+    {
+     "date": "2026-12-15",
+     "price": 29.89,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "HRTG",
+     "value": 0.057
+    },
+    {
+     "date": "2026-12-15",
+     "price": 6.06,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "IRWD",
+     "value": 0.1095
+    },
+    {
+     "date": "2026-12-15",
+     "price": 65.71,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "KFY",
+     "value": 0.0054
+    },
+    {
+     "date": "2026-12-15",
+     "price": 23.5,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "KMT",
+     "value": 0.0219
+    },
+    {
+     "date": "2026-12-15",
+     "price": 49.88,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "LW",
+     "value": 0.0538
+    },
+    {
+     "date": "2026-12-15",
+     "price": 23.99,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "MRP",
+     "value": 0.0653
+    },
+    {
+     "date": "2026-12-15",
+     "price": 59.76,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "MRX",
+     "value": 0.0124
+    },
+    {
+     "date": "2026-12-15",
+     "price": 41.54,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "MTCH",
+     "value": 0.0158
+    },
+    {
+     "date": "2026-12-15",
+     "price": 51.38,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "OMF",
+     "value": 0.0154
+    },
+    {
+     "date": "2026-12-15",
+     "price": 79.78,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "OPY",
+     "value": 0.0463
+    },
+    {
+     "date": "2026-12-15",
+     "price": 42.74,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "PRG",
+     "value": 0.012
+    },
+    {
+     "date": "2026-12-15",
+     "price": 254.66,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "PRI",
+     "value": 0.0204
+    },
+    {
+     "date": "2026-12-15",
+     "price": 60.62,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "PTCT",
+     "value": 0.0496
+    },
+    {
+     "date": "2026-12-15",
+     "price": 53.05,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "PYPL",
+     "value": 0.0347
+    },
+    {
+     "date": "2026-12-15",
+     "price": 316.89,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "RNR",
+     "value": 0.0611
+    },
+    {
+     "date": "2026-12-15",
+     "price": 16.78,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "SBH",
+     "value": 0.0122
+    },
+    {
+     "date": "2026-12-15",
+     "price": 18.25,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "SFD",
+     "value": 0.05
+    },
+    {
+     "date": "2026-12-15",
+     "price": 26.28,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "SM",
+     "value": 0.0095
+    },
+    {
+     "date": "2026-12-15",
+     "price": 17.19,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "SPH",
+     "value": 0.0774
+    },
+    {
+     "date": "2026-12-15",
+     "price": 9.32,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "TASK",
+     "value": 0.0446
+    },
+    {
+     "date": "2026-12-15",
+     "price": 158.61,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "TGT",
+     "value": 0.0459
+    },
+    {
+     "date": "2026-12-15",
+     "price": 33.56,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "TRMD",
+     "value": 0.0904
+    },
+    {
+     "date": "2026-12-15",
+     "price": 9.5,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "TTAM",
+     "value": 0.0309
+    },
+    {
+     "date": "2026-12-15",
+     "price": 48.72,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "TX",
+     "value": 0.0652
+    },
+    {
+     "date": "2026-12-15",
+     "price": 31.07,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "UGI",
+     "value": 0.023
+    },
+    {
+     "date": "2026-12-15",
+     "price": 72.73,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "VEON",
+     "value": 0.0031
+    },
+    {
+     "date": "2026-12-15",
+     "price": 9.1,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "VITL",
+     "value": 0.1194
+    },
+    {
+     "date": "2026-12-15",
+     "price": 11.6,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "WSE",
+     "value": 0.0636
+    },
+    {
+     "date": "2026-12-15",
+     "price": 5.7,
+     "reason": "rebalance_rank",
+     "side": "sell",
+     "ticker": "YALA",
+     "value": 0.069
+    },
+    {
+     "date": "2026-12-15",
+     "price": 246.67,
+     "reason": "entered_rank",
+     "side": "buy",
+     "ticker": "ALL",
+     "value": 1.2455
+    },
+    {
+     "date": "2026-12-15",
+     "price": 142.13,
+     "reason": "entered_rank",
+     "side": "buy",
+     "ticker": "CROX",
+     "value": 1.2455
+    },
+    {
+     "date": "2026-12-15",
+     "price": 639.88,
+     "reason": "entered_rank",
+     "side": "buy",
+     "ticker": "MA",
+     "value": 1.2455
+    },
+    {
+     "date": "2026-12-15",
+     "price": 31.31,
+     "reason": "entered_rank",
+     "side": "buy",
+     "ticker": "SIRI",
+     "value": 1.2455
     }
    ],
    "underfunded_entrants": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "tickers": [
-     "ALL",
-     "SIRI"
+     "WTM"
     ]
    }
   },
@@ -66987,9 +68190,31 @@
      "post_exit_return_pct": null,
      "return_pct": 0.43,
      "ticker": "WSE"
+    },
+    {
+     "entry_date": "2026-11-16",
+     "entry_price": 270.43,
+     "exit_date": "2026-12-15",
+     "exit_price": 246.67,
+     "hold_days": 29,
+     "post_exit_days": null,
+     "post_exit_return_pct": null,
+     "return_pct": -9.01,
+     "ticker": "ALL"
+    },
+    {
+     "entry_date": "2026-12-10",
+     "entry_price": 15.6,
+     "exit_date": "2026-12-15",
+     "exit_price": 16.81,
+     "hold_days": 5,
+     "post_exit_days": null,
+     "post_exit_return_pct": null,
+     "return_pct": 7.49,
+     "ticker": "BNED"
     }
    ],
-   "current_date": "2026-12-14",
+   "current_date": "2026-12-15",
    "dividends": [
     {
      "amount": 0.0087,
@@ -67006,7 +68231,7 @@
     "CBL": "2026-11-27",
     "CCSI": "2026-11-17",
     "CF": "2026-12-03",
-    "CRTO": "2026-12-14",
+    "CROX": "2026-12-15",
     "CWEN": "2026-11-18",
     "DAR": "2026-11-20",
     "DELL": "2026-11-30",
@@ -67030,12 +68255,12 @@
     "MO": "2026-11-23",
     "MTCH": "2026-11-19",
     "NEM": "2026-11-30",
+    "NGVT": "2026-12-15",
     "NSIT": "2026-11-17",
     "OGE": "2026-11-17",
     "OPY": "2026-11-19",
     "OUT": "2026-11-27",
     "OVV": "2026-12-04",
-    "PBYI": "2026-11-25",
     "PGR": "2026-11-18",
     "PRI": "2026-12-02",
     "PSA": "2026-11-27",
@@ -67053,104 +68278,107 @@
     "UGI": "2026-12-11",
     "WNC": "2026-11-27",
     "WSE": "2026-12-11",
+    "WTM": "2026-12-15",
     "XHR": "2026-11-23"
    },
    "last_marks": {
     "ADEA": 15.81,
-    "ALL": 249.8,
-    "AMT": 189.51,
-    "APLE": 19.22,
+    "ALL": 246.67,
+    "AMT": 191.53,
+    "APLE": 18.93,
     "ARLP": 23.54,
+    "BBY": 90.98,
     "BDN": 2.87,
-    "BNED": 16.0,
+    "BNED": 16.81,
     "CAAP": 22.73,
     "CBL": 51.08,
-    "CBT": 66.18,
+    "CBT": 64.54,
     "CCSI": 40.9,
     "CF": 120.31,
-    "CROX": 145.92,
-    "CRTO": 25.52,
+    "CROX": 142.13,
+    "CRTO": 25.04,
     "CWEN": 30.77,
     "DAR": 50.54,
-    "DEA": 20.56,
+    "DEA": 20.69,
     "DELL": 357.15,
-    "DHT": 20.01,
+    "DHT": 19.52,
     "DLTR": 152.82,
-    "DRH": 14.67,
+    "DRH": 14.47,
     "DXC": 14.37,
     "ECPG": 101.81,
-    "EFOR": 36.39,
-    "EFXT": 20.1,
-    "EQNR": 36.42,
+    "EFOR": 34.33,
+    "EFXT": 20.4,
+    "EQNR": 35.68,
     "FSM": 8.76,
     "FTDR": 90.16,
     "GEO": 31.86,
     "GLOB": 51.4,
-    "GMED": 77.98,
-    "HCI": 182.92,
+    "GMED": 77.89,
+    "HCI": 180.12,
     "HG": 37.79,
-    "HNGE": 117.56,
+    "HNGE": 119.69,
     "HNRG": 8.98,
     "HRMY": 32.98,
     "HRTG": 32.73,
     "HST": 24.86,
     "INSW": 102.39,
     "IRWD": 5.95,
-    "JCAP": 19.0,
+    "JCAP": 18.63,
     "KFY": 74.73,
     "KINS": 20.09,
     "KSS": 22.99,
     "LPG": 44.98,
     "MATX": 199.88,
-    "MEOH": 57.55,
+    "MEOH": 56.03,
     "MO": 74.82,
-    "MPC": 344.2,
+    "MPC": 335.3,
     "MTCH": 39.13,
-    "MU": 739.65,
-    "NBR": 70.18,
+    "MU": 743.26,
+    "NBR": 67.91,
     "NEM": 108.26,
-    "NGVT": 53.84,
+    "NGVT": 51.7,
     "NSIT": 161.81,
-    "NUTX": 151.89,
-    "NVGS": 18.34,
+    "NUTX": 149.39,
+    "NVGS": 17.98,
     "OGE": 51.23,
     "OPY": 82.7,
     "OUT": 32.39,
     "OVV": 61.59,
-    "PBYI": 7.97,
-    "PEB": 20.75,
+    "PBYI": 7.32,
+    "PEB": 20.53,
     "PGR": 229.96,
-    "PNRG": 231.34,
+    "PNRG": 227.53,
     "PRI": 283.53,
     "PSA": 333.15,
     "PTCT": 61.46,
-    "RLJ": 12.45,
+    "RLJ": 12.09,
     "RNG": 71.18,
     "RNR": 321.14,
-    "SAH": 57.4,
-    "SCL": 62.66,
-    "SEZL": 150.39,
-    "SLDE": 25.09,
-    "SNDK": 86.2,
+    "SAH": 55.04,
+    "SCL": 61.22,
+    "SEZL": 141.85,
+    "SLDE": 25.55,
+    "SNDK": 82.25,
     "SPH": 17.02,
     "STGW": 10.95,
-    "STRW": 12.22,
-    "STT": 153.62,
+    "STRW": 12.35,
+    "STT": 149.22,
     "TASK": 9.02,
     "TGT": 164.3,
-    "TGTX": 64.11,
+    "TGTX": 62.36,
     "TLN": 372.4,
-    "TPC": 96.63,
+    "TPC": 93.9,
     "TRMD": 32.26,
     "TRN": 28.86,
     "TTAM": 10.53,
     "UGI": 31.86,
-    "UVE": 44.54,
-    "VSNT": 36.47,
-    "WLY": 46.08,
+    "UVE": 43.78,
+    "V": 417.06,
+    "VSNT": 36.32,
+    "WLY": 45.36,
     "WNC": 11.12,
     "WSE": 11.75,
-    "WTM": 2031.03,
+    "WTM": 1958.9301,
     "XHR": 21.72
    },
    "nav_series": [
@@ -67540,235 +68768,30 @@
      "nav": 95.7172,
      "price_session": "2026-12-14",
      "stale_marks": []
+    },
+    {
+     "bench": 256.57,
+     "benches": {
+      "AGG": 96.47,
+      "DRAM": 38.5,
+      "IWM": 256.57,
+      "QQQ": 626.53,
+      "SOXL": 30.14,
+      "SOXX": 128.4,
+      "SPY": 688.57
+     },
+     "date": "2026-12-15",
+     "market_state": {
+      "as_of": "2026-12-15",
+      "driver": "sector_led:information_technology",
+      "step": "stress"
+     },
+     "nav": 94.3533,
+     "price_session": "2026-12-15",
+     "stale_marks": []
     }
    ],
    "prev_day_state": {
-    "cash": 9.115159705001739,
-    "holdings": {
-     "ALL": {
-      "entry_date": "2026-11-16",
-      "entry_price": 270.43,
-      "shares": 0.005505328440443937
-     },
-     "AMT": {
-      "entry_date": "2026-11-23",
-      "entry_price": 179.31,
-      "shares": 0.012402015428142012
-     },
-     "APLE": {
-      "entry_date": "2026-12-04",
-      "entry_price": 20.13,
-      "shares": 0.13292295619347122
-     },
-     "BNED": {
-      "entry_date": "2026-12-10",
-      "entry_price": 15.6,
-      "shares": 0.15480228531761853
-     },
-     "CBT": {
-      "entry_date": "2026-12-08",
-      "entry_price": 71.22,
-      "shares": 0.03358770750293579
-     },
-     "CROX": {
-      "entry_date": "2026-11-16",
-      "entry_price": 160.01,
-      "shares": 0.00930445578494628
-     },
-     "CRTO": {
-      "entry_date": "2026-12-02",
-      "entry_price": 20.5,
-      "shares": 0.13076754471907281
-     },
-     "DEA": {
-      "entry_date": "2026-11-16",
-      "entry_price": 21.89,
-      "shares": 0.06801306396296272
-     },
-     "DHT": {
-      "entry_date": "2026-11-27",
-      "entry_price": 21.83,
-      "shares": 0.12468056759683885
-     },
-     "DRH": {
-      "entry_date": "2026-11-16",
-      "entry_price": 14.56,
-      "shares": 0.10225315729047074
-     },
-     "EFOR": {
-      "entry_date": "2026-11-30",
-      "entry_price": 33.73,
-      "shares": 0.08525362842327006
-     },
-     "EFXT": {
-      "entry_date": "2026-12-02",
-      "entry_price": 21.15,
-      "shares": 0.12674868400666633
-     },
-     "EQNR": {
-      "entry_date": "2026-11-19",
-      "entry_price": 39.69,
-      "shares": 0.06879207298607967
-     },
-     "GMED": {
-      "entry_date": "2026-12-10",
-      "entry_price": 73.57,
-      "shares": 0.03282473360003873
-     },
-     "HCI": {
-      "entry_date": "2026-11-16",
-      "entry_price": 193.06,
-      "shares": 0.00771162317491585
-     },
-     "HNGE": {
-      "entry_date": "2026-11-16",
-      "entry_price": 121.29,
-      "shares": 0.012274762718684589
-     },
-     "HNRG": {
-      "entry_date": "2026-11-16",
-      "entry_price": 10.17,
-      "shares": 0.14639193413463658
-     },
-     "JCAP": {
-      "entry_date": "2026-11-16",
-      "entry_price": 20.67,
-      "shares": 0.07202738123605486
-     },
-     "MEOH": {
-      "entry_date": "2026-11-16",
-      "entry_price": 66.89,
-      "shares": 0.02225752683733374
-     },
-     "MPC": {
-      "entry_date": "2026-11-18",
-      "entry_price": 373.86,
-      "shares": 0.006539835560347201
-     },
-     "MU": {
-      "entry_date": "2026-12-02",
-      "entry_price": 719.51,
-      "shares": 0.0037257781917429816
-     },
-     "NBR": {
-      "entry_date": "2026-11-16",
-      "entry_price": 80.17,
-      "shares": 0.01857061207620374
-     },
-     "NGVT": {
-      "entry_date": "2026-11-16",
-      "entry_price": 60.02,
-      "shares": 0.024805164447671675
-     },
-     "NUTX": {
-      "entry_date": "2026-11-16",
-      "entry_price": 169.7,
-      "shares": 0.008773164231875392
-     },
-     "NVGS": {
-      "entry_date": "2026-12-07",
-      "entry_price": 19.34,
-      "shares": 0.12062776830115224
-     },
-     "PEB": {
-      "entry_date": "2026-11-16",
-      "entry_price": 21.85,
-      "shares": 0.06813757300454251
-     },
-     "PNRG": {
-      "entry_date": "2026-11-27",
-      "entry_price": 233.46,
-      "shares": 0.01165842881281158
-     },
-     "RLJ": {
-      "entry_date": "2026-11-16",
-      "entry_price": 13.04,
-      "shares": 0.11417223697463605
-     },
-     "RNR": {
-      "entry_date": "2026-11-18",
-      "entry_price": 346.81,
-      "shares": 0.007049920482660259
-     },
-     "SAH": {
-      "entry_date": "2026-11-30",
-      "entry_price": 59.86,
-      "shares": 0.04803883873566486
-     },
-     "SCL": {
-      "entry_date": "2026-12-11",
-      "entry_price": 63.19,
-      "shares": 0.03896389679485333
-     },
-     "SEZL": {
-      "entry_date": "2026-11-18",
-      "entry_price": 158.58,
-      "shares": 0.015417977819342945
-     },
-     "SLDE": {
-      "entry_date": "2026-11-16",
-      "entry_price": 26.04,
-      "shares": 0.057173808377467515
-     },
-     "SNDK": {
-      "entry_date": "2026-12-04",
-      "entry_price": 102.46,
-      "shares": 0.026114962992139137
-     },
-     "STRW": {
-      "entry_date": "2026-11-16",
-      "entry_price": 12.25,
-      "shares": 0.1215351812366738
-     },
-     "STT": {
-      "entry_date": "2026-12-11",
-      "entry_price": 155.05,
-      "shares": 0.01587957844867321
-     },
-     "TGTX": {
-      "entry_date": "2026-11-18",
-      "entry_price": 66.12,
-      "shares": 0.036977963136591116
-     },
-     "TPC": {
-      "entry_date": "2026-11-16",
-      "entry_price": 96.75,
-      "shares": 0.015388175402059473
-     },
-     "UGI": {
-      "entry_date": "2026-11-16",
-      "entry_price": 37.86,
-      "shares": 0.03932398230716466
-     },
-     "UVE": {
-      "entry_date": "2026-12-07",
-      "entry_price": 47.52,
-      "shares": 0.049093877082160856
-     },
-     "VSNT": {
-      "entry_date": "2026-11-16",
-      "entry_price": 36.87,
-      "shares": 0.04037987442769878
-     },
-     "WLY": {
-      "entry_date": "2026-11-16",
-      "entry_price": 50.38,
-      "shares": 0.029551527791767646
-     },
-     "WSE": {
-      "entry_date": "2026-12-10",
-      "entry_price": 11.67,
-      "shares": 0.20693364618293478
-     },
-     "WTM": {
-      "entry_date": "2026-11-16",
-      "entry_price": 2259.23,
-      "shares": 0.0006589882261430904
-     }
-    },
-    "units": null
-   },
-   "state": {
     "cash": 15.048632728052112,
     "holdings": {
      "ALL": {
@@ -67979,28 +69002,244 @@
     },
     "units": null
    },
-   "summary": {
-    "avg_hold_days": 5.4,
-    "cagr_pct": -8.27,
-    "closed_trades": 77,
-    "cumulative_return_pct": -4.28,
-    "excess_vs": {
-     "AGG": -5.62,
-     "DRAM": -4.59,
-     "IWM": 0.12,
-     "QQQ": 0.24,
-     "SOXL": 32.74,
-     "SOXX": 4.12,
-     "SPY": 1.46
+   "state": {
+    "cash": 11.548539113391282,
+    "holdings": {
+     "AMT": {
+      "entry_date": "2026-11-23",
+      "entry_price": 179.31,
+      "shares": 0.012402015428142012
+     },
+     "APLE": {
+      "entry_date": "2026-12-04",
+      "entry_price": 20.13,
+      "shares": 0.13292295619347122
+     },
+     "BBY": {
+      "entry_date": "2026-12-15",
+      "entry_price": 90.98,
+      "shares": 0.027228668519512802
+     },
+     "CBT": {
+      "entry_date": "2026-12-08",
+      "entry_price": 71.22,
+      "shares": 0.03358770750293579
+     },
+     "CROX": {
+      "entry_date": "2026-11-16",
+      "entry_price": 160.01,
+      "shares": 0.00930445578494628
+     },
+     "CRTO": {
+      "entry_date": "2026-12-02",
+      "entry_price": 20.5,
+      "shares": 0.13076754471907281
+     },
+     "DEA": {
+      "entry_date": "2026-11-16",
+      "entry_price": 21.89,
+      "shares": 0.06801306396296272
+     },
+     "DHT": {
+      "entry_date": "2026-11-27",
+      "entry_price": 21.83,
+      "shares": 0.12468056759683885
+     },
+     "DRH": {
+      "entry_date": "2026-11-16",
+      "entry_price": 14.56,
+      "shares": 0.10225315729047074
+     },
+     "EFOR": {
+      "entry_date": "2026-11-30",
+      "entry_price": 33.73,
+      "shares": 0.08525362842327006
+     },
+     "EFXT": {
+      "entry_date": "2026-12-02",
+      "entry_price": 21.15,
+      "shares": 0.12674868400666633
+     },
+     "EQNR": {
+      "entry_date": "2026-11-19",
+      "entry_price": 39.69,
+      "shares": 0.06879207298607967
+     },
+     "GMED": {
+      "entry_date": "2026-12-10",
+      "entry_price": 73.57,
+      "shares": 0.03282473360003873
+     },
+     "HCI": {
+      "entry_date": "2026-11-16",
+      "entry_price": 193.06,
+      "shares": 0.00771162317491585
+     },
+     "HNGE": {
+      "entry_date": "2026-11-16",
+      "entry_price": 121.29,
+      "shares": 0.012274762718684589
+     },
+     "HNRG": {
+      "entry_date": "2026-11-16",
+      "entry_price": 10.17,
+      "shares": 0.14639193413463658
+     },
+     "JCAP": {
+      "entry_date": "2026-11-16",
+      "entry_price": 20.67,
+      "shares": 0.07202738123605486
+     },
+     "MEOH": {
+      "entry_date": "2026-11-16",
+      "entry_price": 66.89,
+      "shares": 0.02225752683733374
+     },
+     "MPC": {
+      "entry_date": "2026-11-18",
+      "entry_price": 373.86,
+      "shares": 0.006539835560347201
+     },
+     "MU": {
+      "entry_date": "2026-12-02",
+      "entry_price": 719.51,
+      "shares": 0.0037257781917429816
+     },
+     "NBR": {
+      "entry_date": "2026-11-16",
+      "entry_price": 80.17,
+      "shares": 0.01857061207620374
+     },
+     "NGVT": {
+      "entry_date": "2026-11-16",
+      "entry_price": 60.02,
+      "shares": 0.024805164447671675
+     },
+     "NUTX": {
+      "entry_date": "2026-11-16",
+      "entry_price": 169.7,
+      "shares": 0.008773164231875392
+     },
+     "NVGS": {
+      "entry_date": "2026-12-07",
+      "entry_price": 19.34,
+      "shares": 0.12062776830115224
+     },
+     "PBYI": {
+      "entry_date": "2026-12-15",
+      "entry_price": 7.32,
+      "shares": 0.3384240794952561
+     },
+     "PEB": {
+      "entry_date": "2026-11-16",
+      "entry_price": 21.85,
+      "shares": 0.06813757300454251
+     },
+     "PNRG": {
+      "entry_date": "2026-11-27",
+      "entry_price": 233.46,
+      "shares": 0.01165842881281158
+     },
+     "RLJ": {
+      "entry_date": "2026-11-16",
+      "entry_price": 13.04,
+      "shares": 0.11417223697463605
+     },
+     "SAH": {
+      "entry_date": "2026-11-30",
+      "entry_price": 59.86,
+      "shares": 0.04803883873566486
+     },
+     "SCL": {
+      "entry_date": "2026-12-11",
+      "entry_price": 63.19,
+      "shares": 0.03896389679485333
+     },
+     "SEZL": {
+      "entry_date": "2026-11-18",
+      "entry_price": 158.58,
+      "shares": 0.015417977819342945
+     },
+     "SLDE": {
+      "entry_date": "2026-11-16",
+      "entry_price": 26.04,
+      "shares": 0.057173808377467515
+     },
+     "SNDK": {
+      "entry_date": "2026-12-04",
+      "entry_price": 102.46,
+      "shares": 0.026114962992139137
+     },
+     "STRW": {
+      "entry_date": "2026-11-16",
+      "entry_price": 12.25,
+      "shares": 0.1215351812366738
+     },
+     "STT": {
+      "entry_date": "2026-12-11",
+      "entry_price": 155.05,
+      "shares": 0.01587957844867321
+     },
+     "TGTX": {
+      "entry_date": "2026-11-18",
+      "entry_price": 66.12,
+      "shares": 0.036977963136591116
+     },
+     "TPC": {
+      "entry_date": "2026-11-16",
+      "entry_price": 96.75,
+      "shares": 0.015388175402059473
+     },
+     "UVE": {
+      "entry_date": "2026-12-07",
+      "entry_price": 47.52,
+      "shares": 0.049093877082160856
+     },
+     "V": {
+      "entry_date": "2026-12-15",
+      "entry_price": 417.06,
+      "shares": 0.005939827031854588
+     },
+     "VSNT": {
+      "entry_date": "2026-11-16",
+      "entry_price": 36.87,
+      "shares": 0.04037987442769878
+     },
+     "WLY": {
+      "entry_date": "2026-11-16",
+      "entry_price": 50.38,
+      "shares": 0.029551527791767646
+     },
+     "WTM": {
+      "entry_date": "2026-11-16",
+      "entry_price": 2259.23,
+      "shares": 0.0006589882261430904
+     }
     },
-    "excess_vs_bench_pct": 0.12,
+    "units": null
+   },
+   "summary": {
+    "avg_hold_days": 5.7,
+    "cagr_pct": -10.78,
+    "closed_trades": 79,
+    "cumulative_return_pct": -5.65,
+    "excess_vs": {
+     "AGG": -7.03,
+     "DRAM": -3.69,
+     "IWM": 0.35,
+     "QQQ": -0.32,
+     "SOXL": 32.54,
+     "SOXX": 3.43,
+     "SPY": 1.3
+    },
+    "excess_vs_bench_pct": 0.35,
     "inception": "2026-06-12",
     "max_drawdown_pct": -5.43,
-    "observations": 19,
-    "open_positions": 41,
+    "observations": 20,
+    "open_positions": 42,
     "sharpe": null,
-    "total_traded_value": 371.31,
-    "win_rate_pct": 32.5
+    "total_traded_value": 382.71,
+    "win_rate_pct": 32.9
    },
    "trades": [
     {
@@ -69562,6 +70801,46 @@
      "side": "sell",
      "ticker": "WSE",
      "value": 2.4254
+    },
+    {
+     "date": "2026-12-15",
+     "price": 246.67,
+     "reason": "left_rank",
+     "side": "sell",
+     "ticker": "ALL",
+     "value": 1.3546
+    },
+    {
+     "date": "2026-12-15",
+     "price": 16.81,
+     "reason": "left_rank",
+     "side": "sell",
+     "ticker": "BNED",
+     "value": 2.5957
+    },
+    {
+     "date": "2026-12-15",
+     "price": 90.98,
+     "reason": "entered_rank",
+     "side": "buy",
+     "ticker": "BBY",
+     "value": 2.4835
+    },
+    {
+     "date": "2026-12-15",
+     "price": 7.32,
+     "reason": "entered_rank",
+     "side": "buy",
+     "ticker": "PBYI",
+     "value": 2.4835
+    },
+    {
+     "date": "2026-12-15",
+     "price": 417.06,
+     "reason": "entered_rank",
+     "side": "buy",
+     "ticker": "V",
+     "value": 2.4835
     }
    ]
   },
@@ -69698,14 +70977,37 @@
      "post_exit_return_pct": null,
      "return_pct": -59.14,
      "ticker": "MEI"
+    },
+    {
+     "entry_date": "2026-10-15",
+     "entry_price": 31.0,
+     "exit_date": "2026-12-15",
+     "exit_price": 26.38,
+     "hold_days": 61,
+     "post_exit_days": null,
+     "post_exit_return_pct": null,
+     "return_pct": -15.12,
+     "ticker": "BCML"
+    },
+    {
+     "entry_date": "2026-10-15",
+     "entry_price": 20.0,
+     "exit_date": "2026-12-15",
+     "exit_price": 16.19,
+     "hold_days": 61,
+     "post_exit_days": null,
+     "post_exit_return_pct": null,
+     "return_pct": -19.25,
+     "ticker": "WSBF"
     }
    ],
-   "current_date": "2026-12-14",
+   "current_date": "2026-12-15",
    "dividends": [],
    "exit_pending": {
     "ATKR": "2026-10-16",
     "BCML": "2026-12-14",
     "CLB": "2026-10-16",
+    "FSBW": "2026-12-15",
     "HY": "2026-11-18",
     "MDXG": "2026-12-03",
     "MEI": "2026-12-10",
@@ -69717,122 +71019,122 @@
     "WSBF": "2026-12-14"
    },
    "last_marks": {
-    "ABG": 206.72,
-    "ACEL": 13.33,
-    "ACM": 82.97,
-    "ADBE": 204.93,
-    "AGO": 65.35,
-    "ALLY": 36.09,
+    "ABG": 197.43,
+    "ACEL": 13.15,
+    "ACM": 81.21,
+    "ADBE": 198.12,
+    "AGO": 63.74,
+    "ALLY": 34.98,
     "ATKR": 94.96,
-    "BANC": 14.34,
-    "BCC": 57.88,
-    "BCML": 27.0,
-    "BDC": 100.14,
-    "BELFA": 160.99,
-    "BFH": 83.2,
-    "BKU": 37.61,
-    "BLMN": 10.61,
-    "BRBR": 16.83,
-    "BSX": 45.16,
-    "BUR": 3.27,
-    "BYD": 76.81,
-    "CAL": 9.04,
-    "CCK": 122.51,
-    "CFFN": 7.25,
+    "BANC": 13.91,
+    "BCC": 56.39,
+    "BCML": 26.38,
+    "BDC": 96.53,
+    "BELFA": 162.85,
+    "BFH": 80.44,
+    "BKU": 36.53,
+    "BLMN": 9.63,
+    "BRBR": 17.85,
+    "BSX": 45.65,
+    "BUR": 3.07,
+    "BYD": 74.81,
+    "CAL": 8.84,
+    "CCK": 118.54,
+    "CFFN": 7.03,
     "CLB": 10.0,
-    "CMPR": 51.07,
-    "CNC": 60.08,
-    "COR": 357.74,
-    "CRUS": 106.41,
-    "DECK": 76.06,
-    "DOLE": 13.81,
-    "EG": 388.36,
-    "EGBN": 28.29,
-    "EPAM": 152.38,
-    "EXEL": 66.64,
-    "FHI": 58.55,
-    "FLG": 9.11,
-    "FRST": 12.7,
-    "FSBW": 38.25,
-    "FSUN": 32.71,
-    "GEN": 31.0,
-    "GLRE": 15.22,
-    "GM": 83.2,
-    "GNTX": 19.67,
-    "GPK": 10.86,
-    "GTN": 7.15,
-    "HG": 35.23,
-    "HOG": 28.15,
-    "HON": 224.17,
-    "HOPE": 10.66,
-    "HPQ": 27.52,
+    "CMPR": 51.04,
+    "CNC": 58.88,
+    "COR": 353.08,
+    "CRUS": 105.21,
+    "DECK": 73.0,
+    "DOLE": 13.73,
+    "EG": 386.92,
+    "EGBN": 27.84,
+    "EPAM": 147.91,
+    "EXEL": 66.4,
+    "FHI": 57.89,
+    "FLG": 9.16,
+    "FRST": 12.39,
+    "FSBW": 37.56,
+    "FSUN": 31.96,
+    "GEN": 30.64,
+    "GLRE": 15.01,
+    "GM": 80.89,
+    "GNTX": 19.16,
+    "GPK": 10.22,
+    "GTN": 7.31,
+    "HG": 34.75,
+    "HOG": 27.12,
+    "HON": 217.28,
+    "HOPE": 10.36,
+    "HPQ": 27.34,
     "HY": 16.06,
-    "IDCC": 261.52,
-    "INGR": 85.76,
-    "INVA": 18.63,
-    "JBI": 3.52,
-    "KMT": 23.91,
-    "KRNY": 7.75,
-    "LDOS": 140.07,
-    "LEA": 95.27,
-    "LKQ": 18.74,
-    "LMAT": 76.32,
-    "LNC": 36.74,
-    "LRN": 79.8,
-    "LULU": 93.58,
-    "M": 18.49,
-    "MBIN": 43.94,
-    "MBUU": 17.56,
+    "IDCC": 253.94,
+    "INGR": 84.54,
+    "INVA": 18.32,
+    "JBI": 3.54,
+    "KMT": 23.5,
+    "KRNY": 7.6,
+    "LDOS": 134.86,
+    "LEA": 92.96,
+    "LKQ": 18.04,
+    "LMAT": 75.57,
+    "LNC": 35.61,
+    "LRN": 81.54,
+    "LULU": 90.46,
+    "M": 17.51,
+    "MBIN": 43.05,
+    "MBUU": 17.82,
     "MDXG": 2.9,
     "MEI": 5.46,
-    "MGM": 32.88,
-    "MWA": 22.27,
+    "MGM": 32.64,
+    "MWA": 21.59,
     "NATH": 102.05,
-    "NAVI": 5.21,
-    "NECB": 25.83,
+    "NAVI": 5.17,
+    "NECB": 25.36,
     "NEWT": 9.97,
-    "NGVT": 53.84,
-    "NPB": 13.38,
-    "OLED": 72.8,
-    "OTEX": 20.37,
-    "PAHC": 33.93,
-    "PCB": 25.55,
-    "PFSI": 62.2,
+    "NGVT": 51.7,
+    "NPB": 13.21,
+    "OLED": 71.01,
+    "OTEX": 20.31,
+    "PAHC": 33.32,
+    "PCB": 24.71,
+    "PFSI": 61.24,
     "PG": 159.35,
-    "PKBK": 27.77,
-    "PKOH": 41.23,
-    "PLAB": 18.75,
-    "PRIM": 63.42,
-    "PRTH": 7.93,
-    "QCOM": 148.35,
-    "RBB": 21.78,
-    "REZI": 19.8,
-    "SBH": 17.59,
-    "SFM": 48.58,
-    "SKYW": 80.0,
-    "SMCI": 21.2,
-    "T": 22.55,
-    "TCMD": 28.37,
-    "TDC": 31.13,
-    "TGLS": 54.77,
-    "TTD": 14.61,
-    "UNFI": 55.09,
+    "PKBK": 27.75,
+    "PKOH": 39.81,
+    "PLAB": 19.13,
+    "PRIM": 64.8,
+    "PRTH": 7.94,
+    "QCOM": 145.98,
+    "RBB": 21.26,
+    "REZI": 19.12,
+    "SBH": 16.78,
+    "SFM": 48.2,
+    "SKYW": 77.81,
+    "SMCI": 21.09,
+    "T": 22.3,
+    "TCMD": 28.49,
+    "TDC": 30.67,
+    "TGLS": 54.22,
+    "TTD": 14.15,
+    "UNFI": 54.1,
     "UPS": 97.48,
-    "UPWK": 7.15,
-    "VEL": 14.88,
-    "VITL": 8.84,
-    "VNT": 42.88,
-    "VTOL": 36.72,
-    "VVX": 76.0,
-    "WAFD": 24.01,
-    "WAL": 61.19,
-    "WEN": 9.67,
-    "WFRD": 74.77,
-    "WGO": 25.65,
+    "UPWK": 6.96,
+    "VEL": 14.52,
+    "VITL": 9.1,
+    "VNT": 41.61,
+    "VTOL": 35.99,
+    "VVX": 72.79,
+    "WAFD": 23.8,
+    "WAL": 59.53,
+    "WEN": 9.44,
+    "WFRD": 75.27,
+    "WGO": 23.56,
     "WOOF": 2.88,
-    "WSBF": 16.4,
-    "WTM": 2031.03,
-    "YELP": 18.64
+    "WSBF": 16.19,
+    "WTM": 1958.9301,
+    "YELP": 17.46
    },
    "nav_series": [
     {
@@ -70783,6 +72085,27 @@
      "nav": 95.1112,
      "price_session": "2026-12-14",
      "stale_marks": []
+    },
+    {
+     "bench": 256.57,
+     "benches": {
+      "AGG": 96.47,
+      "DRAM": 38.5,
+      "IWM": 256.57,
+      "QQQ": 626.53,
+      "SOXL": 30.14,
+      "SOXX": 128.4,
+      "SPY": 688.57
+     },
+     "date": "2026-12-15",
+     "market_state": {
+      "as_of": "2026-12-15",
+      "driver": "sector_led:information_technology",
+      "step": "stress"
+     },
+     "nav": 93.3468,
+     "price_session": "2026-12-15",
+     "stale_marks": []
     }
    ],
    "prev_day_state": {
@@ -71322,7 +72645,7 @@
     "units": null
    },
    "state": {
-    "cash": 3.3376118187873174,
+    "cash": 4.816088574464971,
     "holdings": {
      "ABG": {
       "entry_date": "2026-10-15",
@@ -71363,11 +72686,6 @@
       "entry_date": "2026-10-15",
       "entry_price": 75.58,
       "shares": 0.011728164246366664
-     },
-     "BCML": {
-      "entry_date": "2026-10-15",
-      "entry_price": 31.0,
-      "shares": 0.028663407514474933
      },
      "BDC": {
       "entry_date": "2026-10-16",
@@ -71839,11 +73157,6 @@
       "entry_price": 24.56,
       "shares": 0.036922564406277766
      },
-     "WSBF": {
-      "entry_date": "2026-10-15",
-      "entry_price": 20.0,
-      "shares": 0.04484505997367625
-     },
      "WTM": {
       "entry_date": "2026-10-15",
       "entry_price": 2146.4424,
@@ -71858,27 +73171,27 @@
     "units": null
    },
    "summary": {
-    "avg_hold_days": 17.9,
-    "cagr_pct": -9.42,
-    "closed_trades": 12,
-    "cumulative_return_pct": -4.89,
+    "avg_hold_days": 24.1,
+    "cagr_pct": -12.64,
+    "closed_trades": 14,
+    "cumulative_return_pct": -6.65,
     "excess_vs": {
-     "AGG": -6.31,
-     "DRAM": 14.07,
-     "IWM": -0.19,
-     "QQQ": 8.14,
-     "SOXL": 66.5,
-     "SOXX": 69.75,
-     "SPY": 4.72
+     "AGG": -8.12,
+     "DRAM": 14.14,
+     "IWM": -0.37,
+     "QQQ": 7.1,
+     "SOXL": 65.27,
+     "SOXX": 68.17,
+     "SPY": 4.1
     },
-    "excess_vs_bench_pct": -0.19,
+    "excess_vs_bench_pct": -0.37,
     "inception": "2026-06-12",
-    "max_drawdown_pct": -10.28,
-    "observations": 49,
-    "open_positions": 106,
-    "sharpe": -0.96,
-    "total_traded_value": 117.91,
-    "win_rate_pct": 16.7
+    "max_drawdown_pct": -11.95,
+    "observations": 50,
+    "open_positions": 104,
+    "sharpe": -1.35,
+    "total_traded_value": 119.39,
+    "win_rate_pct": 14.3
    },
    "trades": [
     {
@@ -73528,6 +74841,22 @@
      "side": "sell",
      "ticker": "MEI",
      "value": 0.3638
+    },
+    {
+     "date": "2026-12-15",
+     "price": 26.38,
+     "reason": "left_rank",
+     "side": "sell",
+     "ticker": "BCML",
+     "value": 0.7543
+    },
+    {
+     "date": "2026-12-15",
+     "price": 16.19,
+     "reason": "left_rank",
+     "side": "sell",
+     "ticker": "WSBF",
+     "value": 0.7242
     }
    ]
   },
@@ -73631,13 +74960,25 @@
      "post_exit_return_pct": null,
      "return_pct": -8.05,
      "ticker": "JMSB"
+    },
+    {
+     "entry_date": "2026-10-17",
+     "entry_price": 19.91,
+     "exit_date": "2026-12-15",
+     "exit_price": 16.19,
+     "hold_days": 59,
+     "post_exit_days": null,
+     "post_exit_return_pct": null,
+     "return_pct": -18.89,
+     "ticker": "WSBF"
     }
    ],
-   "current_date": "2026-12-14",
+   "current_date": "2026-12-15",
    "dividends": [],
    "exit_pending": {
     "ACIC": "2026-10-16",
     "BCML": "2026-10-16",
+    "FSBW": "2026-12-15",
     "FVCB": "2026-11-05",
     "HOPE": "2026-10-16",
     "JMSB": "2026-12-09",
@@ -73648,136 +74989,136 @@
     "WSBF": "2026-12-14"
    },
    "last_marks": {
-    "ABCB": 70.51,
+    "ABCB": 68.67,
     "ACIC": 11.1,
-    "AGO": 65.35,
-    "AIG": 73.95,
-    "ALLY": 36.09,
-    "ASB": 25.4,
-    "AX": 78.87,
-    "BAC": 44.26,
-    "BANC": 14.34,
-    "BANR": 63.02,
-    "BCAL": 20.06,
+    "AGO": 63.74,
+    "AIG": 72.83,
+    "ALLY": 34.98,
+    "ASB": 24.97,
+    "AX": 75.17,
+    "BAC": 44.21,
+    "BANC": 13.91,
+    "BANR": 61.77,
+    "BCAL": 19.74,
     "BCML": 31.15,
-    "BFST": 27.92,
-    "BHRB": 67.07,
-    "BKU": 37.61,
-    "BOH": 57.98,
-    "BPOP": 131.19,
-    "BUSE": 24.73,
-    "BWB": 18.21,
-    "BWFG": 62.35,
-    "BY": 34.03,
-    "C": 106.32,
-    "CBNK": 36.09,
-    "CCB": 34.5,
-    "CCNE": 29.75,
-    "CFFI": 96.32,
-    "CFFN": 7.25,
-    "CINF": 176.36,
-    "CIVB": 24.31,
-    "CNA": 45.19,
-    "COLB": 25.39,
-    "CPF": 33.18,
-    "CTBI": 62.01,
-    "CUBI": 68.62,
-    "CZFS": 72.74,
-    "DCOM": 33.68,
-    "EFSC": 53.33,
-    "EG": 388.36,
-    "EGBN": 28.29,
-    "EIG": 39.81,
-    "FBIZ": 65.79,
-    "FCNCA": 1923.49,
-    "FDBC": 58.72,
-    "FG": 19.0,
-    "FHB": 21.26,
-    "FIBK": 31.27,
-    "FISI": 35.18,
-    "FLG": 9.11,
-    "FMAO": 31.39,
-    "FMBH": 43.33,
-    "FNB": 15.04,
-    "FNLC": 31.54,
-    "FSBW": 38.25,
-    "FSUN": 32.71,
-    "FULT": 19.87,
+    "BFST": 27.4,
+    "BHRB": 64.14,
+    "BKU": 36.53,
+    "BOH": 56.42,
+    "BPOP": 129.48,
+    "BUSE": 23.96,
+    "BWB": 18.0,
+    "BWFG": 61.53,
+    "BY": 33.11,
+    "C": 104.29,
+    "CBNK": 35.22,
+    "CCB": 34.86,
+    "CCNE": 29.19,
+    "CFFI": 94.9,
+    "CFFN": 7.03,
+    "CINF": 173.56,
+    "CIVB": 23.81,
+    "CNA": 44.5,
+    "COLB": 24.86,
+    "CPF": 32.2,
+    "CTBI": 60.2,
+    "CUBI": 69.07,
+    "CZFS": 71.92,
+    "DCOM": 33.0,
+    "EFSC": 51.65,
+    "EG": 386.92,
+    "EGBN": 27.84,
+    "EIG": 38.83,
+    "FBIZ": 63.99,
+    "FCNCA": 1904.5699,
+    "FDBC": 58.64,
+    "FG": 19.06,
+    "FHB": 20.88,
+    "FIBK": 30.45,
+    "FISI": 34.23,
+    "FLG": 9.16,
+    "FMAO": 30.6,
+    "FMBH": 42.3,
+    "FNB": 14.79,
+    "FNLC": 31.0,
+    "FSBW": 37.56,
+    "FSUN": 31.96,
+    "FULT": 19.32,
     "FVCB": 16.29,
-    "GLRE": 15.22,
-    "HAFC": 27.68,
-    "HBCP": 54.52,
-    "HG": 35.23,
-    "HMN": 46.21,
+    "GLRE": 15.01,
+    "HAFC": 27.03,
+    "HBCP": 53.71,
+    "HG": 34.75,
+    "HMN": 45.43,
     "HOPE": 13.43,
-    "HTB": 39.44,
-    "HTH": 31.81,
-    "HWC": 51.16,
-    "IBOC": 58.91,
-    "INVA": 18.63,
-    "ISTR": 24.05,
-    "ITIC": 231.45,
+    "HTB": 39.73,
+    "HTH": 30.74,
+    "HWC": 50.35,
+    "IBOC": 58.59,
+    "INVA": 18.32,
+    "ISTR": 23.76,
+    "ITIC": 219.63,
     "JMSB": 20.99,
-    "JXN": 107.34,
-    "KMPR": 28.02,
-    "KRNY": 7.75,
-    "L": 103.43,
-    "LNC": 36.74,
-    "MBIN": 43.94,
-    "MBWM": 52.33,
-    "MKL": 1831.17,
-    "MPB": 30.22,
+    "JXN": 104.75,
+    "KMPR": 26.45,
+    "KRNY": 7.6,
+    "L": 102.05,
+    "LNC": 35.61,
+    "MBIN": 43.05,
+    "MBWM": 51.21,
+    "MKL": 1811.5,
+    "MPB": 29.66,
     "MVBF": 22.89,
-    "NAVI": 5.21,
-    "NECB": 25.83,
-    "NPB": 13.38,
-    "NWFL": 31.0,
-    "OBT": 34.11,
-    "OFG": 43.93,
-    "ORRF": 37.3,
-    "PCB": 25.55,
-    "PDLB": 20.02,
-    "PEBO": 33.06,
-    "PFIS": 60.59,
-    "PFS": 19.01,
-    "PKBK": 27.77,
-    "PNC": 193.5,
-    "PRU": 106.26,
-    "QCRH": 87.59,
-    "RBB": 21.78,
-    "RBCAA": 77.78,
-    "RGA": 245.57,
-    "RNR": 321.14,
+    "NAVI": 5.17,
+    "NECB": 25.36,
+    "NPB": 13.21,
+    "NWFL": 30.04,
+    "OBT": 33.58,
+    "OFG": 42.03,
+    "ORRF": 36.71,
+    "PCB": 24.71,
+    "PDLB": 19.59,
+    "PEBO": 32.19,
+    "PFIS": 59.59,
+    "PFS": 18.59,
+    "PKBK": 27.75,
+    "PNC": 190.41,
+    "PRU": 103.47,
+    "QCRH": 85.64,
+    "RBB": 21.26,
+    "RBCAA": 76.29,
+    "RGA": 240.08,
+    "RNR": 316.89,
     "RRBI": 101.27,
     "SAFT": 103.94,
-    "SBSI": 29.27,
-    "SHBI": 19.39,
-    "SIGI": 100.12,
-    "SMBC": 59.63,
-    "SPNT": 25.08,
-    "SRCE": 77.4,
-    "SSB": 86.91,
+    "SBSI": 28.48,
+    "SHBI": 19.08,
+    "SIGI": 98.41,
+    "SMBC": 58.32,
+    "SPNT": 24.44,
+    "SRCE": 76.17,
+    "SSB": 85.29,
     "TCBI": 99.91,
-    "TCBX": 33.03,
-    "TFC": 41.16,
-    "THFF": 65.43,
-    "TRMK": 38.04,
+    "TCBX": 32.5,
+    "TFC": 40.27,
+    "THFF": 64.2,
+    "TRMK": 37.23,
     "TSBK": 45.54,
-    "UFCS": 46.92,
-    "UNTY": 51.89,
-    "UPWK": 7.15,
-    "USCB": 17.03,
-    "UVSP": 34.98,
-    "VEL": 14.88,
-    "VLY": 11.98,
-    "WABC": 53.71,
-    "WAFD": 24.01,
-    "WAL": 61.19,
-    "WASH": 32.83,
-    "WSBF": 16.4,
-    "WTFC": 129.2,
-    "WTM": 2031.03,
-    "ZION": 54.53
+    "UFCS": 46.36,
+    "UNTY": 51.87,
+    "UPWK": 6.96,
+    "USCB": 16.5,
+    "UVSP": 34.25,
+    "VEL": 14.52,
+    "VLY": 11.73,
+    "WABC": 52.41,
+    "WAFD": 23.8,
+    "WAL": 59.53,
+    "WASH": 32.14,
+    "WSBF": 16.19,
+    "WTFC": 126.9,
+    "WTM": 1958.9301,
+    "ZION": 53.42
    },
    "nav_series": [
     {
@@ -74720,6 +76061,27 @@
      "nav": 89.4197,
      "price_session": "2026-12-14",
      "stale_marks": []
+    },
+    {
+     "bench": 256.57,
+     "benches": {
+      "AGG": 96.47,
+      "DRAM": 38.5,
+      "IWM": 256.57,
+      "QQQ": 626.53,
+      "SOXL": 30.14,
+      "SOXX": 128.4,
+      "SPY": 688.57
+     },
+     "date": "2026-12-15",
+     "market_state": {
+      "as_of": "2026-12-15",
+      "driver": "sector_led:information_technology",
+      "step": "stress"
+     },
+     "nav": 87.7203,
+     "price_session": "2026-12-15",
+     "stale_marks": []
     }
    ],
    "prev_day_state": {
@@ -75334,7 +76696,7 @@
     "units": null
    },
    "state": {
-    "cash": 2.975445390924948,
+    "cash": 3.623966437443659,
     "holdings": {
      "ABCB": {
       "entry_date": "2026-10-15",
@@ -75921,11 +77283,6 @@
       "entry_price": 37.12,
       "shares": 0.021632870837309835
      },
-     "WSBF": {
-      "entry_date": "2026-10-17",
-      "entry_price": 19.91,
-      "shares": 0.040157283048183195
-     },
      "WTFC": {
       "entry_date": "2026-10-15",
       "entry_price": 143.91,
@@ -75945,27 +77302,27 @@
     "units": null
    },
    "summary": {
-    "avg_hold_days": 19.0,
-    "cagr_pct": -19.8,
-    "closed_trades": 9,
-    "cumulative_return_pct": -10.58,
+    "avg_hold_days": 23.0,
+    "cagr_pct": -22.67,
+    "closed_trades": 10,
+    "cumulative_return_pct": -12.28,
     "excess_vs": {
-     "AGG": -12.0,
-     "DRAM": 8.38,
-     "IWM": -5.88,
-     "QQQ": 2.45,
-     "SOXL": 60.81,
-     "SOXX": 64.06,
-     "SPY": -0.97
+     "AGG": -13.75,
+     "DRAM": 8.51,
+     "IWM": -6.0,
+     "QQQ": 1.47,
+     "SOXL": 59.64,
+     "SOXX": 62.55,
+     "SPY": -1.52
     },
-    "excess_vs_bench_pct": -5.88,
+    "excess_vs_bench_pct": -6.0,
     "inception": "2026-06-12",
-    "max_drawdown_pct": -15.28,
-    "observations": 49,
-    "open_positions": 121,
-    "sharpe": -3.25,
-    "total_traded_value": 115.81,
-    "win_rate_pct": 44.4
+    "max_drawdown_pct": -16.89,
+    "observations": 50,
+    "open_positions": 120,
+    "sharpe": -3.7,
+    "total_traded_value": 116.45,
+    "win_rate_pct": 40.0
    },
    "trades": [
     {
@@ -78375,6 +79732,14 @@
      "side": "sell",
      "ticker": "JMSB",
      "value": 0.733
+    },
+    {
+     "date": "2026-12-15",
+     "price": 16.19,
+     "reason": "left_rank",
+     "side": "sell",
+     "ticker": "WSBF",
+     "value": 0.6485
     }
    ]
   },
@@ -79140,7 +80505,7 @@
      "ticker": "BWMN"
     }
    ],
-   "current_date": "2026-12-14",
+   "current_date": "2026-12-15",
    "dividends": [],
    "exit_pending": {
     "AEHR": "2026-10-16",
@@ -79214,166 +80579,166 @@
     "XPRO": "2026-10-16"
    },
    "last_marks": {
-    "AAON": 82.27,
+    "AAON": 82.81,
     "AEHR": 60.6,
     "AIN": 60.76,
-    "AIZ": 300.73,
-    "ALGM": 28.26,
+    "AIZ": 295.61,
+    "ALGM": 27.83,
     "ALGT": 66.98,
-    "ALNT": 78.97,
-    "AMD": 408.5,
+    "ALNT": 77.11,
+    "AMD": 415.79,
     "AMRC": 19.5,
     "ANGI": 6.92,
-    "AORT": 21.36,
-    "APG": 43.79,
+    "AORT": 21.09,
+    "APG": 43.41,
     "APPS": 9.56,
     "ARW": 214.61,
     "ASH": 71.15,
     "AVAV": 121.79,
-    "AXON": 392.09,
-    "BB": 10.66,
+    "AXON": 391.94,
+    "BB": 11.16,
     "BBCP": 9.08,
-    "BBY": 94.23,
-    "BFC": 122.51,
+    "BBY": 90.98,
+    "BFC": 119.86,
     "BKD": 10.09,
     "BLCO": 16.49,
-    "BLKB": 49.61,
-    "BNY": 136.26,
-    "BRKR": 53.23,
-    "BWA": 47.45,
+    "BLKB": 47.25,
+    "BNY": 132.85,
+    "BRKR": 54.83,
+    "BWA": 46.41,
     "BWMN": 43.0,
-    "CAVA": 58.18,
-    "CBU": 55.01,
+    "CAVA": 55.99,
+    "CBU": 53.31,
     "CCC": 7.61,
     "CD": 6.93,
-    "CERT": 9.98,
-    "CHCO": 128.36,
-    "CIEN": 249.96,
-    "CLBK": 10.02,
-    "CLOV": 3.76,
+    "CERT": 9.91,
+    "CHCO": 125.28,
+    "CIEN": 245.79,
+    "CLBK": 9.85,
+    "CLOV": 3.74,
     "CODI": 10.01,
     "COHU": 50.81,
-    "CORT": 75.6,
+    "CORT": 76.0,
     "CRL": 300.15,
-    "CSW": 277.7,
+    "CSW": 270.4,
     "CTRN": 48.7,
-    "CVBF": 19.57,
+    "CVBF": 19.21,
     "CWST": 88.0,
     "CZR": 28.8,
     "DAN": 28.97,
     "DAR": 61.36,
-    "DAVE": 227.5,
+    "DAVE": 222.04,
     "DCH": 4.84,
     "DCO": 170.76,
-    "DNOW": 12.66,
-    "DOCS": 28.64,
+    "DNOW": 12.32,
+    "DOCS": 28.33,
     "DRVN": 11.92,
-    "EEFT": 68.67,
+    "EEFT": 65.74,
     "EL": 104.54,
-    "ELF": 113.06,
-    "ESQ": 116.1,
+    "ELF": 108.75,
+    "ESQ": 114.44,
     "EVCM": 9.41,
-    "FCBC": 38.52,
-    "FFIN": 25.92,
-    "FIGS": 21.41,
-    "FITB": 45.67,
-    "FMNB": 12.91,
+    "FCBC": 37.84,
+    "FFIN": 25.43,
+    "FIGS": 21.84,
+    "FITB": 44.72,
+    "FMNB": 12.64,
     "FOXF": 16.04,
     "FRD": 36.93,
     "FTK": 24.06,
-    "GABC": 42.76,
-    "GFF": 96.21,
-    "GHC": 1197.65,
-    "GHM": 76.13,
-    "GNRC": 204.16,
-    "HOOD": 66.95,
+    "GABC": 41.91,
+    "GFF": 94.06,
+    "GHC": 1148.41,
+    "GHM": 75.2,
+    "GNRC": 205.07,
+    "HOOD": 63.93,
     "HPE": 55.13,
     "HUT": 67.75,
     "IART": 13.21,
     "INTC": 89.85,
     "JAZZ": 210.23,
     "JBTM": 104.24,
-    "JHX": 25.33,
-    "JPM": 294.09,
-    "KNSL": 398.26,
+    "JHX": 24.61,
+    "JPM": 290.41,
+    "KNSL": 393.14,
     "LE": 9.33,
-    "LMND": 34.84,
+    "LMND": 37.81,
     "LUCK": 4.8,
     "LUV": 39.5,
     "MAMA": 12.87,
     "MATW": 19.36,
     "MCHP": 73.85,
     "MCS": 28.02,
-    "MIR": 18.6,
-    "MKSI": 195.06,
-    "MRVL": 147.51,
-    "MSM": 113.47,
-    "MSTR": 59.05,
-    "MTRN": 200.61,
+    "MIR": 18.2,
+    "MKSI": 192.22,
+    "MRVL": 149.16,
+    "MSM": 111.41,
+    "MSTR": 56.76,
+    "MTRN": 198.08,
     "MUSA": 547.67,
-    "NABL": 5.21,
+    "NABL": 5.26,
     "NEOG": 11.81,
     "NGS": 31.1,
-    "NIC": 145.09,
+    "NIC": 139.59,
     "NPKI": 10.77,
-    "NPO": 260.76,
-    "NSC": 316.89,
-    "NTRS": 152.49,
+    "NPO": 257.49,
+    "NSC": 313.16,
+    "NTRS": 149.71,
     "NX": 18.89,
-    "OC": 125.89,
-    "ONTO": 165.67,
-    "OPLN": 34.8,
+    "OC": 125.74,
+    "ONTO": 165.15,
+    "OPLN": 34.26,
     "OSCR": 31.89,
-    "PANW": 430.13,
-    "PAYS": 13.07,
+    "PANW": 439.64,
+    "PAYS": 13.05,
     "PDFS": 39.22,
-    "PEN": 325.7,
-    "PLMR": 166.91,
+    "PEN": 325.26,
+    "PLMR": 165.37,
     "PRGS": 40.84,
-    "PRK": 155.58,
-    "PWR": 589.16,
+    "PRK": 152.34,
+    "PWR": 581.31,
     "RDNT": 68.8,
-    "RGEN": 168.16,
-    "RVTY": 146.6,
-    "RXO": 29.25,
+    "RGEN": 168.99,
+    "RVTY": 146.94,
+    "RXO": 28.83,
     "SAIA": 335.0,
-    "SBUX": 104.43,
-    "SENEA": 35.85,
-    "SHOP": 164.23,
+    "SBUX": 102.9,
+    "SENEA": 35.31,
+    "SHOP": 168.52,
     "SNPS": 454.63,
     "SPB": 79.01,
     "ST": 40.58,
     "STAA": 21.27,
-    "STC": 45.57,
-    "STGW": 10.74,
-    "STT": 153.62,
-    "SWIM": 9.21,
-    "SYBT": 65.78,
+    "STC": 44.37,
+    "STGW": 10.48,
+    "STT": 149.22,
+    "SWIM": 8.95,
+    "SYBT": 64.23,
     "TAP": 39.52,
-    "TBBK": 44.79,
-    "TEVA": 38.58,
-    "TFIN": 48.58,
-    "TFSL": 14.21,
+    "TBBK": 44.57,
+    "TEVA": 38.94,
+    "TFIN": 47.14,
+    "TFSL": 13.95,
     "TFX": 130.43,
-    "TGT": 162.87,
+    "TGT": 158.61,
     "TGTX": 53.97,
-    "TOST": 32.45,
+    "TOST": 31.06,
     "TREX": 45.73,
     "TRNS": 80.35,
     "TRS": 38.75,
-    "TSLA": 362.57,
+    "TSLA": 366.18,
     "UAA": 4.74,
-    "UNF": 189.65,
-    "VCYT": 31.55,
+    "UNF": 187.79,
+    "VCYT": 33.23,
     "VREX": 18.41,
-    "VSEC": 186.03,
+    "VSEC": 183.47,
     "VYX": 7.58,
-    "WMT": 122.6,
-    "WOR": 55.22,
+    "WMT": 120.36,
+    "WOR": 54.3,
     "XPO": 186.67,
     "XPRO": 16.16,
-    "ZBH": 106.33,
-    "ZBRA": 304.14
+    "ZBH": 104.67,
+    "ZBRA": 301.74
    },
    "nav_series": [
     {
@@ -80305,6 +81670,27 @@
      "nav": 92.3009,
      "price_session": "2026-12-14",
      "stale_marks": []
+    },
+    {
+     "bench": 256.57,
+     "benches": {
+      "AGG": 96.47,
+      "DRAM": 38.5,
+      "IWM": 256.57,
+      "QQQ": 626.53,
+      "SOXL": 30.14,
+      "SOXX": 128.4,
+      "SPY": 688.57
+     },
+     "date": "2026-12-15",
+     "market_state": {
+      "as_of": "2026-12-15",
+      "driver": "sector_led:information_technology",
+      "step": "stress"
+     },
+     "nav": 91.2709,
+     "price_session": "2026-12-15",
+     "stale_marks": []
     }
    ],
    "prev_day_state": {
@@ -81231,24 +82617,24 @@
    },
    "summary": {
     "avg_hold_days": 2.7,
-    "cagr_pct": -14.62,
+    "cagr_pct": -16.41,
     "closed_trades": 69,
-    "cumulative_return_pct": -7.7,
+    "cumulative_return_pct": -8.73,
     "excess_vs": {
-     "AGG": -9.12,
-     "DRAM": 11.26,
-     "IWM": -3.0,
-     "QQQ": 5.33,
-     "SOXL": 63.69,
-     "SOXX": 66.94,
-     "SPY": 1.91
+     "AGG": -10.2,
+     "DRAM": 12.06,
+     "IWM": -2.44,
+     "QQQ": 5.02,
+     "SOXL": 63.19,
+     "SOXX": 66.1,
+     "SPY": 2.03
     },
-    "excess_vs_bench_pct": -3.0,
+    "excess_vs_bench_pct": -2.44,
     "inception": "2026-06-12",
     "max_drawdown_pct": -10.88,
-    "observations": 49,
+    "observations": 50,
     "open_positions": 91,
-    "sharpe": -1.33,
+    "sharpe": -1.52,
     "total_traded_value": 228.34,
     "win_rate_pct": 29.0
    },
