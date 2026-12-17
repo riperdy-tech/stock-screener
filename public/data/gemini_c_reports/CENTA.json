@@ -1,45 +1,85 @@
 {
- "alpha_pts": 28.391314559851338,
+ "alpha_pts": 26.463382134333795,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-11-25T18:40:03.000Z",
   "accepted_utc": "2026-11-25T23:40:03Z",
   "accession": "0000887733-26-000027",
-  "decision_time": "2026-11-30T15:37:40Z",
+  "decision_time": "2026-12-17T07:14:31Z",
   "form": "10-K",
   "period": "2026-09-26"
  },
  "claims": 84,
  "claims_supported": 81,
- "date": "2026-11-30T15:37:40Z",
+ "date": "2026-12-17T07:14:31Z",
  "decided": {
   "flags": [
+   "situation_unclear",
+   "run 1000: base_year_not_representative",
    "run 1000: confidence_low",
-   "run 1000: quotes_verified: 10 of 10",
+   "run 1000: quotes_verified: 16 of 16",
    "run 3000: confidence_low",
    "run 3000: quotes_verified: 14 of 14"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "margin 0.0875 (persist), growth 0.0375, terminal RONIC 0.0730 (equity return r 0.0751), F 10",
-  "run_gap": 0.0027839537426260167,
+  "old_defaults_inputs": "margin 0.0875 (persist), growth 0.0375, terminal RONIC 0.0747 (equity return r 0.0769), F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 0.4232920529945332,
+    "beta_se": 0.04207466088853589,
+    "beta_used": 0.5,
+    "beta_used_unclamped": 0.4255851782658218,
+    "days": 1260,
+    "first_day": "2021-12-07",
+    "last_day": "2026-12-14",
+    "sector_loading": 0.5551200000000001,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "CENTA",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9826051658743236,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.07692070234716138,
+   "loading_adjusted": 0.5551200000000001,
+   "rf": 0.0484,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.09688519399017434,
+   "ke_low": 0.05695621070414841,
+   "values_high": {
+    "base": 48.71186142377935,
+    "bear": 42.47644881727552,
+    "bull": 57.274968435137325
+   },
+   "values_low": {
+    "base": 88.72889258183793,
+    "bear": 64.35058174286411,
+    "bull": 133.66909739288326
+   }
+  },
+  "run_gap": 0.004474039376506189,
   "runs": {
    "1000": {
     "adjustments": {
      "base_year_one_offs": [
       {
-       "amount": 1400000.0,
-       "printed": 1.4,
+       "amount": 1358000.0,
+       "printed": 1358,
        "quotes": [
         {
-         "id": "P3",
-         "quote": "incremental expense of $1.4 million from the cumulative foreign currency translation loss"
+         "id": "P4",
+         "quote": "Cumulative foreign currency translation loss | (4) | 1,358"
         }
        ],
        "quotes_given": 1,
-       "scale": "millions",
+       "scale": "thousands",
        "sign": "charge",
-       "what": "Cumulative foreign currency translation loss from the liquidation of Interpet, booked in other expense"
+       "what": "Cumulative foreign currency translation loss released on the liquidation of Interpet, booked in other expense"
       }
      ],
      "capital_events": null,
@@ -47,10 +87,10 @@
      "cash_not_free": null,
      "excess_cash_after": 1092340000.0,
      "excess_cash_before": 1092340000.0,
-     "k0_after": 75769153.48554027,
+     "k0_after": 75811153.48554027,
      "k0_before": 77169153.48554027,
      "k0_interest": 56765000.0,
-     "one_offs_charge": 1400000.0,
+     "one_offs_charge": 1358000.0,
      "one_offs_gain": 0,
      "stamps": [
       "base_year_one_offs_taken_out_of_k0",
@@ -58,82 +98,125 @@
      ],
      "w_after": 0.17421321873387255,
      "w_before": 0.17421321873387255,
-     "x0_after": 178924162.35095322,
+     "x0_after": 178892451.9764292,
      "x0_before": 177867149.86681947
     },
     "confidence": "low",
     "diagnostics": {
-     "da_rule": "vintages",
+     "da_rule": "net_rollforward",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 2799033277.0870113,
-     "seam_ratio": 0.9655566434812458,
-     "tv_share": 0.5250396181104706,
-     "wedge_rate_5": 0.002295491749609126
+     "equity_value": 2596154894.932125,
+     "seam_ratio": 0.9694113355770895,
+     "tv_share": 0.46104964636190426,
+     "wedge_rate_5": 0.0009002550827519136
     },
     "flags": [
+     "base_year_not_representative",
      "confidence_low",
-     "quotes_verified: 10 of 10"
+     "quotes_verified: 16 of 16"
     ],
     "inputs": {
-     "capex_to_revenue": 0.016,
-     "fade_years": 8,
-     "long_run_op_margin": 0.085,
+     "capex_to_revenue": 0.017,
+     "fade_years": 10,
+     "long_run_op_margin": 0.08,
      "op_margin": [
-      0.085,
-      0.089,
-      0.091,
-      0.091,
-      0.09
+      0.083,
+      0.088,
+      0.088,
+      0.087,
+      0.086
      ],
-     "return_on_new_investment_long_run": 0.15,
+     "return_on_new_investment_long_run": 0.14,
      "rev_growth": [
-      0.09,
-      0.04,
-      0.025,
-      0.025,
-      0.025
+      0.075,
+      0.07,
+      0.03,
+      0.03,
+      0.03
      ],
      "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "margin 0.0875 (persist), growth 0.0375, terminal RONIC 0.0730 (equity return r 0.0751), F 10",
+    "old_defaults_inputs": "margin 0.0875 (persist), growth 0.0375, terminal RONIC 0.0747 (equity return r 0.0769), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 3,
      "kept": 81
     },
     "ranges": {
      "long_run_op_margin": [
-      0.072,
-      0.095
+      0.068,
+      0.092
      ],
      "rev_growth_y3": [
-      0.01,
-      0.04
+      0.0,
+      0.05
      ],
      "terminal_growth": [
-      0.022,
-      0.037
+      0.025,
+      0.035
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.4232920529945332,
+      "beta_se": 0.04207466088853589,
+      "beta_used": 0.5,
+      "beta_used_unclamped": 0.4255851782658218,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.5551200000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "CENTA",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9826051658743236,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.07692070234716138,
+     "loading_adjusted": 0.5551200000000001,
+     "rf": 0.0484,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.09688519399017434,
+     "ke_low": 0.05695621070414841,
+     "values_high": {
+      "base": 48.51991865471731,
+      "bear": 41.91495893258538,
+      "bull": 56.303680778902525
+     },
+     "values_low": {
+      "base": 88.75589145790015,
+      "bear": 63.08458207084249,
+      "bull": 126.83348299191134
+     }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
         "id": "P4",
-        "quote": "Capital spending is projected at approximately $50 million"
+        "quote": "Capital spending is projected at approximately $50 million, focused on maintenance, productivity, and targeted growth initiatives across both segments."
+       },
+       {
+        "id": "REC",
+        "quote": "2026-09-26 | 0.0152 | 0.0274"
        }
       ],
-      "quotes_given": 1,
-      "why": "Management guides about $50M of capital spending, roughly 1.5% of sales, below the 1.88% five-year pooled average that includes a heavy 2022. I allow slightly more for TRIXIE."
+      "quotes_given": 2,
+      "why": "Management guides capital spending to about $50 million, roughly 1.6% of revenue. Recent years ran 1.3% to 1.5%, the 5-year pooled figure is 1.9%, and acquired businesses and growth need a little more, so I use 1.7%. Operating leases are expensed within operating costs and the cash flow shows no other capitalised outlays."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P4",
-        "quote": "Central expects a more meaningful EPS contribution in fiscal 2028 as these impacts moderate."
+        "id": "P1",
+        "quote": "Together with Costco, Lowe's and Amazon these major retailers represented approximately 58% of total net sales in fiscal 2026"
        }
       ],
       "quotes_given": 1,
-      "why": "Eight years allows the post-acquisition growth and margin gains to settle toward the long-run values given the multi-year integration of TRIXIE and Burpee."
+      "why": "Ten years is a middle choice. The company has strong brands but sells to concentrated retailers, so growth and margin should converge to long-run levels gradually rather than quickly."
      },
      "long_run_op_margin": {
       "quotes": [
@@ -143,121 +226,141 @@
        },
        {
         "id": "REC",
-        "quote": "2025-09-27 | $3,129.1 million | -0.0223 | 0.0799"
+        "quote": "2023-09-30 | $3,310.1 million | -0.0085 | 0.0636"
+       },
+       {
+        "id": "P2",
+        "quote": "They are more capable of resisting price increases and can demand lower pricing."
        }
       ],
-      "quotes_given": 2,
-      "why": "Pet distribution exit and mix improvement support a structurally higher margin than the 2022-2025 history. The filed margin has ranged from about 5.8% to 9.7%, and the base rate says about half of the gap above the median typically persists, so I use about 8.5%."
+      "quotes_given": 3,
+      "why": "Margin fades to 8.0%, between the 5-year median (about 7.8%) and the current 9.7%. The mix benefit from exiting distribution is real and should persist, but the cost programme is done, retailers hold pricing power, and the history ranges from 2.4% to 9.7%. Base rates say about half the gap above the median usually remains."
      },
      "op_margin": {
       "quotes": [
        {
         "id": "P4",
-        "quote": "Central currently expects fiscal 2027 non-GAAP EPS of $2.65 or better."
+        "quote": "Expects fiscal 2027 non-GAAP EPS of $2.65 or better"
        },
        {
         "id": "P4",
-        "quote": "Purchase accounting is expected to have a meaningful impact on both acquisitions in fiscal 2027"
+        "quote": "It also anticipates a challenging first quarter, with opportunities for improvement as the year progresses."
+       },
+       {
+        "id": "P4",
+        "quote": "Central expects a more meaningful EPS contribution in fiscal 2028 as these impacts moderate."
        }
       ],
-      "quotes_given": 2,
-      "why": "Guidance of $2.65 or better, against $3.00, with purchase accounting limiting acquisition contributions and lost interest income on cash used for deals, implies GAAP margin near 8.5% in year 1. A partial recovery follows as acquisition effects moderate, but it stays below the 9.7% peak."
+      "quotes_given": 3,
+      "why": "Guidance of non-GAAP EPS of $2.65 or better, against $3.00, together with lower interest income after acquisition cash outlays, implies operating income of roughly $260-270 million, or about 8.3% of a larger revenue base. Margin recovers modestly as purchase-accounting effects moderate, as management expects, then drifts down slightly."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "return on tangible capital 0.2480"
+        "quote": "Base year: return on tangible capital 0.2480"
+       },
+       {
+        "id": "REC",
+        "quote": "Return on new investment at which growth adds no value"
        }
       ],
-      "quotes_given": 1,
-      "why": "The base return on tangible capital of 24.8% reflects an asset-light, brand-driven base. New investment is increasingly acquisitions at goodwill-heavy prices, so I assume a lower return, well above the 7.3% breakeven, because of the brand franchise."
+      "quotes_given": 2,
+      "why": "The base-year return on tangible capital is very high at 24.8%, helped by an asset-light branded model, but new investment will earn less under retailer competition and as growth is bought through acquisitions. I assume 14%, well above the 7.47% breakeven."
      },
      "rev_growth": {
       "quotes": [
        {
         "id": "P4",
-        "quote": "The transaction is expected to close in the second quarter of fiscal 2027."
+        "quote": "The outlook includes Burpee, acquired on September 30, 2026, and TRIXIE, which is expected to close in the second quarter of fiscal 2027."
        },
        {
         "id": "P3",
-        "quote": "organic net sales increased $35.3 million, or 1.3%"
+        "quote": "while organic net sales increased $35.3 million, or 1.3%."
+       },
+       {
+        "id": "P4",
+        "quote": "approximately 10% of net sales generated outside of the United States"
        }
       ],
-      "quotes_given": 2,
-      "why": "Year 1 is lifted by Burpee (closed Sept 30, 2026) and TRIXIE (about three quarters after a Q2 close), because acquisition prices are deducted separately and the forecast must include the acquired sales. After that, growth drops to low organic rates, in line with 1.3% organic growth in fiscal 2026 and the weak Q4 (organic sales down 6%)."
+      "quotes_given": 3,
+      "why": "Year 1 adds Burpee for a full year and TRIXIE for roughly half a year on top of near-flat organic sales (organic +1.3% for the year but -6% in Q4). Year 2 adds the other half-year of TRIXIE. Growth then falls back to low organic rates of about 3%. The TRIXIE contribution is my estimate from the stated ~10% of sales outside the U.S.; the evidence gives no TRIXIE revenue figure."
      },
      "terminal_growth": {
       "quotes": [
+       {
+        "id": "REC",
+        "quote": "long-run nominal growth anchor g_anchor 0.0375"
+       },
        {
         "id": "P1",
         "quote": "We expect the U.S. pet supplies market to continue to grow"
        }
       ],
-      "quotes_given": 1,
-      "why": "A mature, fragmented consumer pet and garden business with long-term pet humanization trends should grow roughly with nominal GDP, but the seasonal, weather-exposed and retailer-concentrated Garden segment argues for a figure below the 3.75% anchor."
+      "quotes_given": 2,
+      "why": "The company has a diversified branded pet and garden portfolio in mature markets with modest growth. I set growth slightly below the 3.75% anchor, near long-run nominal growth in consumer staples."
      }
     },
     "risks": [
      {
-      "bear_value": 0.07,
+      "bear_value": 0.066,
       "input_hit": "long_run_op_margin",
-      "risk": "Margin reverts toward the historical median as tariff, energy and input costs are not passed through, retailers push pricing, and the cost program is exhausted."
+      "risk": "Margin settles back toward the historical 6-7% range if the Q4 demand and distribution weakness persists, tariff or input costs cannot be passed through, and the acquisitions dilute margin."
      },
      {
-      "bear_value": 0.01,
+      "bear_value": 0.0,
       "input_hit": "rev_growth",
-      "risk": "Fourth-quarter organic weakness persists and acquisitions underperform, leaving growth near zero."
+      "risk": "Organic sales decline (the Q4 trend continues, retailer losses or shelf-space cuts) and the acquisitions underdeliver."
      },
      {
       "bear_value": 0.09,
       "input_hit": "return_on_new_investment_long_run",
-      "risk": "Acquisitions such as TRIXIE earn poor returns on the capital paid."
+      "risk": "Reinvestment needs are higher, or returns on new investment fall toward breakeven, because growth increasingly comes from lower-return deals and retailer-driven capital needs."
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.072,
+      "long_run_op_margin": 0.068,
       "rev_growth": [
-       0.075,
-       0.025,
-       0.01,
-       0.01,
-       0.01
+       0.045,
+       0.04000000000000001,
+       0.0,
+       0.0,
+       0.0
       ],
-      "terminal_growth": 0.022
+      "terminal_growth": 0.025
      },
      "bull": {
-      "long_run_op_margin": 0.095,
+      "long_run_op_margin": 0.092,
       "rev_growth": [
-       0.105,
-       0.055,
-       0.04,
-       0.04,
-       0.04
+       0.095,
+       0.09000000000000001,
+       0.05,
+       0.05,
+       0.05
       ],
-      "terminal_growth": 0.037
+      "terminal_growth": 0.035
      }
     },
     "situation": {
-     "base_year_representative": "unclear",
-     "cyclical": "no",
+     "base_year_representative": "no",
+     "cyclical": "unclear",
      "debt_level_representative": {
       "answer": "unclear",
-      "why": "Gross debt of about $1.2B has been stable and leverage is below target, but TRIXIE (about \u20ac340M cash) and Burpee may be funded from cash or new borrowing."
+      "why": "Debt has been flat at about $1.2 billion with net leverage of 0.2x, but TRIXIE needs about \u20ac340 million in cash at closing and the funding source (cash or new debt) is not stated."
      },
-     "margin_position": "The 9.7% GAAP operating margin is the highest in the filed history, and 5-year median is about 7.8%. The lift comes from exiting low-margin pet distribution (mix), cost savings and a net-neutral tariff-refund/closure-charge wash, so it is partly structural and partly at risk of fading.",
+     "margin_position": "The 9.7% GAAP operating margin is the highest in the filed history and sits above the 5-year median of about 7.8%. Part of the rise is structural: the low-margin pet distribution business was exited, and the Cost and Simplicity programme is largely done. Part is not: tariff refunds of $24.1 million were offset by $23.7 million of closure charges, and the Q4 non-GAAP margin was only 2.0%. FY2027 guidance of non-GAAP EPS of $2.65 or better, plus purchase accounting on Burpee and TRIXIE, points to a lower margin next year.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The effective rate was 24.5% against 24.4% the year before, and it is a normal U.S. rate."
+      "why": "The effective rate was 24.5% against 24.4% in the prior year, which is stable and in line with a U.S. statutory-plus-state blend."
      },
-     "why": "Fiscal 2026 revenue is depressed by the divested $474M pet distribution business, and margin is lifted by that mix change, so the base is not a clean run-rate for the enlarged company. Management guides fiscal 2027 non-GAAP EPS of $2.65 or better against $3.00, and Burpee and TRIXIE will change revenue and margin. Q4 organic sales fell 6%, which tempers extrapolating the full-year 1.3% organic growth."
+     "why": "FY2026 revenue fell 5.9% on a divestiture while organic sales grew only 1.3%, and Q4 organic sales fell 6%. Margin is at a record, and management guides EPS down next year. I treat the base-year margin as partly sustainable (mix) and partly not (refunds, a cost programme that is now complete). Both acquisitions will change the revenue base and margin from FY2027."
     },
-    "value_at_old_defaults": 56.13333332388778,
+    "value_at_old_defaults": 56.0366576288037,
     "values": {
-     "base": 63.379773439824824,
-     "bear": 52.09513482428843,
-     "bull": 77.71317195220578
+     "base": 60.22298433358085,
+     "bear": 48.6795931999838,
+     "bull": 74.76611502608105
     }
    },
    "3000": {
@@ -269,7 +372,7 @@
        "quotes": [
         {
          "id": "P3",
-         "quote": "During fiscal 2026, we recognized incremental expense of $1.4 million from the cumulative foreign currency translation loss, previously recorded in OCI, due to the substantially complete liquidation of our Interpet subsidiary."
+         "quote": "we recognized incremental expense of $1.4 million from the cumulative foreign currency translation loss, previously recorded in OCI, due to the substantially complete liquidation of our Interpet subsidiary."
         }
        ],
        "quotes_given": 1,
@@ -299,12 +402,12 @@
     },
     "confidence": "low",
     "diagnostics": {
-     "da_rule": "vintages",
+     "da_rule": "net_rollforward",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 2809842756.7276797,
-     "seam_ratio": 0.976825073070676,
-     "tv_share": 0.4918402824204107,
-     "wedge_rate_5": 0.0034222986205081573
+     "equity_value": 2612613494.3988247,
+     "seam_ratio": 0.9683488946356497,
+     "tv_share": 0.45228625580615406,
+     "wedge_rate_5": -0.00021698604240895608
     },
     "flags": [
      "confidence_low",
@@ -315,89 +418,127 @@
      "fade_years": 10,
      "long_run_op_margin": 0.083,
      "op_margin": [
-      0.085,
-      0.087,
       0.088,
       0.088,
-      0.088
+      0.09,
+      0.09,
+      0.09
      ],
      "return_on_new_investment_long_run": 0.15,
      "rev_growth": [
-      0.11,
-      0.045,
+      0.03,
+      0.035,
       0.03,
       0.03,
       0.03
      ],
      "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "margin 0.0875 (persist), growth 0.0375, terminal RONIC 0.0730 (equity return r 0.0751), F 10",
+    "old_defaults_inputs": "margin 0.0875 (persist), growth 0.0375, terminal RONIC 0.0747 (equity return r 0.0769), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 3,
      "kept": 81
     },
     "ranges": {
      "long_run_op_margin": [
-      0.073,
-      0.092
+      0.07,
+      0.095
      ],
      "rev_growth_y3": [
-      0.015,
-      0.05
+      0.01,
+      0.055
      ],
      "terminal_growth": [
       0.025,
-      0.035
+      0.0375
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.4232920529945332,
+      "beta_se": 0.04207466088853589,
+      "beta_used": 0.5,
+      "beta_used_unclamped": 0.4255851782658218,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.5551200000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "CENTA",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9826051658743236,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.07692070234716138,
+     "loading_adjusted": 0.5551200000000001,
+     "rf": 0.0484,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.09688519399017434,
+     "ke_low": 0.05695621070414841,
+     "values_high": {
+      "base": 48.903804192841385,
+      "bear": 43.03793870196566,
+      "bull": 58.24625609137212
+     },
+     "values_low": {
+      "base": 88.7018937057757,
+      "bear": 65.61658141488574,
+      "bull": 140.5047117938552
+     }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
         "id": "P4",
-        "quote": "Capital spending is projected at approximately $50 million"
+        "quote": "Capital spending is projected at approximately $50 million, focused on maintenance, productivity, and targeted growth initiatives across both segments."
        },
        {
-        "id": "REC",
-        "quote": "2026-09-26 | 0.0152 | 0.0274"
+        "id": "F3",
+        "quote": "Additions to property, plant and equipment | (44,811) | (41,418) | (43,135)"
        }
       ],
       "quotes_given": 2,
-      "why": "Management guides FY27 capex to about $50 million, roughly 1.5% of sales. Capex was 1.3-1.5% in recent years, and I allow a little extra for TRIXIE and automation."
+      "why": "Management projects capital spending of about $50 million, roughly 1.7% of revenue, in line with recent years of 1.3% to 1.6%. The pooled average of 1.9% is raised by FY2022. The cash flow statement shows no other capitalized outlays to add."
      },
      "fade_years": {
       "quotes": [
        {
         "id": "P1",
         "quote": "We have substantially completed our multi-year Cost and Simplicity agenda"
+       },
+       {
+        "id": "REC",
+        "quote": "2025-09-27 | $3,129.1 million | -0.0223 | 0.0799"
        }
       ],
-      "quotes_given": 1,
-      "why": "The Cost and Simplicity agenda is substantially complete, so margin gains must come from growth and slower productivity work. A moderate 10-year fade to the long-run margin and growth fits that."
+      "quotes_given": 2,
+      "why": "The margin is above its history and the main cost program is already done, so there are no large new savings to hold it up. I use a 10-year fade, the middle of the base-rate range of 2 to 10 years for ordinary companies, so the margin moves from the guided level toward 8.3% gradually rather than abruptly."
      },
      "long_run_op_margin": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "2014-09-27 | $1,604.4 million | -0.0298 | 0.0350"
-       },
-       {
-        "id": "REC",
-        "quote": "2026-09-26 | $2,943.4 million | -0.0594 | 0.0970"
-       },
-       {
         "id": "P3",
         "quote": "Overall, gross margin improved due primarily to portfolio actions taken and the resulting product mix improvement, and productivity gains."
+       },
+       {
+        "id": "REC",
+        "quote": "2025-09-27 | $3,129.1 million | -0.0223 | 0.0799"
        }
       ],
-      "quotes_given": 3,
-      "why": "The margin history is 3.5% to 7.8% before FY25, and the recent rise reflects mix and productivity. The base rate says about half of a gap above the median persists, and the mix gain is partly permanent, so I fade to about 8.3%. Retailer pricing power and tariff and input-cost risk argue against holding 9.7%."
+      "quotes_given": 2,
+      "why": "The 5-year median margin is about 7.8% and the latest is 9.7%. Base rates say about half the gap persists, which gives about 8.7%. The mix shift from exiting distribution is structural, but retailer concentration, tariffs and private label argue against holding the peak, so I choose 8.3%."
      },
      "op_margin": {
       "quotes": [
        {
         "id": "P4",
-        "quote": "Central currently expects fiscal 2027 non-GAAP EPS of $2.65 or better."
+        "quote": "Expects fiscal 2027 non-GAAP EPS of $2.65 or better"
        },
        {
         "id": "P4",
@@ -405,90 +546,90 @@
        }
       ],
       "quotes_given": 2,
-      "why": "FY27 EPS guidance of $2.65 or better, a challenging Q1, and minimal EPS contribution from the acquisitions imply a lower margin than 9.7%. Tariff refunds do not recur. I allow a partial recovery as acquisition purchase-accounting drag eases."
+      "why": "Guided fiscal 2027 EPS is below fiscal 2026, and acquisition purchase accounting limits the contribution from both deals. I therefore step margin down to about 8.8%. It recovers slightly to 9.0% as management expects improvement later in the year and as acquisitions mature."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "return on tangible capital 0.2480"
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0747"
        },
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0730."
+        "quote": "Base year: return on tangible capital 0.2480"
        }
       ],
       "quotes_given": 2,
-      "why": "Return on tangible capital is 24.8% in the base year, but new money goes into acquisitions that carry goodwill and into European expansion. I assume a lower return, well above the 7.3% breakeven."
+      "why": "The base-year return on tangible capital is 24.8%, which is high because acquired goodwill is excluded. New investment, including acquisitions at premium prices, should earn much less. I set 15%, above the 7.47% break-even."
      },
      "rev_growth": {
       "quotes": [
        {
         "id": "P3",
-        "quote": "while organic net sales increased $35.3 million, or 1.3%."
+        "quote": "organic net sales increased $35.3 million, or 1.3%"
        },
        {
         "id": "P4",
         "quote": "Net sales decreased 21% to $537 million, while organic net sales decreased 6%."
-       },
-       {
-        "id": "P4",
-        "quote": "approximately 10% of net sales generated outside of the United States"
        }
       ],
-      "quotes_given": 3,
-      "why": "Organic growth is low (1.3% for the year, then a 6% organic decline in Q4). Year 1 is lifted by Burpee (closed Sept 30, 2026) and about three quarters of TRIXIE, which gives roughly 10% of sales outside the US. Growth then falls to about 3%. The TRIXIE contribution is my estimate because the evidence gives no TRIXIE revenue."
+      "quotes_given": 2,
+      "why": "Full-year organic growth was only 1.3% and the fourth quarter turned negative. I assume low-single-digit growth from organic sales plus a modest allowance for the Burpee and TRIXIE contributions. The packet gives no acquired revenue, and with no interim report the code does not deduct their price, so I do not load a large acquisition uplift."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "P1",
         "quote": "We expect the U.S. pet supplies market to continue to grow"
+       },
+       {
+        "id": "REC",
+        "quote": "long-run nominal growth anchor g_anchor 0.0375"
        }
       ],
-      "quotes_given": 1,
-      "why": "Pet supplies are expected to keep growing on humanization and premiumization, but garden is weather-driven and the company is mature. I set growth below the 3.75% anchor."
+      "quotes_given": 2,
+      "why": "The company sells into growing but mature U.S. pet and garden categories. It also has a more mature, concentrated customer base, so I set long-run growth below the 3.75% anchor."
      }
     },
     "risks": [
      {
-      "bear_value": 0.072,
+      "bear_value": 0.07,
       "input_hit": "long_run_op_margin",
-      "risk": "Tariffs, energy and input costs cannot be passed through, tariff refunds do not recur, and retailers (58% of sales) demand lower prices, so margins revert toward the historical 7% range"
+      "risk": "Margin reverts toward the historical 7% median as tariff refunds fade, retailer pricing pressure builds, and the fiscal 2027 EPS guidance proves a real step-down."
      },
      {
-      "bear_value": 0.01,
+      "bear_value": 0.0,
       "input_hit": "rev_growth",
-      "risk": "The Q4 organic decline persists, demand softens, a key retailer such as Walmart or Home Depot cuts shelf space, or Garden weather is poor, so growth stalls"
+      "risk": "Fourth-quarter organic weakness continues and retailer concentration (top five at about 58% of sales) leads to lost distribution or price demands."
      },
      {
-      "bear_value": 0.075,
-      "input_hit": "op_margin",
-      "risk": "Burpee or TRIXIE integration problems or losses from the Phillips partnership keep near-term margins low"
+      "bear_value": 0.09,
+      "input_hit": "return_on_new_investment_long_run",
+      "risk": "Acquisitions (TRIXIE, Burpee) and the Phillips partnership stake earn poor returns, cutting incremental returns on new investment."
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.073,
+      "long_run_op_margin": 0.07,
       "rev_growth": [
-       0.095,
-       0.03,
-       0.015,
-       0.015,
-       0.015
+       0.010000000000000002,
+       0.015000000000000006,
+       0.010000000000000002,
+       0.010000000000000002,
+       0.010000000000000002
       ],
       "terminal_growth": 0.025
      },
      "bull": {
-      "long_run_op_margin": 0.092,
+      "long_run_op_margin": 0.095,
       "rev_growth": [
-       0.13,
-       0.065,
-       0.05,
-       0.05,
-       0.05
+       0.055,
+       0.060000000000000005,
+       0.055,
+       0.055,
+       0.055
       ],
-      "terminal_growth": 0.035
+      "terminal_growth": 0.0375
      }
     },
     "situation": {
@@ -496,29 +637,29 @@
      "cyclical": "no",
      "debt_level_representative": {
       "answer": "unclear",
-      "why": "Debt of about $1.2 billion has been flat at a 4.5% rate and gross leverage of 2.6x is below the 3.0-3.5x target, but TRIXIE and Burpee may use cash or new borrowing."
+      "why": "Debt has been flat at about $1.2 billion with gross leverage at 2.6x, below the 3.0 to 3.5x target, and about $400 million of acquisition cash is due, so cash and debt may both change."
      },
-     "margin_position": "The 9.7% GAAP operating margin is the highest in the filed history and well above the 2009-2026 median of about 7.4%. Most of the lift comes from exiting low-margin pet distribution (a mix change, so partly structural) plus productivity gains. The year is also flattered by $24.1 million of tariff refunds, which roughly offset $23.7 million of closure charges. Management guides FY27 non-GAAP EPS down to $2.65 or better, so I expect some give-back.",
+     "margin_position": "The 9.7% GAAP operating margin is the highest in the filed history (earlier years run roughly 4% to 8%). Management ties the improvement to portfolio actions, mix and productivity, and the exit of low-margin pet distribution is permanent. Part of the fiscal 2026 gross profit was one-time tariff refunds ($24.1 million), but those were offset by $23.7 million of closure charges, so GAAP and non-GAAP margins match at 9.7%. Management guides fiscal 2027 EPS down, and fourth-quarter organic sales fell, so I expect some give-back from the peak.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The 24.5% effective rate is in line with 24.4% the prior year and is a normal US blended rate."
+      "why": "The effective rate was 24.5% against 24.4% the prior year, a steady level."
      },
-     "why": "Reported revenue fell 5.9% because $474 million of Pet Distribution sales left, while organic sales grew only 1.3% and fell 6% in Q4. Margin is structurally higher after the exit, but tariff refunds and cost savings flatter it and the cost program is mostly done. Burpee and TRIXIE will change the revenue base and add purchase-accounting drag in FY27."
+     "why": "Reported revenue fell 5.9% only because the distribution business was exited, while organic sales rose 1.3%. The margin is lifted by a real mix shift, but fourth-quarter organic sales fell 6% and the fiscal 2027 EPS guide of $2.65 or better is below $3.00. Acquisitions of Burpee and TRIXIE will change the revenue and cost base from year 1, and the packet has no acquired-revenue figures, so I keep growth near organic plus a modest allowance."
     },
-    "value_at_old_defaults": 56.13333332388778,
+    "value_at_old_defaults": 56.0366576288037,
     "values": {
-     "base": 63.556465748906994,
-     "bear": 53.943557296595856,
-     "bull": 78.167131032009
+     "base": 60.49302843082223,
+     "bear": 50.22778651420616,
+     "bull": 78.55304477406935
     }
    }
   },
-  "situation_unclear": false,
-  "value_at_old_defaults": 56.13333332388778,
-  "value_at_old_defaults_quoted": 56.13333332388778,
-  "version": "decided.v3.1 2026-11-20 WO_NC10a"
+  "situation_unclear": true,
+  "value_at_old_defaults": 56.0366576288037,
+  "value_at_old_defaults_quoted": 56.0366576288037,
+  "version": "decided.v3.6 2026-12-17 DA3"
  },
- "equity_value": 3933182839.3824496,
+ "equity_value": 3740446013.5114117,
  "family": "operating",
  "far_from_price": false,
  "filed_shares": 61971000.0,
@@ -528,7 +669,7 @@
   "After fiscal year end, Central acquired W. Atlee Burpee Company for approximately $129 million."
  ],
  "in_code_book": false,
- "ke": 0.07511223854887289,
+ "ke": 0.07692070234716138,
  "market_cap_at_publish": 2001975258,
  "model": "claude-sonnet-5-5",
  "news": [
@@ -557,22 +698,28 @@
   }
  ],
  "no_value_reason": null,
- "pending_offer": {
-  "claim": "Central announced an agreement to acquire 80% of TRIXIE, a European pet supplies company, for up to \u20ac400 million. Closing is expected in the second quarter of fiscal 2027.",
-  "date": "July 27, 2026"
- },
+ "pending_offer": null,
  "price_at_publish": 31.92,
  "qwen_book": null,
- "rate_band_verdicts": null,
- "release_truncated": [],
- "screener_commit": "3ebbc76b4d9fe42482cdca2ea6cf41b29e6517dc",
- "seed_base": {
-  "1000": 63.379773439824824,
-  "3000": 63.556465748906994
+ "rate_band_verdicts": {
+  "high": "BUY",
+  "low": "BUY"
  },
- "seeds_agree": true,
+ "reading": {
+  "date": "2026-11-30T15:37:40Z",
+  "model": "gemini-4-hydrogen-high via agy",
+  "reused": true,
+  "run_dir": "cache/m3m/runs/CENTA_20261130T153740Z_8bb16052eb44_1"
+ },
+ "release_truncated": [],
+ "screener_commit": "691fb16b17290df53e6cdd49e01ccd146d9af5fc",
+ "seed_base": {
+  "1000": 60.22298433358085,
+  "3000": 60.49302843082223
+ },
+ "seeds_agree": false,
  "share_unit_note": null,
- "source": "new filing (new_filing:10-K:0000887733-26-000027)",
+ "source": "on request (method_changed)",
  "tasks": {
   "business_model": [
    {
@@ -1585,18 +1732,18 @@
  },
  "ticker": "CENTA",
  "under_review": null,
- "upside": 0.9646510733163365,
+ "upside": 0.8683777427140469,
  "valuation": null,
- "value_base": 63.46811959436591,
- "value_bear": 53.019346060442146,
- "value_bull": 77.94015149210739,
+ "value_base": 60.35800638220154,
+ "value_bear": 49.45368985709498,
+ "value_bull": 76.6595799000752,
  "value_per_filed_share": {
-  "base": 63.46811959436591,
-  "bear": 53.019346060442146,
-  "bull": 77.94015149210739
+  "base": 60.35800638220154,
+  "bear": 49.45368985709498,
+  "bull": 76.6595799000752
  },
  "valued": true,
- "verdict": "NO_CALL",
- "verdict_depends_on_rate": null,
- "verdict_reason": "an offer to acquire the company is announced and pending: the price follows the offer's terms, not the company's standalone value (on the value alone: BUY, expected return +28.4 points a year against the required return over 3 years)"
+ "verdict": "BUY",
+ "verdict_depends_on_rate": false,
+ "verdict_reason": "expected return +26.5 points a year against the required return over 3 years"
 }
