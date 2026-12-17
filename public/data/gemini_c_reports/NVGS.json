@@ -1,44 +1,83 @@
 {
- "alpha_pts": 6.403777651771296,
+ "alpha_pts": 0.286851384823017,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-11-03T21:15:50.000Z",
   "accepted_utc": "2026-11-04T02:15:50Z",
   "accession": "0001628280-26-069526",
-  "decision_time": "2026-12-08T00:27:22Z",
+  "decision_time": "2026-12-17T07:04:31Z",
   "form": "6-K",
   "period": "2026-09-30"
  },
  "claims": 76,
  "claims_supported": 71,
- "date": "2026-12-08T00:27:22Z",
+ "date": "2026-12-17T07:04:31Z",
  "decided": {
   "flags": [
-   "run 1000: return_above_base_year: long-run 0.0800 against the base year's 0.0743",
+   "run 1000: return_above_base_year: long-run 0.0750 against the base year's 0.0743",
    "run 1000: base_year_not_representative",
-   "run 1000: debt_level_representative_no: The FILED RECORD debt of 168.1 million is only the current portion; total borrowings were 900.2 million at year-end 2025 and 762.6 million at September 2026, with newbuild financing still to come.",
+   "run 1000: debt_level_representative_no: The record's total debt of $168.1m is only the current portion of the term loans, while the 20-F states $900.2 million of outstanding indebtedness and the 6-K shows $762.6 million at 30 September 2026, so debt and the $55.8m interest are inconsistent.",
    "run 1000: confidence_low",
-   "run 1000: quotes_verified: 10 of 11",
-   "run 1000: capital_events_over_5pct_of_market_cap: events sum to 263,182,000, 22.6% of the market cap 1,165,537,958",
+   "run 1000: quotes_verified: 12 of 12",
+   "run 1000: capital_events_over_5pct_of_market_cap: events sum to 263,182,000, 24.5% of the market cap 1,074,083,558",
    "run 1000: acquisitions_paid_not_filed_taken_as_0",
    "run 1000: shares_issued_proceeds_not_filed_taken_as_0",
    "run 1000: special_distributions_not_filed_taken_as_0",
    "run 1000: shares_from_latest_interim",
+   "run 1000: ebitda_margin_above_record: year 1 0.6085 (filed at most 0.5110); the read's margin and its capex may not fit together",
    "run 3000: return_above_base_year: long-run 0.0800 against the base year's 0.0743",
-   "run 3000: base_year_not_representative",
-   "run 3000: debt_level_representative_no: The $168.1M in the filed record is only the current portion of term loans, while total debt was $900.2M at year-end 2025 and $762.6M at September 30, 2026 and is being cut further with sale proceeds, so the record's debt figure understates the debt level.",
+   "run 3000: debt_level_representative_no: The filed-record total debt of $168.1 million is only the current portion of secured loans, whereas actual indebtedness was $900.2 million at end-2025 and $762.6 million at 30 September 2026, with newbuild borrowing still to come.",
    "run 3000: confidence_low",
    "run 3000: quotes_verified: 12 of 12",
-   "run 3000: capital_events_over_5pct_of_market_cap: events sum to 263,182,000, 22.6% of the market cap 1,165,537,958",
+   "run 3000: capital_events_over_5pct_of_market_cap: events sum to 263,182,000, 24.5% of the market cap 1,074,083,558",
    "run 3000: acquisitions_paid_not_filed_taken_as_0",
    "run 3000: shares_issued_proceeds_not_filed_taken_as_0",
    "run 3000: special_distributions_not_filed_taken_as_0",
-   "run 3000: shares_from_latest_interim"
+   "run 3000: shares_from_latest_interim",
+   "run 3000: depreciation_above_capex: base-year depreciation 0.2291 of revenue against capex 0.1900; the read's capex may leave out capitalized spending"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "margin 0.2655 (persist), growth 0.0375, terminal RONIC 0.0830 (equity return r 0.0827), F 10",
-  "run_gap": 0.27181719782520003,
+  "old_defaults_inputs": "margin 0.2655 (persist), growth 0.0375, terminal RONIC 0.0832 (equity return r 0.0829), F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 0.6036824237686781,
+    "beta_se": 0.04571317928259988,
+    "beta_used": 0.6053352623567423,
+    "beta_used_unclamped": 0.6053352623567423,
+    "days": 1260,
+    "first_day": "2021-12-07",
+    "last_day": "2026-12-14",
+    "sector_loading": 0.6844300000000001,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "NVGS",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9795307962764194,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.08292917367583497,
+   "loading_adjusted": 0.6844300000000001,
+   "rf": 0.0484,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.10289366531884793,
+   "ke_low": 0.062964682032822,
+   "values_high": {
+    "base": 14.93741834969813,
+    "bear": 12.550768833073889,
+    "bull": 18.89975213856608
+   },
+   "values_low": {
+    "base": 22.76734806701583,
+    "bear": 14.264013987621148,
+    "bull": 41.97188181610895
+   }
+  },
+  "run_gap": 0.02219230580907962,
   "runs": {
    "1000": {
     "adjustments": {
@@ -50,26 +89,16 @@
         {
          "id": "F2",
          "quote": "Net Other income | 2,301 | 0 | 60"
+        },
+        {
+         "id": "P3",
+         "quote": "Net Other income consists of single, non-recurring receipts of a one-off nature and does not form part of ongoing operating income or expense."
         }
        ],
-       "quotes_given": 1,
+       "quotes_given": 2,
        "scale": "thousands",
        "sign": "gain",
-       "what": "Net Other income, described as single non-recurring receipts"
-      },
-      {
-       "amount": 4678000.0,
-       "printed": 4678,
-       "quotes": [
-        {
-         "id": "F2",
-         "quote": "Unrealized loss on non-designated derivative instruments | (4,678) | (7,483) | (7,282)"
-        }
-       ],
-       "quotes_given": 1,
-       "scale": "thousands",
-       "sign": "charge",
-       "what": "Unrealized loss on non-designated derivatives (mark-to-market, which turned into a gain in 2026)"
+       "what": "Net Other income, described as single, non-recurring receipts of a one-off nature"
       }
      ],
      "capital_events": {
@@ -114,22 +143,22 @@
        }
       },
       "flags": [
-       "capital_events_over_5pct_of_market_cap: events sum to 263,182,000, 22.6% of the market cap 1,165,537,958"
+       "capital_events_over_5pct_of_market_cap: events sum to 263,182,000, 24.5% of the market cap 1,074,083,558"
       ],
       "gross_events": 263182000.0,
       "interim_end": "2026-09-30",
-      "market_cap": 1165537958.0,
+      "market_cap": 1074083558.0,
       "net_effect_on_excess_cash": 97598000.0,
       "shares": {
        "after": 60833351.0,
        "before": 68036773.0,
        "change": -7203422.0,
        "explained_range": [
-        -8642171.189979123,
-        -2160542.7974947807
+        -9209343.715239154,
+        -2302335.9288097885
        ],
        "interim": 60833351.0,
-       "price_used": 19.16,
+       "price_used": 17.98,
        "replaced": true,
        "source": "read"
       },
@@ -152,14 +181,14 @@
       ],
       "quotes_given": 1,
       "scale": "thousands",
-      "what": "Restricted cash at 2025-12-31, largely held in the PTNK Indonesian entity"
+      "what": "restricted cash (largely held by the PTNK Indonesian subsidiary)"
      },
      "excess_cash_after": 202627000.0,
      "excess_cash_before": 154950000.0,
-     "k0_after": 63478791.256521,
+     "k0_after": 68156791.256521,
      "k0_before": 67885250.31957321,
      "k0_interest": 55778000.0,
-     "one_offs_charge": 4678000.0,
+     "one_offs_charge": 0,
      "one_offs_gain": 2301000.0,
      "stamps": [
       "cash_not_free_taken_out_of_excess_cash",
@@ -174,191 +203,238 @@
      ],
      "w_after": 0.18321830581588897,
      "w_before": 0.09816836212286677,
-     "x0_after": 90407447.38076714,
+     "x0_after": 86258925.88045897,
      "x0_before": 86499732.51045933
     },
     "confidence": "low",
     "diagnostics": {
-     "da_rule": "pooled",
+     "da_rule": "net_rollforward",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 1164965930.498466,
-     "seam_ratio": 0.9552586546174456,
-     "tv_share": 0.21205473613399586,
-     "wedge_rate_5": -0.12228615379654866
+     "equity_value": 809544478.1976514,
+     "seam_ratio": 0.9837329745404494,
+     "tv_share": 0.2921896472318304,
+     "wedge_rate_5": -0.023017394033805903
     },
     "flags": [
-     "return_above_base_year: long-run 0.0800 against the base year's 0.0743",
+     "return_above_base_year: long-run 0.0750 against the base year's 0.0743",
      "base_year_not_representative",
-     "debt_level_representative_no: The FILED RECORD debt of 168.1 million is only the current portion; total borrowings were 900.2 million at year-end 2025 and 762.6 million at September 2026, with newbuild financing still to come.",
+     "debt_level_representative_no: The record's total debt of $168.1m is only the current portion of the term loans, while the 20-F states $900.2 million of outstanding indebtedness and the 6-K shows $762.6 million at 30 September 2026, so debt and the $55.8m interest are inconsistent.",
      "confidence_low",
-     "quotes_verified: 10 of 11",
-     "capital_events_over_5pct_of_market_cap: events sum to 263,182,000, 22.6% of the market cap 1,165,537,958",
+     "quotes_verified: 12 of 12",
+     "capital_events_over_5pct_of_market_cap: events sum to 263,182,000, 24.5% of the market cap 1,074,083,558",
      "acquisitions_paid_not_filed_taken_as_0",
      "shares_issued_proceeds_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
-     "shares_from_latest_interim"
+     "shares_from_latest_interim",
+     "ebitda_margin_above_record: year 1 0.6085 (filed at most 0.5110); the read's margin and its capex may not fit together"
     ],
     "inputs": {
-     "capex_to_revenue": 0.14,
+     "capex_to_revenue": 0.2,
      "fade_years": 10,
      "long_run_op_margin": 0.2,
      "op_margin": [
       0.39,
-      0.23,
       0.22,
-      0.21,
-      0.2
+      0.235,
+      0.23,
+      0.22
      ],
-     "return_on_new_investment_long_run": 0.08,
+     "return_on_new_investment_long_run": 0.075,
      "rev_growth": [
-      0.035,
-      -0.05,
       0.04,
+      -0.03,
+      0.08,
       0.03,
       0.025
      ],
      "terminal_growth": 0.025
     },
-    "old_defaults_inputs": "margin 0.2655 (persist), growth 0.0375, terminal RONIC 0.0830 (equity return r 0.0827), F 10",
+    "old_defaults_inputs": "margin 0.2655 (persist), growth 0.0375, terminal RONIC 0.0832 (equity return r 0.0829), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 5,
      "kept": 71
     },
     "ranges": {
      "long_run_op_margin": [
-      0.15,
-      0.24
+      0.14,
+      0.25
      ],
      "rev_growth_y3": [
       0.0,
-      0.08
+      0.14
      ],
      "terminal_growth": [
       0.015,
       0.035
      ]
     },
+    "rate": {
+     "beta": {
+      "beta_own": 0.6036824237686781,
+      "beta_se": 0.04571317928259988,
+      "beta_used": 0.6053352623567423,
+      "beta_used_unclamped": 0.6053352623567423,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.6844300000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "NVGS",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9795307962764194,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.08292917367583497,
+     "loading_adjusted": 0.6844300000000001,
+     "rf": 0.0484,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.10289366531884793,
+     "ke_low": 0.062964682032822,
+     "values_high": {
+      "base": 15.169441731658306,
+      "bear": 12.934809828049007,
+      "bull": 19.160280798778494
+     },
+     "values_low": {
+      "base": 22.703721077564403,
+      "bear": 14.550150009127778,
+      "bull": 41.564651647230555
+     }
+    },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Pooled over those years: capital expenditure / revenue 0.1480"
+        "id": "F3",
+        "quote": "Payment of drydocking costs | (25,752) | (32,057) | (12,424)"
        },
        {
-        "id": "P1",
-        "quote": "at an average shipyard price of $102.9 million per vessel"
+        "id": "REC",
+        "quote": "Pooled over those years: capital expenditure / revenue 0.1480"
        }
       ],
       "quotes_given": 2,
-      "why": "The pooled history is 0.148. Four newbuilds at about $102.9 million each are delivered in 2027-28, and drydocking is a recurring cash outlay, but sales of old ships and the smaller fleet argue for a slightly lower figure of 0.14."
+      "why": "The cost of the four ethylene newbuilds, the two ammonia newbuilds and drydocking (about $26m a year, capitalised and amortised) pushes near-term capex well above the 14.8% pooled ratio. After the newbuilds, replacement of ageing vessels keeps capex near depreciation, which is about 23% of revenue, so I use about 20% over years 1-5."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P1",
-        "quote": "are scheduled to be delivered to the Company in March 2027, July 2027, November 2027 and January 2028 respectively"
+        "id": "P2",
+        "quote": "The international liquefied gas carrier market is cyclical with attendant volatility in terms of charter rates, profitability and vessel values."
        }
       ],
       "quotes_given": 1,
-      "why": "A 10-year fade lets the cyclical margin and growth normalise gradually after the newbuild cycle through 2028."
+      "why": "Charter-market cycles last several years, and a 10-year fade moves margins gradually from the current high level to a mid-cycle one."
      },
      "long_run_op_margin": {
       "quotes": [
        {
-        "id": "P5",
-        "quote": "approximately 34% of our available days are covered by time charter contracts"
+        "id": "REC",
+        "quote": "2021-12-31 | $406.5 million | 0.2225 | -0.0073"
        },
        {
-        "id": "P5",
-        "quote": "Charterers instead favored shorter, spot-oriented employment."
+        "id": "REC",
+        "quote": "2019-12-31 | $301.4 million | -0.0279 | 0.1082"
        }
       ],
       "quotes_given": 2,
-      "why": "Shipping is cyclical, and current rates are supported by Hormuz disruption and Panama slot cuts. The margin should fade toward a mid-cycle 0.20, below the 2025 level excluding gains and the long-run median, because the 2017-2022 years were far weaker. Only 34% of days are on time charter, so earnings follow spot rates."
+      "why": "Shipping margins are cyclical, and the 5-year history includes a loss year (2021) and a 28% peak. Underlying margins are near the top of the through-cycle range, so I fade to about 20%, between the weak 2019-2022 margins and the current underlying 24%."
      },
      "op_margin": {
       "quotes": [
        {
         "id": "P5",
-        "quote": "Profit from sale of vessels | (12,589) | (48,013) | (25,206) | (75,333)"
+        "quote": "Profit from sale of vessels | (12,589) | (48,013) | 281.4%"
        },
        {
-        "id": "F2",
-        "quote": "Profit from sale of vessels | (25,206) | 0 | (4,797)"
+        "id": "P5",
+        "quote": "Operating income | 52,855 | 84,114 | 59.1%"
        }
       ],
       "quotes_given": 2,
-      "why": "GAAP year-1 margin is inflated by vessel-sale profits (75.3 million in nine months, plus about 22 million in October), so 2026 is about 0.39. From 2027 the margin returns to the underlying 0.22-0.23 (Q3 operating income excluding gains is about 36 million on 155 million of revenue) and drifts lower as spot rates normalise."
+      "why": "Year 1 is high because of vessel-sale gains ($75m in nine months plus about $22m on the October sales). Years 2-5 return to the underlying margin of about 23-24% seen in Q3 2026 once gains stop. Newbuild depreciation and softer ethylene rates pull it a little lower."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value"
+        "quote": "Base year: return on tangible capital 0.0743"
+       },
+       {
+        "id": "REC",
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0832."
        }
       ],
-      "quotes_given": 1,
-      "why": "Vessels earn roughly their cost of capital over a cycle. The base-year return on tangible capital is 0.0743, below the 0.083 at which growth adds no value, so I use 0.08, slightly below break-even."
+      "quotes_given": 2,
+      "why": "The base return on tangible capital is 7.4%, below the 8.3% break-even for growth. Vessel investment in a cyclical, competitive market should earn about the cost of capital, so growth adds little value."
      },
      "rev_growth": {
       "quotes": [
        {
         "id": "P5",
-        "quote": "Total operating revenues | 153,086 | 155,031 | 434,127 | 463,586"
+        "quote": "The Unigas Transaction is complete, with Happy Osprey, Happy Peregrine, Happy Albatross, Happy Penguin, Happy Kestrel and Happy Condor delivered to the buyers during the third quarter of 2026"
+       },
+       {
+        "id": "P1",
+        "quote": "scheduled to be delivered to the Company in March 2027, July 2027, November 2027 and January 2028 respectively, at an average shipyard price of $102.9 million per vessel"
        }
       ],
       "quotes_given": 2,
-      "why": "2026 is up about 3.5% on nine-month growth, with Q3 revenue nearly flat. In 2027 the Unigas pool revenue (about 8% of the total) disappears, so revenue falls before newbuild deliveries from March 2027 and a modest rate recovery rebuild it. Growth settles at 2.5-4%, since the fleet is not much larger and the rate gains are cyclical."
+      "why": "Year 1 is 2026: nine-month revenue is up, but the Unigas pool revenue (about 8% of the base) leaves from Q3. Year 2 dips as the pool revenue is lost, only partly offset by the first newbuilds. Years 3-5 gain from the four ethylene newbuilds (March 2027 to January 2028) and the ammonia JV vessels (2028), but spot exposure and the sold Unigas fleet limit the pace."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "long-run nominal growth anchor g_anchor 0.0375"
+        "quote": "Cost of equity r 0.0829; long-run nominal growth anchor g_anchor 0.0375."
        }
       ],
       "quotes_given": 1,
-      "why": "A ship-owning business with a fleet of limited size and cyclical rates should grow below the 3.75% anchor, around 2.5%."
+      "why": "A mature, cyclical vessel owner with a replacement-driven fleet should grow below the nominal anchor, about 2.5%."
      }
     },
     "risks": [
      {
       "bear_value": 0.14,
       "input_hit": "long_run_op_margin",
-      "risk": "Spot rates and utilisation fall as the Hormuz disruption eases, and the charter mix is spot-heavy"
+      "risk": "Charter rates and utilisation fall back as the Hormuz and ton-mile support fades, with only about 34% of days on time charter and a spot-heavy fleet"
      },
      {
-      "bear_value": -0.02,
+      "bear_value": 0.0,
       "input_hit": "rev_growth",
-      "risk": "Fleet shrinkage after the Unigas sale and weaker rates keep revenue flat or declining"
+      "risk": "Delayed newbuild deliveries or a failure to redeploy the Unigas proceeds leave a smaller fleet and weaker growth"
      },
      {
-      "bear_value": 0.015,
-      "input_hit": "terminal_growth",
-      "risk": "Newbuild delays or financing gaps, and reimposition of US and Chinese port fees, weaken growth"
+      "bear_value": 0.26,
+      "input_hit": "capex_to_revenue",
+      "risk": "Newbuild and drydocking capex run higher than planned, or vessel values and covenants force more spending"
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.15,
+      "long_run_op_margin": 0.14,
       "rev_growth": [
-       -0.0049999999999999975,
-       -0.09,
+       -0.04,
+       -0.11,
        0.0,
-       -0.010000000000000002,
-       -0.015
+       -0.05,
+       -0.055
       ],
       "terminal_growth": 0.015
      },
      "bull": {
-      "long_run_op_margin": 0.24,
+      "long_run_op_margin": 0.25,
       "rev_growth": [
-       0.07500000000000001,
-       -0.010000000000000002,
-       0.08,
-       0.07,
-       0.065
+       0.1,
+       0.030000000000000013,
+       0.14,
+       0.09000000000000001,
+       0.08500000000000002
       ],
       "terminal_growth": 0.035
      }
@@ -368,20 +444,20 @@
      "cyclical": "yes",
      "debt_level_representative": {
       "answer": "no",
-      "why": "The FILED RECORD debt of 168.1 million is only the current portion; total borrowings were 900.2 million at year-end 2025 and 762.6 million at September 2026, with newbuild financing still to come."
+      "why": "The record's total debt of $168.1m is only the current portion of the term loans, while the 20-F states $900.2 million of outstanding indebtedness and the 6-K shows $762.6 million at 30 September 2026, so debt and the $55.8m interest are inconsistent."
      },
-     "margin_position": "The 2025 GAAP margin of 0.2818 includes a 25.2 million vessel-sale profit, so the underlying margin is about 0.24, near the 15-year median of about 0.25. It is well above the 2017-2022 trough of about 0.11 to 0.16. Rates are firm because Hormuz disruption and Panama slot cuts lengthened voyages.",
+     "margin_position": "The 2025 GAAP operating margin of 28.2% sits above the 5-year median of about 25%. It includes a $25.2m profit on vessel sales, about 4.3 points of revenue; without it the margin is about 24%. That is still high against the 2015-2019 range of 11-41%, so it reflects firm handysize charter rates and utilisation. In 2026 the Unigas vessel sales add large one-off gains on top of this.",
      "tax_rate_representative": {
-      "answer": "yes",
-      "why": "The 11.3% rate is low because of shipping tax regimes, and 2026 nine-month taxes were lower still, so a similar level looks sustainable."
+      "answer": "unclear",
+      "why": "The 2025 rate of about 11% was lifted by deferred tax, and the 2026 nine-month rate was only about 2% on pretax income, so the shipping tax regime gives a volatile low rate."
      },
-     "why": "2025 includes a 25.2 million vessel-sale gain and 2.3 million of one-off other income. The 2026 outlook has a much larger sale gain: 75.3 million in nine months, plus about 22 million from the October Unigas sales. The Unigas pool revenue, about 8.3% of 2025 revenue, is now gone, so recurring revenue in 2027 will be lower than 2026."
+     "why": "The 2025 margin includes a vessel-sale gain and strong TCE rates of about $30,110 per day. Since year-end the company has sold 8 Unigas vessels and the pool manager, shrinking the fleet from 57 to 46 vessels and removing roughly 8% of revenue. The recurring base is therefore smaller than the base year, and the margin is above its own underlying mid-cycle level."
     },
-    "value_at_old_defaults": 28.50066397077167,
+    "value_at_old_defaults": 25.123024426092503,
     "values": {
-     "base": 23.961521891946276,
-     "bear": 17.710039629125106,
-     "bull": 32.674920282972415
+     "base": 17.698046068532143,
+     "bear": 13.622197015511931,
+     "bull": 25.593009634901115
     }
    },
    "3000": {
@@ -394,12 +470,16 @@
         {
          "id": "F2",
          "quote": "Net Other income | 2,301 | 0 | 60"
+        },
+        {
+         "id": "P3",
+         "quote": "Net Other income consists of single, non-recurring receipts of a one-off nature"
         }
        ],
-       "quotes_given": 1,
+       "quotes_given": 2,
        "scale": "thousands",
        "sign": "gain",
-       "what": "Net Other income, described by the company as single non-recurring receipts"
+       "what": "Net other income, described as single non-recurring receipts, between operating income and pretax income"
       }
      ],
      "capital_events": {
@@ -444,22 +524,22 @@
        }
       },
       "flags": [
-       "capital_events_over_5pct_of_market_cap: events sum to 263,182,000, 22.6% of the market cap 1,165,537,958"
+       "capital_events_over_5pct_of_market_cap: events sum to 263,182,000, 24.5% of the market cap 1,074,083,558"
       ],
       "gross_events": 263182000.0,
       "interim_end": "2026-09-30",
-      "market_cap": 1165537958.0,
+      "market_cap": 1074083558.0,
       "net_effect_on_excess_cash": 97598000.0,
       "shares": {
        "after": 60833351.0,
        "before": 68036773.0,
        "change": -7203422.0,
        "explained_range": [
-        -8642171.189979123,
-        -2160542.7974947807
+        -9209343.715239154,
+        -2302335.9288097885
        ],
        "interim": 60833351.0,
-       "price_used": 19.16,
+       "price_used": 17.98,
        "replaced": true,
        "source": "read"
       },
@@ -494,64 +574,102 @@
     },
     "confidence": "low",
     "diagnostics": {
-     "da_rule": "pooled",
+     "da_rule": "net_rollforward",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 794849082.1604053,
-     "seam_ratio": 0.9263184117785763,
-     "tv_share": 0.23177814412348952,
-     "wedge_rate_5": -0.08769215546901846
+     "equity_value": 741417373.9180068,
+     "seam_ratio": 0.9778738744082571,
+     "tv_share": 0.3271324693026909,
+     "wedge_rate_5": -0.02986764493754294
     },
     "flags": [
      "return_above_base_year: long-run 0.0800 against the base year's 0.0743",
-     "base_year_not_representative",
-     "debt_level_representative_no: The $168.1M in the filed record is only the current portion of term loans, while total debt was $900.2M at year-end 2025 and $762.6M at September 30, 2026 and is being cut further with sale proceeds, so the record's debt figure understates the debt level.",
+     "debt_level_representative_no: The filed-record total debt of $168.1 million is only the current portion of secured loans, whereas actual indebtedness was $900.2 million at end-2025 and $762.6 million at 30 September 2026, with newbuild borrowing still to come.",
      "confidence_low",
      "quotes_verified: 12 of 12",
-     "capital_events_over_5pct_of_market_cap: events sum to 263,182,000, 22.6% of the market cap 1,165,537,958",
+     "capital_events_over_5pct_of_market_cap: events sum to 263,182,000, 24.5% of the market cap 1,074,083,558",
      "acquisitions_paid_not_filed_taken_as_0",
      "shares_issued_proceeds_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
-     "shares_from_latest_interim"
+     "shares_from_latest_interim",
+     "depreciation_above_capex: base-year depreciation 0.2291 of revenue against capex 0.1900; the read's capex may leave out capitalized spending"
     ],
     "inputs": {
-     "capex_to_revenue": 0.17,
-     "fade_years": 8,
-     "long_run_op_margin": 0.18,
+     "capex_to_revenue": 0.19,
+     "fade_years": 10,
+     "long_run_op_margin": 0.2,
      "op_margin": [
-      0.235,
+      0.25,
       0.22,
       0.22,
-      0.21,
-      0.2
+      0.22,
+      0.21
      ],
      "return_on_new_investment_long_run": 0.08,
      "rev_growth": [
       0.04,
-      -0.04,
+      0.0,
       0.05,
-      0.02,
-      0.02
+      0.03,
+      0.025
      ],
-     "terminal_growth": 0.025
+     "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "margin 0.2655 (persist), growth 0.0375, terminal RONIC 0.0830 (equity return r 0.0827), F 10",
+    "old_defaults_inputs": "margin 0.2655 (persist), growth 0.0375, terminal RONIC 0.0832 (equity return r 0.0829), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 5,
      "kept": 71
     },
     "ranges": {
      "long_run_op_margin": [
-      0.13,
-      0.22
+      0.14,
+      0.26
      ],
      "rev_growth_y3": [
-      -0.02,
-      0.1
+      0.0,
+      0.09
      ],
      "terminal_growth": [
-      0.015,
-      0.035
+      0.02,
+      0.04
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.6036824237686781,
+      "beta_se": 0.04571317928259988,
+      "beta_used": 0.6053352623567423,
+      "beta_used_unclamped": 0.6053352623567423,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.6844300000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "NVGS",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9795307962764194,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.08292917367583497,
+     "loading_adjusted": 0.6844300000000001,
+     "rf": 0.0484,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.10289366531884793,
+     "ke_low": 0.062964682032822,
+     "values_high": {
+      "base": 14.705394967737952,
+      "bear": 12.166727838098769,
+      "bull": 18.639223478353667
+     },
+     "values_low": {
+      "base": 22.83097505646726,
+      "bear": 13.97787796611452,
+      "bull": 42.37911198498734
+     }
     },
     "reasons": {
      "capex_to_revenue": {
@@ -561,78 +679,78 @@
         "quote": "Additions to vessels under construction | (68,526) | (41,208) | 0"
        },
        {
-        "id": "P4",
-        "quote": "As of December 31, 2025, we had $1,387.0 million in outstanding future obligations"
+        "id": "F3",
+        "quote": "Payment of drydocking costs | (25,752) | (32,057) | (12,424)"
+       },
+       {
+        "id": "P1",
+        "quote": "at an average shipyard price of $102.9 million per vessel"
        }
       ],
-      "quotes_given": 2,
-      "why": "Remaining newbuild instalments for four ethylene vessels at about $102.9M each and two ammonia carriers, plus recurring drydocking of about $25M a year, put spending well above the pooled 14.8% in the early years. I use 17% across years 1 to 5."
+      "quotes_given": 3,
+      "why": "Capex includes vessel additions, newbuild instalments and capitalised drydocking, which were about 30% of 2025 revenue, 13% in 2024 and 37% in 2023. The four newbuilds at $102.9 million each, the Amon ammonia carriers and annual drydocking of about $25 million imply a five-year average near 0.19."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P5",
-        "quote": "For the 12-month period commencing October 1, 2026, approximately 34% of our available days are covered by time charter contracts."
+        "id": "P3",
+        "quote": "which is estimated to be 25 years"
        }
       ],
       "quotes_given": 1,
-      "why": "Time-charter cover is only about 34% of the next twelve months and most ethylene-capable vessels are on spot, so margins can mean-revert fairly quickly, but long-dated charters and newbuilds slow the process. I use 8 years."
+      "why": "Vessel lives of 25 years and multi-year rate cycles mean margins normalise over about a decade."
      },
      "long_run_op_margin": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "2021-12-31 | $406.5 million | 0.2225 | -0.0073"
+        "id": "P2",
+        "quote": "The international liquefied gas carrier market is cyclical with attendant volatility in terms of charter rates, profitability and vessel values."
        },
        {
         "id": "REC",
-        "quote": "2019-12-31 | $301.4 million | -0.0279 | 0.1082"
+        "quote": "2021-12-31 | $406.5 million | 0.2225 | -0.0073"
        }
       ],
       "quotes_given": 2,
-      "why": "This is a cyclical shipping company whose history includes a negative margin in 2021 and margins near 11% to 13% in 2019 and 2020. Above-median margins keep only part of their gap over 5 to 10 years, so I fade toward 18%, above the long-run median but well below the current peak."
+      "why": "This is a cyclical shipping business whose margin was -0.7% in 2021 and 10.8% in 2019. Mean reversion from the above-median base-year margin suggests about 0.20 after the fade."
      },
      "op_margin": {
       "quotes": [
        {
-        "id": "P5",
-        "quote": "Profit from sale of vessels | (25,206) | (75,333) | 198.9%"
+        "id": "REC",
+        "quote": "2025-12-31 | $587.0 million | 0.0358 | 0.2818"
        },
        {
-        "id": "F2",
-        "quote": "Profit from sale of vessels | (25,206) | 0 | (4,797)"
+        "id": "P5",
+        "quote": "Profit from sale of vessels | (25,206) | (75,333) | 198.9%"
        }
       ],
       "quotes_given": 2,
-      "why": "I strip out vessel-sale gains. The nine-month 2026 margin excluding the $75.3M gain is about 25%, but Q3 utilization and adjusted EBITDA softened, Unigas is gone, and newbuild depreciation will rise. Margins therefore step down gradually from about 23.5% toward 20%."
+      "why": "The 2025 margin of 0.2818 includes a vessel-sale gain, and nine-month 2026 operating income of $190.7 million includes $75.3 million of gains. I use underlying margins of about 0.25 falling to 0.21, since a smaller fleet, spot exposure and flat Q3 adjusted EBITDA argue against holding peak levels."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Base year: return on tangible capital 0.0743"
-       },
-       {
-        "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0830."
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0832."
        }
       ],
-      "quotes_given": 2,
-      "why": "The base-year return on tangible capital is 7.4%, below the 8.3% at which growth adds no value, and ships are priced on a cyclical market. I assume new vessels earn about 8%, so growth is roughly neutral in value."
+      "quotes_given": 1,
+      "why": "Shipping fleet investment earns about its cost of capital over a cycle, and the filed return on tangible capital is only 0.0743. I set 0.08, just under the 0.0832 at which growth adds no value."
      },
      "rev_growth": {
       "quotes": [
        {
         "id": "P5",
-        "quote": "Happy Avocet and Happy Pelican delivered to the buyers during October 2026"
+        "quote": "Total operating revenues | 153,086 | 155,031 | 434,127 | 463,586"
        },
        {
         "id": "P3",
-        "quote": "scheduled to be delivered to the Company in March 2027, July 2027, November 2027 and January 2028 respectively, at an average shipyard price of $102.9 million per vessel"
+        "quote": "Unigas Pool revenues represented approximately 8.3% of our total operating revenues"
        }
       ],
       "quotes_given": 2,
-      "why": "Year 1 (2026) is mostly reported, with nine-month revenue up 6.8%, but the Unigas vessels, which were delivered to buyers from August to October 2026, remove roughly 7% of revenue in 2027. Four ethylene newbuilds from March 2027 to January 2028 and two ammonia carriers in 2028 then rebuild revenue in 2028, with modest growth after that."
+      "why": "2026 growth of about 4% follows nine-month revenue up 6.8%, with Unigas vessels leaving from Q3. 2027 is flat as pool revenue (8.3% of 2025 revenue) disappears before the newbuilds contribute. 2028 recovers as four ethylene newbuilds deliver, and later years fade toward 2.5%."
      },
      "terminal_growth": {
       "quotes": [
@@ -642,78 +760,78 @@
        }
       ],
       "quotes_given": 1,
-      "why": "Seaborne gas transport grows with trade, and the company's fleet is shrinking in scale after the Unigas sale and exposed to spot rates. I set growth below the 3.75% nominal anchor at 2.5%."
+      "why": "A mature, cyclical shipping fleet should grow below the long-run nominal anchor of 3.75%, so I use 3%."
      }
     },
     "risks": [
      {
       "bear_value": 0.12,
       "input_hit": "long_run_op_margin",
-      "risk": "Spot charter rates and utilization fall back if Middle East disruption eases, since most ethylene-capable vessels trade spot and time-charter cover is low"
+      "risk": "Spot charter rates and utilisation fall back toward the historical trough, since only about a third of days are on time charter."
      },
      {
-      "bear_value": 0.17,
-      "input_hit": "op_margin",
-      "risk": "Near-term margins compress faster as spot rates normalize and fewer vessels cover fixed costs after the Unigas sale"
+      "bear_value": 0.26,
+      "input_hit": "capex_to_revenue",
+      "risk": "Newbuild and ammonia JV spending, plus higher drydocking and fleet replacement, push capital intensity above plan."
      },
      {
-      "bear_value": -0.02,
-      "input_hit": "rev_growth",
-      "risk": "Newbuild delays or financing gaps and weaker revenue after the fleet shrinkage reduce growth in year 3"
+      "bear_value": 0.015,
+      "input_hit": "terminal_growth",
+      "risk": "Fleet shrinkage and weak trade or terminal earnings leave long-run growth at or below inflation."
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.13,
+      "long_run_op_margin": 0.14,
       "rev_growth": [
-       -0.030000000000000006,
-       -0.11000000000000001,
-       -0.020000000000000004,
+       -0.010000000000000002,
        -0.05,
-       -0.05
+       0.0,
+       -0.020000000000000004,
+       -0.025
       ],
-      "terminal_growth": 0.015
+      "terminal_growth": 0.02
      },
      "bull": {
-      "long_run_op_margin": 0.22,
+      "long_run_op_margin": 0.26,
       "rev_growth": [
+       0.07999999999999999,
+       0.039999999999999994,
        0.09,
-       0.010000000000000002,
-       0.1,
-       0.07,
-       0.07
+       0.06999999999999999,
+       0.065
       ],
-      "terminal_growth": 0.035
+      "terminal_growth": 0.04
      }
     },
     "situation": {
-     "base_year_representative": "no",
+     "base_year_representative": "unclear",
      "cyclical": "yes",
      "debt_level_representative": {
       "answer": "no",
-      "why": "The $168.1M in the filed record is only the current portion of term loans, while total debt was $900.2M at year-end 2025 and $762.6M at September 30, 2026 and is being cut further with sale proceeds, so the record's debt figure understates the debt level."
+      "why": "The filed-record total debt of $168.1 million is only the current portion of secured loans, whereas actual indebtedness was $900.2 million at end-2025 and $762.6 million at 30 September 2026, with newbuild borrowing still to come."
      },
-     "margin_position": "The 2025 margin of 28.2% is above the company's own 15-year history, which ran from -0.7% in 2021 to about 13% to 15% in most years before 2023. It includes a $25.2M profit on vessel sales, and without that the margin is about 24%. Strong handysize rates, elevated Hormuz-related ton-mile demand and a largely depreciated older fleet explain the high level, and a cyclical margin this far above the median should drift back.",
+     "margin_position": "The 2025 GAAP operating margin of 0.2818 is above the 15-year median of about 0.25 and well above the 2017-2022 trough of roughly 0.11 to 0.16. It includes a $25.2 million vessel-sale profit worth about 4 points of margin, so the underlying margin is about 0.24. It rests on firm handysize charter rates, with TCE of about $30,110 a day and a time-charter-heavy mix. Over the next 12 months only about 34% of available days are on time charters, so spot rates drive the margin.",
      "tax_rate_representative": {
       "answer": "unclear",
-      "why": "The 11.3% rate reflects a shipping-type mix and is far above the 2026 nine-month rate of about 2.4%, and the planned UK/Danish redomiciliations could change future taxes."
+      "why": "The 2025 rate of 0.1132 includes $10.2 million of deferred tax, while nine-month 2026 taxes were only $3.9 million on $165 million pretax, so the sustainable rate is uncertain."
      },
-     "why": "The 2025 operating income includes a $25.2M gain on vessel sales, and 2026 will include far larger gains from the Unigas sale ($70.0M of profit on $183.1M of proceeds). The fleet shrank from 57 vessels to 46 and the Unigas pool revenue (about 8.3% of 2025 revenue) is gone. I therefore forecast margins excluding sale gains, because the sale cash is added separately through the disposal figures."
+     "why": "2025 is a good year for rates and utilisation, and its operating income includes a one-off vessel-sale gain. Over 2026 the fleet is shrinking, with the eight Unigas vessels sold and 46 vessels operated at 3 November 2026. Reported 2026 profit is inflated by about $75 million of vessel-sale gains in nine months, which I exclude from the forecast margins because the sale proceeds enter through since_base_year. Four newbuilds (2027-28) and two ammonia carriers (2028) will rebuild capacity, and the earnings effect of the Unigas exit is not yet visible."
     },
-    "value_at_old_defaults": 28.50066397077167,
+    "value_at_old_defaults": 25.123024426092503,
     "values": {
-     "base": 18.22765057295896,
-     "bear": 11.516405395571011,
-     "bull": 27.093228629457588
+     "base": 17.309595920197808,
+     "bear": 12.903090896987612,
+     "bull": 24.949052008029067
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": 28.50066397077167,
-  "value_at_old_defaults_quoted": 28.50066397077167,
-  "version": "decided.v3.1 2026-11-20 WO_NC10a"
+  "value_at_old_defaults": 25.123024426092503,
+  "value_at_old_defaults_quoted": 25.123024426092503,
+  "version": "decided.v3.6 2026-12-17 DA3"
  },
- "equity_value": 1283254368.4785578,
+ "equity_value": 1064816086.3913735,
  "family": "commodity",
  "far_from_price": false,
  "filed_shares": 60833351.0,
@@ -722,7 +840,7 @@
   "The board declared a quarterly cash dividend of $0.08 per share under the Capital Return Policy, payable in early December 2026. The company also expects to repurchase about $22.6 million of its stock through the end of 2026 under the same policy."
  ],
  "in_code_book": false,
- "ke": 0.08272169994653518,
+ "ke": 0.08292917367583497,
  "market_cap_at_publish": 1089615315,
  "model": "claude-sonnet-5-5",
  "news": [
@@ -799,18 +917,27 @@
  "pending_offer": null,
  "price_at_publish": 18.24,
  "qwen_book": null,
- "rate_band_verdicts": null,
+ "rate_band_verdicts": {
+  "high": "AVOID",
+  "low": "BUY"
+ },
+ "reading": {
+  "date": "2026-12-08T00:27:22Z",
+  "model": "gemini-4-hydrogen-high via agy",
+  "reused": true,
+  "run_dir": "cache/m3m/runs/NVGS_20261208T002722Z_db2ab3864f48_1"
+ },
  "release_truncated": [
   "0001628280-26-069526"
  ],
- "screener_commit": "aa13c447fc81aae5a0a01eb1eb360c7e188a8ed9",
+ "screener_commit": "691fb16b17290df53e6cdd49e01ccd146d9af5fc",
  "seed_base": {
-  "1000": 23.961521891946276,
-  "3000": 18.22765057295896
+  "1000": 17.698046068532143,
+  "3000": 17.309595920197808
  },
  "seeds_agree": true,
  "share_unit_note": null,
- "source": "screener list refresh",
+ "source": "on request (method_changed)",
  "tasks": {
   "business_model": [
    {
@@ -1678,18 +1805,18 @@
  },
  "ticker": "NVGS",
  "under_review": null,
- "upside": 0.1777132266891437,
+ "upside": -0.022759618249883484,
  "valuation": null,
- "value_base": 21.09458623245262,
- "value_bear": 14.61322251234806,
- "value_bull": 29.884074456215004,
+ "value_base": 17.503820994364975,
+ "value_bear": 13.262643956249772,
+ "value_bull": 25.27103082146509,
  "value_per_filed_share": {
-  "base": 21.09458623245262,
-  "bear": 14.61322251234806,
-  "bull": 29.884074456215004
+  "base": 17.503820994364975,
+  "bear": 13.262643956249772,
+  "bull": 25.27103082146509
  },
  "valued": true,
  "verdict": "WATCH",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return +6.4 points a year against the required return over 3 years; the two runs do not both reach BUY"
+ "verdict_depends_on_rate": true,
+ "verdict_reason": "expected return +0.3 points a year against the required return over 3 years (BUY needs 4 or more)"
 }
