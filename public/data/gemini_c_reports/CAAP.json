@@ -1,43 +1,78 @@
 {
- "alpha_pts": 9.136025673820352,
+ "alpha_pts": 3.8484655215189125,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-11-17T21:45:52.000Z",
   "accepted_utc": "2026-11-18T02:45:52Z",
   "accession": "0001104659-26-129109",
-  "decision_time": "2026-11-20T02:53:26Z",
+  "decision_time": "2026-12-17T12:07:56Z",
   "form": "6-K",
   "period": "2026-09-30"
  },
  "claims": 81,
  "claims_supported": 75,
- "date": "2026-11-19T17:46:37Z",
+ "date": "2026-12-17T12:07:56Z",
  "decided": {
   "flags": [
-   "situation_unclear",
-   "run 1000: base_year_not_representative",
-   "run 1000: tax_rate_representative_no: The 2025 effective rate was 22.5%, but the first nine months of 2026 show income tax of 85,309 on pretax income of 309,235 (27.6%), and Argentina's statutory rate is higher.",
+   "run 1000: tax_rate_representative_no: The 2025 effective rate was 22.5% (75.0M on 332.7M pretax) and the 9M 2026 rate is about 27.6% (85.3M on 309.2M), so 2025 understates the rate the company is likely to keep paying.",
    "run 1000: confidence_low",
    "run 1000: interest_ifrs_expense_for_finance_costs:refused=ifrs-full:FinanceCosts:used=ifrs-full:InterestExpense",
-   "run 1000: quotes_verified: 9 of 9",
+   "run 1000: quotes_verified: 13 of 13",
    "run 1000: buybacks_paid_not_filed_taken_as_0",
    "run 1000: shares_issued_proceeds_not_filed_taken_as_0",
    "run 1000: special_distributions_not_filed_taken_as_0",
    "run 1000: shares_outstanding_at_interim_not_found_base_count_kept",
-   "run 3000: base_year_not_representative",
+   "run 3000: tax_rate_representative_no: The 2025 rate of 22.5% (REC) is below the nine-month 2026 rate of about 27.6% (85,309 on 309,235 pretax), and Argentina has a high statutory rate and deferred-tax swings.",
    "run 3000: confidence_low",
    "run 3000: interest_ifrs_expense_for_finance_costs:refused=ifrs-full:FinanceCosts:used=ifrs-full:InterestExpense",
    "run 3000: quotes_verified: 11 of 11",
-   "run 3000: acquisitions_paid_not_filed_taken_as_0",
    "run 3000: buybacks_paid_not_filed_taken_as_0",
    "run 3000: shares_issued_proceeds_not_filed_taken_as_0",
    "run 3000: special_distributions_not_filed_taken_as_0",
    "run 3000: shares_outstanding_at_interim_not_found_base_count_kept"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "margin 0.2457 (persist), growth 0.0375, terminal RONIC 0.0865 (equity return r 0.0942), F 10",
-  "run_gap": 0.010766919087813893,
+  "old_defaults_inputs": "margin 0.2457 (persist), growth 0.0375, terminal RONIC 0.0940 (equity return r 0.1041), F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 0.9770206807144222,
+    "beta_se": 0.04657335832151864,
+    "beta_used": 0.9756309324040398,
+    "beta_used_unclamped": 0.9756309324040398,
+    "days": 1260,
+    "first_day": "2021-12-07",
+    "last_day": "2026-12-14",
+    "sector_loading": 0.9115600000000001,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "CAAP",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9787697241272924,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.10405135884755828,
+   "loading_adjusted": 0.9115600000000001,
+   "rf": 0.0484,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.12401585049057125,
+   "ke_low": 0.08408686720454532,
+   "values_high": {
+    "base": 21.30848752891566,
+    "bear": 15.55995091746626,
+    "bull": 28.030399970999483
+   },
+   "values_low": {
+    "base": 32.82141413135159,
+    "bear": 20.937896789553868,
+    "bull": 49.511200461785734
+   }
+  },
+  "run_gap": 0.004524505789098346,
   "runs": {
    "1000": {
     "adjustments": {
@@ -49,12 +84,20 @@
         {
          "id": "F2",
          "quote": "Share of income / (loss) in associates | 31,083 | (996) | 7,108"
+        },
+        {
+         "id": "P4",
+         "quote": "Share of loss in associates | (514) | (987) | (2,533) | (2,143)"
+        },
+        {
+         "id": "P1",
+         "quote": "received a favorable ruling in an ICSID arbitration proceeding that resulted in a final settlement of U.S.$91.2 million in December 2025"
         }
        ],
-       "quotes_given": 1,
+       "quotes_given": 3,
        "scale": "thousands",
        "sign": "gain",
-       "what": "Share of income in associates, which jumped from a loss in 2024; probably the Kunter Wasi ICSID settlement gain. It does not recur: the nine months of 2026 show a loss in associates."
+       "what": "Base-year share of income in associates, which appears to hold the one-time Kunter Wasi ICSID settlement; the 9M 2025 figure was a loss of 2,143, so the 31,083 full-year figure implies a Q4 gain that will not recur"
       }
      ],
      "capital_events": {
@@ -67,7 +110,7 @@
         "quotes": [
          {
           "id": "P4",
-          "quote": "Additional acquisitions in subsidiaries | (915)"
+          "quote": "Additional acquisitions in subsidiaries | (915) | -"
          }
         ],
         "scale": "thousands",
@@ -101,7 +144,7 @@
       "flags": [],
       "gross_events": 946000.0,
       "interim_end": "2026-09-30",
-      "market_cap": 3863734145.0,
+      "market_cap": 3848850270.0,
       "net_effect_on_excess_cash": -884000.0,
       "shares": {
        "after": 162451000.0,
@@ -134,6 +177,8 @@
       "special_distributions_not_filed_taken_as_0",
       "shares_outstanding_at_interim_not_found_base_count_kept"
      ],
+     "w_after": -0.10033412600770386,
+     "w_before": -0.10033412600770386,
      "x0_after": 204977146.09587294,
      "x0_before": 229056235.66789666
     },
@@ -141,17 +186,16 @@
     "diagnostics": {
      "da_rule": "pooled",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 3791254223.9120855,
-     "seam_ratio": 1.0132757897801352,
-     "tv_share": 0.3676557672462878,
-     "wedge_rate_5": -0.029428937035573286
+     "equity_value": 3236659651.898039,
+     "seam_ratio": 1.008014350970104,
+     "tv_share": 0.32065055293524125,
+     "wedge_rate_5": -0.025986333917436932
     },
     "flags": [
-     "base_year_not_representative",
-     "tax_rate_representative_no: The 2025 effective rate was 22.5%, but the first nine months of 2026 show income tax of 85,309 on pretax income of 309,235 (27.6%), and Argentina's statutory rate is higher.",
+     "tax_rate_representative_no: The 2025 effective rate was 22.5% (75.0M on 332.7M pretax) and the 9M 2026 rate is about 27.6% (85.3M on 309.2M), so 2025 understates the rate the company is likely to keep paying.",
      "confidence_low",
      "interest_ifrs_expense_for_finance_costs:refused=ifrs-full:FinanceCosts:used=ifrs-full:InterestExpense",
-     "quotes_verified: 9 of 9",
+     "quotes_verified: 13 of 13",
      "buybacks_paid_not_filed_taken_as_0",
      "shares_issued_proceeds_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
@@ -162,23 +206,23 @@
      "fade_years": 10,
      "long_run_op_margin": 0.22,
      "op_margin": [
-      0.228,
       0.232,
       0.235,
       0.235,
-      0.235
+      0.235,
+      0.234
      ],
      "return_on_new_investment_long_run": 0.11,
      "rev_growth": [
       0.19,
-      0.075,
+      0.07,
       0.06,
-      0.055,
-      0.05
+      0.05,
+      0.045
      ],
-     "terminal_growth": 0.032
+     "terminal_growth": 0.035
     },
-    "old_defaults_inputs": "margin 0.2457 (persist), growth 0.0375, terminal RONIC 0.0865 (equity return r 0.0942), F 10",
+    "old_defaults_inputs": "margin 0.2457 (persist), growth 0.0375, terminal RONIC 0.0940 (equity return r 0.1041), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 6,
      "kept": 75
@@ -186,7 +230,7 @@
     "ranges": {
      "long_run_op_margin": [
       0.19,
-      0.24
+      0.245
      ],
      "rev_growth_y3": [
       0.03,
@@ -194,8 +238,46 @@
      ],
      "terminal_growth": [
       0.025,
-      0.04
+      0.045
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.9770206807144222,
+      "beta_se": 0.04657335832151864,
+      "beta_used": 0.9756309324040398,
+      "beta_used_unclamped": 0.9756309324040398,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.9115600000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "CAAP",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9787697241272924,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.10405135884755828,
+     "loading_adjusted": 0.9115600000000001,
+     "rf": 0.0484,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.12401585049057125,
+     "ke_low": 0.08408686720454532,
+     "values_high": {
+      "base": 21.39775488173732,
+      "bear": 16.382277391014707,
+      "bull": 27.808161017771408
+     },
+     "values_low": {
+      "base": 32.929371005715105,
+      "bear": 22.30099144414339,
+      "bull": 49.128548431801875
+     }
     },
     "reasons": {
      "capex_to_revenue": {
@@ -203,30 +285,42 @@
        {
         "id": "F3",
         "quote": "Acquisition of Intangible assets | (203,165) | (212,573) | (149,436)"
+       },
+       {
+        "id": "F3",
+        "quote": "Acquisition of Property, plant and equipment | (16,708) | (12,218) | (9,661)"
+       },
+       {
+        "id": "P4",
+        "quote": "Acquisition of intangible assets | (184,733) | (131,468)"
        }
       ],
-      "quotes_given": 1,
-      "why": "The filed-record ratio of 0.76% captures only PP&E. Real reinvestment is the IFRIC 12 concession capex, about 10-11% of revenue, which is deducted inside operating cash flow. It must be netted against the non-cash construction revenue included in operating income."
+      "quotes_given": 3,
+      "why": "The filed capital expenditure ratio of 0.8% counts only property and equipment. IFRIC 12 concession intangibles are bought through operating cash flow, which adds about 10% of revenue (2025: 203.2M intangibles plus 16.7M PP&E plus 2.0M intangibles on investing, about 11.3%). 9M 2026 is about 11.7%, and large programs are planned in Argentina, Italy and Armenia, so I use 11%. Right-of-use additions are not quantified in the evidence."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P2",
-        "quote": "Our concession agreements may be terminated at any time by the relevant governments or agencies."
+        "id": "P1",
+        "quote": "In January 2026, the fifth amendment to the Concession Agreement was executed with the Government of Armenia extending its term for an additional 35 years, until December 31, 2067."
        }
       ],
       "quotes_given": 1,
-      "why": "Ten years reflects the long but finite concession lives, with termination risk and buy-out rights held by governments."
+      "why": "The main concessions run to 2038 (Argentina), 2053 (Uruguay) and 2067 (Armenia), so competitive and regulatory pressure on margins should erode only gradually. I use a 10-year fade."
      },
      "long_run_op_margin": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "2025-12-31 | $1,962.1 million | 0.0645 | 0.2489"
+        "quote": "2022-12-31 | $1,378.7 million | 0.9503 | 0.2209"
+       },
+       {
+        "id": "P2",
+        "quote": "the Argentine Government may buy out our concession, which would materially affect our revenues and operations."
        }
       ],
-      "quotes_given": 1,
-      "why": "I fade to 22%, the middle of the historical 21-24% non-crisis band. Single-till and regulatory resets in Argentina, which is over half of revenue, cap upside, and the Brazil and Italy segments earn lower returns."
+      "quotes_given": 2,
+      "why": "The 2022-25 margins excluding the 2023 reversal run 22-25%. I fade slightly below the 5-year median of about 24.3% for concession buy-out, regulatory reset and capex-recovery risk, mainly in Argentina, which is over half of revenue."
      },
      "op_margin": {
       "quotes": [
@@ -235,22 +329,26 @@
         "quote": "Operating income | 142,640 | 146,947 | 391,340 | 356,187"
        },
        {
-        "id": "P4",
-        "quote": "Cost of fuel | (74,955) | (36,901) | (157,350) | (83,229)"
+        "id": "REC",
+        "quote": "2025-12-31 | $1,962.1 million | 0.0645 | 0.2489"
        }
       ],
       "quotes_given": 2,
-      "why": "Nine-month 2026 operating income grew slower than revenue, so the margin is down about 2.5 points. Fuel costs in Armenia, which resell at low margin, roughly doubled. I assume a modest recovery from about 22.8% in year 1 to 23.5%."
+      "why": "The 9M 2026 operating margin is about 23.0% versus 25.4% in 9M 2025, because low-margin fuel pass-through and construction revenue dilute it. I therefore start year 1 below the 2025 level of 24.9% and recover only slightly as the mix normalises."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0940."
+       },
+       {
+        "id": "REC",
         "quote": "return on tangible capital 0.1434"
        }
       ],
-      "quotes_given": 1,
-      "why": "The base-year return on tangible capital of 14.3% reflects old, largely amortised concession assets. New IFRIC 12 investment earns regulated, pass-through-type returns, so I use 11%, between the 8.65% break-even and 14.3%."
+      "quotes_given": 2,
+      "why": "The base-year return on tangible capital of 14.3% reflects old, largely depreciated concession assets. New investment is tied to regulated or inflation-indexed returns, so I assume about 11%, a little above the 9.4% break-even."
      },
      "rev_growth": {
       "quotes": [
@@ -259,39 +357,39 @@
         "quote": "Revenue | 4 | 614,975 | 527,272 | 1,704,532 | 1,399,522"
        },
        {
-        "id": "P3",
-        "quote": "In 2025, air traffic increased 9.8% in terms of number of passengers"
+        "id": "P4",
+        "quote": "Cost of fuel | (74,955) | (36,901) | (157,350) | (83,229)"
        }
       ],
       "quotes_given": 2,
-      "why": "Year 1 (2026) growth is high because nine-month revenue is already well above the prior year. Traffic growth, higher tariffs, Armenian fuel pass-through and construction revenue all contribute. Growth should fade toward mid-single digits as translation and inflation effects normalise."
+      "why": "9M 2026 revenue is up 21.8%, helped by Argentine traffic and a doubling of Armenian fuel-linked revenue (cost of fuel 83M to 157M). I expect about 19% for fiscal 2026. Growth then normalises toward traffic plus inflation-indexed tariffs once the Armenian step-up is lapped, with concession extensions and capex programs supporting the later years."
      },
      "terminal_growth": {
       "quotes": [
        {
-        "id": "P1",
-        "quote": "extending its term for an additional 35 years, until December 31, 2067"
+        "id": "REC",
+        "quote": "Cost of equity r 0.1041; long-run nominal growth anchor g_anchor 0.0375."
        }
       ],
       "quotes_given": 1,
-      "why": "Concessions run to 2038 (Argentina), 2053 (Uruguay) and 2067 (Armenia), and the cash flows are inflation-linked, so I set nominal growth slightly below the 3.75% anchor. Finite, renewable terms and emerging-market exposure justify the haircut."
+      "why": "A mix of inflation-indexed tariffs and traffic growth across emerging and developed markets supports growth near the provided nominal anchor. I shade it slightly lower because concessions are finite and Argentina is volatile."
      }
     },
     "risks": [
      {
       "bear_value": 0.17,
       "input_hit": "long_run_op_margin",
-      "risk": "An Argentine regulatory tariff reset or a government buy-out of AA2000 compresses margin and cash flows."
+      "risk": "Argentine concession buy-out, ORSNA tariff or capex-approval resets, or peso and hyperinflation shocks cut margins in the segment that is 54.5% of revenue"
      },
      {
-      "bear_value": 0.02,
+      "bear_value": 0.1,
       "input_hit": "rev_growth",
-      "risk": "Argentine macro or FX stress cuts traffic, and a Middle East escalation lifts fuel prices and reduces demand."
+      "risk": "Armenian fuel pass-through revenue and geopolitical traffic disruption (Middle East, Russia-Ukraine) reverse the 2026 step-up, so year 1-2 growth falls well short"
      },
      {
-      "bear_value": 0.02,
-      "input_hit": "terminal_growth",
-      "risk": "Concession terms are not extended or renegotiation fails (Brazil, Neuqu\u00e9n, AA2000), shortening the cash flow horizon."
+      "bear_value": 0.08,
+      "input_hit": "return_on_new_investment_long_run",
+      "risk": "Concession investment obligations (AA2000 about USD 7.3 billion program, Florence, Armenia) earn below-cost-of-capital returns or require higher capex"
      }
     ],
     "scenarios": {
@@ -299,75 +397,64 @@
       "long_run_op_margin": 0.19,
       "rev_growth": [
        0.16,
-       0.045,
+       0.04000000000000001,
        0.03,
-       0.025,
-       0.020000000000000004
+       0.020000000000000004,
+       0.015
       ],
       "terminal_growth": 0.025
      },
      "bull": {
-      "long_run_op_margin": 0.24,
+      "long_run_op_margin": 0.245,
       "rev_growth": [
        0.22,
-       0.105,
+       0.1,
        0.09,
-       0.08499999999999999,
-       0.08
+       0.08,
+       0.075
       ],
-      "terminal_growth": 0.04
+      "terminal_growth": 0.045
      }
     },
     "situation": {
-     "base_year_representative": "no",
-     "cyclical": "yes",
+     "base_year_representative": "yes",
+     "cyclical": "unclear",
      "debt_level_representative": {
-      "answer": "unclear",
-      "why": "Borrowings of about 1.1bn are modest and falling, but the concession fee payable of about 1.0bn is a debt-like obligation not included in the total debt figure."
+      "answer": "yes",
+      "why": "Borrowings of 1,095M at end-2025 fell to 1,058M by September 2026, about 1.5x Adjusted EBITDA. Large concession-fee payables sit outside borrowings, however, and are a separate debt-like claim."
      },
-     "margin_position": "The 2025 operating margin of 24.9% sits in the middle of a 21-24% pre-COVID band. The 2023 figure of 38.6% was inflated by a one-time impairment reversal. The nine months of 2026 show a lower margin of about 23.0%, against 25.5% a year earlier, because low-margin fuel resale in Armenia and IFRIC 12 construction pass-through revenue are growing fast.",
+     "margin_position": "The 2025 operating margin of 24.9% sits close to the 5-year median of about 24.3%. The 2023 margin of 38.6% was inflated by an impairment reversal and other operating income, and 2020-21 reflect the pandemic. The 9M 2026 margin has slipped to about 23.0% because Armenian fuel and commercial pass-through revenue carries little margin, and IFRIC 12 construction revenue is booked at near-cost.",
      "tax_rate_representative": {
       "answer": "no",
-      "why": "The 2025 effective rate was 22.5%, but the first nine months of 2026 show income tax of 85,309 on pretax income of 309,235 (27.6%), and Argentina's statutory rate is higher."
+      "why": "The 2025 effective rate was 22.5% (75.0M on 332.7M pretax) and the 9M 2026 rate is about 27.6% (85.3M on 309.2M), so 2025 understates the rate the company is likely to keep paying."
      },
-     "why": "Airport traffic is cyclical and exposed to shocks. 2020 revenue fell 61% and the 2020 operating margin was -27%. 2025 revenue includes about 10% construction pass-through revenue. It also includes a large associate gain, probably the ICSID settlement, below operating income. 2026 revenue is running about 22% above 2025 for the first nine months, so the base year understates the current scale."
+     "why": "2025 revenue and operating margin are near the company's own medians and are not distorted by one-offs at the operating line. Below the operating line, the 2025 associate income of 31.1M looks like a one-time Peruvian ICSID settlement. The 2025 tax rate (22.5%) is also unusually low. 2026 is running far ahead on revenue (9M +21.8%), but much of that is low-margin fuel pass-through in Armenia."
     },
-    "value_at_old_defaults": 32.43485390682258,
+    "value_at_old_defaults": 30.253526085775544,
     "values": {
-     "base": 28.92187219954777,
-     "bear": 20.57587330582938,
-     "bull": 39.802091954135086
+     "base": 25.55707129559488,
+     "bear": 18.65078120186388,
+     "bull": 34.936116340605714
     }
    },
    "3000": {
     "adjustments": {
-     "base_year_one_offs": [
-      {
-       "amount": 31083000.0,
-       "printed": 31083,
-       "quotes": [
-        {
-         "id": "F2",
-         "quote": "Share of income / (loss) in associates | 31,083 | (996) | 7,108"
-        },
-        {
-         "id": "P1",
-         "quote": "received a favorable ruling in an ICSID arbitration proceeding that resulted in a final settlement of U.S.$91.2 million in December 2025"
-        }
-       ],
-       "quotes_given": 2,
-       "scale": "thousands",
-       "sign": "gain",
-       "what": "Share of income in associates, inflated in 2025 by the Kunter Wasi ICSID settlement (USD 91.2 million, 50% owned) and not expected to recur at this level"
-      }
-     ],
+     "base_year_one_offs": [],
      "capital_events": {
-      "excess_cash_after": 592790000.0,
+      "excess_cash_after": 591875000.0,
       "excess_cash_before": 592759000.0,
       "figures": {
        "acquisitions_paid": {
-        "amount": 0.0,
-        "source": "none"
+        "amount": 915000.0,
+        "printed": 915,
+        "quotes": [
+         {
+          "id": "P4",
+          "quote": "Additional acquisitions in subsidiaries | (915) | -"
+         }
+        ],
+        "scale": "thousands",
+        "source": "read"
        },
        "buybacks_paid": {
         "amount": 0.0,
@@ -395,10 +482,10 @@
        }
       },
       "flags": [],
-      "gross_events": 31000.0,
+      "gross_events": 946000.0,
       "interim_end": "2026-09-30",
-      "market_cap": 3863734145.0,
-      "net_effect_on_excess_cash": 31000.0,
+      "market_cap": 3848850270.0,
+      "net_effect_on_excess_cash": -884000.0,
       "shares": {
        "after": 162451000.0,
        "before": 162451000.0,
@@ -407,7 +494,6 @@
        "source": null
       },
       "stamps": [
-       "acquisitions_paid_not_filed_taken_as_0",
        "buybacks_paid_not_filed_taken_as_0",
        "shares_issued_proceeds_not_filed_taken_as_0",
        "special_distributions_not_filed_taken_as_0",
@@ -416,84 +502,120 @@
      },
      "cash_interest_returned": 0.0,
      "cash_not_free": null,
-     "excess_cash_after": 592790000.0,
+     "excess_cash_after": 591875000.0,
      "excess_cash_before": 592759000.0,
-     "k0_after": 223684933.1191445,
+     "k0_after": 192601933.1191445,
      "k0_before": 192601933.1191445,
      "k0_interest": 90827000.0,
      "one_offs_charge": 0,
-     "one_offs_gain": 31083000.0,
+     "one_offs_gain": 0,
      "stamps": [
-      "base_year_one_offs_taken_out_of_k0",
-      "ronic0_not_readjusted",
-      "acquisitions_paid_not_filed_taken_as_0",
       "buybacks_paid_not_filed_taken_as_0",
       "shares_issued_proceeds_not_filed_taken_as_0",
       "special_distributions_not_filed_taken_as_0",
       "shares_outstanding_at_interim_not_found_base_count_kept"
      ],
-     "x0_after": 204977146.09587294,
+     "w_after": -0.10033412600770386,
+     "w_before": -0.10033412600770386,
+     "x0_after": 229056235.66789666,
      "x0_before": 229056235.66789666
     },
     "confidence": "low",
     "diagnostics": {
      "da_rule": "pooled",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 3743955982.720616,
-     "seam_ratio": 1.0142652726026464,
-     "tv_share": 0.33076417223489674,
-     "wedge_rate_5": -0.0315875577155579
+     "equity_value": 3219619130.6696444,
+     "seam_ratio": 1.024611850200161,
+     "tv_share": 0.3345153240339125,
+     "wedge_rate_5": -0.01577501523884997
     },
     "flags": [
-     "base_year_not_representative",
+     "tax_rate_representative_no: The 2025 rate of 22.5% (REC) is below the nine-month 2026 rate of about 27.6% (85,309 on 309,235 pretax), and Argentina has a high statutory rate and deferred-tax swings.",
      "confidence_low",
      "interest_ifrs_expense_for_finance_costs:refused=ifrs-full:FinanceCosts:used=ifrs-full:InterestExpense",
      "quotes_verified: 11 of 11",
-     "acquisitions_paid_not_filed_taken_as_0",
      "buybacks_paid_not_filed_taken_as_0",
      "shares_issued_proceeds_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
      "shares_outstanding_at_interim_not_found_base_count_kept"
     ],
     "inputs": {
-     "capex_to_revenue": 0.1,
-     "fade_years": 12,
-     "long_run_op_margin": 0.22,
+     "capex_to_revenue": 0.13,
+     "fade_years": 10,
+     "long_run_op_margin": 0.215,
      "op_margin": [
       0.228,
-      0.225,
-      0.225,
-      0.224,
-      0.224
+      0.23,
+      0.231,
+      0.232,
+      0.232
      ],
      "return_on_new_investment_long_run": 0.11,
      "rev_growth": [
       0.18,
       0.07,
+      0.07,
       0.06,
-      0.05,
-      0.045
+      0.05
      ],
-     "terminal_growth": 0.035
+     "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "margin 0.2457 (persist), growth 0.0375, terminal RONIC 0.0865 (equity return r 0.0942), F 10",
+    "old_defaults_inputs": "margin 0.2457 (persist), growth 0.0375, terminal RONIC 0.0940 (equity return r 0.1041), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 6,
      "kept": 75
     },
     "ranges": {
      "long_run_op_margin": [
-      0.18,
+      0.17,
       0.25
      ],
      "rev_growth_y3": [
-      0.02,
+      0.03,
       0.1
      ],
      "terminal_growth": [
-      0.025,
-      0.045
+      0.02,
+      0.04
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.9770206807144222,
+      "beta_se": 0.04657335832151864,
+      "beta_used": 0.9756309324040398,
+      "beta_used_unclamped": 0.9756309324040398,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.9115600000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "CAAP",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9787697241272924,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.10405135884755828,
+     "loading_adjusted": 0.9115600000000001,
+     "rf": 0.0484,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.12401585049057125,
+     "ke_low": 0.08408686720454532,
+     "values_high": {
+      "base": 21.219220176093998,
+      "bear": 14.737624443917813,
+      "bull": 28.252638924227554
+     },
+     "values_low": {
+      "base": 32.71345725698807,
+      "bear": 19.574802134964344,
+      "bull": 49.893852491769586
+     }
     },
     "reasons": {
      "capex_to_revenue": {
@@ -505,62 +627,62 @@
        {
         "id": "P4",
         "quote": "Acquisition of intangible assets | (184,733) | (131,468)"
+       },
+       {
+        "id": "P3",
+        "quote": "In Armenia, we submitted to the Armenian Government a new master plan including a capital investment program of U.S.$425 million to be executed by 2033"
        }
       ],
-      "quotes_given": 2,
-      "why": "The filed ratio of 0.76% captures only PP&E. The real investment is IFRIC 12 concession intangibles, about 10% of revenue (203m in 2025 and 184.7m in the first nine months of 2026), which the cash flow statement books inside operating activities. I use 10% so free cash flow is not overstated."
+      "quotes_given": 3,
+      "why": "Capex is mainly IFRIC 12 intangible additions of about 203 million in 2025, plus about 17 million of PPE, which is about 11% of revenue. Nine-month 2026 spending is about 12% of revenue and rising, and the pipeline is large (Armenia, Florence/Pisa, AA2000), so I use 13% over the five years even though fuel pass-through inflates the revenue base."
      },
      "fade_years": {
       "quotes": [
        {
         "id": "P1",
+        "quote": "In January 2026, the fifth amendment to the Concession Agreement was executed with the Government of Armenia extending its term for an additional 35 years, until December 31, 2067."
+       },
+       {
+        "id": "P1",
         "quote": "In December 2020, we executed an amendment to the AA2000 Concession Agreement extending the concession term for an additional ten years, until February 13, 2038."
        }
       ],
-      "quotes_given": 1,
-      "why": "Concession tariffs and traffic converge to steady growth over about a decade, with Argentina's 2038 concession end and renewal risk shaping the horizon."
+      "quotes_given": 2,
+      "why": "Concession terms are long (AA2000 to 2038, Armenia extended to 2067), so a 10-year fade is reasonable. The 2038 Argentine expiry limits how long the margin can be held with confidence."
      },
      "long_run_op_margin": {
       "quotes": [
-       {
-        "id": "REC",
-        "quote": "2025-12-31 | $1,962.1 million | 0.0645 | 0.2489"
-       },
        {
         "id": "P2",
         "quote": "Pursuant to the AA2000 Concession Agreement, since February 2018, the Argentine Government may buy out our concession, which would materially affect our revenues and operations."
        }
       ],
-      "quotes_given": 2,
-      "why": "Single-till regulation in Argentina, the possibility of a government buy-out, and the Brazil losses limit upside, while growth in commercial revenue and the long Armenia extension support it. I fade slightly below the 2025 level of 24.9% to allow for the pass-through mix and regulatory mean-reversion."
+      "quotes_given": 1,
+      "why": "I fade slightly below the 2022-2025 median. Concession buy-out and regulatory (ORSNA) tariff risk in Argentina, which is over half of revenue, and a rising mix of low-margin construction and fuel pass-through argue against holding 24-25%."
      },
      "op_margin": {
       "quotes": [
        {
         "id": "P4",
         "quote": "Operating income | 142,640 | 146,947 | 391,340 | 356,187"
-       },
-       {
-        "id": "P4",
-        "quote": "Cost of fuel | (74,955) | (36,901) | (157,350) | (83,229)"
        }
       ],
-      "quotes_given": 2,
-      "why": "The nine-month 2026 operating margin is about 23.0%, below 25.5% a year earlier, because fuel and construction pass-through grew faster than high-margin revenue. I hold year 1 at about 22.8% (Q4 2025 was also lower) and keep roughly 22.5% thereafter."
+      "quotes_given": 1,
+      "why": "Nine-month 2026 operating income grew about 10% on revenue up about 22%, so the margin fell to about 23%. I hold year 1 near 22.8% and let it edge up slightly as the fuel pass-through mix stabilises."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "return on tangible capital 0.1434"
+        "quote": "Base year: return on tangible capital 0.1434"
        },
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0865."
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0940."
        }
       ],
       "quotes_given": 2,
-      "why": "Base-year return on tangible capital is 14.3% against a no-value-added hurdle of 8.65%. Concession capex is largely tariff-recovered but subject to regulator approval (ORSNA) and Brazilian losses, so I assume a moderate premium of 11%."
+      "why": "The base-year return on tangible capital of 14.3% reflects a small tangible base, since concession assets are largely written down. New concession investment under IFRIC 12 earns regulated or inflation-indexed returns. I set 11%, modestly above the 9.4% breakeven."
      },
      "rev_growth": {
       "quotes": [
@@ -570,93 +692,93 @@
        }
       ],
       "quotes_given": 1,
-      "why": "Nine-month 2026 revenue is up 21.8%, driven by Argentina traffic and pricing, Armenia (including fuel resale) and construction revenue. Implied full-year 2026 growth is about 18%. It then fades toward traffic growth plus inflation, with growth also supported by the Armenia extension to 2067, the new Baghdad and Angola awards, and Italian and Armenian capital plans, though the awards are not yet contracted."
+      "why": "Nine-month 2026 revenue is up about 22% year on year. Armenian fuel and commercial revenue and Argentine traffic recovery drive most of it, and fuel pass-through will not repeat. I assume year 1 of about 18% (Q4 revenue near 620 million), then a fade toward mid-single digits as traffic and USD-indexed tariffs normalise."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "long-run nominal growth anchor g_anchor 0.0375"
+        "quote": "Cost of equity r 0.1041; long-run nominal growth anchor g_anchor 0.0375."
        }
       ],
       "quotes_given": 1,
-      "why": "A USD-reporting multi-country concession portfolio with long terms (Armenia to 2067, Uruguay to 2053, AA2000 to 2038) supports growth near the long-run nominal anchor. Finite concession lives and the Argentine buy-out right argue for staying slightly below it."
+      "why": "Revenue is USD-translated from inflation-indexed tariffs, so long-run growth tracks nominal GDP and inflation. Finite concession lives and the Argentine macro risk justify staying below the 3.75% anchor."
      }
     },
     "risks": [
      {
-      "bear_value": 0.17,
+      "bear_value": 0.16,
       "input_hit": "long_run_op_margin",
-      "risk": "Argentine government buy-out or an unfavorable ORSNA tariff/capex reset on AA2000, which is 54.5% of revenue"
+      "risk": "Argentine buy-out, adverse ORSNA tariff or capex decisions, or macro and FX stress compress margins in the largest segment (54.5% of revenue)"
      },
      {
-      "bear_value": 0.205,
+      "bear_value": 0.2,
       "input_hit": "op_margin",
-      "risk": "Fuel-pass-through and construction mix, plus Middle East or other conflict-driven traffic and fuel shocks, keep margins near 21% instead of recovering"
+      "risk": "Fuel pass-through and construction revenue grow faster than high-margin revenue, diluting margins further, or Brazil renegotiation and impairment weigh on results"
      },
      {
-      "bear_value": 0.02,
+      "bear_value": 0.18,
+      "input_hit": "capex_to_revenue",
+      "risk": "The commitments in Argentina (about USD 7.3bn program), Armenia and Italy push capex well above my 13% of revenue"
+     },
+     {
+      "bear_value": 0.03,
       "input_hit": "rev_growth",
-      "risk": "Argentine peso depreciation and hyperinflation, or a traffic downturn, cut USD growth sharply"
-     },
-     {
-      "bear_value": 0.08,
-      "input_hit": "return_on_new_investment_long_run",
-      "risk": "Capex burden is higher than assumed (AA2000 program of about USD 7.3 billion, Florence/Pisa and Armenia plans) and returns are lower"
+      "risk": "Traffic slowdown from geopolitics, an Argentine downturn or fuel price spikes; pass-through revenue reverses"
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.18,
+      "long_run_op_margin": 0.17,
       "rev_growth": [
-       0.14,
-       0.030000000000000013,
-       0.020000000000000004,
-       0.010000000000000009,
-       0.0050000000000000044
+       0.13999999999999999,
+       0.03,
+       0.03,
+       0.01999999999999999,
+       0.009999999999999995
       ],
-      "terminal_growth": 0.025
+      "terminal_growth": 0.02
      },
      "bull": {
       "long_run_op_margin": 0.25,
       "rev_growth": [
-       0.22,
-       0.11000000000000001,
+       0.21,
        0.1,
-       0.09000000000000001,
-       0.085
+       0.1,
+       0.09,
+       0.08
       ],
-      "terminal_growth": 0.045
+      "terminal_growth": 0.04
      }
     },
     "situation": {
-     "base_year_representative": "no",
+     "base_year_representative": "yes",
      "cyclical": "unclear",
      "debt_level_representative": {
       "answer": "unclear",
-      "why": "Borrowings of about 1.06 billion are modest against EBITDA of roughly 0.7 billion, but the concession fee payable (about 1.05 billion, mainly Brazil) is a debt-like liability not in the reported debt."
+      "why": "Borrowings of about 1.1 billion are modest against EBITDA, but concession fee payables of about 1.0 billion sit outside the debt figure, and the large Argentine, Armenian and Italian capex plans could add debt."
      },
-     "margin_position": "The 2025 operating margin of 24.9% is near the 2023-2025 range outside the 2023 reversal spike, and well above the 2020-21 pandemic trough. In the first nine months of 2026 the margin fell to about 23% because low-margin jet-fuel resale in Armenia and construction-service revenue grew faster than the rest.",
+     "margin_position": "The 2025 operating margin of 24.9% sits close to the 2022-2025 median of about 24%. Pre-COVID margins were 21-24%. 2023 (38.6%) was inflated by an impairment reversal and other operating income, so I do not treat it as normal. In 2026 the margin is diluted: nine-month operating margin is about 23.0% against 25.5% a year earlier, because low-margin pass-through revenue (Armenian fuel, IFRIC 12 construction services) is growing fast.",
      "tax_rate_representative": {
-      "answer": "unclear",
-      "why": "The base-year rate of 22.5% followed a 49% charge in 2024, and the nine months to September 2026 show about 27.6% (85,309 on 309,235 pretax), so the sustainable rate is likely higher than the base year."
+      "answer": "no",
+      "why": "The 2025 rate of 22.5% (REC) is below the nine-month 2026 rate of about 27.6% (85,309 on 309,235 pretax), and Argentina has a high statutory rate and deferred-tax swings."
      },
-     "why": "2025 operating income is sound, but below the line it holds a one-off swing in associates income (31.1m versus a 1.0m loss in 2024). Revenue is also growing far faster in 2026 (nine months +21.8%), driven partly by pass-through fuel and construction revenue at thin margins. Argentina is 54.5% of revenue and runs under hyperinflation accounting, so the reported margin depends on regulatory and FX outcomes."
+     "why": "2025 revenue and operating income are close to a normal run-rate. The financial lines below operating income (FX, concession-liability accretion, inflation adjustment) are volatile, but the operating line is stable. 2026 revenue is growing much faster than operating income because of fuel and construction pass-through, so year 1 shows high growth with a lower margin."
     },
-    "value_at_old_defaults": 32.43485390682258,
+    "value_at_old_defaults": 30.253526085775544,
     "values": {
-     "base": 28.612140171549328,
-     "bear": 18.108199840286673,
-     "bull": 45.05813440247124
+     "base": 25.441699179469218,
+     "bear": 16.624840819659678,
+     "bull": 35.700395672166245
     }
    }
   },
-  "situation_unclear": true,
-  "value_at_old_defaults": 32.43485390682258,
-  "value_at_old_defaults_quoted": 32.43485390682258,
-  "version": "decided.v3.1 2026-11-20 WO_NC10a"
+  "situation_unclear": false,
+  "value_at_old_defaults": 30.253526085775544,
+  "value_at_old_defaults_quoted": 30.253526085775544,
+  "version": "decided.v3.6 2026-12-17 DA3"
  },
- "equity_value": 4673228921.848547,
+ "equity_value": 4142400631.222319,
  "family": "operating",
  "far_from_price": false,
  "filed_shares": 162451000.0,
@@ -666,23 +788,35 @@
   "A consortium formed by CAAP and Amwaj International for Real-Estate Investments Co. Ltd. signed an award agreement with the Government of Iraq to operate Baghdad International Airport, with an extension under negotiation following a 90-day period to negotiate the PPP Agreement."
  ],
  "in_code_book": false,
- "ke": 0.09442594437424717,
+ "ke": 0.10405135884755828,
  "market_cap_at_publish": 3830880294,
- "model": "gemini-4-hydrogen-high",
+ "model": "claude-sonnet-5-5",
  "news": [],
  "no_value_reason": null,
  "pending_offer": null,
  "price_at_publish": 23.45,
  "qwen_book": null,
- "rate_band_verdicts": null,
- "screener_commit": "6d64d0af96751bb68dfa782658e8004d75ae87df",
- "seed_base": {
-  "1000": 28.92187219954777,
-  "3000": 28.612140171549328
+ "rate_band_verdicts": {
+  "high": "AVOID",
+  "low": "BUY"
  },
- "seeds_agree": false,
+ "reading": {
+  "date": "2026-11-19T17:46:37Z",
+  "model": "gemini-4-hydrogen-high via agy",
+  "reused": true,
+  "run_dir": "cache/m3m/runs/CAAP_20261119T174637Z_0f5578b62319_1"
+ },
+ "release_truncated": [
+  "0001104659-26-129109"
+ ],
+ "screener_commit": "691fb16b17290df53e6cdd49e01ccd146d9af5fc",
+ "seed_base": {
+  "1000": 25.55707129559488,
+  "3000": 25.441699179469218
+ },
+ "seeds_agree": true,
  "share_unit_note": null,
- "source": "valuation inputs decided by claude-sonnet-5-5 (decided.v3.1: balance sheet moved to the newest interim; re-valued 2026-11-20)",
+ "source": "on request (method_changed)",
  "tasks": {
   "business_model": [
    {
@@ -1779,18 +1913,18 @@
  },
  "ticker": "CAAP",
  "under_review": null,
- "upside": 0.21988382909480353,
+ "upside": 0.08131821234671,
  "valuation": null,
- "value_base": 28.76700618554855,
- "value_bear": 19.342036573058024,
- "value_bull": 42.43011317830316,
+ "value_base": 25.49938523753205,
+ "value_bear": 17.63781101076178,
+ "value_bull": 35.31825600638598,
  "value_per_filed_share": {
-  "base": 28.76700618554855,
-  "bear": 19.342036573058024,
-  "bull": 42.43011317830316
+  "base": 25.49938523753205,
+  "bear": 17.63781101076178,
+  "bull": 35.31825600638598
  },
  "valued": true,
- "verdict": "BUY",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return +9.1 points a year against the required return over 3 years"
+ "verdict": "WATCH",
+ "verdict_depends_on_rate": true,
+ "verdict_reason": "expected return +3.8 points a year against the required return over 3 years (BUY needs 4 or more)"
 }
