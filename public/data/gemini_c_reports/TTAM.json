@@ -1,42 +1,80 @@
 {
- "alpha_pts": 9.499563300112145,
+ "alpha_pts": -6.869273715230498,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-11-04T21:15:05.000Z",
   "accepted_utc": "2026-11-05T02:15:05Z",
   "accession": "0002035304-26-000125",
-  "decision_time": "2026-12-14T00:54:32Z",
+  "decision_time": "2026-12-17T11:59:45Z",
   "form": "6-K",
   "period": "2026-09-30"
  },
  "claims": 83,
  "claims_supported": 75,
- "date": "2026-12-14T00:54:32Z",
+ "date": "2026-12-17T11:59:45Z",
  "decided": {
   "flags": [
    "run 1000: base_year_not_representative",
-   "run 1000: debt_level_representative_no: Total debt rose 25.3% from $462,413 thousand at year-end 2025 to $579,544 thousand at September 30, 2026 alongside $128,722 thousand in affiliated-party term loans and Keystone acquisition funding, leaving base-year leverage understated relative to the post-acquisition capital structure.",
-   "run 1000: quotes_verified: 22 of 22",
-   "run 1000: capital_events_over_5pct_of_market_cap: events sum to 275,972,000, 15.1% of the market cap 1,830,827,334",
+   "run 1000: debt_level_representative_no: Total debt of $462.4M at end-2025 was before the Keystone acquisition and affiliate term loans, and it rose to $579.5M by September 2026, so the base-year level understates the debt carried against current earnings.",
+   "run 1000: confidence_low",
+   "run 1000: quotes_verified: 13 of 13",
+   "run 1000: capital_events_over_5pct_of_market_cap: events sum to 275,972,000, 15.8% of the market cap 1,751,546,840",
    "run 1000: buybacks_paid_not_filed_taken_as_0",
    "run 1000: shares_issued_proceeds_not_filed_taken_as_0",
    "run 1000: special_distributions_not_filed_taken_as_0",
    "run 1000: disposals_received_not_filed_taken_as_0",
-   "run 1000: shares_outstanding_at_interim_not_found_base_count_kept",
    "run 3000: base_year_not_representative",
-   "run 3000: debt_level_representative_no: Base-year total debt of $462.4 million (and net debt of $250.7 million) predates the 2026 Keystone Cement acquisition, after which total debt increased to $579.5 million and net debt more than doubled to $531.2 million (1.43x TTM Adjusted EBITDA) as of September 30, 2026.",
-   "run 3000: quotes_verified: 22 of 22",
-   "run 3000: capital_events_over_5pct_of_market_cap: events sum to 275,972,000, 15.1% of the market cap 1,830,827,334",
+   "run 3000: debt_level_representative_no: Total debt of $462.4 million at year-end 2025 rose to $579.5 million by September 2026 after the Keystone acquisition, and net debt/EBITDA went from 0.64x to 1.43x.",
+   "run 3000: confidence_low",
+   "run 3000: quotes_verified: 11 of 12",
+   "run 3000: capital_events_over_5pct_of_market_cap: events sum to 275,972,000, 15.8% of the market cap 1,751,546,840",
    "run 3000: buybacks_paid_not_filed_taken_as_0",
    "run 3000: shares_issued_proceeds_not_filed_taken_as_0",
    "run 3000: special_distributions_not_filed_taken_as_0",
-   "run 3000: disposals_received_not_filed_taken_as_0",
-   "run 3000: shares_outstanding_at_interim_not_found_base_count_kept"
+   "run 3000: disposals_received_not_filed_taken_as_0"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "margin 0.1544 (persist), growth 0.0375, terminal RONIC 0.0811 (equity return r 0.0918), F 10",
-  "run_gap": 0.012571641739738928,
+  "old_defaults_inputs": "margin 0.1544 (persist), growth 0.0375, terminal RONIC 0.1082 (equity return r 0.1255), F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 1.3737285095912797,
+    "beta_se": 0.07061681260684706,
+    "beta_used": 1.3508532026567006,
+    "beta_used_unclamped": 1.3508532026567006,
+    "days": 464,
+    "first_day": "2025-02-10",
+    "last_day": "2026-12-14",
+    "sector_loading": 0.8921300000000001,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "TTAM",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9525012920949594,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.12545456421536286,
+   "loading_adjusted": 0.8921300000000001,
+   "rf": 0.0484,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.14541905585837583,
+   "ke_low": 0.1054900725723499,
+   "values_high": {
+    "base": 6.520131454180641,
+    "bear": 5.333334614369312,
+    "bull": 7.885384383060423
+   },
+   "values_low": {
+    "base": 10.483246411658765,
+    "bear": 7.931732763558129,
+    "bull": 13.57088131569381
+   }
+  },
+  "run_gap": 0.00035116749079536143,
   "runs": {
    "1000": {
     "adjustments": {
@@ -48,16 +86,12 @@
         {
          "id": "F2",
          "quote": "Other non-operating income | 2,552 | 0 | 0"
-        },
-        {
-         "id": "P3",
-         "quote": "including the 2025 gain of $2,552 on the STET divestiture (see footnote 1.1 in the accompanying financial statements)."
         }
        ],
-       "quotes_given": 2,
+       "quotes_given": 1,
        "scale": "thousands",
        "sign": "gain",
-       "what": "2025 gain on the STET divestiture (Other non-operating income)"
+       "what": "Gain on the STET divestiture, booked as other non-operating income; it will not recur"
       }
      ],
      "capital_events": {
@@ -71,10 +105,6 @@
          {
           "id": "P5",
           "quote": "Acquisition, net of cash acquired | (275,972) | \u2014"
-         },
-         {
-          "id": "P5",
-          "quote": "(all amounts in thousands of US$) | Nine Months Ended September 30"
          }
         ],
         "scale": "thousands",
@@ -98,25 +128,24 @@
        }
       },
       "flags": [
-       "capital_events_over_5pct_of_market_cap: events sum to 275,972,000, 15.1% of the market cap 1,830,827,334"
+       "capital_events_over_5pct_of_market_cap: events sum to 275,972,000, 15.8% of the market cap 1,751,546,840"
       ],
       "gross_events": 275972000.0,
       "interim_end": "2026-09-30",
-      "market_cap": 1830827334.0,
+      "market_cap": 1751546840.0,
       "net_effect_on_excess_cash": -275972000.0,
       "shares": {
        "after": 183463266.0,
        "before": 183463266.0,
-       "interim": null,
+       "interim": 184373341.0,
        "replaced": false,
-       "source": null
+       "source": "read"
       },
       "stamps": [
        "buybacks_paid_not_filed_taken_as_0",
        "shares_issued_proceeds_not_filed_taken_as_0",
        "special_distributions_not_filed_taken_as_0",
-       "disposals_received_not_filed_taken_as_0",
-       "shares_outstanding_at_interim_not_found_base_count_kept"
+       "disposals_received_not_filed_taken_as_0"
       ]
      },
      "cash_interest_returned": 0.0,
@@ -134,106 +163,135 @@
       "buybacks_paid_not_filed_taken_as_0",
       "shares_issued_proceeds_not_filed_taken_as_0",
       "special_distributions_not_filed_taken_as_0",
-      "disposals_received_not_filed_taken_as_0",
-      "shares_outstanding_at_interim_not_found_base_count_kept"
+      "disposals_received_not_filed_taken_as_0"
      ],
      "w_after": 0.1283124262403046,
      "w_before": 0.1283124262403046,
      "x0_after": 176986340.4834854,
      "x0_before": 178919180.14334768
     },
-    "confidence": "medium",
+    "confidence": "low",
     "diagnostics": {
-     "da_rule": "pooled",
+     "da_rule": "net_rollforward",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 2116014986.4303496,
-     "seam_ratio": 1.036370443635422,
-     "tv_share": 0.465307322275599,
-     "wedge_rate_5": 0.015056975443647936
+     "equity_value": 1378092962.402942,
+     "seam_ratio": 1.0584820409170437,
+     "tv_share": 0.33570475492088897,
+     "wedge_rate_5": 0.02099382882641205
     },
     "flags": [
      "base_year_not_representative",
-     "debt_level_representative_no: Total debt rose 25.3% from $462,413 thousand at year-end 2025 to $579,544 thousand at September 30, 2026 alongside $128,722 thousand in affiliated-party term loans and Keystone acquisition funding, leaving base-year leverage understated relative to the post-acquisition capital structure.",
-     "quotes_verified: 22 of 22",
-     "capital_events_over_5pct_of_market_cap: events sum to 275,972,000, 15.1% of the market cap 1,830,827,334",
+     "debt_level_representative_no: Total debt of $462.4M at end-2025 was before the Keystone acquisition and affiliate term loans, and it rose to $579.5M by September 2026, so the base-year level understates the debt carried against current earnings.",
+     "confidence_low",
+     "quotes_verified: 13 of 13",
+     "capital_events_over_5pct_of_market_cap: events sum to 275,972,000, 15.8% of the market cap 1,751,546,840",
      "buybacks_paid_not_filed_taken_as_0",
      "shares_issued_proceeds_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
-     "disposals_received_not_filed_taken_as_0",
-     "shares_outstanding_at_interim_not_found_base_count_kept"
+     "disposals_received_not_filed_taken_as_0"
     ],
     "inputs": {
-     "capex_to_revenue": 0.095,
+     "capex_to_revenue": 0.105,
      "fade_years": 10,
-     "long_run_op_margin": 0.138,
+     "long_run_op_margin": 0.15,
      "op_margin": [
-      0.126,
+      0.127,
       0.135,
-      0.143,
-      0.148,
-      0.148
+      0.145,
+      0.152,
+      0.157
      ],
-     "return_on_new_investment_long_run": 0.115,
+     "return_on_new_investment_long_run": 0.15,
      "rev_growth": [
-      0.055,
-      0.05,
-      0.05,
+      0.057,
       0.045,
+      0.045,
+      0.04,
       0.04
      ],
      "terminal_growth": 0.035
     },
-    "old_defaults_inputs": "margin 0.1544 (persist), growth 0.0375, terminal RONIC 0.0811 (equity return r 0.0918), F 10",
+    "old_defaults_inputs": "margin 0.1544 (persist), growth 0.0375, terminal RONIC 0.1082 (equity return r 0.1255), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 8,
      "kept": 75
     },
     "ranges": {
      "long_run_op_margin": [
-      0.11,
-      0.16
+      0.125,
+      0.17
      ],
      "rev_growth_y3": [
-      0.02,
-      0.075
+      0.025,
+      0.065
      ],
      "terminal_growth": [
       0.025,
-      0.045
+      0.04
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 1.3737285095912797,
+      "beta_se": 0.07061681260684706,
+      "beta_used": 1.3508532026567006,
+      "beta_used_unclamped": 1.3508532026567006,
+      "days": 464,
+      "first_day": "2025-02-10",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.8921300000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "TTAM",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9525012920949594,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.12545456421536286,
+     "loading_adjusted": 0.8921300000000001,
+     "rf": 0.0484,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.14541905585837583,
+     "ke_low": 0.1054900725723499,
+     "values_high": {
+      "base": 6.47698822358702,
+      "bear": 5.289472584539839,
+      "bull": 7.828364591928307
+     },
+     "values_low": {
+      "base": 10.583746947082485,
+      "bear": 7.940271454558824,
+      "bull": 13.652984190040428
+     }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Pooled over those years: capital expenditure / revenue 0.0861; depreciation (without amortization of acquired intangibles) / revenue 0.0620."
+        "id": "F3",
+        "quote": "Investments in property, plant and equipment | (160,545) | (135,421) | (117,144)"
        },
        {
         "id": "P5",
-        "quote": "For the nine months ended September 30, 2026, cash flow provided by operating activities was $220.3 million and net capital expenditures were $153.0 million, resulting in free cash flow of $67.4 million."
-       },
-       {
-        "id": "P1",
-        "quote": "We prioritize growth and productivity initiatives, and our investments focus on enhancing logistics capabilities, expanding cement and aggregate production, and strengthening our downstream product lines."
+        "quote": "Net Capital Expenditures | (66,074) | (38,432) | (152,967) | (120,432)"
        }
       ],
-      "quotes_given": 3,
-      "why": "While 2022\u20132025 pooled capex averaged 8.61% of revenue (against 6.20% depreciation), spending climbed to 9.65% in 2025 and 11.50% ($153.0M net capex on $1,330.7M revenue) in 9M 2026. Holding 9.5% across years 1\u20135 captures ongoing multi-year growth investments to expand Pennsuco and Roanoke cement capacity through 2030, downstream block/batching additions, and Keystone asset investment."
+      "quotes_given": 2,
+      "why": "2025 capex was 9.9% of revenue (160.5 PP&E + 3.8 intangibles). Nine-month 2026 net capex is $153M, about 11.5% of revenue, with capacity expansion and Keystone integration under way. I use 10.5% including a small allowance for new leases."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P1",
-        "quote": "Our Port Tampa Bay Terminal can receive 75,000-ton vessels, providing cost effective import capabilities into the Florida market where barriers to entry are high and opportunities for import terminals within the state are few."
-       },
-       {
         "id": "P2",
-        "quote": "New production sites often take several years to develop."
+        "quote": "Prices in these markets are subject to material changes in response to relatively minor fluctuations in supply and demand"
        }
       ],
-      "quotes_given": 2,
-      "why": "A 10-year fade period reflects durable regional entry barriers created by permitted limestone reserves, integrated rail/conveyor networks, and scarce deepwater import terminals in Florida and the Mid-Atlantic where multi-year permitting delays new competition, gradually offset over time by import competition and cyclicality."
+      "quotes_given": 1,
+      "why": "Cement markets are local, with permitting and logistics barriers, so margin and growth converge gradually, but prices swing with supply and demand. I use ten years."
      },
      "long_run_op_margin": {
       "quotes": [
@@ -242,142 +300,114 @@
         "quote": "2022-12-31 | $1,364.1 million | n/a | 0.0711"
        },
        {
-        "id": "REC",
-        "quote": "2024-12-31 | $1,634.4 million | 0.0269 | 0.1538"
-       },
-       {
         "id": "P2",
-        "quote": "Similarly, our products are fairly commoditized and our ability to price them in a profitable manner is constrained by a competitive price environment, restricting our profitability levels."
-       },
-       {
-        "id": "P2",
-        "quote": "Risks related to fluctuations in energy and fuel costs are increased due to the fact we do not use any long-term hedging instruments to mitigate the effects of such fluctuations."
+        "quote": "our products are fairly commoditized and our ability to price them in a profitable manner is constrained by a competitive price environment"
        }
       ],
-      "quotes_given": 4,
-      "why": "Long-run operating margin of 13.8% sits above the 2022\u20132026 cycle average (given 2022's 7.11% trough and subsequent terminal investments and STET divestiture) while remaining conservatively below the 2023\u20132025 peak (14.18%\u201316.11%). Commoditized product pricing constraints, unhedged thermal/electric energy exposure, and higher D&A from expanded facilities prevent permanent retention of peak cycle margins."
+      "quotes_given": 2,
+      "why": "The margin was 7.1% in 2022, 14.2% in 2023, 15.4% in 2024 and 16.1% in 2025, so the five-year median is around 14%. Per the base rates, an above-median margin keeps about half of its gap, which puts mid-cycle near 15%, supported by vertical integration and cost savings but capped by commoditized pricing."
      },
      "op_margin": {
       "quotes": [
+       {
+        "id": "P5",
+        "quote": "We also anticipate Adjusted EBITDA Margin will decline by approximately 250 to 300 basis points year over year."
+       },
        {
         "id": "P5",
         "quote": "Operating income | 60,711 | 86,620 | 173,229 | 208,088"
        },
        {
         "id": "P5",
-        "quote": "We also anticipate Adjusted EBITDA Margin will decline by approximately 250 to 300 basis points year over year. Our updated outlook reflects evolving market conditions, the impact of unplanned maintenance outages, and the low pre-synergy contribution from the acquired Keystone assets."
-       },
-       {
-        "id": "P5",
-        "quote": "Project Cornerstone has already generated approximately $20 million in cost savings year-to-date in 2026 and it is expected to deliver at a run-rate exceeding $50 million by year-end 2029."
-       },
-       {
-        "id": "REC",
-        "quote": "2025-12-31 | $1,664.2 million | 0.0182 | 0.1611"
+        "quote": "it is expected to deliver at a run-rate exceeding $50 million by year-end 2029"
        }
       ],
-      "quotes_given": 4,
-      "why": "Year 1 (2026) drops to 12.6%, consistent with 9M 2026 GAAP operating margin of 13.02% ($173,229 thousand on $1,330,689 thousand revenue), seasonally softer Q4 conditions, higher D&A and acquisition costs, and guidance for a 250\u2013300 bps decline in Adjusted EBITDA margin. Years 2\u20135 recover gradually toward the 2022\u20132025 historical median of 14.78% as the Roanoke outage and severe weather normalize, Keystone synergies build, and Project Cornerstone ramps from ~$20M YTD savings to >$50M run-rate by year-end 2029."
+      "quotes_given": 3,
+      "why": "Management guides Adjusted EBITDA margin down 250-300bp in 2026, and operating income fell to 13.0% of revenue over nine months. Margins then recover as Project Cornerstone savings build, Keystone synergies arrive and the Roanoke outage and rainfall effects pass."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Base year: return on tangible capital 0.2071; tax rate 0.2426; total debt $462.4 million; cash counted as excess $211.8 million; net debt (debt less that cash) $250.7 million."
+        "quote": "Return on new investment at which growth adds no value"
        },
        {
-        "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0811."
-       },
-       {
-        "id": "P1",
-        "quote": "Our Mid-Atlantic reportable segment operates the only cement plant in the Commonwealth of Virginia, our Roanoke Plant."
+        "id": "P3",
+        "quote": "Return on Average Capital Employed(2) | 19.5% | 21.3% | 20.7%"
        }
       ],
-      "quotes_given": 3,
-      "why": "Base-year return on tangible capital was 20.71% on depreciated legacy facilities at a 16.11% peak operating margin, versus an 8.11% value-neutral return threshold. Normalizing to a 13.8% through-cycle operating margin and higher replacement-cost capital intensity fades incremental RONIC to 11.5%, preserving a modest ~340 bps spread from scarce marine terminals and sole-plant Virginia positioning."
+      "quotes_given": 2,
+      "why": "The base-year return on tangible capital of 20.7% is a peak figure. New capacity and acquisitions earn less, so I use 15%, above the 10.8% level at which growth adds no value, reflecting the moats from import terminals and captive quarries."
      },
      "rev_growth": {
       "quotes": [
        {
         "id": "P5",
-        "quote": "Including the contribution from Keystone, we now expect mid-single-digit revenue growth compared to 2025."
+        "quote": "we now expect mid-single-digit revenue growth compared to 2025"
        },
        {
         "id": "P5",
-        "quote": "Revenue for the three months ended September 30, 2026 was $461.6 million, an increase of 5.7% compared to $436.8 million in the prior year quarter, of which approximately $30 million was attributable to the acquired Keystone Cement operations."
-       },
-       {
-        "id": "P1",
-        "quote": "Our Pennsuco plant currently has a cement production capacity of 2.4 million tons, which, through ongoing focused and strategic investments, we expect will increase to over 2.9 million tons by 2030."
-       },
-       {
-        "id": "P1",
-        "quote": "Our Roanoke Plant\u2019s current cement production capacity is 1.5 million tons, and investment is underway with the goal of increasing production capacity to 1.8 million tons by 2030."
+        "quote": "On a like for like basis, revenue for the three months ended September 30, 2026 decreased by approximately $5 million"
        }
       ],
-      "quotes_given": 4,
-      "why": "Year 1 (2026) reflects 9M 2026 revenue growth of 5.7% and management's full-year outlook for mid-single-digit growth inclusive of the Keystone Cement acquisition (~$30M in Q3 2026) offsetting soft Florida residential demand. Years 2\u20135 reflect full-year Keystone contribution, stabilization of East Coast construction demand, and planned cement capacity expansions at Pennsuco (2.4M to >2.9M tons) and Roanoke (1.5M to 1.8M tons) by 2030 before tapering toward the long-run nominal anchor."
+      "quotes_given": 2,
+      "why": "Year 1 (2026) is guided to mid-single-digit growth including Keystone. The nine-month 2026 gain of 5.7% is almost all acquired revenue, since like-for-like Q3 revenue fell about $5M. Later years should be a little above 4% as Keystone annualizes and the market recovers slowly, with capacity additions at Pennsuco and Roanoke."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Cost of equity r 0.0918; long-run nominal growth anchor g_anchor 0.0375."
-       },
-       {
-        "id": "P2",
-        "quote": "The use of substitutes for cement could cause a significant reduction in the demand and prices for our products and may have a material adverse effect on our business, results of operations and financial condition."
+        "quote": "long-run nominal growth anchor g_anchor 0.0375"
        }
       ],
-      "quotes_given": 2,
-      "why": "Terminal growth of 3.5% sits just below the 3.75% nominal growth anchor, balancing Titan America's presence in high-growth U.S. East Coast and Florida markets against mature physical cement/aggregate volume growth and long-term substitution risk from alternative building materials."
+      "quotes_given": 1,
+      "why": "East Coast infrastructure and housing demand support growth near nominal GDP, but a commoditized cement business limits real pricing power, so I stay slightly below the anchor."
      }
     },
     "risks": [
      {
-      "bear_value": 0.095,
+      "bear_value": 0.12,
       "input_hit": "long_run_op_margin",
-      "risk": "Prolonged Florida residential construction downturn (~60% of operations) combined with unhedged fuel, electricity, and freight inflation prevents margin recovery from 2026 compression and pushes profitability back toward 2022 levels."
-     },
-     {
-      "bear_value": 0.115,
-      "input_hit": "capex_to_revenue",
-      "risk": "Cost inflation or execution delays on the 2030 Pennsuco and Roanoke capacity expansions, unplanned kiln outages, and heavier Keystone integration capital keep capital intensity elevated at 9M 2026 levels."
-     },
-     {
-      "bear_value": 0.0811,
-      "input_hit": "return_on_new_investment_long_run",
-      "risk": "Keystone Cement integration fails to overcome its low pre-synergy contribution while regional cement oversupply or new import competition erodes returns on expansion capital down to the cost of capital."
+      "risk": "Florida residential weakness persists and energy costs stay high, so margins do not recover"
      },
      {
       "bear_value": 0.02,
-      "input_hit": "terminal_growth",
-      "risk": "Increasing market adoption of non-cement substitutes (wood, steel, engineered materials) and urban quarry permitting restrictions constrain long-term volume growth below nominal GDP."
+      "input_hit": "rev_growth",
+      "risk": "Soft Florida demand and weak like-for-like volumes hold growth down"
+     },
+     {
+      "bear_value": 0.12,
+      "input_hit": "capex_to_revenue",
+      "risk": "Keystone integration and capacity projects overrun, raising capital intensity with low returns"
+     },
+     {
+      "bear_value": 0.11,
+      "input_hit": "return_on_new_investment_long_run",
+      "risk": "Debt refinancing pressure and weak returns on new investment"
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.11,
+      "long_run_op_margin": 0.125,
       "rev_growth": [
-       0.024999999999999998,
-       0.02,
-       0.02,
-       0.014999999999999996,
-       0.009999999999999998
+       0.037000000000000005,
+       0.025,
+       0.025,
+       0.020000000000000004,
+       0.020000000000000004
       ],
       "terminal_growth": 0.025
      },
      "bull": {
-      "long_run_op_margin": 0.16,
+      "long_run_op_margin": 0.17,
       "rev_growth": [
-       0.07999999999999999,
-       0.075,
-       0.075,
-       0.06999999999999999,
-       0.065
+       0.07700000000000001,
+       0.065,
+       0.065,
+       0.060000000000000005,
+       0.060000000000000005
       ],
-      "terminal_growth": 0.045
+      "terminal_growth": 0.04
      }
     },
     "situation": {
@@ -385,20 +415,20 @@
      "cyclical": "yes",
      "debt_level_representative": {
       "answer": "no",
-      "why": "Total debt rose 25.3% from $462,413 thousand at year-end 2025 to $579,544 thousand at September 30, 2026 alongside $128,722 thousand in affiliated-party term loans and Keystone acquisition funding, leaving base-year leverage understated relative to the post-acquisition capital structure."
+      "why": "Total debt of $462.4M at end-2025 was before the Keystone acquisition and affiliate term loans, and it rose to $579.5M by September 2026, so the base-year level understates the debt carried against current earnings."
      },
-     "margin_position": "2025 operating margin of 16.11% sits near a cyclical peak above the 2022\u20132025 median of 14.78% and compressed sharply in 9M 2026 to 13.02% due to Florida residential softness, higher unhedged energy costs, record September rainfall, an unplanned Roanoke outage, and low pre-synergy margins from the acquired Keystone Cement operations.",
+     "margin_position": "The 2025 operating margin of 16.1% is the high point of a rise from 7.1% in 2022. The 2026 margin is falling back to about 13% on soft Florida housing, higher energy and materials costs, a Roanoke outage and a low-margin Keystone acquisition. Mid-cycle is probably around 14-15%.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The 2025 effective tax rate of 24.26% sits squarely within the company's 2023\u20132025 historical range of 23.29%\u201325.73% and near Q3 2026's 23.35% rate, comfortably above Belgium's OECD Pillar Two minimum."
+      "why": "The 24.3% base-year rate is close to the 2026 nine-month effective rate of about 26.7% (42,335 / 158,385), a US-weighted rate the company can keep paying."
      },
-     "why": "Base year 2025 reflects a cyclical peak operating margin of 16.11% prior to 2026 residential and energy headwinds that reduced 9M 2026 operating margin to 13.02% and prompted management to guide FY 2026 Adjusted EBITDA margin down 250\u2013300 bps. In addition, 2025 results exclude the 2026 Keystone Cement acquisition ($275,972 thousand net cash outflow) while including a non-recurring $2,552 thousand gain on the STET divestiture, and the 2025 balance sheet ($211.8M cash, $462.4M debt) shifted materially to $48.4M cash and $579.5M debt by September 30, 2026."
+     "why": "2025 was a peak-margin year before the 2026 deterioration. Nine-month 2026 operating income is $173.2M on $1,330.7M revenue, about 13.0%, against 16.1% in 2025. The Keystone acquisition changes the asset base, and the cement, ready-mix and aggregates business is cyclical and commoditized. The base-year margin is therefore faded down toward a mid-cycle level, helped partly by Project Cornerstone cost savings."
     },
-    "value_at_old_defaults": 14.014000764300025,
+    "value_at_old_defaults": 10.278998971867919,
     "values": {
-     "base": 12.190700627166542,
-     "bear": 8.049400779289268,
-     "bull": 17.640107676524156
+     "base": 8.065614720150078,
+     "bear": 6.352630206472447,
+     "bull": 10.029797310057736
     }
    },
    "3000": {
@@ -411,16 +441,12 @@
         {
          "id": "F2",
          "quote": "Other non-operating income | 2,552 | 0 | 0"
-        },
-        {
-         "id": "P3",
-         "quote": "including the 2025 gain of $2,552 on the STET divestiture (see footnote 1.1 in the accompanying financial statements)."
         }
        ],
-       "quotes_given": 2,
+       "quotes_given": 1,
        "scale": "thousands",
        "sign": "gain",
-       "what": "Non-operating gain on the January 1, 2025 divestiture of the STET segment"
+       "what": "Gain on STET divestiture (non-operating, one-time)"
       }
      ],
      "capital_events": {
@@ -434,10 +460,6 @@
          {
           "id": "P5",
           "quote": "Acquisition, net of cash acquired | (275,972) | \u2014"
-         },
-         {
-          "id": "P5",
-          "quote": "(all amounts in thousands of US$) | Nine Months Ended September 30"
          }
         ],
         "scale": "thousands",
@@ -461,25 +483,24 @@
        }
       },
       "flags": [
-       "capital_events_over_5pct_of_market_cap: events sum to 275,972,000, 15.1% of the market cap 1,830,827,334"
+       "capital_events_over_5pct_of_market_cap: events sum to 275,972,000, 15.8% of the market cap 1,751,546,840"
       ],
       "gross_events": 275972000.0,
       "interim_end": "2026-09-30",
-      "market_cap": 1830827334.0,
+      "market_cap": 1751546840.0,
       "net_effect_on_excess_cash": -275972000.0,
       "shares": {
        "after": 183463266.0,
        "before": 183463266.0,
-       "interim": null,
+       "interim": 184373341.0,
        "replaced": false,
-       "source": null
+       "source": "read"
       },
       "stamps": [
        "buybacks_paid_not_filed_taken_as_0",
        "shares_issued_proceeds_not_filed_taken_as_0",
        "special_distributions_not_filed_taken_as_0",
-       "disposals_received_not_filed_taken_as_0",
-       "shares_outstanding_at_interim_not_found_base_count_kept"
+       "disposals_received_not_filed_taken_as_0"
       ]
      },
      "cash_interest_returned": 0.0,
@@ -497,168 +518,173 @@
       "buybacks_paid_not_filed_taken_as_0",
       "shares_issued_proceeds_not_filed_taken_as_0",
       "special_distributions_not_filed_taken_as_0",
-      "disposals_received_not_filed_taken_as_0",
-      "shares_outstanding_at_interim_not_found_base_count_kept"
+      "disposals_received_not_filed_taken_as_0"
      ],
      "w_after": 0.1283124262403046,
      "w_before": 0.1283124262403046,
      "x0_after": 176986340.4834854,
      "x0_before": 178919180.14334768
     },
-    "confidence": "medium",
+    "confidence": "low",
     "diagnostics": {
-     "da_rule": "pooled",
+     "da_rule": "net_rollforward",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 2142037800.2079186,
-     "seam_ratio": 1.0484571074829272,
-     "tv_share": 0.4812473938179701,
-     "wedge_rate_5": 0.01720373521840017
+     "equity_value": 1377629232.1531544,
+     "seam_ratio": 1.0561340316347145,
+     "tv_share": 0.31045078712669955,
+     "wedge_rate_5": 0.015958203515297715
     },
     "flags": [
      "base_year_not_representative",
-     "debt_level_representative_no: Base-year total debt of $462.4 million (and net debt of $250.7 million) predates the 2026 Keystone Cement acquisition, after which total debt increased to $579.5 million and net debt more than doubled to $531.2 million (1.43x TTM Adjusted EBITDA) as of September 30, 2026.",
-     "quotes_verified: 22 of 22",
-     "capital_events_over_5pct_of_market_cap: events sum to 275,972,000, 15.1% of the market cap 1,830,827,334",
+     "debt_level_representative_no: Total debt of $462.4 million at year-end 2025 rose to $579.5 million by September 2026 after the Keystone acquisition, and net debt/EBITDA went from 0.64x to 1.43x.",
+     "confidence_low",
+     "quotes_verified: 11 of 12",
+     "capital_events_over_5pct_of_market_cap: events sum to 275,972,000, 15.8% of the market cap 1,751,546,840",
      "buybacks_paid_not_filed_taken_as_0",
      "shares_issued_proceeds_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
-     "disposals_received_not_filed_taken_as_0",
-     "shares_outstanding_at_interim_not_found_base_count_kept"
+     "disposals_received_not_filed_taken_as_0"
     ],
     "inputs": {
-     "capex_to_revenue": 0.098,
+     "capex_to_revenue": 0.095,
      "fade_years": 10,
-     "long_run_op_margin": 0.14,
+     "long_run_op_margin": 0.148,
      "op_margin": [
-      0.127,
+      0.125,
       0.135,
       0.143,
       0.148,
-      0.146
+      0.15
      ],
-     "return_on_new_investment_long_run": 0.12,
+     "return_on_new_investment_long_run": 0.14,
      "rev_growth": [
-      0.058,
+      0.055,
       0.045,
-      0.052,
-      0.048,
-      0.042
+      0.045,
+      0.045,
+      0.04
      ],
-     "terminal_growth": 0.035
+     "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "margin 0.1544 (persist), growth 0.0375, terminal RONIC 0.0811 (equity return r 0.0918), F 10",
+    "old_defaults_inputs": "margin 0.1544 (persist), growth 0.0375, terminal RONIC 0.1082 (equity return r 0.1255), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 8,
      "kept": 75
     },
     "ranges": {
      "long_run_op_margin": [
-      0.11,
-      0.16
+      0.12,
+      0.17
      ],
      "rev_growth_y3": [
       0.025,
-      0.08
+      0.065
      ],
      "terminal_growth": [
-      0.02,
-      0.045
+      0.025,
+      0.037
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 1.3737285095912797,
+      "beta_se": 0.07061681260684706,
+      "beta_used": 1.3508532026567006,
+      "beta_used_unclamped": 1.3508532026567006,
+      "days": 464,
+      "first_day": "2025-02-10",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.8921300000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "TTAM",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9525012920949594,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.12545456421536286,
+     "loading_adjusted": 0.8921300000000001,
+     "rf": 0.0484,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.14541905585837583,
+     "ke_low": 0.1054900725723499,
+     "values_high": {
+      "base": 6.56327468477426,
+      "bear": 5.377196644198785,
+      "bull": 7.9424041741925375
+     },
+     "values_low": {
+      "base": 10.382745876235045,
+      "bear": 7.923194072557433,
+      "bull": 13.488778441347193
+     }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Pooled over those years: capital expenditure / revenue 0.0861; depreciation (without amortization of acquired intangibles) / revenue 0.0620."
+        "id": "P1",
+        "quote": "our net capital expenditures were $118.6 million, $137.3 million and $163.3 million, respectively"
        },
        {
         "id": "P5",
-        "quote": "For the nine months ended September 30, 2026, cash flow provided by operating activities was $220.3 million and net capital expenditures were $153.0 million, resulting in free cash flow of $67.4 million."
-       },
-       {
-        "id": "P1",
-        "quote": "Our Roanoke Plant\u2019s current cement production capacity is 1.5 million tons, and investment is underway with the goal of increasing production capacity to 1.8 million tons by 2030."
+        "quote": "net capital expenditures were $153.0 million"
        }
       ],
-      "quotes_given": 3,
-      "why": "Capital expenditure averaged 8.61% of revenue over 2022\u20132025 but stepped up to 11.50% in 9M 2026 ($153.0 million on $1,330.7 million revenue) to fund multi-year capacity expansions at Pennsuco and Roanoke targeted for 2030, warranting an elevated 9.8% ratio across Years 1\u20135."
+      "quotes_given": 2,
+      "why": "Net capex was $163.3 million in 2025 (9.8% of revenue) and was running at $153.0 million over the first nine months of 2026, or more than 11% of nine-month revenue, with capacity expansions at Pennsuco and Roanoke ahead. I assume 9.5% as spending moderates from the 2026 peak; this is above the pooled 8.6%."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P2",
-        "quote": "New production sites often take several years to develop. Our strategic planning and new site development must stay ahead of actual growth. Additionally, we may not be able to secure the necessary governmental, operating and environmental permits to operate such new sites."
-       },
-       {
         "id": "P1",
-        "quote": "Our Port Tampa Bay Terminal can receive 75,000-ton vessels, providing cost effective import capabilities into the Florida market where barriers to entry are high and opportunities for import terminals within the state are few."
+        "quote": "which, through ongoing focused and strategic investments, we expect will increase to over 2.9 million tons by 2030"
        }
       ],
-      "quotes_given": 2,
-      "why": "A 10-year post-Year-5 fade reflects durable physical barriers to entry\u2014including scarce permitted deepwater import terminals, adjacent limestone quarries, and multi-year permitting timelines\u2014that slow competitive mean reversion without making returns permanent in a commodity industry."
+      "quotes_given": 1,
+      "why": "A ten-year fade lets the margin and growth move gradually to long-run levels, given the multi-year Cornerstone savings (to 2029) and capacity expansions (to 2030)."
      },
      "long_run_op_margin": {
       "quotes": [
        {
         "id": "REC",
         "quote": "2022-12-31 | $1,364.1 million | n/a | 0.0711"
-       },
-       {
-        "id": "REC",
-        "quote": "2025-12-31 | $1,664.2 million | 0.0182 | 0.1611"
-       },
-       {
-        "id": "P2",
-        "quote": "Similarly, our products are fairly commoditized and our ability to price them in a profitable manner is constrained by a competitive price environment, restricting our profitability levels."
-       },
-       {
-        "id": "P2",
-        "quote": "Risks related to fluctuations in energy and fuel costs are increased due to the fact we do not use any long-term hedging instruments to mitigate the effects of such fluctuations."
        }
       ],
-      "quotes_given": 4,
-      "why": "Through-cycle operating margin is anchored at 14.0%, near the 2022\u20132025 median of 14.78% and slightly above the 2022\u20132026E average, balancing vertical integration and Project Cornerstone cost reductions against higher ongoing depreciation from expansion capex. Commoditized pricing and unhedged energy and freight exposures prevent sustaining the 16.11% 2025 peak indefinitely."
+      "quotes_given": 2,
+      "why": "The business is cyclical, commoditized and energy-exposed. The margin rose from 7.1% in 2022 to 16.1% in 2025 and is now back near 13%. Base rates say a margin above its own median keeps roughly half of the gap, so I put the long-run level near the middle of the 14% to 16% range seen in 2023-2025, less a haircut for Keystone dilution and energy costs."
      },
      "op_margin": {
       "quotes": [
        {
         "id": "P5",
-        "quote": "Revenue | $461,642 | $436,849 | $1,330,689 | $1,258,526"
-       },
-       {
-        "id": "P5",
-        "quote": "Operating income | 60,711 | 86,620 | 173,229 | 208,088"
-       },
-       {
-        "id": "P5",
-        "quote": "We also anticipate Adjusted EBITDA Margin will decline by approximately 250 to 300 basis points year over year. Our updated outlook reflects evolving market conditions, the impact of unplanned maintenance outages, and the low pre-synergy contribution from the acquired Keystone assets."
+        "quote": "We also anticipate Adjusted EBITDA Margin will decline by approximately 250 to 300 basis points year over year."
        },
        {
         "id": "P5",
         "quote": "Project Cornerstone has already generated approximately $20 million in cost savings year-to-date in 2026 and it is expected to deliver at a run-rate exceeding $50 million by year-end 2029."
        }
       ],
-      "quotes_given": 4,
-      "why": "Year 1 (2026) drops to 12.7% in line with the 13.02% 9M 2026 operating margin, seasonally softer Q4 Mid-Atlantic weather, and management's guidance for Adjusted EBITDA margin to fall 250\u2013300 bps. Margins then recover toward 14.3%\u201314.8% over Years 2\u20135 as the Roanoke outage rolls off, Keystone synergies take hold, and Project Cornerstone ramps past a $50 million savings run-rate by year-end 2029."
+      "quotes_given": 2,
+      "why": "2026 sits at about 12.5%, in line with the 9M operating margin of about 13% and a weaker Q4, and with the guided EBITDA margin drop of 250 to 300 bps. I assume gradual recovery through Cornerstone savings, Keystone synergies and Roanoke returning to normal, but not a full return to the 2025 level."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Base year: return on tangible capital 0.2071; tax rate 0.2426; total debt $462.4 million; cash counted as excess $211.8 million; net debt (debt less that cash) $250.7 million."
+        "quote": "return on tangible capital 0.2071"
        },
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0811."
-       },
-       {
-        "id": "P2",
-        "quote": "Should positive market trends continue, foreign or national competitors could enter the Florida market, which could result in supply/demand imbalances, a lower market share and/or lower market prices for our products."
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.1082."
        }
       ],
-      "quotes_given": 3,
-      "why": "While legacy depreciated plants generated a 20.71% return on tangible capital in 2025, incremental capital\u2014such as the $276.0 million Keystone acquisition and replacement-cost expansions\u2014earns lower initial returns and faces potential competitive entry in Florida, settling at a 12.0% steady-state return above the 8.11% value-neutral hurdle."
+      "quotes_given": 2,
+      "why": "The base-year return on tangible capital is 20.7%, but new capacity, quarries and acquisitions such as Keystone earn less, and competition will erode returns over time. I assume 14%, above the 10.8% level at which growth adds no value, which fits localized, barrier-protected assets."
      },
      "rev_growth": {
       "quotes": [
@@ -668,79 +694,62 @@
        },
        {
         "id": "P5",
-        "quote": "Revenue for the three months ended September 30, 2026 was $461.6 million, an increase of 5.7% compared to $436.8 million in the prior year quarter, of which approximately $30 million was attributable to the acquired Keystone Cement operations."
-       },
-       {
-        "id": "P1",
-        "quote": "Our Pennsuco plant currently has a cement production capacity of 2.4 million tons, which, through ongoing focused and strategic investments, we expect will increase to over 2.9 million tons by 2030."
+        "quote": "On a like for like basis, revenue for the three months ended September 30, 2026 decreased by approximately $5 million"
        }
       ],
-      "quotes_given": 3,
-      "why": "Year 1 (2026) reflects 9M 2026 growth of 5.7% and management's mid-single-digit full-year guidance driven by roughly $30 million per quarter from Keystone Cement offsetting slight organic volume softness. Years 2\u20135 incorporate partial Keystone annualization in 2027, cyclical stabilization in residential construction, and capacity expansion at Pennsuco and Roanoke through 2030."
+      "quotes_given": 2,
+      "why": "Management guides to mid-single-digit growth for 2026, helped by Keystone, which added about $30 million in Q3. Like-for-like revenue is flat to slightly down, so after 2026 I expect growth to come from Keystone's full-year effect, pricing and capacity additions, not from volume strength. Year 1 is 5.5%, easing to about 4% to 4.5%."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Cost of equity r 0.0918; long-run nominal growth anchor g_anchor 0.0375."
-       },
-       {
-        "id": "P1",
-        "quote": "We serve markets that benefit from population growth, economic growth and technology and innovation trends that are among the strongest in the United States."
-       },
-       {
-        "id": "P2",
-        "quote": "The use of substitutes for cement could cause a significant reduction in the demand and prices for our products and may have a material adverse effect on our business, results of operations and financial condition."
+        "quote": "long-run nominal growth anchor g_anchor 0.0375"
        }
       ],
-      "quotes_given": 3,
-      "why": "Terminal nominal growth of 3.5% sits just below the 3.75% macro anchor, reflecting strong demographic and infrastructure trends along the U.S. East Coast offset by mature cement intensity and long-term substitution risk from alternative building materials."
+      "quotes_given": 1,
+      "why": "Long-run growth should be below the 3.75% nominal anchor because the markets are mature, Florida is concentrated, and cement volume is tied to US construction. A 3% rate reflects inflation-like pricing plus modest volume growth."
      }
     },
     "risks": [
      {
-      "bear_value": 0.105,
+      "bear_value": 0.12,
       "input_hit": "long_run_op_margin",
-      "risk": "Prolonged Florida residential downturn (~60% operational concentration) combined with unhedged energy and freight cost inflation compresses pricing and utilization."
+      "risk": "Florida residential weakness persists and energy costs stay high, so margins do not recover and Keystone synergies disappoint"
      },
      {
-      "bear_value": 0.075,
+      "bear_value": 0.02,
+      "input_hit": "rev_growth",
+      "risk": "Further volume declines in Florida (about 60% of operations) and in cement, with weak construction activity"
+     },
+     {
+      "bear_value": 0.1,
       "input_hit": "return_on_new_investment_long_run",
-      "risk": "Keystone Cement integration fails to overcome low pre-synergy margins or new entrants create regional oversupply, depressing returns on incremental capital."
-     },
-     {
-      "bear_value": 0.015,
-      "input_hit": "terminal_growth",
-      "risk": "Accelerated substitution toward wood, steel, or engineered materials and permitting bottlenecks curtail long-term East Coast cement demand."
-     },
-     {
-      "bear_value": 0.115,
-      "input_hit": "capex_to_revenue",
-      "risk": "Cost overruns on the Pennsuco and Roanoke capacity expansions or unplanned plant repairs keep capital intensity at the 9M 2026 level."
+      "risk": "Capex stays elevated for expansions and Keystone integration while returns on new investment turn out lower"
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.11,
+      "long_run_op_margin": 0.12,
       "rev_growth": [
-       0.031000000000000007,
-       0.018000000000000002,
+       0.035,
        0.025,
-       0.021000000000000005,
-       0.015000000000000006
+       0.025,
+       0.025,
+       0.020000000000000004
       ],
-      "terminal_growth": 0.02
+      "terminal_growth": 0.025
      },
      "bull": {
-      "long_run_op_margin": 0.16,
+      "long_run_op_margin": 0.17,
       "rev_growth": [
-       0.08600000000000001,
-       0.07300000000000001,
-       0.08,
-       0.07600000000000001,
-       0.07
+       0.07500000000000001,
+       0.065,
+       0.065,
+       0.065,
+       0.060000000000000005
       ],
-      "terminal_growth": 0.045
+      "terminal_growth": 0.037
      }
     },
     "situation": {
@@ -748,29 +757,29 @@
      "cyclical": "yes",
      "debt_level_representative": {
       "answer": "no",
-      "why": "Base-year total debt of $462.4 million (and net debt of $250.7 million) predates the 2026 Keystone Cement acquisition, after which total debt increased to $579.5 million and net debt more than doubled to $531.2 million (1.43x TTM Adjusted EBITDA) as of September 30, 2026."
+      "why": "Total debt of $462.4 million at year-end 2025 rose to $579.5 million by September 2026 after the Keystone acquisition, and net debt/EBITDA went from 0.64x to 1.43x."
      },
-     "margin_position": "The base-year 2025 operating margin of 16.11% was at a multi-year cyclical high after recovering from 7.11% in 2022, and has since compressed to 13.02% in the first nine months of 2026 due to Florida residential softness, unhedged energy cost inflation, weather disruptions, an unplanned outage at the Roanoke cement plant, and the dilutive pre-synergy contribution of newly acquired Keystone Cement.",
+     "margin_position": "The FY2025 operating margin of 16.1% is the top of its recent range and looks like a cyclical high. The 2026 interim figures show it falling: 9M 2026 operating income of 173.2 on revenue of 1,330.7 is about 13.0%, against about 16.5% a year earlier. The causes are soft Florida residential demand, higher energy and materials costs, the Roanoke outage and low pre-synergy earnings from Keystone. Management guides the Adjusted EBITDA margin down 250 to 300 bps for 2026.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The base-year effective tax rate of 24.26% sits squarely within Titan America's 2023\u20132025 historical range of 23.3% to 25.7% (and close to Q3 2026's 23.35%), reflecting a stable ongoing U.S. and Belgian tax profile."
+      "why": "The 24.3% rate is a normal US-weighted rate, and 2026 interim tax expense shows a lower expected annual rate (9M 2026 tax expense of 42.3 on pretax income of 158.4, about 26.7%, against 25.5% in 9M 2025), so it is a stable level."
      },
-     "why": "Base-year 2025 operating margin of 16.11% reflects the peak of the 2022\u20132025 expansion, whereas 9M 2026 operating margin already fell 351 bps year-over-year to 13.02% and management guided full-year 2026 Adjusted EBITDA margin down 250\u2013300 bps. Furthermore, 2025 excludes the Keystone Cement acquisition completed in 2026 for $276.0 million net cash, which significantly altered the revenue base, capital intensity, and leverage profile."
+     "why": "FY2025 was a near-peak margin year. Since then the company has bought Keystone for about $276 million, raised debt, and cut its outlook on Florida weakness and energy costs. The 2022 margin of 7.1% shows how low it can go in a downturn. I expect margins to recover only partly, helped by Project Cornerstone savings and Keystone synergies, but not back to 16%."
     },
-    "value_at_old_defaults": 14.014000764300025,
+    "value_at_old_defaults": 10.278998971867919,
     "values": {
-     "base": 12.344927188545897,
-     "bear": 7.981452167653192,
-     "bull": 18.263326596157217
+     "base": 8.06278283569996,
+     "bear": 6.4014072451625275,
+     "bull": 10.06086420258197
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": 14.014000764300025,
-  "value_at_old_defaults_quoted": 14.014000764300025,
-  "version": "decided.v3.1 2026-11-20 WO_NC10a"
+  "value_at_old_defaults": 10.278998971867919,
+  "value_at_old_defaults_quoted": 10.278998971867919,
+  "version": "decided.v3.6 2026-12-17 DA3"
  },
- "equity_value": 2250693206.215525,
+ "equity_value": 1479484245.4713326,
  "family": "commodity",
  "far_from_price": false,
  "filed_shares": 183463266.0,
@@ -780,24 +789,33 @@
   "Titan America divested its STET segment to Titan Cement Netherlands B.V., a wholly-owned subsidiary of Titan SA, recording a gain of $2,552 (table in thousands) on the divestiture."
  ],
  "in_code_book": false,
- "ke": 0.09176698776823723,
+ "ke": 0.12545456421536286,
  "market_cap_at_publish": 1812390032,
- "model": "gemini-4-hydrogen-high",
+ "model": "claude-sonnet-5-5",
  "news": [],
  "no_value_reason": null,
  "pending_offer": null,
  "price_at_publish": 9.83,
  "qwen_book": null,
- "rate_band_verdicts": null,
+ "rate_band_verdicts": {
+  "high": "AVOID",
+  "low": "WATCH"
+ },
+ "reading": {
+  "date": "2026-12-14T00:54:32Z",
+  "model": "gemini-4-hydrogen-high via agy",
+  "reused": true,
+  "run_dir": "cache/m3m/runs/TTAM_20261214T005432Z_8abe7fd36cd5_1"
+ },
  "release_truncated": [],
- "screener_commit": "afb691b1ebe42158b57548370643e333316e51c1",
+ "screener_commit": "691fb16b17290df53e6cdd49e01ccd146d9af5fc",
  "seed_base": {
-  "1000": 12.190700627166542,
-  "3000": 12.344927188545897
+  "1000": 8.065614720150078,
+  "3000": 8.06278283569996
  },
  "seeds_agree": true,
  "share_unit_note": null,
- "source": "screener list refresh",
+ "source": "on request (method_changed)",
  "tasks": {
   "business_model": [
    {
@@ -1970,18 +1988,18 @@
  },
  "ticker": "TTAM",
  "under_review": null,
- "upside": 0.24183711368785832,
+ "upside": -0.18368330251811238,
  "valuation": null,
- "value_base": 12.267813907856219,
- "value_bear": 8.01542647347123,
- "value_bull": 17.951717136340687,
+ "value_base": 8.064198777925018,
+ "value_bear": 6.3770187258174875,
+ "value_bull": 10.045330756319853,
  "value_per_filed_share": {
-  "base": 12.267813907856219,
-  "bear": 8.01542647347123,
-  "bull": 17.951717136340687
+  "base": 8.064198777925018,
+  "bear": 6.3770187258174875,
+  "bull": 10.045330756319853
  },
  "valued": true,
- "verdict": "BUY",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return +9.5 points a year against the required return over 3 years"
+ "verdict": "AVOID",
+ "verdict_depends_on_rate": true,
+ "verdict_reason": "expected return -6.9 points a year against the required return over 3 years"
 }
