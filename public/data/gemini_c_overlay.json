@@ -1,9 +1,9 @@
 {
- "count": 292,
+ "count": 293,
  "effort": "high",
  "fill_complete": false,
- "generated_at": "2026-12-17T00:28:34Z",
- "list_covered": 155,
+ "generated_at": "2026-12-17T01:52:39Z",
+ "list_covered": 156,
  "list_names": 159,
  "model": "claude-sonnet-5-5",
  "note": "Gemini reading of SEC filings in the place of the local model; values per share from code using Gemini's choices, where both seeds agree. Paper only, not investment advice.",
@@ -7157,6 +7157,57 @@
    "verdict": "NO_CALL",
    "verdict_depends_on_rate": null,
    "verdict_reason": "share count does not reconcile with filed EPS"
+  },
+  "GCT": {
+   "alpha_pts": null,
+   "analysis": "complete",
+   "based_on": {
+    "accepted": "2026-11-05T11:07:25.000Z",
+    "accepted_utc": "2026-11-05T16:07:25Z",
+    "accession": "0001628280-26-070475",
+    "decision_time": "2026-12-17T00:27:35Z",
+    "form": "10-Q",
+    "period": "2026-09-30"
+   },
+   "claims": 74,
+   "claims_supported": 61,
+   "date": "2026-12-17T00:27:35Z",
+   "family": "operating",
+   "flags": [
+    "The company completed its acquisition of New Classic Home Furnishings, a U.S. home furnishings distributor, for approximately $18.0 million.",
+    "The U.S. Supreme Court invalidated IEEPA tariffs. The company submitted refund claims through CAPE and has received a portion of the refunds, while the timing and total of the remainder are uncertain.",
+    "The company announced that Head of Brand Center Marshall Bernes will retire from his corporate role and that Sarah Anzalone will succeed him. Bernes stays on the Board, and the Board is searching for a director to succeed him."
+   ],
+   "in_code_book": false,
+   "interest_from_filing": {
+    "fy0": "2025-12-31",
+    "kd_tagged": 0.2570694087403599,
+    "status": "cannot_tell",
+    "tagged_value": 200000.0,
+    "version": "interest_from_filing.v1 2026-11-18 WO_NC8",
+    "why": "The evidence has no full-year 2025 interest expense line or debt note (the 10-K excerpts shown omit it, and the 10-Q gives only nine-month figures), so I cannot confirm the tagged 200,000 is interest on borrowings, and I cannot derive the fiscal-year figure."
+   },
+   "ke": null,
+   "model": "claude-sonnet-5-5",
+   "news_count": 0,
+   "no_value_reason": "implied borrowing cost outside the allowed range",
+   "pending_offer": null,
+   "qwen_book": null,
+   "rate_band_verdicts": null,
+   "reading": {
+    "date": "2026-12-17T00:27:35Z",
+    "model": "claude-sonnet-5-5 via the Claude Code command line",
+    "reused": false,
+    "run_dir": "cache/m3m_sonnet/runs/GCT_20261217T002735Z_ad4ba4939e00_1"
+   },
+   "release_truncated": [],
+   "screener_commit": "691fb16b17290df53e6cdd49e01ccd146d9af5fc",
+   "source": "screener list refresh",
+   "under_review": null,
+   "valued": false,
+   "verdict": "NO_CALL",
+   "verdict_depends_on_rate": null,
+   "verdict_reason": "implied borrowing cost outside the allowed range"
   },
   "GEO": {
    "alpha_pts": -21.318752359976326,
@@ -18678,7 +18729,7 @@
  "verdict_counts": {
   "AVOID": 85,
   "BUY": 73,
-  "NO_CALL": 109,
+  "NO_CALL": 110,
   "WATCH": 25
  },
  "verdict_rule": "Expected value = the bear, base and bull values weighted by the valuation's probabilities. BUY: its return over 3 years is 4 points a year or more above the required return, in both runs. WATCH: above zero. AVOID: zero or less. NO_CALL: not valued."
