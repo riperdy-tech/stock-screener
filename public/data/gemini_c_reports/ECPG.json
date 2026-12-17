@@ -1,10 +1,18 @@
 {
- "alpha_pts": 13.761124421316428,
+ "alpha_pts": 16.381571110476436,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
- "claims": 64,
- "claims_supported": 57,
- "date": "2026-11-17T08:20:40Z",
+ "based_on": {
+  "accepted": "2026-11-04T22:19:42.000Z",
+  "accepted_utc": "2026-11-05T03:19:42Z",
+  "accession": "0001084961-26-000070",
+  "decision_time": "2026-12-17T11:54:38Z",
+  "form": "10-Q",
+  "period": "2026-09-30"
+ },
+ "claims": 77,
+ "claims_supported": 70,
+ "date": "2026-12-17T11:54:38Z",
  "decided": {
   "flags": [
    "run 1000: roe_outside_filed_record: roe.y1 0.3600 (filed -0.1750 to 0.3347)",
@@ -14,20 +22,20 @@
    "run 3000: roe_outside_filed_record: roe.y1 0.3600 (filed -0.1750 to 0.3347)",
    "run 3000: base_year_not_representative",
    "run 3000: confidence_low",
-   "run 3000: quotes_verified: 10 of 10"
+   "run 3000: quotes_verified: 11 of 11"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "roe 0.1642, growth 0.0375, r 0.0936, F 10",
+  "old_defaults_inputs": "roe 0.1642, growth 0.0375, r 0.0955, F 10",
   "route": "financial",
-  "run_gap": 0.022876523452891706,
+  "run_gap": 0.07746553639252836,
   "runs": {
    "1000": {
     "confidence": "low",
     "diagnostics": {
-     "equity_value": 2836203358.053281,
-     "implied_pb": 3.141443142895809,
-     "seam_ratio": 1.0980000000000028,
-     "tv_share": 0.4874851796731499
+     "equity_value": 3139120584.537283,
+     "implied_pb": 3.5085157178014494,
+     "seam_ratio": 1.0755000000000026,
+     "tv_share": 0.4449331957001031
     },
     "flags": [
      "roe_outside_filed_record: roe.y1 0.3600 (filed -0.1750 to 0.3347)",
@@ -37,36 +45,36 @@
     ],
     "inputs": {
      "book_growth": [
-      0.155,
-      0.15,
-      0.12,
-      0.1,
+      0.16,
+      0.14,
+      0.11,
+      0.09,
       0.08
      ],
      "fade_years": 10,
-     "long_run_roe": 0.14,
+     "long_run_roe": 0.15,
      "roe": [
       0.36,
-      0.27,
+      0.31,
+      0.26,
       0.22,
-      0.19,
-      0.17
+      0.2
      ],
      "terminal_growth": 0.035
     },
-    "old_defaults_inputs": "roe 0.1642, growth 0.0375, r 0.0936, F 10",
+    "old_defaults_inputs": "roe 0.1642, growth 0.0375, r 0.0955, F 10",
     "prior_read_claims": {
      "dropped_unsupported": 7,
-     "kept": 57
+     "kept": 70
     },
     "ranges": {
      "book_growth_y3": [
-      0.06,
-      0.16
+      0.05,
+      0.14
      ],
      "long_run_roe": [
-      0.1,
-      0.18
+      0.11,
+      0.19
      ],
      "terminal_growth": [
       0.025,
@@ -77,8 +85,8 @@
      "book_growth": {
       "quotes": [
        {
-        "id": "P6",
-        "quote": "In the third quarter, the company repurchased approximately $27 million of its shares of common stock, bringing total repurchases through the first nine months of 2026 to approximately $73 million."
+        "id": "F1",
+        "quote": "Total stockholders\u2019 equity | 1,078,682 | 976,750"
        },
        {
         "id": "P1",
@@ -86,31 +94,31 @@
        }
       ],
       "quotes_given": 2,
-      "why": "Retained earnings are large, but buybacks (about $73 million in 9 months) and slowing ROE hold equity growth to a path that declines from about 15% in 2026. Year 1 growth is anchored by equity of 1,078.7 million at Sep 30 against 976.75 million at year-end."
+      "why": "Equity rose from $976.8 million to $1,078.7 million in nine months despite $74 million of buybacks. Growth should slow as the return falls and buybacks absorb more of earnings. Management ties buybacks to leverage, so growth in equity is limited by payout and leverage rather than by regulatory capital."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P3",
-        "quote": "Changes in recoveries | 208,771 | 11.8% | (89,740) | (6.8)% | (82,530) | (6.7)%"
+        "id": "P4",
+        "quote": "pricing in the third quarter remained at favorable levels, although portfolio pricing was slightly higher compared to prior quarters"
        }
       ],
       "quotes_given": 1,
-      "why": "The earnings boost from collections over-performance and tight US supply should erode gradually as competition and pricing normalise, so a ten-year fade is reasonable."
+      "why": "A ten-year fade lets the high U.S. returns decay slowly, since scale advantages persist. Competition and rising pricing speed the decay."
      },
      "long_run_roe": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "2023-12-31 | $936.5 million | $0.0 million | $936.5 million | $-206.5 million | -0.1750 | -0.2061"
+        "id": "P2",
+        "quote": "We face intense competition that could impair our ability to maintain or grow our purchasing volumes."
        },
        {
-        "id": "P4",
-        "quote": "With market supply remaining elevated, pricing in the third quarter remained at favorable levels, although portfolio pricing was slightly higher compared to prior quarters."
+        "id": "P2",
+        "quote": "Our business model may be uniquely vulnerable to an economic recession"
        }
       ],
       "quotes_given": 2,
-      "why": "Through the cycle the return has ranged from -0.175 to 0.335, including impairment-driven losses in 2023 and 2024. With high leverage and price-led bidding competition, I expect a long-run return in the low-to-mid teens, above the cost of equity of 0.0936."
+      "why": "I use a mid-cycle return of 0.15, well above the 9.55% cost of equity. Scale, regulatory compliance and data advantages support a premium return. Competition for portfolios, the cost of debt and legal costs will erode it, and the business is vulnerable to a recession."
      },
      "roe": {
       "quotes": [
@@ -119,130 +127,131 @@
         "quote": "we now expect our EPS in 2026 to be in a range between $15.50 and $16.00 per share"
        },
        {
-        "id": "P3",
-        "quote": "We recorded $167.9 million in net negative change in expected future recoveries during the year ended December 31, 2024."
+        "id": "REC",
+        "quote": "Return on opening common equity over the years above: min -0.1750, p25 -0.1487, median 0.1642, p75 0.2881, max 0.3347, last 0.3347."
        }
       ],
       "quotes_given": 2,
-      "why": "Year 1 (2026) is nearly locked in: 9-month net income was 274 million and guidance implies roughly 350 million on 977 million of opening equity. Recoveries above forecast were unusually large in 2025 and 2026 and have reversed before, so the return fades toward the mid-teens."
+      "why": "Year 1 follows guided EPS of $15.50-$16.00 against opening common equity of $976.8 million, which gives a return of about 0.36. After that I fade toward 0.20. Over-performance in changes in recoveries is unlikely to persist, and the last six years include two loss years."
      },
      "terminal_growth": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Cost of equity r 0.0936; long-run nominal growth anchor g_anchor 0.0375."
+        "id": "P4",
+        "quote": "With lending and charge-off rates remaining near recent peak levels, U.S. portfolio supply continues to be robust."
        }
       ],
       "quotes_given": 1,
-      "why": "A debt-funded portfolio buyer in mature US and UK markets should grow roughly with nominal GDP in the long run, close to the 0.0375 anchor but a bit below it."
+      "why": "Growth in equity should settle near nominal growth. U.S. supply is elevated and is forecast to stay stable, but Europe is constrained by pricing. I set 0.035, just below the 0.0375 anchor."
      }
     },
     "risks": [
      {
       "bear_value": 0.15,
       "input_hit": "roe",
-      "risk": "Recoveries above forecast reverse or collections are pulled forward, as in 2024, and the ROE normalises sharply"
+      "risk": "Collections over-performance reverses or forecasts are cut, as in 2024, when net negative forecast revisions and impairments produced losses."
      },
      {
-      "bear_value": 0.1,
+      "bear_value": 0.11,
       "input_hit": "long_run_roe",
-      "risk": "Higher portfolio pricing, competition or refinancing costs compress long-run returns on equity given heavy leverage"
+      "risk": "A recession or more bankruptcies lower collections on unsecured receivables, and refinancing on a leveraged balance sheet becomes harder."
      },
      {
-      "bear_value": 0.06,
-      "input_hit": "book_growth",
-      "risk": "Leverage limits or tight funding force deleveraging and cut equity growth"
+      "bear_value": 0.025,
+      "input_hit": "terminal_growth",
+      "risk": "Higher U.S. portfolio prices and competition compress returns on new purchases and slow deployment."
      }
     ],
     "route": "financial",
     "scenarios": {
      "bear": {
       "book_growth": [
-       0.095,
-       0.09,
-       0.06,
-       0.04000000000000001,
+       0.1,
+       0.08000000000000002,
+       0.05,
+       0.03,
        0.020000000000000004
       ],
-      "long_run_roe": 0.1,
+      "long_run_roe": 0.11,
       "terminal_growth": 0.025
      },
      "bull": {
       "book_growth": [
-       0.195,
        0.19,
-       0.16,
+       0.17000000000000004,
        0.14,
-       0.12000000000000001
+       0.12000000000000001,
+       0.11000000000000001
       ],
-      "long_run_roe": 0.18,
+      "long_run_roe": 0.19,
       "terminal_growth": 0.04
      }
     },
     "situation": {
      "base_year_representative": "no",
      "capital_constrained": "no",
+     "evidence_note": "No regulatory capital rule appears in the evidence.",
      "institution": "other",
-     "roe_position": "Encore is a leveraged buyer of defaulted consumer debt, so its return on equity swings with collections against forecast and with one-off charges. 2023 and 2024 were losses driven by goodwill impairments and negative changes in recoveries. 2025 jumped to a return of 0.3347 on large recoveries above forecast. 2026 is running higher still on record collections, with 9-month net income of 274 million and guided EPS of $15.50 to $16.00.",
-     "why": "Encore is not a bank or insurer, so no regulatory capital requirement caps growth in its book equity. Equity growth is limited by the company's leverage target range and by its funding access, which are not quantified in the evidence. Buybacks absorb a large share of earnings, so book growth is well below ROE. The base year 2025 is inflated by recoveries above forecast, so the ROE should fade."
+     "roe_position": "Encore buys defaulted consumer receivables and funds them largely with debt. Return on equity is very high at present for three reasons. The U.S. market has strong supply and favorable pricing. Collections have beaten forecast, which lifts 'changes in recoveries'. Equity is also small against $4.2 billion of borrowings. The 2023-24 losses came from goodwill impairments and negative forecast revisions, not from a run-off of the business. This shows the return swings widely around the cycle.",
+     "why": "FY2025's return of 0.3347 rests on $208.8 million of favorable changes in recoveries and sits at the top of a range that includes two loss years. FY2026 looks higher still, since guided EPS of $15.50-$16.00 on about 22 million diluted shares implies net income of roughly $350 million. I expect the return to fade as collections over-performance normalizes, U.S. pricing creeps up and legal costs rise. Encore is not a regulated bank or insurer. Growth in equity is limited by leverage targets and by buybacks, which are used to return capital."
     },
-    "value_at_old_defaults": 101.36579930506127,
+    "value_at_old_defaults": 98.91423392239922,
     "values": {
-     "base": 130.38177062222664,
-     "bear": 87.86455278746676,
-     "bull": 206.39597052206724
+     "base": 145.61667066212993,
+     "bear": 99.89855878032608,
+     "bull": 211.47230700810488
     }
    },
    "3000": {
     "confidence": "low",
     "diagnostics": {
-     "equity_value": 2901836560.4377756,
-     "implied_pb": 3.214139965918607,
-     "seam_ratio": 1.0854000000000015,
-     "tv_share": 0.4743967355782991
+     "equity_value": 2905014501.310243,
+     "implied_pb": 3.2468612669718473,
+     "seam_ratio": 1.05648,
+     "tv_share": 0.4310769472148104
     },
     "flags": [
      "roe_outside_filed_record: roe.y1 0.3600 (filed -0.1750 to 0.3347)",
      "base_year_not_representative",
      "confidence_low",
-     "quotes_verified: 10 of 10"
+     "quotes_verified: 11 of 11"
     ],
     "inputs": {
      "book_growth": [
-      0.15,
-      0.15,
-      0.12,
+      0.155,
+      0.13,
       0.1,
-      0.08
+      0.08,
+      0.065
      ],
      "fade_years": 10,
-     "long_run_roe": 0.14,
+     "long_run_roe": 0.15,
      "roe": [
       0.36,
-      0.27,
-      0.23,
-      0.2,
-      0.18
+      0.28,
+      0.24,
+      0.21,
+      0.19
      ],
      "terminal_growth": 0.035
     },
-    "old_defaults_inputs": "roe 0.1642, growth 0.0375, r 0.0936, F 10",
+    "old_defaults_inputs": "roe 0.1642, growth 0.0375, r 0.0955, F 10",
     "prior_read_claims": {
      "dropped_unsupported": 7,
-     "kept": 57
+     "kept": 70
     },
     "ranges": {
      "book_growth_y3": [
       0.06,
-      0.15
+      0.14
      ],
      "long_run_roe": [
-      0.1,
-      0.18
+      0.11,
+      0.19
      ],
      "terminal_growth": [
       0.025,
-      0.04
+      0.045
      ]
     },
     "reasons": {
@@ -258,35 +267,39 @@
        },
        {
         "id": "P1",
-        "quote": "we may allocate capital toward share repurchases"
+        "quote": "Depending on our relative leverage and a number of other factors, we may apply excess cash toward reducing our debt"
        }
       ],
       "quotes_given": 3,
-      "why": "Equity rose only from 976,750 to 1,078,682 in nine months despite 274 million of net income, because of buybacks and the cash settlement of the called convertible notes. Year 1 reaches about 15%, with Q4 earnings less repurchases. Later growth slows as return on equity falls and buybacks continue, and buybacks are allowed only when leverage is within or below target."
+      "why": "Equity was $1,078.7 million at September 30, 2026 against $976.8 million at year-end. Adding the Q4 implied income of about $80 million, less buybacks, gives roughly 15% for 2026. Growth then slows as buybacks absorb a larger share of earnings and the return on equity falls."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P3",
-        "quote": "Pricing continues to remain competitive in our European footprint"
+        "id": "P4",
+        "quote": "pricing in the third quarter remained at favorable levels, although portfolio pricing was slightly higher compared to prior quarters"
        }
       ],
       "quotes_given": 1,
-      "why": "Competitive advantages in the U.S. look durable but not permanent, and returns are cyclical, so a ten-year fade from the elevated year-5 return to the long-run level is reasonable."
+      "why": "The current return is far above the long-run level, and competition for portfolios and rising pricing should erode excess returns gradually over about ten years rather than quickly."
      },
      "long_run_roe": {
       "quotes": [
        {
-        "id": "P2",
-        "quote": "Moreover, our competitors may elect to pay prices for portfolios that we determine are not economically sustainable"
+        "id": "P3",
+        "quote": "Goodwill impairment | \u2014 | \u2014% | 100,600 | 7.6% | 238,200 | 19.5%"
        },
        {
-        "id": "F1",
-        "quote": "Borrowings | 4,237,800 | 4,001,293"
+        "id": "F2",
+        "quote": "Interest expense | (72,299) | (74,242) | (219,256) | (218,715)"
+       },
+       {
+        "id": "P3",
+        "quote": "We recorded $167.9 million in net negative change in expected future recoveries during the year ended December 31, 2024."
        }
       ],
-      "quotes_given": 2,
-      "why": "The returns come from heavy leverage, with borrowings of 4.24 billion against 1.08 billion of equity. Intense price-based bidding and cyclical recoveries should compress returns toward a mid-teens level, above the 9.36% cost of equity because of scale and data advantages, but with a wide range after the 2023-24 losses."
+      "quotes_given": 3,
+      "why": "The return history is volatile: it ranged from -17.5% to 33% over six years, with the weak years driven by goodwill impairments. Debt is heavy, interest expense is large, and bids are won on price. I expect a mid-teens return, well above the 9.55% cost of equity, because of scale and analytics advantages, but well below the current peak."
      },
      "roe": {
       "quotes": [
@@ -295,101 +308,101 @@
         "quote": "we now expect our EPS in 2026 to be in a range between $15.50 and $16.00 per share"
        },
        {
-        "id": "REC",
-        "quote": "Return on opening common equity over the years above: min -0.1750, p25 -0.1487, median 0.1642, p75 0.2881, max 0.3347, last 0.3347."
+        "id": "F2",
+        "quote": "Changes in recoveries | 111,043 | 63,636 | 244,898 | 140,699"
        },
        {
-        "id": "P3",
-        "quote": "We recorded $167.9 million in net negative change in expected future recoveries during the year ended December 31, 2024."
+        "id": "REC",
+        "quote": "Base year (the last filed fiscal year): ended 2025-12-31"
        }
       ],
       "quotes_given": 3,
-      "why": "Year 1 is anchored on guided 2026 EPS of $15.50 to $16.00, roughly 350 million of net income on 976.8 million opening equity, or about 0.36. After that it fades as recoveries above forecast normalize and legal costs and higher U.S. pricing weigh. The history ranges from -0.175 to 0.335, so a fade is prudent."
+      "why": "Year 1 (2026) is close to known: guidance of $15.50-16.00 EPS on about 22.3 million diluted shares gives roughly $350 million of income against $976.8 million of opening equity, or about 0.36. After that I fade the return as collections above forecast normalize, the share of revenue from changes in recoveries shrinks, and U.S. pricing firms."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "P4",
-        "quote": "pricing in the third quarter remained at favorable levels, although portfolio pricing was slightly higher compared to prior quarters"
+        "quote": "We believe steady lending and delinquency rates at elevated levels will result in stable and strong market supply."
        }
       ],
       "quotes_given": 1,
-      "why": "Receivable portfolio balances grow with purchases funded by debt, and long-run growth should converge near nominal GDP, a little below the 3.75% anchor given competition and regulatory pressure."
+      "why": "A mature specialty finance business with stable supply of defaulted consumer debt should grow close to nominal GDP, in line with the 3.75% anchor. I set it slightly below the anchor."
      }
     },
     "risks": [
      {
-      "bear_value": 0.16,
-      "input_hit": "roe",
-      "risk": "Changes in recoveries reverse as collections over-performance fades or was pulled forward, or a recession raises bankruptcies, cutting return on equity back toward its historical median."
-     },
-     {
-      "bear_value": 0.1,
+      "bear_value": 0.09,
       "input_hit": "long_run_roe",
-      "risk": "Funding costs rise or refinancing is harder, and higher portfolio prices or competition compress returns on new purchases, lowering long-run returns."
+      "risk": "Collections over-performance reverses, or forecasts are cut as in 2024, so changes in recoveries turn negative and ROE falls back toward the cost of equity."
      },
      {
-      "bear_value": 0.06,
+      "bear_value": 0.12,
+      "input_hit": "roe",
+      "risk": "A recession lifts bankruptcies and cuts collections on unsecured receivables, hitting the near-term return on equity."
+     },
+     {
+      "bear_value": 0.03,
       "input_hit": "book_growth",
-      "risk": "Leverage constraints and higher purchase needs limit buybacks and retained growth, while portfolio balances grow slower than expected."
+      "risk": "Refinancing stress or higher portfolio prices force the company to buy less, or leave less cash for buybacks, so equity grows more slowly."
      }
     ],
     "route": "financial",
     "scenarios": {
      "bear": {
       "book_growth": [
-       0.09,
+       0.11499999999999999,
        0.09,
        0.06,
-       0.04000000000000001,
-       0.020000000000000004
+       0.039999999999999994,
+       0.024999999999999994
       ],
-      "long_run_roe": 0.1,
+      "long_run_roe": 0.11,
       "terminal_growth": 0.025
      },
      "bull": {
       "book_growth": [
-       0.18,
-       0.18,
-       0.15,
-       0.13,
-       0.11
+       0.195,
+       0.17,
+       0.14,
+       0.12000000000000001,
+       0.10500000000000001
       ],
-      "long_run_roe": 0.18,
-      "terminal_growth": 0.04
+      "long_run_roe": 0.19,
+      "terminal_growth": 0.045
      }
     },
     "situation": {
      "base_year_representative": "no",
      "capital_constrained": "no",
      "institution": "other",
-     "roe_position": "Encore is a leveraged buyer of defaulted consumer debt, not a bank. Its return on equity swings with collections against forecast and with impairments. It was 0.2881 in 2021 and 0.1642 in 2022. Goodwill impairments and negative changes in recoveries pushed it to -0.1750 in 2023 and -0.1487 in 2024. It then jumped to 0.3347 in 2025 on large recoveries above forecast. 2026 is running higher still, with nine-month net income of 274.3 million and guided EPS of $15.50 to $16.00, helped by a record 111.0 million of changes in recoveries in Q3 alone.",
-     "why": "2025 and 2026 are peak-like. They rest on estimate-driven changes in recoveries, a strong U.S. supply cycle and the absence of impairments, while 2023 and 2024 were deeply negative. There is no regulatory capital limit. Growth is bounded by debt funding capacity and by management's target leverage range, which gates buybacks, so book equity grows from retained earnings after buybacks. I expect return on equity to stay high near term and fade toward a mid-teens level above the 9.36% cost of equity."
+     "roe_position": "ECPG is a leveraged buyer of defaulted consumer receivables, not a bank or insurer. Return on equity swings with two things: how collections compare with forecast, and one-off charges. 2023 and 2024 were negative because of goodwill impairments and negative forecast revisions. 2025 (33%) and 2026 (about 36% implied) are boosted by large collections above forecast, booked as changes in recoveries. This is a peak-like position.",
+     "why": "There is no regulatory capital regime. Book equity growth is limited by the company's own leverage target and debt covenants, and by how it splits cash between portfolio purchases and buybacks. The 2025 return of 0.3347 is lifted by $208.8 million of changes in recoveries and sits well above the six-year median of 0.1642. The 2026 guidance implies an even higher year 1, but I expect it to fade toward a mid-teens level as over-performance normalizes and portfolio pricing firms."
     },
-    "value_at_old_defaults": 101.36579930506127,
+    "value_at_old_defaults": 98.91423392239922,
     "values": {
-     "base": 133.398963699796,
-     "bear": 90.2271257823421,
-     "bull": 199.52125941031912
+     "base": 134.7570214376966,
+     "bear": 97.40561734930091,
+     "bull": 213.73428216030476
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": 101.36579930506127,
-  "value_at_old_defaults_quoted": 101.36579930506127,
+  "value_at_old_defaults": 98.91423392239922,
+  "value_at_old_defaults_quoted": 98.91423392239922,
   "version": "decided.fin.v1 2026-11-18 WO_NC9b"
  },
- "equity_value": 3103907900.767241,
+ "equity_value": 3299157234.9386587,
  "family": "financial",
  "far_from_price": false,
  "filed_shares": 23534000.0,
  "flags": [
-  "Encore issued a notice calling all outstanding 4.00% Convertible Senior Notes due 2029 for redemption. The nine-month cash flow statement shows a payment to settle convertible senior notes of 367,855 (table in thousands).",
-  "In the nine months ended September 30, 2026 the company shows a debt refinancing. It took in 1,128,676 from senior secured notes and repaid 983,540 of senior secured notes (table in thousands), and it recorded a loss on extinguishment of debt of 30,533 (table in thousands).",
-  "In its third quarter earnings release the company raised its full-year 2026 guidance for portfolio purchases, collections and EPS. The new EPS range is $15.50 to $16.00 per share."
+  "During the nine months ended Sep. 30, 2026 the company refinanced debt and booked a loss on extinguishment of debt of 30,533 (table in thousands). The cash flow statement shows proceeds from senior secured notes of 1,128,676 and repayment of senior secured notes of 983,540 (table in thousands), and a payment to settle convertible senior notes.",
+  "With its third quarter results the company raised its full-year guidance. It now expects EPS in a range of $15.50 to $16.00 per share, and it raised its purchases and collections ranges.",
+  "The Board increased its size from 8 to 9 directors and appointed Robert Beck, determined to be independent, to the Audit and Risk Committees."
  ],
  "in_code_book": false,
- "ke": 0.09360305732783658,
+ "ke": 0.09551533134376386,
  "market_cap_at_publish": 2031755848,
  "model": "claude-sonnet-5-5",
  "news": [],
@@ -398,46 +411,52 @@
  "price_at_publish": 97.37,
  "qwen_book": null,
  "rate_band_verdicts": null,
- "screener_commit": "138266a300336bd8e26990fb97ef2bed9518a2e5",
+ "reading": {
+  "date": "2026-12-17T11:54:38Z",
+  "model": "claude-sonnet-5-5 via the Claude Code command line",
+  "reused": false,
+  "run_dir": "cache/m3m_sonnet/runs/ECPG_20261217T115438Z_b62a2cb6885d_1"
+ },
+ "release_truncated": [],
+ "screener_commit": "691fb16b17290df53e6cdd49e01ccd146d9af5fc",
  "seed_base": {
-  "1000": 130.38177062222664,
-  "3000": 133.398963699796
+  "1000": 145.61667066212993,
+  "3000": 134.7570214376966
  },
  "seeds_agree": true,
  "share_unit_note": null,
- "source": "valuation inputs decided by claude-sonnet-5-5 (new valuation method, 2026-11-18)",
+ "source": "screener list refresh",
  "tasks": {
   "business_model": [
    {
-    "basis": "stated in the cited 10-K Item 1",
-    "claim": "Encore buys portfolios of defaulted consumer receivables at deep discounts to face value and earns money by collecting on them from the consumers.",
+    "basis": "Stated in the 10-K business description.",
+    "claim": "The company buys portfolios of defaulted consumer receivables at deep discounts to face value and earns money by collecting on them from the consumers.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "We primarily purchase portfolios of defaulted consumer receivables at deep discounts to face value"
+     "We primarily purchase portfolios of defaulted consumer receivables at deep discounts to face value and manage them by working with individuals as they repay their obligations and work toward financial recovery."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited 10-K sections",
-    "claim": "The sellers are credit originators such as banks, credit unions, consumer finance companies and retailers. The people paying are the defaulted consumers. In Europe the company also services non-performing loans for originators for a fee.",
+    "basis": "Stated in the 10-K business description; the buyer/seller roles are read from the description of purchasing.",
+    "claim": "Its suppliers are credit originators such as banks, credit unions, consumer finance companies and retailers, who sell their defaulted receivables to it. The paying counterparties are the indebted consumers. In Europe it also earns fees for servicing non-performing loans for originators.",
     "facts": [
-     "P1",
-     "P3"
+     "P1"
     ],
     "quotes": [
      "Defaulted receivables are consumers\u2019 unpaid financial obligations to credit originators, including banks, credit unions, consumer finance companies and commercial retailers.",
-     "Servicing revenue consists primarily of fee-based income earned on accounts collected on behalf of others, primarily credit originators."
+     "We also provide debt servicing and other portfolio management services to credit originators for non-performing loans in Europe."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited MD&A. The filings call them business units, and the excerpt does not show formal segment reporting.",
-    "claim": "The business is organized into three units: MCM (United States), Cabot (Europe and the UK) and LAAP (Latin America and Asia-Pacific). LAAP has not been significant to consolidated results.",
+    "basis": "Stated in the 10-K and 10-Q MD&A. The items call these 'business units'; the excerpts do not say whether they are formal reporting segments.",
+    "claim": "The company reports three business units: MCM (United States), Cabot (Europe, including the UK) and LAAP (Latin America and Asia-Pacific). LAAP has not been significant to consolidated results, so the business rests on the U.S. and the UK/Europe.",
     "facts": [
-     "P4",
-     "P3"
+     "P3",
+     "P4"
     ],
     "quotes": [
      "To date, operating results from LAAP have not been significant to our total consolidated operating results."
@@ -445,8 +464,8 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-Q income statement",
-    "claim": "Revenue is mostly debt purchasing revenue. In Q3 2026 that was 525,457 of 544,541 total revenues (table in thousands). Servicing revenue was 17,474 and other revenues were 1,610.",
+    "basis": "Stated in the income statement; the shares are my reading of those lines.",
+    "claim": "Revenue is almost all debt purchasing revenue. In the third quarter it was 525,457 of total revenues of 544,541 (table in thousands). Servicing revenue was 17,474 and other revenues were 1,610 (table in thousands).",
     "facts": [
      "F2"
     ],
@@ -454,46 +473,36 @@
     "support": "supported"
    },
    {
-    "basis": "the accretion mechanism is stated in the 10-K. The link between the larger balance and higher revenue is inferred from the cited figures.",
-    "claim": "Portfolio revenue is the accretion of the discount on the receivable balance, roughly the balance times the effective interest rate. It rises with the size of the receivable portfolio balance, which depends on how much was purchased in recent years.",
+    "basis": "Mechanism stated in the 10-K MD&A; figures from the 10-Q income statement.",
+    "claim": "Debt purchasing revenue has two parts. Portfolio revenue is accretion on the portfolio balance at the effective interest rate, and it was 414,414 in the third quarter (table in thousands). Changes in recoveries reflect collections above or below forecast and revisions to expected future collections, and they were 111,043 (table in thousands).",
     "facts": [
      "P3",
-     "F1",
      "F2"
     ],
     "quotes": [
-     "Portfolio revenue, which is the accretion of the discount on the negative allowance due to the passage of time (generally the receivable portfolio balance multiplied by the EIR)"
+     "Portfolio revenue, which is the accretion of the discount on the negative allowance due to the passage of time (generally the receivable portfolio balance multiplied by the EIR), and"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-Q MD&A",
-    "claim": "Purchase volume is a key driver and is concentrated in the U.S. U.S. purchases were 309,953 in Q3 2026 against 261,140 a year earlier, and 998,024 for nine months against 894,770 (table in thousands). Europe purchases were 79,702 against 84,929 in the quarter.",
+    "basis": "Stated in the 10-Q MD&A; link to revenue inferred from the revenue mechanism in the 10-K.",
+    "claim": "The main volume driver is how much the company buys. Nine-month portfolio purchases were 1,196,311 against 1,081,019 a year earlier (table in thousands). U.S. purchases grew on robust supply and favorable pricing, while Europe is constrained by competitive pricing.",
     "facts": [
-     "P4"
+     "P4",
+     "F1"
     ],
     "quotes": [
-     "The majority of our deployments in the U.S. come from forward flow agreements, and the timing, contract duration, and volumes for each contract can fluctuate leading to variation when comparing to prior periods."
+     "The increases in portfolio purchases in the U.S. were driven by robust portfolio supply and pricing at favorable levels.",
+     "Pricing continues to remain competitive in our European footprint, constraining the amount of capital we choose to deploy in Europe."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-Q MD&A, with the counter-argument from the 10-K risk factors",
-    "claim": "Supply and pricing in the U.S. are described as favorable, though pricing in Q3 was slightly higher than in prior quarters. In Europe competitive pricing limits how much capital is deployed.",
+    "basis": "Collections and the stated causes are in the 10-Q MD&A; the link to changes in recoveries comes from the 10-K description.",
+    "claim": "Collections performance drives the revenue upside. Collections from purchased receivables were 753,845 in the third quarter against 663,018 a year earlier (table in thousands). The U.S. contributed 588,786 (table in thousands). Management attributes the U.S. gains to higher capital deployment and enhanced collection strategies.",
     "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "With market supply remaining elevated, pricing in the third quarter remained at favorable levels, although portfolio pricing was slightly higher compared to prior quarters.",
-     "In general, portfolio pricing remains competitive across our European footprint, constraining the amount of capital we elect to deploy in Europe."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 10-Q MD&A",
-    "claim": "Collections are what the revenue is built on. Total collections from purchased receivables were 753,845 in Q3 2026 against 663,018 a year earlier. The U.S. contributed 588,786 and Europe 164,084 (table in thousands).",
-    "facts": [
-     "P4"
+     "P4",
+     "P6"
     ],
     "quotes": [
      "The increases in collections in the United States were primarily a result of consistent increases in capital deployments and enhanced collection strategies in the United States in recent periods."
@@ -501,56 +510,20 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-K MD&A and the 10-Q income statement (amounts in thousands)",
-    "claim": "Changes in recoveries make reported revenue volatile. They were 208,771 for 2025 against (89,740) for 2024, and 244,898 for the first nine months of 2026 against 140,699.",
-    "facts": [
-     "P3",
-     "F2"
-    ],
-    "quotes": [
-     "Recoveries above or below forecast represent over and under-performance in the reporting period, respectively and are expected to vary from period to period."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "the mechanism is stated in the 10-K. The Q3 figures come from the 10-Q.",
-    "claim": "A large share of collections goes through the legal channel, and its cost is a main cost driver. Cost of legal collections was 100,400 in Q3 2026 against 80,010 a year earlier. U.S. legal collections were 219,444 against 170,545 (table in thousands).",
-    "facts": [
-     "F2",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "The increase in cost of legal collections during the year ended December 31, 2025, compared to the year ended December 31, 2024, was primarily due to increased legal placements in this channel in the United States."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 10-K risk factors",
-    "claim": "Part of revenue depends on winning court judgments against consumers, so changes in court practice or costs affect the business.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "We generate a significant portion of our revenue by collecting on judgments that are granted by courts in lawsuits filed against consumers."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 10-K MD&A for the annual driver. The Q3 figures are from the income statement.",
-    "claim": "Staff cost is the largest operating expense, and it rises with wages and collection performance. Salaries and employee benefits were 117,470 in Q3 2026 against 117,118 a year earlier (table in thousands).",
+    "basis": "Figures from the 10-Q income statement; cost drivers stated in the 10-K MD&A for the prior full year, applied here by inference.",
+    "claim": "Costs are mainly people and legal collection costs. In the third quarter, salaries and benefits were 117,470 and cost of legal collections was 100,400, out of total operating expenses of 313,936 (table in thousands). Legal collection costs grew faster than salaries.",
     "facts": [
      "F2",
      "P3"
     ],
     "quotes": [
-     "The increase in salaries and employee benefits during the year ended December 31, 2025, compared to the year ended December 31, 2024, was primarily driven by a general increase in wages and higher account manager compensation as a result of higher collection performance."
+     "As we increase our use of the legal channel for collections, our short-term margins may decrease as a result of an increase in upfront court costs and costs related to counterclaims."
     ],
-    "support": "supported"
+    "support": "quote_not_found"
    },
    {
-    "basis": "figures are stated. The funding role of debt is inferred from the balance sheet and the cash flow statement.",
-    "claim": "The business is largely debt-funded, and interest is a large cost. Borrowings were 4,237,800 against receivable portfolios, net of 4,763,412 and total assets of 5,682,707 at September 30, 2026 (table in thousands). Q3 interest expense was 72,299.",
+    "basis": "Figures stated in the statements; the funding reading is inferred from the financing and investing cash flows.",
+    "claim": "The business is funded largely with debt, so interest expense is the largest cost below operating income. Borrowings were 4,237,800 against total assets of 5,682,707 (table in thousands). Third-quarter interest expense was 72,299 against income from operations of 230,605 (table in thousands).",
     "facts": [
      "F1",
      "F2"
@@ -559,17 +532,8 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the cash flow statement. The explanation is inferred from the reconciliation lines.",
-    "claim": "Reported profit is above operating cash flow because changes in recoveries are non-cash. In the first nine months of 2026 net income was 274,255 and operating cash flow 159,630. Purchases of receivable portfolios were 1,187,072 and collections applied to portfolios were 1,004,448 (table in thousands).",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 10-K and the cash flow statement",
-    "claim": "Management lists capital priorities as portfolio purchases, share repurchases and possible M&A. Repurchases were 73,993 in the first nine months of 2026 (table in thousands).",
+    "basis": "Priorities stated in the 10-K; repurchase amount stated in the cash flow statement.",
+    "claim": "The company allocates capital to portfolio purchases first, then to share repurchases and possible acquisitions. It bought back stock worth 73,993 in the nine months (table in thousands).",
     "facts": [
      "P1",
      "F3"
@@ -580,22 +544,22 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items",
-    "claim": "Servicing revenue is a small, fee-based line from Europe and has been shrinking. It was 17,474 in Q3 2026 against 22,175 a year earlier (table in thousands).",
+    "basis": "Stated in the risk factors and 10-Q MD&A.",
+    "claim": "Part of the business is exposed to the British Pound, because Europe is reported in U.S. dollars. A weaker dollar lifted European collections by about $12.8 million in the nine months.",
     "facts": [
-     "F2",
-     "P3"
+     "P2",
+     "P4"
     ],
     "quotes": [
-     "We also provide debt servicing and other portfolio management services to credit originators for non-performing loans in Europe."
+     "Because we conduct some business in currencies other than U.S. dollars, primarily the British Pound, but report our financial results in U.S. dollars, we face exposure to fluctuations in currency exchange rates upon translation of these business results into U.S. dollars."
     ],
     "support": "supported"
    }
   ],
   "competitive_position": [
    {
-    "basis": "Stated by the company in P1 and P4; not independently evidenced.",
-    "claim": "Encore describes itself as a market leader in US portfolio purchasing and recovery through MCM, and as one of the largest credit management services providers in Europe and the UK through Cabot. These are its two primary operations. This is the company's own characterisation, not a measured market share.",
+    "basis": "Stated in the 10-K Item 1 and the 10-Q MD&A (self-description).",
+    "claim": "Management describes the company as a market leader in US portfolio purchasing and recovery (MCM) and one of the largest credit management services providers in Europe and the UK (Cabot). These are the two primary operations.",
     "facts": [
      "P1",
      "P4"
@@ -606,53 +570,53 @@
     "support": "supported"
    },
    {
+    "basis": "Stated in the 10-Q MD&A table and text.",
+    "claim": "US purchasing scale is growing. US portfolio purchases were $309,953 in the third quarter against $261,140 a year earlier, and $998,024 over nine months against $894,770 (table in thousands). Management attributes this to robust supply and favorable pricing, and most US deployments come from forward flow agreements.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "With market supply remaining elevated, pricing in the third quarter remained at favorable levels, although portfolio pricing was slightly higher compared to prior quarters."
+    ],
+    "support": "supported"
+   },
+   {
     "basis": "Stated in the 10-Q MD&A and the earnings release.",
-    "claim": "Collections show strong momentum. Q3 2026 collections from purchased receivables rose to $753.8 million, up 13.7%. Nine-month collections were $2,209.1 million, up 14.9%. US collections grew faster than Europe's: $588,786 versus $501,768 in Q3 for the US, and $164,084 versus $160,329 for Europe (tables in thousands).",
+    "claim": "Collections are growing, which is the main operating evidence of execution. Total collections from purchased receivables rose to $753.8 million in the third quarter from $663.0 million, an increase of 13.7%. US collections were 588,786 against 501,768 (table in thousands).",
     "facts": [
      "P4",
      "P6"
     ],
     "quotes": [
-     "Collections from purchased receivables increased by $90.8 million, or 13.7%, to $753.8 million during the three months ended September 30, 2026, as compared to $663.0 million during the three months ended September 30, 2025."
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "Stated in the 10-Q MD&A.",
-    "claim": "US purchasing supply is robust and pricing favorable, and Encore is deploying more capital there. Q3 US purchases were $309,953 versus $261,140 (table in thousands). Management says pricing was slightly higher than in prior quarters.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "With lending and charge-off rates remaining near recent peak levels, U.S. portfolio supply continues to be robust."
+     "Global collections up 14% to record $754 million"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated by management in the 10-K; effect on returns is inferred from the stated mechanism.",
-    "claim": "Encore attributes its advantage partly to data and analytics. It says success depends on an information and data advantage built on proprietary models. It credits new technologies and digital capabilities for US collections over-performance, which was concentrated in recent vintages.",
+    "basis": "Stated in the 10-K MD&A; the 10-K Item 1 and risk-factor text provide context.",
+    "claim": "Management credits technology, digital capability and analytics for collections outperforming forecast, which it presents as a differentiator. Collections beat forecast by $197.8 million in the latest fiscal year, mainly in the US, and the benefit was greatest for recent vintages.",
     "facts": [
-     "P1",
-     "P3"
+     "P3",
+     "P1"
     ],
     "quotes": [
-     "We believe that success in our business depends on our ability to establish and maintain an information and data advantage.",
      "The collections over-performance in the U.S. was driven by the deployment of new technologies, enhanced digital capabilities and continued operational innovation, which enabled us to reach more consumers, leading to more payments as well as a larger payer book."
     ],
     "support": "supported"
    },
    {
-    "basis": "Figures stated in F2; the dependence is inferred from the revenue lines.",
-    "claim": "Earnings lean on changes in recoveries, which are forecast revisions and over-performance rather than steady accretion. In Q3 2026 they were $111,043 against $63,636 a year earlier (table in thousands), within total revenues of $544,541. Portfolio revenue was $414,414.",
+    "basis": "Stated in the 10-Q income statement.",
+    "claim": "Third-quarter profitability improved. Income from operations was 230,605 on total revenues of 544,541, and net income was 124,013 against 74,660 a year earlier (table in thousands). Part of the revenue growth came from changes in recoveries, which were 111,043 against 63,636.",
     "facts": [
-     "F2"
+     "F2",
+     "P4"
     ],
     "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Management belief and statements in the 10-K and 10-Q; not independently verified.",
-    "claim": "Compliance credentials and scale are presented as a moat. MCM says it has certification from all major US issuers. Management believes smaller competitors face difficulties from regulatory pressure and rising capital costs, which favors larger participants.",
+    "basis": "Stated in the 10-K Item 1 and the 10-Q MD&A as management belief.",
+    "claim": "The company says its regulatory and compliance capability is a differentiator and that regulatory pressure favors scaled players. MCM is certified by all major US issuers that sell charged-off accounts to third parties. Management also says smaller competitors struggle with operating costs and the cost of capital.",
     "facts": [
      "P1",
      "P4"
@@ -664,32 +628,56 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-Q MD&A; the earnings release describes Cabot as a solid quarter.",
-    "claim": "Europe is a weaker part of the position. Cabot's Q3 purchases were $79,702 versus $84,929 a year earlier (table in thousands), and management says competitive pricing constrains capital deployment there. Cabot's Q3 collections were roughly flat to modestly higher.",
+    "basis": "Stated in the 10-Q MD&A.",
+    "claim": "Europe is a weaker, more constrained position than the US. Cabot purchases were 79,702 in the third quarter against 84,929, and pricing is competitive, which limits the capital deployed. Cabot collections still edged up to 164,084 from 160,329 (table in thousands).",
     "facts": [
-     "P4",
-     "P6"
+     "P4"
     ],
     "quotes": [
      "Pricing continues to remain competitive in our European footprint, constraining the amount of capital we choose to deploy in Europe."
     ],
-    "support": "number_not_found"
+    "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K risk factors; the 10-Q (P5) says there is no material change.",
-    "claim": "Intense competition for portfolios is a named threat. Bids are won mainly on price, and competitors may pay prices Encore finds uneconomic or have cheaper financing. That could force lower returns or lower volumes.",
+    "basis": "Stated in the 10-K risk factors; 10-Q Item 1A confirms no material change.",
+    "claim": "Threat: intense competition for portfolio purchases. Competitors may accept lower returns or have cheaper financing, which could force the company to buy at lower expected returns or lose volume. The latest 10-Q reports no material change to the risk factors.",
     "facts": [
+     "P2",
+     "P5"
+    ],
+    "quotes": [
+     "We face intense competition that could impair our ability to maintain or grow our purchasing volumes.",
+     "Some of our competitors may obtain alternative sources of financing at more favorable rates than those available to us"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures stated in the financial statements; the link to competitive position is inferred.",
+    "claim": "Threat: the capital structure is leveraged. Borrowings were 4,237,800 against total stockholders' equity of 1,078,682, and nine-month interest expense and a debt-extinguishment loss weigh on results (table in thousands). Third-quarter interest expense was 72,299, and the nine-month loss on extinguishment of debt was 30,533. Financing costs affect the company's ability to price and fund purchases.",
+    "facts": [
+     "F1",
+     "F2",
+     "P4"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures stated in the 10-Q; the margin link is stated in the 10-K risk factors.",
+    "claim": "Threat: the legal collections channel is costly and depends on the courts. Cost of legal collections rose to 100,400 in the third quarter from 80,010, and US legal collections were 219,444 against 170,545 (table in thousands). The 10-K warns that more use of this channel can lower short-term margins.",
+    "facts": [
+     "F2",
+     "P4",
      "P2"
     ],
     "quotes": [
-     "The charged-off receivables purchasing market is highly competitive.",
-     "Some of our competitors may obtain alternative sources of financing at more favorable rates than those available to us, the proceeds from which may be used to fund expansion and to increase the amount of charged-off receivables they purchase."
+     "As we increase our use of the legal channel for collections, our short-term margins may decrease as a result of an increase in upfront court costs and costs related to counter claims."
     ],
     "support": "supported"
    },
    {
     "basis": "Stated in the 10-K risk factors.",
-    "claim": "Seller concentration and forward flow terms are named supply threats. A few large sellers can account for a big share of purchases, and forward flow contracts can lock in prices above spot in falling markets. Terminating them may be possible only in limited circumstances.",
+    "claim": "Threat: purchasing may be concentrated among a few sellers. A significant share of purchases in a period may come from a small number of sellers, some under forward flow contracts, and a loss of volume could hurt purchasing.",
     "facts": [
      "P2"
     ],
@@ -699,100 +687,193 @@
     "support": "supported"
    },
    {
-    "basis": "Figures from the 10-Q and F2; the cost-pressure link is stated in the 10-K risk factors.",
-    "claim": "Collections increasingly run through the higher-cost legal channel, which is both an advantage in reach and a cost and dependence risk. US legal collections were $219,444 versus $170,545 in Q3 (table in thousands). Cost of legal collections was $100,400 versus $80,010 (table in thousands).",
-    "facts": [
-     "P2",
-     "P4",
-     "F2"
-    ],
-    "quotes": [
-     "A significant portion of our collections relies upon our success in individual lawsuits brought against consumers and our ability to collect on judgments in our favor."
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "Figures stated in the statements and the 8-K; the competitive link is inferred from the competitor-financing risk factor.",
-    "claim": "Leverage and funding cost are a structural exposure. Borrowings were $4,237,800 against stockholders' equity of $1,078,682 (table in thousands), and Q3 interest expense was $72,299. Encore refinanced during 2026, with a $30,533 loss on extinguishment of debt in the nine months. It called its 4.00% Convertible Senior Notes due 2029 for redemption.",
-    "facts": [
-     "F1",
-     "F2",
-     "F3",
-     "P8"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-K risk factors; the regulatory section is truncated in the packet.",
-    "claim": "Macroeconomic, bankruptcy and regulatory conditions are named threats to collectability and operations. Consumer financial stress, rising bankruptcy filings and expanding regulation could reduce collections or raise costs.",
+    "basis": "Stated in the 10-K risk factors; the counter is in the 10-Q MD&A.",
+    "claim": "Threats: regulation and the macro environment. The 10-K says laws and regulations governing the business have increased and may continue to increase. It also says the business model may be uniquely vulnerable to a recession, which can raise bankruptcy filings and lower collections on unsecured receivables.",
     "facts": [
      "P2"
     ],
     "quotes": [
-     "Our business, financial condition and operating results may be adversely affected if consumer bankruptcy filings increase or if bankruptcy laws change.",
-     "Our business is subject to extensive laws and regulations, which have increased and may continue to increase."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the earnings release; it shows management expectations only.",
-    "claim": "Management is confident enough to raise 2026 guidance, which supports the current momentum. Global collections are now expected at $2.90 billion to $2.95 billion, and EPS at $15.50 to $16.00.",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "Given the strength and momentum of our business, we are raising our full-year 2026 guidance."
+     "Our business is subject to extensive laws and regulations, which have increased and may continue to increase.",
+     "Our business model may be uniquely vulnerable to an economic recession, which typically results in an increase in the amount of defaulted consumer receivables, thereby contributing to an increase in the amount of personal bankruptcy filings."
     ],
     "support": "supported"
    }
   ],
   "financial_health": [
    {
-    "basis": "Stated in the balance sheet (F1) and the earnings release VIE note (P6). The point about earmarked cash comes from the P6 note. How much of the 158,425 is freely available is inferred and not stated.",
-    "claim": "Cash on hand is small relative to the balance sheet: cash and cash equivalents were 158,425 at Sep 30, 2026 against 156,784 at Dec 31, 2025 (table in thousands), within total assets of 5,682,707. Of the cash, 48,558 sits in consolidated variable interest entities.",
+    "basis": "stated in the balance sheet; the inference about reliance on collections and financing is inferred from the balance sheet and cash flow statement",
+    "claim": "Liquidity is thin on the balance sheet. Cash was 158,425 (table in thousands) at the latest quarter-end, almost unchanged from 156,784 at year-end. Of that cash, 48,558 sits in consolidated variable interest entities. The filing says assets in those entities can mostly only be used to settle their own obligations.",
     "facts": [
      "F1",
      "P6"
     ],
     "quotes": [
-     "Most assets in the table below include those assets that can only be used to settle obligations of consolidated VIEs."
+     "Cash and cash equivalents | $ 158,425 | $ 156,784"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated figures from the balance sheet (F1). The point that borrowings grew faster than equity is inferred from the printed figures without computing a ratio.",
-    "claim": "Leverage is high and rising. Borrowings were 4,237,800 at Sep 30, 2026 versus 4,001,293 at Dec 31, 2025, and total liabilities were 4,604,025 against stockholders' equity of 1,078,682 (table in thousands). Of the borrowings, 784,567 sit in consolidated VIEs.",
+    "basis": "stated in the balance sheet; the funding link is inferred",
+    "claim": "Leverage is high and rose over the nine months. Borrowings were 4,237,800 (table in thousands), up from 4,001,293 at year-end. Total liabilities were 4,604,025 against total stockholders' equity of 1,078,682, and total assets were 5,682,707. Receivable portfolios, net, of 4,763,412 were the largest asset and exceeded borrowings.",
     "facts": [
      "F1"
     ],
-    "quotes": [],
+    "quotes": [
+     "Borrowings | 4,237,800 | 4,001,293"
+    ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K Item 1 (P1). The repurchase figure is from the cash flow statement (F3).",
-    "claim": "The company's own stated leverage policy ties capital allocation to a target leverage range, but the range itself is not given in the cited text.",
+    "basis": "stated in the VIE table and the release note",
+    "claim": "Part of the debt is held in consolidated variable interest entities. Their borrowings were 784,567 (table in thousands), against receivable portfolios of 1,281,675 in those entities. The company states that the liabilities shown exclude amounts where creditors have recourse to the general credit of the company.",
     "facts": [
-     "P1"
+     "F1",
+     "P6"
     ],
     "quotes": [
-     "Depending on our relative leverage and a number of other factors, we may apply excess cash toward reducing our debt or, in circumstances in which we are operating within our target leverage range or below the lower end of our target leverage range, we may allocate capital toward share repurchases."
+     "The liabilities exclude amounts where creditors or beneficial interest holders have recourse to the general credit of the Company."
     ],
     "support": "supported"
    },
    {
-    "basis": "Figures are stated in F2 and F3. The explanation of why the two measures differ is inferred from the cash flow line items and the 10-K description of changes in recoveries.",
-    "claim": "Operating cash flow was 159,630 for the nine months to Sep 30, 2026 versus 136,388 a year earlier, while net income was 274,255 versus 180,177 (table in thousands). Operating cash flow is much smaller than net income, partly because the 244,898 of changes in recoveries included in revenue is deducted as a non-cash item.",
+    "basis": "stated in the income and cash flow statements; the comparison of operating income with interest is inferred",
+    "claim": "Earnings cover interest comfortably on an operating basis. Third-quarter income from operations was 230,605 (table in thousands) against interest expense of 72,299. Over nine months, income from operations was 601,499 against interest expense of 219,256, and cash paid for interest was 183,459. Interest expense in the third quarter was slightly below the prior-year 74,242 even though borrowings rose.",
+    "facts": [
+     "F2",
+     "F3"
+    ],
+    "quotes": [
+     "Interest expense | (72,299) | (74,242) | (219,256) | (218,715)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the earnings release reconciliation",
+    "claim": "Adjusted EBITDA, a non-GAAP measure, was 644,320 (table in thousands) for nine months, up from 489,449. It was 245,171 in the third quarter against 184,756. Management says it uses the measure as an indicator of the ability to generate cash collections in excess of operating expenses.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Adjusted EBITDA | $245,171 | $184,756 | $644,320 | $489,449"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cash flow statement; the explanation of the gap is inferred from the line items and the annual MD&A definition of changes in recoveries",
+    "claim": "Reported cash generation is much lower than reported profit. Net cash provided by operating activities was 159,630 (table in thousands) for nine months, up from 136,388. Net income was 274,255. The gap arises mainly because changes in recoveries of 244,898 (up from 140,699) are subtracted as non-cash revenue.",
     "facts": [
      "F3",
      "F2"
     ],
-    "quotes": [],
+    "quotes": [
+     "Net cash provided by operating activities | 159,630 | 136,388"
+    ],
     "support": "supported"
    },
    {
-    "basis": "Stated in F2 and the MD&A tables (P3, P4). The point that the item is estimate-driven rests on the 10-K definition quoted.",
-    "claim": "Earnings quality is helped by collections, but a large part of recent profit is estimate-driven. Changes in recoveries were 244,898 over nine months versus 140,699 a year earlier and 111,043 in the quarter versus 63,636, against total revenues of 1,511,824 for the nine months (table in thousands).",
+    "basis": "stated in the MD&A and release tables",
+    "claim": "Collections are the main cash source and are growing. Collections from purchased receivables were 2,209,123 (table in thousands) for nine months against 1,922,810, and third-quarter collections of 753,845 were a record. The portion applied to portfolio balances was 1,004,448 in the cash flow statement, so most collections are recognised as debt purchasing revenue rather than returned as principal.",
+    "facts": [
+     "P4",
+     "P6",
+     "F3"
+    ],
+    "quotes": [
+     "Collections from purchased receivables increased by $286.3 million, or 14.9%, to $2,209.1 million during the nine months ended September 30, 2026"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cash flow statement; the funding conclusion is inferred",
+    "claim": "Portfolio purchases absorb more cash than collections return against the balance. Purchases of receivable portfolios were 1,187,072 (table in thousands) against collections applied to receivable portfolios of 1,004,448, so net cash used in investing was 175,638. Operating cash flow of 159,630 was not enough to cover that investing outflow and 73,993 of share repurchases.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Purchases of receivable portfolios, net of put-backs | (1,187,072) | (1,066,223)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cash flow statement and income statement; the interpretation as refinancing is inferred from the line items",
+    "claim": "The company refinanced heavily during the nine months. It raised 1,128,676 (table in thousands) of senior secured notes and repaid 983,540 of senior secured notes. It also paid 367,855 to settle convertible senior notes, received 31,780 from convertible hedge instruments, drew 1,297,830 on credit facilities and repaid 946,236. This produced a loss on extinguishment of debt of 30,533 and refinancing costs of 39,830.",
+    "facts": [
+     "P6",
+     "F3",
+     "F2"
+    ],
+    "quotes": [
+     "Payments to settle convertible senior notes | (367,855) | \u2014"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K business section; the buyback figures are stated in the cash flow and balance sheet",
+    "claim": "Management states how it intends to manage the balance sheet and meet its debt. Excess cash may be applied to reducing debt or, within target leverage, to share repurchases. The company says its global funding structure enhances access to capital markets. It repurchased 73,993 (table in thousands) of stock in nine months, up from 35,329, and shares outstanding fell to 20,942 from 21,688.",
+    "facts": [
+     "P1",
+     "F3",
+     "F1"
+    ],
+    "quotes": [
+     "we may apply excess cash toward reducing our debt",
+     "we believe our global funding structure enhances access to capital markets and provides us with financial flexibility"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the release; the link to repayment capacity is inferred",
+    "claim": "Estimated remaining collections of 10,451,677 (in thousands) at the latest quarter-end, up from 9,489,772 a year earlier, point to a large pool of expected future cash that is the main source for repaying debt. The same expected recoveries underlie the 4,763,412 portfolio asset.",
+    "facts": [
+     "P6",
+     "F1"
+    ],
+    "quotes": [
+     "Estimated Remaining Collections (ERC) | $10,451,677 | $9,489,772 | 10%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated by management in the release; the implication for funding needs is inferred",
+    "claim": "The company has raised its full-year guidance for capital deployment and collections. It now expects portfolio purchases of $1.50 billion to $1.55 billion and collections of $2.90 billion to $2.95 billion, so purchases will keep needing funding. The latest 10-Q states no material change to the annual report's risk factors.",
+    "facts": [
+     "P6",
+     "P5"
+    ],
+    "quotes": [
+     "There is no material change in the information reported under \u201cPart I-Item 1A-Risk Factors\u201d in our Annual Report on Form 10-K for the fiscal year ended December 31, 2025."
+    ],
+    "support": "supported"
+   }
+  ],
+  "growth_thesis": [
+   {
+    "basis": "Stated in the 10-Q MD&A (purchases table and supply and pricing text). The conditions are inferred from that text.",
+    "claim": "Growth driver 1: U.S. portfolio purchasing. U.S. purchases were $309,953 (table in thousands) in the third quarter, against $261,140 (table in thousands) a year earlier. Continuing requires robust U.S. portfolio supply at favorable pricing.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "With lending and charge-off rates remaining near recent peak levels, U.S. portfolio supply continues to be robust."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "The statements are stated in the filings. The extension to the latest quarter is inferred from the balance and revenue figures.",
+    "claim": "Growth driver 2: a larger receivable portfolio balance lifts portfolio revenue. Receivable portfolios, net were 4,763,412 (table in thousands) against 4,371,532 at the prior year-end, and third-quarter portfolio revenue was 414,414 against 370,126. Continuing requires purchases to keep adding to the balance faster than collections run it off.",
+    "facts": [
+     "F1",
+     "F2",
+     "P3"
+    ],
+    "quotes": [
+     "a higher portfolio basis (i.e. a higher receivable portfolios balance) in the U.S."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "The figures and the variability statement are stated in the filings. Whether the over-performance continues is not stated.",
+    "claim": "Growth driver 3: collections running ahead of forecast. Changes in recoveries added 111,043 (table in thousands) to third-quarter revenue against 63,636 a year earlier. Continuing requires collections to keep beating forecasts or forecasts to be raised without later reversal.",
     "facts": [
      "F2",
      "P3"
@@ -800,67 +881,227 @@
     "quotes": [
      "Recoveries above or below forecast represent over and under-performance in the reporting period, respectively and are expected to vary from period to period."
     ],
-    "support": "supported"
+    "support": "number_not_listed"
    },
    {
-    "basis": "Stated in the earnings release (P6) and the income statement (F2).",
-    "claim": "Non-GAAP Adjusted EBITDA was 644,320 for the nine months versus 489,449 a year earlier, and 245,171 in the third quarter versus 184,756 (table in thousands). Operating income was 601,499 versus 453,254, and interest expense was 219,256 versus 218,715.",
-    "facts": [
-     "P6",
-     "F2"
-    ],
-    "quotes": [
-     "Adjusted EBITDA has not been prepared in accordance with GAAP and should not be considered as an alternative to, or more meaningful than, net income and net income per share as indicators of the Company\u2019s operating performance."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated line items in F3. The reading of the funding gap is inferred from those lines.",
-    "claim": "The company reinvests more than it collects against principal and funds the gap with debt. It purchased receivable portfolios of (1,187,072) while collections applied to receivable portfolios were 1,004,448, and cash paid for interest was 183,459 (table in thousands).",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in F2 and F3. The reading of this as a refinancing is inferred from the matched issuance and repayment lines and the extinguishment loss.",
-    "claim": "In the nine months to Sep 30, 2026 the company refinanced a large amount of debt: proceeds from senior secured notes were 1,128,676 against repayments of 983,540, and credit facility proceeds were 1,297,830 against repayments of 946,236 (table in thousands). The refinancing carried a loss on extinguishment of debt of (30,533) and refinancing costs of (39,830).",
-    "facts": [
-     "F3",
-     "F2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Redemption terms and the estimate are stated in P8. The settlement amounts are stated in F3 and P6. Linking the cash flow line to this redemption is inferred.",
-    "claim": "The 4.00% Convertible Senior Notes due 2029 were called for full redemption in the quarter just reported, with conversions to be settled in cash, so the convertible debt was met from cash and financing rather than left to its 2029 maturity. The company estimated roughly $332.5 million of cash settlement, and the cash flow statement shows payments to settle convertible senior notes of (367,855) and proceeds from convertible hedge instruments of 31,780 (table in thousands).",
-    "facts": [
-     "P8",
-     "P6",
-     "F3"
-    ],
-    "quotes": [
-     "Notes that are converted after they are called for Redemption will be settled in cash."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the MD&A table (P4) and the earnings release (P6). Linking them to debt service is inferred.",
-    "claim": "How the remaining debt can be met rests on collections. Collections from purchased receivables were 753,845 in the third quarter and 2,209,123 for nine months (table in thousands), and estimated remaining collections were 10,451,677 against 9,489,772 a year earlier.",
+    "basis": "Stated by management in the earnings release and MD&A. Sustainability is inferred and not stated.",
+    "claim": "Growth driver 4: U.S. collections execution. U.S. collections were 588,786 (table in thousands) in the third quarter against 501,768, which management links to new technologies and digital capabilities. Continuing requires those capabilities to keep lifting liquidation, supported by ongoing purchases.",
     "facts": [
      "P4",
      "P6"
     ],
-    "quotes": [],
+    "quotes": [
+     "the deployment of new technologies, enhanced digital capabilities and continued operational innovation"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Figures are from the income statement. The leverage reading is inferred.",
+    "claim": "Condition for earnings growth: revenue must keep outgrowing operating costs. Third-quarter total revenues were 544,541 (table in thousands) against 460,353, while total operating expenses were 313,936 against 287,175. Income from operations was 230,605 against 173,178. This holds only if cost lines such as legal collections do not outpace revenue.",
+    "facts": [
+     "F2",
+     "P3"
+    ],
+    "quotes": [
+     "was primarily due to increased legal placements in this channel in the United States"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Balance sheet and cash flow figures are stated. The dependence on funding is inferred from them.",
+    "claim": "Condition: access to funding. Borrowings rose to 4,237,800 (table in thousands) from 4,001,293, and purchases of receivable portfolios were 1,187,072 against collections applied of 1,004,448. Growth is therefore partly debt-funded and needs continued access to credit facilities and notes on acceptable terms.",
+    "facts": [
+     "F1",
+     "F3",
+     "P3"
+    ],
+    "quotes": [
+     "Depending on the capital markets, we may consider additional financings to refinance debt or fund our operations and any potential acquisitions."
+    ],
+    "support": "quote_not_found"
+   },
+   {
+    "basis": "Repurchase and share figures are stated. The earnings-per-share effect is inferred.",
+    "claim": "Per-share growth driver: share repurchases. Repurchase and retirement of common stock was 73,993 (table in thousands) in nine months against 35,329, and diluted weighted shares were 22,255 in the third quarter against 23,520. Continuing requires cash generation and leverage that allow buybacks.",
+    "facts": [
+     "F2",
+     "F3",
+     "P1"
+    ],
+    "quotes": [
+     "we may allocate capital toward share repurchases"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A.",
+    "claim": "Europe is a smaller, slower contributor. Cabot collections were 164,084 (table in thousands) against 160,329, while Cabot purchases fell to 79,702 from 84,929. Management says competitive pricing constrains European deployment.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Pricing continues to remain competitive in our European footprint, constraining the amount of capital we choose to deploy in Europe."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the earnings release CEO commentary.",
+    "claim": "Management expects growth to continue and has raised full-year guidance, with global collections guided between $2.90 billion and $2.95 billion. This is a management expectation, not a result, and rests on the U.S. supply, pricing and collections conditions above.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "we are raising our full-year 2026 guidance"
+    ],
     "support": "supported"
    }
   ],
-  "growth_thesis": [
+  "material_events": [
    {
-    "basis": "Stated in P4 (purchases table and explanation); the condition is inferred from P4 and the 10-K risk factors.",
-    "claim": "U.S. portfolio purchasing is the first driver. Third-quarter U.S. purchases were $309,953 (table in thousands), against $261,140 a year earlier. Management attributes the rise to robust supply and favorable pricing. For this to continue, issuer supply must stay elevated and portfolio pricing must stay at levels that allow acceptable returns.",
+    "basis": "stated in the financial statements; the exact date and terms of the transactions are not given in the cited items",
+    "claim": "During the nine months ended Sep. 30, 2026 the company refinanced debt and booked a loss on extinguishment of debt of 30,533 (table in thousands). The cash flow statement shows proceeds from senior secured notes of 1,128,676 and repayment of senior secured notes of 983,540 (table in thousands), and a payment to settle convertible senior notes.",
+    "facts": [
+     "F2",
+     "F3"
+    ],
+    "quotes": [
+     "Loss on extinguishment of debt | 0 | 0 | (30,533) | 0",
+     "Proceeds from senior secured notes | 1,128,676 | 0"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 8-K Item 2.02 earnings release (Exhibit 99.1)",
+    "claim": "With its third quarter results the company raised its full-year guidance. It now expects EPS in a range of $15.50 to $16.00 per share, and it raised its purchases and collections ranges.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Additionally, we now expect our EPS in 2026 to be in a range between $15.50 and $16.00 per share, an increase of over 40% compared to 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 8-K Item 5.02",
+    "claim": "The Board increased its size from 8 to 9 directors and appointed Robert Beck, determined to be independent, to the Audit and Risk Committees.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "increased the size of the Board from 8 directors to 9 directors and appointed Robert Beck as a director of the Company effective August 19, 2026"
+    ],
+    "support": "supported"
+   }
+  ],
+  "risks": [
+   {
+    "basis": "Inferred from the balance sheet, income statement and cash flow statement; the filings do not name a specific liquidity threat in the visible text.",
+    "claim": "Balance-sheet leverage and refinancing dependence: borrowings of 4,237,800 (table in thousands) against total stockholders' equity of 1,078,682 (table in thousands), cash of 158,425 (table in thousands), and nine-month interest expense of 219,256 (table in thousands). The company also refinanced during 2026 and recorded a loss on extinguishment of debt.",
+    "facts": [
+     "F1",
+     "F2",
+     "F3"
+    ],
+    "quotes": [
+     "Borrowings | 4,237,800 | 4,001,293"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the risk factor and MD&A text; the link to Q3 2026 magnitude is inferred from the income statement.",
+    "claim": "Reported earnings lean on 'changes in recoveries', which depend on management's cash-flow forecasts. These were 111,043 (table in thousands) in Q3 2026, or 20.4% of revenues, versus 63,636 (table in thousands) a year earlier. In 2024 the company recorded $167.9 million of net negative change in expected future recoveries, so the line can reverse.",
+    "facts": [
+     "F2",
+     "P2",
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "If we are not able to achieve the levels of forecasted collections, our revenues will be reduced or we may be required to record a charge, which may adversely affect our business, financial condition and operating results.",
+     "We reassess the forecasts of expected lifetime recoveries each quarter by considering, among other factors, historical and current collection performance, changes in consumer behaviors, and the macroeconomic environment."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Guidance is stated in the earnings release; the dependency on collections and forecast assumptions is inferred.",
+    "claim": "The company raised full-year 2026 guidance to EPS of $15.50 to $16.00, an increase of over 40% on 2025. The guidance relies on continued collections strength and on the volatile changes-in-recoveries line, so a shortfall could force a cut.",
+    "facts": [
+     "P6",
+     "F2"
+    ],
+    "quotes": [
+     "Additionally, we now expect our EPS in 2026 to be in a range between $15.50 and $16.00 per share, an increase of over 40% compared to 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Cost increase is stated in the income statement; the margin mechanism is stated in the risk factor.",
+    "claim": "Legal-collections costs are rising faster than the rest of the cost base. Cost of legal collections was 100,400 (table in thousands) in Q3 2026 versus 80,010 (table in thousands), and 286,220 (table in thousands) for nine months versus 227,672 (table in thousands). Court-cost-driven margin pressure and regulatory or court changes could squeeze margins.",
+    "facts": [
+     "F2",
+     "P2"
+    ],
+    "quotes": [
+     "As we increase our use of the legal channel for collections, our short-term margins may decrease as a result of an increase in upfront court costs and costs related to counter claims."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A and 10-K risk factors; magnitude of any effect is not given.",
+    "claim": "US purchasing conditions could become less favorable. Management said Q3 portfolio pricing was slightly higher than in prior quarters, and the company expects continued strong supply. Higher prices or more competition would lower returns on new purchases or limit volume.",
+    "facts": [
+     "P4",
+     "P2",
+     "P6"
+    ],
+    "quotes": [
+     "With market supply remaining elevated, pricing in the third quarter remained at favorable levels, although portfolio pricing was slightly higher compared to prior quarters."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The risk is stated in the 10-K risk factors; whether it is currently elevated is not shown in the evidence.",
+    "claim": "Purchases may be concentrated with a few sellers, many under forward flow contracts. Losing a major seller or contract would hurt purchase volume and timing.",
+    "facts": [
+     "P2",
+     "P4"
+    ],
+    "quotes": [
+     "A significant portion of our portfolio purchases during any period may be concentrated with a small number of sellers, which could adversely affect our volume and timing of purchases."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated as a general risk factor; the detailed regulatory section of the risk factors was cut from the packet.",
+    "claim": "The business operates under extensive debt-collection laws in the US and Europe. These have increased and may continue to increase, and changes in rules, enforcement or court practice could raise costs or restrict collection methods.",
+    "facts": [
+     "P2",
+     "P1",
+     "P5"
+    ],
+    "quotes": [
+     "Our business is subject to extensive laws and regulations, which have increased and may continue to increase."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K risk factors; no current deterioration is shown in the evidence.",
+    "claim": "The model is exposed to a consumer or economic downturn. The 10-K says the business may be uniquely vulnerable to a recession and higher bankruptcy filings, which could reduce collections on unsecured defaulted receivables.",
+    "facts": [
+     "P2",
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "Our business model may be uniquely vulnerable to an economic recession, which typically results in an increase in the amount of defaulted consumer receivables, thereby contributing to an increase in the amount of personal bankruptcy filings."
+    ],
+    "support": "supported"
+   }
+  ],
+  "thesis_change": [
+   {
+    "basis": "Stated in the 10-Q MD&A; no later item exists.",
+    "claim": "No evidence became effective after the earlier analysis. The Q3 10-Q still shows U.S. purchases of $309,953 (table in thousands) against $261,140, attributed to robust supply and favorable pricing.",
     "facts": [
      "P4",
      "P6"
@@ -871,74 +1112,65 @@
     "support": "supported"
    },
    {
-    "basis": "Balance and revenue figures are stated in F1, F2 and P4. The mechanism is stated in P3. The sustaining condition is inferred.",
-    "claim": "A larger receivable portfolio base lifts portfolio revenue. Receivable portfolios, net rose to 4,763,412 (table in thousands) from 4,371,532 at year-end. Third-quarter portfolio revenue was $414,414 against $370,126. This continues only if purchases keep adding to the balance faster than collections run it off and the effective interest rate on new purchases holds up.",
+    "basis": "Stated in the balance sheet and income statement.",
+    "claim": "Nothing newer alters this point. Receivable portfolios, net were 4,763,412 (table in thousands) against 4,371,532 at year-end, and Q3 portfolio revenue was $414,414 against $370,126.",
     "facts": [
      "F1",
      "F2",
-     "P3",
      "P4"
     ],
-    "quotes": [
-     "The increase in revenue recognized from portfolio basis during the year ended December 31, 2025, as compared to the year ended December 31, 2024, was primarily due to a higher portfolio basis (i.e. a higher receivable portfolios balance) in the U.S. driven by a consistent higher volume of purchases in recent years."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Stated in P3 and P4; that the effect depends on continued over-performance is inferred from P3's statement that such amounts vary.",
-    "claim": "Collections growth and recoveries above forecast are a second driver. Third-quarter collections were $753,845 against $663,018, and changes in recoveries were $111,043 against $63,636. The 10-K attributes over-performance to new technologies and digital capabilities that reach more consumers.",
+    "basis": "Stated in the 10-Q and the 10-K MD&A.",
+    "claim": "Nothing newer alters this point. Q3 collections were $753,845 against $663,018, and changes in recoveries were 111,043 (table in thousands) against 63,636.",
     "facts": [
-     "P3",
      "P4",
-     "F2"
+     "F2",
+     "P3"
     ],
-    "quotes": [
-     "The collections over-performance in the U.S. was driven by the deployment of new technologies, enhanced digital capabilities and continued operational innovation, which enabled us to reach more consumers, leading to more payments as well as a larger payer book."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Figures are stated in F2; the condition is inferred from F2 and the risk factor in P2.",
-    "claim": "Operating leverage supports profit growth, and it depends on costs growing more slowly than revenue. Third-quarter total revenues were 544,541 (table in thousands) against 460,353, while total operating expenses were 313,936 against 287,175. Cost of legal collections rose to 100,400 from 80,010. For the margin gain to continue, legal-channel costs must not outrun the collections they generate.",
+    "basis": "Stated in the income statement.",
+    "claim": "Nothing newer alters this point. Q3 total revenues were 544,541 (table in thousands) against 460,353, total operating expenses were 313,936 against 287,175, and cost of legal collections was 100,400 against 80,010.",
     "facts": [
      "F2",
      "P2"
     ],
-    "quotes": [
-     "As we increase our use of the legal channel for collections, our short-term margins may decrease as a result of an increase in upfront court costs and costs related to counter claims."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Figures are stated in F1, F3 and P4; the dependence on funding is inferred from the balance sheet and cash flow pattern and P1's stated strategy.",
-    "claim": "Debt funding access is a condition for the growth. Borrowings were 4,237,800 (table in thousands) against 4,001,293 at year-end. Nine-month purchases were $1,196,311, while net cash provided by operating activities was 159,630. Continued purchasing therefore depends on refinancing and borrowing on acceptable terms.",
+    "basis": "Stated in the balance sheet, cash flow statement and 10-Q.",
+    "claim": "Nothing newer alters this point. Borrowings were 4,237,800 (table in thousands) against 4,001,293 at year-end. Nine-month purchases were $1,196,311, while operating cash flow was 159,630.",
     "facts": [
      "F1",
      "F3",
      "P4",
      "P1"
     ],
-    "quotes": [
-     "Depending on the capital markets, we may consider additional financings to refinance debt or fund our operations and any potential acquisitions."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Share counts, EPS and repurchase amounts are stated in F2 and P6; the leverage condition is stated in P1.",
-    "claim": "Share repurchases add to per-share growth. Diluted weighted shares fell to 22,255 (table in thousands) from 23,520 in the third quarter, and diluted EPS was $5.57 against $3.17. The company repurchased approximately $27 million in the quarter and approximately $73 million over nine months. For this to continue, leverage must stay within or below the target range and excess cash must not be needed elsewhere.",
+    "basis": "Stated in the income statement and earnings release.",
+    "claim": "Nothing newer alters this point. Q3 diluted weighted shares were 22,255 (table in thousands) against 23,520, and diluted EPS was $5.57 against $3.17. The company repurchased approximately $27 million in the quarter and approximately $73 million over nine months.",
     "facts": [
      "F2",
      "P6",
      "P1"
     ],
     "quotes": [
-     "we may allocate capital toward share repurchases"
+     "In the third quarter, the company repurchased approximately $27 million of its shares of common stock, bringing total repurchases through the first nine months of 2026 to approximately $73 million."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in P6; the conditions are inferred.",
-    "claim": "Management has raised full-year guidance on the strength of the above drivers. It now expects global purchases between $1.50 billion and $1.55 billion, collections between $2.90 billion and $2.95 billion, and EPS between $15.50 and $16.00. This holds only if U.S. supply, pricing and collections performance persist through year-end.",
+    "basis": "Stated in the earnings release.",
+    "claim": "Nothing newer alters this point. The Q3 release raised 2026 guidance to purchases of $1.50 billion to $1.55 billion, collections of $2.90 billion to $2.95 billion, and EPS of $15.50 to $16.00.",
     "facts": [
      "P6"
     ],
@@ -948,128 +1180,56 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in P4 and P6.",
-    "claim": "Europe is a smaller and less certain contributor. Third-quarter European purchases were $79,702 (table in thousands) against $84,929, and collections were 164,084 against 160,329. Growth there depends on pricing and spot or forward flow timing that the company says constrain its deployment.",
-    "facts": [
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "Pricing continues to remain competitive in our European footprint, constraining the amount of capital we choose to deploy in Europe."
-    ],
-    "support": "number_not_found"
-   }
-  ],
-  "material_events": [
-   {
-    "basis": "The notice is stated in the 8-K. Settlement is inferred from the cash flow statement line item.",
-    "claim": "Encore issued a notice calling all outstanding 4.00% Convertible Senior Notes due 2029 for redemption. The nine-month cash flow statement shows a payment to settle convertible senior notes of 367,855 (table in thousands).",
-    "facts": [
-     "P8",
-     "F3"
-    ],
-    "quotes": [
-     "On July 22, 2026, the Company issued a notice (the \u201cRedemption Notice\u201d) to holders of the Company\u2019s 4.00% Convertible Senior Notes due 2029 (the \u201cNotes\u201d) calling for redemption (the \u201cRedemption\u201d) of all outstanding Notes.",
-     "Payments to settle convertible senior notes | 367,855 | 0"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Inferred from cash flow statement line items; no narrative text in the packet describes the transaction.",
-    "claim": "In the nine months ended September 30, 2026 the company shows a debt refinancing. It took in 1,128,676 from senior secured notes and repaid 983,540 of senior secured notes (table in thousands), and it recorded a loss on extinguishment of debt of 30,533 (table in thousands).",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [
-     "Proceeds from senior secured notes | 1,128,676 | 0",
-     "Repayment of senior secured notes | (983,540) | 0",
-     "Loss on extinguishment of debt | 30,533 | 0"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 8-K earnings release.",
-    "claim": "In its third quarter earnings release the company raised its full-year 2026 guidance for portfolio purchases, collections and EPS. The new EPS range is $15.50 to $16.00 per share.",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "Given the strength and momentum of our business, we are raising our full-year 2026 guidance."
-    ],
-    "support": "supported"
-   }
-  ],
-  "risks": [
-   {
-    "basis": "inferred from the balance sheet and cash flow statement; the filings excerpted here do not state a liquidity warning",
-    "claim": "Borrowings rose to 4,237,800 (table in thousands) at Sep. 30, 2026 from 4,001,293 at Dec. 31, 2025, against stockholders' equity of 1,078,682 and cash of 158,425. The company's funding and refinancing needs are therefore large relative to its cash.",
+    "basis": "Stated in the balance sheet.",
+    "claim": "Nothing newer alters this point. Borrowings were 4,237,800 (table in thousands) at Sep. 30, 2026 against 4,001,293 at Dec. 31, 2025, with stockholders' equity of 1,078,682 and cash of 158,425.",
     "facts": [
      "F1",
      "F3",
      "P1"
     ],
-    "quotes": [
-     "We are focused on strengthening our balance sheet while delivering strong financial and operational results."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-K risk factor and MD&A; the link to Q3 2026 revenue mix is inferred from the income statement",
-    "claim": "A large share of earnings growth rests on changes in recoveries. These were 111,043 (table in thousands) of 525,457 total debt purchasing revenue in Q3 2026, versus 63,636 a year earlier. If collections over-performance reverses, revenue and earnings would fall.",
+    "basis": "Stated in the income statement.",
+    "claim": "Nothing newer alters this point. Changes in recoveries were 111,043 (table in thousands) of 525,457 total debt purchasing revenue in Q3 2026, against 63,636 a year earlier.",
     "facts": [
      "F2",
      "P2",
      "P3"
     ],
-    "quotes": [
-     "We may not be able to achieve the collections forecasted by our models.",
-     "We recorded $167.9 million in net negative change in expected future recoveries during the year ended December 31, 2024."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-K risk factor; the quarterly cost trend is read from the income statement",
-    "claim": "Cost of legal collections rose to 100,400 (table in thousands) in Q3 2026 from 80,010 a year earlier as the legal channel was used more. Rising court costs could compress margins.",
+    "basis": "Stated in the income statement and the 10-K MD&A.",
+    "claim": "Nothing newer alters this point. Cost of legal collections was 100,400 (table in thousands) in Q3 2026 against 80,010.",
     "facts": [
      "F2",
      "P2",
      "P3"
     ],
-    "quotes": [
-     "As we increase our use of the legal channel for collections, our short-term margins may decrease as a result of an increase in upfront court costs and costs related to counter claims."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-Q MD&A and the 10-K risk factors; the effect on returns is stated generally, not quantified",
-    "claim": "Portfolio pricing in the U.S. was slightly higher in Q3 2026 than in prior quarters. Higher prices or competition could lower returns on new purchases, which are central to growth.",
+    "basis": "Stated in the 10-Q.",
+    "claim": "Nothing newer alters this point. The 10-Q says U.S. portfolio pricing in the third quarter was slightly higher than in prior quarters.",
     "facts": [
      "P4",
      "P2"
     ],
     "quotes": [
-     "With market supply remaining elevated, pricing in the third quarter remained at favorable levels, although portfolio pricing was slightly higher compared to prior quarters.",
-     "Further, our rates of return may decline when portfolio prices are high."
+     "With market supply remaining elevated, pricing in the third quarter remained at favorable levels, although portfolio pricing was slightly higher compared to prior quarters."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-Q MD&A; the concentration point is inferred from the purchase and collection tables",
-    "claim": "European purchasing is constrained by competitive pricing. Cabot purchases were $79,702 (table in thousands) in Q3 2026 versus $84,929 a year earlier, so Europe is a weaker growth contributor.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "Pricing continues to remain competitive in our European footprint, constraining the amount of capital we choose to deploy in Europe."
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "stated in the 10-K risk factors; no current deterioration is shown in the evidence",
-    "claim": "The business is exposed to a consumer downturn. A recession could raise bankruptcy filings, which would hurt collections on unsecured receivables.",
+    "basis": "Stated in the 10-K risk factors and the 10-Q.",
+    "claim": "Nothing newer alters this point. The 10-K risk factors say a recession could raise bankruptcy filings and hurt collections. The Q3 10-Q reports no material change in those risk factors.",
     "facts": [
      "P2",
-     "P4"
+     "P5"
     ],
     "quotes": [
      "Our business model may be uniquely vulnerable to an economic recession, which typically results in an increase in the amount of defaulted consumer receivables, thereby contributing to an increase in the amount of personal bankruptcy filings."
@@ -1077,8 +1237,8 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-K risk factor; no specific action appears in the evidence",
-    "claim": "The business is subject to extensive and growing laws and regulations, so new rules or enforcement could raise costs or limit collection practices.",
+    "basis": "Stated in the 10-K risk factors and the 10-Q.",
+    "claim": "Nothing newer alters this point. The 10-K risk factors say the business is subject to extensive laws and regulations, and the Q3 10-Q reports no material change in them.",
     "facts": [
      "P2",
      "P5"
@@ -1089,24 +1249,59 @@
     "support": "supported"
    }
   ],
-  "thesis_change": [],
   "unresolved_questions": [
    {
-    "basis": "Inferred. The 10-K explains the components, but the split for Q3 2026 is not in the visible evidence.",
-    "claim": "Is the jump in changes in recoveries a lasting performance gain or collections pulled forward from later periods? The quarter's figure was 111,043 (table in thousands) against 63,636 a year earlier.",
+    "basis": "Inferred: the 10-K splits the components for 2025, but the 10-Q split for 2026 is in the omitted part of the MD&A.",
+    "claim": "How much of the 111,043 of changes in recoveries in Q3 2026 (table in thousands), against 63,636 a year earlier, is current-period over-performance versus a raised forecast of future recoveries, and will it persist?",
     "facts": [
      "F2",
      "P3",
      "P4"
     ],
     "quotes": [
-     "We concluded that the recoveries above forecast during the year ended December 31, 2025 were primarily current period collections over-performance and did not represent any material shift in timing of the collections."
+     "Recoveries above or below forecast represent over and under-performance in the reporting period, respectively and are expected to vary from period to period."
     ],
     "support": "supported"
    },
    {
-    "basis": "Inferred from the risk factor and the P&L and collections tables. The Q3 MD&A cost explanation was omitted from the excerpt.",
-    "claim": "Will legal collections costs keep growing faster than other costs? Cost of legal collections was 100,400 (table in thousands) against 80,010 a year earlier, while U.S. legal collections were 219,444 against 170,545.",
+    "basis": "Inferred from the cash flow lines and the loss line; the debt terms are not in the cited items.",
+    "claim": "What are the rates, maturities and covenants of the new senior secured notes and credit facilities, and what drove the 30,533 loss on extinguishment of debt in the nine months?",
+    "facts": [
+     "F2",
+     "F3",
+     "P6"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: the policy text is stated in the 10-K, but no leverage ratio or target range figure appears in the items.",
+    "claim": "Where does leverage stand against the company's target range, given borrowings of 4,237,800 versus 4,001,293 at year-end and total stockholders' equity of 1,078,682 (table in thousands)?",
+    "facts": [
+     "F1",
+     "P1",
+     "P6"
+    ],
+    "quotes": [
+     "Depending on our relative leverage and a number of other factors, we may apply excess cash toward reducing our debt or, in circumstances in which we are operating within our target leverage range or below the lower end of our target leverage range, we may allocate capital toward share repurchases."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the footnote definition; the reconciliation itself is not in the items.",
+    "claim": "Why did collections applied to principal balance fall to 231,484 in Q3 2026 from 236,293 while total collections rose to 753,845 from 663,018, and what does this mean for portfolio balance growth?",
+    "facts": [
+     "P6",
+     "P4"
+    ],
+    "quotes": [
+     "A reconciliation of \u201ccollections applied to receivable portfolios, net\u201d to \u201ccollections applied to principal balance\u201d is available in the Form 10-Q for the period ending September 30, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: the risk factor is stated in the 10-K; the Q3 breakdown of court costs is in the omitted 10-Q text.",
+    "claim": "Is the increase in cost of legal collections to 100,400 in Q3 2026 from 80,010 up-front spending that supports future collections, or a lasting margin drag as legal-channel collections grew to 219,444 from 170,545?",
     "facts": [
      "F2",
      "P2",
@@ -1118,36 +1313,36 @@
     "support": "supported"
    },
    {
-    "basis": "Inferred by comparing the 8-K estimate with the cash flow line. The unwind proceeds and new note terms are not fully visible. F3 prints 367,855 without parentheses while P6 prints (367,855).",
-    "claim": "What did the 2026 refinancing and convertible note redemption finally cost, and what are the new debt terms? The 8-K estimated about $332.5 million to settle conversions. The cash flow statement shows 367,855 (table in thousands) to settle convertible notes and 30,533 loss on extinguishment, and borrowings rose to 4,237,800 from 4,001,293.",
+    "basis": "Inferred from the table comparisons; the 10-Q explanation for the servicing revenue decline is not in the items.",
+    "claim": "Is Europe becoming a smaller growth contributor? Servicing revenue fell to 17,474 from 22,175 and Q3 Cabot purchases fell to 79,702 from 84,929, while Cabot collections rose only to 164,084 from 160,329.",
     "facts": [
-     "F1",
      "F2",
-     "F3",
-     "P8"
+     "P4",
+     "P6"
     ],
     "quotes": [
-     "the Company would expect to make an aggregate cash payment of approximately $332.5 million to settle such conversions."
+     "Pricing continues to remain competitive in our European footprint, constraining the amount of capital we choose to deploy in Europe."
     ],
-    "support": "number_not_listed"
+    "support": "supported"
    },
    {
-    "basis": "Stated guidance in P6. Whether it is met is not knowable from the evidence.",
-    "claim": "Can full-year 2026 results meet the raised guidance? EPS guidance is $15.50 to $16.00, and the evidence cannot show whether Q4 collections, purchases and recoveries support it.",
+    "basis": "Stated in the release; the underlying assumptions are not in the items.",
+    "claim": "What assumptions about changes in recoveries and purchasing volume sit behind the raised 2026 EPS guidance of $15.50 to $16.00, and will actual results land in that range?",
     "facts": [
      "P6",
      "F2"
     ],
     "quotes": [
-     "we now expect our EPS in 2026 to be in a range between $15.50 and $16.00 per share"
+     "Additionally, we now expect our EPS in 2026 to be in a range between $15.50 and $16.00 per share, an increase of over 40% compared to 2025."
     ],
     "support": "supported"
    },
    {
-    "basis": "The pricing statement is in P4. The effect on returns is inferred, and no return figures appear in the visible evidence.",
-    "claim": "Will slightly higher U.S. portfolio pricing reduce the returns on new purchases? U.S. purchases were 309,953 (table in thousands) against 261,140 a year earlier.",
+    "basis": "Stated in the 10-Q and risk factors; the effect on returns is inferred and no return metrics are in the items.",
+    "claim": "Will the slightly higher U.S. portfolio pricing noted in Q3 2026 compress returns on new purchases while U.S. deployment is rising?",
     "facts": [
-     "P4"
+     "P4",
+     "P2"
     ],
     "quotes": [
      "With market supply remaining elevated, pricing in the third quarter remained at favorable levels, although portfolio pricing was slightly higher compared to prior quarters."
@@ -1155,47 +1350,34 @@
     "support": "supported"
    },
    {
-    "basis": "Inferred from the quarterly tables and MD&A text. The causes of the servicing revenue decline are not in the visible evidence.",
-    "claim": "Is Europe growing or stalling? Cabot purchases fell to 79,702 from 84,929 (table in thousands), collections rose only to 164,084 from 160,329, and servicing revenue fell to 17,474 from 22,175.",
+    "basis": "Inferred: repurchases are stated; the remaining authorization is not in the items.",
+    "claim": "How much repurchase authorization remains, and will buybacks continue at the pace seen in the nine months (repurchase and retirement of common stock of 73,993, table in thousands), given shares outstanding fell to 20,942 thousand from 21,688 thousand?",
     "facts": [
-     "P4",
-     "F2"
-    ],
-    "quotes": [
-     "In general, portfolio pricing remains competitive across our European footprint, constraining the amount of capital we elect to deploy in Europe."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Inferred from the policy statement and balance sheet. The leverage ratio itself is not stated in the evidence.",
-    "claim": "How will management balance debt reduction against buybacks, and where does leverage sit against its target range? Repurchases were 73,993 (table in thousands) over nine months, against borrowings of 4,237,800 and equity of 1,078,682.",
-    "facts": [
-     "F1",
      "F3",
-     "P1",
+     "F1",
      "P6"
     ],
     "quotes": [
-     "Depending on our relative leverage and a number of other factors, we may apply excess cash toward reducing our debt or, in circumstances in which we are operating within our target leverage range or below the lower end of our target leverage range, we may allocate capital toward share repurchases."
+     "In the third quarter, the company repurchased approximately $27 million of its shares of common stock, bringing total repurchases through the first nine months of 2026 to approximately $73 million."
     ],
-    "support": "supported"
+    "support": "number_not_listed"
    }
   ]
  },
  "ticker": "ECPG",
  "under_review": null,
- "upside": 0.5276972889349061,
+ "upside": 0.6237961063019708,
  "valuation": null,
- "value_base": 131.89036716101134,
- "value_bear": 89.04583928490443,
- "value_bull": 202.95861496619318,
+ "value_base": 140.18684604991327,
+ "value_bear": 98.6520880648135,
+ "value_bull": 212.60329458420483,
  "value_per_filed_share": {
-  "base": 131.89036716101134,
-  "bear": 89.04583928490443,
-  "bull": 202.95861496619318
+  "base": 140.18684604991327,
+  "bear": 98.6520880648135,
+  "bull": 212.60329458420483
  },
  "valued": true,
  "verdict": "BUY",
  "verdict_depends_on_rate": null,
- "verdict_reason": "expected return +13.8 points a year against the required return over 3 years"
+ "verdict_reason": "expected return +16.4 points a year against the required return over 3 years"
 }
