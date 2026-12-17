@@ -1,35 +1,72 @@
 {
- "alpha_pts": 19.524048757010213,
+ "alpha_pts": 17.435109176281667,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-07-30T20:54:48.000Z",
   "accepted_utc": "2026-07-31T00:54:48Z",
   "accession": "0001193125-26-326320",
-  "decision_time": "2026-12-13T01:02:35Z",
+  "decision_time": "2026-12-17T02:07:33Z",
   "form": "6-K",
   "period": "2026-06-30"
  },
  "claims": 93,
  "claims_supported": 90,
- "date": "2026-12-13T01:02:35Z",
+ "date": "2026-12-17T02:07:33Z",
  "decided": {
   "flags": [
-   "run 1000: debt_level_representative_no: Management explicitly prioritizes continuing deleveraging initiatives and repaid more debt than it borrowed over 2023-2025, reducing total borrowings further from $73,013 million at year-end 2025 to $72,289 million at June 30, 2026, so debt relative to company size is expected to trend lower.",
-   "run 1000: quotes_verified: 20 of 21",
+   "run 1000: quotes_verified: 10 of 10",
    "run 1000: shares_issued_proceeds_not_filed_taken_as_0",
    "run 1000: special_distributions_not_filed_taken_as_0",
    "run 1000: disposals_received_not_filed_taken_as_0",
    "run 1000: shares_outstanding_at_interim_not_found_base_count_kept",
-   "run 3000: quotes_verified: 20 of 20",
+   "run 3000: quotes_verified: 14 of 14",
    "run 3000: shares_issued_proceeds_not_filed_taken_as_0",
    "run 3000: special_distributions_not_filed_taken_as_0",
    "run 3000: disposals_received_not_filed_taken_as_0",
    "run 3000: shares_outstanding_at_interim_not_found_base_count_kept"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "margin 0.2571 (persist), growth 0.0375, terminal RONIC 0.0664 (equity return r 0.0758), F 10",
-  "run_gap": 0.07470470898970316,
+  "old_defaults_inputs": "margin 0.2571 (persist), growth 0.0375, terminal RONIC 0.0671 (equity return r 0.0769), F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 0.2697750189395916,
+    "beta_se": 0.04032427659751817,
+    "beta_used": 0.5,
+    "beta_used_unclamped": 0.2743406243489082,
+    "days": 1260,
+    "first_day": "2021-12-07",
+    "last_day": "2026-12-14",
+    "sector_loading": 0.5551200000000001,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "BUD",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9839996996185116,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.07692070234716138,
+   "loading_adjusted": 0.5551200000000001,
+   "rf": 0.0484,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.09688519399017434,
+   "ke_low": 0.05695621070414841,
+   "values_high": {
+    "base": 84.27657301375325,
+    "bear": 66.47490025877002,
+    "bull": 109.6478258406697
+   },
+   "values_low": {
+    "base": 200.40563039210556,
+    "bear": 130.30776602319693,
+    "bull": 344.55747100293036
+   }
+  },
+  "run_gap": 0.042392414380148395,
   "runs": {
    "1000": {
     "adjustments": {
@@ -46,7 +83,7 @@
        "quotes_given": 1,
        "scale": "millions",
        "sign": "gain",
-       "what": "Exceptional share of results of associates"
+       "what": "Exceptional share of results of associates, base year 2025 (below operating income)"
       }
      ],
      "capital_events": {
@@ -93,7 +130,7 @@
       "flags": [],
       "gross_events": 2058000000.0,
       "interim_end": "2026-06-30",
-      "market_cap": 151426022320.0,
+      "market_cap": 151268482363.0,
       "net_effect_on_excess_cash": -2058000000.0,
       "shares": {
        "after": 2019000000.0,
@@ -133,23 +170,22 @@
     },
     "confidence": "medium",
     "diagnostics": {
-     "da_rule": "pooled",
+     "da_rule": "net_rollforward",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 210878664812.52313,
-     "seam_ratio": 1.0121315089110365,
-     "tv_share": 0.49258056330396044,
-     "wedge_rate_5": -0.025926282096917753
+     "equity_value": 214128930353.62247,
+     "seam_ratio": 1.0229024359392669,
+     "tv_share": 0.5191914032608205,
+     "wedge_rate_5": -0.011149553840438165
     },
     "flags": [
-     "debt_level_representative_no: Management explicitly prioritizes continuing deleveraging initiatives and repaid more debt than it borrowed over 2023-2025, reducing total borrowings further from $73,013 million at year-end 2025 to $72,289 million at June 30, 2026, so debt relative to company size is expected to trend lower.",
-     "quotes_verified: 20 of 21",
+     "quotes_verified: 10 of 10",
      "shares_issued_proceeds_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
      "disposals_received_not_filed_taken_as_0",
      "shares_outstanding_at_interim_not_found_base_count_kept"
     ],
     "inputs": {
-     "capex_to_revenue": 0.065,
+     "capex_to_revenue": 0.07,
      "fade_years": 10,
      "long_run_op_margin": 0.26,
      "op_margin": [
@@ -157,19 +193,19 @@
       0.27,
       0.27,
       0.268,
-      0.266
+      0.267
      ],
-     "return_on_new_investment_long_run": 0.35,
+     "return_on_new_investment_long_run": 0.3,
      "rev_growth": [
       0.08,
-      0.042,
-      0.038,
-      0.036,
-      0.035
+      0.045,
+      0.045,
+      0.04,
+      0.04
      ],
-     "terminal_growth": 0.032
+     "terminal_growth": 0.035
     },
-    "old_defaults_inputs": "margin 0.2571 (persist), growth 0.0375, terminal RONIC 0.0664 (equity return r 0.0758), F 10",
+    "old_defaults_inputs": "margin 0.2571 (persist), growth 0.0375, terminal RONIC 0.0671 (equity return r 0.0769), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 3,
      "kept": 90
@@ -180,60 +216,86 @@
       0.285
      ],
      "rev_growth_y3": [
-      0.018,
-      0.056
+      0.025,
+      0.065
      ],
      "terminal_growth": [
-      0.02,
-      0.042
+      0.03,
+      0.04
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.2697750189395916,
+      "beta_se": 0.04032427659751817,
+      "beta_used": 0.5,
+      "beta_used_unclamped": 0.2743406243489082,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.5551200000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "BUD",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9839996996185116,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.07692070234716138,
+     "loading_adjusted": 0.5551200000000001,
+     "rf": 0.0484,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.09688519399017434,
+     "ke_low": 0.05695621070414841,
+     "values_high": {
+      "base": 84.89732308554584,
+      "bear": 67.54222359094273,
+      "bull": 108.51162523356564
+     },
+     "values_low": {
+      "base": 213.01355191549382,
+      "bear": 141.60670470966758,
+      "bull": 340.56682100185554
+     }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "2025-12-31 | 0.0616 | 0.0953"
+        "id": "F3",
+        "quote": "Acquisition of property, plant and equipment and of intangible assets | (3,656) | (3,863) | (4,638)"
        },
        {
-        "id": "REC",
-        "quote": "Pooled over those years: capital expenditure / revenue 0.0790; depreciation (without amortization of acquired intangibles) / revenue 0.0920."
-       },
-       {
-        "id": "P4",
-        "quote": "As part of our cash flow management, we manage capital expenditures by optimizing the use of our existing brewery capacity and standardizing operational processes to make our capital investments more efficient."
+        "id": "F3",
+        "quote": "Payment of lease liabilities | (733) | (787) | (780)"
        }
       ],
-      "quotes_given": 4,
-      "why": "Capital expenditure to revenue declined steadily from 10.39% in 2021 to 6.16% in 2025 (and H1 2026 capex was flat YoY at $1,406 million) as management optimizes existing brewery capacity. Holding 6.5% over years 1-5 captures this capital discipline while allowing modest normalization from the 2025 trough given 9.20% pooled depreciation."
+      "quotes_given": 2,
+      "why": "Cash capex has fallen from 7.8% of revenue in 2023 to 6.2% in 2025, and H1 2026 capex of 1,406 is about 4.4% of H1 revenue. Lease payments of about USD 733 million a year (about 1.2% of revenue) are depreciated right-of-use additions and must be added as capital spending. I use 7.0% in total."
      },
      "fade_years": {
       "quotes": [
        {
         "id": "P1",
-        "quote": "We hold the number one market share position in over 30 countries globally (according to IWSR data as of January 2026), based on strong brands and the benefits of scale."
+        "quote": "We hold the number one market share position in over 30 countries globally"
        }
       ],
       "quotes_given": 1,
-      "why": "A 10-year fade period reflects the durability of AB InBev's #1 scale across more than 30 countries, 400+ brand portfolio, and entrenched distribution/BEES ecosystem, which slows competitive erosion of margins and incremental returns."
+      "why": "A mature global brewer with number-one positions in many markets: growth and margin converge gradually, so I use a 10-year fade."
      },
      "long_run_op_margin": {
       "quotes": [
        {
-        "id": "P1",
-        "quote": "We hold the number one market share position in over 30 countries globally (according to IWSR data as of January 2026), based on strong brands and the benefits of scale."
-       },
-       {
         "id": "REC",
         "quote": "2025-12-31 | $59,320.0 million | -0.0075 | 0.2597"
-       },
-       {
-        "id": "REC",
-        "quote": "2023-12-31 | $59,380.0 million | 0.0276 | 0.2352"
        }
       ],
-      "quotes_given": 3,
-      "why": "AB InBev holds #1 share in over 30 countries and global megabrands that sustain structurally high mid-to-high-20s operating margins. Fading to 26.0% aligns with both its 2025 base-year margin (25.97%) and its 11-year median (25.97%), sitting slightly above the 2021-2025 median of 25.46%."
+      "quotes_given": 1,
+      "why": "The 2025 margin equals the 11-year median of about 0.26, and the 2015-2019 margins near 0.30 reflected a different cost and currency base. The company is not commodity-cyclical, so I fade to the median rather than to the recent H1 2026 high."
      },
      "op_margin": {
       "quotes": [
@@ -244,32 +306,20 @@
        {
         "id": "REC",
         "quote": "2025-12-31 | $59,320.0 million | -0.0075 | 0.2597"
-       },
-       {
-        "id": "F2",
-        "quote": "Exceptional income/(expense) above profit from operations | (449) | 25 | (624)"
        }
       ],
-      "quotes_given": 3,
-      "why": "H1 2026 operating margin expanded by roughly 100 bps YoY to 27.22% ($8,691 million on $31,927 million revenue) versus 26.22% in H1 2025, supporting a ~26.8% full-year 2026 margin after normal H2 seasonality. Over years 2-5, premiumization and scale efficiencies hold margins around 26.6%-27.0%, restrained from returning to 2015-2019 highs by brand marketing reinvestment, developing-market mix, and input/FX friction."
+      "quotes_given": 2,
+      "why": "H1 2026 profit from operations was 8,691 on revenue of 31,927, a margin of about 27%, against 26.2% in H1 2025. I use about 26.8-27% for 2026-2030, since part of the gain is currency and operating leverage. Sales and marketing spend is rising and could cap further expansion."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Base year: return on tangible capital 1.0000; tax rate 0.2516; total debt $73,013.0 million; cash counted as excess $11,638.0 million; net debt (debt less that cash) $61,375.0 million."
-       },
-       {
-        "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0664."
-       },
-       {
-        "id": "F1",
-        "quote": "Goodwill | 117,908 | 110,479"
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0671."
        }
       ],
-      "quotes_given": 3,
-      "why": "On a tangible capital basis, AB InBev posts a capped 100% return in the base year because $159.9 billion of its $218.8 billion 2025 assets are goodwill and intangibles while working capital is structurally negative. Incremental investments in capacity, digital, and Beyond Beer will earn lower marginal returns than legacy core brewing assets as mature markets flatten and competition rises, fading to 35% yet remaining well above the 6.64% cost-of-capital threshold."
+      "quotes_given": 1,
+      "why": "The filed return on tangible capital of 1.0 is inflated because goodwill and brand intangibles from past acquisitions are excluded. New brewery and packaging capital earns well above the breakeven return of 0.0671 but far below 1.0, so I use 0.30."
      },
      "rev_growth": {
       "quotes": [
@@ -279,104 +329,83 @@
        },
        {
         "id": "P5",
-        "quote": "Our consolidated revenue for the six-month period ended 30 June 2026 also reflects a positive currency translation impact of USD 1,783 million mainly arising from currency translation effects in Middle Americas, South America and EMEA."
-       },
-       {
-        "id": "P1",
-        "quote": "Developed markets represented approximately 35% of our 2025 revenue and developing markets represented 65% of our 2025 revenue."
-       },
-       {
-        "id": "P2",
-        "quote": "Although we report our consolidated results in U.S. dollars, in 2025, we derived 75% of our revenue from operating companies that have non-U.S. dollar functional currencies (in most cases, in the local currency of the respective operating company)."
+        "quote": "positive currency translation impact of USD 1,783 million"
        }
       ],
-      "quotes_given": 4,
-      "why": "Year 1 reflects H1 2026 reported revenue growth of 11.5% driven by +$1,783 million in FX translation and ~5.6% organic price/mix growth, moderating in H2 as FX comparisons ease. Years 2-5 decelerate toward 3.5%-4.2% as developing-market growth (65% of revenue) and Beyond Beer/premiumization offset soft volumes in North America (-1.6% in H1 2026) and Asia Pacific (-2.8%) and structural non-USD FX drag (75% non-USD revenue)."
+      "quotes_given": 2,
+      "why": "H1 2026 revenue grew 11.5%, but the currency translation effect was USD 1,783 million (about 6 points) and volumes grew only 0.3%, so the underlying rate is about 5% from price and mix. Year 1 gets a partial currency boost of about 8%, and later years settle at about 4-4.5% on pricing, premiumization and Beyond Beer. FX is unhedged and 2025 revenue fell on currency, so the path is uncertain."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Cost of equity r 0.0758; long-run nominal growth anchor g_anchor 0.0375."
-       },
-       {
-        "id": "P5",
-        "quote": "North America | 41,561 | 42,218 | (1.6)"
-       },
-       {
-        "id": "P2",
-        "quote": "The negative impact of unfavorable currency translation effects, including hyperinflation accounting impact, on our consolidated revenue in the year ended 31 December 2025 was USD 1.3 billion, primarily as a result of the currency translation effects from the Argentine peso, Brazilian real and the Mexican peso."
+        "quote": "long-run nominal growth anchor g_anchor 0.0375"
        }
       ],
-      "quotes_given": 3,
-      "why": "Long-run USD revenue growth of 3.2% sits modestly below the 3.75% nominal growth anchor because mature developed beer markets have flat-to-declining volumes (e.g., North America -1.6% in H1 2026) and unhedged developing-market currency depreciation historically dampens USD-translated pricing."
+      "quotes_given": 1,
+      "why": "About 65% of revenue comes from developing markets with inflation and currency drift, supporting nominal growth near the anchor. Mature developed-market beer volumes are flat, so I stay slightly below the anchor."
      }
     },
     "risks": [
      {
-      "bear_value": 0.015,
-      "input_hit": "terminal_growth",
-      "risk": "Sustained depreciation of developing-market currencies against the USD (75% of revenue is non-USD functional currency) and prolonged volume contraction in mature markets like North America and Asia Pacific."
+      "bear_value": 0.03,
+      "input_hit": "rev_growth",
+      "risk": "Emerging-market currencies (Brazilian real, Mexican peso, Argentine peso) reverse the H1 2026 translation tailwind, and consumers trade down, so year-1 growth falls toward organic levels"
      },
      {
-      "bear_value": 0.22,
+      "bear_value": 0.235,
       "input_hit": "long_run_op_margin",
-      "risk": "Raw material, packaging, energy, and tariff cost inflation combined with excise tax increases and consumer downtrading from above-core beers to lower-margin off-trade products."
+      "risk": "Input cost, tariff and marketing-spend pressure compresses margins to the weak 2023 level"
      },
      {
-      "bear_value": 0.09,
+      "bear_value": 0.08,
       "input_hit": "capex_to_revenue",
-      "risk": "Higher capital intensity required to maintain aging breweries, comply with environmental/packaging regulations, and expand developing-market capacity toward historical depreciation levels."
-     },
-     {
-      "bear_value": 0.15,
-      "input_hit": "return_on_new_investment_long_run",
-      "risk": "Diminishing incremental returns on organic capacity and value-dilutive M&A as core beer categories mature."
+      "risk": "Higher capital needs for capacity or leases, or higher maintenance capex, keep capital spending above plan"
      }
     ],
     "scenarios": {
      "bear": {
       "long_run_op_margin": 0.235,
       "rev_growth": [
-       0.06,
-       0.022000000000000002,
-       0.018,
-       0.015999999999999997,
-       0.015000000000000003
+       0.060000000000000005,
+       0.025,
+       0.025,
+       0.020000000000000004,
+       0.020000000000000004
       ],
-      "terminal_growth": 0.02
+      "terminal_growth": 0.03
      },
      "bull": {
       "long_run_op_margin": 0.285,
       "rev_growth": [
-       0.098,
+       0.1,
+       0.065,
+       0.065,
        0.060000000000000005,
-       0.056,
-       0.054,
-       0.053000000000000005
+       0.060000000000000005
       ],
-      "terminal_growth": 0.042
+      "terminal_growth": 0.04
      }
     },
     "situation": {
      "base_year_representative": "yes",
      "cyclical": "no",
      "debt_level_representative": {
-      "answer": "no",
-      "why": "Management explicitly prioritizes continuing deleveraging initiatives and repaid more debt than it borrowed over 2023-2025, reducing total borrowings further from $73,013 million at year-end 2025 to $72,289 million at June 30, 2026, so debt relative to company size is expected to trend lower."
+      "answer": "yes",
+      "why": "Net debt of USD 60.9 billion is roughly flat year on year, the company states a deleveraging priority, and its ratings are A-/A3 with positive outlooks, so the debt level is a reasonable steady state relative to size."
      },
-     "margin_position": "Operating margin in 2025 was 25.97%, matching the 2015-2025 median of 25.97% and slightly above the 2021-2025 median of 25.46%, after recovering from the 2023 trough of 23.52% via pricing and cost easing, while remaining below the 2015-2019 range of 28.3%-32.3%. In H1 2026, operating margin expanded further to 27.22% as gross margin improved and currency translation turned favorable.",
+     "margin_position": "The 2025 operating margin of 0.2597 equals the 11-year median of the filed record (about 0.26). It sits well below the 2015-2019 level of about 0.30-0.32 and has recovered from the 0.2352 low of 2023. In H1 2026 profit from operations rose 15.8% on revenue up 11.5%, lifting the margin to about 27% on operating leverage and a currency tailwind.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The 2025 effective tax rate of 25.16% is consistent with the company's aggregate weighted nominal tax rate of 26.4% reported in H1 2026 (26.2% in H1 2025) and its H1 2026 adjusted tax rate excluding non-taxable derivative mark-to-market gains."
+      "why": "The base-year rate of 0.2516 is close to the aggregate weighted nominal rate of 26.4% in the H1 2026 tax reconciliation; the H1 2026 effective rate of 19.8% was depressed by non-taxable mark-to-market gains."
      },
-     "why": "Fiscal 2025 revenue of $59,320 million (-0.75% YoY) reflected a -$1.3 billion currency translation headwind that masked modest underlying growth, while operating profit of $15,405 million (25.97% margin) absorbed $449 million of net exceptional operating charges. Overall profitability, cash conversion, and the 25.16% tax rate sit squarely in line with the 2021-2025 record, making 2025 a representative earnings base even though H1 2026 benefited from a +$1,783 million currency translation swing. The one-off $9 million exceptional share of results of associates is minor relative to $4,550.1 million of net non-operating deductions."
+     "why": "2025 revenue was flat (-0.75%) and the margin was in line with its own median, so the base year is neither a peak nor a trough. H1 2026 revenue growth of 11.5% is mostly currency translation (USD 1,783 million of about USD 3,295 million), with volumes up only 0.3%. I therefore treat year 1 as a partly currency-boosted year and keep later growth at nominal levels near 4-4.5%. Reported 2026 profit is inflated by a non-cash mark-to-market gain, which I leave out of operating margin."
     },
-    "value_at_old_defaults": 84.3502191050194,
+    "value_at_old_defaults": 81.84272252938742,
     "values": {
-     "base": 116.70341142030647,
-     "bear": 82.40433788923956,
-     "bull": 170.7839156041274
+     "base": 118.63563578155384,
+     "bear": 89.09732177004808,
+     "bull": 161.80090149125226
     }
    },
    "3000": {
@@ -394,7 +423,7 @@
        "quotes_given": 1,
        "scale": "millions",
        "sign": "gain",
-       "what": "Exceptional share of results of associates"
+       "what": "Exceptional share of results of associates (non-operating, between operating income and pretax income)"
       }
      ],
      "capital_events": {
@@ -441,7 +470,7 @@
       "flags": [],
       "gross_events": 2058000000.0,
       "interim_end": "2026-06-30",
-      "market_cap": 151426022320.0,
+      "market_cap": 151268482363.0,
       "net_effect_on_excess_cash": -2058000000.0,
       "shares": {
        "after": 2019000000.0,
@@ -481,146 +510,164 @@
     },
     "confidence": "medium",
     "diagnostics": {
-     "da_rule": "pooled",
+     "da_rule": "net_rollforward",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 227937123750.95612,
-     "seam_ratio": 1.015519727411685,
-     "tv_share": 0.4689892265105745,
-     "wedge_rate_5": -0.028064511397475296
+     "equity_value": 204869566335.87488,
+     "seam_ratio": 1.0225235972909692,
+     "tv_share": 0.4883779531175632,
+     "wedge_rate_5": -0.010635565678417303
     },
     "flags": [
-     "quotes_verified: 20 of 20",
+     "quotes_verified: 14 of 14",
      "shares_issued_proceeds_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
      "disposals_received_not_filed_taken_as_0",
      "shares_outstanding_at_interim_not_found_base_count_kept"
     ],
     "inputs": {
-     "capex_to_revenue": 0.063,
-     "fade_years": 12,
+     "capex_to_revenue": 0.072,
+     "fade_years": 10,
      "long_run_op_margin": 0.265,
      "op_margin": [
       0.268,
-      0.27,
-      0.272,
+      0.271,
       0.273,
-      0.273
+      0.274,
+      0.274
      ],
-     "return_on_new_investment_long_run": 0.25,
+     "return_on_new_investment_long_run": 0.3,
      "rev_growth": [
       0.075,
+      0.05,
       0.045,
-      0.042,
       0.04,
-      0.038
+      0.04
      ],
-     "terminal_growth": 0.035
+     "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "margin 0.2571 (persist), growth 0.0375, terminal RONIC 0.0664 (equity return r 0.0758), F 10",
+    "old_defaults_inputs": "margin 0.2571 (persist), growth 0.0375, terminal RONIC 0.0671 (equity return r 0.0769), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 3,
      "kept": 90
     },
     "ranges": {
      "long_run_op_margin": [
-      0.235,
-      0.295
+      0.24,
+      0.29
      ],
      "rev_growth_y3": [
-      0.018,
-      0.062
+      0.025,
+      0.065
      ],
      "terminal_growth": [
       0.02,
-      0.045
+      0.04
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.2697750189395916,
+      "beta_se": 0.04032427659751817,
+      "beta_used": 0.5,
+      "beta_used_unclamped": 0.2743406243489082,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.5551200000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "BUD",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9839996996185116,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.07692070234716138,
+     "loading_adjusted": 0.5551200000000001,
+     "rf": 0.0484,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.09688519399017434,
+     "ke_low": 0.05695621070414841,
+     "values_high": {
+      "base": 83.65582294196068,
+      "bear": 65.40757692659733,
+      "bull": 110.78402644777374
+     },
+     "values_low": {
+      "base": 187.7977088687173,
+      "bear": 119.00882733672627,
+      "bull": 348.5481210040051
+     }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "2025-12-31 | 0.0616 | 0.0953"
+        "id": "F3",
+        "quote": "Acquisition of property, plant and equipment and of intangible assets | (3,656) | (3,863) | (4,638)"
        },
        {
-        "id": "REC",
-        "quote": "Pooled over those years: capital expenditure / revenue 0.0790; depreciation (without amortization of acquired intangibles) / revenue 0.0920."
-       },
-       {
-        "id": "P5",
-        "quote": "Acquisition of property, plant and equipment and of intangible assets | 10 / 12 | (1 406) | (1 404)"
-       },
-       {
-        "id": "P4",
-        "quote": "As part of our cash flow management, we manage capital expenditures by optimizing the use of our existing brewery capacity and standardizing operational processes to make our capital investments more efficient."
+        "id": "F3",
+        "quote": "Payment of lease liabilities | (733) | (787) | (780)"
        }
       ],
-      "quotes_given": 4,
-      "why": "Capital expenditure has stepped down steadily from 10.39% of revenue in 2021 to 6.46% in 2024 and 6.16% in 2025 (below the 5-year pooled 7.90% and 9.20% underlying depreciation), with H1 2026 gross capex running at 4.40% of revenue ($1,406 million on $31,927 million). Management's explicit focus on optimizing existing brewery capacity supports holding capex at 6.3% of revenue over years 1-5."
+      "quotes_given": 2,
+      "why": "2025 capex on property, plant and equipment and intangibles was 6.2% of revenue, down from 10.4% in 2021. Depreciation includes right-of-use assets, and lease payments of about 1.2% of revenue count as capital spending, so I add roughly 1 point of lease additions to a capex rate of about 6.2%. Right-of-use additions are not filed."
      },
      "fade_years": {
       "quotes": [
        {
         "id": "P1",
-        "quote": "With well over 400 brands, of which 20 had an estimated turnover of over USD 1 billion in 2025, we believe our portfolio is the strongest in the industry."
+        "quote": "We hold the number one market share position in over 30 countries globally"
        },
        {
-        "id": "P1",
-        "quote": "We hold the number one market share position in over 30 countries globally (according to IWSR data as of January 2026), based on strong brands and the benefits of scale."
+        "id": "REC",
+        "quote": "long-run nominal growth anchor g_anchor 0.0375"
        }
       ],
       "quotes_given": 2,
-      "why": "AB InBev owns an exceptionally durable portfolio of over 400 brands\u201420 exceeding $1 billion in annual turnover\u2014backed by #1 volume share in over 30 countries including the US, Mexico, and Brazil, plus its BEES digital ecosystem. Those entrenched distribution and brand moats justify a 12-year fade period to steady state."
+      "why": "The company is a mature, scale-advantaged brewer with number one positions in over 30 countries, so its margin and growth should converge slowly rather than abruptly. A 10-year fade lets the above-median margin and the currency-boosted growth settle toward steady state, while leaving room for the wide uncertainty on tariffs, downtrading and developing-market inflation."
      },
      "long_run_op_margin": {
       "quotes": [
-       {
-        "id": "REC",
-        "quote": "2024-12-31 | $59,768.0 million | 0.0065 | 0.2591"
-       },
        {
         "id": "REC",
         "quote": "2023-12-31 | $59,380.0 million | 0.0276 | 0.2352"
        },
        {
         "id": "P1",
-        "quote": "We hold the number one market share position in over 30 countries globally (according to IWSR data as of January 2026), based on strong brands and the benefits of scale."
+        "quote": "We hold the number one market share position in over 30 countries globally"
        }
       ],
-      "quotes_given": 3,
-      "why": "Consistent with base-rate partial mean reversion from current ~27% margins toward the 2021-2025 median of 25.46% and recent 2024-2025 levels near 25.9%-26.0%, long-run margin settles at 26.5%. Structural scale across >30 #1 market positions and premiumization keep margins above the 2023 trough (23.52%), while competition, excise taxes, and marketing intensity cap recovery below pre-2020 30%+ levels."
+      "quotes_given": 2,
+      "why": "The margin should fade partly toward the 2021-2025 median of about 25.5%, because margins are currently elevated and cost and tariff pressure persists. The company's scale and leading shares in the US, Mexico and Brazil hold it above the median, but I stay well below the 30% reached before 2020."
      },
      "op_margin": {
       "quotes": [
-       {
-        "id": "REC",
-        "quote": "2025-12-31 | $59,320.0 million | -0.0075 | 0.2597"
-       },
        {
         "id": "P5",
         "quote": "Profit from operations | 8,691 | 7,506 | 15.8"
        },
        {
-        "id": "P5",
-        "quote": "Our consolidated profit from operations for the six-month period ended 30 June 2026 also reflects a positive currency translation impact of USD 597 million."
+        "id": "REC",
+        "quote": "2025-12-31 | $59,320.0 million | -0.0075 | 0.2597"
        }
       ],
-      "quotes_given": 3,
-      "why": "Operating margin improved from 25.97% in 2025 to 27.22% in H1 2026 ($8,691 million on $31,927 million revenue) aided by positive FX translation ($597 million), premiumization, and gross margin expansion. Full-year 2026 starts at 26.8% given H2 seasonality and potential restructuring, then edges up to 27.3% by years 4-5 as megabrand scale and BEES digital efficiencies offset sustained sales and marketing spend."
+      "quotes_given": 2,
+      "why": "Profit from operations grew 15.8% in H1 2026 against revenue growth of 11.5%, and 2025 included exceptional charges, so year-1 margin should be above the 25.97% base. Margin then drifts up only slightly, because marketing spend is rising and costs in developing markets are inflating."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Base year: return on tangible capital 1.0000; tax rate 0.2516; total debt $73,013.0 million; cash counted as excess $11,638.0 million; net debt (debt less that cash) $61,375.0 million."
-       },
-       {
-        "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0664."
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0671."
        }
       ],
-      "quotes_given": 2,
-      "why": "Because AB InBev carries $117.9 billion of historical goodwill and operates with structurally negative working capital ($25.5 billion trade payables vs $11.3 billion receivables and inventory), base-year return on tangible capital is capped at 100% against a 6.64% break-even hurdle. While incremental capital deployed into capacity, digital platforms, and bolt-on brand acquisitions will earn well below 100%, scale economics and negative working capital support an enduring 25% after-tax return on new tangible investment."
+      "quotes_given": 1,
+      "why": "The brewing system earns very high returns on tangible capital (1.00 filed), but new investment goes into capital-heavy plants and into marketing and brand building. I assume a long-run return well above the 6.7% break-even but far below the filed figure."
      },
      "rev_growth": {
       "quotes": [
@@ -630,79 +677,70 @@
        },
        {
         "id": "P5",
-        "quote": "Our consolidated revenue for the six-month period ended 30 June 2026 also reflects a positive currency translation impact of USD 1,783 million mainly arising from currency translation effects in Middle Americas, South America and EMEA."
+        "quote": "a positive currency translation impact of USD 1,783 million"
        },
        {
         "id": "P5",
         "quote": "Volumes (thousand hectoliters) | 280,412 | 279,615 | 0.3"
-       },
-       {
-        "id": "P1",
-        "quote": "Developed markets represented approximately 35% of our 2025 revenue and developing markets represented 65% of our 2025 revenue."
        }
       ],
-      "quotes_given": 4,
-      "why": "Year 1 reflects H1 2026 revenue already up 11.5% year-over-year on a $1,783 million FX translation tailwind and ~5.6% organic/price-mix growth (including the BeatBox acquisition), moderating in H2 2026 to ~7.5% full-year growth. In years 2-5, growth tapers to 3.8%-4.5% as FX normalizes and modest consolidated volume growth (+0.3% in H1 2026, with declines in North America and Asia Pacific) is supplemented by premiumization, Beyond Beer, and 65% developing-market exposure."
+      "quotes_given": 3,
+      "why": "H1 2026 revenue grew 11.5% on only 0.3% volume growth, and a USD 1,783m currency translation gain made up roughly 6 points of that. I expect about 7.5% reported growth in year 1, then roughly 4-5% (low-single-digit price/mix plus flat to slightly positive volume), as the currency benefit fades."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Cost of equity r 0.0758; long-run nominal growth anchor g_anchor 0.0375."
+        "quote": "long-run nominal growth anchor g_anchor 0.0375"
        },
        {
-        "id": "P2",
-        "quote": "Although we report our consolidated results in U.S. dollars, in 2025, we derived 75% of our revenue from operating companies that have non-U.S. dollar functional currencies (in most cases, in the local currency of the respective operating company)."
+        "id": "P1",
+        "quote": "developing markets represented 65% of our 2025 revenue"
        }
       ],
       "quotes_given": 2,
-      "why": "With 65% of revenue in faster-growing developing markets and 35% in mature developed markets, AB InBev can sustain long-run nominal growth near the 3.75% anchor via pricing and premiumization. However, unhedged translational exposure on the 75% non-USD revenue base introduces long-term USD drag from emerging-market currency depreciation, justifying 3.5%."
+      "why": "Revenue is 65% developing-market, which supports nominal growth above developed-market inflation, but volume is flat and the currency mix is volatile. I set the rate below the 3.75% anchor."
      }
     },
     "risks": [
      {
-      "bear_value": 0.015,
-      "input_hit": "terminal_growth",
-      "risk": "Sharp depreciation of emerging-market currencies (BRL, MXN, ARS, COP) against the U.S. dollar across the 75% non-USD revenue base alongside hyperinflationary demand erosion"
+      "bear_value": 0.025,
+      "input_hit": "rev_growth",
+      "risk": "Currency depreciation and developing-market inflation (Brazil, Mexico, Argentina) reverse the 2026 translation tailwind and cut reported growth"
      },
      {
-      "bear_value": 0.22,
+      "bear_value": 0.235,
       "input_hit": "long_run_op_margin",
-      "risk": "Sustained raw material, packaging, energy, and tariff inflation combined with consumer downtrading from above-core/on-trade beers and higher excise taxes"
-     },
-     {
-      "bear_value": 0.12,
-      "input_hit": "return_on_new_investment_long_run",
-      "risk": "Prolonged volume contraction in major profit pools (North America and Asia Pacific) forcing higher brand-support spend or lower-return M&A"
+      "risk": "Cost inflation, tariffs and downtrading compress margins back to the 2023 level"
      },
      {
       "bear_value": 0.085,
       "input_hit": "capex_to_revenue",
-      "risk": "Higher capital expenditure needed to expand emerging-market brewing capacity, upgrade distribution/BEES infrastructure, or meet packaging and environmental mandates"
+      "risk": "Higher capital intensity from lease additions and replacement capex (pooled 2021-2025 capex alone was 7.9% of revenue)"
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.235,
+      "long_run_op_margin": 0.24,
       "rev_growth": [
-       0.05099999999999999,
-       0.020999999999999994,
-       0.018,
-       0.015999999999999997,
-       0.013999999999999995
+       0.055,
+       0.030000000000000006,
+       0.025,
+       0.020000000000000004,
+       0.020000000000000004
       ],
       "terminal_growth": 0.02
      },
      "bull": {
-      "long_run_op_margin": 0.295,
+      "long_run_op_margin": 0.29,
       "rev_growth": [
        0.095,
+       0.07,
        0.065,
-       0.062,
-       0.06,
-       0.057999999999999996
+       0.060000000000000005,
+       0.060000000000000005
       ],
-      "terminal_growth": 0.045
+      "terminal_growth": 0.04
      }
     },
     "situation": {
@@ -710,29 +748,29 @@
      "cyclical": "no",
      "debt_level_representative": {
       "answer": "yes",
-      "why": "Total debt of $73,013 million at year-end 2025 remained essentially unchanged at $72,289 million of total interest-bearing borrowings as of 30 June 2026 as management balances gradual deleveraging against dividends, share buybacks, and minority buyouts."
+      "why": "Net debt has been stable at about USD 60-61bn for two years, around 3x EBITDA, with an A-/A3 rating on positive outlook; the company is keeping leverage broadly constant while returning cash."
      },
-     "margin_position": "Operating margin in 2025 was 25.97% (27.22% in H1 2026), recovering from the 23.52% trough in 2023 through premiumization, price realization, and cost discipline, though remaining below the 28.3%-32.3% pre-2020 levels due to higher brand marketing investments, input inflation, and developing-market FX pressures.",
+     "margin_position": "The 2025 GAAP operating margin of 25.97% sits at the top of its 2021-2025 range (23.5% to 26.0%) and well below the 2017-2019 level of about 30-31%. 2025 also carries USD 449m of exceptional expense, so the margin before exceptionals is a little higher. H1 2026 profit from operations rose to 27.2% of revenue, helped by pricing and a USD 597m currency tailwind.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The 2025 effective tax rate of 25.16% sits just below the company's aggregate weighted nominal tax rate of 26.4% (26.2% in H1 2025) and aligns with normalized tax levels once non-taxable derivative mark-to-market gains are excluded."
+      "why": "The base-year rate of 25.2% is close to the aggregate nominal rate of 26.4%, and the H1 2026 effective rate of 19.8% was depressed by the non-taxable mark-to-market gain."
      },
-     "why": "Base-year 2025 revenue of $59,320 million and operating margin of 25.97% closely mirror 2024 ($59,768 million and 25.91%) and reflect the company's post-pandemic operating earnings power. Although 2025 revenue absorbed a $1.3 billion currency translation headwind and operating profit included $449 million of net exceptional charges, these are recurring features of AB InBev's global footprint and ongoing portfolio/restructuring activity. H1 2026 revenue (+11.5%) and operating margin (27.22%) reflect an FX tailwind reversal and operating leverage rather than a structural break in the base year."
+     "why": "2025 was a flat-revenue year (-0.75%) with a USD 1.3bn currency headwind and 449m of exceptional charges, so it understates the near-term run-rate. H1 2026 revenue rose 11.5%, but volumes rose only 0.3%. Most of the rest is price/mix plus a 1,783m currency translation benefit that will not keep repeating. I expect strong reported year-1 growth, a normalizing currency effect afterwards, and modest margin gains that partly fade toward the 5-year median."
     },
-    "value_at_old_defaults": 84.3502191050194,
+    "value_at_old_defaults": 81.84272252938742,
     "values": {
-     "base": 125.75999035546262,
-     "bear": 82.42654531580682,
-     "bull": 193.0213560395352
+     "base": 113.71077315780548,
+     "bear": 82.99861005391104,
+     "bull": 165.39046797671867
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": 84.3502191050194,
-  "value_at_old_defaults_quoted": 84.3502191050194,
-  "version": "decided.v3.1 2026-11-20 WO_NC10a"
+  "value_at_old_defaults": 81.84272252938742,
+  "value_at_old_defaults_quoted": 81.84272252938742,
+  "version": "decided.v3.6 2026-12-17 DA3"
  },
- "equity_value": 244766804092.6389,
+ "equity_value": 234553699824.28323,
  "family": "operating",
  "far_from_price": false,
  "filed_shares": 2019000000.0,
@@ -742,9 +780,9 @@
   "Cervecer\u00eda Bucanero S.A., a Cuban company in which AB InBev indirectly holds a 50% equity interest through Ambev, began to be accounted for as an associate using the equity method."
  ],
  "in_code_book": false,
- "ke": 0.07578437766807156,
+ "ke": 0.07692070234716138,
  "market_cap_at_publish": 151268482363,
- "model": "gemini-4-hydrogen-high",
+ "model": "claude-sonnet-5-5",
  "news": [
   {
    "day": "2026-12-15",
@@ -842,18 +880,27 @@
  "pending_offer": null,
  "price_at_publish": 76.82,
  "qwen_book": null,
- "rate_band_verdicts": null,
+ "rate_band_verdicts": {
+  "high": "WATCH",
+  "low": "BUY"
+ },
+ "reading": {
+  "date": "2026-12-13T01:02:35Z",
+  "model": "gemini-4-hydrogen-high via agy",
+  "reused": true,
+  "run_dir": "cache/m3m/runs/BUD_20261213T010235Z_dd6f2e8321c4_1"
+ },
  "release_truncated": [
   "0001193125-26-326320"
  ],
- "screener_commit": "afb691b1ebe42158b57548370643e333316e51c1",
+ "screener_commit": "691fb16b17290df53e6cdd49e01ccd146d9af5fc",
  "seed_base": {
-  "1000": 116.70341142030647,
-  "3000": 125.75999035546262
+  "1000": 118.63563578155384,
+  "3000": 113.71077315780548
  },
  "seeds_agree": true,
  "share_unit_note": null,
- "source": "screener list refresh",
+ "source": "on request (method_changed)",
  "tasks": {
   "business_model": [
    {
@@ -2116,18 +2163,18 @@
  },
  "ticker": "BUD",
  "under_review": null,
- "upside": 0.6180951925284099,
+ "upside": 0.5505787865407623,
  "valuation": null,
- "value_base": 121.23170088788454,
- "value_bear": 82.41544160252319,
- "value_bull": 181.9026358218313,
+ "value_base": 116.17320446967966,
+ "value_bear": 86.04796591197956,
+ "value_bull": 163.59568473398548,
  "value_per_filed_share": {
-  "base": 121.23170088788454,
-  "bear": 82.41544160252319,
-  "bull": 181.9026358218313
+  "base": 116.17320446967966,
+  "bear": 86.04796591197956,
+  "bull": 163.59568473398548
  },
  "valued": true,
  "verdict": "BUY",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return +19.5 points a year against the required return over 3 years"
+ "verdict_depends_on_rate": true,
+ "verdict_reason": "expected return +17.4 points a year against the required return over 3 years"
 }
