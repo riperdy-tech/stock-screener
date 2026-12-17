@@ -1,45 +1,83 @@
 {
- "alpha_pts": 21.766028814068044,
+ "alpha_pts": 27.84727124025545,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-10-23T14:53:03.000Z",
   "accepted_utc": "2026-10-23T18:53:03Z",
   "accession": "0000799292-26-000033",
-  "decision_time": "2026-12-10T15:52:37Z",
+  "decision_time": "2026-12-17T02:03:36Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
  "claims": 54,
  "claims_supported": 50,
- "date": "2026-12-10T15:52:37Z",
+ "date": "2026-12-17T02:03:36Z",
  "decided": {
   "flags": [
    "run 1000: base_year_not_representative",
-   "run 1000: debt_level_representative_no: The record shows total debt of $0.0 million, but the filings show $697.3M of homebuilding senior notes plus $230.4M of mortgage-warehouse borrowings, so the record's zero debt understates what the company carries.",
-   "run 1000: confidence_low",
+   "run 1000: debt_level_representative_no: The FILED RECORD shows $0.0 million of debt, but the balance sheet carries $697 million of homebuilding senior notes and $230 million of mortgage-unit bank debt, so the record understates the debt the company actually carries.",
    "run 1000: pretax_derived_from_net_income_nci_tax",
    "run 1000: working_capital_unclassified_balance_sheet",
-   "run 1000: quotes_verified: 11 of 11",
+   "run 1000: quotes_verified: 13 of 13",
+   "run 1000: capital_events_over_5pct_of_market_cap: events sum to 159,804,000, 5.5% of the market cap 2,921,395,003",
+   "run 1000: shares_outstanding_read_figure_failed_its_check_dropped",
    "run 1000: acquisitions_paid_not_filed_taken_as_0",
    "run 1000: special_distributions_not_filed_taken_as_0",
    "run 1000: disposals_received_not_filed_taken_as_0",
    "run 1000: shares_from_latest_interim",
    "run 3000: base_year_not_representative",
-   "run 3000: debt_level_representative_no: The FILED RECORD shows total debt of $0.0 million, but the balance sheet carries about $697 million of senior notes plus $230 million of mortgage warehouse borrowings, so the record understates the debt the company will keep.",
-   "run 3000: confidence_low",
+   "run 3000: debt_level_representative_no: The filed record shows total debt of $0.0 million, but the company carries about $697M of senior notes and $230M of mortgage-unit bank debt; the mortgage borrowings revolve with loans held for sale, so the filed figure understates debt.",
    "run 3000: pretax_derived_from_net_income_nci_tax",
    "run 3000: working_capital_unclassified_balance_sheet",
-   "run 3000: quotes_verified: 10 of 10",
-   "run 3000: shares_outstanding_read_figure_failed_its_check_dropped",
+   "run 3000: quotes_verified: 11 of 11",
+   "run 3000: capital_events_over_5pct_of_market_cap: events sum to 159,804,000, 5.5% of the market cap 2,921,395,003",
    "run 3000: acquisitions_paid_not_filed_taken_as_0",
    "run 3000: special_distributions_not_filed_taken_as_0",
    "run 3000: disposals_received_not_filed_taken_as_0",
    "run 3000: shares_from_latest_interim"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "year 1 growth -0.0643 and margin 0.0884, margin 0.1301 (persist), growth 0.0375, terminal RONIC 0.1044 (equity return r 0.1044), F 10",
-  "run_gap": 0.054012500415125966,
+  "old_defaults_inputs": "year 1 growth -0.0643 and margin 0.0884, margin 0.1301 (persist), growth 0.0375, terminal RONIC 0.0961 (equity return r 0.0961), F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 0.8290534173838823,
+    "beta_se": 0.05045978964786557,
+    "beta_used": 0.8366251472512587,
+    "beta_used_unclamped": 0.8366251472512587,
+    "days": 1260,
+    "first_day": "2021-12-07",
+    "last_day": "2026-12-14",
+    "sector_loading": 1.1340000000000001,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "MHO",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9751703075259315,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.09612227360180642,
+   "loading_adjusted": 1.1340000000000001,
+   "rf": 0.0484,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.11608676524481938,
+   "ke_low": 0.07615778195879346,
+   "values_high": {
+    "base": 177.29720172794384,
+    "bear": 123.5499542236642,
+    "bull": 251.86510679736566
+   },
+   "values_low": {
+    "base": 302.6777458153142,
+    "bear": 182.1704309942337,
+    "bull": 501.12722261890184
+   }
+  },
+  "run_gap": 0.055270262454582275,
   "runs": {
    "1000": {
     "adjustments": {
@@ -73,7 +111,7 @@
         "quotes": [
          {
           "id": "F3",
-          "quote": "Proceeds from exercise of stock options | 9,596"
+          "quote": "Proceeds from exercise of stock options | 9,596 | 8,312"
          }
         ],
         "scale": "thousands",
@@ -84,25 +122,28 @@
         "source": "none"
        }
       },
-      "flags": [],
+      "flags": [
+       "capital_events_over_5pct_of_market_cap: events sum to 159,804,000, 5.5% of the market cap 2,921,395,003"
+      ],
       "gross_events": 159804000.0,
       "interim_end": "2026-09-30",
-      "market_cap": 3214009864.0,
+      "market_cap": 2921395003.0,
       "net_effect_on_excess_cash": -140612000.0,
       "shares": {
        "after": 25031231.0,
        "before": 27338000.0,
        "change": -2306769.0,
        "explained_range": [
-        -2190218.0685358252,
-        -547554.5171339563
+        -2409596.435609631,
+        -602399.1089024077
        ],
        "interim": 25031231.0,
-       "price_used": 128.4,
+       "price_used": 116.71,
        "replaced": true,
        "source": "xbrl"
       },
       "stamps": [
+       "shares_outstanding_read_figure_failed_its_check_dropped",
        "acquisitions_paid_not_filed_taken_as_0",
        "special_distributions_not_filed_taken_as_0",
        "disposals_received_not_filed_taken_as_0",
@@ -119,6 +160,7 @@
      "one_offs_charge": 0,
      "one_offs_gain": 0,
      "stamps": [
+      "shares_outstanding_read_figure_failed_its_check_dropped",
       "acquisitions_paid_not_filed_taken_as_0",
       "special_distributions_not_filed_taken_as_0",
       "disposals_received_not_filed_taken_as_0",
@@ -129,66 +171,105 @@
      "x0_after": 381501934.1600073,
      "x0_before": 381501934.1600073
     },
-    "confidence": "low",
+    "confidence": "medium",
     "diagnostics": {
      "da_rule": "pooled",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 3942622667.469877,
-     "seam_ratio": 1.0298111955054143,
-     "tv_share": 0.35152367743899243,
-     "wedge_rate_5": -0.02161900038631958
+     "equity_value": 4426158683.5712185,
+     "seam_ratio": 1.024641452357238,
+     "tv_share": 0.4435856921059263,
+     "wedge_rate_5": -0.019004777977926785
     },
     "flags": [
      "base_year_not_representative",
-     "debt_level_representative_no: The record shows total debt of $0.0 million, but the filings show $697.3M of homebuilding senior notes plus $230.4M of mortgage-warehouse borrowings, so the record's zero debt understates what the company carries.",
-     "confidence_low",
+     "debt_level_representative_no: The FILED RECORD shows $0.0 million of debt, but the balance sheet carries $697 million of homebuilding senior notes and $230 million of mortgage-unit bank debt, so the record understates the debt the company actually carries.",
      "pretax_derived_from_net_income_nci_tax",
      "working_capital_unclassified_balance_sheet",
-     "quotes_verified: 11 of 11",
+     "quotes_verified: 13 of 13",
+     "capital_events_over_5pct_of_market_cap: events sum to 159,804,000, 5.5% of the market cap 2,921,395,003",
+     "shares_outstanding_read_figure_failed_its_check_dropped",
      "acquisitions_paid_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
      "disposals_received_not_filed_taken_as_0",
      "shares_from_latest_interim"
     ],
     "inputs": {
-     "capex_to_revenue": 0.0028,
-     "fade_years": 10,
+     "capex_to_revenue": 0.003,
+     "fade_years": 8,
      "long_run_op_margin": 0.115,
      "op_margin": [
-      0.086,
-      0.08,
+      0.087,
+      0.082,
       0.088,
-      0.096,
-      0.102
+      0.094,
+      0.1
      ],
      "return_on_new_investment_long_run": 0.13,
      "rev_growth": [
-      -0.058,
-      -0.03,
-      0.02,
+      -0.063,
+      -0.01,
+      0.04,
       0.05,
-      0.05
+      0.045
      ],
      "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "year 1 growth -0.0643 and margin 0.0884, margin 0.1301 (persist), growth 0.0375, terminal RONIC 0.1044 (equity return r 0.1044), F 10",
+    "old_defaults_inputs": "year 1 growth -0.0643 and margin 0.0884, margin 0.1301 (persist), growth 0.0375, terminal RONIC 0.0961 (equity return r 0.0961), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 4,
      "kept": 50
     },
     "ranges": {
      "long_run_op_margin": [
-      0.09,
-      0.14
+      0.095,
+      0.135
      ],
      "rev_growth_y3": [
-      -0.02,
-      0.07
+      0.0,
+      0.08
      ],
      "terminal_growth": [
       0.02,
       0.04
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.8290534173838823,
+      "beta_se": 0.05045978964786557,
+      "beta_used": 0.8366251472512587,
+      "beta_used_unclamped": 0.8366251472512587,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 1.1340000000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "MHO",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9751703075259315,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.09612227360180642,
+     "loading_adjusted": 1.1340000000000001,
+     "rf": 0.0484,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.11608676524481938,
+     "ke_low": 0.07615778195879346,
+     "values_high": {
+      "base": 172.66670024231627,
+      "bear": 127.89896829802025,
+      "bull": 238.27704836887892
+     },
+     "values_low": {
+      "base": 293.8632801859426,
+      "bear": 190.5465573570766,
+      "bull": 477.58999509779994
+     }
     },
     "reasons": {
      "capex_to_revenue": {
@@ -196,26 +277,30 @@
        {
         "id": "REC",
         "quote": "Pooled over those years: capital expenditure / revenue 0.0028;"
+       },
+       {
+        "id": "F3",
+        "quote": "Purchase of property and equipment | (9,160) | (5,352)"
        }
       ],
-      "quotes_given": 1,
-      "why": "Property and equipment spending is small and stable at about 0.3% of revenue. Land and inventory investment is carried through the return on tangible capital rather than capex."
+      "quotes_given": 2,
+      "why": "Property and equipment spending is small relative to revenue. Land and inventory build is working capital for this company, not capex. The 5-year pool is 0.28%, so I use 0.3%."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Base year: return on tangible capital 0.1815"
+        "id": "P3",
+        "quote": "In 2025, our annual gross margin percentage declined 360 basis points to 23.0%."
        }
       ],
       "quotes_given": 1,
-      "why": "A builder's margin and growth normalise over a housing cycle, so I use a 10-year fade from the year-5 values to the long-run values."
+      "why": "The 2026-27 trough is cyclical, but part of the compression (lot costs, incentive norms) looks structural. I assume a moderately long fade from the year-5 margin of 0.10 to the 0.115 long-run margin rather than an immediate snap-back."
      },
      "long_run_op_margin": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "2022-12-31 | $4,131.4 million | 0.1029 | 0.1543"
+        "quote": "2024-12-31 | $4,504.7 million | 0.1168 | 0.1567"
        },
        {
         "id": "REC",
@@ -223,31 +308,35 @@
        }
       ],
       "quotes_given": 2,
-      "why": "The 2021-2025 margins of 13.8-15.7% came in an undersupplied boom, and pre-2020 margins were 4-8%. I set a mid-cycle margin of about 11.5%, between the two, and below the recent median because lot costs and incentives are structurally higher."
+      "why": "The margin was 6-8% before 2020 and 11-16% from 2020 to 2025. Recent years benefited from tight supply and pricing power, while lot costs and incentives have since reset higher. I assume a mid-cycle margin between the old and the recent range, below the 5-year median."
      },
      "op_margin": {
       "quotes": [
        {
         "id": "P4",
         "quote": "Our homebuilding gross margin percentage declined by 310 basis points to 18.4% in the third quarter of 2026 from 21.5% in the third quarter of 2025."
+       },
+       {
+        "id": "P6",
+        "quote": "Operating income | $83,298 | $135,271 | $270,641 | $431,912"
        }
       ],
-      "quotes_given": 1,
-      "why": "Homebuilding gross margin fell to 18.4% in Q3 on buydowns and lot costs. Nine-month operating margin is about 8.8%, so FY2026 lands near 8.6%, with a trough in 2027 and a gradual rebuild as incentives ease."
+      "quotes_given": 2,
+      "why": "Nine-month operating margin is 270.6/3,060 = 8.8%, and the third quarter was 7.7%. Buydowns and lot costs are compressing homebuilding gross margin, and management expects further pressure. I assume a trough in 2027 and a gradual partial recovery."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.1044."
+        "quote": "Base year: return on tangible capital 0.1815;"
        },
        {
-        "id": "P3",
-        "quote": "we utilized discount rates ranging from 13% to 16% in our valuations"
+        "id": "REC",
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0961."
        }
       ],
       "quotes_given": 2,
-      "why": "The base-year return on tangible capital of 18% is a peak-era figure. Land and inventory are capital-intensive and competition is high, so new investment should earn about 13%, modestly above the 10.4% cost of equity."
+      "why": "Return on tangible capital is 18% on a base year with a high-margin history. Land-heavy new investment at lower mid-cycle margins should earn less, but still above the 9.6% cost of equity. I assume 13%."
      },
      "rev_growth": {
       "quotes": [
@@ -257,17 +346,17 @@
        },
        {
         "id": "P6",
-        "quote": "Backlog units at September 30, 2026 decreased 7% to 2,046 homes"
+        "quote": "Backlog units at September 30, 2026 decreased 7% to 2,046 homes, with an average sales price of $539,000."
        }
       ],
       "quotes_given": 2,
-      "why": "Nine-month revenue is down 6% and backlog units are down 7%, so FY2026 should fall about 6% and 2027 should fall again. Growth returns only as community count (about 5% higher) and any rate relief lift deliveries."
+      "why": "Year 1 is fiscal 2026. Nine-month revenue is down 6%, backlog units and value are down 7% and 9%, and rates above 7% hurt affordability. I expect a further small decline in 2027, offset partly by about 5% more communities. Growth then recovers as rates ease and community count lifts volume."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "long-run nominal growth anchor g_anchor 0.0375"
+        "quote": "Cost of equity r 0.0961; long-run nominal growth anchor g_anchor 0.0375."
        },
        {
         "id": "P1",
@@ -275,46 +364,51 @@
        }
       ],
       "quotes_given": 2,
-      "why": "Long-run housing demand is supported by demographics and limited supply, but growth should be at or just below the nominal anchor for a mature, cyclical builder."
+      "why": "Long-run growth tracks housing demand, which management says is supported by demographics and limited supply. I keep it below the 3.75% anchor because of the cyclical, land-constrained business."
      }
     },
     "risks": [
      {
-      "bear_value": 0.09,
+      "bear_value": 0.085,
       "input_hit": "long_run_op_margin",
-      "risk": "Mortgage rates stay above 7%, incentives keep rising and impairments recur, so margins stay near the 2026 level rather than recovering."
+      "risk": "Mortgage rates stay above 7% and buydowns and incentives keep rising, so margins stay near the current 8% instead of recovering"
      },
      {
-      "bear_value": -0.08,
+      "bear_value": -0.06,
       "input_hit": "rev_growth",
-      "risk": "Backlog erosion turns into a deeper multi-year volume decline in 2027-2028."
+      "risk": "Backlog decline and weaker contracts deepen the revenue drop in 2027 and delay recovery"
      },
      {
-      "bear_value": 0.105,
-      "input_hit": "return_on_new_investment_long_run",
-      "risk": "The FILED RECORD's zero debt overstates equity value. Homebuilding notes of $697M and warehouse debt of $230M exist, and the return on new capital may also fall toward the cost of equity."
+      "bear_value": 0.07,
+      "input_hit": "op_margin",
+      "risk": "Further inventory impairments, land write-offs and warranty charges cut near-term margin"
+     },
+     {
+      "bear_value": 0.02,
+      "input_hit": "terminal_growth",
+      "risk": "Housing demand growth over the long run is lower than assumed"
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.09,
+      "long_run_op_margin": 0.095,
       "rev_growth": [
-       -0.098,
-       -0.07,
-       -0.02,
+       -0.10300000000000001,
+       -0.05,
+       0.0,
        0.010000000000000002,
-       0.010000000000000002
+       0.0049999999999999975
       ],
       "terminal_growth": 0.02
      },
      "bull": {
-      "long_run_op_margin": 0.14,
+      "long_run_op_margin": 0.135,
       "rev_growth": [
-       -0.008,
-       0.020000000000000004,
-       0.07,
-       0.1,
-       0.1
+       -0.023,
+       0.03,
+       0.08,
+       0.09,
+       0.08499999999999999
       ],
       "terminal_growth": 0.04
      }
@@ -324,20 +418,20 @@
      "cyclical": "yes",
      "debt_level_representative": {
       "answer": "no",
-      "why": "The record shows total debt of $0.0 million, but the filings show $697.3M of homebuilding senior notes plus $230.4M of mortgage-warehouse borrowings, so the record's zero debt understates what the company carries."
+      "why": "The FILED RECORD shows $0.0 million of debt, but the balance sheet carries $697 million of homebuilding senior notes and $230 million of mortgage-unit bank debt, so the record understates the debt the company actually carries."
      },
-     "margin_position": "The 2025 operating margin of 11.5% is below the 2021-2025 median of about 14.6%, and the 2026 run-rate is lower again at roughly 8.8% for nine months. Mortgage-rate buydowns and higher lot costs are compressing gross margin while volumes slip.",
+     "margin_position": "Margin is well below its recent peak and its 5-year median. Operating margin fell from 15.7% in 2024 to 11.5% in 2025 and to about 8.8% over the first nine months of 2026. The causes are larger mortgage-rate buydowns and incentives, higher lot costs, inventory charges and warranty charges, with mortgage rates above 7%.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The effective rate was 23.5% in 2025 and 23.9% for nine months of 2026, so it is stable and ordinary for a US builder."
+      "why": "The 2025 rate of 23.5% is close to the 23.9% nine-month 2026 rate and the 24.0% a year earlier, so it looks stable."
      },
-     "why": "2025 still carried a mid-cycle-ish margin (11.5%) and revenue of $4.4B, while 2026 is clearly lower: nine-month pretax income is down 37% and Q3 operating margin is about 7.7%. Backlog is down 9% in value, and mortgage rates exceeded 7% by the end of Q3. Years 1-2 should therefore be a trough, followed by a partial recovery toward a mid-cycle margin below the 2021-2025 peak-era median."
+     "why": "2025 was already a down year, with margin falling from 0.1567 to 0.1147, and 2026 is running lower again. Nine-month 2026 pre-tax income is down 37% on revenue down 6%, so the base year overstates near-term earnings. Management expects continued margin pressure. Homebuilding is cyclical and the company has a strong balance sheet to ride through, so I expect a trough in 2026-27 and a partial recovery after that."
     },
-    "value_at_old_defaults": 216.63558542693002,
+    "value_at_old_defaults": 233.85784801202388,
     "values": {
-     "base": 194.87110478156694,
-     "bear": 136.37314069348287,
-     "bull": 307.5789012482441
+     "base": 215.0569068300871,
+     "bear": 151.19691818708208,
+     "bull": 315.22437013285077
     }
    },
    "3000": {
@@ -383,26 +477,27 @@
         "source": "none"
        }
       },
-      "flags": [],
+      "flags": [
+       "capital_events_over_5pct_of_market_cap: events sum to 159,804,000, 5.5% of the market cap 2,921,395,003"
+      ],
       "gross_events": 159804000.0,
       "interim_end": "2026-09-30",
-      "market_cap": 3214009864.0,
+      "market_cap": 2921395003.0,
       "net_effect_on_excess_cash": -140612000.0,
       "shares": {
        "after": 25031231.0,
        "before": 27338000.0,
        "change": -2306769.0,
        "explained_range": [
-        -2190218.0685358252,
-        -547554.5171339563
+        -2409596.435609631,
+        -602399.1089024077
        ],
        "interim": 25031231.0,
-       "price_used": 128.4,
+       "price_used": 116.71,
        "replaced": true,
        "source": "xbrl"
       },
       "stamps": [
-       "shares_outstanding_read_figure_failed_its_check_dropped",
        "acquisitions_paid_not_filed_taken_as_0",
        "special_distributions_not_filed_taken_as_0",
        "disposals_received_not_filed_taken_as_0",
@@ -419,7 +514,6 @@
      "one_offs_charge": 0,
      "one_offs_gain": 0,
      "stamps": [
-      "shares_outstanding_read_figure_failed_its_check_dropped",
       "acquisitions_paid_not_filed_taken_as_0",
       "special_distributions_not_filed_taken_as_0",
       "disposals_received_not_filed_taken_as_0",
@@ -430,23 +524,22 @@
      "x0_after": 381501934.1600073,
      "x0_before": 381501934.1600073
     },
-    "confidence": "low",
+    "confidence": "medium",
     "diagnostics": {
      "da_rule": "pooled",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 3708997446.686941,
-     "seam_ratio": 1.0264488344613354,
-     "tv_share": 0.40353520058959247,
-     "wedge_rate_5": -0.02040656517725006
+     "equity_value": 4706293898.512759,
+     "seam_ratio": 1.0222941938226535,
+     "tv_share": 0.44482470145243674,
+     "wedge_rate_5": -0.022821309849589255
     },
     "flags": [
      "base_year_not_representative",
-     "debt_level_representative_no: The FILED RECORD shows total debt of $0.0 million, but the balance sheet carries about $697 million of senior notes plus $230 million of mortgage warehouse borrowings, so the record understates the debt the company will keep.",
-     "confidence_low",
+     "debt_level_representative_no: The filed record shows total debt of $0.0 million, but the company carries about $697M of senior notes and $230M of mortgage-unit bank debt; the mortgage borrowings revolve with loans held for sale, so the filed figure understates debt.",
      "pretax_derived_from_net_income_nci_tax",
      "working_capital_unclassified_balance_sheet",
-     "quotes_verified: 10 of 10",
-     "shares_outstanding_read_figure_failed_its_check_dropped",
+     "quotes_verified: 11 of 11",
+     "capital_events_over_5pct_of_market_cap: events sum to 159,804,000, 5.5% of the market cap 2,921,395,003",
      "acquisitions_paid_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
      "disposals_received_not_filed_taken_as_0",
@@ -455,53 +548,95 @@
     "inputs": {
      "capex_to_revenue": 0.003,
      "fade_years": 8,
-     "long_run_op_margin": 0.108,
+     "long_run_op_margin": 0.12,
      "op_margin": [
       0.086,
-      0.075,
       0.08,
       0.09,
-      0.098
+      0.1,
+      0.11
      ],
-     "return_on_new_investment_long_run": 0.14,
+     "return_on_new_investment_long_run": 0.13,
      "rev_growth": [
-      -0.058,
-      -0.04,
-      0.03,
-      0.05,
+      -0.063,
+      -0.02,
+      0.04,
+      0.06,
       0.05
      ],
      "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "year 1 growth -0.0643 and margin 0.0884, margin 0.1301 (persist), growth 0.0375, terminal RONIC 0.1044 (equity return r 0.1044), F 10",
+    "old_defaults_inputs": "year 1 growth -0.0643 and margin 0.0884, margin 0.1301 (persist), growth 0.0375, terminal RONIC 0.0961 (equity return r 0.0961), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 4,
      "kept": 50
     },
     "ranges": {
      "long_run_op_margin": [
-      0.085,
-      0.13
+      0.095,
+      0.14
      ],
      "rev_growth_y3": [
-      -0.01,
-      0.07
+      -0.02,
+      0.09
      ],
      "terminal_growth": [
       0.02,
-      0.04
+      0.0375
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.8290534173838823,
+      "beta_se": 0.05045978964786557,
+      "beta_used": 0.8366251472512587,
+      "beta_used_unclamped": 0.8366251472512587,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 1.1340000000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "MHO",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9751703075259315,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.09612227360180642,
+     "loading_adjusted": 1.1340000000000001,
+     "rf": 0.0484,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.11608676524481938,
+     "ke_low": 0.07615778195879346,
+     "values_high": {
+      "base": 181.92770321357142,
+      "bear": 119.20094014930815,
+      "bull": 265.4531652258524
+     },
+     "values_low": {
+      "base": 311.4922114446858,
+      "bear": 173.79430463139082,
+      "bull": 524.6644501400037
+     }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Pooled over those years: capital expenditure / revenue 0.0028"
+        "quote": "capital expenditure / revenue 0.0028"
+       },
+       {
+        "id": "F3",
+        "quote": "Purchase of property and equipment | (9,160) | (5,352)"
        }
       ],
-      "quotes_given": 1,
-      "why": "Homebuilding needs little fixed capital, and capex has been about 0.3% of revenue. Land and inventory investment is in working capital, not capex."
+      "quotes_given": 2,
+      "why": "Property and equipment spending is tiny (0.3% of revenue); land and inventory growth is working capital, not capex, so I hold the pooled ratio."
      },
      "fade_years": {
       "quotes": [
@@ -511,21 +646,21 @@
        }
       ],
       "quotes_given": 1,
-      "why": "Moving from the 2030 margin to the long-run margin and from year-5 growth to terminal growth should take about eight years, roughly one housing cycle."
+      "why": "An eight-year fade lets margin and growth move from the cycle trough to mid-cycle levels, which is a gradual normalisation for a cyclical builder."
      },
      "long_run_op_margin": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "2024-12-31 | $4,504.7 million | 0.1168 | 0.1567"
+        "quote": "2019-12-31 | $2,500.3 million | 0.0936 | 0.0748"
        },
        {
         "id": "REC",
-        "quote": "2019-12-31 | $2,500.3 million | 0.0936 | 0.0748"
+        "quote": "2024-12-31 | $4,504.7 million | 0.1168 | 0.1567"
        }
       ],
       "quotes_given": 2,
-      "why": "The 2013-2019 margins were about 6-8% and the 2020-2024 margins were 10-16%, which looks like a supercycle with land-cost inflation persisting. Margins below the long-run median tend to revert fairly quickly, so I settle at a mid-cycle level between the two eras."
+      "why": "Pre-2020 margins were 6-8% and 2021-2025 ran 11-15%. I assume a mid-cycle margin of about 12%, helped by scale and the financial services arm but held back by higher lot costs."
      },
      "op_margin": {
       "quotes": [
@@ -534,12 +669,12 @@
         "quote": "Gross margin decreased 300 basis points to 20.9% and decreased 310 basis points to 21.7%, respectively"
        },
        {
-        "id": "P4",
-        "quote": "Our profitability decreased from the prior year, primarily as a result of higher lot costs and the increased cost of mortgage interest rate buydown incentives due to the elevated mortgage interest rates."
+        "id": "REC",
+        "quote": "2025-12-31 | $4,417.8 million | -0.0193 | 0.1147"
        }
       ],
       "quotes_given": 2,
-      "why": "Gross margin is falling because of buydowns and lot costs. Fixed selling and administrative costs on lower revenue push the operating margin to a trough around 2027. Recovery is gradual, assuming incentives ease."
+      "why": "Gross margin fell 310 basis points over nine months on buydowns and lot costs, and the third-quarter operating margin was about 7.7%. I assume a trough in 2027 and a gradual recovery as incentive pressure eases."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
@@ -549,7 +684,7 @@
        }
       ],
       "quotes_given": 1,
-      "why": "The base-year return on tangible capital of 18% was earned at peak-ish margins. Land-heavy new investment at a mid-cycle margin should earn less, but still above the 10.4% cost of equity."
+      "why": "The base-year return on tangible capital of 18% came from a high-margin period. Land-heavy new investment at lower margins should earn closer to 13%, which is above the 9.6% cost of equity."
      },
      "rev_growth": {
       "quotes": [
@@ -559,62 +694,62 @@
        },
        {
         "id": "P6",
-        "quote": "Homes in backlog at September 30, 2026 had a total sales value of $1.1 billion, a 9% decrease from a year ago."
+        "quote": "Backlog units at September 30, 2026 decreased 7% to 2,046 homes"
        }
       ],
       "quotes_given": 2,
-      "why": "Revenue is shrinking in 2026 (-6% over nine months). Backlog value is down 9% and rates are above 7%, so I expect a further decline in 2027. Growth then resumes from about 5% more communities and a normalising market."
+      "why": "Revenue is down 6% over nine months and backlog units and value are down, so 2026 falls again. A slow recovery follows from community-count growth of about 5% a year if absorption stabilises, though absorption is slipping (2.6 per month versus 2.7)."
      },
      "terminal_growth": {
       "quotes": [
        {
-        "id": "P1",
-        "quote": "We expect favorable demographic trends to benefit the housing industry over the long-term."
+        "id": "REC",
+        "quote": "long-run nominal growth anchor g_anchor 0.0375"
        }
       ],
       "quotes_given": 1,
-      "why": "Long-run growth is supported by demographics and housing undersupply, but it is held below the 3.75% nominal anchor because the industry is cyclical and mature."
+      "why": "Long-run growth should sit slightly below the nominal anchor because homebuilding is mature and cyclical, even though undersupply and demographics are supportive."
      }
     },
     "risks": [
      {
-      "bear_value": 0.085,
+      "bear_value": 0.09,
       "input_hit": "long_run_op_margin",
-      "risk": "Mortgage rates stay above 7%, buydowns keep growing and impairments rise, so margins stay near the trough and do not recover to a mid-cycle level."
+      "risk": "Mortgage rates stay above 7%, so buydown costs and lot costs keep margins at trough levels"
      },
      {
-      "bear_value": -0.03,
+      "bear_value": 0.0,
       "input_hit": "rev_growth",
-      "risk": "Backlog erosion and weak affordability produce a second year of revenue decline and a slower recovery."
+      "risk": "Backlog and absorption keep falling and demand stays weak, so revenue stagnates"
      },
      {
-      "bear_value": 0.1,
-      "input_hit": "return_on_new_investment_long_run",
-      "risk": "Prolonged weak earnings lower returns on new land investment toward or below the cost of equity."
+      "bear_value": 0.02,
+      "input_hit": "terminal_growth",
+      "risk": "Slower long-run industry growth"
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.085,
+      "long_run_op_margin": 0.095,
       "rev_growth": [
-       -0.098,
+       -0.123,
        -0.08,
-       -0.010000000000000002,
-       0.010000000000000002,
-       0.010000000000000002
+       -0.019999999999999997,
+       0.0,
+       -0.009999999999999995
       ],
       "terminal_growth": 0.02
      },
      "bull": {
-      "long_run_op_margin": 0.13,
+      "long_run_op_margin": 0.14,
       "rev_growth": [
-       -0.017999999999999995,
-       6.938893903907228e-18,
-       0.07,
-       0.09000000000000001,
-       0.09000000000000001
+       -0.013000000000000005,
+       0.029999999999999995,
+       0.09,
+       0.10999999999999999,
+       0.1
       ],
-      "terminal_growth": 0.04
+      "terminal_growth": 0.0375
      }
     },
     "situation": {
@@ -622,29 +757,29 @@
      "cyclical": "yes",
      "debt_level_representative": {
       "answer": "no",
-      "why": "The FILED RECORD shows total debt of $0.0 million, but the balance sheet carries about $697 million of senior notes plus $230 million of mortgage warehouse borrowings, so the record understates the debt the company will keep."
+      "why": "The filed record shows total debt of $0.0 million, but the company carries about $697M of senior notes and $230M of mortgage-unit bank debt; the mortgage borrowings revolve with loans held for sale, so the filed figure understates debt."
      },
-     "margin_position": "The 2025 operating margin of 11.5% is below the 2021-2024 range of 13.8-15.7%. The 2026 nine-month margin is lower again, about 8.8%, and the third quarter was about 7.7%. The cause is more mortgage-rate buydowns and incentives, higher lot costs and slightly fewer homes delivered at lower prices. The 2021-2024 margins look like an upcycle peak, and the 2013-2019 margins were 5.7-7.9%.",
+     "margin_position": "The 2025 operating margin of 11.5% is already below the 2021-2025 median of about 14.6%, and 2026 is lower still (nine-month operating income of $270.6M on $3,060M revenue, about 8.8%). Mortgage buydowns, higher lot costs and inventory charges are compressing gross margin while mortgage rates exceed 7%. The 2021-2025 median reflects a boom, so I do not expect a full return to it.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The effective rate was 23.5% in 2025 and 23.9% in the first nine months of 2026, so about 24% looks sustainable."
+      "why": "The 23.5% base-year rate matches the 23.9% nine-month 2026 effective rate, so it looks stable."
      },
-     "why": "2025 was already a declining year: gross margin fell 360 basis points and there were $47.7 million of inventory charges and write-offs plus $11.2 million of warranty charges. 2026 has weakened further, with nine-month pre-tax income down 37%, backlog value down 9% and mortgage rates above 7%. I forecast a trough in 2027 and a partial recovery toward a mid-cycle margin, not a return to the 2022-2024 peak."
+     "why": "Fiscal 2025 already included $47.7M of inventory charges and $11.2M of warranty costs, and 2026 is running well below it, with revenue down 6% and pretax income down 37% over nine months. Year 1 therefore starts from a lower base than the filed margin. Backlog is down 7% in units and 9% in value, so year 1 revenue falls again. A recovery depends on mortgage rates and incentive costs easing."
     },
-    "value_at_old_defaults": 216.63558542693002,
+    "value_at_old_defaults": 233.85784801202388,
     "values": {
-     "base": 184.6224080226298,
-     "bear": 130.07735272893947,
-     "bull": 268.67922015759035
+     "base": 227.28097216285877,
+     "bear": 139.593495377126,
+     "bull": 350.69748025369245
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": 216.63558542693002,
-  "value_at_old_defaults_quoted": 216.63558542693002,
-  "version": "decided.v3.1 2026-11-20 WO_NC10a"
+  "value_at_old_defaults": 233.85784801202388,
+  "value_at_old_defaults_quoted": 233.85784801202388,
+  "version": "decided.v3.6 2026-12-17 DA3"
  },
- "equity_value": 4749594891.001653,
+ "equity_value": 5536130814.561238,
  "family": "operating",
  "far_from_price": false,
  "filed_shares": 25031231.0,
@@ -654,7 +789,7 @@
   "In 2025 the company recorded $11.2 million of additional warranty claims in two Florida communities, mainly for attic ventilation issues."
  ],
  "in_code_book": false,
- "ke": 0.10436215402215951,
+ "ke": 0.09612227360180642,
  "market_cap_at_publish": 2921395003,
  "model": "claude-sonnet-5-5",
  "news": [],
@@ -662,16 +797,25 @@
  "pending_offer": null,
  "price_at_publish": 116.71,
  "qwen_book": null,
- "rate_band_verdicts": null,
+ "rate_band_verdicts": {
+  "high": "BUY",
+  "low": "BUY"
+ },
+ "reading": {
+  "date": "2026-12-10T15:52:37Z",
+  "model": "gemini-4-hydrogen-high via agy",
+  "reused": true,
+  "run_dir": "cache/m3m/runs/MHO_20261210T155237Z_0ae51663162b_1"
+ },
  "release_truncated": [],
- "screener_commit": "39dbd7e032be8ab9ab4996a09867db7a5c72f380",
+ "screener_commit": "691fb16b17290df53e6cdd49e01ccd146d9af5fc",
  "seed_base": {
-  "1000": 194.87110478156694,
-  "3000": 184.6224080226298
+  "1000": 215.0569068300871,
+  "3000": 227.28097216285877
  },
  "seeds_agree": true,
  "share_unit_note": null,
- "source": "screener list refresh",
+ "source": "on request (method_changed)",
  "tasks": {
   "business_model": [
    {
@@ -1318,18 +1462,18 @@
  },
  "ticker": "MHO",
  "under_review": null,
- "upside": 0.6257968833808034,
+ "upside": 0.8950298774647552,
  "valuation": null,
- "value_base": 189.74675640209836,
- "value_bear": 133.22524671121118,
- "value_bull": 288.12906070291723,
+ "value_base": 221.16893949647294,
+ "value_bear": 145.39520678210403,
+ "value_bull": 332.9609251932716,
  "value_per_filed_share": {
-  "base": 189.74675640209836,
-  "bear": 133.22524671121118,
-  "bull": 288.12906070291723
+  "base": 221.16893949647294,
+  "bear": 145.39520678210403,
+  "bull": 332.9609251932716
  },
  "valued": true,
  "verdict": "BUY",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return +21.8 points a year against the required return over 3 years"
+ "verdict_depends_on_rate": false,
+ "verdict_reason": "expected return +27.8 points a year against the required return over 3 years"
 }

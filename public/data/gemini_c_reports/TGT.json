@@ -1,21 +1,20 @@
 {
- "alpha_pts": 8.63000776811807,
+ "alpha_pts": -1.8894710045478074,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-11-25T18:52:30.000Z",
   "accepted_utc": "2026-11-25T23:52:30Z",
   "accession": "0000027419-26-000053",
-  "decision_time": "2026-11-30T15:47:59Z",
+  "decision_time": "2026-12-17T00:28:59Z",
   "form": "10-Q",
   "period": "2026-10-31"
  },
- "claims": 91,
- "claims_supported": 74,
- "date": "2026-11-30T15:47:59Z",
+ "claims": 90,
+ "claims_supported": 79,
+ "date": "2026-12-17T00:28:59Z",
  "decided": {
   "flags": [
-   "situation_unclear",
    "run 1000: base_year_not_representative",
    "run 1000: quotes_verified: 12 of 12",
    "run 1000: acquisitions_paid_not_filed_taken_as_0",
@@ -23,15 +22,53 @@
    "run 1000: special_distributions_not_filed_taken_as_0",
    "run 1000: disposals_received_not_filed_taken_as_0",
    "run 3000: base_year_not_representative",
-   "run 3000: quotes_verified: 14 of 14",
+   "run 3000: quotes_verified: 12 of 12",
    "run 3000: acquisitions_paid_not_filed_taken_as_0",
    "run 3000: shares_issued_proceeds_not_filed_taken_as_0",
    "run 3000: special_distributions_not_filed_taken_as_0",
    "run 3000: disposals_received_not_filed_taken_as_0"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "year 1 growth 0.0635 and margin 0.0679, margin 0.0505 (persist), growth 0.0375, terminal RONIC 0.0645 (equity return r 0.0751), F 10",
-  "run_gap": 0.0054804493513093515,
+  "old_defaults_inputs": "year 1 growth 0.0635 and margin 0.0679, margin 0.0505 (persist), growth 0.0375, terminal RONIC 0.0741 (equity return r 0.0873), F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 0.6853046435250358,
+    "beta_se": 0.048121240377635245,
+    "beta_used": 0.682358246271395,
+    "beta_used_unclamped": 0.682358246271395,
+    "days": 1260,
+    "first_day": "2021-12-07",
+    "last_day": "2026-12-14",
+    "sector_loading": 0.5551200000000001,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "TGT",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9773675513957665,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.08732267287207499,
+   "loading_adjusted": 0.5551200000000001,
+   "rf": 0.0484,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.10728716451508795,
+   "ke_low": 0.06735818122906202,
+   "values_high": {
+    "base": 116.5539693368954,
+    "bear": 93.86167056893285,
+    "bull": 140.37997808513106
+   },
+   "values_low": {
+    "base": 218.06735216166612,
+    "bear": 157.3366998987863,
+    "bull": 295.07116535891225
+   }
+  },
+  "run_gap": 0.04044287245324327,
   "runs": {
    "1000": {
     "adjustments": {
@@ -71,7 +108,7 @@
       "flags": [],
       "gross_events": 253000000.0,
       "interim_end": "2026-10-31",
-      "market_cap": 77971252040.0,
+      "market_cap": 71809430609.0,
       "net_effect_on_excess_cash": -253000000.0,
       "shares": {
        "after": 455600000.0,
@@ -111,10 +148,10 @@
     "diagnostics": {
      "da_rule": "pooled",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 75235573219.34369,
-     "seam_ratio": 1.0552789617806033,
-     "tv_share": 0.562555878538154,
-     "wedge_rate_5": 0.009001087206904412
+     "equity_value": 55384740022.158844,
+     "seam_ratio": 1.0538357566301573,
+     "tv_share": 0.47594511758194097,
+     "wedge_rate_5": 0.008775849739047312
     },
     "flags": [
      "base_year_not_representative",
@@ -127,42 +164,80 @@
     "inputs": {
      "capex_to_revenue": 0.047,
      "fade_years": 10,
-     "long_run_op_margin": 0.057,
+     "long_run_op_margin": 0.055,
      "op_margin": [
       0.062,
       0.054,
+      0.055,
       0.056,
-      0.057,
-      0.058
+      0.056
      ],
-     "return_on_new_investment_long_run": 0.14,
+     "return_on_new_investment_long_run": 0.12,
      "rev_growth": [
       0.06,
       0.04,
       0.035,
-      0.03,
-      0.03
+      0.033,
+      0.032
      ],
      "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "year 1 growth 0.0635 and margin 0.0679, margin 0.0505 (persist), growth 0.0375, terminal RONIC 0.0645 (equity return r 0.0751), F 10",
+    "old_defaults_inputs": "year 1 growth 0.0635 and margin 0.0679, margin 0.0505 (persist), growth 0.0375, terminal RONIC 0.0741 (equity return r 0.0873), F 10",
     "prior_read_claims": {
-     "dropped_unsupported": 17,
-     "kept": 74
+     "dropped_unsupported": 11,
+     "kept": 79
     },
     "ranges": {
      "long_run_op_margin": [
-      0.048,
-      0.066
+      0.047,
+      0.065
      ],
      "rev_growth_y3": [
-      0.02,
+      0.015,
       0.05
      ],
      "terminal_growth": [
-      0.022,
+      0.025,
       0.035
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.6853046435250358,
+      "beta_se": 0.048121240377635245,
+      "beta_used": 0.682358246271395,
+      "beta_used_unclamped": 0.682358246271395,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.5551200000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "TGT",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9773675513957665,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.08732267287207499,
+     "loading_adjusted": 0.5551200000000001,
+     "rf": 0.0484,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.10728716451508795,
+     "ke_low": 0.06735818122906202,
+     "values_high": {
+      "base": 118.6191105844704,
+      "bear": 95.19944729177142,
+      "bull": 146.24815132265707
+     },
+     "values_low": {
+      "base": 223.07495393232776,
+      "bear": 160.28778151600247,
+      "bull": 310.4756252705
+     }
     },
     "reasons": {
      "capex_to_revenue": {
@@ -172,36 +247,36 @@
         "quote": "the Company expects to invest between $5 billion and $6 billion in capital expenditures in 2027."
        },
        {
-        "id": "P3",
-        "quote": "We expect capital expenditures in 2026 of approximately $5 billion"
+        "id": "F3",
+        "quote": "Expenditures for property and equipment | (3,762) | (2,842)"
        }
       ],
       "quotes_given": 2,
-      "why": "Capex is stepping up to about $5 billion in FY2026 and $5-6 billion in 2027, well above the 3.84% pooled average, as Target adds new stores and remodels. About 4.7% of revenue is held for years 1-5."
+      "why": "Nine-month 2026 capex was 4.8% of sales, and management guides to $5-6B in 2027, about 5% of sales. I use 4.7% across years 1-5, above the 3.8% five-year pooled level, and add nothing for leases."
      },
      "fade_years": {
       "quotes": [
        {
         "id": "P3",
-        "quote": "In 2025, we announced a multi-year initiative to transform various aspects of our business"
+        "quote": "Comparable sales change | (2.6)% | 0.1% | (3.7)%"
        }
       ],
       "quotes_given": 1,
-      "why": "A moderate fade of 10 years lets margin and growth move from the recovery path to steady state, since this is a mature retailer in the middle of a multi-year transformation rather than a rapidly changing business."
+      "why": "A ten-year fade lets the recovery-year growth and the post-refund margin settle to mature levels."
      },
      "long_run_op_margin": {
       "quotes": [
        {
         "id": "P3",
-        "quote": "Operating income margin rate | 4.9 | 5.2 | 5.3"
+        "quote": "Adjusted operating income margin rate (b) | 4.6 | 5.2 | 5.3"
        },
        {
-        "id": "P6",
-        "quote": "Excluding tariff refunds, third quarter gross margin rate would have expanded approximately 1.2 percentage points over the prior year rate of 28.2 percent"
+        "id": "REC",
+        "quote": "2019-02-02 | $75,356.0 million | 0.0363 | 0.0545"
        }
       ],
       "quotes_given": 2,
-      "why": "Filed margins were 5.2-5.3% in FY2023-24 and 4.9% in FY2025, and roughly 5.5-7.7% before 2022. Ex-refund margins are recovering and advertising mix helps, but competition and tariffs cap the upside, so I use 5.7%."
+      "why": "The margin was 5.2-5.3% in 2023-24 and 4.6% adjusted in 2025. Roundel, card income and supply-chain productivity are structural positives, but price investment, labor and tariffs are offsets. I set 5.5%, above the recent trough but well below the 7-8% peaks of 2010-2012 and 2021."
      },
      "op_margin": {
       "quotes": [
@@ -211,25 +286,25 @@
        },
        {
         "id": "P4",
-        "quote": "Adjusted SG&A expense rate (b) | 21.9 | 21.3 | 21.8 | 21.4"
+        "quote": "For both the three and nine month periods, the increase in Adjusted SG&A expense rate in 2026 reflected higher incentive compensation, as well as expenses related to investments in new and existing stores, partially offset by the leverage benefit of higher sales."
        }
       ],
       "quotes_given": 2,
-      "why": "Year 1 uses the guided 6.2% GAAP margin, which includes about 1.1 points of tariff refunds. Year 2 drops back to the underlying margin of about 5.1% plus modest improvement from Roundel and supply chain gains. Rising SG&A, new tariffs and price investment limit further gains."
+      "why": "Year 1 is the guided GAAP margin of about 6.2%, which includes about 1.1 points of non-recurring tariff refunds. Year 2 drops the refunds and carries higher incentive pay, store labor and new tariffs, partly offset by lower markdowns and Roundel growth, giving a margin of about 5.4%."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
-        "id": "P3",
-        "quote": "after-tax ROIC was 13.8 percent, compared to 15.4 percent"
+        "id": "P4",
+        "quote": "after-tax ROIC was 16.5 percent, compared with 13.4 percent for the trailing twelve months ended November 1, 2025"
        },
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0645."
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0741."
        }
       ],
       "quotes_given": 2,
-      "why": "Base-year return on tangible capital of 19.4% is above the 6.45% break-even. After-tax ROIC was 13.8% in FY2025 and 16.5% trailing, including 3.0 points from refunds. I use 14%, with new store and remodel returns fading toward that level."
+      "why": "Reported ROIC is 16.5% but includes 3.0 points from tariff refunds, and the base-year return on tangible capital is 19%. New stores, remodels and supply chain face competition and heavy spending, so I assume a return of about 12%, well above the 7.4% breakeven but below the current average."
      },
      "rev_growth": {
       "quotes": [
@@ -238,66 +313,61 @@
         "quote": "Full-year net sales growth in a range around 6 percent, one percentage point higher than the prior guidance range."
        },
        {
-        "id": "P3",
-        "quote": "Comparable sales decreased 2.6 percent, driven by a 2.2 percent decrease in traffic and a 0.4 percent decrease in average transaction amount."
+        "id": "P4",
+        "quote": "A comparable sales increase of 5.6 percent, reflecting a 5.0 percent increase in traffic and a 0.6 percent increase in average transaction amount;"
        }
       ],
       "quotes_given": 2,
-      "why": "Management guides FY2026 growth to around 6%, backed by traffic-led comparable sales and new stores. I fade growth to about 3% as the recovery from a weak FY2025 is lapped and growth settles toward store growth plus modest comparable sales."
+      "why": "Year 1 follows management's guidance of about 6% growth, driven by traffic-led comparable sales and new stores. Growth then fades toward 3% as the easy prior-year comparisons and the rebound lapse, with store growth of about 1.5% a year and advertising adding a little."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "long-run nominal growth anchor g_anchor 0.0375"
+        "quote": "Cost of equity r 0.0873; long-run nominal growth anchor g_anchor 0.0375."
        }
       ],
       "quotes_given": 1,
-      "why": "A mature U.S. discount retailer with about 2,000 stores should grow roughly with nominal GDP or a bit below it. I set 3.0%, below the 3.75% anchor, given limited white space and competition."
+      "why": "A mature, U.S.-only discount retailer with about 2,000 stores should grow roughly with nominal GDP, a little below the 3.75% anchor, since new-store growth is limited and share is contested."
      }
     },
     "risks": [
      {
       "bear_value": 0.048,
-      "input_hit": "long_run_op_margin",
-      "risk": "Tariff refunds do not recur and new tariffs and price investment compress margins back to the weak FY2023-25 levels."
+      "input_hit": "op_margin",
+      "risk": "Tariff refunds do not recur, new tariffs raise cost of sales, and price investment squeezes gross margin."
      },
      {
-      "bear_value": 0.015,
+      "bear_value": 0.02,
       "input_hit": "rev_growth",
-      "risk": "Holiday demand disappoints against a large inventory build, forcing markdowns and slowing the sales recovery."
+      "risk": "Third-quarter traffic strength proves to be a rebound from an easy comparison, and demand fades from a value-focused consumer."
      },
      {
-      "bear_value": 0.09,
-      "input_hit": "return_on_new_investment_long_run",
-      "risk": "Larger capital program earns lower returns, with new stores and remodels failing to lift sales proportionately."
-     },
-     {
-      "bear_value": 0.055,
-      "input_hit": "capex_to_revenue",
-      "risk": "Higher SG&A and capital intensity persist without matching sales growth."
+      "bear_value": 0.045,
+      "input_hit": "long_run_op_margin",
+      "risk": "Competition, boycotts and SG&A deleverage keep the long-run margin near the 2025 trough."
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.048,
+      "long_run_op_margin": 0.047,
       "rev_growth": [
-       0.045,
-       0.024999999999999998,
-       0.02,
-       0.014999999999999996,
-       0.014999999999999996
+       0.039999999999999994,
+       0.019999999999999997,
+       0.015,
+       0.012999999999999998,
+       0.011999999999999997
       ],
-      "terminal_growth": 0.022
+      "terminal_growth": 0.025
      },
      "bull": {
-      "long_run_op_margin": 0.066,
+      "long_run_op_margin": 0.065,
       "rev_growth": [
        0.075,
        0.055,
        0.05,
-       0.045,
-       0.045
+       0.048,
+       0.047
       ],
       "terminal_growth": 0.035
      }
@@ -307,20 +377,20 @@
      "cyclical": "no",
      "debt_level_representative": {
       "answer": "yes",
-      "why": "Target holds A-category ratings, repays maturities without heavy re-borrowing, and keeps debt of about $15 billion against an operating income base of $5-7 billion."
+      "why": "Debt of $14.4B was about $15.3B at Oct 31, 2026 against A-range ratings and a stable capital policy, so it is a reasonable level relative to size."
      },
-     "margin_position": "Reported FY2025 margin of 4.88% sits below the 2010-2020 range of roughly 5.5-7.7%, after weak comparable sales, tariff costs and markdowns. FY2026 is flattered by about 1.1 points of one-off tariff refunds. The underlying margin is about 5.1%, recovering as traffic improves.",
+     "margin_position": "The base-year GAAP margin of 4.88% sits below the 2010-2022 range of 5.5-8.4% and is roughly in line with 2023-2025. Adjusted FY2025 margin was 4.6% after elevated markdowns, tariff costs and SG&A deleverage on falling sales. FY2026 reported margin (about 6.2% guided) is inflated by roughly 1.1 points of one-time IEEPA tariff refunds. The underlying margin is therefore about 5.1%, recovering as markdowns normalise and sales leverage returns.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The base-year rate of 22.3% is close to the 23.1% trailing-twelve-month rate and the 23.9% rate in the latest quarter, so a rate of roughly 23% is sustainable."
+      "why": "The 22.3% base-year rate is close to the 23.9% rate in the nine months to October 2026, so a rate of about 23% is sustainable."
      },
-     "why": "FY2025 was a down year, with comparable sales of -2.6% and elevated markdowns and tariff costs. It also included a $593 million interchange settlement gain and $250 million of transformation costs, which roughly offset in operating income. FY2026 is running well ahead, but about 1.1 points of its margin comes from refunds that cannot be assumed to recur. I therefore start from the guided 6% growth and 6.2% margin, step the margin back to the underlying level in year 2, and let it recover slowly toward a mid-5% long-run level."
+     "why": "FY2025 had comparable sales of -2.6%, $593M of interchange settlement gains, $250M of transformation costs and tariff-related markdowns, so it is a trough-like, noisy year. FY2026 is a rebound year (Q3 comps +5.6%) flattered by non-recurring refunds. The steady state sits between the two, with sales growth of about 3-4% and an underlying margin of about 5.3-5.6%."
     },
-    "value_at_old_defaults": 163.94624931735706,
+    "value_at_old_defaults": 143.38578657424233,
     "values": {
-     "base": 196.9791177367927,
-     "bear": 145.76764025176576,
-     "bull": 262.41420300141715
+     "base": 152.43351956570123,
+     "bear": 117.26154730797326,
+     "bull": 196.5179952410172
     }
    },
    "3000": {
@@ -361,7 +431,7 @@
       "flags": [],
       "gross_events": 253000000.0,
       "interim_end": "2026-10-31",
-      "market_cap": 77971252040.0,
+      "market_cap": 71809430609.0,
       "net_effect_on_excess_cash": -253000000.0,
       "shares": {
        "after": 455600000.0,
@@ -401,14 +471,14 @@
     "diagnostics": {
      "da_rule": "pooled",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 75699982406.24052,
-     "seam_ratio": 1.0432731108974718,
-     "tv_share": 0.5468688496898033,
-     "wedge_rate_5": 0.007417810625502934
+     "equity_value": 52826532062.52922,
+     "seam_ratio": 1.0561147966354072,
+     "tv_share": 0.4711873664151351,
+     "wedge_rate_5": 0.008007200719624165
     },
     "flags": [
      "base_year_not_representative",
-     "quotes_verified: 14 of 14",
+     "quotes_verified: 12 of 12",
      "acquisitions_paid_not_filed_taken_as_0",
      "shares_issued_proceeds_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
@@ -417,71 +487,105 @@
     "inputs": {
      "capex_to_revenue": 0.045,
      "fade_years": 10,
-     "long_run_op_margin": 0.056,
+     "long_run_op_margin": 0.052,
      "op_margin": [
       0.062,
       0.054,
-      0.056,
-      0.057,
-      0.058
+      0.053,
+      0.052,
+      0.052
      ],
      "return_on_new_investment_long_run": 0.13,
      "rev_growth": [
       0.06,
-      0.045,
       0.04,
       0.035,
+      0.03,
       0.03
      ],
      "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "year 1 growth 0.0635 and margin 0.0679, margin 0.0505 (persist), growth 0.0375, terminal RONIC 0.0645 (equity return r 0.0751), F 10",
+    "old_defaults_inputs": "year 1 growth 0.0635 and margin 0.0679, margin 0.0505 (persist), growth 0.0375, terminal RONIC 0.0741 (equity return r 0.0873), F 10",
     "prior_read_claims": {
-     "dropped_unsupported": 17,
-     "kept": 74
+     "dropped_unsupported": 11,
+     "kept": 79
     },
     "ranges": {
      "long_run_op_margin": [
-      0.047,
-      0.063
+      0.045,
+      0.06
      ],
      "rev_growth_y3": [
-      0.02,
-      0.055
+      0.015,
+      0.045
      ],
      "terminal_growth": [
       0.025,
       0.035
      ]
     },
+    "rate": {
+     "beta": {
+      "beta_own": 0.6853046435250358,
+      "beta_se": 0.048121240377635245,
+      "beta_used": 0.682358246271395,
+      "beta_used_unclamped": 0.682358246271395,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.5551200000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "TGT",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9773675513957665,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.08732267287207499,
+     "loading_adjusted": 0.5551200000000001,
+     "rf": 0.0484,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.10728716451508795,
+     "ke_low": 0.06735818122906202,
+     "values_high": {
+      "base": 114.4888280893204,
+      "bear": 92.5238938460943,
+      "bull": 134.51180484760505
+     },
+     "values_low": {
+      "base": 213.05975039100448,
+      "bear": 154.38561828157012,
+      "bull": 279.66670544732455
+     }
+    },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
-        "id": "P3",
-        "quote": "We expect capital expenditures in 2026 of approximately $5 billion"
+        "id": "P6",
+        "quote": "the Company expects to invest between $5 billion and $6 billion in capital expenditures in 2027."
        },
        {
-        "id": "P6",
-        "quote": "the Company expects to invest between $5 billion and $6 billion in capital expenditures in 2027"
+        "id": "F3",
+        "quote": "Expenditures for property and equipment | (3,762) | (2,842)"
        }
       ],
       "quotes_given": 2,
-      "why": "Management guides fiscal 2026 capex of about $5 billion and $5-6 billion for 2027, which is about 4.5% of revenue. That is above the 3.84% pooled average because of the store remodel and new-store program."
+      "why": "Nine-month capex ran at about 4.8% of sales and management guides 2027 capex to $5-6 billion. That is about 4.5-5% of sales, above the pooled 3.8%. Finance and operating lease additions are small and not added."
      },
      "fade_years": {
       "quotes": [
        {
         "id": "P1",
-        "quote": "Our ability to positively differentiate ourselves from other retailers and provide compelling value to our guests largely determines our competitive position within the retail industry."
-       },
-       {
-        "id": "REC",
-        "quote": "2026-01-31 | $104,780.0 million | -0.0168 | 0.0488"
+        "quote": "Nearly all of our sales are generated within the U.S."
        }
       ],
-      "quotes_given": 2,
-      "why": "I use a 10-year fade because the margin is still moving from a depressed, refund-affected level to a normal one, and Target's competitive position depends on continued differentiation against many retailer types. That points to a gradual convergence rather than a quick snap-back or a permanent step change. The recent margin history (4.9% in the base year against 5.2-5.3% earlier) shows the gap closes over years, not quarters."
+      "quotes_given": 1,
+      "why": "Margins and growth are not far from steady state by year 5, but a mature retailer takes time to settle, so I use a medium 10-year fade."
      },
      "long_run_op_margin": {
       "quotes": [
@@ -491,11 +595,11 @@
        },
        {
         "id": "P6",
-        "quote": "Non-merchandise sales grew nearly 20 percent, reflecting strong growth in Roundel ad revenue"
+        "quote": "Excluding tariff refunds, third quarter gross margin rate would have expanded approximately 1.2 percentage points over the prior year rate of 28.2 percent"
        }
       ],
       "quotes_given": 2,
-      "why": "The five-year median margin is about 5.2%, and the margin has been in a 4.9-5.3% band outside the 2021-22 peak. Advertising and card income, lower shrink and supply chain productivity justify a modestly higher level of about 5.6%, but tariff and competitive pressure cap it."
+      "why": "The margin settles near the FY2024 level of 5.2%, which is above the 4.6% adjusted trough and below the 2021-22 peaks. Roundel and card income support the upside. Price investment, wage and incentive costs and tariffs cap it."
      },
      "op_margin": {
       "quotes": [
@@ -505,25 +609,25 @@
        },
        {
         "id": "P4",
-        "quote": "The U.S. administration has instituted new tariffs against most major trading partners."
+        "quote": "Adjusted operating income margin rate (a)(b) | 6.2 | 4.4 | 6.8 | 4.4"
        }
       ],
       "quotes_given": 2,
-      "why": "Year 1 follows the guide of about 6.2%, which includes roughly 1.1 points of tariff refunds. Year 2 drops to 5.4% because refunds are excluded from guidance and new tariffs and higher SG&A (incentive pay, store labor) are headwinds. It then recovers modestly on advertising growth and supply chain productivity."
+      "why": "Year 1 uses the guided GAAP margin of about 6.2%, which includes the 1.1 points of refunds. From year 2 I remove the refunds, which management excludes from guidance, and assume the underlying margin of about 5.1% improves slightly on lower markdowns and Roundel growth. I then trim it for new tariffs, freight and fuel, and higher SG&A."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
-        "id": "P3",
-        "quote": "after-tax ROIC was 13.8 percent, compared to 15.4 percent for the trailing twelve months ended February 1, 2025"
+        "id": "P6",
+        "quote": "after-tax return on invested capital (ROIC) was 16.5 percent"
        },
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0645."
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0741."
        }
       ],
       "quotes_given": 2,
-      "why": "Reported after-tax ROIC was 13.8% in fiscal 2025 and 16.5% trailing, with 3.0 points from refunds, so the underlying figure is about 13.5%. The base-year return on tangible capital is 19.4% but is flattered by leases and an inflated margin. I take 13% on new investment, well above the 6.45% break-even and with competition expected to erode excess returns."
+      "why": "Reported ROIC is 16.5%, but 3.0 points of that come from refunds. Base-year return on tangible capital is 19.4%. New stores and remodels face competition and rising costs, so I assume returns fade to about 13%, well above the 7.4% level at which growth adds no value."
      },
      "rev_growth": {
       "quotes": [
@@ -532,107 +636,103 @@
         "quote": "Full-year net sales growth in a range around 6 percent, one percentage point higher than the prior guidance range."
        },
        {
-        "id": "P3",
-        "quote": "Comparable sales decreased 2.6 percent, driven by a 2.2 percent decrease in traffic and a 0.4 percent decrease in average transaction amount."
+        "id": "P4",
+        "quote": "Net Sales of $27.1 billion, an increase of 7.1 percent from the comparable prior-year period"
        }
       ],
       "quotes_given": 2,
-      "why": "Management guides year 1 (fiscal 2026) to about 6%, supported by traffic-led comparable sales and new stores. I fade growth to 3% by year 5 because the rebound laps a weak base year and the prior three years had falling sales."
+      "why": "Year 1 follows management's raised guidance of about 6%, driven by traffic and new stores. The nine months ran at 6.4%. Later years fade toward 3% because the rebound laps easy comparisons (prior-year comparable sales were negative) and consumers remain value-focused."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Cost of equity r 0.0751; long-run nominal growth anchor g_anchor 0.0375."
-       },
-       {
-        "id": "P1",
-        "quote": "Nearly all of our sales are generated within the U.S."
+        "quote": "Cost of equity r 0.0873; long-run nominal growth anchor g_anchor 0.0375."
        }
       ],
-      "quotes_given": 2,
-      "why": "Target is a mature U.S. retailer with nearly all sales in the U.S. and about 2,000 stores. I set long-run growth slightly below the 3.75% nominal anchor at 3.0%."
+      "quotes_given": 1,
+      "why": "Target is a mature, nearly all-U.S. retailer with about 2,000 stores. Long-run growth should track nominal U.S. consumption at roughly 3%, below the 3.75% anchor."
      }
     },
     "risks": [
      {
-      "bear_value": 0.047,
+      "bear_value": 0.045,
       "input_hit": "long_run_op_margin",
-      "risk": "Tariff refunds do not recur and new tariffs raise cost of sales while pricing power is limited, so the margin returns to or stays below the 4.9-5.2% range."
+      "risk": "Underlying margin falls back toward the 4.6% adjusted trough once refunds end, as new tariffs, freight, fuel and wage and incentive costs outpace sales leverage."
      },
      {
-      "bear_value": 0.02,
+      "bear_value": 0.015,
       "input_hit": "rev_growth",
-      "risk": "The traffic rebound fades or the large inventory build forces markdowns, so growth drops to low single digits."
+      "risk": "Holiday demand disappoints and the rebound reverses, with high inventory forcing markdowns and weaker traffic."
      },
      {
       "bear_value": 0.09,
       "input_hit": "return_on_new_investment_long_run",
-      "risk": "The larger capital program (5-6 billion a year) earns lower returns, with new stores and remodels competing with Walmart, Amazon and off-price retailers."
+      "risk": "Stepped-up store, supply chain and technology capex earns poor returns."
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.047,
+      "long_run_op_margin": 0.045,
       "rev_growth": [
        0.039999999999999994,
-       0.024999999999999998,
-       0.02,
-       0.015000000000000003,
-       0.009999999999999998
+       0.019999999999999997,
+       0.015,
+       0.009999999999999995,
+       0.009999999999999995
       ],
       "terminal_growth": 0.025
      },
      "bull": {
-      "long_run_op_margin": 0.063,
+      "long_run_op_margin": 0.06,
       "rev_growth": [
-       0.075,
-       0.06,
-       0.055,
-       0.05,
-       0.045
+       0.06999999999999999,
+       0.049999999999999996,
+       0.045,
+       0.039999999999999994,
+       0.039999999999999994
       ],
       "terminal_growth": 0.035
      }
     },
     "situation": {
      "base_year_representative": "no",
-     "cyclical": "unclear",
+     "cyclical": "no",
      "debt_level_representative": {
       "answer": "yes",
-      "why": "Debt of about $14.4 billion is broadly stable (current plus long-term debt was about $15.3 billion at October 2026) against A-category ratings and a growing earnings base."
+      "why": "Debt of about $14.4 billion is stable (the company is repaying maturities without issuing new debt), and the company holds A-category ratings with ample liquidity."
      },
-     "margin_position": "The base-year GAAP margin of 4.88% is depressed by weak traffic, markdowns and tariff costs, and it includes a $593 million interchange gain offset by $250 million of transformation costs. Fiscal 2026 is running well above that (nine-month margin 6.8%), but about 1.1 points of the full-year 6.2% guide is one-off tariff refunds. The underlying margin is about 5.1% and is recovering toward its roughly 5.2-5.3% median of recent years.",
+     "margin_position": "The GAAP operating margin of 4.9% in the base year is a mixed number. It includes a $593 million interchange-fee settlement gain and $250 million of transformation costs, and adjusted margin was 4.6%, depressed by falling comparable sales and elevated markdowns and tariffs. The current 2026 margin of about 6.2% is flattered by 1.1 points of one-off IEEPA tariff refunds. The underlying margin is therefore near 5.1%. That is below the 5.5-7% seen in the pre-2022 history, but above the 4.6% adjusted trough.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The base-year rate of 22.3% is close to the 23.9% quarterly rate and the 23.1% trailing-twelve-month rate, so it looks sustainable."
+      "why": "The 22.3% base-year rate is close to the 23.1% trailing-twelve-month and 23.9% current-year rates, so a rate of about 23% is sustainable."
      },
-     "why": "Fiscal 2025 had falling sales (comparable sales -2.6%), elevated markdowns and tariff costs, and two offsetting one-offs sitting in operating income. Fiscal 2026 is a sharp rebound with tariff refunds that are not guided to recur. I fade the margin from the refund-inflated year 1 to a normal level of about 5.6%, and I take growth from the roughly 6% guide down toward a mature-retailer rate."
+     "why": "Fiscal 2025 was a trough-like year: comparable sales fell 2.6%, and markdowns and tariff costs were high. Its GAAP profit also includes a one-time $593 million gain and $250 million of charges. Fiscal 2026 is a rebound year with traffic-led growth and a large refund windfall. Neither year is a clean run rate, so I forecast from the 2026 guidance and take refunds out from year 2."
     },
-    "value_at_old_defaults": 163.94624931735706,
+    "value_at_old_defaults": 143.38578657424233,
     "values": {
-     "base": 198.06161810904624,
-     "bear": 145.25075181362993,
-     "bull": 256.11179418147884
+     "base": 146.3908614029833,
+     "bear": 113.47839833792902,
+     "bull": 178.9670819064094
     }
    }
   },
-  "situation_unclear": true,
-  "value_at_old_defaults": 163.94624931735706,
-  "value_at_old_defaults_quoted": 163.94624931735706,
-  "version": "decided.v3.1 2026-11-20 WO_NC10a"
+  "situation_unclear": false,
+  "value_at_old_defaults": 143.38578657424233,
+  "value_at_old_defaults_quoted": 143.38578657424233,
+  "version": "decided.v3.6 2026-12-17 DA3"
  },
- "equity_value": 89990279625.68211,
+ "equity_value": 68072193984.666336,
  "family": "operating",
  "far_from_price": false,
  "filed_shares": 455600000.0,
  "flags": [
-  "Target received refunds of previously paid IEEPA tariffs and booked $301 million in the third quarter and $1.3 billion over nine months as a reduction of cost of sales.",
-  "Target entered a new $4.0 billion unsecured revolving credit facility and terminated its prior $3.0 billion five-year and $1.0 billion 364-day credit agreements.",
-  "The board elected Sally Grimes as a director. Her election takes effect after the decision date, and she will join the Audit & Risk and Infrastructure & Finance committees."
+  "Target received refunds of IEEPA tariffs it had paid and recognized $301 million in the third quarter and $1.3 billion over nine months as a reduction of Cost of Sales.",
+  "In its Q3 earnings release Target updated full-year 2026 EPS guidance to a range of $10.65 to $11.40, which includes about $2.14 of tariff refund benefits recognized to date.",
+  "Michael Fiddelke became CEO and Brian Cornell moved to Executive Chair, a change in top leadership."
  ],
  "in_code_book": false,
- "ke": 0.07511223854887289,
+ "ke": 0.08732267287207499,
  "market_cap_at_publish": 71809430609,
  "model": "claude-sonnet-5-5",
  "news": [
@@ -877,21 +977,30 @@
  "pending_offer": null,
  "price_at_publish": 158.61,
  "qwen_book": null,
- "rate_band_verdicts": null,
- "release_truncated": [],
- "screener_commit": "3ebbc76b4d9fe42482cdca2ea6cf41b29e6517dc",
- "seed_base": {
-  "1000": 196.9791177367927,
-  "3000": 198.06161810904624
+ "rate_band_verdicts": {
+  "high": "AVOID",
+  "low": "BUY"
  },
- "seeds_agree": false,
+ "reading": {
+  "date": "2026-12-17T00:28:59Z",
+  "model": "gemini-4-hydrogen-high via agy",
+  "reused": false,
+  "run_dir": "cache/m3m/runs/TGT_20261217T002859Z_88429256a91c_1"
+ },
+ "release_truncated": [],
+ "screener_commit": "691fb16b17290df53e6cdd49e01ccd146d9af5fc",
+ "seed_base": {
+  "1000": 152.43351956570123,
+  "3000": 146.3908614029833
+ },
+ "seeds_agree": true,
  "share_unit_note": null,
- "source": "new filing (new_filing:10-Q:0000027419-26-000053)",
+ "source": "on request (method_changed)",
  "tasks": {
   "business_model": [
    {
-    "basis": "stated in the cited item",
-    "claim": "Target is a single-segment retailer that sells merchandise to consumers ('guests') through its stores and digital channels, so there are no separate reporting segments to analyse.",
+    "basis": "Stated in the 10-K Item 1.",
+    "claim": "Target is a general-merchandise and grocery retailer that sells to consumers (called 'guests') through its stores and digital channels, and it reports as a single segment.",
     "facts": [
      "P1"
     ],
@@ -901,32 +1010,44 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items; the split comes from the Q3 net sales table in the earnings release",
-    "claim": "Most revenue is merchandise sales. In the third quarter, net sales were $27,067 (table in millions), of which merchandise sales were 26,449. The remainder came from advertising revenue (296), credit card profit sharing (153) and other (169).",
+    "basis": "Stated in the 10-K Item 1 (Geographic Information).",
+    "claim": "Its customers are mostly U.S. families. The corporate purpose is built around families, and nearly all sales are generated in the U.S.",
     "facts": [
-     "P6",
      "P1"
     ],
     "quotes": [
-     "In addition to Merchandise Sales, we generate revenue from other sources, most notably advertising revenue and credit card profit-sharing income."
+     "Nearly all of our sales are generated within the U.S."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the Q3 category table",
-    "claim": "Sales are spread over six merchandise categories. In the third quarter (table in millions), Food & beverage was the largest at 6,406. Household essentials was 4,747, Hardlines (Fun 101) 4,046, Apparel & accessories 3,691, Home furnishings & d\u00e9cor 4,007 and Beauty 3,525.",
+    "basis": "Stated in the 8-K earnings release table and the 10-K MD&A. The 'mostly merchandise' reading comes from comparing the table lines.",
+    "claim": "Most revenue is merchandise sales. In Q3 2026, net sales of $27,067 (table in millions) included merchandise sales of 26,449, advertising revenue of 296, credit card profit sharing of 153 and other revenue of 169.",
     "facts": [
      "P6",
+     "F2",
+     "P3"
+    ],
+    "quotes": [
+     "Net Sales includes Merchandise Sales and revenues from other sources, most notably advertising revenue and credit card profit-sharing income."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A category table.",
+    "claim": "The merchandise is spread across six categories. In Q3 2026, food & beverage was 24 and household essentials was 18 (both percent of merchandise sales). Apparel & accessories fell to 14% from 16%, and hardlines (Fun 101) rose to 15 from 13.",
+    "facts": [
      "P4"
     ],
     "quotes": [],
     "support": "number_not_listed"
    },
    {
-    "basis": "stated in the cited item",
-    "claim": "Owned and exclusive brands are about thirty percent of merchandise sales and generally carry higher margins than national brands. This makes brand development a profit driver.",
+    "basis": "Stated in the 10-K Item 1A and Item 1.",
+    "claim": "Owned and exclusive brands are about thirty percent of merchandise sales and generally carry higher margins than comparable national brands. This makes them an important profit driver.",
     "facts": [
-     "P2"
+     "P2",
+     "P1"
     ],
     "quotes": [
      "Our owned and exclusive brand products represent approximately thirty percent of our overall merchandise sales and generally carry higher margins than equivalent national brand products."
@@ -934,8 +1055,8 @@
     "support": "number_not_found"
    },
    {
-    "basis": "stated in the cited items",
-    "claim": "Stores serve as fulfillment hubs for most digital orders, which keeps fulfillment cost down. Stores fulfilled more than 97 percent of merchandise sales in each of the last three years, and the company had 2,026 stores at October 31, 2026.",
+    "basis": "Stated in the 10-K Item 1 and the 10-Q MD&A.",
+    "claim": "Stores are the core fulfillment engine. Stores fulfilled more than 97 percent of merchandise sales in each of the last three years, at lower fulfillment cost. Digitally originated sales were 19.8 (percent) of merchandise sales in Q3 2026.",
     "facts": [
      "P1",
      "P4"
@@ -946,11 +1067,10 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items",
-    "claim": "Revenue growth is driven by traffic, average ticket and new stores. In Q3 2026, comparable sales rose 5.6 percent, with traffic up 5.0 percent and average transaction amount up 0.6 percent.",
+    "basis": "Stated in the 10-Q MD&A. The counter comes from the 10-K MD&A (P3).",
+    "claim": "Merchandise revenue moves with store traffic and average transaction amount, plus new-store sales. Q3 2026 comparable sales rose 5.6 percent, with traffic up 5.0 percent and average transaction amount up 0.6 percent.",
     "facts": [
-     "P4",
-     "P3"
+     "P4"
     ],
     "quotes": [
      "A comparable sales increase of 5.6 percent, reflecting a 5.0 percent increase in traffic and a 0.6 percent increase in average transaction amount;"
@@ -958,11 +1078,25 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items",
-    "claim": "Non-merchandise revenue is a growing add-on to merchandise sales, led by Roundel advertising. Non-merchandise sales grew 19.3 percent in Q3, and advertising revenue was 296 (table in millions) versus 241 a year earlier.",
+    "basis": "Stated in the 10-Q, the cash flow statement and the earnings release.",
+    "claim": "Revenue also grows through store expansion. The store count was 2,026 at October 31, 2026, against 1,995 a year earlier, with 31 stores opened in the nine months. Capital spending is rising to support this.",
     "facts": [
      "P4",
+     "F3",
      "P6"
+    ],
+    "quotes": [
+     "Additionally, building on the strong returns generated by capital investments in 2026, the Company expects to invest between $5 billion and $6 billion in capital expenditures in 2027."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Growth is stated in the 10-Q and earnings release. The description of the mechanism is inferred from the 10-K risk factor on Roundel.",
+    "claim": "Advertising and other non-merchandise income is a growing, higher-margin-type add-on. Non-merchandise sales grew 19.3 percent in Q3 2026, primarily from the Roundel digital advertising business.",
+    "facts": [
+     "P4",
+     "P6",
+     "P2"
     ],
     "quotes": [
      "Non-merchandise sales growth of 19.3 percent, primarily driven by growth in our Roundel digital advertising business offering."
@@ -970,22 +1104,56 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items; the revenue growth is named in the earnings release bullets",
-    "claim": "Customer loyalty programs support traffic and add revenue. The Target Circle Card gives a discount, and card profit sharing and Target Circle 360 membership revenue are separate income lines that grew in Q3.",
+    "basis": "Stated in the income statement and the 10-Q MD&A.",
+    "claim": "The main costs are merchandise cost of sales and SG&A. In Q3 2026, against net sales of $27,067 (table in millions), cost of sales was 18,808, SG&A was 5,922 and operating income was 1,672. Gross margin rate was 30.5% versus 28.2% a year earlier.",
+    "facts": [
+     "F2",
+     "P4"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A.",
+    "claim": "Gross margin in 2026 was lifted by lower markdown and tariff rates against elevated prior-year levels and by advertising growth. Higher freight and fuel costs and investments in price partly offset this.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "merchandising, including lower markdown and tariff rates compared to elevated prior year levels as well as growth in advertising and other revenues, partially offset by higher freight and fuel-related costs and investments in price"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K Item 1 and the 10-Q and 8-K.",
+    "claim": "Tariffs are a large cost driver because about one-half of merchandise is sourced outside the U.S., with China the largest source. In 2026 Target received IEEPA tariff refunds booked as a reduction of cost of sales: $301 million in Q3 and $1.3 billion in the nine months.",
     "facts": [
      "P1",
+     "P4",
      "P6"
     ],
     "quotes": [
-     "offerings that provide a 5 percent discount on nearly all purchases"
+     "GAAP and Adjusted Operating Income both include $301 million related to tariff refunds received during the three months ended October 31, 2026."
     ],
-    "support": "number_not_listed"
+    "support": "supported"
    },
    {
-    "basis": "stated in the cited item",
-    "claim": "Sales are seasonal. A larger share of annual net sales comes in the fourth quarter because of the November and December holiday period.",
+    "basis": "Stated in the 10-Q MD&A. The fixed-cost explanation is inferred.",
+    "claim": "SG&A is the other big cost line. The Q3 2026 SG&A rate was 21.9 percent, the same as the prior year, with higher incentive compensation and new and existing store investment offset by leverage on higher sales.",
     "facts": [
-     "P1"
+     "P4"
+    ],
+    "quotes": [
+     "reflected higher incentive compensation, as well as expenses related to investments in new and existing stores, partially offset by the leverage benefit of higher sales"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K Item 1 and the earnings release.",
+    "claim": "Sales are seasonal, with a larger share earned in the fourth quarter because of the November and December holiday period. The 8-K said November net sales were in line with guidance.",
+    "facts": [
+     "P1",
+     "P6"
     ],
     "quotes": [
      "A larger share of annual net sales are traditionally earned during the fourth quarter because it includes the November and December holiday sales period."
@@ -993,76 +1161,22 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the income statement; the gross margin rate is printed in the release",
-    "claim": "The largest cost is cost of sales. In Q3 (table in millions), cost of sales was 18,808 and SG&A was 5,922 against net sales of 27,067, with depreciation and amortization of 665 on top. The gross margin rate was 30.5% on the same quarter.",
-    "facts": [
-     "F2",
-     "P6"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Gross margin moves with markdowns, tariff rates, advertising mix, freight and fuel costs, price investments and supply chain productivity.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "merchandising, including lower markdown and tariff rates compared to elevated prior year levels as well as growth in advertising and other revenues, partially offset by higher freight and fuel-related costs and investments in price;"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items",
-    "claim": "Tariffs are a major cost driver because about one-half of merchandise is sourced outside the U.S., with China the largest source. Refunds of IEEPA tariffs reduced cost of sales by $301 million in Q3 and $1.3 billion over nine months, adding 1.1 percentage points to the Q3 gross margin rate.",
-    "facts": [
-     "P3",
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "Approximately one-half of the merchandise we offer is sourced from outside the U.S., either directly or through our vendors, with China as the single largest source of merchandise we import."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "SG&A is driven by labor, incentive compensation and store investment. The increase in the adjusted SG&A rate reflected higher incentive compensation and spending on new and existing stores, partly offset by leverage from higher sales.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "For both the three and nine month periods, the increase in Adjusted SG&A expense rate in 2026 reflected higher incentive compensation, as well as expenses related to investments in new and existing stores, partially offset by the leverage benefit of higher sales."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the financial statements; the funding link is inferred from the two balance sheet lines",
-    "claim": "The model is capital- and inventory-intensive. At October 31, 2026 (table in millions), inventory was 16,144 against accounts payable of 15,514. Over nine months, operating cash flow was 5,727, with expenditures for property and equipment of (3,762) shown as an outflow.",
+    "basis": "Balance sheet figures are stated. The financing inference is drawn from the cash flow lines.",
+    "claim": "Working capital is a large part of the model. Ahead of the holiday season, inventory rose to 16,144 from 12,304 at January 31, 2026 (table in millions). Accounts payable also rose, to 15,514 from 12,622, so vendor credit funds much of the build.",
     "facts": [
      "F1",
      "F3"
     ],
     "quotes": [],
     "support": "supported"
-   },
-   {
-    "basis": "stated in the earnings release guidance; the risk is stated in the 10-K",
-    "claim": "Management plans to keep investing heavily. It expects 2027 capital expenditures of between $5 billion and $6 billion, and it has described store remodels and new stores as key uses of capital.",
-    "facts": [
-     "P6",
-     "P2"
-    ],
-    "quotes": [],
-    "support": "number_not_listed"
    }
   ],
   "competitive_position": [
    {
-    "basis": "Stated in the 10-Q MD&A and the earnings release.",
-    "claim": "Third-quarter comparable sales rose 5.6 percent, led by a 5.0 percent rise in traffic. A year earlier comparable sales fell (2.7)%. This suggests guests are shopping at Target more often.",
+    "basis": "stated in the cited items",
+    "claim": "Demand strengthened sharply in the third quarter: net sales were $27,067 (table in millions), up 7.1 percent, with comparable sales up 5.6 percent on a 5.0 percent rise in traffic.",
     "facts": [
+     "F2",
      "P4",
      "P6"
     ],
@@ -1072,43 +1186,35 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K MD&A, which describes cautious, value-focused consumers.",
-    "claim": "The recovery follows a weak prior fiscal year, when comparable sales fell 2.6 percent and net sales fell 1.7 percent.",
+    "basis": "stated in the cited item",
+    "claim": "The turnaround follows a weak 2025: full-year net sales fell 1.7 percent and comparable sales fell 2.6 percent, driven by a 2.2 percent drop in traffic.",
     "facts": [
      "P3"
     ],
     "quotes": [
      "Comparable sales decreased 2.6 percent, driven by a 2.2 percent decrease in traffic and a 0.4 percent decrease in average transaction amount."
     ],
-    "support": "supported"
+    "support": "number_not_listed"
    },
    {
-    "basis": "Stated in the earnings release.",
-    "claim": "Digital is the faster-growing channel. Digital comparable sales rose 9.8 percent in the third quarter against 4.6 percent for stores.",
+    "basis": "stated in the cited items; the cost advantage is Target's own claim",
+    "claim": "Stores act as fulfillment hubs for the vast majority of sales, which Target says lowers fulfillment cost. Digital comparable sales grew faster than store comparable sales in the third quarter (9.8 percent versus 4.6 percent).",
     "facts": [
+     "P1",
      "P6"
     ],
     "quotes": [
+     "Our strategy continues to leverage stores as fulfillment hubs, with stores fulfilling more than 97 percent of total Merchandise Sales in each of the last three years, which provides convenience for our guests at a reduced fulfillment cost.",
      "Store comparable sales grew 4.6 percent, and digital comparable sales grew 9.8 percent."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K Item 1; the cost-advantage reading is management's own.",
-    "claim": "Stores serve as fulfillment hubs and handle more than 97 percent of merchandise sales. Management says this gives guests convenience at a reduced fulfillment cost.",
+    "basis": "stated in the cited items",
+    "claim": "Owned and exclusive brands give a differentiated, higher-margin part of the assortment, at about thirty percent of merchandise sales.",
     "facts": [
+     "P2",
      "P1"
-    ],
-    "quotes": [
-     "Our strategy continues to leverage stores as fulfillment hubs, with stores fulfilling more than 97 percent of total Merchandise Sales in each of the last three years, which provides convenience for our guests at a reduced fulfillment cost."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-K risk factors.",
-    "claim": "Owned and exclusive brands are about thirty percent of merchandise sales and generally carry higher margins than equivalent national brands. This is a differentiator.",
-    "facts": [
-     "P2"
     ],
     "quotes": [
      "Our owned and exclusive brand products represent approximately thirty percent of our overall merchandise sales and generally carry higher margins than equivalent national brand products."
@@ -1116,20 +1222,20 @@
     "support": "number_not_found"
    },
    {
-    "basis": "Stated in the 10-Q MD&A and the release tables.",
-    "claim": "Non-merchandise sales grew 19.3 percent, mainly from Roundel advertising. Advertising revenue was 296 (table in millions) in the quarter against 241 a year earlier. This diversifies income beyond merchandise.",
+    "basis": "stated in the cited items",
+    "claim": "Non-merchandise revenue is a growing source of advantage: non-merchandise sales rose 19.3 percent, led by Roundel advertising. Advertising revenue was $296 against $241 a year earlier (table in millions).",
     "facts": [
      "P4",
      "P6"
     ],
     "quotes": [
-     "Non-merchandise sales growth of 19.3 percent, primarily driven by growth in our Roundel digital advertising business offering."
+     "Non-merchandise sales grew nearly 20 percent, reflecting strong growth in Roundel ad revenue, Target Circle Card profit sharing revenue, Target Circle 360 membership revenue, and the Target+ marketplace."
     ],
-    "support": "supported"
+    "support": "number_not_found"
    },
    {
-    "basis": "Stated in the release and its category table.",
-    "claim": "Merchandising momentum is uneven. Fun 101 grew nearly 27 percent, Beauty more than 9 percent and Food and Beverage nearly 7 percent. Apparel & accessories sales fell to 3,691 (table in millions) from 3,838.",
+    "basis": "stated in the cited item",
+    "claim": "Hardlines (Fun 101) and Beauty drove category growth, with Fun 101 net sales up nearly 27 percent and Beauty up more than 9 percent.",
     "facts": [
      "P6"
     ],
@@ -1139,34 +1245,21 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the earnings release.",
-    "claim": "Reported gross margin was 30.5 percent, up 2.3 percentage points. Tariff refunds contributed 1.1 percentage points, so part of the margin gain is not repeatable.",
-    "facts": [
-     "P6",
-     "P4"
-    ],
-    "quotes": [
-     "Third quarter gross margin rate was 30.5 percent, expanding 2.3 percentage points and reflecting 1.1 percentage points of benefit from tariff refunds."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated by management in the release.",
-    "claim": "Excluding tariff refunds, gross margin would still have expanded by about 1.2 percentage points. Management cites lower markdowns, non-merchandise growth and supply chain productivity, partly offset by freight and fuel costs and price investments.",
+    "basis": "stated in the cited table; reading it as a relative weak spot is inferred",
+    "claim": "Apparel & accessories did not grow: third-quarter net sales were $3,691 against $3,838 a year earlier (table in millions) while total net sales rose.",
     "facts": [
      "P6"
     ],
-    "quotes": [
-     "Excluding tariff refunds, third quarter gross margin rate would have expanded approximately 1.2 percentage points over the prior year rate of 28.2 percent, reflecting the comparison against last year\u2019s elevated markdowns and tariff rates, as well as growth in non-merchandise sales and the benefit of productivity improvements at supply chain facilities."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-Q MD&A; the operating income figure is from the income statement.",
-    "claim": "Operating income of $1,672 (table in millions) in the quarter included $301 million of IEEPA tariff refunds. Excluding the refunds, adjusted operating income grew about 23.6 percent. Further refunds cannot be estimated.",
+    "basis": "stated in the cited items",
+    "claim": "Third-quarter operating margin rose to 6.2 percent from 3.8 percent, but the figure includes a $301 million tariff refund worth 1.1 percentage points. Excluding the refund, adjusted operating income grew about 23.6 percent.",
     "facts": [
+     "F2",
      "P4",
-     "F2"
+     "P6"
     ],
     "quotes": [
      "Excluding the benefit from tariff refunds in 2026, Adjusted Operating Income grew approximately 23.6 percent."
@@ -1174,10 +1267,49 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the earnings release.",
-    "claim": "Cost pressure is rising. Adjusted SG&A rate was 21.9 percent against 21.3 percent a year earlier, on higher incentive compensation, store labor hours and store investment.",
+    "basis": "stated in the cited items",
+    "claim": "Management says underlying gross margin improved even without refunds, by about 1.2 percentage points from 28.2 percent. Lower markdowns and tariff rates versus an elevated prior year, ad growth and supply chain productivity helped, while freight, fuel and price investments offset part of it.",
     "facts": [
+     "P6",
+     "P4"
+    ],
+    "quotes": [
+     "Excluding tariff refunds, third quarter gross margin rate would have expanded approximately 1.2 percentage points over the prior year rate of 28.2 percent, reflecting the comparison against last year\u2019s elevated markdowns and tariff rates, as well as growth in non-merchandise sales and the benefit of productivity improvements at supply chain facilities."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "Part of the recent profit and return gains rests on tariff refunds that may not recur. Refunds were $1.3 billion over nine months and about $2.14 per share in full-year guidance, and they lifted trailing after-tax ROIC by 3.0 percentage points.",
+    "facts": [
+     "P4",
      "P6"
+    ],
+    "quotes": [
+     "We may receive additional refunds of previously paid tariffs.",
+     "tariff refunds, which increased after-tax ROIC by 3.0 percentage points"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "Tariffs are a named threat. About one-half of merchandise is sourced outside the U.S., with China the largest source, and new tariffs have been imposed on most major trading partners.",
+    "facts": [
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "Approximately one-half of the merchandise we offer is sourced from outside the U.S., either directly or through our vendors, with China as the single largest source of merchandise we import.",
+     "The U.S. administration has instituted new tariffs against most major trading partners."
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "Costs are rising faster than the sales leverage in some lines. The adjusted SG&A rate rose to 21.9 percent from 21.3 percent on higher incentive compensation, store labor hours and store investment.",
+    "facts": [
+     "P6",
+     "P4"
     ],
     "quotes": [
      "This increase in Adjusted SG&A rate reflects the impact of higher incentive compensation, additional store labor hours, as well as planned investments in new and existing stores, partially offset by the leverage benefit of strong topline growth."
@@ -1185,77 +1317,21 @@
     "support": "supported"
    },
    {
-    "basis": "Store counts are in the 10-Q MD&A; the capital plan is stated in the release.",
-    "claim": "The store base is growing, to 2,026 stores from 1,995 a year earlier. Management plans 2027 capital spending of $5 billion to $6 billion and says it builds on strong returns on 2026 investments.",
+    "basis": "stated in the cited items; reading it as a competitive investment is inferred",
+    "claim": "Target is expanding its store base and investing heavily. The store count rose to 2,026 from 1,995 after 31 openings in nine months, and capital spending was $3,762 (table in millions) against $2,842. Capital expenditures are planned at $5 billion to $6 billion for 2027.",
     "facts": [
      "P4",
-     "P6"
+     "P6",
+     "F3"
     ],
     "quotes": [
-     "Additionally, building on the strong returns generated by capital investments in 2026, the Company expects to invest between $5 billion and $6 billion in capital expenditures in 2027."
+     "the Company expects to invest between $5 billion and $6 billion in capital expenditures in 2027"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the release and its ROIC table.",
-    "claim": "After-tax return on invested capital was 16.5 percent over the trailing twelve months, against 13.4 percent a year earlier. Tariff refunds added 3.0 percentage points to the current figure.",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "For the trailing twelve months through third quarter 2026, after-tax return on invested capital (ROIC) was 16.5 percent, compared with 13.4 percent for the trailing twelve months through third quarter 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-K Item 1.",
-    "claim": "Threat: Target competes with many retailer types, including department stores, off-price retailers, wholesale clubs, drug stores, supermarkets, direct-to-consumer brands and online marketplaces. Its position depends on differentiating itself.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "We compete with omnichannel retailers, including department stores, off-price general merchandise retailers, wholesale clubs, category-specific retailers, drug stores, supermarkets, direct-to-consumer brands, online marketplaces, and other forms of retail commerce."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-K risk factors.",
-    "claim": "Threat: AI-enabled digital retail could lower entry barriers and bring new competitors. Consumers may also reach Target through third-party AI channels, making it dependent on their algorithms.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "As technology (including artificial intelligence) in the digital retail market continues to evolve, new competitors may emerge due to lowered barriers of entry, which could negatively impact our ability to compete."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-K risk factors; the counter is inferred from the 10-Q.",
-    "claim": "Threat: reputation. Target says changes to certain diversity, equity and inclusion initiatives led to consumer boycotts during 2025, and that negative perceptions have previously hurt consumer behavior and results.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "which resulted in adverse reactions from some of our shareholders, guests, team members, and others, as well as consumer boycotts organized throughout 2025"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-K Item 1 and the 10-Q MD&A.",
-    "claim": "Threat: tariffs and sourcing. About one-half of merchandise comes from outside the U.S., with China the largest source. The administration has instituted new tariffs against most major trading partners.",
-    "facts": [
-     "P1",
-     "P4"
-    ],
-    "quotes": [
-     "Approximately one-half of the merchandise we offer is sourced from outside the United States, with China representing the largest country of origin for imported goods.",
-     "The U.S. administration has instituted new tariffs against most major trading partners."
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "Balance sheet figures are stated; the link to markdown risk is inferred.",
-    "claim": "Exposure: inventory was 16,144 (table in millions) at the end of the quarter against 14,896 a year earlier, with accounts payable at 15,514. If demand is misjudged, the risk factors say this could mean markdowns.",
+    "basis": "inventory figures stated; the link to markdown risk is inferred",
+    "claim": "Inventory is larger than a year ago, at $16,144 against $14,896 (table in millions). This leaves Target exposed to the markdown risk it names if it misjudges demand.",
     "facts": [
      "F1",
      "P2"
@@ -1266,8 +1342,43 @@
     "support": "supported"
    },
    {
-    "basis": "Termination is stated in the 10-K; the effect is not measured in the evidence.",
-    "claim": "Threat: the Ulta Beauty shop-in-shop agreement is being terminated when it expires, which removes one in-store partnership.",
+    "basis": "stated in the cited items",
+    "claim": "Target competes against many formats, and its filings say that failing to differentiate would hurt results. Price comparison on digital tools and AI-driven shopping are named pressures.",
+    "facts": [
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "We compete with omnichannel retailers, including department stores, off-price general merchandise retailers, wholesale clubs, category-specific retailers, drug stores, supermarkets, direct-to-consumer brands, online marketplaces, and other forms of retail commerce.",
+     "If we fail to differentiate our guest experience from our competitors, our results of operations and financial condition could be adversely affected."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item; the counter is inferred from the third-quarter results",
+    "claim": "Reputation is a named threat. Target's 2025 changes to diversity, equity and inclusion initiatives drew adverse reactions and consumer boycotts, and earlier controversies also affected consumer behavior.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "For example, in 2025, we announced that we modified and concluded certain of our initiatives related to diversity, equity, and inclusion, which resulted in adverse reactions from some of our shareholders, guests, team members, and others, as well as consumer boycotts organized throughout 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "The growing Roundel advertising line depends on advertisers who are not locked in, and it faces competition and platform and privacy changes.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "The digital advertising environment is highly competitive, and our advertisers do not have long-term commitments with us."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "termination stated in the filing; the effect on traffic is inferred",
+    "claim": "The Ulta Beauty shop-in-shop agreement is set to end in August 2026, which removes a partner-driven source of beauty traffic.",
     "facts": [
      "P1"
     ],
@@ -1279,8 +1390,8 @@
   ],
   "financial_health": [
    {
-    "basis": "Figures are stated in F1. The seasonal explanation is inferred from the inventory and payables levels and the 10-K seasonality description.",
-    "claim": "Liquidity on the balance sheet is thin on a current-asset basis: cash and cash equivalents were 4,464 (table in millions) at the 10-Q balance sheet date, down from 5,488 at the prior fiscal year-end. Total current assets of 23,120 were slightly below total current liabilities of 23,296.",
+    "basis": "Stated in the Oct 31, 2026 balance sheet. The seasonal reading is inferred from the 10-K seasonality text.",
+    "claim": "Liquidity is thin on the balance sheet. Cash was 4,464 (table in millions) at Oct 31, 2026, down from 5,488 at Jan 31, 2026. Current liabilities of 23,296 slightly exceed current assets of 23,120, and inventory of 16,144 is the largest current asset.",
     "facts": [
      "F1"
     ],
@@ -1288,147 +1399,136 @@
     "support": "supported"
    },
    {
-    "basis": "Balances are stated in F1. The funding interpretation is inferred from the two lines moving together.",
-    "claim": "The quarter-end balance sheet carries a seasonal working-capital build: inventory was 16,144 (table in millions) against 12,304 at the prior fiscal year-end, and accounts payable were 15,514 against 12,622. Suppliers funded much of the inventory increase.",
+    "basis": "Figures are stated in the cited items. The direction of change is read from the balance sheet columns.",
+    "claim": "Leverage is moderate and has eased slightly. Debt at Oct 31, 2026 was 1,143 current plus 14,187 long-term (table in millions), against shareholders' investment of 18,367. Long-term debt was 15,366 a year earlier. Trailing after-tax ROIC was 16.5 percent, and ratings at Jan 31, 2026 were A2, A and A.",
     "facts": [
-     "F1"
+     "F1",
+     "P6",
+     "P3"
+    ],
+    "quotes": [],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Stated in the cash flow statement. The reading that investment absorbed the gain is inferred from the capex line.",
+    "claim": "Operating cash flow rose strongly in the nine months to Oct 31, 2026, to 5,727 (table in millions) from 3,485. Capital expenditure also rose to 3,762 from 2,842, so most of the improvement went into investment.",
+    "facts": [
+     "F3"
     ],
     "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Stated in P8. The backstop role is stated for the earlier facilities in P3 and is inferred to continue.",
-    "claim": "Committed backup liquidity was renewed in August 2026. Target entered a new $4.0 billion unsecured revolving credit facility expiring in 2031, and it terminated the prior $3.0 billion five-year facility and the $1.0 billion 364-day facility. The facility has a financial covenant on the leverage ratio.",
+    "basis": "Stated in the 10-Q MD&A and the earnings release.",
+    "claim": "Quality of earnings and cash is helped by a non-recurring item. Operating income includes tariff refunds of $301 million in Q3 and $1.3 billion for nine months, booked as a reduction of cost of sales. Management does not include further refunds in guidance and cannot estimate them.",
     "facts": [
-     "P8"
+     "P4",
+     "P6"
     ],
     "quotes": [
-     "The Credit Agreement will expire on August 14, 2031, which may be extended pursuant to two extension options of one year each under the terms of the Credit Agreement."
+     "We may receive additional refunds of previously paid tariffs.",
+     "The Company's guidance excludes any potential future tariff refunds."
     ],
-    "support": "number_not_listed"
+    "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K MD&A (P3).",
-    "claim": "Short-term borrowing was unused through fiscal 2025, and management said it was in compliance with its debt covenants and expected to remain so. This is stated for the year ended January 2026. Whether anything was drawn at the October 2026 quarter end is not shown.",
+    "basis": "Stated in the cash flow statement. Coverage is inferred from comparing the lines without computing a ratio.",
+    "claim": "Shareholder distributions were covered by operating cash flow in the nine months. Dividends paid were 1,561 (table in millions) and buybacks were 253, versus 408 a year earlier. Debt reductions were 1,111 with no additions to long-term debt.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated. The funding path is inferred from the cash flow statement.",
+    "claim": "Near-term refinancing need is modest. The current portion of debt was 1,143 (table in millions) at Oct 31, 2026. The company repaid 1,111 in nine months and issued no new debt, funding repayment from operating cash.",
+    "facts": [
+     "F1",
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K MD&A. Nothing in the 10-Q extract updates it.",
+    "claim": "Backup liquidity and market access were described as ample in the 10-K. A $3.0 billion revolver runs to October 2028, and no credit facility or commercial paper balances were outstanding at any time in 2025 or 2024. Management said sources of liquidity should be adequate for debt maturities, and covenants were expected to be met.",
     "facts": [
      "P3"
     ],
     "quotes": [
      "No balances were outstanding under either credit facility or our commercial paper program at any time during 2025 or 2024.",
-     "We are, and expect to remain, in compliance with these covenants."
+     "will continue to be adequate to meet our contractual obligations"
     ],
     "support": "supported"
    },
    {
-    "basis": "Balance sheet and cash flow figures are stated in F1 and F3. The link between repayments and lower debt is inferred.",
-    "claim": "Debt fell during the nine months and no new debt was issued. The current portion of long-term debt was 1,143 (table in millions) against 2,130 at the prior fiscal year-end, and long-term debt was 14,187 against 14,326. Shareholders' investment was 18,367, and noncurrent operating lease liabilities were 3,336.",
-    "facts": [
-     "F1",
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Figures are stated in F3. The explanation is inferred from the line items.",
-    "claim": "Operating cash flow rose to 5,727 (table in millions) for nine months from 3,485 a year earlier. Capital expenditure also rose, to 3,762 from 2,842, so cash used in investing was 3,729 against 2,790.",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in F3. The role of the debt repayment is inferred from the financing lines.",
-    "claim": "Operating cash flow covered capital expenditure, dividends and share repurchases, but cash still fell. Dividends paid were 1,561 (table in millions), stock repurchases were 253, and debt repayments were 1,111, giving a net decrease in cash of 1,024 for nine months.",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Refund amounts are stated in P4 and P6. The inference about recurrence follows from the stated uncertainty about further refunds.",
-    "claim": "Part of the earnings and cash strength came from tariff refunds that may not recur. Target recognized $301 million in the quarter and $1.3 billion for nine months as a reduction of cost of sales. The company says it cannot estimate the effect of any further refunds.",
-    "facts": [
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "We may receive additional refunds of previously paid tariffs."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Balance sheet and facility facts are stated in F1 and P8. The assessment of modest pressure is inferred. The adequacy statement and ratings are from the 10-K (P3).",
-    "claim": "Refinancing pressure looks modest. The only debt shown as falling due within a year is the current portion of 1,143 (table in millions). Against it the company holds cash of 4,464, the new $4.0 billion revolver and operating cash flow, and the 10-K described its liquidity sources as adequate to fund debt maturities.",
-    "facts": [
-     "F1",
-     "F3",
-     "P3",
-     "P8"
-    ],
-    "quotes": [
-     "We believe our sources of liquidity, namely operating cash flows, credit facility capacity, and access to capital markets, will continue to be adequate to meet our contractual obligations, working capital and capital expenditure requirements, finance anticipated expansion and strategic initiatives, fund debt maturities, pay dividends, and execute purchases under our share repurchase program for the foreseeable future."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P6. The 2026 comparison is from P3. The competing-uses point is inferred.",
-    "claim": "Cash needs are set to grow. The company guided to capital expenditures of between $5 billion and $6 billion in 2027, after the 10-K expected about $5 billion for 2026.",
+    "basis": "Stated in the earnings release and the 10-K. The priority effect is inferred from the capital allocation text.",
+    "claim": "Cash demands are rising. The company expects 2027 capital expenditure of between $5 billion and $6 billion. It has approximately $8.0 billion of remaining repurchase capacity, though buybacks are the last priority in its capital allocation order.",
     "facts": [
      "P6",
      "P3"
     ],
-    "quotes": [
-     "the Company expects to invest between $5 billion and $6 billion in capital expenditures in 2027"
-    ],
+    "quotes": [],
     "support": "number_not_listed"
    }
   ],
   "growth_thesis": [
    {
-    "basis": "Stated in the cited items for the figures; the condition (traffic must keep growing) is inferred.",
-    "claim": "Traffic-led comparable sales growth is the main sales driver. Q3 comparable sales rose 5.6 percent, with traffic up 5.0 percent and average transaction amount up 0.6 percent, against a prior-year Q3 comparable sales change of (2.7)%.",
+    "basis": "Stated in the 10-Q MD&A and the earnings release; the point about the easy comparison is inferred from the prior-year comparable sales columns.",
+    "claim": "Traffic-led comparable sales are the main source of top-line growth: third-quarter net sales rose 7.1 percent, with comparable sales up 5.6 percent, of which traffic contributed 5.0 percent and average transaction amount 0.6 percent.",
     "facts": [
      "P4",
-     "P6"
+     "P6",
+     "F2"
     ],
     "quotes": [
-     "A comparable sales increase of 5.6 percent, reflecting a 5.0 percent increase in traffic and a 0.6 percent increase in average transaction amount",
-     "On a two-year basis, net sales and traffic growth accelerated relative to the first half of the year."
+     "A comparable sales increase of 5.6 percent, reflecting a 5.0 percent increase in traffic and a 0.6 percent increase in average transaction amount;"
     ],
     "support": "supported"
    },
    {
-    "basis": "Guidance and the November comment are stated in the release; the conditions are inferred.",
-    "claim": "Management expects the sales momentum to continue: it raised full-year 2026 net sales growth guidance to a range around 6 percent, and November net sales to date were in line with expectations and accelerating from October. For this to hold, holiday demand must match the November start.",
+    "basis": "Stated in the earnings release; the seasonality point is from the 10-K business section.",
+    "claim": "For growth to continue, the holiday-quarter momentum must hold: management expects full-year net sales growth in a range around 6 percent, and November net sales to date were in line with guidance and accelerating from October.",
     "facts": [
      "P6"
     ],
     "quotes": [
-     "Full-year net sales growth in a range around 6 percent, one percentage point higher than the prior guidance range.",
-     "Month-to-date, November net sales are in line with the Company's guidance and expectations, accelerating from October sales trends."
+     "Month-to-date, November net sales are in line with the Company's guidance and expectations, accelerating from October sales trends.",
+     "Full-year net sales growth in a range around 6 percent, one percentage point higher than the prior guidance range."
     ],
     "support": "supported"
    },
    {
-    "basis": "Store counts and the opening plan are stated; the return condition is stated in the risk factors.",
-    "claim": "Store expansion adds sales capacity. The store count rose to 2,026 from 1,995, with 31 stores opened in the nine months, and new stores contributed to Q3 sales growth. Continued growth requires new stores to earn adequate returns.",
+    "basis": "Growth rates are stated in the release and 10-Q; the conditions come from the 10-K risk factors.",
+    "claim": "Digital is growing faster than stores: digital comparable sales rose 9.8 percent against 4.6 percent for stores, and stores still fulfil 97.4% of merchandise sales, so the digital gain rides on the store network.",
     "facts": [
+     "P6",
      "P4",
-     "P3",
      "P2"
     ],
     "quotes": [
-     "We expect to open about 30 new stores during 2026.",
-     "The sales contribution from new stores"
+     "Store comparable sales grew 4.6 percent, and digital comparable sales grew 9.8 percent.",
+     "For example, our stores-as-hubs strategy depends on adequate replenishment facilities to receive, store, and move inventory to stores on a timely basis."
     ],
     "support": "supported"
    },
    {
-    "basis": "Growth and risk are stated in the items; the conditions are drawn from the risk factor.",
-    "claim": "Non-merchandise revenue, led by the Roundel advertising business, is a faster-growing driver. Q3 non-merchandise sales grew 19.3 percent, and advertising revenue was 296 versus 241 a year earlier (release table in millions). Continuing requires advertisers to keep spending and Target's digital engagement to hold up.",
+    "basis": "Category figures are stated in the earnings release tables; the continuation condition is from the 10-K risk factors.",
+    "claim": "Hardlines (Fun 101) and Beauty are the strongest merchandise categories. Hardlines net sales were 4,046 against 3,190 a year earlier (table in millions), and the release cites nearly 27 percent growth in Fun 101. Continuing this requires assortments that stay trend-right.",
+    "facts": [
+     "P6",
+     "P2"
+    ],
+    "quotes": [
+     "Net sales grew across a majority of core merchandising categories versus a year ago, including nearly 27 percent growth in Fun 101, more than 9 percent growth in Beauty, and nearly 7 percent growth in Food and Beverage.",
+     "If we do not accurately predict consumer demand and quickly respond to changing consumer preferences and spending patterns, we may experience lower sales, spoilage, and increased inventory markdowns, which could adversely affect our results of operations."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Growth figures are stated; the margin mechanism is partly inferred from the gross margin discussion.",
+    "claim": "Non-merchandise revenue, led by Roundel advertising, is growing faster than merchandise: it rose 19.3 percent, and advertising revenue was 296 against 241 a year earlier (table in millions). To continue, advertisers must keep spending and Roundel's vendor base and digital traffic must hold.",
     "facts": [
      "P4",
      "P6",
@@ -1441,74 +1541,62 @@
     "support": "supported"
    },
    {
-    "basis": "Category figures are stated; the dependency on assortment appeal is inferred.",
-    "claim": "Hardlines (Fun 101) is the fastest-growing merchandise category, at 4,046 versus 3,190 in Q3 sales (release table in millions), while Apparel & accessories fell to 3,691 from 3,838. Continued growth depends on the Fun 101 assortment keeping its appeal and offsetting weakness elsewhere.",
-    "facts": [
-     "P6",
-     "P3"
-    ],
-    "quotes": [
-     "nearly 27 percent growth in Fun 101"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Comparable sales figures are stated; the cost-efficiency condition is stated in the 10-K, and its link to growth is inferred.",
-    "claim": "Digital channels are growing faster than stores, with digital comparable sales up 9.8 percent versus 4.6 percent for stores. This growth relies on stores continuing to fulfill nearly all merchandise sales (97.4% in Q3 versus 97.7%) at low cost.",
-    "facts": [
-     "P4",
-     "P6",
-     "P1"
-    ],
-    "quotes": [
-     "Our strategy continues to leverage stores as fulfillment hubs, with stores fulfilling more than 97 percent of total Merchandise Sales in each of the last three years, which provides convenience for our guests at a reduced fulfillment cost."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Drivers and offsets are stated in the release; the continuation conditions are inferred.",
-    "claim": "Profit is growing faster than sales, helped by gross margin recovery. The Q3 gross margin rate was 30.5 percent versus 28.2 percent. Excluding tariff refunds it would have expanded approximately 1.2 percentage points, on lower markdowns and tariff rates, supply chain productivity and non-merchandise growth. Continued expansion requires these gains to outlast the easy prior-year comparison and to offset freight, fuel and price investments.",
+    "basis": "Stated in the release and 10-Q; that the comparison is easy is inferred from the text about last year's elevated markdowns and tariff rates.",
+    "claim": "Underlying profitability improved beyond the refunds: excluding tariff refunds, gross margin rate would have expanded approximately 1.2 percentage points from 28.2 percent, and Adjusted Operating Income grew approximately 23.6 percent. This requires the lower markdown and tariff rates and supply chain productivity gains to persist.",
     "facts": [
      "P6",
      "P4"
     ],
     "quotes": [
-     "Excluding tariff refunds, third quarter gross margin rate would have expanded approximately 1.2 percentage points over the prior year rate of 28.2 percent"
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "Refund amounts and guidance treatment are stated; the view that the benefit is not shown as repeatable is inferred.",
-    "claim": "Tariff refunds boosted reported earnings but are not shown to be a repeatable driver. Q3 included $301 million of refunds ($1.3 billion over nine months) as a reduction of cost of sales, and full-year EPS guidance of $10.65 to $11.40 includes approximately $2.14 of refund benefit recognised to date. Guidance excludes any future refunds.",
-    "facts": [
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "The Company's guidance excludes any potential future tariff refunds.",
-     "we are unable to estimate the ultimate financial effects of any potential additional tariff refunds"
+     "Excluding tariff refunds, third quarter gross margin rate would have expanded approximately 1.2 percentage points over the prior year rate of 28.2 percent",
+     "Excluding the benefit from tariff refunds in 2026, Adjusted Operating Income grew approximately 23.6 percent."
     ],
     "support": "supported"
    },
    {
-    "basis": "Cash flow, balance sheet and plan figures are stated; the link between funding and growth is inferred.",
-    "claim": "Growth is being funded from operations and an expanded investment plan. Nine-month cash provided by operating activities was 5,727 versus 3,485 (table in millions), covering capital expenditures of 3,762, and management plans to invest between $5 billion and $6 billion of capital in 2027. This requires inventory (16,144) to turn through sales and returns on capital to hold; after-tax ROIC was 16.5% on a trailing basis, with tariff refunds adding 3.0 percentage points.",
+    "basis": "Stated in the 10-Q and the release; the conclusion that this part of growth is non-repeatable is inferred from the uncertainty language.",
+    "claim": "Reported earnings growth also leans on tariff refunds, which cannot be assumed to recur: $301 million in the quarter added $0.50 to EPS, and the 2026 EPS guidance of $10.65 to $11.40 includes approximately $2.14 of refund benefits recognized to date.",
+    "facts": [
+     "P6",
+     "P4"
+    ],
+    "quotes": [
+     "However, due to uncertainties related to the recoverability, timing, and amount of the remaining potential refunds, as well as ongoing legal and regulatory developments, we are unable to estimate the ultimate financial effects of any potential additional tariff refunds."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Store counts and the capex plan are stated; the return condition comes from the 10-K risk factors.",
+    "claim": "Store expansion and capital investment support growth: the store count was 2,026 against 1,995 a year earlier, with 31 stores opened in the nine months, and management expects to invest between $5 billion and $6 billion in capital expenditures in 2027. For this to pay off, new stores and remodels must earn adequate returns.",
+    "facts": [
+     "P4",
+     "P6",
+     "P2"
+    ],
+    "quotes": [
+     "the Company expects to invest between $5 billion and $6 billion in capital expenditures in 2027.",
+     "Pursuing the wrong remodel or new store opportunities and any delays, cost increases, or other difficulties related to those projects could adversely affect our results of operations and financial condition."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated in the statements; the dependence on sales and payables is inferred from the cash flow and balance sheet lines.",
+    "claim": "Internally generated cash funds the investment: nine-month operating cash flow was 5,727 against 3,485 a year earlier (table in millions), covering capital expenditures of 3,762. This depends on sales continuing to support the larger inventory and on payables funding part of it.",
     "facts": [
      "F3",
      "F1",
-     "P6",
-     "P8"
+     "P3"
     ],
     "quotes": [
-     "the Company expects to invest between $5 billion and $6 billion in capital expenditures in 2027."
+     "We believe our sources of liquidity, namely operating cash flows, credit facility capacity, and access to capital markets, will continue to be adequate to meet our contractual obligations"
     ],
-    "support": "number_not_listed"
+    "support": "supported"
    }
   ],
   "material_events": [
    {
-    "basis": "stated in the cited items",
-    "claim": "Target received refunds of previously paid IEEPA tariffs and booked $301 million in the third quarter and $1.3 billion over nine months as a reduction of cost of sales.",
+    "basis": "stated in the cited 10-Q MD&A and the earnings release",
+    "claim": "Target received refunds of IEEPA tariffs it had paid and recognized $301 million in the third quarter and $1.3 billion over nine months as a reduction of Cost of Sales.",
     "facts": [
      "P4",
      "P6"
@@ -1519,371 +1607,10 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the cited 8-K",
-    "claim": "Target entered a new $4.0 billion unsecured revolving credit facility and terminated its prior $3.0 billion five-year and $1.0 billion 364-day credit agreements.",
-    "facts": [
-     "P8"
-    ],
-    "quotes": [
-     "for a $4.0 billion unsecured revolving credit facility",
-     "Target terminated its prior $3.0 billion Five-Year Credit Agreement",
-     "Target terminated its $1.0 billion 364-Day Credit Agreement"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited 8-K; the item prints the effective date as December 1, 2026",
-    "claim": "The board elected Sally Grimes as a director. Her election takes effect after the decision date, and she will join the Audit & Risk and Infrastructure & Finance committees.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "elected Sally Grimes as a director of Target"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited release",
-    "claim": "In its third-quarter earnings release Target updated its 2026 guidance. It now expects full-year net sales growth around 6 percent and GAAP and Adjusted EPS of $10.65 to $11.40, excluding any future tariff refunds.",
+    "basis": "stated in the earnings release",
+    "claim": "In its Q3 earnings release Target updated full-year 2026 EPS guidance to a range of $10.65 to $11.40, which includes about $2.14 of tariff refund benefits recognized to date.",
     "facts": [
      "P6"
-    ],
-    "quotes": [
-     "Full-year net sales growth in a range around 6 percent, one percentage point higher than the prior guidance range."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "stated in the 10-K executive officer table",
-    "claim": "Michael Fiddelke became CEO and Brian Cornell became Executive Chair in a leadership transition.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "Chief Executive Officer since February 2026.",
-     "Executive Chair since February 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited 10-K",
-    "claim": "Target and Ulta Beauty agreed to end their shop-in-shop operating agreement when it expires.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "In 2025, we reached a mutual agreement with Ulta Beauty to terminate our commercial shop-in-shop operating agreement when it expires in August 2026."
-    ],
-    "support": "supported"
-   }
-  ],
-  "risks": [
-   {
-    "basis": "Stated in the cited items (refund amounts and guidance note). The one-time character is inferred from the uncertainty language.",
-    "claim": "Reported third-quarter and nine-month operating income include IEEPA tariff refunds booked as a reduction of cost of sales, and full-year EPS guidance includes about $2.14 of refund benefit but excludes any future refunds.",
-    "facts": [
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "GAAP and Adjusted Operating Income both include $301 million related to tariff refunds received during the three months ended October 31, 2026.",
-     "The guidance includes tariff refund benefits of approximately $2.14 for the nine months ended October 31, 2026, but excludes any potential future refunds."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the cited items. The cost mechanism is inferred from the importer-of-record role described in the 10-K.",
-    "claim": "New U.S. tariffs against most major trading partners, combined with about one-half of merchandise being sourced outside the U.S., could raise costs and pressure sales and margins.",
-    "facts": [
-     "P4",
-     "P3"
-    ],
-    "quotes": [
-     "The U.S. administration has instituted new tariffs against most major trading partners.",
-     "Approximately one-half of the merchandise we offer is sourced from outside the U.S., either directly or through our vendors, with China as the single largest source of merchandise we import."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Balance sheet figures are stated. The markdown mechanism comes from the 10-K risk factor. The linkage to the current build is inferred.",
-    "claim": "Inventory was 16,144 (table in millions) at Oct. 31, 2026 versus 14,896 (table in millions) a year earlier, which raises exposure to markdowns if demand falls short.",
-    "facts": [
-     "F1",
-     "P2"
-    ],
-    "quotes": [
-     "we may experience lower sales, spoilage, and increased inventory markdowns"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Figures are stated. The risk framing is inferred and the supporting evidence is weak.",
-    "claim": "Cash fell to 4,464 (table in millions) from 5,488 (table in millions) at Jan. 31, 2026 while capital spending ran at 3,762 (table in millions) for nine months, and the company expects to invest between $5 billion and $6 billion in 2027. This is a cash-drawdown trend, not a stated liquidity problem.",
-    "facts": [
-     "F1",
-     "F3",
-     "P6",
-     "P8"
-    ],
-    "quotes": [
-     "the Company expects to invest between $5 billion and $6 billion in capital expenditures in 2027"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the cited items. The deleverage scenario is inferred.",
-    "claim": "Underlying cost pressure is visible: the Adjusted SG&A expense rate was 21.9 percent in the quarter versus 21.3 percent a year earlier, driven by incentive compensation, store labour hours and store investments, with higher freight and fuel costs also cited in gross margin.",
-    "facts": [
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "This increase in Adjusted SG&A rate reflects the impact of higher incentive compensation, additional store labor hours, as well as planned investments in new and existing stores, partially offset by the leverage benefit of strong topline growth."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-K risk factor. Current likelihood is not evidenced.",
-    "claim": "The 10-K says past modification of diversity, equity and inclusion initiatives and other social positions led to consumer boycotts, and that Target could still face litigation, investigations and regulatory proceedings over concluded initiatives.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "we could still become subject to litigation, investigations, and regulatory proceedings, including as it relates to corporate initiatives that have concluded"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Termination is stated. The impact is not quantified in the evidence, so the risk is inferred.",
-    "claim": "The Ulta Beauty shop-in-shop operating agreement was set to end at its expiry in August 2026, removing a partner arrangement that fed the Beauty category.",
-    "facts": [
-     "P1",
-     "P6"
-    ],
-    "quotes": [
-     "In 2025, we reached a mutual agreement with Ulta Beauty to terminate our commercial shop-in-shop operating agreement when it expires in August 2026."
-    ],
-    "support": "supported"
-   }
-  ],
-  "thesis_change": [
-   {
-    "basis": "stated in P4. The second-quarter figures in the earlier point are not in the newer items.",
-    "claim": "The third-quarter 10-Q again shows comparable sales led by traffic: comparable sales rose 5.6 percent, traffic rose 5.0 percent and average transaction amount rose 0.6 percent.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "A comparable sales increase of 5.6 percent, reflecting a 5.0 percent increase in traffic and a 0.6 percent increase in average transaction amount;"
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "stated in the P4 comparable sales by channel table.",
-    "claim": "Digital comparable sales are still growing faster than store comparable sales: 9.8 for digital against 4.6% for stores in the third quarter.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "Digitally originated comparable sales change | 9.8 | 2.4 | 9.1 | 3.8"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P4 for the fulfillment share and the productivity comment. The cost effectiveness itself is inferred.",
-    "claim": "Stores still fulfill almost all merchandise sales: 97.4% in the third quarter against 97.7% a year earlier. Management cites supply chain productivity gains, but the 10-Q gives no fulfillment cost figure.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "Stores | 97.4% | 97.7% | 97.5% | 97.7%",
-     "supply chain and digital fulfillment, including productivity improvements in supply chain facilities, and the leveraging impact of higher sales"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P4. The advertising revenue figures of 296 and 241 are not in the newer items.",
-    "claim": "Non-merchandise sales grew 19.3 percent in the third quarter, mainly from Roundel advertising, which matches the earlier point.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "Non-merchandise sales growth of 19.3 percent, primarily driven by growth in our Roundel digital advertising business offering."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the P4 category table, which gives shares of merchandise sales, not dollars.",
-    "claim": "The product mix in the 10-Q agrees with the earlier point: Hardlines (Fun 101) rose to 15 from 13 of merchandise sales in the third quarter, while apparel and accessories fell to 14% from 16%.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "Hardlines (Fun 101) | 15 | 13 | 15 | 14",
-     "Apparel & accessories | 14% | 16% | 15% | 16%"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P4 and F3. The 2027 capital expenditure range of $5 billion to $6 billion is not in the newer items.",
-    "claim": "The store base grew to 2,026 at October 31, 2026 from 1,995 at January 31, 2026. Nine-month capital spending was 3,762 against 2,842 a year earlier (table in millions).",
-    "facts": [
-     "P4",
-     "F3"
-    ],
-    "quotes": [
-     "Total | 2,026 | 1,995 | 1,995 | 254,768 | 250,518 | 250,518",
-     "Expenditures for property and equipment | (3,762) | (2,842)"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P4 for the ROIC level. The 3.0 percentage point refund effect is not in the visible newer text.",
-    "claim": "After-tax ROIC for the twelve months to October 31, 2026 is again 16.5 percent against 13.4 percent a year earlier. The 10-Q also confirms that tariff refunds were recognized in the period.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "For the trailing twelve months ended October 31, 2026, after-tax ROIC was 16.5 percent, compared with 13.4 percent for the trailing twelve months ended November 1, 2025."
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "stated in P4. The guidance figures are not in the newer items.",
-    "claim": "The 10-Q confirms tariff refunds of $301 million in the third quarter and $1.3 billion in the nine months, recorded as a reduction of cost of sales. The refunds are included in both GAAP and Adjusted Operating Income.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "GAAP and Adjusted Operating Income both include $301 million related to tariff refunds received during the three months ended October 31, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P4. The ex-refund expansion figure from the earlier point is not printed in the newer items.",
-    "claim": "The gross margin rate rose to 30.5% from 28.2% in the third quarter, with refunds providing 1.1 percentage points. The 10-Q cites lower markdown and tariff rates, partly offset by freight, fuel and price investments.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "partially offset by higher freight and fuel-related costs and investments in price"
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "stated in P4. Store labor hours are not mentioned in P4.",
-    "claim": "The third-quarter SG&A rate was 21.9 percent, against an adjusted 21.3 percent a year earlier. The 10-Q attributes the rise in the adjusted rate to incentive pay and store investment, partly offset by sales leverage.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "Excluding these costs, our Adjusted SG&A expense rate for the three months ended November 1, 2025 was 21.3 percent.",
-     "the increase in Adjusted SG&A expense rate in 2026 reflected higher incentive compensation, as well as expenses related to investments in new and existing stores, partially offset by the leverage benefit of higher sales."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "inferred from the absence of guidance text in F1, F2, F3, P4 and P5.",
-    "claim": "The newer items do not restate the full-year sales and EPS guidance or the November trading comment. They only say that tariffs, refunds and consumer behavior could materially affect future results.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "The collective interaction of tariffs, tariff refunds, sourcing strategies, pricing actions, consumer response and behaviors, and other factors could materially impact our sales, results of operations, and financial condition in future periods."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F3. The $4.0 billion credit facility is not in the newer items.",
-    "claim": "Nine-month operating cash flow was 5,727 against capital spending of 3,762 (table in millions). Inventory used 3,840 of cash and accounts payable provided 2,795, so working capital swings are large.",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [
-     "Cash provided by operating activities | 5,727 | 3,485",
-     "Expenditures for property and equipment | (3,762) | (2,842)"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P4. The second-quarter $994 million figure and the guidance exclusion are not in the newer items.",
-    "claim": "Third-quarter GAAP and Adjusted EPS of $2.65 included $0.50 of after-tax tariff refund benefit, as the earlier point said.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "including $0.50 related to after-tax benefits of tariff refunds received during the period."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P4. The earlier wording that the refund process was undefined came from the 10-K.",
-    "claim": "Refunds are no longer only a possibility: the company received IEEPA tariff refunds of $301 million in the third quarter and $1.3 billion in the nine months. Further refunds remain uncertain, and new tariffs have been imposed on most major trading partners.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "During the three and nine months ended October 31, 2026, we received refunds of certain IEEPA tariffs previously paid and recognized $301 million and $1.3 billion, respectively, related to these refunds as a reduction of Cost of Sales.",
-     "The U.S. administration has instituted new tariffs against most major trading partners."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F1. The markdown risk link is inferred.",
-    "claim": "Inventory was 16,144 at October 31, 2026 against 14,896 a year earlier and 12,304 at January 31, 2026 (table in millions). The build is large ahead of the holidays.",
-    "facts": [
-     "F1",
-     "F3"
-    ],
-    "quotes": [
-     "Inventory | 16,144 | 12,304 | 14,896"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P4. Whether cost growth outpaces leverage is inferred from the SG&A and sales growth rates.",
-    "claim": "Adjusted SG&A expenses rose 10.2% in the third quarter, faster than 7.1% net sales growth, and the adjusted rate is 21.9 percent against 21.3 percent. Adjusted operating income excluding refunds still grew about 23.6 percent.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "Adjusted SG&A expenses (b) | $5,922 | $5,375 | 10.2% | $17,208 | $15,917 | 8.1%",
-     "Excluding the benefit from tariff refunds in 2026, Adjusted Operating Income grew approximately 23.6 percent."
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "stated in F3. The link to return risk is inferred.",
-    "claim": "Capital spending is still rising: nine-month expenditures for property and equipment were 3,762 against 2,842 a year earlier (table in millions). The 2027 range is not in the newer items.",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [
-     "Expenditures for property and equipment | (3,762) | (2,842)"
-    ],
-    "support": "number_not_listed"
-   }
-  ],
-  "unresolved_questions": [
-   {
-    "basis": "Stated in P4: management says the amount and timing of remaining refunds are uncertain.",
-    "claim": "How much more in IEEPA tariff refunds will Target receive, and when, beyond the $1.3 billion already recognized in the nine months?",
-    "facts": [
-     "P4",
-     "P3",
-     "P6"
-    ],
-    "quotes": [
-     "We may receive additional refunds of previously paid tariffs."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Inferred: the release states the refund amount inside guidance but does not break out underlying quarterly earnings.",
-    "claim": "What fourth-quarter operating performance does the full-year EPS guidance imply once about $2.14 of tariff refund benefit already booked is set aside?",
-    "facts": [
-     "P6",
-     "F2"
     ],
     "quotes": [
      "An updated GAAP and Adjusted EPS guidance range of $10.65 to $11.40, which includes approximately $2.14 in tariff refund benefits recognized to date."
@@ -1891,24 +1618,382 @@
     "support": "supported"
    },
    {
-    "basis": "Inferred from balance sheet comparison; no item explains the year-over-year inventory increase.",
-    "claim": "Inventory was 16,144 (table in millions) at quarter end versus 14,896 a year earlier; will holiday sell-through clear it without heavier markdowns?",
+    "basis": "stated in the executive officers table of the 10-K",
+    "claim": "Michael Fiddelke became CEO and Brian Cornell moved to Executive Chair, a change in top leadership.",
     "facts": [
-     "F1",
-     "F3",
+     "P1"
+    ],
+    "quotes": [
+     "Chief Executive Officer since February 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 8-K and its press release",
+    "claim": "The Board elected Sally Grimes as an independent director and appointed her to the Audit & Risk and Infrastructure & Finance committees.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "Target Appoints Sally Grimes to Board of Directors"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K Item 1",
+    "claim": "Target and Ulta Beauty mutually agreed to end their shop-in-shop operating agreement when it expires in August 2026.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "In 2025, we reached a mutual agreement with Ulta Beauty to terminate our commercial shop-in-shop operating agreement when it expires in August 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K MD&A",
+    "claim": "In fiscal 2025 Target incurred $250 million of business transformation costs, including a headquarters workforce reduction and costs from ending a commercial partnership.",
+    "facts": [
+     "P3",
+     "P2"
+    ],
+    "quotes": [
+     "We incurred $250 million of costs related to business transformation initiatives."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K MD&A; the quarter is stated in the earnings release reconciliation note",
+    "claim": "Target recognized $593 million of net gains from settlements of credit card interchange fee litigation in fiscal 2025.",
+    "facts": [
+     "P3",
      "P6"
     ],
     "quotes": [
+     "We recognized $593 million of net gains related to settlements of credit card interchange fee litigation matters."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K MD&A; the link to the refunds is inferred from the 10-Q's references to IEEPA tariff refunds",
+    "claim": "The U.S. Supreme Court ruled that tariffs imposed under IEEPA were not authorized by the statute, which led to the later refunds.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "On February 20, 2026, the U.S. Supreme Court ruled that tariffs imposed under IEEPA were not authorized by the statute."
+    ],
+    "support": "supported"
+   }
+  ],
+  "risks": [
+   {
+    "basis": "Stated in the cited items. The mechanism is inferred from the one-off nature of the refunds.",
+    "claim": "Third-quarter profit includes a one-off tariff refund benefit of $301 million ($1.3 billion over nine months), worth $0.50 of EPS. Management cannot estimate further refunds, and guidance that includes about $2.14 of refund benefit excludes any future ones.",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "The Company's guidance excludes any potential future tariff refunds."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited items. The cost mechanism is inferred.",
+    "claim": "New tariffs on most major trading partners add cost pressure, because Target is the importer of record for most owned-brand goods. Management says tariffs, refunds and pricing actions could materially affect results.",
+    "facts": [
+     "P4",
+     "P3",
+     "P1"
+    ],
+    "quotes": [
+     "The U.S. administration has instituted new tariffs against most major trading partners.",
+     "We serve as the importer of record for most owned and exclusive, and certain national brand merchandise."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Balance-sheet and cash-flow figures are stated. The markdown risk is inferred from the 10-K risk language.",
+    "claim": "Inventory is 16,144 (table in millions) against 14,896 a year earlier, and 3,840 of nine-month operating cash went into inventory. A weak holiday quarter could force markdowns.",
+    "facts": [
+     "F1",
+     "F3",
+     "P1",
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "A larger share of annual net sales are traditionally earned during the fourth quarter because it includes the November and December holiday sales period."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures and risk language are stated. The effect on returns is inferred.",
+    "claim": "Capital spending is rising. Nine-month property and equipment spending was 3,762 (table in millions) against 2,842, and management plans $5 billion to $6 billion next year. This weighs on cash and returns if the projects underperform.",
+    "facts": [
+     "F3",
+     "P6",
+     "P2"
+    ],
+    "quotes": [
+     "the Company expects to invest between $5 billion and $6 billion in capital expenditures in 2027.",
+     "If our capital investments do not achieve appropriate returns or our efficiency efforts are not successful, our competitive position, results of operations, and financial condition could be adversely affected."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Comparable sales figures and quotes are stated. The reversal risk is inferred from the single quarter of recovery.",
+    "claim": "The sales recovery is recent: comparable sales rose 5.6 percent in the third quarter after falling 2.6 percent in the prior full year. Consumers are described as value-focused, so a weak holiday season could undo the rebound.",
+    "facts": [
+     "P4",
+     "P3",
+     "P6"
+    ],
+    "quotes": [
+     "cautious consumers who remained value-focused and selective in discretionary spending",
      "Month-to-date, November net sales are in line with the Company's guidance and expectations, accelerating from October sales trends."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated: release gives the capex plan and cites returns; the evidence does not show store-level returns.",
-    "claim": "Will the larger capital program earn adequate returns, given nine-month capex of 3,762 (table in millions) versus 2,842 a year earlier and planned spending of $5 billion to $6 billion next year?",
+    "basis": "Cost drivers are stated. The forward squeeze is inferred.",
+    "claim": "Underlying costs are rising. The adjusted SG&A rate was 21.9 percent against 21.3 percent a year ago. Gross margin also faces higher freight, fuel and price investments. These could squeeze margins once the refund benefit and easy prior-year comparisons fade.",
     "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "This increase in Adjusted SG&A rate reflects the impact of higher incentive compensation, additional store labor hours, as well as planned investments in new and existing stores, partially offset by the leverage benefit of strong topline growth.",
+     "partially offset by higher freight and fuel-related costs and investments in price"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated as a risk factor in the 10-K. The current impact is inferred from the comparable sales rebound.",
+    "claim": "Target discloses reputational and legal exposure from ESG and DEI-related decisions, including boycotts, litigation and regulatory proceedings. Federal and state officials have asserted that such initiatives violate law.",
+    "facts": [
+     "P2",
+     "P4"
+    ],
+    "quotes": [
+     "Although we believe that all of our corporate initiatives have complied with applicable laws, we could still become subject to litigation, investigations, and regulatory proceedings, including as it relates to corporate initiatives that have concluded."
+    ],
+    "support": "supported"
+   }
+  ],
+  "thesis_change": [
+   {
+    "basis": "Inferred from the task statement that no newer items exist. The cited Q3 10-Q and earnings release were effective before the earlier analysis time.",
+    "claim": "No evidence became effective after the earlier analysis time, so nothing newer addresses the traffic-led comparable sales point.",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred. The only November commentary is in the 8-K release effective 2026-11-19, which predates the earlier analysis.",
+    "claim": "No newer evidence exists on whether holiday demand matched the November start or whether the guidance range held.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of items effective after the earlier analysis time.",
+    "claim": "No newer evidence addresses new-store returns or store growth beyond the Q3 10-Q.",
+    "facts": [
+     "P4",
+     "P3",
+     "P2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of newer items.",
+    "claim": "No newer evidence updates the Roundel and non-merchandise revenue trend.",
+    "facts": [
+     "P4",
+     "P6",
+     "P2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of newer items.",
+    "claim": "No newer evidence addresses Hardlines (Fun 101) or Apparel category trends.",
+    "facts": [
+     "P6",
+     "P3"
+    ],
+    "quotes": [],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Inferred from the absence of newer items.",
+    "claim": "No newer evidence updates the digital versus store growth or the store-fulfillment share.",
+    "facts": [
+     "P4",
+     "P6",
+     "P1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred. The 10-Q says the company cannot estimate the effects of any additional refunds, and no later item exists.",
+    "claim": "No newer evidence addresses whether further tariff refunds were received or whether guidance changed.",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of newer items.",
+    "claim": "No newer evidence changes the treatment of tariff refunds in reported operating income or guidance.",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of newer items.",
+    "claim": "No newer evidence addresses the new tariffs or the share of merchandise sourced abroad.",
+    "facts": [
+     "P4",
+     "P3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of newer items.",
+    "claim": "No newer evidence updates inventory levels or markdown exposure after the Oct. 31, 2026 balance sheet.",
+    "facts": [
+     "F1",
+     "P2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of newer items and of P8 in the packet.",
+    "claim": "No newer evidence updates the cash balance or capital spending. The point also cites P8, which is not in this packet; the 2027 capital expenditure range appears in P6.",
+    "facts": [
+     "F1",
      "F3",
      "P6"
+    ],
+    "quotes": [],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Inferred from the absence of newer items.",
+    "claim": "No newer evidence updates the cost pressure from SG&A, freight and fuel.",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of newer items.",
+    "claim": "No newer evidence addresses boycott, litigation or regulatory exposure beyond the 10-K risk factor.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred. P1 mentions the Ulta expiry; the visible text of P6 does not discuss it, and no newer item exists.",
+    "claim": "No newer evidence shows how the Ulta Beauty agreement ended or what effect it had on Beauty. The 10-K describes only the planned expiry.",
+    "facts": [
+     "P1",
+     "P6"
+    ],
+    "quotes": [],
+    "support": "supported"
+   }
+  ],
+  "unresolved_questions": [
+   {
+    "basis": "Stated in the 10-Q MD&A that the amount and timing are uncertain; that the question stays open is inferred.",
+    "claim": "How much more in IEEPA tariff refunds will Target receive, and when, beyond the $301 million recognized in the third quarter and the $1.3 billion recognized in nine months?",
+    "facts": [
+     "P4",
+     "P6",
+     "P3"
+    ],
+    "quotes": [
+     "We may receive additional refunds of previously paid tariffs."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Refund inclusion is stated in the release; the full-year ex-refund result is not given in the evidence.",
+    "claim": "How much of the full-year EPS guidance of $10.65 to $11.40 rests on about $2.14 of tariff refund benefits, and what do earnings look like without them?",
+    "facts": [
+     "P6",
+     "P4"
+    ],
+    "quotes": [
+     "An updated GAAP and Adjusted EPS guidance range of $10.65 to $11.40, which includes approximately $2.14 in tariff refund benefits recognized to date."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Month-to-date commentary is stated; the full-quarter outcome is not in the evidence.",
+    "claim": "Did third-quarter comparable-sales and traffic momentum carry through the holiday quarter, or did it reflect weak prior-year comparisons?",
+    "facts": [
+     "P6",
+     "P4"
+    ],
+    "quotes": [
+     "accelerating from October sales trends"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the year-over-year balance sheet comparison; the evidence does not explain the build.",
+    "claim": "Is the higher inventory at quarter end a healthy seasonal and growth build, or does it risk markdowns?",
+    "facts": [
+     "F1",
+     "F3",
+     "P3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Drivers are stated in the 10-Q; whether they persist is not stated.",
+    "claim": "Will the higher Adjusted SG&A expense rate, driven by incentive compensation and store investment, persist as the sales leverage benefit changes?",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "the increase in Adjusted SG&A expense rate in 2026 reflected higher incentive compensation, as well as expenses related to investments in new and existing stores, partially offset by the leverage benefit of higher sales."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Spending plans are stated; the returns are not shown in the evidence.",
+    "claim": "What returns will the stepped-up capital spending earn, given the company expects 2027 capital expenditures of $5 billion to $6 billion?",
+    "facts": [
+     "P6",
+     "P3",
+     "F3"
     ],
     "quotes": [
      "the Company expects to invest between $5 billion and $6 billion in capital expenditures in 2027."
@@ -1916,33 +2001,32 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in P6 footnote (e); the recurring ROIC level is not given.",
-    "claim": "How much of the 16.5 percent trailing after-tax ROIC reflects tariff refunds that may not repeat?",
+    "basis": "The expiry is stated in the 10-K; renewal status is absent from the evidence, which is an inference.",
+    "claim": "Was the $1.0 billion 364-day revolving credit facility that was due to expire in October 2026 renewed or replaced?",
     "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "In October 2025, we obtained a new committed $1.0 billion 364-day unsecured revolving credit facility that will expire in October 2026 and terminated our prior 364-day credit facility."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The termination is stated; its financial effect is not in the evidence.",
+    "claim": "What effect will the end of the Ulta Beauty shop-in-shop agreement have on Beauty sales and traffic?",
+    "facts": [
+     "P1",
      "P6",
      "P4"
     ],
     "quotes": [
-     "includes the impact of tariff refunds, which increased after-tax ROIC by 3.0 percentage points"
+     "In 2025, we reached a mutual agreement with Ulta Beauty to terminate our commercial shop-in-shop operating agreement when it expires in August 2026."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated drivers in P6; persistence is not addressed.",
-    "claim": "Will the higher adjusted SG&A rate persist, given 21.9 percent this quarter versus 21.3 percent adjusted a year earlier?",
-    "facts": [
-     "P6",
-     "P4",
-     "F2"
-    ],
-    "quotes": [
-     "This increase in Adjusted SG&A rate reflects the impact of higher incentive compensation, additional store labor hours, as well as planned investments in new and existing stores, partially offset by the leverage benefit of strong topline growth."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P4 and P3; no quantification of the new tariffs' cost is given.",
-    "claim": "What effect will the newly instituted tariffs have on cost of sales and pricing, now that refunds of earlier tariffs are being received?",
+    "basis": "Exposure is stated; the magnitude of the new tariffs is not given and is an open question.",
+    "claim": "How will the new tariffs now in place against most major trading partners affect costs, pricing and margins, now that earlier IEEPA tariffs have been refunded?",
     "facts": [
      "P4",
      "P3"
@@ -1953,14 +2037,27 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in P4; amount and timing are explicitly not estimated.",
-    "claim": "Will further business transformation costs arise, and how large will they be?",
+    "basis": "Stated in the 10-Q that further costs may occur but cannot be estimated.",
+    "claim": "Will further business transformation costs or charges arise after the nine months with no significant costs?",
     "facts": [
      "P4",
      "P3"
     ],
     "quotes": [
-     "We may incur additional costs and charges related to this initiative in future periods, which may adversely affect our results of operations and financial condition; however, we cannot reasonably estimate the amount or timing of such costs and charges."
+     "however, we cannot reasonably estimate the amount or timing of such costs and charges."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Priority order is stated in the 10-K; future repurchase pace is not given.",
+    "claim": "How aggressively will buybacks resume against the remaining repurchase capacity of about $8.0 billion, given capex, dividends and debt repayment priorities?",
+    "facts": [
+     "P6",
+     "F3",
+     "P3"
+    ],
+    "quotes": [
+     "The Company repurchased $251 million of its shares in the third quarter, retiring 1.6 million shares of common stock at an average price of $155.49."
     ],
     "support": "supported"
    }
@@ -1968,18 +2065,18 @@
  },
  "ticker": "TGT",
  "under_review": null,
- "upside": 0.253181913050895,
+ "upside": -0.05204381364173172,
  "valuation": null,
- "value_base": 197.52036792291946,
- "value_bear": 145.50919603269784,
- "value_bull": 259.26299859144797,
+ "value_base": 149.41219048434226,
+ "value_bear": 115.36997282295114,
+ "value_bull": 187.7425385737133,
  "value_per_filed_share": {
-  "base": 197.52036792291946,
-  "bear": 145.50919603269784,
-  "bull": 259.26299859144797
+  "base": 149.41219048434226,
+  "bear": 115.36997282295114,
+  "bull": 187.7425385737133
  },
  "valued": true,
- "verdict": "BUY",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return +8.6 points a year against the required return over 3 years"
+ "verdict": "AVOID",
+ "verdict_depends_on_rate": true,
+ "verdict_reason": "expected return -1.9 points a year against the required return over 3 years"
 }
