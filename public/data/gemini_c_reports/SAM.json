@@ -1,30 +1,31 @@
 {
- "alpha_pts": -18.814324030224704,
+ "alpha_pts": -8.696274623663099,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-10-22T20:26:47.000Z",
   "accepted_utc": "2026-10-23T00:26:47Z",
   "accession": "0001193125-26-428979",
-  "decision_time": "2026-11-27T09:44:11Z",
+  "decision_time": "2026-12-17T02:13:04Z",
   "form": "10-Q",
   "period": "2026-09-26"
  },
- "claims": 108,
- "claims_supported": 108,
- "date": "2026-11-27T09:44:11Z",
+ "claims": 90,
+ "claims_supported": 88,
+ "date": "2026-12-17T02:13:04Z",
  "decided": {
   "flags": [
-   "run 1000: margin_outside_filed_record: op_margin.y1 -0.0330 (filed 0.0036 to 0.2021)",
-   "run 1000: base_year_not_representative",
-   "run 1000: quotes_verified: 25 of 25",
+   "run 1000: margin_outside_filed_record: op_margin.y1 -0.0260 (filed 0.0036 to 0.2021)",
+   "run 1000: confidence_low",
+   "run 1000: quotes_verified: 15 of 15",
    "run 1000: shares_outstanding_read_figure_failed_its_check_dropped",
    "run 1000: acquisitions_paid_not_filed_taken_as_0",
    "run 1000: special_distributions_not_filed_taken_as_0",
    "run 1000: disposals_received_not_filed_taken_as_0",
    "run 1000: shares_outstanding_at_interim_not_found_base_count_kept",
-   "run 3000: margin_outside_filed_record: op_margin.y1 -0.0320 (filed 0.0036 to 0.2021)",
-   "run 3000: quotes_verified: 23 of 23",
+   "run 3000: margin_outside_filed_record: op_margin.y1 -0.0330 (filed 0.0036 to 0.2021)",
+   "run 3000: confidence_low",
+   "run 3000: quotes_verified: 11 of 11",
    "run 3000: shares_outstanding_read_figure_failed_its_check_dropped",
    "run 3000: acquisitions_paid_not_filed_taken_as_0",
    "run 3000: special_distributions_not_filed_taken_as_0",
@@ -32,8 +33,46 @@
    "run 3000: shares_outstanding_at_interim_not_found_base_count_kept"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "year 1 growth -0.0319 and margin -0.0390, margin 0.0551 (persist), growth 0.0375, terminal RONIC 0.0757 (equity return r 0.0757), F 10",
-  "run_gap": 0.11384489250679657,
+  "old_defaults_inputs": "year 1 growth -0.0319 and margin -0.0390, margin 0.0551 (persist), growth 0.0375, terminal RONIC 0.0769 (equity return r 0.0769), F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 0.3783690928030753,
+    "beta_se": 0.048825113116122226,
+    "beta_used": 0.5,
+    "beta_used_unclamped": 0.38248453526767967,
+    "days": 1260,
+    "first_day": "2021-12-07",
+    "last_day": "2026-12-14",
+    "sector_loading": 0.5551200000000001,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "SAM",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9767161451679612,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.07692070234716138,
+   "loading_adjusted": 0.5551200000000001,
+   "rf": 0.0484,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.09688519399017434,
+   "ke_low": 0.05695621070414841,
+   "values_high": {
+    "base": 124.86987318194167,
+    "bear": 93.97105837795576,
+    "bull": 162.42162055299008
+   },
+   "values_low": {
+    "base": 250.5976996588003,
+    "bear": 152.9065701544859,
+    "bull": 407.86861047457603
+   }
+  },
+  "run_gap": 0.0038416672062138676,
   "runs": {
    "1000": {
     "adjustments": {
@@ -68,10 +107,6 @@
          {
           "id": "F3",
           "quote": "Proceeds from exercise of stock options and sale of investment shares | 1,495 | 1,242"
-         },
-         {
-          "id": "F3",
-          "quote": "Condensed Consolidated Statements of Cash Flows - USD ($) $ in Thousands | 9 Months Ended"
          }
         ],
         "scale": "thousands",
@@ -85,7 +120,7 @@
       "flags": [],
       "gross_events": 76833000.0,
       "interim_end": "2026-09-26",
-      "market_cap": 2148868903.0,
+      "market_cap": 2185205977.0,
       "net_effect_on_excess_cash": -73843000.0,
       "shares": {
        "after": 10937000.0,
@@ -123,19 +158,19 @@
      "x0_after": 103240202.24973218,
      "x0_before": 103240202.24973218
     },
-    "confidence": "medium",
+    "confidence": "low",
     "diagnostics": {
-     "da_rule": "pooled",
+     "da_rule": "vintages",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 1005180188.947237,
-     "seam_ratio": -6.634971636505144,
-     "tv_share": 0.9173814120874947,
-     "wedge_rate_5": 0.051967051767935986
+     "equity_value": 1526251858.7831678,
+     "seam_ratio": 0.9944606005125891,
+     "tv_share": 0.44578350078824597,
+     "wedge_rate_5": -0.0076645573037035395
     },
     "flags": [
-     "margin_outside_filed_record: op_margin.y1 -0.0330 (filed 0.0036 to 0.2021)",
-     "base_year_not_representative",
-     "quotes_verified: 25 of 25",
+     "margin_outside_filed_record: op_margin.y1 -0.0260 (filed 0.0036 to 0.2021)",
+     "confidence_low",
+     "quotes_verified: 15 of 15",
      "shares_outstanding_read_figure_failed_its_check_dropped",
      "acquisitions_paid_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
@@ -143,139 +178,157 @@
      "shares_outstanding_at_interim_not_found_base_count_kept"
     ],
     "inputs": {
-     "capex_to_revenue": 0.031,
+     "capex_to_revenue": 0.032,
      "fade_years": 10,
-     "long_run_op_margin": 0.085,
+     "long_run_op_margin": 0.075,
      "op_margin": [
-      -0.033,
+      -0.026,
+      0.066,
+      0.068,
       0.07,
-      0.075,
-      0.08,
-      0.085
+      0.072
      ],
-     "return_on_new_investment_long_run": 0.13,
+     "return_on_new_investment_long_run": 0.12,
      "rev_growth": [
-      -0.022,
-      -0.005,
-      0.015,
-      0.025,
-      0.028
+      -0.03,
+      -0.015,
+      0.0,
+      0.01,
+      0.015
      ],
      "terminal_growth": 0.025
     },
-    "old_defaults_inputs": "year 1 growth -0.0319 and margin -0.0390, margin 0.0551 (persist), growth 0.0375, terminal RONIC 0.0757 (equity return r 0.0757), F 10",
+    "old_defaults_inputs": "year 1 growth -0.0319 and margin -0.0390, margin 0.0551 (persist), growth 0.0375, terminal RONIC 0.0769 (equity return r 0.0769), F 10",
     "prior_read_claims": {
-     "dropped_unsupported": 0,
-     "kept": 108
+     "dropped_unsupported": 2,
+     "kept": 88
     },
     "ranges": {
      "long_run_op_margin": [
       0.055,
-      0.115
+      0.095
      ],
      "rev_growth_y3": [
-      -0.015,
-      0.045
+      -0.03,
+      0.02
      ],
      "terminal_growth": [
-      0.01,
-      0.038
+      0.015,
+      0.03
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.3783690928030753,
+      "beta_se": 0.048825113116122226,
+      "beta_used": 0.5,
+      "beta_used_unclamped": 0.38248453526767967,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.5551200000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "SAM",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9767161451679612,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.07692070234716138,
+     "loading_adjusted": 0.5551200000000001,
+     "rf": 0.0484,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.09688519399017434,
+     "ke_low": 0.05695621070414841,
+     "values_high": {
+      "base": 125.18571895755612,
+      "bear": 94.1200052775971,
+      "bull": 159.74708237026525
+     },
+     "values_low": {
+      "base": 248.7121664268846,
+      "bear": 151.30090575385302,
+      "bull": 374.8223609566397
+     }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Pooled over those years: capital expenditure / revenue 0.0402; depreciation (without amortization of acquired intangibles) / revenue -0.0311."
-       },
-       {
         "id": "P6",
         "quote": "Capital Spending ($ million) | $55 to $70 | $60 to $80"
+       },
+       {
+        "id": "F3",
+        "quote": "Purchases of property, plant, and equipment | (31,234) | (36,717)"
        }
       ],
       "quotes_given": 2,
-      "why": "Full-year 2026 capital spending guidance of $55 million to $70 million (~3.1% of revenue at the midpoint) aligns with 2023-2025 capital intensity (2.6%-3.6%) and the 5-year pooled depreciation rate of 3.11%, down from the 2021 seltzer capacity buildout (6.73%)."
+      "why": "Guided 2026 capital spending of $55 to $70 million is about 3% of revenue, below the 4.0% five-year pooled average and the 4.3% depreciation rate. Nine-month capex is $31.2 million; leases add little capital because right-of-use additions are small."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P1",
-        "quote": "The Company is the second largest supplier in Beyond beer at a 20% market"
+        "id": "P2",
+        "quote": "The Company on an overall basis has yet to see any operating cost leverage from these investments and there is no guarantee that it will."
        },
        {
-        "id": "P3",
-        "quote": "Impairment of brewery assets of $7.0 million decreased by $0.2 million from the prior fiscal year, due to lower write-offs of equipment at third party and Company-owned production facilities."
+        "id": "P2",
+        "quote": "The US Beer Market has experienced a decline in shipments over the last ten years."
        }
       ],
       "quotes_given": 2,
-      "why": "A 10-year fade reflects Boston Beer's established national brand portfolio (Twisted Tea, Truly, Samuel Adams, Angry Orchard, Sun Cruiser) and 300+ distributor network, balanced against rapid SKU competition from mega-brewers and non-alcoholic entrants."
+      "why": "I use a 10-year fade because the margin recovery is still unproven: management says it has yet to see operating cost leverage from its brewery investments, and volumes are still falling. Growth and margin therefore move gradually to their long-run levels rather than quickly."
      },
      "long_run_op_margin": {
       "quotes": [
        {
+        "id": "P6",
+        "quote": "Gross margin of 51.7% up 90 basis points year over year"
+       },
+       {
         "id": "REC",
         "quote": "2025-12-27 | $2,087.3 million | -0.0236 | 0.0694"
-       },
-       {
-        "id": "P3",
-        "quote": "Gross margin was 48.5% for the year ended December 27, 2025, as compared to 44.4% for the year ended December 28, 2024."
-       },
-       {
-        "id": "P3",
-        "quote": "Advertising, promotional and selling expenses were 31.0% of net revenue, or $85.43 per barrel, for the year ended December 27, 2025, as compared to 27.4% of net revenue, or $73.67 per barrel, for the year ended December 28, 2024."
-       },
-       {
-        "id": "P4",
-        "quote": "Advertising, promotional and selling expenses were 32.3% of net revenue, or $90.15 per barrel for the thirty-nine weeks ended September 26, 2026."
        }
       ],
-      "quotes_given": 4,
-      "why": "A steady-state 8.5% GAAP operating margin on gross revenue (~9% on net revenue) sits modestly above 2025's 6.94% and near the 10-year median, reflecting durable ~50% gross margins from supply-chain efficiencies. It remains well below the 2009-2016 era (14%-20%) because intense category competition and elevated freight rates keep advertising, promotional, and selling costs structurally near 31%-32% of net revenue."
+      "quotes_given": 2,
+      "why": "Gross margin gains from the supply-chain transformation are structural, but declining volume, heavy advertising spend, freight and fixed owned-brewery costs cap leverage, so I settle above the 2021-2025 median of about 4% but well below the 2010s margins."
      },
      "op_margin": {
       "quotes": [
-       {
-        "id": "F2",
-        "quote": "Operating income (loss) | 56,329 | 62,049 | (63,359) | 177,895"
-       },
-       {
-        "id": "P4",
-        "quote": "For the thirty-nine weeks ended September 26, 2026, the combined pre-tax expense related to the supplier dispute litigation of $200.3 million consists of legal expenses of $5.8 million, recorded in general and administrative expenses, and litigation expense of $194.5 million."
-       },
        {
         "id": "P6",
         "quote": "GAAP EPS (Income/ (Loss)) | ($5.76) to ($4.26) | ($6.23) to ($4.23)"
        },
        {
         "id": "P6",
-        "quote": "Gross Margin (including Tariffs) | 49% to 50% | 48.5% to 50%"
+        "quote": "Non GAAP EPS | $9.00 to $10.50 | $8.50 to $10.50"
        },
        {
-        "id": "P2",
-        "quote": "The Company has increased the percentage of its domestic volume produced at Company owned breweries from 74% in 2024 to 86% in 2025 and is currently estimating a further increase to over 90% in 2026."
+        "id": "P6",
+        "quote": "The Company continues to deny that it breached the terms of the contract with the supplier and intends to pursue all available post-trial motions and appellate remedies."
        }
       ],
-      "quotes_given": 5,
-      "why": "Year 1 (2026) GAAP operating margin is approximately -3.3% because 9M 2026 includes $200.3 million of supplier-dispute litigation and legal expenses alongside Q4 breakeven seasonality implied by FY2026 GAAP EPS guidance. Excluding that charge in 2027-2030, margins rebound to 7.0% and expand gradually to 8.5% on >90% owned-brewery utilization, lower shortfall fees, and 49%-50% net-revenue gross margins."
+      "quotes_given": 3,
+      "why": "Year 1 is GAAP, so it includes the $194.5 million litigation expense and $5.8 million of related legal fees; guided GAAP loss per share of about $5 implies an operating margin of roughly -2.6%. Excluding that, non-GAAP earnings of $9.00 to $10.50 per share imply about 6.5% to 7%; I assume modest gradual gains as savings outrun freight and aluminum inflation, with the cash cost of the judgment treated as incurred in year 1."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Base year: return on tangible capital 0.1785; tax rate 0.2932; total debt $1.1 million; cash counted as excess $223.4 million; net debt (debt less that cash) $-222.3 million."
+        "quote": "Base year: return on tangible capital 0.1785"
        },
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0757."
-       },
-       {
-        "id": "P2",
-        "quote": "The Company has increased the percentage of its domestic volume produced at Company owned breweries from 74% in 2024 to 86% in 2025 and is currently estimating a further increase to over 90% in 2026."
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0769."
        }
       ],
-      "quotes_given": 3,
-      "why": "Boston Beer earned a 17.85% after-tax return on tangible capital in 2025 despite a 6.94% operating margin due to high asset turns and low working capital, well above the 7.57% cost of equity. Long-run incremental returns fade to 13.0% as >90% owned-brewery production increases fixed capital intensity and large competitors contest Beyond Beer growth."
+      "quotes_given": 2,
+      "why": "Base-year return on tangible capital is 17.9%, but new capital goes mainly into brewery upkeep and efficiency in a no-volume-growth business with fierce competition, so I use a lower figure that still exceeds the 7.69% break-even."
      },
      "rev_growth": {
       "quotes": [
@@ -289,108 +342,83 @@
        },
        {
         "id": "P6",
-        "quote": "Price Increases | 1% to 2% | 1% to 2%"
-       },
-       {
-        "id": "P6",
         "quote": "Accordingly, we currently expect modest shipment growth in the fourth quarter."
-       },
-       {
-        "id": "P1",
-        "quote": "The Sun Cruiser brand was launched in 2024 and has grown quickly to be the fifth largest spirits RTD brand."
        }
       ],
-      "quotes_given": 5,
-      "why": "Nine-month 2026 gross revenue fell 3.2% YoY with mid-single-digit YTD depletion declines, but expected modest Q4 shipment growth and 1%-2% price increases moderate FY2026 revenue decline to about -2.2%. Over 2027-2030, growth from Sun Cruiser and Beyond Beer (86% of volume) plus pricing/mix gradually overcomes ongoing contractions in Twisted Tea, Truly, and Traditional beer."
+      "quotes_given": 3,
+      "why": "Gross revenue is down 3.2% over nine months on shipments down 5.4%, and guidance is for shipments and depletions down mid-single digits, with only modest Q4 shipment growth. I assume declines ease as Sun Cruiser and Angry Orchard growth and 1-2% pricing partly offset the declines in Twisted Tea, Truly and Samuel Adams, reaching low growth by years 4-5."
      },
      "terminal_growth": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Cost of equity r 0.0757; long-run nominal growth anchor g_anchor 0.0375."
-       },
-       {
         "id": "P2",
-        "quote": "The US Beer Market has experienced a decline in shipments over the last ten years. More recently in 2025 these declines accelerated to an approximate decline of 4% in volume."
-       },
-       {
-        "id": "P1",
-        "quote": "In measured off-premise channels in 2025, the US Beer Market decreased 1.2% to $47.0 billion with Beyond beer increasing 4.4% to $10.7 billion and Traditional beer declining 2.8% to $36.3 billion."
-       },
-       {
-        "id": "P1",
-        "quote": "The Company is the second largest supplier in Beyond beer at a 20% market"
+        "quote": "The US Beer Market has experienced a decline in shipments over the last ten years."
        }
       ],
-      "quotes_given": 4,
-      "why": "Terminal nominal revenue growth of 2.5% is set below the 3.75% nominal anchor because the overall US Beer Market has declined over the past decade and contracted ~4% in volume in 2025 amid moderation trends. Boston Beer's 20% share as the #2 Beyond Beer supplier and 1%-2% pricing power support modest nominal growth via price/mix rather than volume expansion."
+      "quotes_given": 1,
+      "why": "The US beer market has shrunk for ten years, with Beyond beer growing against declining traditional beer, so I set long-run growth below the 3.75% anchor, near inflation less volume erosion."
      }
     },
     "risks": [
      {
-      "bear_value": 0.005,
-      "input_hit": "terminal_growth",
-      "risk": "Sustained US beer volume contraction from younger-generation moderation and cannabis/hemp competition prevents revenue stabilization even in Beyond Beer"
-     },
-     {
-      "bear_value": 0.04,
-      "input_hit": "long_run_op_margin",
-      "risk": "Further volume declines cause fixed-cost deleverage at >90% owned breweries while aluminum, tariff, and freight inflation outpace pricing and A&P spend fails to lift sales"
-     },
-     {
-      "bear_value": 0.08,
-      "input_hit": "return_on_new_investment_long_run",
-      "risk": "Escalating competition from AB InBev, Molson Coors, Constellation, and non-alcoholic entrants (Coke, Pepsi, Monster) erodes returns on brand and brewery capital"
+      "bear_value": -0.03,
+      "input_hit": "rev_growth",
+      "risk": "Volume declines in Twisted Tea, Truly and Samuel Adams persist or worsen against larger rivals and reduced advertising"
      },
      {
       "bear_value": 0.05,
-      "input_hit": "capex_to_revenue",
-      "risk": "Disruption at City Brewing or peak-season bottlenecks at the Pennsylvania Brewery force higher capital expenditures to secure internal capacity"
+      "input_hit": "long_run_op_margin",
+      "risk": "Freight and aluminum inflation exceed 1-2% pricing and savings, compressing margins further"
+     },
+     {
+      "bear_value": 0.05,
+      "input_hit": "op_margin",
+      "risk": "Appeal fails and interest keeps accruing, with leadership turnover (new CEO, interim CFO) hurting execution"
      }
     ],
     "scenarios": {
      "bear": {
       "long_run_op_margin": 0.055,
       "rev_growth": [
-       -0.052,
-       -0.034999999999999996,
-       -0.015,
-       -0.0049999999999999975,
-       -0.0019999999999999983
+       -0.06,
+       -0.045,
+       -0.03,
+       -0.019999999999999997,
+       -0.015
       ],
-      "terminal_growth": 0.01
+      "terminal_growth": 0.015
      },
      "bull": {
-      "long_run_op_margin": 0.115,
+      "long_run_op_margin": 0.095,
       "rev_growth": [
-       0.008,
-       0.024999999999999998,
-       0.045,
-       0.055,
-       0.057999999999999996
+       -0.009999999999999998,
+       0.005000000000000001,
+       0.02,
+       0.03,
+       0.035
       ],
-      "terminal_growth": 0.038
+      "terminal_growth": 0.03
      }
     },
     "situation": {
-     "base_year_representative": "no",
+     "base_year_representative": "yes",
      "cyclical": "no",
      "debt_level_representative": {
       "answer": "yes",
-      "why": "Boston Beer ended both 2025 and Q3 2026 with zero funded debt (only $1.1 million of debt/finance lease obligations in the base record), $308.1 million in cash, and an unused $150 million credit facility."
+      "why": "Total debt is only $1.1 million of finance leases, the company reports no debt, and the $150 million credit line is unused."
      },
-     "margin_position": "Operating margin compressed from 10.9%-20.2% during 2009-2020 to 0.4%-4.7% in 2021-2024 following the hard seltzer volume bust, supply chain restructuring, and brand/asset impairments, before recovering to 6.94% in 2025 via gross margin expansion (48.5%) despite elevated advertising/selling spend (31.0% of net revenue) and -4.7% shipment declines.",
+     "margin_position": "The GAAP operating margin was 6.94% in the base year (2025), recovering from 0.4% to 4.7% in 2021-2025. It is still well below the 11-17% of 2009-2020. Gross margin has risen to about 50% on supply-chain savings, but volume is falling about 5% a year and freight and aluminum costs are rising. Year 1 (fiscal 2026) carries a one-off $194.5 million litigation charge plus legal fees, so its GAAP margin is negative.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The 29.32% base-year tax rate aligns directly with management's 29% to 30% Non-GAAP tax rate guidance for 2026 (29.9% YTD excluding the non-recurring litigation expense)."
+      "why": "The base-year rate of 29.3% is close to the guided non-GAAP rate of 29% to 30%; 2026 GAAP is distorted by the litigation loss."
      },
-     "why": "Fiscal 2025 gross margin of 48.5% was still improving toward 2026's 49%-50% guidance (50.5% in 9M 2026) as domestic production shifts from 86% to over 90% in Company-owned breweries, while 2025 also included $7.0 million in brewery asset impairments and a $57.9 million step-up in advertising, promotional, and selling expenses. Meanwhile, 2026 GAAP operating profit is severely distorted by $200.3 million of YTD pre-tax supplier-dispute litigation and legal expenses."
+     "why": "In 2025 operating margin was 6.94% on revenue down 2.4%, with no large one-off charges (impairment $7.0 million). It is a fair underlying earnings base, though 2026 non-GAAP earnings guidance of $9.00 to $10.50 per share implies a similar underlying margin of about 6.5% to 7%. Fiscal 2026 itself is distorted by the supplier-dispute judgment."
     },
-    "value_at_old_defaults": 34.37528395598778,
+    "value_at_old_defaults": 132.36492699686113,
     "values": {
-     "base": 111.94594956355866,
-     "bear": 43.64353216429544,
-     "bull": 244.63779126465732
+     "base": 163.65123070293646,
+     "bear": 114.06449562230692,
+     "bull": 221.5964591989793
     }
    },
    "3000": {
@@ -439,7 +467,7 @@
       "flags": [],
       "gross_events": 76833000.0,
       "interim_end": "2026-09-26",
-      "market_cap": 2148868903.0,
+      "market_cap": 2185205977.0,
       "net_effect_on_excess_cash": -73843000.0,
       "shares": {
        "after": 10937000.0,
@@ -477,18 +505,19 @@
      "x0_after": 103240202.24973218,
      "x0_before": 103240202.24973218
     },
-    "confidence": "medium",
+    "confidence": "low",
     "diagnostics": {
-     "da_rule": "pooled",
+     "da_rule": "vintages",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 881845263.1835586,
-     "seam_ratio": 0.008847612672542922,
-     "tv_share": 0.9789592977957188,
-     "wedge_rate_5": 0.054454891921025705
+     "equity_value": 1532662039.2716107,
+     "seam_ratio": 1.0014928992909964,
+     "tv_share": 0.46228381298178656,
+     "wedge_rate_5": -0.0061880876392831725
     },
     "flags": [
-     "margin_outside_filed_record: op_margin.y1 -0.0320 (filed 0.0036 to 0.2021)",
-     "quotes_verified: 23 of 23",
+     "margin_outside_filed_record: op_margin.y1 -0.0330 (filed 0.0036 to 0.2021)",
+     "confidence_low",
+     "quotes_verified: 11 of 11",
      "shares_outstanding_read_figure_failed_its_check_dropped",
      "acquisitions_paid_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
@@ -496,139 +525,145 @@
      "shares_outstanding_at_interim_not_found_base_count_kept"
     ],
     "inputs": {
-     "capex_to_revenue": 0.032,
+     "capex_to_revenue": 0.034,
      "fade_years": 10,
-     "long_run_op_margin": 0.082,
+     "long_run_op_margin": 0.08,
      "op_margin": [
-      -0.032,
+      -0.033,
+      0.065,
       0.068,
-      0.073,
-      0.077,
-      0.08
+      0.07,
+      0.072
      ],
-     "return_on_new_investment_long_run": 0.13,
+     "return_on_new_investment_long_run": 0.11,
      "rev_growth": [
-      -0.022,
-      -0.005,
-      0.008,
-      0.018,
-      0.025
+      -0.03,
+      -0.015,
+      0.0,
+      0.01,
+      0.015
      ],
      "terminal_growth": 0.025
     },
-    "old_defaults_inputs": "year 1 growth -0.0319 and margin -0.0390, margin 0.0551 (persist), growth 0.0375, terminal RONIC 0.0757 (equity return r 0.0757), F 10",
+    "old_defaults_inputs": "year 1 growth -0.0319 and margin -0.0390, margin 0.0551 (persist), growth 0.0375, terminal RONIC 0.0769 (equity return r 0.0769), F 10",
     "prior_read_claims": {
-     "dropped_unsupported": 0,
-     "kept": 108
+     "dropped_unsupported": 2,
+     "kept": 88
     },
     "ranges": {
      "long_run_op_margin": [
-      0.05,
-      0.11
+      0.06,
+      0.1
      ],
      "rev_growth_y3": [
       -0.03,
-      0.045
+      0.025
      ],
      "terminal_growth": [
-      0.01,
+      0.015,
       0.035
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.3783690928030753,
+      "beta_se": 0.048825113116122226,
+      "beta_used": 0.5,
+      "beta_used_unclamped": 0.38248453526767967,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.5551200000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "SAM",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9767161451679612,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.07692070234716138,
+     "loading_adjusted": 0.5551200000000001,
+     "rf": 0.0484,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.09688519399017434,
+     "ke_low": 0.05695621070414841,
+     "values_high": {
+      "base": 124.55402740632721,
+      "bear": 93.82211147831443,
+      "bull": 165.09615873571494
+     },
+     "values_low": {
+      "base": 252.483232890716,
+      "bear": 154.5122345551188,
+      "bull": 440.91485999251233
+     }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Pooled over those years: capital expenditure / revenue 0.0402; depreciation (without amortization of acquired intangibles) / revenue -0.0311."
-       },
-       {
         "id": "P6",
         "quote": "Capital Spending ($ million) | $55 to $70 | $60 to $80"
        },
        {
-        "id": "P3",
-        "quote": "For both periods, capital investments were made mostly in the Company\u2019s breweries to drive efficiencies and cost reductions."
+        "id": "REC",
+        "quote": "capital expenditure / revenue 0.0402"
        }
       ],
-      "quotes_given": 3,
-      "why": "Capital intensity fell from 6.73% of gross revenue in 2021 (bringing the 5-year pooled average to 4.02%) to 2.61% in 2025 and is guided at $55-$70 million in 2026 (~3.1% at the midpoint). Holding capex at 3.2% of revenue matches both 2026 guidance and the 3.11% pooled depreciation rate, reflecting ongoing maintenance and efficiency spending across owned breweries."
+      "quotes_given": 2,
+      "why": "2026 capital spending is guided to $55 to $70 million, about 3% of revenue, and the 5-year pooled ratio is 4.0%. Depreciation (4.3% of revenue) exceeds capex and owned-brewery share is rising to over 90%, so I use 3.4%."
      },
      "fade_years": {
       "quotes": [
        {
         "id": "P1",
-        "quote": "These brands include Twisted Tea, a flavored malt beverage introduced in 2001, Angry Orchard, a hard cider introduced in 2011, Truly Hard Seltzer, a hard seltzer introduced in 2016 and Sun Cruiser, a vodka spirits RTD introduced in 2024."
-       },
-       {
-        "id": "P1",
-        "quote": "The Company has a proven track record of innovation and building new brands and is committed to maintaining its position as a leading innovator."
+        "quote": "Beyond beer is 23% of the US Beer Market and the Company believes Beyond beer is positioned to continue to grow and gain share from Traditional beer."
        }
       ],
-      "quotes_given": 2,
-      "why": "A 10-year fade after Year 5 reflects durable brand franchises (Twisted Tea, Angry Orchard, Samuel Adams, and Sun Cruiser) and a 20% market share in Beyond Beer that support gradual rather than abrupt convergence to terminal economics, while rapid category rotation in flavored malt beverages, hard seltzers, and spirits RTDs caps competitive advantage duration at roughly a decade."
+      "quotes_given": 1,
+      "why": "A ten-year fade lets the declining legacy brands and the new brands settle into a steady state and margins move gradually to the long-run level."
      },
      "long_run_op_margin": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "2025-12-27 | $2,087.3 million | -0.0236 | 0.0694"
+        "quote": "2017-12-30 | $921.7 million | -0.0488 | 0.1255"
        },
        {
-        "id": "P3",
-        "quote": "Gross margin was 48.5% for the year ended December 27, 2025, as compared to 44.4% for the year ended December 28, 2024."
-       },
+        "id": "P2",
+        "quote": "The Company on an overall basis has yet to see any operating cost leverage from these investments and there is no guarantee that it will."
+       }
+      ],
+      "quotes_given": 2,
+      "why": "The margin was 11% to 20% in healthier growth years but has been 0.4% to 7% since 2021 as volumes fell and fixed brewery costs were absorbed. Management says it has seen no operating cost leverage yet. I assume partial recovery to 8%, below the historical median, because volumes are structurally declining and competitors are far larger."
+     },
+     "op_margin": {
+      "quotes": [
        {
-        "id": "P3",
-        "quote": "Advertising, promotional and selling expenses were 31.0% of net revenue, or $85.43 per barrel, for the year ended December 27, 2025, as compared to 27.4% of net revenue, or $73.67 per barrel, for the year ended December 28, 2024."
+        "id": "P4",
+        "quote": "non-recurring pre-tax litigation expense of $194.5 million"
        },
        {
         "id": "P6",
         "quote": "Gross Margin (including Tariffs) | 49% to 50% | 48.5% to 50%"
        }
       ],
-      "quotes_given": 4,
-      "why": "A long-run GAAP operating margin of 8.2% sits above the 2021-2025 five-year median of 4.08% (which was depressed by one-time seltzer write-offs, contract settlements, and impairments) and modestly above FY 2025's 6.94%, but below the 2009-2020 era of 10.9%-20.2%. Boston Beer's brand-led gross margin recovery (48.5% in 2025, 49%-50% guided in 2026) supports ~8% operating profitability, while structural ~30%-32% advertising/freight spending and intense competition from larger brewers prevent returning to historical double-digit highs."
-     },
-     "op_margin": {
-      "quotes": [
-       {
-        "id": "P4",
-        "quote": "For the thirty-nine weeks ended September 26, 2026, the Company recorded non-recurring pre-tax litigation expense of $194.5 million, related to the supplier dispute, consisting of the judgment of $175.5 million, pre-judgment interest of $15.5 million and post-judgment interest expense of $3.5 million."
-       },
-       {
-        "id": "P6",
-        "quote": "GAAP EPS (Income/ (Loss)) | ($5.76) to ($4.26) | ($6.23) to ($4.23)"
-       },
-       {
-        "id": "P6",
-        "quote": "Non GAAP EPS | $9.00 to $10.50 | $8.50 to $10.50"
-       },
-       {
-        "id": "P4",
-        "quote": "Advertising, promotional and selling expenses were 32.3% of net revenue, or $90.15 per barrel for the thirty-nine weeks ended September 26, 2026. This increase per barrel is primarily due to freight rates."
-       }
-      ],
-      "quotes_given": 4,
-      "why": "Year 1 GAAP operating margin (on gross revenue, matching the filed record) is -3.2% because 9M 2026 already includes $194.5 million of non-recurring litigation expense and $5.8 million of related legal fees, while Q4 Non-GAAP earnings are guided near breakeven. From Year 2 onward, stripping out the non-recurring litigation allows GAAP operating margin to recover to 6.8% and build toward 8.0% by Year 5 as 49%-50% net-revenue gross margins and >90% owned-brewery production offset elevated freight and marketing intensity."
+      "quotes_given": 2,
+      "why": "Year 1 GAAP is negative because the $194.5 million judgment plus about $6 million in legal fees and Q4 interest are expensed. From year 2 the margin returns to the underlying level of about 6.5%, supported by gross margin of 49% to 50% and flat advertising. Gradual leverage and savings lift it toward 7%, tempered by freight and aluminum inflation."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Base year: return on tangible capital 0.1785; tax rate 0.2932; total debt $1.1 million; cash counted as excess $223.4 million; net debt (debt less that cash) $-222.3 million."
-       },
-       {
-        "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0757."
-       },
-       {
-        "id": "P2",
-        "quote": "Growth or decline in the Company\u2019s revenues, changes in operating procedures, and increased complexity have required significant capital investment. The Company on an overall basis has yet to see any operating cost leverage from these investments and there is no guarantee that it will."
+        "quote": "return on tangible capital 0.1785"
        }
       ],
-      "quotes_given": 3,
-      "why": "Base-year return on tangible capital is 17.85%, more than double the 7.57% break-even return, supported by strong brand equity across Beyond Beer and craft beer. However, management notes it has yet to see operating cost leverage from significant capital investments in owned breweries (>90% of domestic volume in 2026) and SKU complexity, so long-run incremental returns fade toward 13.0%."
+      "quotes_given": 1,
+      "why": "The base-year return on tangible capital is 17.9%, but the company is capital-intensive (owned breweries) and has underused capacity. I use 11%, above the 7.69% break-even but well below the current return, since new investment mainly maintains breweries and adds little incremental volume."
      },
      "rev_growth": {
       "quotes": [
@@ -637,82 +672,66 @@
         "quote": "Depletions and Shipments Percentage Change | Down mid-single digits | Down low-single digits to mid-single digits"
        },
        {
-        "id": "P6",
-        "quote": "Price Increases | 1% to 2% | 1% to 2%"
-       },
-       {
-        "id": "P6",
-        "quote": "Accordingly, we currently expect modest shipment growth in the fourth quarter."
-       },
-       {
-        "id": "P1",
-        "quote": "The spirits RTD category is $1.7 billion in measured off-premise channels and comprises approximately 16% of Beyond beer and the spirits RTD category in dollars increased approximately 24% in 2024 and 29% in 2025."
+        "id": "F2",
+        "quote": "Revenue | $ 555,458 | $ 571,476 | $ 1,624,792 | $ 1,678,258"
        }
       ],
-      "quotes_given": 4,
-      "why": "Year 1 reflects 9M 2026 gross revenue down 3.2% (net revenue down 3.6% on -5.4% shipments and +1.8% price/mix) alongside guidance for mid-single-digit full-year shipment declines, 1%-2% pricing, and modest Q4 shipment growth, putting FY 2026 gross revenue near -2.2%. In Years 2-5, secular US Beer Market contraction (-4% volume in 2025) and declines in Truly, Twisted Tea, and Samuel Adams are gradually offset by Sun Cruiser's rapid expansion in spirits RTDs (+29% category growth in 2025), Angry Orchard growth, and ~1.5%-2% annual price/mix gains."
+      "quotes_given": 2,
+      "why": "Fiscal 2026 revenue is running about 3% lower on a mid-single-digit volume decline, with price of 1% to 2% only partly offsetting. I assume the decline eases as Sun Cruiser and Angry Orchard grow and the legacy brands (Twisted Tea, Truly, Samuel Adams) stabilize. Growth turns slightly positive by year 4, but the legacy categories are shrinking, so recovery is slow."
      },
      "terminal_growth": {
       "quotes": [
        {
-        "id": "P2",
-        "quote": "The US Beer Market has experienced a decline in shipments over the last ten years. More recently in 2025 these declines accelerated to an approximate decline of 4% in volume."
-       },
-       {
         "id": "P1",
-        "quote": "In measured off-premise channels in 2025, the US Beer Market decreased 1.2% to $47.0 billion with Beyond beer increasing 4.4% to $10.7 billion and Traditional beer declining 2.8% to $36.3 billion."
-       },
-       {
-        "id": "REC",
-        "quote": "Cost of equity r 0.0757; long-run nominal growth anchor g_anchor 0.0375."
+        "quote": "In measured off-premise channels in 2025, the US Beer Market decreased 1.2% to $47.0 billion"
        }
       ],
-      "quotes_given": 3,
-      "why": "Because 94% of Boston Beer's sales are in a mature U.S. beer market experiencing multi-year shipment declines (-4% volume in 2025 amid moderation trends), perpetual revenue growth of 2.5% sits meaningfully below the 3.75% nominal growth anchor. While 86% of volume is positioned in the growing Beyond Beer segment (+4.4% in 2025) and the company realizes 1%-2% pricing, long-run volume headwinds limit perpetual expansion to roughly pricing plus minimal mix growth."
+      "quotes_given": 1,
+      "why": "The US beer market is shrinking (down 1.2% in 2025) while Beyond beer grows, so long-run growth is mainly price and mix. I set it at 2.5%, below the 3.75% anchor."
      }
     },
     "risks": [
      {
-      "bear_value": 0.038,
+      "bear_value": -0.04,
+      "input_hit": "rev_growth",
+      "risk": "Volume declines continue at mid-single digits as Twisted Tea, Truly and Samuel Adams erode faster than Sun Cruiser and Angry Orchard grow"
+     },
+     {
+      "bear_value": 0.055,
       "input_hit": "long_run_op_margin",
-      "risk": "Continued contraction in Twisted Tea, Truly, and craft beer alongside sticky aluminum/tariff/freight inflation and heavy marketing spend causes fixed-cost deleverage across owned breweries (>90% of domestic volume) and returns margins to 2022-2024 troughs."
+      "risk": "Freight, aluminum and tariff inflation outrun 1% to 2% pricing and fixed brewery costs deleverage, keeping margins depressed"
      },
      {
-      "bear_value": 0.0,
-      "input_hit": "terminal_growth",
-      "risk": "Accelerated per-capita alcohol moderation, competition from legal cannabis and hemp-derived beverages, and loss of distributor priority across 300+ wholesalers halt long-run top-line growth even with 1%-2% pricing."
-     },
-     {
-      "bear_value": 0.075,
-      "input_hit": "return_on_new_investment_long_run",
-      "risk": "Higher competition from mega-brewers and non-alcoholic beverage entrants, SKU complexity, and recurring brewery asset write-offs erode incremental capital productivity down to the cost of capital."
-     },
-     {
-      "bear_value": 0.05,
+      "bear_value": 0.042,
       "input_hit": "capex_to_revenue",
-      "risk": "Peak-season bottlenecks at owned breweries or a disruption at third-party brewer City Brewing Company (14% of 2025 domestic volume) force heavier capital outlays to secure capacity."
+      "risk": "Owned-brewery capacity needs more maintenance spending than assumed to hold volume and efficiency"
+     },
+     {
+      "bear_value": 0.08,
+      "input_hit": "return_on_new_investment_long_run",
+      "risk": "Returns on new investment fall toward the cost of capital as brand investment fails to build volume"
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.05,
+      "long_run_op_margin": 0.06,
       "rev_growth": [
        -0.06,
-       -0.043,
+       -0.045,
        -0.03,
-       -0.02,
-       -0.012999999999999998
+       -0.019999999999999997,
+       -0.015
       ],
-      "terminal_growth": 0.01
+      "terminal_growth": 0.015
      },
      "bull": {
-      "long_run_op_margin": 0.11,
+      "long_run_op_margin": 0.1,
       "rev_growth": [
-       0.015,
-       0.032,
-       0.045,
-       0.05499999999999999,
-       0.062
+       -0.0049999999999999975,
+       0.010000000000000002,
+       0.025,
+       0.035,
+       0.04
       ],
       "terminal_growth": 0.035
      }
@@ -722,52 +741,61 @@
      "cyclical": "no",
      "debt_level_representative": {
       "answer": "yes",
-      "why": "The company carries virtually zero debt ($1.1 million in the base year and no debt as of September 26, 2026) and expects its $308.1 million cash balance, future operating cash flows, and unused $150 million credit facility to cover ongoing needs including potential litigation payments."
+      "why": "The company reports no debt and the $1.1 million in the record is lease-type debt; only a small amount is likely to persist."
      },
-     "margin_position": "Base-year (FY 2025) GAAP operating margin is 6.94% of gross revenue, above the 2021-2025 five-year median of 4.08% (depressed by hard seltzer downturn inventory write-offs, a $26.1 million contract settlement, and $42.6 million of intangible impairments) but well below the 2009-2020 era of 10.9%-20.2%. Gross margin expansion from brewery efficiencies and procurement savings has been partly offset by ~31%-32% of net revenue in advertising, promotional, selling, and elevated freight costs, while YTD 2026 GAAP operating margin dropped to -3.9% solely from a $194.5 million supplier litigation judgment.",
+     "margin_position": "The 2025 operating margin of 6.9% is far below the 2009-2020 range of 11% to 20%. Volume has fallen since 2021, brewery and advertising costs are fixed, and the margin has only partly recovered on supply-chain savings. Reported 2026 margin is negative because of a one-time supplier-dispute judgment.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The FY 2025 effective tax rate of 29.32% aligns directly with management's full-year 2026 Non-GAAP tax rate guidance of 29% to 30%, which reflects recurring non-deductible expenses such as stock compensation."
+      "why": "The 29.3% base-year rate is close to the guided non-GAAP rate of 29% to 30%."
      },
-     "why": "FY 2025 reflects Boston Beer's post-restructuring operating structure without FY 2024's major non-recurring charges ($42.6 million intangible impairment and $26.1 million Rauch contract settlement) or FY 2026's $194.5 million supplier-dispute litigation judgment, with only $7.0 million of brewery asset impairments. Its 6.94% GAAP operating margin, 17.85% return on tangible capital, 29.32% tax rate, and 2.61% capex-to-revenue align closely with FY 2026 underlying (non-GAAP) performance, though top-line volume remains in modest contraction (-2.36% revenue in FY 2025)."
+     "why": "Fiscal 2025 operating margin (6.9%) reflects ongoing volume decline and no large one-offs, though it carried a heavy $61 million step-up in advertising. Fiscal 2026 GAAP is distorted by the $194.5 million litigation accrual, which I put in year 1 as a cash cost since the code does not deduct it from cash. Underlying margin is stable to slightly better on gross margin gains, offset by freight and aluminum inflation."
     },
-    "value_at_old_defaults": 34.37528395598778,
+    "value_at_old_defaults": 132.36492699686113,
     "values": {
-     "base": 99.88785141282726,
-     "bear": 30.669912962290674,
-     "bull": 224.83864653555312
+     "base": 164.28113420900564,
+     "bear": 114.88346913067774,
+     "bull": 237.4234599072702
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": 34.37528395598778,
-  "value_at_old_defaults_quoted": 34.37528395598778,
-  "version": "decided.v3.1 2026-11-20 WO_NC10a"
+  "value_at_old_defaults": 132.36492699686113,
+  "value_at_old_defaults_quoted": 132.36492699686113,
+  "version": "decided.v3.6 2026-12-17 DA3"
  },
- "equity_value": 1158413140.6393664,
+ "equity_value": 1793298137.5209553,
  "family": "operating",
  "far_from_price": false,
  "filed_shares": 10937000.0,
  "flags": [
-  "The Company recorded $194.5 million in non-recurring pre-tax litigation expense for a supplier dispute judgment of $175.5 million plus $15.5 million in pre-judgment interest and $3.5 million in post-judgment interest, and plans to pursue post-trial motions and appeals.",
-  "The Company promoted Chief Operating Officer Philip A. Hodges to President and Chief Executive Officer and appointed him as a Class B Director, while founder C. James Koch stepped down as President and Chief Executive Officer to remain Executive Chairman.",
-  "Former President and Chief Executive Officer Michael Spillane retired and founder C. James Koch reassumed the President and Chief Executive Officer role."
+  "A judgment went against the company in a supplier dispute. It recorded a non-recurring litigation expense of $194.5 million, made up of the judgment of $175.5 million plus pre- and post-judgment interest. The same amount is shown as accrued litigation expenses on the balance sheet.",
+  "Chief Operating Officer Philip A. Hodges was promoted to President and Chief Executive Officer and appointed a Class B director. Founder Jim Koch becomes Executive Chairman after stepping down as CEO.",
+  "CFO Diego Reynoso said he was stepping down as Treasurer and Chief Financial Officer. Chief Accounting Officer Matthew Murphy became interim CFO and Treasurer while the Board searches for a permanent replacement."
  ],
  "in_code_book": false,
- "ke": 0.07571223854887288,
- "market_cap_at_publish": 2185205909,
- "model": "gemini-4-hydrogen-high",
+ "ke": 0.07692070234716138,
+ "market_cap_at_publish": 2194949964,
+ "model": "claude-sonnet-5-5",
  "news": [],
  "no_value_reason": null,
  "pending_offer": null,
- "price_at_publish": 215.29,
+ "price_at_publish": 216.25,
  "qwen_book": null,
- "rate_band_verdicts": null,
+ "rate_band_verdicts": {
+  "high": "AVOID",
+  "low": "BUY"
+ },
+ "reading": {
+  "date": "2026-12-17T02:13:04Z",
+  "model": "claude-sonnet-5-5 via the Claude Code command line",
+  "reused": false,
+  "run_dir": "cache/m3m_sonnet/runs/SAM_20261217T021304Z_47a7b9756a95_1"
+ },
  "release_truncated": [],
- "screener_commit": "6e1ae39647d91b93fdd83ac4d160ef14b62b0d6c",
+ "screener_commit": "691fb16b17290df53e6cdd49e01ccd146d9af5fc",
  "seed_base": {
-  "1000": 111.94594956355866,
-  "3000": 99.88785141282726
+  "1000": 163.65123070293646,
+  "3000": 164.28113420900564
  },
  "seeds_agree": true,
  "share_unit_note": null,
@@ -775,844 +803,702 @@
  "tasks": {
   "business_model": [
    {
-    "basis": "stated in P1",
-    "claim": "The Boston Beer Company produces and sells flavored malt beverages, hard seltzer, beer, hard cider, spirits-based ready-to-drink beverages, and distilled spirits nationally under six primary brands: Twisted Tea, Truly Hard Seltzer, Samuel Adams, Angry Orchard, Sun Cruiser, and Dogfish Head.",
+    "basis": "Stated in the 10-K Item 1; the 20% share is stated in the same passage.",
+    "claim": "The company makes and sells alcohol beverages. In 2025 about 86% of its volume was in Beyond beer (flavored malt beverages, hard seltzer, hard cider, spirits RTDs) and the remainder in Traditional beer. It is the second largest supplier in Beyond beer, with a 20% share.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "The Company produces alcohol beverages, including flavored malt beverages, hard seltzer, beer, hard cider, spirits based ready to drink beverages (\u201cspirits RTDs\u201d) and distilled spirits at Company-owned breweries and its cidery and under contract arrangements at other production facilities.",
-     "The Company\u2019s primary brands which include the Twisted Tea, Truly Hard Seltzer, Samuel Adams, Angry Orchard, Sun Cruiser and Dogfish Head brands are all available nationally."
+     "In 2025, approximately 86% of the Company\u2019s volume is in Beyond beer with the remainder in Traditional beer."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P1",
-    "claim": "In 2025, approximately 86% of the Company's volume was in Beyond beer, with the remainder in Traditional beer, while Hard Mountain Dew (licensed from PepsiCo) accounted for approximately 2% of net revenue in 2024 and 2025.",
+    "basis": "Stated in the 10-K Item 1.",
+    "claim": "Twisted Tea has been the largest selling flavored malt beverage brand in the United States since 2022. The brand families are positioned as leaders in their categories.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "In 2025, approximately 86% of the Company\u2019s volume is in Beyond beer with the remainder in Traditional beer.",
-     "While the Company believes this agreement represents a strategic opportunity to increase volume in the longer term, the Hard Mountain Dew brand represented approximately 2% of net revenue in 2024 and 2025, respectively."
+     "Twisted Tea has been the largest selling flavored malt beverage brand in the United States."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P1 and P2",
-    "claim": "The Company sells nearly all of its alcohol beverages to a network of over 300 independent wholesalers and foreign importers (Distributors)\u2014who resell to off-premise and on-premise retailers\u2014with approximately 94% sold in the United States and the top three Distributors accounting for approximately 7% of gross sales.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "As dictated by the legal and regulatory environment, most all the Company\u2019s sales are made to a network of over 300 wholesalers in the United States and to a network of foreign wholesalers, importers or other agencies (collectively referred to as \u201cDistributors\u201d).",
-     "In the United States, where approximately 94% of its beverages are sold, the Company sells most of its alcohol beverages to independent beer Distributors for distribution to retailers and, ultimately, to drinkers.",
-     "The top three individual Distributors collectively accounted for approximately 7% of the Company\u2019s gross sales."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1 and P2",
-    "claim": "The Company also sells beverages directly to consumers at nine on-premise retail locations (including six brewery tap rooms, an orchard and cidery, a restaurant, and a boutique inn) and sells limited quantities of cannabis products in Canada.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "The Company currently operates nine retail locations where its beverages are sold and consumed on-premise, including six brewery tap rooms, an apple orchard and innovation cidery, a restaurant and a boutique inn.",
-     "The Company began selling limited quantities of cannabis beverage products in Canada under the TeaPot brand during the second half of 2022."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1 and P3",
-    "claim": "The Company's beverages are sold through substantially the same distribution channels using similar production processes and within the same regulatory environment, and the Company evaluates goodwill under one reporting unit.",
+    "basis": "Stated in the 10-K Item 1 and MD&A.",
+    "claim": "Customers are wholesalers, not end drinkers. Most sales go to a network of over 300 U.S. wholesalers, who sell to retailers. In 2025 the largest distributor was about 3% of gross sales and the top three together about 7%, so there is little single-customer concentration.",
     "facts": [
      "P1",
      "P3"
     ],
     "quotes": [
+     "most all the Company\u2019s sales are made to a network of over 300 wholesalers in the United States",
+     "The Company\u2019s revenues are primarily derived by selling its beverages to Distributors, who in turn sell the products to retailers and drinkers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K risk factors.",
+    "claim": "The business is overwhelmingly domestic. Approximately 94% of beverages are sold in the United States, with smaller sales in Canada, Mexico and other markets.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "In the United States, where approximately 94% of its beverages are sold"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the 10-K description and the goodwill policy; no segment note is in the packet.",
+    "claim": "The evidence does not show a multi-segment breakdown. The filings describe all beverages as sold to the same types of customers through substantially the same channels, goodwill is tested on one reporting unit, and the income statement is a single consolidated presentation.",
+    "facts": [
+     "P1",
+     "P3",
+     "F2"
+    ],
+    "quotes": [
      "The Company\u2019s beverages are sold by the Company\u2019s sales force to the same types of customers and drinkers in similar size quantities, at similar price points and through substantially the same channels of distribution.",
-     "These beverages are manufactured using similar production processes, have comparable alcohol content and generally fall within the same regulatory environment.",
      "The Company has one reporting unit."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in F2 and P3",
-    "claim": "Net revenue is derived by deducting excise taxes (102,423 in the thirty-nine weeks ended September 26, 2026, table in thousands), distributor promotional discounts ($65.2 million in fiscal 2025), sales incentives, and stale beer return credits from gross revenue.",
+    "basis": "Stated in the income statement.",
+    "claim": "Reported revenue is reduced by excise taxes to reach net revenue. For the third quarter, revenue of 555,458 less excise taxes of 35,357 gave net revenue of 520,101 (table in thousands).",
     "facts": [
-     "F2",
-     "P3"
+     "F2"
     ],
     "quotes": [
-     "Less excise taxes | 35,357 | 33,982 | 102,423 | 98,948",
-     "The reimbursements for discounts to Distributors are recorded as reductions to net revenue.",
-     "Amounts paid to Distributors in connection with these programs in fiscal years 2025, 2024, and 2023 were $65.2 million, $61.0 million and $62.6 million, respectively.",
-     "Stale beer expense is reflected in the accompanying financial statements as a reduction of revenue."
+     "Less excise taxes"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P3 and P4",
-    "claim": "Net revenue is driven primarily by shipment and depletion volumes, pricing changes, and product mix; in fiscal 2025, net revenue fell $47.9 million (2.4%) to $1,965.0 million as a $94.8 million volume decline outweighed $27.1 million from pricing and $19.1 million from product mix.",
+    "basis": "Stated in the 10-Q MD&A.",
+    "claim": "Net revenue moves with volume, price and mix. In the third quarter net revenue fell $17.4 million, or 3.2%, to $520.1 million. Lower volume cost $26.4 million, partly offset by $7.7 million from mix and $4.9 million from pricing.",
     "facts": [
-     "P3",
+     "P4",
+     "F2"
+    ],
+    "quotes": [
+     "primarily due to decreased sales volume impacts of $26.4 million, partially offset by favorable product mix of $7.7 million, and increased pricing of $4.9 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A.",
+    "claim": "Over the first nine months, shipments fell 5.4% to 5,448,000 barrels. Net revenue fell 3.6% to $1.522 billion, with volume down $84.5 million and increased sales incentives of $6.1 million, partly offset by pricing of $19.1 million and mix of $17.4 million.",
+    "facts": [
      "P4"
     ],
     "quotes": [
-     "Net revenue decreased by $47.9 million, or 2.4%, to $1,965.0 million for the year ended December 27, 2025, as compared to $2,012.9 million for the year ended December 28, 2024, primarily due to decreased sales volume impacts of $94.8 million, partially offset by increased pricing of $27.1 million, and favorable product mix of $19.1 million.",
-     "Net revenue decreased by $56.9 million, or 3.6%, to $1.522 billion for the thirty-nine weeks ended September 26, 2026, as compared to $1.579 billion for the thirty-nine weeks ended September 27, 2025, primarily due to decreased sales volume impacts of $84.5 million and increased sales incentives of $6.1 million, partially offset by increased pricing of $19.1 million and favorable product mix of $17.4 million."
+     "primarily due to decreased sales volume impacts of $84.5 million and increased sales incentives of $6.1 million, partially offset by increased pricing of $19.1 million and favorable product mix of $17.4 million."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P2 and P4",
-    "claim": "Volume performance reflects broader US Beer Market headwinds (an approximate 4% volume decline in 2025 amid moderation and wellness trends) alongside brand divergence, with declines in Twisted Tea, Truly Hard Seltzer, and Samuel Adams partially offset by growth in Sun Cruiser and Angry Orchard.",
+    "basis": "Stated in the 10-Q MD&A and the earnings release.",
+    "claim": "Brand mix drives volume. In the third quarter shipments fell 4.9% to 1,841,000 barrels. Twisted Tea, Truly, Samuel Adams and Hard Mountain Dew declined, while Sun Cruiser and Angry Orchard grew.",
     "facts": [
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "More recently in 2025 these declines accelerated to an approximate decline of 4% in volume.",
-     "The Company believes that this decline is due to declining alcohol consumption per person in the population, economic uncertainty, health and wellness trends and increased competition from wine, spirits and other beverage companies.",
-     "Total shipment volume decreased by 5.4% to 5,448,000 barrels for the thirty-nine weeks ended September 26, 2026, as compared to 5,756,000 barrels for the thirty-nine weeks ended September 27, 2025, primarily due to decreases in Twisted Tea, Truly, Samuel Adams, Hard Mountain Dew and Dogfish Head brands that were partially offset by increases in Sun Cruiser and Angry Orchard brands."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1, P4, and P6",
-    "claim": "Shipments are also affected by seasonality\u2014with the fourth quarter typically lower volume and the lowest gross margin rate\u2014and supply-chain management targeting three to five weeks of distributor inventory on hand (averaging approximately four weeks as of September 26, 2026).",
-    "facts": [
-     "P1",
      "P4",
      "P6"
     ],
     "quotes": [
-     "The Company works with its distributors closely and has designed its internal supply chain systems and process to manage and maintain distributor inventories at between three and five weeks of sales on hand.",
-     "The Company believes distributor inventory as of September 26, 2026 was at an appropriate level for each of its brands and averaged approximately four weeks on hand, compared to four and a half weeks on hand at the end of September 2025.",
-     "The Company\u2019s business is seasonal, with the fourth quarter typically a lower volume quarter and the lowest gross margin rate of the year."
+     "The decrease was primarily driven by decreases in Twisted Tea, Truly, Samuel Adams and Hard Mountain Dew brands that were partially offset by increases in Sun Cruiser and Angry Orchard brands."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P2 and P6",
-    "claim": "Production is split between Company-owned breweries and third-party contract brewers (particularly City Brewing Company, LLC), with owned domestic production rising from 74% in 2024 to 86% in 2025 and estimated over 90% in 2026, exposing the Company to fixed brewery costs as well as third-party shortfall fees and prepayment amortization.",
+    "basis": "Stated in the 10-K Item 1 (measured off-premise channels only).",
+    "claim": "Category trends set the demand backdrop. In 2025 the US Beer Market fell 1.2% to $47.0 billion, while Beyond beer rose 4.4% to $10.7 billion and Traditional beer fell 2.8%. Within Beyond beer, hard seltzer fell and spirits RTDs grew strongly.",
     "facts": [
-     "P2",
+     "P1"
+    ],
+    "quotes": [
+     "In measured off-premise channels in 2025, the US Beer Market decreased 1.2% to $47.0 billion with Beyond beer increasing 4.4% to $10.7 billion and Traditional beer declining 2.8% to $36.3 billion."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K critical accounting policies.",
+    "claim": "Customer programs and incentives reduce revenue or add to selling expense. Amounts paid to customers under these programs totaled $123.1 million in fiscal 2025.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Customer programs and incentives are a common practice in the alcohol beverage industry."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A.",
+    "claim": "Cost of goods per barrel was flat in the third quarter at $136.35 versus $136.56. Inflation of $10.2 million, mainly aluminum ($7.6 million including tariffs), was offset by contract renegotiation, recipe, brewery-efficiency and lower production-payment amortization savings.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Inflationary impacts of $10.2 million consist primarily of increased material costs, mainly from aluminum, of $7.6 million, inclusive of $0.8 million impact from tariffs, and increased internal brewery costs of $0.5 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K risk factors.",
+    "claim": "Production is shifting to company-owned breweries, which adds fixed cost. The owned share of domestic volume rose from 74% in 2024 to 86% in 2025, with over 90% estimated for 2026. Third-party producers, notably City Brewing, remain important.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "The Company has increased the percentage of its domestic volume produced at Company owned breweries from 74% in 2024 to 86% in 2025 and is currently estimating a further increase to over 90% in 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the earnings release.",
+    "claim": "Third-party production shortfall fees and prepayment amortization weigh on gross margin. The company estimates a 40 to 60 basis point hit for full-year 2026, and most such fees are typically expensed in the fourth quarter.",
+    "facts": [
      "P6"
     ],
     "quotes": [
-     "The Company has increased the percentage of its domestic volume produced at Company owned breweries from 74% in 2024 to 86% in 2025 and is currently estimating a further increase to over 90% in 2026.",
-     "Despite these increases, third party-owned production facilities remain a critical part of the Company\u2019s production strategy and the Company is reliant on them, particularly City Brewing Company, LLC, and its subsidiaries, to meet demand.",
-     "The Company\u2019s emphasis on owning production facilities requires it to continue to make a significant level of capital expenditure to maintain and improve these facilities and to incur significant fixed operating costs to support them.",
      "During full year 2026, the Company estimates shortfall fees and non-cash expense of third-party production pre-payments in total will negatively impact gross margins by 40 to 60 basis points."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P2 and P4",
-    "claim": "Cost of goods sold moves with commodity inflation (mainly aluminum), tariffs, unhedged Euro-denominated hops and apple contracts, brewery efficiencies, and contract/recipe savings; in the first thirty-nine weeks of 2026, $39.1 million of inflation (including $31.6 million in material costs and $7.6 million in tariffs) was offset by $14.1 million in contract/recipe savings and $12.6 million in brewery efficiencies.",
+    "basis": "Stated in the 10-Q MD&A and income statement.",
+    "claim": "Advertising, promotional and selling expense is the largest operating cost. It was 491,138 for nine months (table in thousands) and 32.3% of net revenue, up $29.2 million, mainly on higher freight of $20.6 million and local marketing. Freight to distributors is booked in this line, not in cost of goods.",
     "facts": [
-     "P2",
-     "P4"
+     "P4",
+     "F2"
     ],
     "quotes": [
-     "The 2026 cost of goods sold per barrel was flat to 2025 primarily due to inflationary impacts of $39.1 million, or $7.18 per barrel, offset by contract renegotiations and recipe optimization savings of $14.1 million, or $2.59 per barrel, brewery efficiencies of $12.6 million, or $2.31 per barrel, inventory waste reduction and network optimization savings of $6.0 million, or $1.10 per barrel and lower third-party production payment amortization of $5.3 million, or $0.97 per barrel.",
-     "Inflationary impacts of $39.1 million consist primarily of increased material costs, mainly from aluminum, of $31.6 million, inclusive of $7.6 million impact from tariffs, and increased internal brewery costs of $3.0 million.",
-     "The Company\u2019s contracts for certain hops and apples are payable in Euros, and therefore, the Company is subject to the risk that the currencies may fluctuate adversely against the U.S. dollar."
+     "The Company includes freight charges related to the movement of finished goods from its manufacturing locations to distributor locations in its advertising, promotional and selling expense line item."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P4",
-    "claim": "Advertising, promotional, and selling expenses combine brand marketing spend (partially offset by distributor contributions of 2% to 3% of net sales) with outbound freight to distributors; in the thirty-nine weeks ended September 26, 2026, higher freight costs of $20.6 million and local marketing of $8.5 million drove the line up 6.3% to $491.1 million.",
+    "basis": "Stated in the financial statements and earnings release.",
+    "claim": "A supplier-dispute judgment dominates nine-month earnings. Litigation expense of 194,471 (table in thousands) turned operating income of 177,895 into an operating loss of (63,359). It is accrued as a current liability, and the company denies breach and plans to appeal.",
     "facts": [
-     "P4"
+     "F2",
+     "F1",
+     "P6"
     ],
     "quotes": [
-     "The Company includes freight charges related to the movement of finished goods from its manufacturing locations to distributor locations in its advertising, promotional and selling expense line item.",
-     "Historically, contributions from distributors for advertising and promotional activities have amounted to between 2% and 3% of net sales.",
-     "Advertising, promotional and selling expenses increased by $29.2 million, or 6.3%, to $491.1 million for the thirty-nine weeks ended September 26, 2026, as compared to $462.0 million for thirty-nine weeks ended September 27, 2025.",
-     "Resulting from higher freight costs of $20.6 million as freight rates increased more than offsetting the benefit of lower shipment volumes, and increased brand local marketing investments of $8.5 million."
+     "The Company continues to deny that it breached the terms of the contract with the supplier and intends to pursue all available post-trial motions and appellate remedies."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P3 and P4",
-    "claim": "Other operating costs include general and administrative expenses (salaries, benefits, and legal fees), periodic brewery and intangible asset impairments, and non-recurring supply-chain charges such as the $26 million Rauch contract settlement in 2024 and $200.3 million in supplier-dispute litigation and legal expenses in the first thirty-nine weeks of 2026.",
+    "basis": "Stated in the cash flow statement and earnings release.",
+    "claim": "The business generates cash and carries no debt. Nine-month operating cash flow was 194,202 (table in thousands) against capital spending of 31,234 and share repurchases of 75,338, and the company ended the third quarter with $308.1 million in cash and no debt.",
     "facts": [
-     "P3",
-     "P4"
+     "F3",
+     "P6"
     ],
     "quotes": [
-     "In fiscal 2024, the Company recorded contract settlement costs of $26 million due to an amendment and restatement in its entirety of an existing production agreement with a third-party supplier, Rauch.",
-     "Impairment of brewery assets of $7.0 million decreased by $0.2 million from the prior fiscal year, due to lower write-offs of equipment at third party and Company-owned production facilities.",
-     "For the thirty-nine weeks ended September 26, 2026, the combined pre-tax expense related to the supplier dispute litigation of $200.3 million consists of legal expenses of $5.8 million, recorded in general and administrative expenses, and litigation expense of $194.5 million."
+     "Ended the third quarter with $308.1 million in cash and no debt"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the earnings release; guidance is management's, not a prediction by this analysis.",
+    "claim": "The business is seasonal. The fourth quarter is typically lower in volume and has the lowest gross margin of the year. Management's full-year 2026 guidance projects depletions and shipments down mid-single digits and gross margin of 49% to 50%, including tariffs.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "The Company\u2019s business is seasonal, with the fourth quarter typically a lower volume quarter and the lowest gross margin rate of the year."
     ],
     "support": "supported"
    }
   ],
   "competitive_position": [
    {
-    "basis": "stated in the cited item (P1)",
-    "claim": "In 2025, approximately 86% of Boston Beer's volume was in Beyond beer, where it was the second largest supplier with a 20% market share.",
+    "basis": "Stated in the 10-K Item 1.",
+    "claim": "The company says it is the second largest supplier in Beyond beer with a 20% share, and about 86% of its 2025 volume is in Beyond beer.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "In 2025, approximately 86% of the Company\u2019s volume is in Beyond beer with the remainder in Traditional beer.",
-     "The Company is the second largest supplier in Beyond beer"
+     "The Company is the second largest supplier in Beyond beer at a 20% market"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (P1)",
-    "claim": "Boston Beer holds leading U.S. category positions with Twisted Tea (largest selling flavored malt beverage brand since 2022), Angry Orchard (largest selling hard cider since 2013), Truly Hard Seltzer (a leading hard seltzer brand in 2025), and Sun Cruiser (fifth largest spirits RTD brand after launching in 2024).",
+    "basis": "Stated in the 10-K Item 1.",
+    "claim": "Two core brands hold category leadership: Twisted Tea has been the largest selling flavored malt beverage brand in the US since 2022, and Angry Orchard the largest hard cider since 2013.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "The Twisted Tea brand family was first introduced in 2001 and since 2022, Twisted Tea has been the largest selling flavored malt beverage brand in the United States.",
-     "The Angry Orchard brand was launched in 2011 and since 2013, Angry Orchard has been the largest selling hard cider in the United States.",
-     "In 2016, the Company began national distribution of the Truly Hard Seltzer brand and it maintained its place as one of the leading brands in the hard seltzer category in 2025.",
-     "The Sun Cruiser brand was launched in 2024 and has grown quickly to be the fifth largest spirits RTD brand."
+     "since 2022, Twisted Tea has been the largest selling flavored malt beverage brand in the United States",
+     "since 2013, Angry Orchard has been the largest selling hard cider in the United States"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (P1)",
-    "claim": "Its Samuel Adams (1984) and Dogfish Head (1995) craft brands, combined with ongoing product innovation such as Sun Cruiser and non-alcoholic and spirits RTD offerings, support brand differentiation.",
+    "basis": "Stated in the 10-K Item 1, the 10-Q MD&A and the earnings release.",
+    "claim": "Sun Cruiser, launched in 2024, has become the fifth largest spirits RTD brand in a fast-growing category, and it and Angry Orchard were the brands that partly offset volume declines in the third quarter of 2026.",
     "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "The Samuel Adams brand began in 1984 and the brand is recognized as one of the largest and most respected craft beer brands with a particular focus on lagers and seasonal beers.",
-     "The Dogfish Head brand began in 1995 and it is recognized as an early leader in bringing culinary innovations to the U.S. craft beer market.",
-     "The Company has a proven track record of innovation and building new brands and is committed to maintaining its position as a leading innovator."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items (P3, P4, P6)",
-    "claim": "Evidence of competitive pressure appears in sustained volume contraction, with depletions declining 4% in 2025 and 5% year-to-date in 2026, and year-to-date shipment volume declining 5.4% to 5,448,000 barrels.",
-    "facts": [
-     "P3",
+     "P1",
      "P4",
      "P6"
     ],
     "quotes": [
-     "Depletions of the Company\u2019s products for the year ended December 27, 2025 decreased by approximately 4% compared to the prior year.",
-     "Depletions year-to-date decreased 5% from the prior year.",
-     "Total shipment volume decreased by 5.4% to 5,448,000 barrels for the thirty-nine weeks ended September 26, 2026, as compared to 5,756,000 barrels for the thirty-nine weeks ended September 27, 2025, primarily due to decreases in Twisted Tea, Truly, Samuel Adams, Hard Mountain Dew and Dogfish Head brands that were partially offset by increases in Sun Cruiser and Angry Orchard brands."
+     "has grown quickly to be the fifth largest spirits RTD brand"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items (P3, P4, P6)",
-    "claim": "Despite lower volumes, Boston Beer demonstrated pricing and mix resilience, raising net revenue per barrel 2.4% to $275.21 in 2025 and 1.8% to $279.44 year-to-date in 2026 while expanding gross margin to 51.7% in the third quarter of 2026.",
+    "basis": "Stated in the 10-Q MD&A and the earnings release.",
+    "claim": "Volumes are shrinking: third-quarter 2026 depletions fell 5% and shipments 4.9%, and year-to-date shipments fell 5.4%, driven by Twisted Tea, Truly and Samuel Adams.",
     "facts": [
-     "P3",
      "P4",
      "P6"
     ],
     "quotes": [
-     "The net revenue per barrel increased by 2.4% to $275.21 per barrel for the year ended December 27, 2025, as compared to $268.64 per barrel for the year ended December 28, 2024, primarily due to price increases and favorable product mix.",
-     "Net revenue per barrel increased by 1.8% to $279.44 per barrel for the thirty-nine weeks ended September 26, 2026, as compared to $274.38 per barrel for the comparable period in 2025, primarily due to increased pricing and favorable product mix.",
-     "Gross margin of 51.7% increased from the 50.8% margin realized in the third quarter of 2025, or an increase of 90 basis points year over year."
+     "Depletions decreased 5% and shipments decreased 4.9%"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items (F1, P3, P6)",
-    "claim": "To defend market share and support brands, the company increased advertising, promotional, and selling expenses by 10.5% to $610.0 million in 2025 (31.0% of net revenue) and maintained $308.1 million in cash and no debt at the end of the third quarter of 2026.",
+    "basis": "Stated in the 10-Q MD&A.",
+    "claim": "Price and mix are partly offsetting the volume loss: third-quarter net revenue per barrel rose 1.8% while net revenue fell 3.2%.",
     "facts": [
-     "F1",
-     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "Net revenue per barrel increased by 1.8% to $282.51 per barrel"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the earnings release and the 10-Q MD&A.",
+    "claim": "Gross margin has improved despite falling volume: 51.7% in the third quarter of 2026 against 50.8% a year earlier, helped by mix, pricing, procurement savings and brewery efficiencies.",
+    "facts": [
+     "P4",
      "P6"
     ],
     "quotes": [
-     "Advertising, promotional and selling expenses, increased $57.9 million, or 10.5%, to $610.0 million for the year ended December 27, 2025, as compared to $552.0 million for the year ended December 28, 2024.",
-     "Advertising, promotional and selling expenses were 31.0% of net revenue, or $85.43 per barrel, for the year ended December 27, 2025, as compared to 27.4% of net revenue, or $73.67 per barrel, for the year ended December 28, 2024.",
-     "Ended the third quarter with $308.1 million in cash and no debt"
+     "Gross margin of 51.7% up 90 basis points year over year"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (P2)",
-    "claim": "A primary threat is substantial competition in the U.S. beer market from larger brewers such as AB InBev, Molson Coors, Constellation Brands, Heineken, and Mark Anthony Brands, as well as large non-alcoholic beverage entrants like Coke, Pepsi, Monster, and Arizona.",
+    "basis": "Stated in the 10-Q MD&A and the earnings release. The pass-through limit comes from the 10-K risk factors.",
+    "claim": "Input and freight costs are a margin threat: third-quarter inflationary impacts were $10.2 million, mainly aluminum, and year-to-date freight costs added $20.6 million to selling expense.",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "increased material costs, mainly from aluminum"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K Item 1. The counterpoint is inferred from the 10-K and 10-Q volume figures.",
+    "claim": "The market is shrinking but the company's segment is growing: in 2025 the US beer market fell 1.2% to $47.0 billion while Beyond beer rose 4.4% to $10.7 billion.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "In measured off-premise channels in 2025, the US Beer Market decreased 1.2% to $47.0 billion with Beyond beer increasing 4.4% to $10.7 billion and Traditional beer declining 2.8% to $36.3 billion."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K Item 1. The link to brand declines is inferred from the 10-Q brand commentary.",
+    "claim": "Several of the company's core categories are declining: hard seltzer fell 4.5% in dollars in 2025, flavored malt beverages fell 4%, and craft beer fell 3%.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Since 2021, the category has seen significant declines in volume."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K risk factors. The 10-Q says there has been no material change in them.",
+    "claim": "Much larger rivals are a named threat: AB InBev, Molson Coors, Constellation, Heineken and Mark Anthony Brands have greater resources, and large non-alcoholic beverage companies are entering alcohol.",
     "facts": [
      "P2"
     ],
     "quotes": [
-     "The two largest brewers in the United States, AB InBev and Molson Coors, participate actively in the US Beer Market, through numerous offerings including beers, flavored malt beverages, hard seltzers and spirit RTDs.",
-     "Many of the Company\u2019s competitors, including AB InBev, Molson Coors, Constellation, Heineken and Mark Anthony Brands, have substantially greater financial resources, marketing strength and distribution networks than the Company.",
-     "Several large non-alcoholic beverage companies including Coke, Pepsi, Monster and Arizona have entered the alcoholic beverage market directly or through licensing agreements with alcoholic beverage companies to develop alcohol versions of existing traditional non-alcohol brands."
+     "Many of the Company\u2019s competitors, including AB InBev, Molson Coors, Constellation, Heineken and Mark Anthony Brands, have substantially greater financial resources, marketing strength and distribution networks than the Company."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (P2)",
-    "claim": "Changing consumer preferences and health trends threaten demand, as U.S. beer market shipments experienced a multi-year decline that accelerated to an approximate 4% volume decline in 2025, alongside growing competition from legal cannabis and hemp-derived beverages.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "More recently, younger generations including Millennials and Gen Z, are embracing moderation or abstinence, influenced by wellness trends and the rise of non-alcoholic alternatives.",
-     "The US Beer Market has experienced a decline in shipments over the last ten years.",
-     "More recently in 2025 these declines accelerated to an approximate decline of 4% in volume.",
-     "Currently, it is not possible to predict the impact of this on sales of alcohol, but it is possible that legal cannabis and hemp derived beverage consumption could adversely impact the demand for the Company\u2019s products."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items (P1, P2)",
-    "claim": "The company relies on over 300 independent U.S. distributors for approximately 94% of its sales, yet its brands are generally not the primary brands in those distributors' portfolios.",
+    "basis": "Stated in the 10-K Items 1 and 1A.",
+    "claim": "Distribution is diversified but not secure: the company sells through over 300 wholesalers, the largest accounts for about 3% of gross sales and the top three about 7%, yet agreements are generally terminable on short notice.",
     "facts": [
      "P1",
      "P2"
     ],
     "quotes": [
-     "With few exceptions, the Company\u2019s products are not the primary brands in its Distributors\u2019 portfolios.",
-     "In the United States, where approximately 94% of its beverages are sold, the Company sells most of its alcohol beverages to independent beer Distributors for distribution to retailers and, ultimately, to drinkers.",
-     "Although the Company currently has arrangements with over 300 Distributors, sustained growth will require it to maintain such relationships and possibly enter into agreements with additional Distributors.",
-     "The Company\u2019s ability to maintain its existing distribution arrangements may be adversely affected by the fact that many of its Distributors are reliant on one of the major beer producers for a large percentage of their revenue and, therefore, they may be influenced by such producers."
+     "Contributing to distribution risk is the fact that the Company\u2019s distribution agreements are generally terminable by the Distributor on relatively short notice."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (P2)",
-    "claim": "Rising reliance on company-owned breweries (86% of 2025 domestic volume and over 90% expected in 2026) alongside dependence on City Brewing Company, LLC (14% of 2025 domestic shipment volume) creates both peak-season disruption risk and fixed-cost deleverage risk if volumes fall further.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "The Company has increased the percentage of its domestic volume produced at Company owned breweries from 74% in 2024 to 86% in 2025 and is currently estimating a further increase to over 90% in 2026.",
-     "Despite these increases, third party-owned production facilities remain a critical part of the Company\u2019s production strategy and the Company is reliant on them, particularly City Brewing Company, LLC, and its subsidiaries, to meet demand.",
-     "Also as noted above, during 2025, approximately 14% of the Company\u2019s annual domestic shipment volume was produced under production service agreements with City Brewing Company, LLC and its subsidiaries.",
-     "In an uncertain volume environment, the Company faces the risk of not being able to support the owned brewery operating costs, if volumes were to decline further."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items (P2, P3, P4, P6)",
-    "claim": "Supply chain vulnerabilities include single-sourced flavorings, crowns, and labels, agricultural and unhedged Euro exposure for hops and apples, tariff and aluminum inflation ($10.1 million tariff impact in 2025 and $7.6 million year-to-date in 2026), and elevated freight rates.",
+    "basis": "Stated in the 10-K risk factors and the earnings release.",
+    "claim": "Production is moving in-house but still depends on a third-party brewer: owned breweries made 86% of domestic volume in 2025, up from 74% in 2024, with over 90% estimated for 2026, while City Brewing made about 14% in 2025.",
     "facts": [
      "P2",
-     "P3",
-     "P4",
      "P6"
     ],
     "quotes": [
-     "In 2024 and 2025, certain flavorings, crowns, and labels were each supplied by single sources.",
-     "The Company\u2019s contracts for certain hops and apples are payable in Euros, and therefore, the Company is subject to the risk that the currencies may fluctuate adversely against the U.S. dollar.",
-     "Inflationary impacts of $39.1 million consist primarily of increased material costs, mainly from aluminum, of $31.6 million, inclusive of $7.6 million impact from tariffs, and increased internal brewery costs of $3.0 million.",
-     "Freight costs remain elevated due to higher transportation rates, labor constraints within the transportation industry and higher fuel costs, while energy costs also impact aluminum input costs, given the energy intensive nature of aluminum production."
+     "Despite these increases, third party-owned production facilities remain a critical part of the Company\u2019s production strategy and the Company is reliant on them"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items (P2, P7, P9)",
-    "claim": "Product portfolio complexity and repeated senior leadership turnover\u2014including CEO transitions in 2024, 2025, and November 2026 and an interim CFO appointment in September 2026\u2014pose execution risks.",
+    "basis": "The spend figures are stated in the 10-K and the earnings release. The inference about share pressure rests on the CEO's wording and on volume falling faster than the Beyond beer segment.",
+    "claim": "Marketing intensity did not stop volume decline: advertising and promotion spending rose $61.0 million (13.6%) in 2025, volumes still fell, and management now says it aims to improve market share trends.",
+    "facts": [
+     "P2",
+     "P3",
+     "P6"
+    ],
+    "quotes": [
+     "we are prioritizing actions within our control to strengthen our business and improve market share trends"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K risk factors and the 8-Ks.",
+    "claim": "Leadership turnover is a named risk and is currently elevated: the CEO changed in both 2024 and 2025, the CFO resigned with an interim in place, and the chief operating officer was promoted to CEO effective November 23, 2026.",
     "facts": [
      "P2",
      "P7",
      "P9"
     ],
     "quotes": [
-     "These additional brands, styles, reformulations and locations, along with the increases in demand for certain existing brands, have added to the complexity of the Company\u2019s product development process, as well as its brewing, fermenting, distilling, packaging, marketing and selling processes, and retail operations.",
-     "During both 2024 and 2025 the Company has had transition of its Chief Executive Officer.",
-     "The Company has and is likely to experience future changes in key leadership or key positions regularly.",
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026.",
-     "On August 20, 2026, the Company\u2019s Board of Directors approved the appointment of Matthew D. Murphy, age 57, to serve as interim Treasurer and Chief Financial Officer, effective September 15, 2026, and until such time as the Company appoints Mr. Reynoso\u2019s permanent successor."
+     "During both 2024 and 2025 the Company has had transition of its Chief Executive Officer."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items (P4, P6)",
-    "claim": "A supplier dispute resulted in $194.5 million of pre-tax litigation expense and $5.8 million of legal fees year-to-date in 2026, though the company is appealing and expects existing liquidity to cover potential payments.",
+    "basis": "Stated in the balance sheet, income statement and earnings release. The company says it cannot estimate when or if damages will be paid.",
+    "claim": "An unresolved supplier dispute is a financial overhang: the company recorded a $194.5 million litigation expense (judgment of $175.5 million plus interest) and accrued the same amount as a current liability, while denying a breach and planning to appeal.",
     "facts": [
-     "P4",
+     "F1",
+     "F2",
      "P6"
     ],
     "quotes": [
-     "For the thirty-nine weeks ended September 26, 2026, the combined pre-tax expense related to the supplier dispute litigation of $200.3 million consists of legal expenses of $5.8 million, recorded in general and administrative expenses, and litigation expense of $194.5 million.",
-     "The Company continues to deny that it breached the terms of the contract with the supplier and intends to pursue all available post-trial motions and appellate remedies.",
-     "The Company expects that its September 26, 2026 cash balance of $308.1 million, together with its projected future operating cash flows and the unused balance on its $150 million line of credit, will be sufficient to fund future cash requirements, including the potential litigation-related payments."
+     "The Company continues to deny that it breached the terms of the contract with the supplier and intends to pursue all available post-trial motions and appellate remedies."
     ],
     "support": "supported"
+   },
+   {
+    "basis": "Stated in the balance sheet, cash flow statement and earnings release.",
+    "claim": "Balance-sheet strength gives room to compete: cash was 308,072 (table in thousands) at the end of the third quarter with no debt, and the company repurchased $79.5 million of shares from December 28, 2025 to October 16, 2026.",
+    "facts": [
+     "F1",
+     "F3",
+     "P6"
+    ],
+    "quotes": [
+     "Ended the third quarter with $308.1 million in cash and no debt"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the earnings release. This is company guidance, not a prediction by this analysis.",
+    "claim": "Company guidance for 2026 reflects continued pressure: depletions and shipments are guided down mid-single digits, with gross margin of 49% to 50%.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Down mid-single digits"
+    ],
+    "support": "number_not_listed"
    }
   ],
   "financial_health": [
    {
-    "basis": "stated in the cited item",
-    "claim": "As of September 26, 2026, the company held $308.1 million in cash and cash equivalents, up from $223.4 million as of December 27, 2025, alongside an unused $150 million line of credit.",
+    "basis": "Stated in the 10-Q balance sheet [F1]; the link between the accrual and current liabilities is inferred from the line items.",
+    "claim": "Liquidity on the balance sheet is sizeable: cash was 308,072 (table in thousands) at the latest quarter-end, up from 223,378 at the prior year-end. Total current assets were 515,946 against total current liabilities of 456,364, and current liabilities now include an accrued litigation item of 194,471.",
     "facts": [
+     "F1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the earnings release [P6] and the balance sheet [F1]. The statement that there are no borrowings is inferred from the absence of a debt line.",
+    "claim": "Leverage is low: the company reports no debt. The balance sheet shows no borrowings line. Total liabilities of 503,658 (table in thousands) are mostly operating items, the litigation accrual and leases, against stockholders' equity of 735,730. A $150 million credit line is available and unused.",
+    "facts": [
+     "F1",
+     "P6"
+    ],
+    "quotes": [
+     "Ended the third quarter with $308.1 million in cash and no debt"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cash flow statement [F3]; the comparison of capex and operating cash flow is inferred from the printed figures.",
+    "claim": "Cash generation remains positive but is weaker than a year earlier. Nine-month operating cash flow was 194,202 (table in thousands) versus 230,218 a year earlier, and capital spending was 31,234 versus 36,717.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Line items are stated in [F2] and [F3]. The characterisation of the add-back and tax effects is inferred from those lines.",
+    "claim": "Quality of cash generation: the nine-month net loss of (50,529) (table in thousands) coexists with operating cash flow of 194,202 because the litigation expense of 194,471 is a non-cash add-back, not yet paid. Operating cash flow also benefited from an income tax receivable inflow of 22,163 and low net tax payments of (9,150) versus (54,215) a year earlier.",
+    "facts": [
+     "F2",
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the income statement [F2], the MD&A [P4] and the earnings release [P6].",
+    "claim": "The underlying earnings base is slightly softer. Third-quarter net revenue fell 3.2% on a 4.9% shipment decline, and operating income was 56,329 (table in thousands) versus 62,049 a year earlier. Gross margin rose to 51.7%.",
+    "facts": [
+     "F2",
      "P4",
      "P6"
     ],
     "quotes": [
-     "Cash increased to $308.1 million as of September 26, 2026 from $223.4 million as of December 27, 2025,",
-     "Ended the third quarter with $308.1 million in cash and no debt",
+     "The demand environment remains challenging, and we are prioritizing actions within our control to strengthen our business and improve market share trends,"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in [P4] and [P6]; classification as current is stated in [F1].",
+    "claim": "There is no debt falling due in the evidence. The one large pending obligation is the supplier-dispute judgment, accrued at 194,471 (table in thousands) and classed as current. It comprises a judgment of $175.5 million, pre-judgment interest of $15.5 million and post-judgment interest of $3.5 million. The company contests it and cannot say when or whether it will be paid.",
+    "facts": [
+     "F1",
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "The Company cannot estimate when or if damages or interest will ultimately be paid or when this matter will ultimately be resolved."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Management's view is stated in [P6]. The comparison of cash with the accrual is inferred from [F1].",
+    "claim": "Management says cash on hand, projected operating cash flows and the unused $150 million line of credit will be sufficient for future cash needs, including potential litigation-related payments. Cash of $308.1 million exceeds the 194,471 (table in thousands) accrual.",
+    "facts": [
+     "P6",
+     "F1"
+    ],
+    "quotes": [
      "The Company expects that its September 26, 2026 cash balance of $308.1 million, together with its projected future operating cash flows and the unused balance on its $150 million line of credit, will be sufficient to fund future cash requirements, including the potential litigation-related payments."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item",
-    "claim": "As of September 26, 2026, total current assets were 515,946 (table in thousands) compared to total current liabilities of 456,364 (table in thousands), as current liabilities increased from 252,534 (table in thousands) at December 27, 2025 primarily due to 194,471 (table in thousands) in accrued litigation expenses.",
-    "facts": [
-     "F1",
-     "P6"
-    ],
-    "quotes": [
-     "Total current assets | 515,946 | 417,579",
-     "Accrued litigation expenses | 194,471",
-     "Total current liabilities | 456,364 | 252,534"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Outside of cash, key working capital balances as of September 26, 2026 included net accounts receivable of 83,032 and net inventories of 98,078 against accounts payable of 107,640 (table in thousands).",
-    "facts": [
-     "F1"
-    ],
-    "quotes": [
-     "Accounts receivable, net | 83,032 | 57,094",
-     "Inventories, net | 98,078 | 92,532",
-     "Accounts payable | 107,640 | 94,975"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "The company had no debt as of September 26, 2026, with total liabilities of 503,658 (table in thousands) consisting largely of current payables, accrued expenses, accrued litigation expenses of 194,471 (table in thousands), and operating lease liabilities of 7,871 current and 21,667 non-current (table in thousands) against stockholders' equity of 735,730 (table in thousands).",
-    "facts": [
-     "F1",
-     "P6"
-    ],
-    "quotes": [
-     "Ended the third quarter with $308.1 million in cash and no debt",
-     "Current operating lease liabilities | 7,871 | 12,762",
-     "Non-current operating lease liabilities | 21,667 | 25,111",
-     "Total liabilities | 503,658 | 347,315",
-     "Total stockholders' equity | 735,730 | 846,280"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Net cash provided by operating activities was 194,202 (table in thousands) in the thirty-nine weeks ended September 26, 2026, down from 230,218 (table in thousands) in the prior-year period, while purchases of property, plant, and equipment used (31,234) (table in thousands).",
+    "basis": "Stated in [F3], [P6] and [P8]; the flexibility point is inferred.",
+    "claim": "Buybacks are the main discretionary use of cash. Nine-month repurchases were 75,338 (table in thousands) versus 152,423 a year earlier. A new 10b5-1 plan covers up to $37.5 million from late December 2026 to late March 2027, with about $149 million left on the authorization.",
     "facts": [
      "F3",
-     "P6"
+     "P6",
+     "P8"
     ],
     "quotes": [
-     "Net cash provided by operating activities | 194,202 | 230,218",
-     "Purchases of property, plant, and equipment | (31,234) | (36,717)"
+     "On November 9, 2026, the Company entered into a 10b5-1 plan to repurchase up to $37.5 million of the Company\u2019s Class A Common Stock during the period commencing December 28, 2026 and ending March 26, 2027."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item",
-    "claim": "In fiscal year 2025, cash provided by operating activities rose to $270.2 million from $248.9 million in fiscal year 2024 and investing cash outflows were $54.5 million, while full-year 2026 capital spending is guided between $55 and $70 (table in millions).",
-    "facts": [
-     "P3",
-     "P6"
-    ],
-    "quotes": [
-     "Cash provided by operating activities for the year ended December 27, 2025 was $270.2 million and consisted of net income of $108.5 million, non-cash items of $114.7 million, and an inflow of $47.0 million from a net decrease in operating assets and liabilities.",
-     "Cash provided by operating activities for the year ended December 28, 2024 was $248.9 million and consisted of net income of $59.7 million, non-cash items of $150.3 million, and an inflow of $38.9 million from a net decrease in operating assets and liabilities.",
-     "The Company used $54.5 million in investing activities during the year ended December 27, 2025, as compared to $96.3 million during the year ended December 28, 2024.",
-     "Capital Spending ($ million) | $55 to $70 | $60 to $80"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Operating cash flow of 194,202 (table in thousands) in the thirty-nine weeks ended September 26, 2026 occurred despite a GAAP net loss of $(50,529) (table in thousands) because non-cash adjustments added back 194,471 (table in thousands) of unpaid litigation expense, 63,478 (table in thousands) of depreciation and amortization, and 15,126 (table in thousands) of stock-based compensation, partially offset by (43,261) (table in thousands) in deferred income taxes.",
-    "facts": [
-     "F3",
-     "P6"
-    ],
-    "quotes": [
-     "Net (loss) income | $(50,529) | $131,000",
-     "Depreciation and amortization | 63,478 | 67,726",
-     "Litigation expense | 194,471 | \u2014",
-     "Stock-based compensation expense | 15,126 | 14,408",
-     "Deferred income taxes | (43,261) | (15,496)"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "In the thirty-nine weeks ended September 26, 2026, operating cash flows reflected working capital inflows of 22,163 from income tax receivable and 14,320 from accounts payable, offset by outflows of (25,961) for accounts receivable and (6,585) for inventories (table in thousands), while financing cash outflows included (75,338) (table in thousands) for Class A share repurchases.",
-    "facts": [
-     "F3",
-     "P6"
-    ],
-    "quotes": [
-     "Accounts receivable | (25,961) | (22,866)",
-     "Inventories | (6,585) | 13,816",
-     "Income tax receivable | 22,163 | 4,925",
-     "Accounts payable | 14,320 | 16,042",
-     "Repurchases and retirement of Class A common stock | (75,338) | (152,423)"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "In fiscal year 2025, operating cash flow of $270.2 million was supported by $108.5 million in net income, $114.7 million in non-cash items, and a $47.0 million inflow from a net decrease in operating assets and liabilities, including a $23.4 million inventory decrease.",
+    "basis": "Stated in the 10-K MD&A [P3]; relevance to the current period is inferred.",
+    "claim": "Covenant status is only evidenced as of the annual filing: the company said it was not in violation of any covenants under the $150.0 million credit facility, and expected cash and operating cash flow to fund its needs.",
     "facts": [
      "P3"
     ],
     "quotes": [
-     "Cash provided by operating activities for the year ended December 27, 2025 was $270.2 million and consisted of net income of $108.5 million, non-cash items of $114.7 million, and an inflow of $47.0 million from a net decrease in operating assets and liabilities.",
-     "The inventory decrease of $23.4 million is primarily due to lower volumes and improved supply chain performance."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "With no debt as of September 26, 2026, the company had no funded debt maturities falling due, while lease obligations shown include 7,871 (table in thousands) of current operating lease liabilities, 21,667 (table in thousands) of non-current operating lease liabilities, and 1,092 (table in thousands) in financing cash outflows from finance leases over the thirty-nine weeks ended September 26, 2026.",
-    "facts": [
-     "F1",
-     "F3",
-     "P6"
-    ],
-    "quotes": [
-     "Ended the third quarter with $308.1 million in cash and no debt",
-     "Current operating lease liabilities | 7,871 | 12,762",
-     "Non-current operating lease liabilities | 21,667 | 25,111",
-     "Financing cash outflows from finance leases | 1,092 | 1,288"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Management states that its $308.1 million cash balance as of September 26, 2026, projected future operating cash flows, and the unused balance on its $150 million line of credit will be sufficient to fund future cash requirements, including potential litigation-related payments.",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "The Company expects that its September 26, 2026 cash balance of $308.1 million, together with its projected future operating cash flows and the unused balance on its $150 million line of credit, will be sufficient to fund future cash requirements, including the potential litigation-related payments."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "The company entered share repurchase plans to buy back up to $25 million of Class A Common Stock from September 28, 2026 through December 25, 2026 and up to $37.5 million from December 28, 2026 through March 26, 2027.",
-    "facts": [
-     "P8",
-     "P10"
-    ],
-    "quotes": [
-     "On August 10, 2026, the Company entered into a 10b5-1 plan to repurchase up to $25 million of the Company\u2019s Class A Common Stock during the period commencing September 28, 2026 and ending December 25, 2026.",
-     "On November 9, 2026, the Company entered into a 10b5-1 plan to repurchase up to $37.5 million of the Company\u2019s Class A Common Stock during the period commencing December 28, 2026 and ending March 26, 2027."
+     "As of the date of this filing, the Company was not in violation of any of its covenants to the lender under the credit facility."
     ],
     "support": "supported"
    }
   ],
   "growth_thesis": [
    {
-    "basis": "stated in P1",
-    "claim": "Boston Beer's growth is anchored by the Beyond beer category, which grew 4.4% to $10.7 billion in 2025 and accounted for approximately 86% of the company's 2025 volume.",
+    "basis": "Stated in the 10-Q MD&A; the condition for continuation is inferred.",
+    "claim": "Sun Cruiser and Angry Orchard are the brands that grew in the third quarter, partly offsetting a 4.9% fall in shipment volume. For this to continue, these two brands must keep growing fast enough to cover declines in Twisted Tea, Truly, Samuel Adams and Hard Mountain Dew.",
     "facts": [
-     "P1"
+     "P4",
+     "P6"
     ],
     "quotes": [
-     "In measured off-premise channels in 2025, the US Beer Market decreased 1.2% to $47.0 billion with Beyond beer increasing 4.4% to $10.7 billion and Traditional beer declining 2.8% to $36.3 billion.",
-     "In 2025, approximately 86% of the Company\u2019s volume is in Beyond beer with the remainder in Traditional beer.",
-     "Beyond beer is 23% of the US Beer Market and the Company believes Beyond beer is positioned to continue to grow and gain share from Traditional beer."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2",
-    "claim": "For Beyond beer demand to drive net company growth, Boston Beer must overcome overall US Beer Market volume declines, which accelerated to an approximate 4% decline in 2025 amid moderation trends and potential cannabis or hemp-derived beverage competition.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "More recently in 2025 these declines accelerated to an approximate decline of 4% in volume.",
-     "The Company believes that this decline is due to declining alcohol consumption per person in the population, economic uncertainty, health and wellness trends and increased competition from wine, spirits and other beverage companies.",
-     "Currently, it is not possible to predict the impact of this on sales of alcohol, but it is possible that legal cannabis and hemp derived beverage consumption could adversely impact the demand for the Company\u2019s products."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1, P3, and P4",
-    "claim": "Sun Cruiser is a key brand growth driver, becoming the fifth largest spirits RTD brand after its 2024 launch within a spirits RTD category that grew 29% to $1.7 billion in 2025.",
-    "facts": [
-     "P1",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "The Sun Cruiser brand was launched in 2024 and has grown quickly to be the fifth largest spirits RTD brand.",
-     "The spirits RTD category is $1.7 billion in measured off-premise channels and comprises approximately 16% of Beyond beer and the spirits RTD category in dollars increased approximately 24% in 2024 and 29% in 2025.",
      "The decrease was primarily driven by decreases in Twisted Tea, Truly, Samuel Adams and Hard Mountain Dew brands that were partially offset by increases in Sun Cruiser and Angry Orchard brands."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P1 and P2",
-    "claim": "For Sun Cruiser and spirits RTD growth to continue, the company must defend share against large international, domestic, and craft competitors without cannibalizing existing brands or exceeding specialized ingredient supply.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "This category is highly competitive and includes large international and domestic competitors, as well as many small regional and local craft distilling companies.",
-     "The development of new products by the Company to meet these challenges may lead to reduced sales of the Company\u2019s existing brands and there is no guarantee that these new product initiatives will generate stable long term volume.",
-     "Growth rates higher than planned or the introduction of new products requiring special ingredients could create demand for ingredients greater than the Company can source."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3, P4, and P6",
-    "claim": "Angry Orchard grew in 2025 and year-to-date 2026, partially offsetting volume declines in Twisted Tea, Truly, and Samuel Adams.",
-    "facts": [
-     "P3",
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "Total shipment volume of 7,140,000 barrels for the year ended December 27, 2025 decreased by 4.7% over 2024 levels of 7,493,000 barrels, primarily due to decreases in Twisted Tea, Truly Hard Seltzer and Samuel Adams brands that were only partially offset by growth in the Company\u2019s Sun Cruiser, Angry Orchard and Dogfish Head brands.",
-     "Shipment volume year-to-date was approximately 5.4 million barrels, a 5.4% decrease from the prior year, driven by declines in Twisted Tea, Truly, and Samuel Adams, partially offset by growth in the Sun Cruiser and Angry Orchard brands."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1 and P2",
-    "claim": "For Angry Orchard growth to continue, the company must secure limited specialty European and United States apple varieties despite weather, crop-rotation, agricultural regulation, Euro exchange rate, and regional competitor pressures.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "This category is small and highly competitive and the competition consists mostly of many small regional and local hard cider companies.",
-     "There is limited availability of these apples and many outside factors, including weather conditions, farmers rotating from apples to other crops, government regulations and legislation affecting agriculture, could affect both price and supply.",
-     "The Company\u2019s contracts for certain hops and apples are payable in Euros, and therefore, the Company is subject to the risk that the currencies may fluctuate adversely against the U.S. dollar."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1",
-    "claim": "Product innovation and brand extensions\u2014including Sinless Vodka Cocktails, Twisted Tea Light, Twisted Tea Extreme, Truly Unruly, and non-alcoholic Samuel Adams offerings\u2014serve as growth drivers.",
+    "basis": "Category growth is stated in the 10-K. The link to Sun Cruiser's continued growth is inferred.",
+    "claim": "Sun Cruiser sits in the fastest-growing category the company competes in, spirits RTDs, which rose 29% in dollars in 2025. Growth depends on the category continuing to expand and on Sun Cruiser holding its place in a highly competitive field.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "The Company\u2019s most significant innovations in 2025 were the introduction of new Sun Cruiser styles and packages including Sun Cruiser vodka based lemonade, as well as the launch of Truly Unruly Lemonade Mix Pack, Dogfish Head Grateful Dead Juicy Pale Ale and Sinless Vodka Cocktails, a new spirits RTD brand.",
-     "The Company expects Twisted Tea Light and Twisted Tea Extreme to be positive contributors for the Twisted Tea brand in 2026.",
-     "Truly Unruly grew in 2025 and the Company expects Truly Unruly to continue to grow in 2026.",
-     "The Company plans to launch additional Samuel Adams non-alcoholic styles during 2026."
+     "the spirits RTD category in dollars increased approximately 24% in 2024 and 29% in 2025"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P2",
-    "claim": "For innovation and brand investments to drive durable growth, marketing expenditures must effectively build brand equity and sales while operations absorb increased product complexity.",
+    "basis": "Stated in the 10-Q MD&A and the earnings release guidance table.",
+    "claim": "Pricing and mix are lifting revenue per barrel. Third-quarter net revenue per barrel rose 1.8% to $282.51, while net revenue still fell 3.2% because volume dropped. Continued growth in revenue per barrel needs the guided price increases of 1% to 2% to hold without worsening volume declines.",
     "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "While the Company attempts to invest only in effective advertising and promotional activities, it is difficult to correlate such investments with sales results, and there is no guarantee that the Company\u2019s expenditures will be effective in building brand equity or growing long term sales.",
-     "These additional brands, styles, reformulations and locations, along with the increases in demand for certain existing brands, have added to the complexity of the Company\u2019s product development process, as well as its brewing, fermenting, distilling, packaging, marketing and selling processes, and retail operations."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3, P4, and P6",
-    "claim": "Price increases and favorable product mix drove net revenue per barrel growth of 2.4% to $275.21 in 2025 and 1.8% to $279.44 year-to-date in 2026, with full-year 2026 guidance projecting price increases of 1% to 2%.",
-    "facts": [
-     "P3",
      "P4",
      "P6"
     ],
     "quotes": [
-     "The net revenue per barrel increased by 2.4% to $275.21 per barrel for the year ended December 27, 2025, as compared to $268.64 per barrel for the year ended December 28, 2024, primarily due to price increases and favorable product mix.",
-     "Net revenue per barrel increased by 1.8% to $279.44 per barrel for the thirty-nine weeks ended September 26, 2026, as compared to $274.38 per barrel for the comparable period in 2025, primarily due to increased pricing and favorable product mix.",
-     "Price Increases | 1% to 2% | 1% to 2%"
+     "Net revenue per barrel increased by 1.8% to $282.51 per barrel for the thirteen weeks ended September 26, 2026, as compared to $277.63 per barrel for the comparable period in 2025, primarily due to favorable product mix and increased pricing."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P2",
-    "claim": "For pricing and mix gains to continue, Boston Beer must withstand competitive pricing pressures from larger rivals and pass through packaging and input cost increases without losing volume.",
+    "basis": "Stated in the earnings release and the 10-Q MD&A.",
+    "claim": "Gross margin expansion is the main profit driver. Third-quarter gross margin was 51.7%, up 90 basis points, helped by mix, price, procurement savings and brewery efficiencies. For this to continue, savings must keep outrunning inflation, which was $10.2 million in the quarter and driven mainly by aluminum.",
     "facts": [
-     "P2"
+     "P6",
+     "P4"
     ],
     "quotes": [
-     "The potential for growth in the sales of flavored malt beverages, hard seltzers, domestic beers, imported beers and spirits RTDs is expected to increase the competition in the market for Beyond beer and Traditional beer occasions within the United States and, as a result, the Company may well face competitive pricing pressures and the demand for and market share of the Company\u2019s products may fluctuate and possibly decline.",
-     "If packaging costs continue to increase, there is no guarantee that such costs can be fully passed along through increased prices."
+     "Gross margin primarily benefited from favorable product mix, price increases, procurement savings and improved brewery efficiencies, which were partially offset by inflationary commodity and tariff costs.",
+     "inflationary impacts of $10.2 million, or $5.54 per barrel"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P3 and P6",
-    "claim": "Supply chain transformation, contract renegotiations, recipe optimization, and brewery efficiencies expanded gross margin from 44.4% in 2024 to 48.5% in 2025 and from 49.7% to 50.5% year-to-date in 2026.",
-    "facts": [
-     "P3",
-     "P6"
-    ],
-    "quotes": [
-     "Gross margin was 48.5% for the year ended December 27, 2025, as compared to 44.4% for the year ended December 28, 2024.",
-     "Gross margin primarily benefited from contract renegotiations and recipe optimization savings, improved brewery efficiencies, price increases and favorable product mix.",
-     "Gross margin year-to-date of 50.5% increased from the 49.7% margin realized in year-to-date 2025, or an increase of 80 basis points year over year."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2 and P6",
-    "claim": "For margin expansion from shifting domestic production to owned breweries\u2014from 74% in 2024 to 86% in 2025 and estimated over 90% in 2026\u2014to continue, volumes must support fixed brewery costs without peak-season interruptions or uncompensated aluminum, freight, and tariff inflation.",
-    "facts": [
-     "P2",
-     "P6"
-    ],
-    "quotes": [
-     "The Company has increased the percentage of its domestic volume produced at Company owned breweries from 74% in 2024 to 86% in 2025 and is currently estimating a further increase to over 90% in 2026.",
-     "In an uncertain volume environment, the Company faces the risk of not being able to support the owned brewery operating costs, if volumes were to decline further.",
-     "As volumes at the Pennsylvania Brewery increase, severe interruptions there would be problematic, particularly during peak seasons.",
-     "Gross margin primarily benefited from favorable product mix, price increases, procurement savings and improved brewery efficiencies, which were partially offset by inflationary commodity and tariff costs."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1 and P2",
-    "claim": "For brand and volume growth initiatives to reach drinkers, Boston Beer must maintain relationships and distributor focus across over 300 Distributors despite short-notice termination rights and major brewers' influence.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "With few exceptions, the Company\u2019s products are not the primary brands in its Distributors\u2019 portfolios.",
-     "Although the Company currently has arrangements with over 300 Distributors, sustained growth will require it to maintain such relationships and possibly enter into agreements with additional Distributors.",
-     "Contributing to distribution risk is the fact that the Company\u2019s distribution agreements are generally terminable by the Distributor on relatively short notice.",
-     "The Company\u2019s ability to maintain its existing distribution arrangements may be adversely affected by the fact that many of its Distributors are reliant on one of the major beer producers for a large percentage of their revenue and, therefore, they may be influenced by such producers."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P6",
-    "claim": "Management expects modest shipment growth and meaningful gross margin rate improvement in the fourth quarter of 2026 due to normalized distributor inventory phasing and lower shortfall fees.",
+    "basis": "Stated in the earnings release; the underlying conditions are management's own assumptions.",
+    "claim": "Management raised the low end of its earnings guidance. Full-year non-GAAP EPS guidance is now $9.00 to $10.50, from $8.50 to $10.50. This rests on continued margin gains and a modest fourth-quarter shipment recovery.",
     "facts": [
      "P6"
     ],
     "quotes": [
-     "Accordingly, we currently expect modest shipment growth in the fourth quarter.",
-     "At the midpoint of the full year guidance range, the Company expects year-over-year gross margin rate improvement to be the most meaningful in the fourth quarter as shortfall fees are expected to be lower in 2026 versus 2025 and the Company typically expenses the majority of its shortfall fees in the fourth quarter."
+     "raising the low end of our gross margin and earnings guidance",
+     "Accordingly, we currently expect modest shipment growth in the fourth quarter."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P6",
-    "claim": "For fourth-quarter 2026 growth and margin expectations to hold, results must withstand sensitivities to volume trends, supply chain performance, commodity and freight inflation, and tariff policy.",
+    "basis": "Repurchase facts are stated in the 8-K and earnings release. The EPS effect is inferred.",
+    "claim": "Share repurchases are a per-share growth lever, with $149 million left on the buyback limit and a new 10b5-1 plan for up to $37.5 million. Continuing this needs cash generation to stay ahead of the pending litigation payment.",
     "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "The Company\u2019s actual 2026 results could vary significantly from the current projection and are highly sensitive to changes in volume projections, supply chain performance, inflationary and commodity impacts and tariff policy.",
-     "Freight costs remain elevated due to higher transportation rates, labor constraints within the transportation industry and higher fuel costs, while energy costs also impact aluminum input costs, given the energy intensive nature of aluminum production."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred from F2 share counts and stated in P6 and P8",
-    "claim": "Ongoing Class A share repurchases\u2014totaling $79.5 million year-to-date in 2026 with a new $37.5 million repurchase plan\u2014reduce weighted-average diluted share count from 10,830 (table in thousands) in the third quarter of 2025 to 10,224 (table in thousands) in the third quarter of 2026.",
-    "facts": [
-     "F2",
      "P6",
      "P8"
     ],
     "quotes": [
-     "During the 39-week period ended September 26, 2026 and the period from September 27, 2026 through October 16, 2026, the Company repurchased shares of its Class A Common Stock in the amounts of $73.5 million and $6.0 million, respectively, for a total of $79.5 million year to date.",
      "On November 9, 2026, the Company entered into a 10b5-1 plan to repurchase up to $37.5 million of the Company\u2019s Class A Common Stock during the period commencing December 28, 2026 and ending March 26, 2027.",
-     "Weighted-average number of common shares - diluted | 10,224 | 10,830 | 10,369 | 11,050"
+     "As of October 16, 2026, the Company had approximately $149 million remaining on the $1.6 billion share buyback expenditure limit set by the Board of Directors."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P6",
-    "claim": "For share repurchases and capital investments to continue without straining liquidity, operating cash flows, the $308.1 million cash balance, and the $150 million credit line must cover business needs and potential supplier litigation payments of $194.5 million.",
+    "basis": "Stated in the earnings release and the balance sheet. The link to growth capacity is inferred.",
+    "claim": "Cash and the absence of debt fund reinvestment and buybacks. The company ended the third quarter with $308.1 million in cash and no debt. The supplier-dispute litigation expense of $194.5 million is accrued but unpaid, and its timing is uncertain, so it is a condition on using that cash for growth.",
     "facts": [
-     "P6"
+     "P6",
+     "F1"
     ],
     "quotes": [
-     "The Company expects that its September 26, 2026 cash balance of $308.1 million, together with its projected future operating cash flows and the unused balance on its $150 million line of credit, will be sufficient to fund future cash requirements, including the potential litigation-related payments.",
-     "Litigation expense of $194.5 million, related to the supplier dispute, consists of the judgment of $175.5 million, pre-judgment interest expense of $15.5 million and post-judgment interest expense of $3.5 million."
+     "Ended the third quarter with $308.1 million in cash and no debt",
+     "The Company cannot estimate when or if damages or interest will ultimately be paid or when this matter will ultimately be resolved."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Production share is stated in the 10-K. The margin link is inferred from the filing's cost discussion.",
+    "claim": "Moving production into company-owned breweries is a cost driver, with the share of domestic volume at owned breweries rising from 74% to 86% and estimated at over 90% next. This only helps growth if volume is high enough to leverage the fixed cost of those breweries.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "The Company has increased the percentage of its domestic volume produced at Company owned breweries from 74% in 2024 to 86% in 2025 and is currently estimating a further increase to over 90% in 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Category facts are stated in the 10-K. The share-gain belief is the company's own view and is not proven by the evidence.",
+    "claim": "The market backdrop is a condition for growth. The company's volume is mostly Beyond beer, which grew while Traditional beer fell, and growth requires Beyond beer to keep gaining share. Within it, Twisted Tea and Truly are shipping less, so the category tailwind has not been enough to lift total volume.",
+    "facts": [
+     "P1",
+     "P4"
+    ],
+    "quotes": [
+     "Beyond beer is 23% of the US Beer Market and the Company believes Beyond beer is positioned to continue to grow and gain share from Traditional beer."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The expectation is stated in the 10-K. The shipment declines come from the 10-Q. The condition is inferred.",
+    "claim": "New products are expected to help the Twisted Tea and Truly brands, but 2026 shipments of both brands have fallen so far. For these launches to contribute, they must offset the decline in the core Twisted Tea and Truly styles.",
+    "facts": [
+     "P1",
+     "P4"
+    ],
+    "quotes": [
+     "The Company expects Twisted Tea Light and Twisted Tea Extreme to be positive contributors for the Twisted Tea brand in 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Appointments are stated in the 8-Ks. The link to growth execution is inferred.",
+    "claim": "Management continuity is a condition for executing the plan. The chief operating officer, a supply-chain executive, becomes CEO, and the Chief Accounting Officer is interim CFO while a permanent CFO search runs. Delivery of the productivity and margin plan depends on a smooth handover.",
+    "facts": [
+     "P7",
+     "P9",
+     "P2"
+    ],
+    "quotes": [
+     "Mr. Hodges has served as the Company\u2019s Chief Operating Officer since October 2025, overseeing the day-to-day operations across all functions of the Company.",
+     "The Company\u2019s Board of Directors has launched a formal search process to identify Mr. Reynoso\u2019s permanent replacement."
     ],
     "support": "supported"
    }
   ],
   "material_events": [
    {
-    "basis": "stated in P4 and P6, which report the judgment, interest components, and intent to appeal",
-    "claim": "The Company recorded $194.5 million in non-recurring pre-tax litigation expense for a supplier dispute judgment of $175.5 million plus $15.5 million in pre-judgment interest and $3.5 million in post-judgment interest, and plans to pursue post-trial motions and appeals.",
+    "basis": "stated in the cited items; the judgment date is not printed in the evidence.",
+    "claim": "A judgment went against the company in a supplier dispute. It recorded a non-recurring litigation expense of $194.5 million, made up of the judgment of $175.5 million plus pre- and post-judgment interest. The same amount is shown as accrued litigation expenses on the balance sheet.",
     "facts": [
+     "P6",
      "P4",
-     "P6"
+     "F1",
+     "F2"
     ],
     "quotes": [
-     "For the thirty-nine weeks ended September 26, 2026, the Company recorded non-recurring pre-tax litigation expense of $194.5 million, related to the supplier dispute, consisting of the judgment of $175.5 million, pre-judgment interest of $15.5 million and post-judgment interest expense of $3.5 million.",
-     "The Company continues to deny that it breached the terms of the contract with the supplier and intends to pursue all available post-trial motions and appellate remedies."
+     "Litigation expense of $194.5 million, related to the supplier dispute, consists of the judgment of $175.5 million, pre-judgment interest expense of $15.5 million and post-judgment interest expense of $3.5 million."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P7, a Form 8-K effective November 23, 2026 reporting the promotion effective November 23, 2026",
-    "claim": "The Company promoted Chief Operating Officer Philip A. Hodges to President and Chief Executive Officer and appointed him as a Class B Director, while founder C. James Koch stepped down as President and Chief Executive Officer to remain Executive Chairman.",
+    "basis": "stated in the cited 8-K.",
+    "claim": "Chief Operating Officer Philip A. Hodges was promoted to President and Chief Executive Officer and appointed a Class B director. Founder Jim Koch becomes Executive Chairman after stepping down as CEO.",
     "facts": [
      "P7"
     ],
     "quotes": [
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026.",
-     "In connection with this new role, Mr. Hodges has also been appointed to serve as a Class B Director on the Company\u2019s Board of Directors.",
-     "Founder C. James Koch will remain in the role as Executive Chairman of the Board of Directors, stepping down from the President and Chief Executive Officer role that he reassumed in August 2025 following the retirement of former President and Chief Executive Officer Michael Spillane."
+     "will be promoted to President and Chief Executive Officer effective as of November 23, 2026"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P7",
-    "claim": "Former President and Chief Executive Officer Michael Spillane retired and founder C. James Koch reassumed the President and Chief Executive Officer role.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "Founder C. James Koch will remain in the role as Executive Chairman of the Board of Directors, stepping down from the President and Chief Executive Officer role that he reassumed in August 2025 following the retirement of former President and Chief Executive Officer Michael Spillane."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P9",
-    "claim": "Diego Reynoso notified the Company that he was stepping down as Treasurer and Chief Financial Officer and would remain at the Company to support a transition.",
-    "facts": [
-     "P9"
-    ],
-    "quotes": [
-     "On August 17, 2026, Diego Reynoso informed the Company that he was stepping down as the Company\u2019s Treasurer and Chief Financial Officer.",
-     "To support an orderly transition, Mr. Reynoso will remain at the Company through September 30, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P9 and corroborated in P6, which quotes Matt Murphy as Interim CFO and Chief Accounting Officer",
-    "claim": "The Board of Directors appointed Chief Accounting Officer Matthew D. Murphy to serve as interim Treasurer and Chief Financial Officer until a permanent successor is appointed.",
+    "basis": "stated in the cited 8-K; the Q3 release names Murphy as Interim CFO.",
+    "claim": "CFO Diego Reynoso said he was stepping down as Treasurer and Chief Financial Officer. Chief Accounting Officer Matthew Murphy became interim CFO and Treasurer while the Board searches for a permanent replacement.",
     "facts": [
      "P9",
      "P6"
     ],
     "quotes": [
-     "On August 20, 2026, the Company\u2019s Board of Directors approved the appointment of Matthew D. Murphy, age 57, to serve as interim Treasurer and Chief Financial Officer, effective September 15, 2026, and until such time as the Company appoints Mr. Reynoso\u2019s permanent successor."
+     "On August 17, 2026, Diego Reynoso informed the Company that he was stepping down as the Company\u2019s Treasurer and Chief Financial Officer."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P8",
-    "claim": "The Company entered into a share repurchase plan to buy back up to $37.5 million of Class A Common Stock.",
+    "basis": "stated in the cited 8-K.",
+    "claim": "The company entered into a 10b5-1 plan to repurchase up to $37.5 million of Class A stock. The plan runs from December 28, 2026 to March 26, 2027, so repurchases under it had not started when the 8-K was filed.",
     "facts": [
      "P8"
     ],
@@ -1620,586 +1506,361 @@
      "On November 9, 2026, the Company entered into a 10b5-1 plan to repurchase up to $37.5 million of the Company\u2019s Class A Common Stock during the period commencing December 28, 2026 and ending March 26, 2027."
     ],
     "support": "supported"
-   },
-   {
-    "basis": "stated in P10",
-    "claim": "The Company entered into a share repurchase plan to buy back up to $25 million of Class A Common Stock.",
-    "facts": [
-     "P10"
-    ],
-    "quotes": [
-     "On August 10, 2026, the Company entered into a 10b5-1 plan to repurchase up to $25 million of the Company\u2019s Class A Common Stock during the period commencing September 28, 2026 and ending December 25, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1",
-    "claim": "The Company announced that it will close its Angel City Brewery in Los Angeles, California.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "The Company announced it will close its local brewery in Los Angeles, California (the \u201cAngel City Brewery\") effective April 30, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3 for fiscal 2024 based on the September 1, 2024 assessment",
-    "claim": "The Company recorded a $42.6 million non-cash intangible asset impairment charge primarily related to the Dogfish Head brand, or $29.1 million net of tax.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "In fiscal 2024, the Company recorded a $42.6 million non\u2011cash impairment charge ($29.1 million net of tax) primarily related to the Dogfish Head brand, based on the Company\u2019s annual impairment assessment performed as of September 1, 2024."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3 for the fiscal year ended December 27, 2025",
-    "claim": "The Company recorded $7.0 million in impairment of brewery assets due to equipment write-offs at third-party and Company-owned production facilities.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Impairment of brewery assets of $7.0 million decreased by $0.2 million from the prior fiscal year, due to lower write-offs of equipment at third party and Company-owned production facilities."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P4 and P6 for the thirty-nine weeks ended September 26, 2026",
-    "claim": "The Company recorded $3.1 million in impairment of brewery assets due to equipment write-offs at third-party and Company-owned breweries.",
-    "facts": [
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "Impairment of brewery assets of $3.1 million decreased by $3.3 million from 2025, due to decreased write-offs of equipment at third party and Company-owned breweries."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3 for fiscal 2024",
-    "claim": "The Company amended and restated an existing third-party production agreement with Rauch and recorded $26 million in contract settlement costs.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "In fiscal 2024, the Company recorded contract settlement costs of $26 million due to an amendment and restatement in its entirety of an existing production agreement with a third-party supplier, Rauch."
-    ],
-    "support": "supported"
    }
   ],
   "risks": [
    {
-    "basis": "stated in F1, P4, and P6",
-    "claim": "The Company recorded $194.5 million in non-recurring pre-tax litigation expense for a supplier dispute judgment, with post-judgment interest accruing at 3.79% on $191.0 million during appeals.",
+    "basis": "Stated in F1 (accrued litigation line) and P6 (company statements). The cash-draw mechanism is inferred from the accrual and cash balances.",
+    "claim": "An unresolved supplier-dispute judgment of $175.5 million is accrued as a current liability of 194,471 (table in thousands). It could take a large part of the 308,072 (table in thousands) of cash if the appeal fails.",
     "facts": [
      "F1",
+     "F2",
      "P4",
      "P6"
     ],
     "quotes": [
-     "For the thirty-nine weeks ended September 26, 2026, the Company recorded non-recurring pre-tax litigation expense of $194.5 million, related to the supplier dispute, consisting of the judgment of $175.5 million, pre-judgment interest of $15.5 million and post-judgment interest expense of $3.5 million.",
-     "Post-judgment interest expense through the appeals process will be applied to the combined pre-tax total of the judgment and pre-judgment interest amounts of $191.0 million at the statutory rate, which is estimated to be 3.79%.",
      "The Company cannot estimate when or if damages or interest will ultimately be paid or when this matter will ultimately be resolved."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P2, P4, and P6",
-    "claim": "The Company faces persistent volume declines as depletions fell 4% in 2025 and 5% year-to-date in 2026 amid US Beer Market contraction and shifting drinker preferences toward moderation.",
+    "basis": "Stated in P4 and P6 (volume figures, guidance table, management quote). The link to revenue is stated in P4.",
+    "claim": "Volumes keep shrinking: third-quarter shipments fell 4.9% and year-to-date shipments fell 5.4%, led by Twisted Tea, Truly and Samuel Adams. Management calls the demand environment challenging.",
     "facts": [
-     "P2",
+     "P4",
+     "P6",
+     "F2"
+    ],
+    "quotes": [
+     "The demand environment remains challenging"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P4 and P6. The margin-squeeze effect is inferred from the cost disclosures.",
+    "claim": "Freight and aluminum inflation are raising costs. Year-to-date freight added $20.6 million to advertising, promotional and selling expense, and aluminum-driven material inflation was $31.6 million within COGS.",
+    "facts": [
      "P4",
      "P6"
     ],
     "quotes": [
-     "More recently in 2025 these declines accelerated to an approximate decline of 4% in volume.",
-     "More recently, younger generations including Millennials and Gen Z, are embracing moderation or abstinence, influenced by wellness trends and the rise of non-alcoholic alternatives.",
-     "Depletions year-to-date decreased 5% from the prior year."
+     "Freight costs remain elevated due to higher transportation rates, labor constraints within the transportation industry and higher fuel costs"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P1 and P2",
-    "claim": "The Company faces substantial competition in the US Beer Market from larger brewers and non-alcoholic beverage entrants with greater financial, marketing, and distribution resources.",
+    "basis": "Stated in P9, P7 and P2. The execution risk is inferred and also stated generally in P2.",
+    "claim": "Finance and executive leadership are in transition. The CFO resigned and the chief accounting officer is interim CFO, and a new CEO took over in November after earlier CEO changes.",
     "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "Many of the Company\u2019s competitors, including AB InBev, Molson Coors, Constellation, Heineken and Mark Anthony Brands, have substantially greater financial resources, marketing strength and distribution networks than the Company.",
-     "Several large non-alcoholic beverage companies including Coke, Pepsi, Monster and Arizona have entered the alcoholic beverage market directly or through licensing agreements with alcoholic beverage companies to develop alcohol versions of existing traditional non-alcohol brands."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2, P3, and P6",
-    "claim": "The Company relies on third-party brewer City Brewing Company, LLC for 14% of 2025 domestic shipment volume while incurring high fixed costs and shortfall fees across its production network.",
-    "facts": [
-     "P2",
-     "P3",
-     "P6"
-    ],
-    "quotes": [
-     "Also as noted above, during 2025, approximately 14% of the Company\u2019s annual domestic shipment volume was produced under production service agreements with City Brewing Company, LLC and its subsidiaries.",
-     "A production interruption caused by an acquisition or change of control or bankruptcy of City Brewing Company, LLC, or its subsidiaries, or a simultaneous interruption at several of the Company\u2019s other production locations would likely cause significant disruption, increased costs and, potentially, lost sales.",
-     "In an uncertain volume environment, the Company faces the risk of not being able to support the owned brewery operating costs, if volumes were to decline further."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1 and P2",
-    "claim": "Adverse alcohol regulations, potential excise tax increases, and competition from legalized cannabis and hemp-derived beverages could reduce demand for the Company\u2019s products.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "As an outgrowth of these concerns, the possibility exists that industry volumes could further decline, advertising by alcoholic beverage producers could be restricted, that additional cautionary labeling or packaging requirements might be imposed, that further restrictions on the sale of alcohol might be imposed or that there may be renewed efforts to impose increased excise or other taxes on beer sold in the United States.",
-     "Currently, it is not possible to predict the impact of this on sales of alcohol, but it is possible that legal cannabis and hemp derived beverage consumption could adversely impact the demand for the Company\u2019s products."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1, P2, P4, and P6",
-    "claim": "The Company depends on over 300 independent Distributors in the United States, where approximately 94% of its beverages are sold, under agreements generally terminable by the Distributor on short notice.",
-    "facts": [
-     "P1",
-     "P2",
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "In the United States, where approximately 94% of its beverages are sold, the Company sells most of its alcohol beverages to independent beer Distributors for distribution to retailers and, ultimately, to drinkers.",
-     "Contributing to distribution risk is the fact that the Company\u2019s distribution agreements are generally terminable by the Distributor on relatively short notice.",
-     "While these distribution agreements contain provisions giving the Company enforcement and termination rights, some state laws prohibit the Company from exercising these contractual rights."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2, P4, and P6",
-    "claim": "The Company faces cost inflation from aluminum, tariffs, unhedged Euro-denominated hops and apples, and higher freight costs ($20.6 million increase year-to-date), alongside single-sourced flavorings, crowns, and labels.",
-    "facts": [
-     "P2",
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "In 2024 and 2025, certain flavorings, crowns, and labels were each supplied by single sources.",
-     "The Company\u2019s contracts for certain hops and apples are payable in Euros, and therefore, the Company is subject to the risk that the currencies may fluctuate adversely against the U.S. dollar.",
-     "Inflationary impacts of $39.1 million consist primarily of increased material costs, mainly from aluminum, of $31.6 million, inclusive of $7.6 million impact from tariffs, and increased internal brewery costs of $3.0 million.",
-     "Freight costs remain elevated due to higher transportation rates, labor constraints within the transportation industry and higher fuel costs, while energy costs also impact aluminum input costs, given the energy intensive nature of aluminum production."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2, P7, and P9",
-    "claim": "Repeated Chief Executive Officer transitions and the departure of the Chief Financial Officer in 2026 leave the Company with a newly appointed Chief Executive Officer and an interim Chief Financial Officer while a permanent search is underway.",
-    "facts": [
-     "P2",
+     "P9",
      "P7",
-     "P9"
+     "P2"
     ],
     "quotes": [
-     "During both 2024 and 2025 the Company has had transition of its Chief Executive Officer.",
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026.",
-     "On August 17, 2026, Diego Reynoso informed the Company that he was stepping down as the Company\u2019s Treasurer and Chief Financial Officer."
+     "The Company\u2019s Board of Directors has launched a formal search process to identify Mr. Reynoso\u2019s permanent replacement."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P1, P2, P3, P4, and P6",
-    "claim": "Heavy advertising and promotional investments may fail to generate sales growth, while expanding brands, beverage styles, and retail taprooms increases operational and inventory complexity.",
+    "basis": "Stated in P6 (guidance table and caution language). The risk of a cut is inferred.",
+    "claim": "Full-year guidance carries a wide range and is flagged as highly sensitive to volume, supply chain, inflation and tariffs. A miss or a cut is possible, although no withdrawal appears in the evidence.",
     "facts": [
-     "P1",
-     "P2",
-     "P3",
-     "P4",
      "P6"
     ],
     "quotes": [
-     "While the Company attempts to invest only in effective advertising and promotional activities, it is difficult to correlate such investments with sales results, and there is no guarantee that the Company\u2019s expenditures will be effective in building brand equity or growing long term sales.",
-     "These additional brands, styles, reformulations and locations, along with the increases in demand for certain existing brands, have added to the complexity of the Company\u2019s product development process, as well as its brewing, fermenting, distilling, packaging, marketing and selling processes, and retail operations."
+     "The Company\u2019s actual 2026 results could vary significantly from the current projection"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2 for dependence and the percentages. The mitigation trend is also stated in P2 and P4.",
+    "claim": "The Company still depends on third-party producers, mainly City Brewing, for about 14% of 2025 domestic shipment volume. An interruption or capacity loss there could disrupt supply or raise costs.",
+    "facts": [
+     "P2",
+     "P4"
+    ],
+    "quotes": [
+     "the Company is reliant on them, particularly City Brewing Company, LLC, and its subsidiaries, to meet demand."
     ],
     "support": "supported"
    }
   ],
   "thesis_change": [
    {
-    "basis": "stated in P7, which covers only an executive officer promotion, board appointment, and compensation",
-    "claim": "The newer filing reports only executive leadership and compensation changes and does not address Beyond beer volume share or category sales.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P7, which covers only an executive officer promotion, board appointment, and compensation",
-    "claim": "The newer filing reports only executive leadership and compensation changes and does not address Beyond beer share gains or competitive defense.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P7, which covers only an executive officer promotion, board appointment, and compensation",
-    "claim": "The newer filing reports only executive leadership and compensation changes and does not address Sun Cruiser or spirits ready-to-drink category growth.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P7, which covers only an executive officer promotion, board appointment, and compensation",
-    "claim": "The newer filing reports only executive leadership and compensation changes and does not address Sun Cruiser competitive positioning or brand erosion.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P7, which covers only an executive officer promotion, board appointment, and compensation",
-    "claim": "The newer filing reports only executive leadership and compensation changes and does not address Angry Orchard volume or hard cider category growth.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P7, which covers only an executive officer promotion, board appointment, and compensation",
-    "claim": "The newer filing reports only executive leadership and compensation changes and does not address cider competition or specialty apple sourcing.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P7, which covers only an executive officer promotion, board appointment, and compensation",
-    "claim": "The newer filing reports only executive leadership and compensation changes and does not address product innovation or new brand launches.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P7, which covers only an executive officer promotion, board appointment, and compensation",
-    "claim": "The newer filing reports only executive leadership and compensation changes and does not address whether new launches generate durable demand or strain supply chains.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P7, which covers only an executive officer promotion, board appointment, and compensation",
-    "claim": "The newer filing reports only executive leadership and compensation changes and does not address pricing, product mix, or net revenue per barrel.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P7, which covers only an executive officer promotion, board appointment, and compensation",
-    "claim": "The newer filing reports only executive leadership and compensation changes and does not address consumer price elasticity or promotional incentives.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P7, which covers only an executive officer promotion, board appointment, and compensation",
-    "claim": "The newer filing reports only executive leadership and compensation changes and does not address gross margin expansion, brewery efficiencies, or operating income.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P7, which covers only an executive officer promotion, board appointment, and compensation",
-    "claim": "The newer filing reports only executive leadership and compensation changes and does not address supply chain savings versus input inflation or brewery utilization.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P7, which covers only an executive officer promotion, board appointment, and compensation",
-    "claim": "The newer filing reports only executive leadership and compensation changes and does not address advertising, promotional, and selling expenditures.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P7, which covers only an executive officer promotion, board appointment, and compensation",
-    "claim": "The newer filing reports only executive leadership and compensation changes and does not address marketing conversion or independent distributor support.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P7, which covers only an executive officer promotion, board appointment, and compensation",
-    "claim": "The newer filing reports only executive leadership and compensation changes and does not address the supplier dispute litigation expense, accrued liability, or cash balance.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P7, which covers only an executive officer promotion, board appointment, and compensation",
-    "claim": "The newer filing reports only executive leadership and compensation changes and does not address depletion or shipment volume trends.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P7, which covers only an executive officer promotion, board appointment, and compensation",
-    "claim": "The newer filing reports only executive leadership and compensation changes and does not address competition from larger brewers or non-alcoholic beverage entrants.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P7, which covers only an executive officer promotion, board appointment, and compensation",
-    "claim": "The newer filing reports only executive leadership and compensation changes and does not address alcohol regulation, excise taxes, or cannabis and hemp competition.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P7, which covers only an executive officer promotion, board appointment, and compensation",
-    "claim": "The newer filing reports only executive leadership and compensation changes and does not address third-party production reliance or shortfall fees.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P7, which covers only an executive officer promotion, board appointment, and compensation",
-    "claim": "The newer filing reports only executive leadership and compensation changes and does not address cost inflation, tariffs, freight rates, foreign currency exposure, or single-sourced inputs.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P7, which covers only an executive officer promotion, board appointment, and compensation",
-    "claim": "The newer filing reports only executive leadership and compensation changes and does not address independent distributor concentration or contract termination restrictions.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P7 and P9",
-    "claim": "Chief Operating Officer Philip A. Hodges is promoted to President and Chief Executive Officer and appointed as a Class B Director while C. James Koch steps down from that role to remain Executive Chairman, and the newer filing does not address the interim Treasurer and Chief Financial Officer search.",
+    "basis": "inferred: neither newer item discusses brand volumes",
+    "claim": "P7 and P8 say nothing about which brands grew or shrank, so the brand-volume point is neither confirmed nor altered.",
     "facts": [
      "P7",
-     "P9"
+     "P8"
     ],
-    "quotes": [
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026.",
-     "Founder C. James Koch will remain in the role as Executive Chairman of the Board of Directors, stepping down from the President and Chief Executive Officer role that he reassumed in August 2025 following the retirement of former President and Chief Executive Officer Michael Spillane.",
-     "On August 20, 2026, the Company\u2019s Board of Directors approved the appointment of Matthew D. Murphy, age 57, to serve as interim Treasurer and Chief Financial Officer, effective September 15, 2026, and until such time as the Company appoints Mr. Reynoso\u2019s permanent successor."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in P7, which covers only an executive officer promotion, board appointment, and compensation",
-    "claim": "The newer filing reports only executive leadership and compensation changes and does not address product complexity, marketing spend intensity, inventory obsolescence, or brand cannibalization.",
+    "basis": "inferred: the items cover a CEO change and a buyback plan only",
+    "claim": "The newer items do not address the spirits RTD category or Sun Cruiser distribution.",
+    "facts": [
+     "P7",
+     "P8"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred: no pricing content in either item",
+    "claim": "The newer items do not address pricing, mix or net revenue per barrel.",
+    "facts": [
+     "P7",
+     "P8"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred: no margin or cost content in either item",
+    "claim": "The newer items do not address gross margin, savings or input inflation.",
+    "facts": [
+     "P7",
+     "P8"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred: no production data in P7 or P8",
+    "claim": "The newer items do not address the share of volume produced in company-owned breweries. P7 notes the incoming CEO was previously Chief Supply Chain Officer, but that does not bear on the production-mix point.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P8; the mismatch with the earlier point is inferred from comparing the two",
+    "claim": "P8 describes a different buyback plan from the one in the earlier point: a 10b5-1 plan to repurchase up to $37.5 million, running from December 28, 2026 to March 26, 2027. The earlier point's plan size and December 25, 2026 end date do not appear in P8. The share-count effect on third-quarter EPS rests on F2, which is unchanged, but the forward repurchase capacity detail is revised.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "the Company entered into a 10b5-1 plan to repurchase up to $37.5 million"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "inferred: no balance sheet data in P7 or P8",
+    "claim": "The newer items do not update cash, debt or the litigation accrual. P8's buyback plan is a possible future use of cash, but the evidence gives no new balance-sheet figures.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred: no product content in either item",
+    "claim": "The newer items do not address Twisted Tea Light or Twisted Tea Extreme.",
+    "facts": [
+     "P7",
+     "P8"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred: no category data in either item",
+    "claim": "The newer items do not address Beyond beer category trends.",
+    "facts": [
+     "P7",
+     "P8"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred: no guidance content in either item",
+    "claim": "The newer items do not update the full-year guidance. P8's buyback plan bears only indirectly on the share-count part of the earnings path.",
+    "facts": [
+     "P7",
+     "P8"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred: no operating data in either item",
+    "claim": "The newer items do not report any volume or depletion data.",
+    "facts": [
+     "P7",
+     "P8"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred: no litigation content in either item",
+    "claim": "The newer items do not update the litigation liability, interest accrual or liquidity.",
+    "facts": [
+     "P7",
+     "P8"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred: no cost content in either item",
+    "claim": "The newer items do not address aluminum, freight or other cost inflation.",
+    "facts": [
+     "P7",
+     "P8"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P7; the effect on the earlier point is inferred",
+    "claim": "The leadership transition now reaches the CEO role. P7 says Chief Operating Officer Philip A. Hodges will be promoted to President and CEO effective November 23, 2026, and founder Jim Koch will stay as Executive Chairman, stepping down from the CEO role he reassumed in August 2025. P7 does not address the CFO search, so the finance-side part of the point is not updated.",
     "facts": [
      "P7"
     ],
     "quotes": [
-     "The Boston Beer Company, Inc. (the \u201cCompany\u201d) announced today that Chief Operating Officer Philip A. Hodges, age 59, will be promoted to President and Chief Executive Officer effective as of November 23, 2026."
+     "will be promoted to President and Chief Executive Officer effective as of November 23, 2026"
     ],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred: no production content in either item",
+    "claim": "The newer items do not address reliance on City Brewing or third-party production.",
+    "facts": [
+     "P7",
+     "P8"
+    ],
+    "quotes": [],
     "support": "supported"
    }
   ],
   "unresolved_questions": [
    {
-    "basis": "stated in P4 and P6, which disclose the $194.5 million litigation expense and state that payment timing and resolution cannot be estimated",
-    "claim": "Will the Company ultimately pay the $194.5 million supplier dispute litigation liability on appeal, and when will the dispute be resolved?",
+    "basis": "Stated in the cited items; the open outcome is the company's own statement.",
+    "claim": "Will the supplier-dispute judgment be paid, reduced or reversed on appeal, and when? A current liability of 194,471 (table in thousands) is accrued, and post-judgment interest accrues on $191.0 million at an estimated 3.79%.",
     "facts": [
      "F1",
+     "F2",
+     "P6"
+    ],
+    "quotes": [
+     "The Company cannot estimate when or if damages or interest will ultimately be paid or when this matter will ultimately be resolved."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the balance sheet and the liquidity statement; no payment schedule is given.",
+    "claim": "If the $194.5 million litigation amount became payable, would the cash balance of $308.1 million still cover it alongside buybacks and capital spending? The form and timing of any payment or security are not stated.",
+    "facts": [
+     "F1",
+     "F3",
+     "P6"
+    ],
+    "quotes": [
+     "will be sufficient to fund future cash requirements, including the potential litigation-related payments."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated expectation in the earnings release; the result is not yet known.",
+    "claim": "Will shipments actually return to modest growth in the fourth quarter, given year-to-date shipments down 5.4% and full-year guidance of down mid-single digits?",
+    "facts": [
      "P4",
      "P6"
     ],
     "quotes": [
-     "The Company cannot estimate when or if damages or interest will ultimately be paid or when this matter will ultimately be resolved.",
-     "For the thirty-nine weeks ended September 26, 2026, the Company recorded non-recurring pre-tax litigation expense of $194.5 million, related to the supplier dispute, consisting of the judgment of $175.5 million, pre-judgment interest of $15.5 million and post-judgment interest expense of $3.5 million."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P9, which discloses the interim appointment and ongoing formal search for a permanent successor, and P6, which still lists Matt Murphy as Interim CFO",
-    "claim": "Who will the Board of Directors appoint as permanent Chief Financial Officer and Treasurer, and on what compensation terms?",
-    "facts": [
-     "P6",
-     "P9"
-    ],
-    "quotes": [
-     "The Company\u2019s Board of Directors has launched a formal search process to identify Mr. Reynoso\u2019s permanent replacement.",
-     "On August 20, 2026, the Company\u2019s Board of Directors approved the appointment of Matthew D. Murphy, age 57, to serve as interim Treasurer and Chief Financial Officer, effective September 15, 2026, and until such time as the Company appoints Mr. Reynoso\u2019s permanent successor."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P7, which cuts off while detailing the special option award exercise prices and incorporates Exhibit 10.1 and the February 17, 2026 Form 8-K by reference",
-    "claim": "What are the remaining exercise prices, vesting terms, and employment conditions for incoming CEO Philip A. Hodges, including the rest of his $5.4 million special option award?",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "Effective March 1, 2027 (the \u201cGrant Date\u201d), the Company will grant a special option award to Mr. Hodges valued at approximately $5.4 million as of that date, the purpose of which is retention and growth incentivization.",
-     "A copy of the Offer Letter and Employment Agreement are attached hereto as Exhibit 10.1."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P6, which presents updated 2026 guidance and states actual results could vary significantly",
-    "claim": "Will the Company achieve its updated 2026 guidance of 49% to 50% gross margin and $9.00 to $10.50 Non-GAAP EPS, including expected fourth-quarter shipment growth?",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "The Company\u2019s actual 2026 results could vary significantly from the current projection and are highly sensitive to changes in volume projections, supply chain performance, inflationary and commodity impacts and tariff policy.",
      "Accordingly, we currently expect modest shipment growth in the fourth quarter."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P2 and reaffirmed in P5, which explicitly state that the sales impact cannot currently be predicted",
-    "claim": "How will legal cannabis and hemp-derived beverages affect demand for the Company's alcoholic products after federal restrictions take effect following November 2026?",
+    "basis": "The two figures come from different filings and may differ in definition, which is an inference.",
+    "claim": "How is advertising investment changing and what is it doing to demand? Third-quarter advertising fell by $9.0 million, and full-year guidance is now approximately flat versus an earlier 10-K estimate of an increase between $20 million and $40 million; whether the two bases are comparable is not clear.",
     "facts": [
-     "P2",
-     "P5"
-    ],
-    "quotes": [
-     "Currently, it is not possible to predict the impact of this on sales of alcohol, but it is possible that legal cannabis and hemp derived beverage consumption could adversely impact the demand for the Company\u2019s products.",
-     "In certain states hemp derived beverages are competing with alcoholic beverages for shelf space and drinkers, despite recent federal regulations which restrict their availability after November 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3, which refers to Note K (omitted from the packet) for credit facility terms",
-    "claim": "What are the specific terms, financial covenants, and maturity of the $150.0 million credit facility agreement?",
-    "facts": [
-     "P3",
-     "P6"
-    ],
-    "quotes": [
-     "Refer to Note K of the Notes to the Consolidated Financial Statements within Part II, Item 8 of this Form 10-K for further details of the terms of the credit facility agreement.",
-     "The Company expects that its September 26, 2026 cash balance of $308.1 million, together with its projected future operating cash flows and the unused balance on its $150 million line of credit, will be sufficient to fund future cash requirements, including the potential litigation-related payments."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P8 and P10, which specify 'up to' dollar caps rather than committed share counts or execution prices",
-    "claim": "How many shares will be repurchased under the $25 million and $37.5 million share repurchase plans, and at what execution prices?",
-    "facts": [
-     "P6",
-     "P8",
-     "P10"
-    ],
-    "quotes": [
-     "On August 10, 2026, the Company entered into a 10b5-1 plan to repurchase up to $25 million of the Company\u2019s Class A Common Stock during the period commencing September 28, 2026 and ending December 25, 2026.",
-     "On November 9, 2026, the Company entered into a 10b5-1 plan to repurchase up to $37.5 million of the Company\u2019s Class A Common Stock during the period commencing December 28, 2026 and ending March 26, 2027."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred from P2 and P6, which highlight operational reliance on City Brewing and shortfall fee margin impacts without providing contract terms or fee schedules",
-    "claim": "What are the contractual terms, minimum volume commitments, and shortfall fee schedules with third-party producer City Brewing Company, LLC?",
-    "facts": [
-     "P2",
-     "P6"
-    ],
-    "quotes": [
-     "Despite these increases, third party-owned production facilities remain a critical part of the Company\u2019s production strategy and the Company is reliant on them, particularly City Brewing Company, LLC, and its subsidiaries, to meet demand.",
-     "During full year 2026, the Company estimates shortfall fees and non-cash expense of third-party production pre-payments in total will negatively impact gross margins by 40 to 60 basis points."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2 (no guarantee of returning to volume growth) and inferred from P1, P4, and P6, which describe brand-level trends qualitatively without brand-by-brand revenue or barrel tables",
-    "claim": "What is the exact revenue and barrel volume contribution of each primary brand, and can the Company stabilize declining shipment and depletion volumes?",
-    "facts": [
-     "P1",
      "P2",
      "P4",
      "P6"
     ],
     "quotes": [
-     "Currently, the Company believes it can meet its volume targets in 2026 and return to volume growth in future years, but there is no guarantee its efforts will be successful or profitable.",
-     "Total shipment volume decreased by 4.9% to 1,841,000 barrels for the thirteen weeks ended September 26, 2026, as compared to 1,936,000 barrels for the thirteen weeks ended September 27, 2025."
+     "during 2026 the Company currently estimates it will further increase spending by between $20 million and $40 million"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated in the cited items; whether they will persist is not stated.",
+    "claim": "Will tariff and aluminum cost pressure ease or persist? Tariff cost guidance was lowered to $18 to $22 from $20 to $30 after a $3 million refund, while third-quarter inflationary impacts were $10.2 million.",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "Tariff cost projections below, which are net of a $3 million refund received in the third quarter"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the release; the fourth-quarter outcome is not yet known.",
+    "claim": "Can the full-year gross margin guidance of 49% to 50% be reached? It implies a fourth quarter that improves most year over year as shortfall fees fall, against year-to-date gross margin of 50.5%.",
+    "facts": [
+     "P6",
+     "F2"
+    ],
+    "quotes": [
+     "At the midpoint of the full year guidance range, the Company expects year-over-year gross margin rate improvement to be the most meaningful in the fourth quarter"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 8-K; no successor or timing is given.",
+    "claim": "Who will become the permanent Chief Financial Officer, and when? An interim officer is serving while a formal search is under way.",
+    "facts": [
+     "P9",
+     "P6"
+    ],
+    "quotes": [
+     "The Company\u2019s Board of Directors has launched a formal search process to identify Mr. Reynoso\u2019s permanent replacement."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Leadership facts are stated; strategic effects are not stated and are inferred as an open question.",
+    "claim": "What will the new Chief Executive Officer change in strategy, spending and guidance, and how will his role interact with the founder serving as Executive Chairman?",
+    "facts": [
+     "P7",
+     "P2",
+     "P6"
+    ],
+    "quotes": [
+     "Founder C. James Koch will remain in the role as Executive Chairman of the Board of Directors"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Plan and authorization figures are stated; future pace is not.",
+    "claim": "How will share repurchases proceed with the remaining authorization of about $149 million of the $1.6 billion limit, a new plan for up to $37.5 million, and a pending litigation liability? Whether the Board will extend the limit is not stated.",
+    "facts": [
+     "P6",
+     "P8",
+     "F3"
+    ],
+    "quotes": [
+     "to repurchase up to $37.5 million of the Company\u2019s Class A Common Stock"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Direction of brand trends is stated; the size of each is not given.",
+    "claim": "Can growth in Sun Cruiser and Angry Orchard offset continued declines in Twisted Tea, Truly and Samuel Adams? The evidence gives no brand-level volumes or sales.",
+    "facts": [
+     "P4",
+     "P6",
+     "P1"
+    ],
+    "quotes": [
+     "The demand environment remains challenging"
     ],
     "support": "supported"
    }
@@ -2207,18 +1868,18 @@
  },
  "ticker": "SAM",
  "under_review": null,
- "upside": -0.46988375975539864,
+ "upside": -0.1829890580954695,
  "valuation": null,
- "value_base": 105.91690048819297,
- "value_bear": 37.15672256329306,
- "value_bull": 234.7382189001052,
+ "value_base": 163.96618245597105,
+ "value_bear": 114.47398237649233,
+ "value_bull": 229.50995955312476,
  "value_per_filed_share": {
-  "base": 105.91690048819297,
-  "bear": 37.15672256329306,
-  "bull": 234.7382189001052
+  "base": 163.96618245597105,
+  "bear": 114.47398237649233,
+  "bull": 229.50995955312476
  },
  "valued": true,
  "verdict": "AVOID",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return -18.8 points a year against the required return over 3 years"
+ "verdict_depends_on_rate": true,
+ "verdict_reason": "expected return -8.7 points a year against the required return over 3 years"
 }
