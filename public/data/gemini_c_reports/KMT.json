@@ -1,41 +1,80 @@
 {
- "alpha_pts": 30.223710258504934,
+ "alpha_pts": 19.407100516962593,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-11-04T19:10:45.000Z",
   "accepted_utc": "2026-11-05T00:10:45Z",
   "accession": "0001628280-26-069995",
-  "decision_time": "2026-11-22T05:53:07Z",
+  "decision_time": "2026-12-17T12:10:17Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
- "claims": 109,
- "claims_supported": 105,
- "date": "2026-11-22T05:53:07Z",
+ "claims": 88,
+ "claims_supported": 83,
+ "date": "2026-12-17T12:10:17Z",
  "decided": {
   "flags": [
-   "run 1000: growth_outside_filed_record: rev_growth.y1 0.4385 (filed -0.2073 to 0.2757)",
+   "run 1000: growth_outside_filed_record: rev_growth.y1 0.4300 (filed -0.2073 to 0.2757)",
    "run 1000: base_year_not_representative",
-   "run 1000: debt_level_representative_no: Base-year total debt of $685.3 million in the filed record does not capture the Q1 FY2027 borrowing of the $500.0 million delayed-draw term loan used to fund elevated tungsten working capital, which lifted long-term debt to $1,094.1 million (plus $40.0 million of current lines and notes) at September 30, 2026.",
+   "run 1000: debt_level_representative_no: The filed debt of $685.3 million predates the $500.0 million term loan draw, and long-term debt was $1,094,084 thousand at September 30, 2026 plus $39,951 thousand of short-term borrowings.",
    "run 1000: confidence_low",
-   "run 1000: quotes_verified: 19 of 19",
+   "run 1000: quotes_verified: 13 of 13",
    "run 1000: acquisitions_paid_not_filed_taken_as_0",
    "run 1000: shares_issued_proceeds_not_filed_taken_as_0",
    "run 1000: special_distributions_not_filed_taken_as_0",
    "run 1000: disposals_received_not_filed_taken_as_0",
-   "run 3000: growth_outside_filed_record: rev_growth.y1 0.4380 (filed -0.2073 to 0.2757)",
+   "run 3000: growth_outside_filed_record: rev_growth.y1 0.4300 (filed -0.2073 to 0.2757)",
    "run 3000: base_year_not_representative",
-   "run 3000: debt_level_representative_no: After June 30, 2026, Kennametal drew its $500.0 million delayed-draw term loan to fund working capital, lifting long-term debt from $685.3 million to $1,094.1 million (plus $40.0 million of short-term borrowings) as of September 30, 2026.",
-   "run 3000: quotes_verified: 19 of 19",
+   "run 3000: debt_level_representative_no: The filed-record debt of $685.3 million predates the $500 million term loan draw, and long-term debt was $1,094,084 thousand at September 30, 2026, funded by the inventory build.",
+   "run 3000: confidence_low",
+   "run 3000: quotes_verified: 13 of 13",
    "run 3000: acquisitions_paid_not_filed_taken_as_0",
    "run 3000: shares_issued_proceeds_not_filed_taken_as_0",
    "run 3000: special_distributions_not_filed_taken_as_0",
    "run 3000: disposals_received_not_filed_taken_as_0"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "year 1 growth 0.5426 and margin 0.4937, margin 0.1465 (persist), growth 0.0375, terminal RONIC 0.0775 (equity return r 0.0939), F 10",
-  "run_gap": 0.04478970807564672,
+  "old_defaults_inputs": "year 1 growth 0.5426 and margin 0.4937, margin 0.1465 (persist), growth 0.0375, terminal RONIC 0.0948 (equity return r 0.1177), F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 1.2226534273311416,
+    "beta_se": 0.0479203453437666,
+    "beta_used": 1.215669969170146,
+    "beta_used_unclamped": 1.215669969170146,
+    "days": 1260,
+    "first_day": "2021-12-07",
+    "last_day": "2026-12-14",
+    "sector_loading": 0.9115600000000001,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "KMT",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9775518942302754,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.11774352268616917,
+   "loading_adjusted": 0.9115600000000001,
+   "rf": 0.0484,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.13770801432918212,
+   "ke_low": 0.0977790310431562,
+   "values_high": {
+    "base": 31.141138996107266,
+    "bear": 24.502081993854418,
+    "bull": 40.32963077752382
+   },
+   "values_low": {
+    "base": 48.19903490393588,
+    "bear": 32.65213391474212,
+    "bull": 71.59406270702311
+   }
+  },
+  "run_gap": 0.07586669761827876,
   "runs": {
    "1000": {
     "adjustments": {
@@ -45,14 +84,14 @@
        "printed": 2.2,
        "quotes": [
         {
-         "id": "P2",
+         "id": "P3",
          "quote": "The increase includes a loss of $2.2 million from the early extinguishment of the 2028 Notes in May 2026."
         }
        ],
        "quotes_given": 1,
        "scale": "millions",
        "sign": "charge",
-       "what": "Loss from early extinguishment of the 2028 Notes in May 2026 included within interest expense"
+       "what": "Loss on early extinguishment of the 2028 Notes, booked in interest expense"
       }
      ],
      "capital_events": {
@@ -90,7 +129,7 @@
       "flags": [],
       "gross_events": 38000.0,
       "interim_end": "2026-09-30",
-      "market_cap": 1714063836.0,
+      "market_cap": 1810359531.0,
       "net_effect_on_excess_cash": -38000.0,
       "shares": {
        "after": 77424000.0,
@@ -123,233 +162,244 @@
       "special_distributions_not_filed_taken_as_0",
       "disposals_received_not_filed_taken_as_0"
      ],
+     "w_after": 0.42401359868765537,
+     "w_before": 0.42401359868765537,
      "x0_after": 348554471.8557114,
      "x0_before": 346883406.7373252
     },
     "confidence": "low",
     "diagnostics": {
-     "da_rule": "pooled",
+     "da_rule": "net_rollforward",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 3588114418.205388,
-     "seam_ratio": 0.9725867499293217,
-     "tv_share": 0.4067523762567087,
-     "wedge_rate_5": -0.018842654441891326
+     "equity_value": 2788888387.0605536,
+     "seam_ratio": 1.0194220989995966,
+     "tv_share": 0.29384658051872037,
+     "wedge_rate_5": 0.0032210495269448464
     },
     "flags": [
-     "growth_outside_filed_record: rev_growth.y1 0.4385 (filed -0.2073 to 0.2757)",
+     "growth_outside_filed_record: rev_growth.y1 0.4300 (filed -0.2073 to 0.2757)",
      "base_year_not_representative",
-     "debt_level_representative_no: Base-year total debt of $685.3 million in the filed record does not capture the Q1 FY2027 borrowing of the $500.0 million delayed-draw term loan used to fund elevated tungsten working capital, which lifted long-term debt to $1,094.1 million (plus $40.0 million of current lines and notes) at September 30, 2026.",
+     "debt_level_representative_no: The filed debt of $685.3 million predates the $500.0 million term loan draw, and long-term debt was $1,094,084 thousand at September 30, 2026 plus $39,951 thousand of short-term borrowings.",
      "confidence_low",
-     "quotes_verified: 19 of 19",
+     "quotes_verified: 13 of 13",
      "acquisitions_paid_not_filed_taken_as_0",
      "shares_issued_proceeds_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
      "disposals_received_not_filed_taken_as_0"
     ],
     "inputs": {
-     "capex_to_revenue": 0.03,
-     "fade_years": 7,
-     "long_run_op_margin": 0.105,
+     "capex_to_revenue": 0.035,
+     "fade_years": 10,
+     "long_run_op_margin": 0.12,
      "op_margin": [
-      0.185,
-      0.11,
-      0.115,
-      0.112,
-      0.11
+      0.18,
+      0.13,
+      0.125,
+      0.125,
+      0.12
      ],
-     "return_on_new_investment_long_run": 0.115,
+     "return_on_new_investment_long_run": 0.16,
      "rev_growth": [
-      0.4385,
-      0.015,
-      0.03,
-      0.032,
-      0.032
+      0.43,
+      0.04,
+      0.04,
+      0.035,
+      0.03
      ],
      "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "year 1 growth 0.5426 and margin 0.4937, margin 0.1465 (persist), growth 0.0375, terminal RONIC 0.0775 (equity return r 0.0939), F 10",
+    "old_defaults_inputs": "year 1 growth 0.5426 and margin 0.4937, margin 0.1465 (persist), growth 0.0375, terminal RONIC 0.0948 (equity return r 0.1177), F 10",
     "prior_read_claims": {
-     "dropped_unsupported": 4,
-     "kept": 105
+     "dropped_unsupported": 5,
+     "kept": 83
     },
     "ranges": {
      "long_run_op_margin": [
-      0.075,
-      0.13
+      0.085,
+      0.15
      ],
      "rev_growth_y3": [
-      -0.025,
-      0.075
+      -0.02,
+      0.08
      ],
      "terminal_growth": [
-      0.018,
-      0.038
+      0.02,
+      0.04
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 1.2226534273311416,
+      "beta_se": 0.0479203453437666,
+      "beta_used": 1.215669969170146,
+      "beta_used_unclamped": 1.215669969170146,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.9115600000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "KMT",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9775518942302754,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.11774352268616917,
+     "loading_adjusted": 0.9115600000000001,
+     "rf": 0.0484,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.13770801432918212,
+     "ke_low": 0.0977790310431562,
+     "values_high": {
+      "base": 32.318316542241725,
+      "bear": 24.988328804305212,
+      "bull": 42.55803414114844
+     },
+     "values_low": {
+      "base": 50.03498204751726,
+      "bear": 33.04901956795447,
+      "bull": 76.45432999054101
+     }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Pooled over those years: capital expenditure / revenue 0.0444; depreciation (without amortization of acquired intangibles) / revenue 0.0595."
-       },
-       {
-        "id": "P4",
+        "id": "P5",
         "quote": "Capital spending expected to be approximately $85 million"
        },
        {
-        "id": "P2",
-        "quote": "During 2026, cash flow used for investing activities included capital expenditures, net of $75.1 million, which consisted primarily of equipment upgrades, and proceeds from insurance recoveries of $3.4 million."
+        "id": "REC",
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0444"
        }
       ],
-      "quotes_given": 3,
-      "why": "Although Kennametal's 5-year pooled capital expenditure to revenue ratio was 4.44%, elevated tungsten pass-through has expanded the revenue denominator without requiring proportional fixed-asset spending, lowering FY2026 capex/revenue to 3.26% and implied FY2027 guided capex ($85 million on $3.39 billion midpoint sales) to ~2.5%. Holding 3.0% over Years 1-5 bridges near-term ~$85 million spending with ongoing equipment upgrades and potential tungsten moderation."
+      "quotes_given": 2,
+      "why": "Fiscal 2027 capital spending is guided at about $85 million, or about 2.5% of the higher revenue base. The pooled history is 4.4% and capex was only 3.3% in fiscal 2026. I use 3.5% to allow for growth and capitalized IT costs."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P1",
-        "quote": "We derive competitive advantage from our premium brand positions, global presence, application expertise and ability to address unique customer needs with new and improved tools, innovative surface and wear-resistant solutions, highly engineered components, consistent quality, traditional and digital customer service and technical assistance capabilities, state-of-the-art manufacturing and multiple sales channels."
-       },
-       {
-        "id": "P1",
-        "quote": "While several of our competitors are divisions of larger corporations, our industry remains largely fragmented, containing several hundred fabricators, toolmakers and niche specialty coating businesses."
+        "id": "P2",
+        "quote": "Our business has historically been cyclical and subject to significant effect from economic downturns."
        }
       ],
-      "quotes_given": 2,
-      "why": "Seven fade years reflect durable competitive advantages from Kennametal's premium brands, material-science IP, internal tungsten recycling, and application engineering support, balanced against a fragmented global tooling market with several large industrial rivals."
+      "quotes_given": 1,
+      "why": "The business is historically cyclical, so excess margins and growth should fade over a decade rather than being held or erased abruptly."
      },
      "long_run_op_margin": {
       "quotes": [
        {
-        "id": "P4",
-        "quote": "In a steady-state tungsten environment, we expect to deliver a 16 to 19 percent adjusted EBITDA margin profile while generating strong free operating cash flow and attractive returns on invested capital."
+        "id": "P5",
+        "quote": "the Company expects to be able to achieve adjusted EBITDA margin of 16 to 19 percent in a steady-state tungsten environment"
        },
        {
         "id": "REC",
-        "quote": "Pooled over those years: capital expenditure / revenue 0.0444; depreciation (without amortization of acquired intangibles) / revenue 0.0595."
+        "quote": "2025-06-30 | $1,966.8 million | -0.0391 | 0.0728"
        }
       ],
       "quotes_given": 2,
-      "why": "A 10.5% long-run operating margin sits between Kennametal's historical mid-cycle operating margin (2022-2026 median 9.26%; 2009-2026 median 8.79%) and management's 16%-19% steady-state adjusted EBITDA target after subtracting ~5%-6% D&A and normal restructuring friction. It credits structural restructuring savings and Aerospace & Defense/Energy mix without perpetuating FY2026-Q1 FY2027 price-cost timing windfalls."
+      "why": "Management targets a 16-19% adjusted EBITDA margin, which is roughly 12-15% at the operating line after depreciation, and says this assumes tungsten stays at current levels. I set 12%, above the historical 5-14% range because pricing is structurally higher, but well below the current 20%, and I keep the range wide because tungsten could reverse."
      },
      "op_margin": {
       "quotes": [
        {
-        "id": "P4",
-        "quote": "Operating income was $379 million, or 49.4 percent margin, compared to $38 million, or 7.5 percent margin, in the prior year quarter. The increase in operating income was driven by the favorable timing of raw material-related pricing compared to costs of approximately $323 million, non-raw material-related pricing and tariff income, higher sales and production volumes in Metal Cutting, an incremental benefit of approximately $4 million from an advanced manufacturing production credit under the Inflation Reduction Act within the Infrastructure segment, and incremental year-over-year restructuring savings of approximately $3 million."
-       },
-       {
-        "id": "P4",
+        "id": "P5",
         "quote": "Adjusted EPS is expected to be $5.00 - $6.00"
        },
        {
-        "id": "P2",
-        "quote": "Operating income was $472.5 million, or 20.1 percent margin, in 2026 compared with $143.1 million, or 7.3 percent margin, in the prior year."
+        "id": "P5",
+        "quote": "Adjusted EPS is expected to be $1.20 - $1.50"
+       },
+       {
+        "id": "P3",
+        "quote": "the favorable timing of raw material-related pricing compared to costs of approximately $316 million"
        }
       ],
       "quotes_given": 3,
-      "why": "Year 1 operating margin of 18.5% reconciles Q1 FY2027's 49.4% margin (boosted by $323 million of favorable price-cost timing) with management's full-year FY2027 adjusted EPS outlook of $5.00-$6.00, which implies steep H2 margin compression as high-cost tungsten inventory flows through COGS. In Years 2-5, operating margins settle at 11.0%-11.5%, consistent with management's 16%-19% steady-state adjusted EBITDA margin target less ~5%-6% D&A and modest restructuring."
+      "why": "Year 1 blends a first quarter at 49% with guided second-quarter EPS of $1.20-$1.50 and a much weaker second half, which gives roughly 18% for the year. Later years step down toward the steady-state profile as the pricing-versus-cost timing benefit unwinds."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Base year: return on tangible capital 0.2646; tax rate 0.2404; total debt $685.3 million; cash counted as excess $95.8 million; net debt (debt less that cash) $589.5 million."
+        "quote": "Base year: return on tangible capital 0.2646"
        },
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0775."
-       },
-       {
-        "id": "P4",
-        "quote": "The decline was driven primarily by working capital requirements, including increased inventory values resulting from unprecedented tungsten price increases, as well as advance payments made to certain suppliers to secure raw material supply."
+        "quote": "Return on new investment at which growth adds no value"
        }
       ],
-      "quotes_given": 3,
-      "why": "FY2026's 26.46% return on tangible capital was artificially boosted by price-cost timing margins and does not reflect the additional $507.5 million of tungsten inventory added in Q1 FY2027. At a 10.5% normalized operating margin and higher working-capital intensity from elevated tungsten costs, incremental after-tax return on tangible capital should settle around 11.5%, a realistic ~375 bp spread above the 7.75% zero-value return."
+      "quotes_given": 2,
+      "why": "The filed return on tangible capital of 0.2646 is inflated by peak-timing profits, while the break-even return is 0.0948. I assume new investment earns a competitive but well-above-break-even return in a niche, application-engineered product set."
      },
      "rev_growth": {
       "quotes": [
        {
-        "id": "P4",
-        "quote": "Sales expected to be $3.33 - $3.45 billion; foreign exchange anticipated to be neutral compared to the fiscal 2026"
-       },
-       {
-        "id": "REC",
-        "quote": "2026-06-30 | $2,356.7 million | 0.1982 | 0.2005"
+        "id": "P5",
+        "quote": "Sales expected to be $3.33 - $3.45 billion"
        },
        {
         "id": "P4",
-        "quote": "At the current elevated tungsten prices levels, which have increased eightfold since the 2023 Investor Day, the Company expects to be able to achieve adjusted EBITDA margin of 16 to 19 percent in a steady-state tungsten environment."
+        "quote": "reflecting organic sales growth of 54 percent"
        }
       ],
-      "quotes_given": 3,
-      "why": "Year 1 growth of 43.85% reflects management's FY2027 sales outlook midpoint of $3.39 billion over FY2026's $2,356.7 million as eightfold higher tungsten prices pass through selling prices. Once tungsten pricing stabilizes in Year 2, top-line growth slows sharply to 1.5% and then normalizes to 3.0%-3.2% in Years 3-5 on Aerospace & Defense, power generation, and general industrial demand."
+      "quotes_given": 2,
+      "why": "Fiscal 2027 sales are guided to $3.33-$3.45 billion against $2.36 billion in fiscal 2026, so year 1 is about +43% as the higher tungsten-driven prices carry through. After that I assume price holds and volume grows at low single digits, since the first-quarter growth was all organic and largely price-led."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "2009-06-30 | $1,999.9 million | n/a | -0.0499"
-       },
-       {
-        "id": "REC",
-        "quote": "Cost of equity r 0.0939; long-run nominal growth anchor g_anchor 0.0375."
-       },
-       {
-        "id": "P4",
-        "quote": "Over the past four years, the Company has demonstrated an ability to target growth opportunities in Aerospace & Defense, Hybrid / EV powertrains and power generation to sustainably capture market share."
+        "quote": "long-run nominal growth anchor g_anchor 0.0375"
        }
       ],
-      "quotes_given": 3,
-      "why": "A 3.0% terminal growth rate sits modestly below the 3.75% nominal anchor because Kennametal's 2009-2025 revenue base showed virtually zero long-run nominal expansion across industrial cycles. Strategic traction in Aerospace & Defense, power generation, and Hybrid/EV powertrains should allow revenue to grow roughly with inflation and modest industrial volume."
+      "quotes_given": 1,
+      "why": "A mature, cyclical tooling and wear-parts business with end markets such as aerospace and power generation supports growth near inflation plus a little, a bit below the code's nominal anchor."
      }
     },
     "risks": [
      {
-      "bear_value": 0.065,
+      "bear_value": 0.08,
       "input_hit": "long_run_op_margin",
-      "risk": "Sharp reversal in tungsten prices triggers net realizable value write-downs on $1,616.0 million of high-cost inventory and negative price-cost timing alongside industrial cyclical downturn."
+      "risk": "Tungsten prices fall, which compresses prices and margins and forces inventory write-downs on the inventory carried at elevated cost."
      },
      {
-      "bear_value": 0.01,
-      "input_hit": "terminal_growth",
-      "risk": "China tungsten export controls, tariff escalations, or prolonged industrial and European automotive softness stall volume recovery and restrict long-run revenue growth to historical stagnation."
+      "bear_value": -0.03,
+      "input_hit": "rev_growth",
+      "risk": "Price-led demand reverses and volume weakens in a cyclical downturn, so year-3 growth turns negative."
      },
      {
-      "bear_value": 0.075,
+      "bear_value": 0.11,
       "input_hit": "return_on_new_investment_long_run",
-      "risk": "Persistently bloated working capital from elevated raw material prices and vendor advances plus competitive pricing pressure depress incremental ROIC below cost of capital."
-     },
-     {
-      "bear_value": 0.045,
-      "input_hit": "capex_to_revenue",
-      "risk": "Lower revenue from tungsten price deflation combined with ongoing plant upgrades, recycling investments, and German innovation center buildout pushes capex intensity back to the 5-year average."
+      "risk": "Leverage and the covenant constrain the company. The working-capital build is funded by debt and the cash does not convert back, so reinvestment returns are lower."
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.075,
+      "long_run_op_margin": 0.085,
       "rev_growth": [
-       0.3835,
-       -0.04,
-       -0.025,
-       -0.023,
-       -0.023
+       0.37,
+       -0.019999999999999997,
+       -0.019999999999999997,
+       -0.024999999999999994,
+       -0.03
       ],
-      "terminal_growth": 0.018
+      "terminal_growth": 0.02
      },
      "bull": {
-      "long_run_op_margin": 0.13,
+      "long_run_op_margin": 0.15,
       "rev_growth": [
-       0.4835,
-       0.06,
-       0.075,
-       0.077,
-       0.077
+       0.47,
+       0.08,
+       0.08,
+       0.07500000000000001,
+       0.07
       ],
-      "terminal_growth": 0.038
+      "terminal_growth": 0.04
      }
     },
     "situation": {
@@ -357,20 +407,20 @@
      "cyclical": "yes",
      "debt_level_representative": {
       "answer": "no",
-      "why": "Base-year total debt of $685.3 million in the filed record does not capture the Q1 FY2027 borrowing of the $500.0 million delayed-draw term loan used to fund elevated tungsten working capital, which lifted long-term debt to $1,094.1 million (plus $40.0 million of current lines and notes) at September 30, 2026."
+      "why": "The filed debt of $685.3 million predates the $500.0 million term loan draw, and long-term debt was $1,094,084 thousand at September 30, 2026 plus $39,951 thousand of short-term borrowings."
      },
-     "margin_position": "FY2026 operating margin spiked to 20.05% (and Q1 FY2027 to 49.4%) compared with a 2009-2026 historical median near 9%, primarily because product pricing repriced faster than higher-cost tungsten inventory flowed through cost of goods sold, creating roughly $316 million of favorable price-cost timing in FY2026 and $323 million in Q1 FY2027.",
+     "margin_position": "The fiscal 2026 operating margin of 20% and the first-quarter fiscal 2027 margin of 49% sit far above the company's own history, where the margin was mostly 5-14%. Management attributes most of the jump to raw-material pricing running ahead of costs as tungsten prices rose, and describes this as timing. Guidance for the rest of fiscal 2027 implies the margin falls back sharply after the first quarter.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The FY2026 effective tax rate of 24.04% aligns closely with FY2025 (25.2%) and Q1 FY2027 (23.1%), and management does not expect the OBBBA tax reform to have a material impact, though geographic mix and IRA production credits introduce modest year-to-year movement."
+      "why": "The effective rate was 24.0% for fiscal 2026 and 23.1% in the latest quarter, in line with a normal mix of U.S. and foreign earnings."
      },
-     "why": "Base-year FY2026 operating margin of 20.05% reflects an extraordinary ~$316 million temporary timing benefit from raw material-related pricing outpacing inventory cost recognition during an eightfold surge in tungsten prices since 2023, whereas underlying ex-timing margin was under 7% and the prior-year FY2025 margin was 7.28%. Additionally, FY2026 operating cash flow turned negative ($4.0 million outflow) due to $593.4 million of inventory working-capital absorption, and base-year debt ($685.3 million long-term) excludes the subsequent Q1 FY2027 $500.0 million term-loan draw."
+     "why": "Fiscal 2026 operating income of $472.5 million was driven by about $316 million of favorable pricing-versus-cost timing, and the filed margin of 0.2005 is roughly double the 5-year median. Sales were also lifted by price. Guidance of $1.20-$1.50 adjusted EPS for the second quarter, against full-year $5.00-$6.00, implies a much lower second-half run-rate. I treat the base year as a peak that partly reverts toward the 16-19% EBITDA profile management calls steady-state."
     },
-    "value_at_old_defaults": 76.2642388315394,
+    "value_at_old_defaults": 56.711834995056506,
     "values": {
-     "base": 49.261837944101714,
-     "bear": 33.744420918881666,
-     "bull": 71.65543094274281
+     "base": 39.17444049925132,
+     "bear": 28.31975287513467,
+     "bull": 54.97031665186686
     }
    },
    "3000": {
@@ -381,14 +431,14 @@
        "printed": 2.2,
        "quotes": [
         {
-         "id": "P2",
+         "id": "P3",
          "quote": "The increase includes a loss of $2.2 million from the early extinguishment of the 2028 Notes in May 2026."
         }
        ],
        "quotes_given": 1,
        "scale": "millions",
        "sign": "charge",
-       "what": "Loss from the early extinguishment of the 2028 Notes in May 2026"
+       "what": "Loss on early extinguishment of the 2028 Notes, booked in interest expense in fiscal 2026"
       }
      ],
      "capital_events": {
@@ -426,7 +476,7 @@
       "flags": [],
       "gross_events": 38000.0,
       "interim_end": "2026-09-30",
-      "market_cap": 1714063836.0,
+      "market_cap": 1810359531.0,
       "net_effect_on_excess_cash": -38000.0,
       "shares": {
        "after": 77424000.0,
@@ -459,232 +509,244 @@
       "special_distributions_not_filed_taken_as_0",
       "disposals_received_not_filed_taken_as_0"
      ],
+     "w_after": 0.42401359868765537,
+     "w_before": 0.42401359868765537,
      "x0_after": 348554471.8557114,
      "x0_before": 346883406.7373252
     },
-    "confidence": "medium",
+    "confidence": "low",
     "diagnostics": {
-     "da_rule": "pooled",
+     "da_rule": "net_rollforward",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 3426876133.0628195,
-     "seam_ratio": 0.9842818826835382,
-     "tv_share": 0.30753284778038287,
-     "wedge_rate_5": -0.01781461363175571
+     "equity_value": 2578392025.260057,
+     "seam_ratio": 1.0154117398629021,
+     "tv_share": 0.34623926620178197,
+     "wedge_rate_5": 0.0034174886816352654
     },
     "flags": [
-     "growth_outside_filed_record: rev_growth.y1 0.4380 (filed -0.2073 to 0.2757)",
+     "growth_outside_filed_record: rev_growth.y1 0.4300 (filed -0.2073 to 0.2757)",
      "base_year_not_representative",
-     "debt_level_representative_no: After June 30, 2026, Kennametal drew its $500.0 million delayed-draw term loan to fund working capital, lifting long-term debt from $685.3 million to $1,094.1 million (plus $40.0 million of short-term borrowings) as of September 30, 2026.",
-     "quotes_verified: 19 of 19",
+     "debt_level_representative_no: The filed-record debt of $685.3 million predates the $500 million term loan draw, and long-term debt was $1,094,084 thousand at September 30, 2026, funded by the inventory build.",
+     "confidence_low",
+     "quotes_verified: 13 of 13",
      "acquisitions_paid_not_filed_taken_as_0",
      "shares_issued_proceeds_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
      "disposals_received_not_filed_taken_as_0"
     ],
     "inputs": {
-     "capex_to_revenue": 0.032,
-     "fade_years": 10,
-     "long_run_op_margin": 0.105,
+     "capex_to_revenue": 0.035,
+     "fade_years": 8,
+     "long_run_op_margin": 0.115,
      "op_margin": [
       0.18,
-      0.105,
-      0.112,
+      0.115,
+      0.115,
       0.115,
       0.115
      ],
-     "return_on_new_investment_long_run": 0.105,
+     "return_on_new_investment_long_run": 0.14,
      "rev_growth": [
-      0.438,
-      -0.01,
-      0.01,
-      0.025,
+      0.43,
+      0.05,
+      0.03,
+      0.03,
       0.03
      ],
-     "terminal_growth": 0.025
+     "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "year 1 growth 0.5426 and margin 0.4937, margin 0.1465 (persist), growth 0.0375, terminal RONIC 0.0775 (equity return r 0.0939), F 10",
+    "old_defaults_inputs": "year 1 growth 0.5426 and margin 0.4937, margin 0.1465 (persist), growth 0.0375, terminal RONIC 0.0948 (equity return r 0.1177), F 10",
     "prior_read_claims": {
-     "dropped_unsupported": 4,
-     "kept": 105
+     "dropped_unsupported": 5,
+     "kept": 83
     },
     "ranges": {
      "long_run_op_margin": [
-      0.08,
-      0.13
+      0.09,
+      0.14
      ],
      "rev_growth_y3": [
-      -0.04,
-      0.05
+      -0.03,
+      0.07
      ],
      "terminal_growth": [
-      0.015,
-      0.035
+      0.02,
+      0.0375
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 1.2226534273311416,
+      "beta_se": 0.0479203453437666,
+      "beta_used": 1.215669969170146,
+      "beta_used_unclamped": 1.215669969170146,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.9115600000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "KMT",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9775518942302754,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.11774352268616917,
+     "loading_adjusted": 0.9115600000000001,
+     "rf": 0.0484,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.13770801432918212,
+     "ke_low": 0.0977790310431562,
+     "values_high": {
+      "base": 29.963961449972803,
+      "bear": 24.015835183403624,
+      "bull": 38.10122741389919
+     },
+     "values_low": {
+      "base": 46.363087760354496,
+      "bear": 32.25524826152978,
+      "bull": 66.73379542350523
+     }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Pooled over those years: capital expenditure / revenue 0.0444; depreciation (without amortization of acquired intangibles) / revenue 0.0595."
+        "id": "P5",
+        "quote": "Capital spending expected to be approximately $85 million"
        },
        {
         "id": "REC",
-        "quote": "2026-06-30 | 0.0326 | 0.0607"
-       },
-       {
-        "id": "P4",
-        "quote": "\u2022Capital spending expected to be approximately $85 million"
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0444"
        }
       ],
-      "quotes_given": 3,
-      "why": "Although the 5-year pooled capex-to-revenue ratio was 4.44%, higher tungsten pass-through pricing expanded the revenue base without a proportional increase in physical plant spending, lowering the ratio to 3.26% in FY2026 and an implied ~2.5% under FY2027's $85 million capex guidance. Holding 3.2% across Years 1-5 blends FY2027's guided intensity with normalized equipment reinvestment in Years 2-5."
+      "quotes_given": 2,
+      "why": "Guided capex of about $85 million is about 2.5% of guided FY27 sales, below the pooled 4.4% because revenue jumped on price. I use 3.5% across years 1-5 to allow for capital needed for volume growth and for capitalized IT costs, which are amortized."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P1",
-        "quote": "With these strengths, we are able to sell products based on the value-added productivity we deliver to our customers, rather than competing solely on price."
+        "id": "P5",
+        "quote": "Confirms commitment of 16 to 19 percent adjusted EBITDA margin profile beyond FY27, assumes tungsten stays at current levels"
        }
       ],
       "quotes_given": 1,
-      "why": "A 10-year fade reflects Kennametal's durable materials science capabilities, application engineering, and value-based selling balanced against industrial cyclicality and raw-material supply exposure over a full cycle."
+      "why": "The margin normalisation is already largely modelled in years 2-5, so a moderate fade of 8 years to the long-run margin and growth is enough. Management says the profile holds beyond FY27 if tungsten stays at current levels."
      },
      "long_run_op_margin": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "2023-06-30 | $2,078.2 million | 0.0327 | 0.0926"
+        "id": "P5",
+        "quote": "the Company expects to be able to achieve adjusted EBITDA margin of 16 to 19 percent in a steady-state tungsten environment"
        },
        {
         "id": "REC",
-        "quote": "2024-06-30 | $2,046.9 million | -0.0151 | 0.0832"
-       },
-       {
-        "id": "P2",
-        "quote": "Operating income was $472.5 million, or 20.1 percent margin, in 2026 compared with $143.1 million, or 7.3 percent margin, in the prior year. The increase in operating income was driven by the favorable timing of raw material-related pricing compared to costs of approximately $316 million, non-raw material-related pricing and tariff surcharges in Metal Cutting, higher sales and production volumes and incremental year-over-year restructuring savings of approximately $27 million."
-       },
-       {
-        "id": "P1",
-        "quote": "While several of our competitors are divisions of larger corporations, our industry remains largely fragmented, containing several hundred fabricators, toolmakers and niche specialty coating businesses."
+        "quote": "2026-06-30 | $2,356.7 million | 0.1982 | 0.2005"
        }
       ],
-      "quotes_given": 4,
-      "why": "Over the long run, operating margin fades to 10.5%, sitting between Kennametal's pre-spike historical median operating margin (8.3%-9.3% across FY2022-FY2026 ex-spike and long-run history) and management's 16%-19% steady-state adjusted EBITDA margin target (~11%-14% GAAP EBIT margin). This credits permanent restructuring savings and value-added product mix while accounting for cyclical downturns and fragmented competition."
+      "quotes_given": 2,
+      "why": "A 16-19% adjusted EBITDA margin less depreciation and amortization of roughly 6% of revenue gives about 10-13% operating margin. That is above the 5-year median (about 9%), consistent with partial retention of the gap but depends on tungsten staying elevated."
      },
      "op_margin": {
       "quotes": [
        {
+        "id": "P5",
+        "quote": "Adjusted EPS is expected to be $5.00 - $6.00"
+       },
+       {
         "id": "P3",
-        "quote": "Operating income for the three months ended September 30, 2026 was $379.3 million compared to $37.6 million in the prior year quarter. The year-over-year increase of $341.7 million was driven by the favorable timing of raw material-related pricing compared to costs of approximately $323 million, non-raw material-related pricing and tariff income, higher sales and production volumes in Metal Cutting, an incremental benefit of approximately $4 million from an advanced manufacturing production credit under the Inflation Reduction Act within the Infrastructure segment, and incremental year-over-year restructuring savings of approximately $3 million."
-       },
-       {
-        "id": "P4",
-        "quote": "\u2022Adjusted EPS is expected to be $1.20 - $1.50"
-       },
-       {
-        "id": "P4",
-        "quote": "\u2022Adjusted EPS is expected to be $5.00 - $6.00"
-       },
-       {
-        "id": "P4",
-        "quote": "At the current elevated tungsten prices levels, which have increased eightfold since the 2023 Investor Day, the Company expects to be able to achieve adjusted EBITDA margin of 16 to 19 percent in a steady-state tungsten environment."
+        "quote": "favorable timing of raw material-related pricing compared to costs of approximately $316 million"
        }
       ],
-      "quotes_given": 4,
-      "why": "Year 1 (18.0%) reflects the combination of Q1's 49.4% margin ($379.3 million operating income, aided by $323 million of favorable price-cost timing), Q2's implied ~19% margin ($1.20-$1.50 adjusted EPS on $785-$815 million sales), and implied H2 margin compression under full-year $5.00-$6.00 adjusted EPS guidance as higher-cost tungsten inventory enters COGS. Years 2-5 settle at 10.5% to 11.5%, consistent with management's 16%-19% steady-state adjusted EBITDA margin target less ~4.5%-5.0% D&A on elevated revenue and minor restructuring."
+      "quotes_given": 2,
+      "why": "FY27 adjusted EPS guidance of $5.00-$6.00 with Q1 already at $3.48 implies a very weak second half, so year 1 is set at 18% before the timing benefit unwinds. From year 2 margins sit near the steady-state EBITDA profile less roughly 6% depreciation and amortization."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Base year: return on tangible capital 0.2646; tax rate 0.2404; total debt $685.3 million; cash counted as excess $95.8 million; net debt (debt less that cash) $589.5 million."
+        "quote": "Return on new investment at which growth adds no value"
        },
        {
-        "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0775."
+        "id": "P3",
+        "quote": "an increase in inventories of $593.4 million resulting largely from rising tungsten prices"
        }
       ],
       "quotes_given": 2,
-      "why": "FY2026's 26.46% return on tangible capital was distorted upward by $316 million of price-cost timing and excludes the subsequent $508 million Q1 FY2027 inventory build. On normalized ~10.5% operating margins and higher tungsten-driven working capital, long-run after-tax return on new tangible capital is estimated at 10.5%, a modest 275 bps spread over the 7.75% zero-value hurdle."
+      "why": "The base-year 26% return is inflated by the timing windfall, and higher tungsten prices raise the working capital needed for growth (inventories up $593.4 million in FY26). I assume a return well above the 9.5% no-value-added threshold but far below the base year."
      },
      "rev_growth": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Base year (the last filed fiscal year): ended 2026-06-30; base-year revenue $2,356.7 million."
+        "id": "P5",
+        "quote": "Sales expected to be $3.33 - $3.45 billion"
        },
        {
         "id": "P4",
-        "quote": "\u2022Sales expected to be $3.33 - $3.45 billion; foreign exchange anticipated to be neutral compared to the fiscal 2026"
-       },
-       {
-        "id": "P4",
-        "quote": "Over the past four years, the Company has demonstrated an ability to target growth opportunities in Aerospace & Defense, Hybrid / EV powertrains and power generation to sustainably capture market share."
+        "quote": "reflecting organic sales growth of 54 percent"
        }
       ],
-      "quotes_given": 3,
-      "why": "Year 1 reflects management's reiterated FY2027 sales outlook midpoint of $3.39 billion over FY2026's $2,356.7 million (+43.8%), driven by eightfold higher tungsten pass-through pricing and organic growth across end markets. Years 2-5 decelerate to -1.0% to +3.0% to balance underlying market-share gains in Aerospace & Defense, power generation, and Hybrid/EV powertrains against the risk of partial moderation from peak tungsten pricing."
+      "quotes_given": 2,
+      "why": "FY27 guidance of $3.33-$3.45 billion against $2,356.7 million implies about +44% at the midpoint, driven largely by pricing, so year 1 is set at 43%. After that growth drops to a low single-digit rate, since the price step-up is not repeated and the steady-state profile assumes unchanged tungsten."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Cost of equity r 0.0939; long-run nominal growth anchor g_anchor 0.0375."
+        "quote": "long-run nominal growth anchor g_anchor 0.0375"
        },
        {
-        "id": "P4",
-        "quote": "Over the past four years, the Company has demonstrated an ability to target growth opportunities in Aerospace & Defense, Hybrid / EV powertrains and power generation to sustainably capture market share."
+        "id": "P2",
+        "quote": "Our business has historically been cyclical and subject to significant effect from economic downturns."
        }
       ],
       "quotes_given": 2,
-      "why": "Terminal nominal growth of 2.5% sits below the 3.75% macro anchor because Kennametal's core industrial markets grew roughly flat in nominal dollars from FY2009 to FY2025, partially offset by secular growth in Aerospace & Defense and power generation."
+      "why": "A mature, cyclical tooling business with a fragmented market and exposure to ICE-related Transportation should grow slightly below the nominal anchor; 3% is used."
      }
     },
     "risks": [
      {
-      "bear_value": 0.065,
+      "bear_value": 0.08,
       "input_hit": "long_run_op_margin",
-      "risk": "A sharp reversal in tungsten prices reduces inventory net realizable value, triggers write-downs on the $1.62 billion inventory balance, and reverses pricing-led margin gains."
+      "risk": "Tungsten prices fall, the pricing-over-cost gap closes and the inventory built at high cost is written down, pushing margins back to historical levels"
      },
      {
-      "bear_value": 0.01,
-      "input_hit": "terminal_growth",
-      "risk": "Prolonged industrial, European vehicle, or mining/construction downturn combined with tariff disruptions depresses organic unit volumes and pricing power."
+      "bear_value": -0.05,
+      "input_hit": "rev_growth",
+      "risk": "Price-driven demand reverses after the tungsten step-up and a cyclical downturn hits sales"
      },
      {
-      "bear_value": 0.075,
+      "bear_value": 0.1,
       "input_hit": "return_on_new_investment_long_run",
-      "risk": "Persistent working capital absorption from China tungsten export controls and supplier prepayments depresses incremental returns on tangible capital to cost of capital."
-     },
-     {
-      "bear_value": 0.05,
-      "input_hit": "capex_to_revenue",
-      "risk": "Normalization of tungsten-inflated revenue combined with higher equipment and supply-chain diversification spending pushes capex back toward historical averages."
+      "risk": "Working-capital intensity at high tungsten prices and higher interest costs lower the return on new investment"
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.08,
+      "long_run_op_margin": 0.09,
       "rev_growth": [
-       0.388,
-       -0.060000000000000005,
-       -0.04,
-       -0.025,
-       -0.020000000000000004
+       0.37,
+       -0.009999999999999995,
+       -0.03,
+       -0.03,
+       -0.03
       ],
-      "terminal_growth": 0.015
+      "terminal_growth": 0.02
      },
      "bull": {
-      "long_run_op_margin": 0.13,
+      "long_run_op_margin": 0.14,
       "rev_growth": [
-       0.478,
-       0.03,
-       0.05,
-       0.065,
+       0.47,
+       0.09000000000000001,
+       0.07,
+       0.07,
        0.07
       ],
-      "terminal_growth": 0.035
+      "terminal_growth": 0.0375
      }
     },
     "situation": {
@@ -692,41 +754,41 @@
      "cyclical": "yes",
      "debt_level_representative": {
       "answer": "no",
-      "why": "After June 30, 2026, Kennametal drew its $500.0 million delayed-draw term loan to fund working capital, lifting long-term debt from $685.3 million to $1,094.1 million (plus $40.0 million of short-term borrowings) as of September 30, 2026."
+      "why": "The filed-record debt of $685.3 million predates the $500 million term loan draw, and long-term debt was $1,094,084 thousand at September 30, 2026, funded by the inventory build."
      },
-     "margin_position": "Operating margin surged to 20.05% in FY2026 and 49.4% in Q1 FY2027 largely because product pricing adjusted ahead of higher tungsten raw material costs flowing through cost of goods sold, creating massive temporary price-cost timing windfalls.",
+     "margin_position": "The base-year margin of 20.05% is far above the company's own history (5-year median about 9%). Most of the gain is a timing gap between selling prices set at high tungsten levels and the older, cheaper inventory being sold (about $316 million of $472.5 million operating income). Management itself frames a steady-state profile of 16-19% adjusted EBITDA margin, which is roughly 10-13% at the operating line after depreciation.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The FY2026 effective tax rate of 24.04% is consistent with 25.2% in FY2025 and 23.1% in Q1 FY2027, and management does not expect the One Big Beautiful Bill Act to have a material impact."
+      "why": "The 24.0% fiscal 2026 rate and 23.1% in the latest quarter are close to the 24.04% in the filed record and reflect a geographic mix the company can plausibly keep."
      },
-     "why": "Kennametal is a cyclical industrial manufacturer whose revenue oscillated between $1.84 billion and $2.84 billion from FY2009 to FY2025 with operating margins ranging from -13.52% to 15.22% before FY2026. FY2026's 20.05% operating margin is not representative because it included approximately $316 million of favorable raw material pricing-versus-cost timing, while FY2026 operating cash flow was negative $4.0 million due to a $593.4 million inventory outflow from rising tungsten prices. Moreover, FY2027 guidance implies revenue jumping roughly 44% to $3.33-$3.45 billion and H2 FY2027 earnings compressing sharply after Q1's $323 million timing benefit as higher-cost inventory flushes through cost of goods sold."
+     "why": "Fiscal 2026 operating income of $472.5 million included about $316 million of favorable raw-material pricing-versus-cost timing, which management calls timing, so it is not a durable run-rate. The first quarter of FY27 is even more extreme (49.4% operating margin), but the Q2 EPS guide of $1.20-$1.50 against Q1's $3.48 shows the benefit fading. I expect year 1 to stay high on the guided sales and EPS, then margins to normalise toward the steady-state EBITDA target, keeping part of the gap above the historical median as the base rates suggest."
     },
-    "value_at_old_defaults": 76.2642388315394,
+    "value_at_old_defaults": 56.711834995056506,
     "values": {
-     "base": 47.10374478462215,
-     "bear": 34.31022445426725,
-     "bull": 66.73383794386486
+     "base": 36.31102404275931,
+     "bear": 27.3905123152557,
+     "bull": 48.72729070108837
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": 76.2642388315394,
-  "value_at_old_defaults_quoted": 76.2642388315394,
-  "version": "decided.v3.1 2026-11-20 WO_NC10a"
+  "value_at_old_defaults": 56.711834995056506,
+  "value_at_old_defaults_quoted": 56.711834995056506,
+  "version": "decided.v3.6 2026-12-17 DA3"
  },
- "equity_value": 3730504438.5943584,
+ "equity_value": 2922193303.350315,
  "family": "operating",
- "far_from_price": true,
+ "far_from_price": false,
  "filed_shares": 77424000.0,
  "flags": [
-  "Kennametal issued $300.0 million of 5.800% Senior Unsecured Notes and funded a tender offer that repurchased $209.4 million of its $300.0 million 4.625 percent Senior Unsecured Notes.",
-  "Kennametal fully redeemed the remaining balance of its 4.625 percent Senior Unsecured Notes for $91.0 million including a redemption premium.",
-  "Kennametal entered into a new $500.0 million delayed-draw three-year term loan and amended its Credit Agreement to increase aggregate commitments by $200.0 million."
+  "In May 2026 Kennametal refinanced its debt. It issued $300.0 million of 5.800% Senior Unsecured Notes due 2036 and used the proceeds to tender for $209.4 million of its 2028 Notes. It also set up a $500.0 million delayed-draw term loan. The remaining 2028 Notes were redeemed on July 1, 2026 for $91.0 million. The quarter's cash flow statement shows term debt borrowings of 500,000 and repayments of 90,616 (table in thousands).",
+  "In the quarter ended September 30, 2026 Kennametal recorded an impairment of $5.0 million on an equity investment and a charge of $0.6 million for impairment of property.",
+  "On November 4, 2026 the company published its fiscal 2027 first-quarter results. It reiterated full-year sales guidance and raised full-year adjusted EPS guidance to a range of $5.00 - $6.00."
  ],
  "in_code_book": false,
- "ke": 0.09385790959444751,
+ "ke": 0.11774352268616917,
  "market_cap_at_publish": 1848877819,
- "model": "gemini-4-hydrogen-high",
+ "model": "claude-sonnet-5-5",
  "news": [
   {
    "day": "2026-12-16",
@@ -834,12 +896,21 @@
  "pending_offer": null,
  "price_at_publish": 24.0,
  "qwen_book": null,
- "rate_band_verdicts": null,
+ "rate_band_verdicts": {
+  "high": "BUY",
+  "low": "BUY"
+ },
+ "reading": {
+  "date": "2026-12-17T12:10:17Z",
+  "model": "gemini-4-hydrogen-high via agy",
+  "reused": false,
+  "run_dir": "cache/m3m/runs/KMT_20261217T121017Z_12df0db55eea_1"
+ },
  "release_truncated": [],
- "screener_commit": "1c6396ca5d60cb0d335576b3f6eb8abbb9c871dd",
+ "screener_commit": "691fb16b17290df53e6cdd49e01ccd146d9af5fc",
  "seed_base": {
-  "1000": 49.261837944101714,
-  "3000": 47.10374478462215
+  "1000": 39.17444049925132,
+  "3000": 36.31102404275931
  },
  "seeds_agree": true,
  "share_unit_note": null,
@@ -847,8 +918,8 @@
  "tasks": {
   "business_model": [
    {
-    "basis": "Stated directly in the 10-K Item 1 Business overview.",
-    "claim": "Kennametal develops and manufactures standard and custom metal cutting tooling, specialized wear components, ceramics, super-hard materials, and metallurgical powders.",
+    "basis": "stated in the 10-K Item 1 business description",
+    "claim": "Kennametal makes and sells metal cutting tooling and wear-resistant components built on tungsten carbide and related materials, plus metallurgical powders.",
     "facts": [
      "P1"
     ],
@@ -858,81 +929,178 @@
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 10-K Item 1 Business overview.",
-    "claim": "Kennametal sells to manufacturers and equipment-intensive operators across the General Engineering, Transportation, Earthworks, Energy, and Aerospace & Defense end markets.",
+    "basis": "stated in the 10-K Item 1 business description",
+    "claim": "Customers are manufacturers and equipment-intensive operators in five end markets: General Engineering, Transportation, Earthworks, Energy and Aerospace & Defense.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "End users of the Company's metal cutting products include manufacturers engaged in a diverse array of industries including: transportation vehicles and components, machine tools and light and heavy machinery; airframe and aerospace components; and energy-related components for the oil and gas industry, as well as power generation.",
-     "The Company\u2019s wear and metallurgical powders are used by producers and suppliers in equipment-intensive operations such as road construction, mining, quarrying, oil and gas exploration, refining, production and supply, and for aerospace and defense."
+     "helps customers across the General Engineering, Transportation, Earthworks, Energy and Aerospace & Defense end markets build their products with precision and efficiency."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K Item 1 International Operations section and the 8-K Q1 fiscal 2027 segment data table.",
-    "claim": "In 2026, Kennametal generated 57 percent of consolidated sales outside the U.S., and in the fiscal 2027 first quarter it recorded sales of $436,539 in the Americas, 204,512 in EMEA, and 127,142 in Asia Pacific (table in thousands).",
+    "basis": "stated in P1 (segment descriptions) and P4 (segment sales table)",
+    "claim": "The company reports two segments. Metal Cutting sells tooling for milling, hole making, turning and threading. Infrastructure sells engineered carbide and ceramic components, earth cutting tools and powders. In the September 2026 quarter the two were similar in size, at 398,155 and 370,038 of sales (table in thousands).",
     "facts": [
      "P1",
      "P4"
     ],
     "quotes": [
-     "During 2026, we generated 57 percent of our consolidated sales in markets outside of the United States of America (U.S.), with principal international operations in Western Europe, China and India.",
-     "Americas | $436,539 | $247,597",
-     "EMEA | 204,512 | 153,284",
-     "Asia Pacific | 127,142 | 97,093"
+     "Kennametal operates in two segments: Metal Cutting and Infrastructure."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 10-K Item 1 and 10-Q Item 2 MD&A segment disclosures.",
-    "claim": "Kennametal organizes its operations into Metal Cutting and Infrastructure as reportable operating segments, while reporting unallocated corporate expenses in Corporate.",
+    "basis": "stated in the 10-K Item 1 and Item 1A",
+    "claim": "The company sells globally. 57 percent of fiscal 2026 sales came from outside the U.S., mainly Western Europe, China and India. This brings currency, tariff and trade-barrier exposure.",
     "facts": [
      "P1",
-     "P2",
+     "P2"
+    ],
+    "quotes": [
+     "During 2026, we generated 57 percent of our consolidated sales in markets outside of the United States of America (U.S.)"
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "stated in the 10-Q MD&A; the price versus volume split is not given",
+    "claim": "Revenue grew very fast recently. Quarterly sales were $768.2 million, up 54 percent from $498.0 million, and all of the growth was organic. The company attributes much of the growth to pricing, with volume and share gains also cited in some end markets.",
+    "facts": [
+     "P4",
+     "F2"
+    ],
+    "quotes": [
+     "Our sales of $768.2 million for the three months ended September 30, 2026 increased 54 percent from $498.0 million in the prior year quarter, reflecting organic sales growth of 54 percent."
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "stated in P1 and P3",
+    "claim": "Tungsten is the key input cost. Supply is concentrated in China and prices have risen. The company says it has offset this through price increases on its products, supplier diversification and inventory management, and it also recycles tungsten internally.",
+    "facts": [
+     "P1",
      "P3"
     ],
     "quotes": [
-     "Kennametal operates in two segments: Metal Cutting and Infrastructure.",
-     "We do not allocate certain corporate expenses related to executive retirement plans, our Board of Directors, strategic initiatives, and certain other costs and report them in Corporate."
+     "In particular, the global tungsten market remains susceptible to supply constraints and price volatility due to the concentration of mining and processing capacity in China.",
+     "We have been able to mitigate these impacts through price increases on our products, supplier diversification and inventory management initiatives."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 10-K Item 1 and Item 7 MD&A and the 8-K Q1 fiscal 2027 earnings release.",
-    "claim": "The Metal Cutting segment sells tooling and metal cutting services through direct sales, distributors, integrated suppliers, and digital channels, generating $1,397.4 million in sales and a 14.0 percent operating margin in 2026 and $398 million in sales and a 29.7 percent operating margin in the fiscal 2027 first quarter.",
+    "basis": "stated in the 10-Q MD&A, with a related statement in the earnings release",
+    "claim": "Profit swings are driven mainly by the timing of raw-material pricing relative to cost. This timing was worth about $323 million of the year-over-year rise in September-quarter operating income, to $379.3 million from $37.6 million.",
     "facts": [
-     "P1",
-     "P2",
+     "P4",
+     "F2"
+    ],
+    "quotes": [
+     "driven by the favorable timing of raw material-related pricing compared to costs of approximately $323 million"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-Q segment tables and the earnings release",
+    "claim": "Infrastructure carries most of the raw-material pricing benefit. Its quarterly operating income was 261,723 (table in thousands), and about $258 million of its increase came from raw-material pricing timing. Its operating margin was 70.7%, against 29.7% for Metal Cutting.",
+    "facts": [
+     "P4",
+     "P5"
+    ],
+    "quotes": [
+     "The increase in operating income was driven by the favorable timing of raw material-related pricing compared to costs of approximately $258 million"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "figures from the income statement; the refund treatment is stated in the 10-Q MD&A",
+    "claim": "On the income statement, cost of goods sold fell to 254,622 from 343,424 while sales rose, so gross profit reached 513,571 (table in thousands). Part of the cost reduction came from tariff refunds.",
+    "facts": [
+     "F2",
      "P4"
     ],
     "quotes": [
-     "Metal Cutting markets its products under the Kennametal\u00ae, WIDIA\u00ae, WIDIA Hanita\u00ae and WIDIA GTD\u00ae brands through its direct sales force, a network of independent and national distributors, integrated supplier channels and digitally.",
-     "In 2026, Metal Cutting sales of $1,397.4 million increased by $177.7 million, or 15 percent, from 2025.",
-     "Metal Cutting operating margin in 2026 was 14.0 percent compared to 7.1 percent in the prior year.",
-     "Operating income was $118 million, or 29.7 percent margin, compared to $22 million, or 6.9 percent margin, in the prior year quarter."
+     "The benefit associated with tariff refunds received during the three months ended September 30, 2026 was recognized as a reduction of cost of goods sold."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 10-K Item 1 and Item 7 MD&A and the 8-K Q1 fiscal 2027 earnings release.",
-    "claim": "The Infrastructure segment sells engineered tungsten carbide and ceramic components, earth cutting tools, and metallurgical powders via direct sales and distributors, generating $959.3 million in sales and a 29.2 percent operating margin in 2026 and $370 million in sales and a 70.7 percent operating margin in the fiscal 2027 first quarter.",
+    "basis": "figures from the income statement; drivers stated in the 10-Q MD&A",
+    "claim": "Other operating costs rose but are small beside gross profit. Operating expense was 126,814 against 113,028 (table in thousands). The company cites tariffs, general inflation and higher compensation as offsets, and restructuring savings of about $3 million as a help.",
     "facts": [
-     "P1",
-     "P2",
+     "F2",
      "P4"
     ],
     "quotes": [
-     "Infrastructure markets its products primarily under the Kennametal\u00ae brand and sells through a direct sales force as well as through distributors.",
-     "In 2026, Infrastructure sales of $959.3 million increased by $212.1 million, or 28 percent, from 2025.",
-     "Infrastructure operating margin in 2026 was 29.2 percent compared to 7.8 percent in the prior year.",
-     "Infrastructure sales of $370 million increased 98 percent from $187 million in the prior year quarter, reflecting organic sales growth of 97 percent and a favorable currency exchange effect of 1 percent."
+     "These factors were partially offset by tariffs and general inflation, higher compensation costs, an impairment of an equity investment of approximately $5 million and a charge of approximately $5 million related to the write-off of certain fixed assets in the current quarter."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 10-K Item 1 Competition section.",
-    "claim": "Kennametal competes on application expertise, product innovation, quality, and brand recognition rather than solely on price, enabling value-based selling.",
+    "basis": "figures from the balance sheet and cash flow statement; cause stated in the earnings release",
+    "claim": "The tungsten price rise ties up cash. Inventories rose to 1,615,986 from 1,108,450 over the quarter, and operating cash flow was negative at (201,259) (table in thousands). Management blames higher inventory values and supplier advance payments.",
+    "facts": [
+     "F1",
+     "F3",
+     "P5"
+    ],
+    "quotes": [
+     "including increased inventory values resulting from unprecedented tungsten price increases"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "figures from the statements; cause stated in the 10-Q MD&A; the link to inventory funding is inferred from the timing",
+    "claim": "The working-capital need is funded with debt, which raises financing cost. Term debt borrowings were 500,000 (table in thousands), long-term debt rose to 1,094,084 from 685,280, and quarterly interest expense was $11.5 million against $6.2 million.",
+    "facts": [
+     "F1",
+     "F3",
+     "P4"
+    ],
+    "quotes": [
+     "The increase is primarily due to the addition of the $500.0 million variable-rate Term Loan and the replacement of the Company's 4.625% Senior Unsecured Notes due fiscal 2028 with 5.800% Senior Unsecured Notes due fiscal 2036 as part of the May 2026 refinancing transactions."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K Item 1",
+    "claim": "Sales are seasonally weaker in the first and second fiscal quarters because of summer road construction patterns and customer shutdowns.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "holiday shutdowns that affect our sales levels during the first and second quarters of our fiscal year"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the earnings release (outlook); the margin contrast is inferred by comparing the guided margin with the reported operating margin",
+    "claim": "The company guides to continued high sales next quarter and for fiscal 2027, but says that with tungsten at steady-state levels it expects a 16 to 19 percent adjusted EBITDA margin. That is well below the current quarter's 49.4 percent operating margin.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Sales expected to be $3.33 - $3.45 billion; foreign exchange anticipated to be neutral compared to the fiscal 2026",
+     "In a steady-state tungsten environment, we expect to deliver a 16 to 19 percent adjusted EBITDA margin profile while generating strong free operating cash flow and attractive returns on invested capital."
+    ],
+    "support": "number_not_found"
+   }
+  ],
+  "competitive_position": [
+   {
+    "basis": "stated in the 10-K Item 1 business description; this is the company's own characterisation, not independent evidence",
+    "claim": "Kennametal describes itself as a long-established global industrial technology leader built on tungsten carbide and materials-science expertise. It serves five end markets through two segments, Metal Cutting and Infrastructure.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "With more than 85 years of materials expertise, Kennametal Inc. (the Company) is a global industrial technology leader, that helps customers across the General Engineering, Transportation, Earthworks, Energy and Aerospace & Defense end markets build their products with precision and efficiency."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K Item 1 competition section",
+    "claim": "Management says its edge rests on application expertise, product innovation, quality and brand, and that it sells on delivered productivity rather than on price alone.",
     "facts": [
      "P1"
     ],
@@ -943,160 +1111,142 @@
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 10-K Item 7 MD&A, 10-Q Item 2 MD&A, and 8-K Q1 fiscal 2027 earnings release.",
-    "claim": "Consolidated sales rose 20 percent to $2,356.7 million in 2026 on 19 percent organic growth and 2 percent favorable foreign exchange (offset by a 1 percent divestiture effect), and rose 54 percent to $768.2 million in the fiscal 2027 first quarter on 54 percent organic growth.",
+    "basis": "stated in the 10-K Item 1 and Item 1A",
+    "claim": "The industry is fragmented, with several large global competitors and many small niche players. The company's risk factors note that some competitors are larger and may be less leveraged.",
     "facts": [
-     "P2",
-     "P3",
-     "P4"
+     "P1",
+     "P2"
     ],
     "quotes": [
-     "Sales of $2,356.7 million in 2026 increased 20 percent from $1,966.8 million in 2025, reflecting organic sales growth of 19 percent and a favorable foreign currency exchange effect of 2 percent, partially offset by a divestiture effect of 1 percent.",
+     "While several of our competitors are divisions of larger corporations, our industry remains largely fragmented, containing several hundred fabricators, toolmakers and niche specialty coating businesses.",
+     "Some of our competitors are larger than we are and may have greater access to financial resources or be less leveraged than us."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-Q MD&A, repeated in the earnings release",
+    "claim": "In the quarter ended September 30, 2026, sales rose sharply year over year, and the company reports all of the growth as organic.",
+    "facts": [
+     "P4",
+     "P5"
+    ],
+    "quotes": [
      "Our sales of $768.2 million for the three months ended September 30, 2026 increased 54 percent from $498.0 million in the prior year quarter, reflecting organic sales growth of 54 percent."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K Item 7 MD&A and 10-Q Item 2 MD&A segment discussions.",
-    "claim": "Revenue is driven by raw material-related pricing, non-raw material-related pricing, tariff surcharges, indirect channel demand in General Engineering, Aerospace & Defense build rates and strategic focus, data center power generation in Energy, and mining and construction demand in Earthworks.",
+    "basis": "stated in the 10-Q and 10-K MD&A; 'fastest' is inferred from the end-market growth table",
+    "claim": "Sales grew in every end market and region in the quarter, and Energy and Earthworks grew fastest. Management cites pricing, share gains and strategic-focus areas such as aerospace & defense and power generation. The share-gain wording is limited to General Engineering and, in the 10-K, Earthworks.",
     "facts": [
-     "P2",
-     "P3"
+     "P3",
+     "P4"
     ],
     "quotes": [
-     "Sales in the Americas increased primarily due to pricing and indirect channel demand within General Engineering, data center power generation initiatives in Energy, and improving build rates in Aerospace & Defense.",
-     "Earthworks end market sales increased as a result of pricing, share gains in mining and construction, and higher demand in construction from availability of material.",
-     "Transportation end market sales increased primarily due to pricing, partially offset by weaker vehicle production, particularly in EMEA."
-    ],
-    "support": "quote_not_found"
-   },
-   {
-    "basis": "Stated directly in the 10-K Item 1 Seasonality and Backlog sections.",
-    "claim": "First- and second-quarter sales are affected by seasonal road construction, customer plant vacation shutdowns, and holiday shutdowns, and standard-order backlog is generally not significant.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "Our business is affected by seasonal variations to varying degrees by summer road construction, traditional summer vacation shutdowns of customers\u2019 plants and holiday shutdowns that affect our sales levels during the first and second quarters of our fiscal year.",
-     "Our backlog of standard orders generally is not significant to our operations."
+     "General Engineering end market sales increased primarily due to pricing and share gain within the indirect channel.",
+     "Earthworks end market sales increased as a result of pricing, share gains in mining and construction, and higher demand in construction from availability of material."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 10-K Item 1 Raw Materials and Supplies and Item 7 MD&A.",
-    "claim": "Kennametal's primary raw materials are tungsten ore concentrates, scrap carbide, cobalt, and steel bars and forgings, leaving its cost structure exposed to tungsten price volatility and supply concentration in China.",
+    "basis": "stated in the 10-Q MD&A; the 'transitory' reading is inferred from the word 'timing'",
+    "claim": "The jump in quarterly profit was driven mainly by the favorable timing of raw-material pricing against costs, not only by structural share or cost gains. That timing effect was most of the operating income increase. The 10-K shows the same pattern for fiscal 2026.",
     "facts": [
-     "P1",
-     "P2",
-     "P3"
+     "P4",
+     "P3",
+     "P5"
     ],
     "quotes": [
-     "Our major metallurgical raw materials consist of tungsten ore concentrates and scrap carbide, which are used to make tungsten oxide, as well as compounds and secondary materials such as cobalt.",
+     "The year-over-year increase of $341.7 million was driven by the favorable timing of raw material-related pricing compared to costs of approximately $323 million"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-Q MD&A",
+    "claim": "Margins in the quarter were far above the prior year. Gross margin was 66.9 percent against 31.0 percent, and the Infrastructure segment's operating margin was 70.7 percent against 29.7 percent for Metal Cutting.",
+    "facts": [
+     "P4",
+     "P5"
+    ],
+    "quotes": [
+     "Gross profit margin for the three months ended September 30, 2026 was 66.9 percent, as compared to 31.0 percent in the prior year quarter.",
+     "The Metal Cutting and Infrastructure segments had operating margins of 29.7 percent and 70.7 percent, respectively, for the three months ended September 30, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the earnings release; the assumption about tungsten is stated there",
+    "claim": "Management expects to hold a 16 to 19 percent adjusted EBITDA margin in a steady-state tungsten environment, which it says assumes tungsten stays at current levels. It says tungsten prices have risen eightfold since the 2023 Investor Day.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "In a steady-state tungsten environment, we expect to deliver a 16 to 19 percent adjusted EBITDA margin profile while generating strong free operating cash flow and attractive returns on invested capital.",
+     "At the current elevated tungsten prices levels, which have increased eightfold since the 2023 Investor Day, the Company expects to be able to achieve adjusted EBITDA margin of 16 to 19 percent in a steady-state tungsten environment."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K Item 1 and Item 1A",
+    "claim": "Tungsten supply is a named threat. Supply and processing are concentrated in China, export controls have raised uncertainty and prices, and costs may not be fully passed on. The company partly offsets this with long-term supply agreements and internal tungsten recycling.",
+    "facts": [
+     "P1",
+     "P2"
+    ],
+    "quotes": [
      "In particular, the global tungsten market remains susceptible to supply constraints and price volatility due to the concentration of mining and processing capacity in China.",
      "Additionally, our internal tungsten recycling capability provides us access to additional sources of tungsten, and therefore, helps to mitigate our reliance on third parties."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 10-K Item 7 MD&A, 10-Q Item 2 MD&A, and 8-K Q1 fiscal 2027 earnings release.",
-    "claim": "Favorable timing of raw material-related pricing compared to costs boosted operating income by approximately $316 million in 2026 and $323 million in the fiscal 2027 first quarter, while rising tungsten prices increased working capital requirements and drove negative $201 million in operating cash flow.",
+    "basis": "stated in the balance sheet, cash flow statement, 10-Q MD&A and earnings release",
+    "claim": "Higher tungsten prices have pulled cash into inventory and supplier prepayments. Operating cash flow was negative in the quarter despite large profit. The company also warns that a drop in raw-material costs could force inventory write-downs.",
     "facts": [
-     "P2",
-     "P3",
-     "P4"
+     "F1",
+     "F3",
+     "P4",
+     "P5"
     ],
     "quotes": [
-     "The increase in operating income was driven by the favorable timing of raw material-related pricing compared to costs of approximately $316 million, non-raw material-related pricing and tariff surcharges in Metal Cutting, higher sales and production volumes and incremental year-over-year restructuring savings of approximately $27 million.",
      "The decline was driven primarily by working capital requirements, including increased inventory values resulting from unprecedented tungsten price increases, as well as advance payments made to certain suppliers to secure raw material supply.",
      "In addition, significant declines in raw material costs could reduce the net realizable value of our inventory, potentially requiring write-downs."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 10-K Item 7 MD&A, 10-Q Item 2 MD&A, and 8-K Q1 fiscal 2027 earnings release.",
-    "claim": "Operating costs are moved by compensation, general inflation, tariffs (partially offset by tariff refunds reducing cost of goods sold), research and development spending ($43.2 million in 2026 and $11.0 million in the fiscal 2027 first quarter), and restructuring savings ($27 million in 2026 and $3 million in the fiscal 2027 first quarter).",
+    "basis": "stated in the balance sheet, cash flow statement and 10-Q MD&A; the link to competitor leverage is inferred",
+    "claim": "The company took on more debt in the quarter, and interest expense rose. This matters because the 10-K names less-leveraged competitors as a risk.",
+    "facts": [
+     "F1",
+     "F3",
+     "P4",
+     "P2"
+    ],
+    "quotes": [
+     "Interest expense for the three months ended September 30, 2026 increased to $11.5 million compared to $6.2 million for the three months ended September 30, 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-Q MD&A and the 10-K Item 1A",
+    "claim": "Tariffs and trade policy cut both ways. Tariff income and refunds helped quarterly results, while tariffs and trade barriers remain a named risk to demand and raw-material costs.",
     "facts": [
      "P2",
-     "P3",
      "P4"
     ],
     "quotes": [
-     "These factors were partially offset by higher compensation costs, tariffs and general inflation, and fewer insurance proceeds received within Infrastructure during 2026.",
      "The benefit associated with tariff refunds received during the three months ended September 30, 2026 was recognized as a reduction of cost of goods sold.",
-     "Research and development expenses included in operating expense totaled $43.2 million and $44.4 million for 2026 and 2025, respectively.",
-     "Research and development expenses included in operating expense totaled $11.0 million and $10.6 million for the three months ended September 30, 2026 and 2025, respectively."
+     "Uncertainties with respect to tariffs, trade agreements or any potential trade wars could negatively affect the global economy and demand for our products and could have a material adverse effect on our financial condition, results of operations and cash flows."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 10-K Item 1 Human Capital Resources section.",
-    "claim": "Kennametal employed 8,073 people as of June 30, 2026, including approximately 2,500 in the U.S., 5,600 internationally (principally Germany, India, and China), and 2,100 represented by labor unions.",
+    "basis": "stated in the 10-K Item 1 and Item 1A",
+    "claim": "A large share of sales comes from outside the U.S., which spreads demand risk across regions. It also exposes the company to currency, trade, tax and political risks.",
     "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "We employed 8,073 people, including approximately 8,050 full-time employees, as of June 30, 2026.",
-     "Approximately 2,500 employees were located in the U.S. and 5,600 were located in other parts of the world, principally Germany, India and China.",
-     "As of June 30, 2026, approximately 2,100 of our employees were represented by labor unions."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 10-Q Item 2 MD&A and condensed consolidated statements of income.",
-    "claim": "Below operating income, financing costs increased as interest expense rose to $11.5 million in the three months ended September 30, 2026 following the May 2026 debt refinancing, while foreign currency transactions and Bolivian exchange rate movements shifted other expense (income), net to $11.1 million of expense.",
-    "facts": [
-     "F2",
-     "P3"
-    ],
-    "quotes": [
-     "Interest expense for the three months ended September 30, 2026 increased to $11.5 million compared to $6.2 million for the three months ended September 30, 2025.",
-     "The increase is primarily due to the addition of the $500.0 million variable-rate Term Loan and the replacement of the Company's 4.625% Senior Unsecured Notes due fiscal 2028 with 5.800% Senior Unsecured Notes due fiscal 2036 as part of the May 2026 refinancing transactions.",
-     "Other expense, net for the three months ended September 30, 2026 was $11.1 million compared to other income, net of $2.3 million during the three months ended September 30, 2025."
-    ],
-    "support": "supported"
-   }
-  ],
-  "competitive_position": [
-   {
-    "basis": "stated in the cited item",
-    "claim": "Kennametal maintains a competitive position in major markets worldwide as a leading producer of metal cutting tooling, specialty wear-resistant components, ceramics, earth cutting tools, and advanced metallurgical powders.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "As one of the world\u2019s leading producers of tooling and metal cutting products, specialty wear-resistant components and ceramics, earth cutting tools and advanced metallurgical powders, we maintain a competitive position in major markets worldwide."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "The company differentiates itself through application expertise, product innovation, performance, quality, and brand recognition, allowing it to sell on value-added productivity rather than price alone.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "The principal competitive differentiators in our businesses include customer focused support and application expertise, custom and standard product innovation, product performance and quality, and our brand recognition.",
-     "With these strengths, we are able to sell products based on the value-added productivity we deliver to our customers, rather than competing solely on price."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Kennametal holds material patents and trademarks and supplies cemented tungsten carbide components and coated wear-resistant solutions to smaller niche toolmakers and larger corporations.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "Many of our competitors operate relatively small facilities, producing a limited selection of tools while buying cemented tungsten carbide components from original producers of cemented tungsten carbide products, including Kennametal.",
-     "We hold a number of patents and trademarks which, in the aggregate, are material to the operation of our businesses."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "During 2026, Kennametal generated 57 percent of consolidated sales outside the U.S., with principal international operations in Western Europe, China, and India.",
-    "facts": [
-     "P1"
+     "P1",
+     "P2"
     ],
     "quotes": [
      "During 2026, we generated 57 percent of our consolidated sales in markets outside of the United States of America (U.S.), with principal international operations in Western Europe, China and India."
@@ -1104,593 +1254,306 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item",
-    "claim": "Kennametal operates an internal tungsten recycling capability that provides additional tungsten supply and mitigates reliance on third parties.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "Additionally, our internal tungsten recycling capability provides us access to additional sources of tungsten, and therefore, helps to mitigate our reliance on third parties."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Kennametal supports product and process innovation with a stage-gate R&D framework and strategic digital partnerships, recording R&D expenses of $43.2 million in 2026 and $11.0 million in the latest quarter.",
-    "facts": [
-     "P1",
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "We use a disciplined framework, and have established \u201cstage-gates,\u201d or sequential tests to remove inefficiencies and accelerate commercial success.",
-     "Research and development expenses included in operating expense totaled $43.2 million and $44.4 million for 2026 and 2025, respectively.",
-     "Research and development expenses included in operating expense totaled $11.0 million and $10.6 million for the three months ended September 30, 2026 and 2025, respectively."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "In 2026, operating income rose to $472.5 million at a 20.1 percent margin from $143.1 million and 7.3 percent in 2025, supported by approximately $316 million in favorable timing of raw material-related pricing relative to costs and non-raw material pricing and tariff surcharges.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Operating income was $472.5 million, or 20.1 percent margin, in 2026 compared with $143.1 million, or 7.3 percent margin, in the prior year.",
-     "The increase in operating income was driven by the favorable timing of raw material-related pricing compared to costs of approximately $316 million, non-raw material-related pricing and tariff surcharges in Metal Cutting, higher sales and production volumes and incremental year-over-year restructuring savings of approximately $27 million."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Recent quarterly sales increased 54 percent organically to $768.2 million as operating margin expanded to 49.4 percent from 7.5 percent, driven largely by approximately $323 million in favorable raw material-related pricing timing.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Our sales of $768.2 million for the three months ended September 30, 2026 increased 54 percent from $498.0 million in the prior year quarter, reflecting organic sales growth of 54 percent.",
-     "Operating margin for the three months ended September 30, 2026 was 49.4 percent compared to 7.5 percent in the prior year quarter.",
-     "The year-over-year increase of $341.7 million was driven by the favorable timing of raw material-related pricing compared to costs of approximately $323 million, non-raw material-related pricing and tariff income, higher sales and production volumes in Metal Cutting, an incremental benefit of approximately $4 million from an advanced manufacturing production credit under the Inflation Reduction Act within the Infrastructure segment, and incremental year-over-year restructuring savings of approximately $3 million."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Kennametal reported market share gains in Earthworks mining and construction, General Engineering indirect channels, Aerospace & Defense, Hybrid / EV powertrains, and power generation.",
+    "basis": "risk stated in 10-K Item 1A; the growth targets are stated in the earnings release",
+    "claim": "Transportation demand carries a structural risk from the shift away from internal combustion engines. Management points to Hybrid/EV powertrains and power generation among its growth targets.",
     "facts": [
      "P2",
-     "P3",
-     "P4"
+     "P5"
     ],
     "quotes": [
-     "Earthworks end market sales increased as a result of pricing, share gains in mining and construction, and higher demand in construction from availability of material.",
-     "General Engineering end market sales increased primarily due to pricing and share gain within the indirect channel.",
+     "As a result of breakthrough technologies, changing consumer preferences or regulations designed to limit or reduce greenhouse gas emissions from the use of fossil fuels in transportation, demand for our products could be negatively affected.",
      "Over the past four years, the Company has demonstrated an ability to target growth opportunities in Aerospace & Defense, Hybrid / EV powertrains and power generation to sustainably capture market share."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item",
-    "claim": "Management expects to achieve a 16 to 19 percent adjusted EBITDA margin in a steady-state tungsten environment despite elevated tungsten prices since the 2023 Investor Day.",
+    "basis": "stated in the 10-K Item 1A",
+    "claim": "The company also names hard-metal health regulation, environmental liability and customer-industry regulation (mining, drilling, fossil fuels) as threats that could raise costs or reduce demand.",
     "facts": [
-     "P4"
+     "P2"
     ],
     "quotes": [
-     "At the current elevated tungsten prices levels, which have increased eightfold since the 2023 Investor Day, the Company expects to be able to achieve adjusted EBITDA margin of 16 to 19 percent in a steady-state tungsten environment."
+     "Future studies on the health effects of hard metals may result in our products being classified as hazardous to human health, which could lead to new regulations in countries in which we operate that may restrict or prohibit the use of, and/or exposure to, hard metal dust."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item",
-    "claim": "Kennametal faces competition across all product lines from several large global competitors, divisions of larger corporations, and several hundred smaller niche fabricators, toolmakers, and specialty coating businesses.",
+    "basis": "guidance stated in the earnings release; first-quarter EPS of $3.48 stated in the 10-Q MD&A; the reading that the timing benefit is fading is inferred",
+    "claim": "Company guidance for the second quarter implies a lower adjusted EPS than the first quarter's reported EPS. The full-year adjusted EPS guidance was raised.",
     "facts": [
-     "P1",
+     "P5",
      "P4"
     ],
     "quotes": [
-     "We actively compete in the sale of all our products with several large global competitors and with many smaller niche businesses offering various capabilities to customers around the world.",
-     "While several of our competitors are divisions of larger corporations, our industry remains largely fragmented, containing several hundred fabricators, toolmakers and niche specialty coating businesses."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Concentrated tungsten mining and processing capacity in China, recent export controls, and tightening global supply create raw material availability and price volatility risks that could hurt margins, operations, liquidity, and asset values.",
-    "facts": [
-     "P1",
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "In particular, the global tungsten market remains susceptible to supply constraints and price volatility due to the concentration of mining and processing capacity in China.",
-     "Recent export controls and other market factors have increased uncertainty regarding the availability and cost of tungsten products in international markets and have contributed to higher tungsten prices.",
-     "Continued volatility in commodity pricing, foreign exchange rates and supply availability could adversely affect our margins, operations and liquidity and may increase the risk of future impairment charges, including goodwill and other intangible assets."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Inventories expanded to 1,615,986 (table in thousands) from 1,108,450 (table in thousands) between June and September 2026 amid rising tungsten prices, contributing to negative operating cash flow and exposing Kennametal to inventory write-downs if raw material costs fall sharply.",
-    "facts": [
-     "F1",
-     "P2",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "Inventories (Note 9) | 1,615,986 | 1,108,450",
-     "In addition, significant declines in raw material costs could reduce the net realizable value of our inventory, potentially requiring write-downs.",
-     "The decline was driven primarily by working capital requirements, including increased inventory values resulting from unprecedented tungsten price increases, as well as advance payments made to certain suppliers to secure raw material supply."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Evolving trade policies, tariffs, inflation, foreign currency fluctuations, exchange controls, and geopolitical conflicts threaten operating costs and international results.",
-    "facts": [
-     "P1",
-     "P2",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "While geographic diversification helps to minimize the sales and earnings effect of demand changes in any one particular region, our international operations are subject to normal risks of doing business globally, including tariffs, fluctuations in currency exchange rates and changes in social, political and economic environments.",
-     "These pressures, driven by tightening global supply, geopolitical factors and evolving trade policies have increased raw material costs and caused other business disruptions.",
-     "The unfavorable change was primarily due to exchange rate movements in Bolivia and other foreign currency transactions in the current quarter."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Kennametal faces cyclical end-market softness\u2014including lower Infrastructure volumes, weaker European vehicle production, and softer European ceramics and energy demand\u2014while carrying an insignificant backlog of standard orders.",
-    "facts": [
-     "P1",
-     "P2",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "Our backlog of standard orders generally is not significant to our operations.",
-     "Transportation end market sales increased primarily due to pricing, partially offset by weaker vehicle production, particularly in EMEA.",
-     "These factors were partially offset by lower sales and production volumes, tariffs and general inflation, higher compensation costs, and a charge of approximately $3 million related to the write-off of certain fixed assets in the current quarter.",
-     "In January 2025, we announced several actions to support the long-term competitiveness of the Company and to mitigate softer market conditions."
+     "Adjusted EPS is expected to be $1.20 - $1.50"
     ],
     "support": "supported"
    }
   ],
   "financial_health": [
    {
-    "basis": "stated in the cited item (unaudited balance sheets in P4 and F1)",
-    "claim": "At September 30, 2026, Kennametal held cash and cash equivalents of $272,758 (table in thousands) and total current assets of 2,519,375 (table in thousands) against total current liabilities of 730,840 (table in thousands), up from $95,791, 1,771,771, and 676,708 (table in thousands) at June 30, 2026.",
+    "basis": "Stated in the balance sheet; the comparison of cash with current liabilities is read from the printed lines.",
+    "claim": "Cash rose to 272,758 (table in thousands) at the latest quarter-end from 95,791 at fiscal year-end. Current assets were 2,519,375 against current liabilities of 730,840, and inventories of 1,615,986 were the largest current asset.",
     "facts": [
-     "F1",
-     "P4"
+     "F1"
     ],
-    "quotes": [
-     "Cash and cash equivalents | $272,758 | $95,791",
-     "Total current assets | 2,519,375 | 1,771,771",
-     "Total current liabilities | 730,840 | 676,708"
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (balance sheets in F1 and P4)",
-    "claim": "Inventories represented 1,615,986 (table in thousands) of total current assets of 2,519,375 (table in thousands) at September 30, 2026, up from 1,108,450 (table in thousands) at June 30, 2026.",
-    "facts": [
-     "F1",
-     "P4"
-    ],
-    "quotes": [
-     "Inventories | 1,615,986 | 1,108,450",
-     "Total current assets | 2,519,375 | 1,771,771"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (10-K MD&A Liquidity and Capital Resources in P2)",
-    "claim": "As of June 30, 2026, Kennametal had $830.0 million of availability (with $20 million outstanding) under its amended revolving Credit Agreement and $48.8 million of availability under foreign commercial bank credit lines (with $12.2 million in borrowings on other lines of credit and notes payable).",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "We had $20 million of borrowings outstanding and $830.0 million of availability as of June 30, 2026.",
-     "The availability of the credit lines, translated into U.S. dollars at June 30, 2026 exchange rates, totaled $48.8 million.",
-     "Borrowings on other lines of credit and notes payable were $12.2 million and $1.0 million at June 30, 2026 and 2025, respectively."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (10-K MD&A in P2 and Q1 cash flow statements in F3 and P4)",
-    "claim": "After establishing a $500.0 million delayed-draw three-year term loan and increasing Credit Agreement commitments by $200.0 million in May 2026, Kennametal recorded 500,000 (table in thousands) in term debt borrowings and a (20,000) (table in thousands) net decrease in revolving and other lines of credit during the three months ended September 30, 2026.",
+    "basis": "Stated in the cash flow statement and the earnings release.",
+    "claim": "Operations consumed cash in the quarter. Operating cash flow was an outflow of 201,259 (table in thousands) against an inflow of 17,487 a year earlier, even though net income was 274,458. Inventories absorbed 515,964.",
     "facts": [
      "F3",
-     "P2",
-     "P4"
+     "P5"
     ],
     "quotes": [
-     "In connection with these transactions, the Company also entered into a new $500.0 million delayed-draw three-year term loan and amended its Credit Agreement to increase aggregate commitments by $200.0 million.",
-     "Term debt borrowings | 500,000 | 0",
-     "Net decrease in revolving and other lines of credit | (20,000) | 0"
+     "The decline was driven primarily by working capital requirements, including increased inventory values resulting from unprecedented tungsten price increases, as well as advance payments made to certain suppliers to secure raw material supply."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (10-K MD&A in P2)",
-    "claim": "Kennametal considers the majority of the $1.1 billion in unremitted earnings of its non-U.S. subsidiaries permanently reinvested and states it does not anticipate needing to repatriate those funds to satisfy domestic liquidity or domestic debt service requirements.",
+    "basis": "Stated in the earnings release table and outlook.",
+    "claim": "Free operating cash flow, defined as operating cash flow less capital expenditures plus disposal proceeds, was negative 211,654 (table in thousands) in the quarter against negative 5,481 a year earlier. The company's full-year outlook is free operating cash flow of approximately 20 percent of adjusted net income.",
     "facts": [
-     "P2"
+     "P5"
     ],
     "quotes": [
-     "We consider the majority of the $1.1 billion unremitted earnings of our non-U.S. subsidiaries to be permanently reinvested.",
-     "With regard to these unremitted earnings, we have not, nor do we anticipate the need to, repatriate funds to the U.S. to satisfy domestic liquidity needs arising in the ordinary course of business, including liquidity needs associated with our domestic debt service requirements."
+     "Free operating cash flow of approximately 20 percent of adjusted net income"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (balance sheets in F1 and P4)",
-    "claim": "At September 30, 2026, long-term debt stood at 1,094,084 (table in thousands) and current revolving and other lines of credit and notes payable stood at 39,951 (table in thousands), up from 685,280 and 32,170 (table in thousands) at June 30, 2026, against Kennametal Shareholders' Equity of 1,823,135 (table in thousands).",
+    "basis": "Stated in the 10-K MD&A.",
+    "claim": "Last fiscal year also showed weak cash conversion. Operating cash flow was an outflow of $4.0 million against an inflow of $208.3 million the year before, with inventories up $593.4 million.",
     "facts": [
-     "F1",
-     "P4"
-    ],
-    "quotes": [
-     "Long-term debt, less current maturities (Note 10) | 1,094,084 | 685,280",
-     "Revolving and other lines of credit and notes payable (Note 11) | 39,951 | 32,170",
-     "Total Kennametal Shareholders\u2019 Equity | 1,823,135 | 1,569,844"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (10-K MD&A in P2 and 10-Q MD&A in P3)",
-    "claim": "At June 30, 2026, total debt was $717.5 million and Kennametal Shareholders' equity was $1,569.8 million with approximately 4 percent of debt exposed to variable interest rates, before adding the $500.0 million variable-rate Term Loan raised interest expense to $11.5 million from $6.2 million in the prior-year quarter.",
-    "facts": [
-     "P2",
      "P3"
     ],
     "quotes": [
-     "Total Kennametal Shareholders\u2019 equity was $1,569.8 million and total debt was $717.5 million.",
-     "Based upon our debt structure at June 30, 2026 and 2025, approximately 4 percent and less than 1 percent of our debt was exposed to variable rates of interest, respectively.",
-     "Interest expense for the three months ended September 30, 2026 increased to $11.5 million compared to $6.2 million for the three months ended September 30, 2025.",
-     "The increase is primarily due to the addition of the $500.0 million variable-rate Term Loan and the replacement of the Company's 4.625% Senior Unsecured Notes due fiscal 2028 with 5.800% Senior Unsecured Notes due fiscal 2036 as part of the May 2026 refinancing transactions."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (10-K MD&A in P2)",
-    "claim": "The Credit Agreement imposes a maximum net leverage ratio covenant of 3.75 times trailing twelve months adjusted EBITDA (netting domestic cash and sixty percent of unrestricted non-U.S. cash), with which Kennametal complied as of June 30, 2026, and the company's senior credit ratings are considered investment grade.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "The Credit Agreement requires us to comply with various restrictive and affirmative covenants, including one financial covenant: a maximum leverage ratio where debt, net of domestic cash and sixty percent of the unrestricted cash held outside of the United States, must be less than or equal to 3.75 times trailing twelve months EBITDA, adjusted for certain non-cash expenses.",
-     "As of June 30, 2026 and 2025, we were in compliance with all covenants of the Credit Agreement.",
-     "Our current senior credit ratings are considered investment grade."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (10-K MD&A in P2)",
-    "claim": "In fiscal 2026, net cash flow used for operating activities was $4.0 million compared with $208.3 million provided in 2025, because $590.5 million of net income and non-cash items was offset by a $594.5 million working capital outflow.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
      "During 2026, net cash flow used for operating activities was $4.0 million, compared to net cash flow provided by operating activities of $208.3 million in 2025.",
-     "During 2026, cash flow used for operating activities consisted of net income and non-cash items amounting to $590.5 million and changes in certain assets and liabilities netting to an outflow of $594.5 million."
+     "an increase in inventories of $593.4 million resulting largely from rising tungsten prices"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (Q1 cash flow and FOCF tables in P4, corroborated by F3)",
-    "claim": "In the three months ended September 30, 2026, net cash flow used in operating activities was $(201,259) (table in thousands) and free operating cash flow was $(211,654) (table in thousands) despite net income of $274,458 (table in thousands).",
+    "basis": "Stated in the MD&A and the income statement; the guidance comparison is read from the release.",
+    "claim": "Quarterly profitability was very high, but it rested largely on timing. The company attributes most of the operating income increase to raw material pricing running ahead of costs, a benefit it describes as timing. The quarter's operating income was 379,251 (table in thousands) against 37,559 a year earlier.",
     "facts": [
-     "F3",
-     "P4"
+     "P4",
+     "F2"
     ],
     "quotes": [
-     "Net income | $274,458 | $24,631",
-     "Net cash flow (used in) provided by operating activities | $(201,259) | $17,487",
-     "Free operating cash flow | $(211,654) | $(5,481)"
+     "favorable timing of raw material-related pricing compared to costs of approximately $323 million"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (10-K MD&A in P2, Q1 cash flow statement in F3, and Q1 release in P4)",
-    "claim": "Cash conversion quality deteriorated due to working capital demands from rising tungsten prices and supplier prepayments, including a $593.4 million inventory outflow and $102.1 million other current assets outflow in 2026 followed by an inventory outflow of (515,964) and other current assets outflow of (51,186) (table in thousands) in the three months ended September 30, 2026.",
+    "basis": "Stated in the balance sheet and cash flow statement; the link to the term loan is inferred from the financing lines.",
+    "claim": "Leverage rose in the quarter. Long-term debt was 1,094,084 (table in thousands) against 685,280 at fiscal year-end, and short-term lines of credit and notes payable were 39,951. Total liabilities were 2,012,248 against total equity of 1,867,990.",
     "facts": [
-     "F3",
-     "P2",
-     "P4"
+     "F1"
     ],
-    "quotes": [
-     "Contributing to the change in certain assets and liabilities were an increase in inventories of $593.4 million resulting largely from rising tungsten prices, an increase in accounts receivable of $116.9 million, an increase of other current assets of $102.1 million, which consisted primarily of prepaid assets and advance payments made to certain vendors to secure raw material supply, a decrease in other of $12.2 million and a decrease in accrued pension and postretirement benefits of $7.1 million, partially offset by an increase in accounts payable and accrued liabilities of $226.1 million and an increase in accrued income taxes of $11.0 million.",
-     "The decline was driven primarily by working capital requirements, including increased inventory values resulting from unprecedented tungsten price increases, as well as advance payments made to certain suppliers to secure raw material supply.",
-     "Inventories | (515,964) | (28,027)",
-     "Other current assets | (51,186) | (16,707)"
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (F2 income statement, P3 MD&A, and P4 outlook)",
-    "claim": "Operating income of 379,251 (table in thousands) in the three months ended September 30, 2026 relied heavily on approximately $323 million of favorable timing of raw material-related pricing compared to costs, while management cautions that falling raw material costs could require inventory write-downs and projects fiscal 2027 free operating cash flow at approximately 20 percent of adjusted net income.",
+    "basis": "Stated for the interest drivers and the 4 percent figure; the higher floating share is inferred.",
+    "claim": "Interest expense roughly doubled to 11,472 (table in thousands) from 6,186. The company ties this to the new variable-rate term loan and to replacing lower-coupon notes with higher-coupon longer-dated notes. At fiscal year-end only about 4 percent of debt was variable-rate, before the term loan was drawn.",
     "facts": [
      "F2",
-     "P3",
-     "P4"
+     "P4",
+     "P3"
     ],
     "quotes": [
-     "Operating income | 379,251 | 37,559",
-     "The year-over-year increase of $341.7 million was driven by the favorable timing of raw material-related pricing compared to costs of approximately $323 million, non-raw material-related pricing and tariff income, higher sales and production volumes in Metal Cutting, an incremental benefit of approximately $4 million from an advanced manufacturing production credit under the Inflation Reduction Act within the Infrastructure segment, and incremental year-over-year restructuring savings of approximately $3 million.",
-     "In addition, significant declines in raw material costs could reduce the net realizable value of our inventory, potentially requiring write-downs.",
-     "\u2022Free operating cash flow of approximately 20 percent of adjusted net income"
+     "The increase is primarily due to the addition of the $500.0 million variable-rate Term Loan"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (10-K MD&A Liquidity and Capital Resources in P2)",
-    "claim": "In May 2026, Kennametal issued $300.0 million of 5.800% Senior Unsecured Notes due 2036 to fund a tender offer for $209.4 million of its $300.0 million 4.625 percent Senior Unsecured Notes due 2028, and fully redeemed the remaining balance on July 1, 2026 for $91.0 million including a redemption premium.",
+    "basis": "Stated in the 10-K MD&A.",
+    "claim": "The revolving credit agreement has one financial covenant, a maximum leverage ratio of 3.75 times trailing twelve-month adjusted EBITDA, measured on debt net of cash. The company reported compliance at fiscal year-end.",
     "facts": [
-     "P2"
+     "P3"
     ],
     "quotes": [
-     "The Company issued $300.0 million of 5.800% Senior Unsecured Notes due 2036 (the \"2036 Notes\").",
-     "The tender offer resulted in the repurchase of $209.4 million out of the total $300.0 million aggregate principal of the 2028 Notes.",
+     "a maximum leverage ratio where debt, net of domestic cash and sixty percent of the unrestricted cash held outside of the United States, must be less than or equal to 3.75 times trailing twelve months EBITDA, adjusted for certain non-cash expenses"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K MD&A; the match between the repayment line and the redemption is inferred from similar amounts.",
+    "claim": "The company refinanced its nearest large maturity in May. It issued $300.0 million of 5.800% notes due 2036 and used the proceeds for a tender offer that repurchased $209.4 million of the 2028 notes. It redeemed the remainder on July 1 for $91.0 million, and the quarter shows term debt repayments of 90,616 (table in thousands).",
+    "facts": [
+     "P3",
+     "F3"
+    ],
+    "quotes": [
      "The 2028 Notes were fully redeemed on July 1, 2026 for $91.0 million including a redemption premium."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (10-K contractual obligations table and footnote 2 in P2)",
-    "claim": "As of June 30, 2026, excluding the then-undrawn $500.0 million delayed-draw term loan, contractual long-term debt obligations (including $216.4 million of interest) totaled $905,802 (table in thousands)\u2014with $116,602 due in 2027, $51,600 in 2028-2029, $351,600 in 2030-2031, and $386,000 thereafter\u2014alongside 32,321 (table in thousands) of other lines of credit and notes payable due in 2027.",
+    "basis": "Stated in the 10-K table, with the row layout inferred.",
+    "claim": "At fiscal year-end the contractual schedule showed long-term debt including interest of 905,802 (table in thousands). By period it was 116,602 in the next fiscal year, 51,600 over the following two years, 351,600 over the two years after that, and 386,000 thereafter. The schedule includes interest obligations of $216.4 million and leaves out the $500.0 million three-year term loan, which was undrawn then.",
     "facts": [
-     "P2"
+     "P3"
     ],
     "quotes": [
-     "Long-term debt, including current maturities | (2) | $905,802 | $116,602 | $51,600 | $351,600 | $386,000",
-     "Other lines of credit and notes payable | 32,321 | 32,321 | \u2014 | \u2014 | \u2014",
-     "Long-term debt includes interest obligations of $216.4 million and excludes unamortized debt issuance costs of $4.2 million.",
-     "The 2028 Notes were fully redeemed on July 1, 2026 and are reflected in the fiscal 2027 column in the table.",
-     "Not reflected in the table are any amounts related to the $500.0 million three-year delayed draw term loan that was established in May 2026 as there were no amounts drawn as of June 30, 2026."
+     "Not reflected in the table are any amounts related to the $500.0 million three-year delayed draw term loan",
+     "Long-term debt includes interest obligations of $216.4 million and excludes unamortized debt issuance costs of $4.2 million."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (10-K MD&A in P2)",
-    "claim": "With the Credit Agreement maturing in November 2030 and the $500.0 million three-year term loan drawn to fund working capital and operations, Kennametal expects to meet cash requirements via operating cash flow, cash on hand, available borrowings, and investment-grade capital markets access, and paused its $200 million share repurchase program after repurchasing 475 thousand shares for $10 million in fiscal 2026.",
+    "basis": "Stated in the 10-K MD&A, the balance sheet and the cash flow statement.",
+    "claim": "Sources for meeting debt maturities include cash of 272,758 (table in thousands) and an undrawn revolver. At fiscal year-end the revolver had $830.0 million of availability, and it matures in November 2030. The company repaid a net 20,000 on revolving and other lines in the quarter, and its senior credit ratings are described as investment grade.",
     "facts": [
-     "P2"
+     "F1",
+     "F3",
+     "P3"
     ],
     "quotes": [
+     "We had $20 million of borrowings outstanding and $830.0 million of availability as of June 30, 2026.",
      "The Credit Agreement matures in November 2030.",
-     "We expect to fund our anticipated cash requirements through a combination of cash generated from operations, cash on hand and available borrowings.",
-     "We believe that our current financial position, liquidity and credit ratings provide us with access to the capital markets.",
-     "During 2026, the Company repurchased 475 thousand shares of common stock for $10 million.",
+     "Our current senior credit ratings are considered investment grade."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cash flow statement; the funding conclusion is inferred from the line items.",
+    "claim": "The quarter's cash shortfall was funded by debt, not by operations. Financing provided 391,110 (table in thousands), driven by term debt borrowings of 500,000. Capital expenditures were 10,804 and dividends paid were 15,242.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K MD&A, the release and the cash flow statement.",
+    "claim": "Share repurchases are paused and dividends continue. The company paid 15,242 (table in thousands) in dividends in the quarter, declared $0.20 per share again, and bought back only 38 of stock.",
+    "facts": [
+     "F3",
+     "P3",
+     "P5"
+    ],
+    "quotes": [
      "Subsequent to these repurchases, the Company paused activity under the share repurchase program."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The risk is stated by the company; its link to the current inventory size is inferred.",
+    "claim": "A fall in raw material costs could hurt the balance sheet. Inventory of 1,615,986 (table in thousands) was built at elevated tungsten prices, and the company warns that falling raw material costs could force inventory write-downs.",
+    "facts": [
+     "F1",
+     "P4"
+    ],
+    "quotes": [
+     "In addition, significant declines in raw material costs could reduce the net realizable value of our inventory, potentially requiring write-downs."
     ],
     "support": "supported"
    }
   ],
   "growth_thesis": [
    {
-    "basis": "stated in [P2], [P3], and [P4] as the largest contributor to year-over-year operating income increases.",
-    "claim": "Favorable timing of raw material-related pricing compared to costs drove operating income growth, contributing approximately $316 million in 2026 and approximately $323 million in the fiscal 2027 first quarter.",
+    "basis": "Stated in the cited items (MD&A and earnings release).",
+    "claim": "The largest named driver of the Q1 FY27 jump in operating income of $341.7 million was raw-material-related pricing running ahead of costs, worth approximately $323 million, as tungsten prices rose.",
     "facts": [
-     "P2",
-     "P3",
-     "P4"
+     "P4",
+     "P5"
     ],
     "quotes": [
-     "The increase in operating income was driven by the favorable timing of raw material-related pricing compared to costs of approximately $316 million, non-raw material-related pricing and tariff surcharges in Metal Cutting, higher sales and production volumes and incremental year-over-year restructuring savings of approximately $27 million.",
-     "The year-over-year increase of $341.7 million was driven by the favorable timing of raw material-related pricing compared to costs of approximately $323 million, non-raw material-related pricing and tariff income, higher sales and production volumes in Metal Cutting, an incremental benefit of approximately $4 million from an advanced manufacturing production credit under the Inflation Reduction Act within the Infrastructure segment, and incremental year-over-year restructuring savings of approximately $3 million."
+     "favorable timing of raw material-related pricing compared to costs of approximately $323 million"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in [P2], [P3], and [P4] across segment and consolidated operating discussions.",
-    "claim": "Non-raw material-related pricing, product price increases, and tariff surcharges or tariff income drove both revenue and operating income growth across segments in 2026 and the fiscal 2027 first quarter.",
+    "basis": "Stated in the 10-Q MD&A; the conditions for continuation are inferred from the stated causes.",
+    "claim": "Metal Cutting grew on pricing and end-market demand: sales rose 28 percent on organic growth of 29 percent, helped by Aerospace & Defense, power generation (Energy) and General Engineering. For this to continue, pricing must hold and build rates and data-center power-generation demand must persist.",
     "facts": [
-     "P2",
-     "P3",
-     "P4"
+     "P4",
+     "P5"
     ],
     "quotes": [
-     "We have been able to mitigate these impacts through price increases on our products, supplier diversification and inventory management initiatives.",
-     "The increase in operating income was driven by the favorable timing of raw material-related pricing compared to costs of approximately $65 million, non-raw material-related pricing and tariff income, higher sales and production volumes and incremental year-over-year restructuring savings of approximately $2 million.",
-     "The increase in operating income was driven by the favorable timing of raw material-related pricing compared to costs of approximately $258 million, non-raw material-related pricing, and an incremental benefit of approximately $4 million from an advanced manufacturing production credit under the Inflation Reduction Act."
+     "Metal Cutting sales increased 28 percent compared to the prior year quarter.",
+     "Energy end market sales increased in all regions and primarily in the Americas due to strategic focus in the power generation market and pricing."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in [P2], [P3], and [P4] in the Metal Cutting segment disclosures.",
-    "claim": "Metal Cutting organic sales grew 12% in 2026 and 29% in the fiscal 2027 first quarter, supported by higher sales and production volumes and indirect channel demand in General Engineering.",
+    "basis": "Figures and the volume offset are stated in the earnings release; the price-led reading is inferred.",
+    "claim": "Infrastructure is the fastest-growing segment: sales of $370 million rose 98 percent from $187 million, and the raw-material pricing benefit there was approximately $258 million. Continuation requires that pricing stay elevated, because the release says volumes were lower.",
     "facts": [
-     "P2",
-     "P3",
-     "P4"
+     "P4",
+     "P5",
+     "F2"
     ],
     "quotes": [
-     "In 2026, Metal Cutting sales of $1,397.4 million increased by $177.7 million, or 15 percent, from 2025.",
-     "This was driven by organic sales growth of 12 percent and a favorable foreign exchange effect of 3 percent.",
-     "The increase was driven by organic sales growth of 29 percent, partially offset by an unfavorable business days effect of 1 percent.",
-     "General Engineering end market sales increased primarily due to pricing and share gain within the indirect channel."
+     "Infrastructure sales of $370 million increased 98 percent from $187 million in the prior year quarter",
+     "These factors were partially offset by lower sales and production volumes"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in [P2], [P3], and [P4].",
-    "claim": "Aerospace & Defense sales expanded 31% in 2026 and 60% in the fiscal 2027 first quarter on improved build rates, easing supply chain pressures, pricing, and strategic focus.",
+    "basis": "Stated in the 10-Q MD&A; the one-time nature is inferred.",
+    "claim": "Tariff-related items add to growth: non-raw-material pricing and tariff income are named drivers, and refunds from the IEEPA tariff ruling were booked as a reduction of cost of goods sold in Q1. This lasts only if more refunds and surcharges continue to be received.",
     "facts": [
-     "P2",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "Aerospace & Defense end market sales increased as a result of improved build rates in the Americas, easing supply chain pressures in EMEA and our global strategic focus.",
-     "Sales in the Aerospace & Defense end market increased as a result of pricing, improved build rates, and our global strategic focus, primarily in EMEA.",
-     "Over the past four years, the Company has demonstrated an ability to target growth opportunities in Aerospace & Defense, Hybrid / EV powertrains and power generation to sustainably capture market share."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in [P2], [P3], and [P4].",
-    "claim": "Energy end-market sales grew 32 in 2026 and 127 in the fiscal 2027 first quarter (tables in percentages), propelled by strategic focus on power generation and data center power generation initiatives in the Americas.",
-    "facts": [
-     "P2",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "Energy end market sales increased in all regions and primarily in the Americas due to strategic focus in the power generation market and pricing.",
-     "Sales increased in the Americas primarily due to pricing and indirect channel demand within General Engineering, data center power generation initiatives in Energy, and improving build rates in Aerospace & Defense."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in [P2], [P3], and [P4].",
-    "claim": "Earthworks end-market sales rose 39 in 2026 and 84 in the fiscal 2027 first quarter (tables in percentages), supported in 2026 by pricing, mining and construction share gains, and construction material availability.",
-    "facts": [
-     "P2",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "Earthworks end market sales increased as a result of pricing, share gains in mining and construction, and higher demand in construction from availability of material."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in [P2], [P3], and [P4].",
-    "claim": "Restructuring actions under the January 2025 program delivered incremental year-over-year operating income savings of approximately $27 million in 2026 and approximately $3 million in the fiscal 2027 first quarter.",
-    "facts": [
-     "P2",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "In January 2025, we announced several actions to support the long-term competitiveness of the Company and to mitigate softer market conditions.",
-     "The Company substantially completed the closure of a facility in Greenfield, MA and the consolidation of facilities in Barcelona, Spain during 2025 as a part of these actions."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in [P1], [P2], [P3], and [P4].",
-    "claim": "Kennametal invests in core business growth through R&D of $43.2 million in 2026 and $11.0 million in the fiscal 2027 first quarter, digital manufacturing partnerships, and potential near-term acquisitions.",
-    "facts": [
-     "P1",
-     "P2",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "Recent initiatives include our strategic partnerships with Toolpath Labs, Inc. during fiscal 2025 and ModuleWorks GmbH during fiscal 2024, which support our digital manufacturing and intelligent machining solutions strategy.",
-     "We expect to continue to grow our business and further enhance our market position through the investment opportunities that exist within our core businesses, including potential acquisitions in the near term."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in [P2], [P3], and [P4].",
-    "claim": "An advanced manufacturing production credit under the Inflation Reduction Act provided an incremental benefit of approximately $4 million in the Infrastructure segment during the fiscal 2027 first quarter.",
-    "facts": [
-     "P2",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "The year-over-year increase of $341.7 million was driven by the favorable timing of raw material-related pricing compared to costs of approximately $323 million, non-raw material-related pricing and tariff income, higher sales and production volumes in Metal Cutting, an incremental benefit of approximately $4 million from an advanced manufacturing production credit under the Inflation Reduction Act within the Infrastructure segment, and incremental year-over-year restructuring savings of approximately $3 million."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in [P2], [P3], and [P4].",
-    "claim": "For Kennametal's longer-term 16 to 19 percent adjusted EBITDA margin profile beyond fiscal 2027 to hold, tungsten prices must remain in a steady-state environment at current elevated levels rather than declining sharply.",
-    "facts": [
-     "P2",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "At the current elevated tungsten prices levels, which have increased eightfold since the 2023 Investor Day, the Company expects to be able to achieve adjusted EBITDA margin of 16 to 19 percent in a steady-state tungsten environment.",
-     "In addition, significant declines in raw material costs could reduce the net realizable value of our inventory, potentially requiring write-downs."
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "stated in [P1], [P2], and [P3].",
-    "claim": "Sustaining production and sales growth requires uninterrupted access to tungsten ore concentrates and scrap carbide despite supply concentration in China and recent export controls.",
-    "facts": [
-     "P1",
-     "P2",
+     "P4",
      "P3"
     ],
     "quotes": [
-     "In particular, the global tungsten market remains susceptible to supply constraints and price volatility due to the concentration of mining and processing capacity in China.",
-     "Recent export controls and other market factors have increased uncertainty regarding the availability and cost of tungsten products in international markets and have contributed to higher tungsten prices."
+     "The benefit associated with tariff refunds received during the three months ended September 30, 2026 was recognized as a reduction of cost of goods sold."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in [F1], [F3], [P2], [P3], and [P4].",
-    "claim": "Operating cash flow and working capital conversion must recover toward the fiscal 2027 free operating cash flow target of approximately 20 percent of adjusted net income after operating cash outflows of $4.0 million in 2026 and $201.3 million in the fiscal 2027 first quarter.",
+    "basis": "Figures are stated in the cited statements; the continuation conditions are inferred.",
+    "claim": "Growth is currently consuming cash and is being funded with debt: operating cash flow was an outflow of $201.3 million as inventories rose to 1,615,986 (table in thousands) from 1,108,450 (table in thousands), and a $500.0 million term loan was drawn. For growth to continue, the company must keep financing working capital and stay within its leverage covenant, and the inventory build must later convert to cash.",
     "facts": [
      "F1",
      "F3",
-     "P2",
-     "P3",
-     "P4"
+     "P4",
+     "P5",
+     "P3"
     ],
     "quotes": [
-     "The decline was driven primarily by working capital requirements, including increased inventory values resulting from unprecedented tungsten price increases, as well as advance payments made to certain suppliers to secure raw material supply.",
-     "The Company expects to reassess repurchase activity as cash flow generation improves."
+     "The decline was driven primarily by working capital requirements, including increased inventory values resulting from unprecedented tungsten price increases, as well as advance payments made to certain suppliers to secure raw material supply."
     ],
     "support": "supported"
    },
    {
-    "basis": "inferred from [P2], [P3], and [P4], which show volume declines in Infrastructure alongside management's statement that future growth relies on improving markets and strategic execution.",
-    "claim": "Sustained organic growth beyond the raw material pricing tailwind requires continued end-market improvement and execution on strategic growth initiatives to generate unit volume growth outside Metal Cutting.",
+    "basis": "Stated in the earnings release; these are management expectations, not results.",
+    "claim": "Management's outlook implies continued growth: FY27 sales of $3.33 - $3.45 billion, adjusted EPS of $5.00 - $6.00, and Q2 sales of $785 - $815 million. The margin profile beyond FY27 is conditional on tungsten staying at current levels.",
     "facts": [
-     "P2",
-     "P3",
-     "P4"
+     "P5"
     ],
     "quotes": [
-     "Looking beyond fiscal 2027, improving markets and execution on our strategic growth initiatives position us well for continued growth.",
-     "These factors were partially offset by lower sales and production volumes, tariffs and general inflation, higher compensation costs, and a charge of approximately $3 million related to the write-off of certain fixed assets in the current quarter."
+     "Sales expected to be $3.33 - $3.45 billion; foreign exchange anticipated to be neutral compared to the fiscal 2026",
+     "Confirms commitment of 16 to 19 percent adjusted EBITDA margin profile beyond FY27, assumes tungsten stays at current levels"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in [P2], [P3], and [P4].",
-    "claim": "To sustain margin and earnings growth, Kennametal must continue offsetting tariffs, general inflation, and higher compensation costs through pricing while avoiding material foreign currency headwinds.",
+    "basis": "The write-down warning is stated in the cited items; the link to the growth thesis is inferred.",
+    "claim": "A condition for the whole thesis is that tungsten prices stay at current elevated levels and pricing power holds. The company warns that significant declines in raw material costs could cut inventory's net realizable value and require write-downs.",
     "facts": [
+     "P4",
      "P2",
-     "P3",
-     "P4"
+     "P5"
     ],
     "quotes": [
-     "These factors were partially offset by higher compensation costs, tariffs and general inflation, and fewer insurance proceeds received within Infrastructure during 2026.",
-     "Continued volatility in commodity pricing, foreign exchange rates and supply availability could adversely affect our margins, operations and liquidity and may increase the risk of future impairment charges, including goodwill and other intangible assets."
+     "In addition, significant declines in raw material costs could reduce the net realizable value of our inventory, potentially requiring write-downs."
     ],
     "support": "supported"
    }
   ],
   "material_events": [
    {
-    "basis": "stated in the cited item (Item 7 MD&A of the FY2026 Form 10-K)",
-    "claim": "Kennametal issued $300.0 million of 5.800% Senior Unsecured Notes and funded a tender offer that repurchased $209.4 million of its $300.0 million 4.625 percent Senior Unsecured Notes.",
+    "basis": "stated in the cited items",
+    "claim": "In May 2026 Kennametal refinanced its debt. It issued $300.0 million of 5.800% Senior Unsecured Notes due 2036 and used the proceeds to tender for $209.4 million of its 2028 Notes. It also set up a $500.0 million delayed-draw term loan. The remaining 2028 Notes were redeemed on July 1, 2026 for $91.0 million. The quarter's cash flow statement shows term debt borrowings of 500,000 and repayments of 90,616 (table in thousands).",
     "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "The Company issued $300.0 million of 5.800% Senior Unsecured Notes due 2036 (the \"2036 Notes\").",
-     "The tender offer resulted in the repurchase of $209.4 million out of the total $300.0 million aggregate principal of the 2028 Notes."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (Item 7 MD&A of the FY2026 Form 10-K)",
-    "claim": "Kennametal fully redeemed the remaining balance of its 4.625 percent Senior Unsecured Notes for $91.0 million including a redemption premium.",
-    "facts": [
-     "P2"
+     "P3",
+     "F3"
     ],
     "quotes": [
      "The 2028 Notes were fully redeemed on July 1, 2026 for $91.0 million including a redemption premium."
@@ -1698,696 +1561,392 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (Item 7 MD&A of the FY2026 Form 10-K)",
-    "claim": "Kennametal entered into a new $500.0 million delayed-draw three-year term loan and amended its Credit Agreement to increase aggregate commitments by $200.0 million.",
+    "basis": "stated in the cited item; materiality is not stated",
+    "claim": "In the quarter ended September 30, 2026 Kennametal recorded an impairment of $5.0 million on an equity investment and a charge of $0.6 million for impairment of property.",
     "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "In connection with these transactions, the Company also entered into a new $500.0 million delayed-draw three-year term loan and amended its Credit Agreement to increase aggregate commitments by $200.0 million."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (Q1 FY2027 Form 10-Q cash flow statement)",
-    "claim": "Kennametal recorded term debt borrowings of 500,000 (table in thousands) and term debt repayments of (90,616) (table in thousands) during the quarter.",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [
-     "Term debt borrowings | 500,000 | 0",
-     "Term debt repayments | (90,616) | 0"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (Item 7 MD&A of the FY2026 Form 10-K)",
-    "claim": "Kennametal entered into the Seventh Amended and Restated Credit Agreement, a five-year, multi-currency, revolving credit facility.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "During fiscal 2026, we entered into the Seventh Amended and Restated Credit Agreement dated as of November 17, 2025 (the Credit Agreement)."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (Item 7 MD&A of the FY2026 Form 10-K)",
-    "claim": "Kennametal announced restructuring actions under which it substantially completed closing a Greenfield, MA facility and consolidating facilities in Barcelona, Spain, recording $23.9 million in total restructuring and related charges.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "In January 2025, we announced several actions to support the long-term competitiveness of the Company and to mitigate softer market conditions.",
-     "Total restructuring and related charges for this program of $23.9 million were recorded through June 30, 2026, consisting of $19.4 million in Metal Cutting and $4.5 million in Infrastructure.",
-     "The Company substantially completed the closure of a facility in Greenfield, MA and the consolidation of facilities in Barcelona, Spain during 2025 as a part of these actions."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items (Q1 FY2027 Form 10-Q MD&A and Form 8-K earnings release)",
-    "claim": "Kennametal recorded an equity investment impairment of $5.0 million (described as approximately $5 million in MD&A overview), a property impairment of $0.6 million, and a fixed asset write-off charge of approximately $5 million.",
-    "facts": [
-     "P3",
      "P4"
     ],
     "quotes": [
-     "Also included in other charges, net for the three months ended September 30, 2026 was an impairment of $5.0 million related to an equity investment and a charge of $0.6 million related to an impairment of property.",
-     "These factors were partially offset by tariffs and general inflation, higher compensation costs, an impairment of an equity investment of approximately $5 million and a charge of approximately $5 million related to the write-off of certain fixed assets in the current quarter."
+     "an impairment of $5.0 million related to an equity investment and a charge of $0.6 million related to an impairment of property"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (Item 7 MD&A of the FY2026 Form 10-K)",
-    "claim": "After repurchasing 475 thousand shares of common stock for $10 million under its $200 million share repurchase program, Kennametal paused activity under the program.",
+    "basis": "stated in the cited item; the prior EPS range is not given",
+    "claim": "On November 4, 2026 the company published its fiscal 2027 first-quarter results. It reiterated full-year sales guidance and raised full-year adjusted EPS guidance to a range of $5.00 - $6.00.",
     "facts": [
-     "P2"
+     "P5"
     ],
     "quotes": [
-     "During 2026, the Company repurchased 475 thousand shares of common stock for $10 million.",
-     "Subsequent to these repurchases, the Company paused activity under the share repurchase program."
+     "Reiterates FY27 full year sales Outlook and raises FY27 full year adjusted EPS"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (Item 1 Business of the FY2026 Form 10-K)",
-    "claim": "Kennametal completed the sale of a subsidiary in Goshen, Indiana to a Chicago-based private equity firm and recognized a loss on divestiture of $1.5 million.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "During fiscal 2025, we completed the sale of a subsidiary located in Goshen, Indiana to a Chicago-based private equity firm and recognized a loss on divestiture of $1.5 million."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items (FY2026 Form 10-K MD&A and Q1 FY2027 Form 10-Q MD&A)",
-    "claim": "Following a U.S. Supreme Court ruling invalidating certain IEEPA tariffs, Kennametal pursued recovery opportunities and recognized tariff refunds received during the fiscal first quarter as a reduction of cost of goods sold.",
-    "facts": [
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "In February 2026, the U.S. Supreme Court issued a ruling invalidating certain tariffs previously imposed under the International Emergency Economic Powers Act (IEEPA).",
-     "The benefit associated with tariff refunds received during the three months ended September 30, 2026 was recognized as a reduction of cost of goods sold."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (Form 8-K Item 5.02); completion of the scheduled October 27-28, 2026 transition is not confirmed by a subsequent filing in the packet",
-    "claim": "Kennametal's Board announced that Chairman William M. Lambert provided notice of his intention to retire at the conclusion of the annual shareholders' meeting and appointed Joseph Alvarado as incoming Chairman.",
-    "facts": [
-     "P8"
-    ],
-    "quotes": [
-     "On July 28, 2026, the Board of Directors (\u201cBoard\u201d) of Kennametal Inc. (the \u201cCompany\u201d) announced that Mr. William M. Lambert provided notice of his intention to retire from the Board, including his position as Chairman of the Board, to take effect at the conclusion of the annual shareholder\u2019s meeting on October 27, 2026.",
-     "The Board has appointed Joseph Alvarado as his successor."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (Form 8-K Item 5.02); shareholder election results from the October 2026 Annual Meeting are not included in the packet",
-    "claim": "Kennametal's Board announced the appointment of Richard J. Harshman and Dawne Hickton to serve as directors until the Annual Meeting of Shareholders, where they would be proposed to be elected.",
+    "basis": "stated in the cited item",
+    "claim": "On December 8, 2026 the company approved Elizabeth Spoust as Vice President and Corporate Controller, effective January 1, 2027. She succeeds John Witt, who moves to a new role within the company.",
     "facts": [
      "P6"
     ],
     "quotes": [
-     "On August 18, 2026, the Board of Directors (the \u201cBoard\u201d) of Kennametal Inc. (the \u201cCompany\u201d) announced the appointment of Richard J. Harshman, age 70, and Dawne Hickton, age 68, to serve as members of the Board of Directors to hold office from September 1, 2026 until the Annual Meeting of Shareholders in October 2026, where they would be proposed to be elected."
+     "approved Elizabeth Spoust to serve as Vice President and Corporate Controller of the Company effective as of January 1, 2027"
     ],
     "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (Form 8-K Exhibit 99.1 earnings release)",
-    "claim": "Kennametal reiterated its full-year sales outlook of $3.33 - $3.45 billion and raised its full-year adjusted EPS outlook to $5.00 - $6.00.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "\u2022Reiterates FY27 full year sales Outlook and raises FY27 full year adjusted EPS",
-     "\u2022Sales expected to be $3.33 - $3.45 billion; foreign exchange anticipated to be neutral compared to the fiscal 2026",
-     "\u2022Adjusted EPS is expected to be $5.00 - $6.00"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items (Form 8-K Item 8.01 and Form 8-K Exhibit 99.1)",
-    "claim": "Kennametal's Board declared a quarterly cash dividend of $.20 per share payable on November 23, 2026.",
-    "facts": [
-     "P5",
-     "P4"
-    ],
-    "quotes": [
-     "On October 27, 2026, the Company\u2019s Board of Directors declared a quarterly cash dividend of $.20 per share.",
-     "The dividend is payable on November 23, 2026 to shareholders of record as of the close of business on November 9, 2026."
-    ],
-    "support": "number_not_found"
    }
   ],
   "risks": [
    {
-    "basis": "Stated directly in the 10-K Item 1 and Item 7, 10-Q Item 2, and Q1 fiscal 2027 earnings release.",
-    "claim": "Concentration of global tungsten mining and processing in China, export controls, and raw material price volatility expose Kennametal to supply disruptions, margin pressure, and potential inventory write-downs if tungsten costs decline significantly.",
+    "basis": "Stated in P4 (drivers and write-down language); the reversal mechanism is inferred from those statements.",
+    "claim": "Q1 operating income of $379.3 million was driven largely by raw-material pricing timing worth approximately $323 million, and inventories rose to 1,615,986 (table in thousands) from 1,108,450 at June 30. A fall in tungsten prices could reverse the timing gain and force inventory write-downs.",
+    "facts": [
+     "P4",
+     "P5",
+     "F1"
+    ],
+    "quotes": [
+     "In addition, significant declines in raw material costs could reduce the net realizable value of our inventory, potentially requiring write-downs."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in P5 (guidance and assumption); the link to a possible revision is inferred.",
+    "claim": "Outlook and margin targets depend on tungsten staying at current levels. Q1 diluted EPS was $3.48, but Q2 adjusted EPS is guided to $1.20 - $1.50. A change in tungsten prices could force a cut to the guided profile.",
+    "facts": [
+     "P5",
+     "F2"
+    ],
+    "quotes": [
+     "Confirms commitment of 16 to 19 percent adjusted EBITDA margin profile beyond FY27, assumes tungsten stays at current levels"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Cash flow and debt figures are stated in F1 and F3; the covenant-pressure mechanism is inferred, and the actual covenant ratio is not in the evidence.",
+    "claim": "Operating cash flow was (201,259) (table in thousands) in the quarter, driven by inventory build, and was funded by term debt borrowings of 500,000. Long-term debt rose to 1,094,084 from 685,280. The revolver carries a financial-ratio covenant.",
+    "facts": [
+     "F3",
+     "F1",
+     "P2",
+     "P4"
+    ],
+    "quotes": [
+     "Our revolving credit facility contains covenants requiring us to achieve certain financial and operating results and maintain compliance with a specified financial ratio."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1 and P2; the advance-payment point is from P5.",
+    "claim": "Tungsten supply is concentrated in China and exposed to export controls and price volatility. This could raise costs or limit availability, and the company has already made advance payments to certain suppliers to secure supply.",
     "facts": [
      "P1",
      "P2",
-     "P3",
-     "P4"
+     "P5"
     ],
     "quotes": [
-     "In particular, the global tungsten market remains susceptible to supply constraints and price volatility due to the concentration of mining and processing capacity in China.",
-     "Recent export controls and other market factors have increased uncertainty regarding the availability and cost of tungsten products in international markets and have contributed to higher tungsten prices.",
-     "In addition, significant declines in raw material costs could reduce the net realizable value of our inventory, potentially requiring write-downs.",
-     "Additionally, our internal tungsten recycling capability provides us access to additional sources of tungsten, and therefore, helps to mitigate our reliance on third parties.",
-     "We have been able to mitigate these impacts through price increases on our products, supplier diversification and inventory management initiatives."
+     "In particular, the global tungsten market remains susceptible to supply constraints and price volatility due to the concentration of mining and processing capacity in China."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 10-K Item 7, 10-Q Item 2, and Q1 fiscal 2027 earnings release, with margin normalization inferred from comparing Q1 margins and full-year EPS guidance against steady-state targets.",
-    "claim": "Recent operating income surges relied heavily on favorable raw material-related pricing timing of $316 million in fiscal 2026 and $323 million in the first quarter of fiscal 2027, while Infrastructure experienced lower sales and production volumes and management targets a 16 to 19 percent steady-state adjusted EBITDA margin.",
+    "basis": "Stated in P4 and P2; the earnings effect is inferred.",
+    "claim": "Tariff policy cuts both ways. Q1 results include tariff income and tariff refunds recorded as a reduction of cost of goods sold after the Supreme Court ruling on IEEPA tariffs. Tariffs also remain a headwind, so refund outcomes and trade-policy changes add uncertainty to earnings.",
     "facts": [
-     "P2",
-     "P3",
-     "P4"
+     "P4",
+     "P2"
     ],
     "quotes": [
-     "The year-over-year increase of $341.7 million was driven by the favorable timing of raw material-related pricing compared to costs of approximately $323 million, non-raw material-related pricing and tariff income, higher sales and production volumes in Metal Cutting, an incremental benefit of approximately $4 million from an advanced manufacturing production credit under the Inflation Reduction Act within the Infrastructure segment, and incremental year-over-year restructuring savings of approximately $3 million.",
-     "These factors were partially offset by lower sales and production volumes, tariffs and general inflation, higher compensation costs, and a charge of approximately $3 million related to the write-off of certain fixed assets in the current quarter.",
-     "At the current elevated tungsten prices levels, which have increased eightfold since the 2023 Investor Day, the Company expects to be able to achieve adjusted EBITDA margin of 16 to 19 percent in a steady-state tungsten environment.",
-     "While we continue to gain traction on growth initiatives, overall market conditions have been improving over the past year and the Company\u2019s underlying market and strategic growth assumptions remain largely unchanged from Investor Day."
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "Stated directly in the 10-Q balance sheet and cash flow statement, 10-K Item 7, and Q1 fiscal 2027 earnings release.",
-    "claim": "Working capital absorption\u2014led by inventories reaching 1,615,986 (table in thousands) and supplier advance payments\u2014drove operating cash flow to negative $201 million and free operating cash flow to negative $212 million in the first quarter of fiscal 2027, following $4.0 million of operating cash outflow in fiscal 2026 and a pause in share repurchases.",
-    "facts": [
-     "F1",
-     "F3",
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "Year-to-date net cash flow from operating activities was negative $201 million compared to positive $17 million in the prior year period.",
-     "The decline was driven primarily by working capital requirements, including increased inventory values resulting from unprecedented tungsten price increases, as well as advance payments made to certain suppliers to secure raw material supply.",
-     "Year-to-date free operating cash flow (FOCF) was negative $212 million compared to negative $5 million in the prior year period.",
-     "Subsequent to these repurchases, the Company paused activity under the share repurchase program.",
-     "We believe that our cash and cash equivalents, cash flow from operations and available borrowings are sufficient to meet both the short-term and long-term capital needs of the Company."
+     "We are pursuing potential recovery opportunities arising from this ruling."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 10-Q balance sheet, income statement, and Item 2 MD&A and the 10-K Item 7.",
-    "claim": "Long-term debt increased to 1,094,084 (table in thousands) following the $500.0 million variable-rate term loan draw and 5.800% notes refinancing, lifting quarterly interest expense to $11.5 million and requiring compliance with a 3.75 times maximum net leverage covenant.",
+    "basis": "Stated in P2 and P4; the amounts are from F1 and P4.",
+    "claim": "Asset impairments could recur. Q1 included an impairment of $5.0 million on an equity investment, and goodwill stood at 278,273 (table in thousands). The company warns that continued volatility may increase the risk of future impairment charges.",
     "facts": [
-     "F1",
-     "F2",
-     "F3",
+     "P4",
      "P2",
-     "P3"
+     "F1"
     ],
     "quotes": [
-     "The increase is primarily due to the addition of the $500.0 million variable-rate Term Loan and the replacement of the Company's 4.625% Senior Unsecured Notes due fiscal 2028 with 5.800% Senior Unsecured Notes due fiscal 2036 as part of the May 2026 refinancing transactions.",
-     "The Credit Agreement requires us to comply with various restrictive and affirmative covenants, including one financial covenant: a maximum leverage ratio where debt, net of domestic cash and sixty percent of the unrestricted cash held outside of the United States, must be less than or equal to 3.75 times trailing twelve months EBITDA, adjusted for certain non-cash expenses.",
-     "As of June 30, 2026 and 2025, we were in compliance with all covenants of the Credit Agreement.",
-     "Our current senior credit ratings are considered investment grade."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 10-K Item 1 and Item 7, 10-Q Item 2, and Q1 fiscal 2027 earnings release.",
-    "claim": "Generating 57 percent of fiscal 2026 consolidated sales outside the United States exposes Kennametal to tariffs, evolving trade policies, and foreign currency swings, which contributed to $11.1 million of other expense, net in the recent quarter.",
-    "facts": [
-     "P1",
-     "P2",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "During 2026, we generated 57 percent of our consolidated sales in markets outside of the United States of America (U.S.), with principal international operations in Western Europe, China and India.",
-     "While geographic diversification helps to minimize the sales and earnings effect of demand changes in any one particular region, our international operations are subject to normal risks of doing business globally, including tariffs, fluctuations in currency exchange rates and changes in social, political and economic environments.",
-     "The unfavorable change was primarily due to exchange rate movements in Bolivia and other foreign currency transactions in the current quarter."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 10-Q balance sheet, income statement, and Item 2 MD&A, and the 10-K Item 7.",
-    "claim": "Kennametal carries 278,273 (table in thousands) of goodwill and 52,992 (table in thousands) of net other intangible assets that face future impairment risk from commodity, currency, and supply volatility, after recording a $5.0 million equity investment impairment and a $0.6 million property impairment.",
-    "facts": [
-     "F1",
-     "F2",
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "Continued volatility in commodity pricing, foreign exchange rates and supply availability could adversely affect our margins, operations and liquidity and may increase the risk of future impairment charges, including goodwill and other intangible assets.",
-     "Also included in other charges, net for the three months ended September 30, 2026 was an impairment of $5.0 million related to an equity investment and a charge of $0.6 million related to an impairment of property."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 10-K Item 1 Regulation section.",
-    "claim": "Kennametal faces Superfund remediation exposure under CERCLA with $12.3 million in environmental accruals and warns that environmental liabilities could change substantially or that unfavorable or protracted litigation could have a material effect.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "As of June 30, 2026, the balance of these accruals was $12.3 million.",
-     "The accrued liabilities for all environmental concerns could change substantially due to factors such as the nature and extent of contamination, changes in remedial requirements, technological changes, discovery of new information, the financial strength of other PRPs, the identification of new PRPs and the involvement of and direction taken by the government or the courts on these matters.",
-     "Were an unfavorable outcome to occur or if protracted litigation were to ensue, the effect on us could be material.",
-     "We believe our environmental accruals are adequate to cover our portion of the environmental remedial costs at the sites where we have been designated a PRP, to the extent these expenses are probable and reasonably estimable."
+     "If future operating performance at our Metal Cutting reporting unit were to fall significantly below current levels, we could record, under current applicable accounting rules, a non-cash impairment charge for goodwill."
     ],
     "support": "supported"
    }
   ],
   "thesis_change": [
    {
-    "basis": "stated in P2, P3, and P4, with no evidence items effective after the prior analysis",
-    "claim": "No newer evidence alters the finding that favorable timing of raw material-related pricing relative to costs drove approximately $316 million of operating income growth in fiscal 2026 and approximately $323 million in the fiscal 2027 first quarter.",
+    "basis": "stated in P6, which covers only a personnel change",
+    "claim": "The only newer item, P6, announces a Corporate Controller succession. It says nothing about raw material pricing timing or operating income.",
     "facts": [
-     "P2",
-     "P3",
-     "P4"
+     "P6"
     ],
     "quotes": [
-     "The increase in operating income was driven by the favorable timing of raw material-related pricing compared to costs of approximately $316 million, non-raw material-related pricing and tariff surcharges in Metal Cutting, higher sales and production volumes and incremental year-over-year restructuring savings of approximately $27 million.",
-     "The year-over-year increase of $341.7 million was driven by the favorable timing of raw material-related pricing compared to costs of approximately $323 million, non-raw material-related pricing and tariff income, higher sales and production volumes in Metal Cutting, an incremental benefit of approximately $4 million from an advanced manufacturing production credit under the Inflation Reduction Act within the Infrastructure segment, and incremental year-over-year restructuring savings of approximately $3 million."
+     "Ms. Spoust will report to Vice President and Chief Financial Officer, Patrick S. Watson"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P2, P3, and P4, with no evidence items effective after the prior analysis",
-    "claim": "No newer evidence alters the condition that tungsten and raw material costs must stabilize at a steady state rather than declining significantly for margin gains to hold without inventory write-downs.",
+    "basis": "inferred from the absence of any pricing content in P6",
+    "claim": "P6 does not mention non-raw material pricing, price increases or tariff surcharges or income, so it leaves this point unaddressed.",
     "facts": [
-     "P2",
-     "P3",
-     "P4"
+     "P6"
     ],
-    "quotes": [
-     "In addition, significant declines in raw material costs could reduce the net realizable value of our inventory, potentially requiring write-downs.",
-     "At the current elevated tungsten prices levels, which have increased eightfold since the 2023 Investor Day, the Company expects to be able to achieve adjusted EBITDA margin of 16 to 19 percent in a steady-state tungsten environment."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in P2, P3, and P4, with no evidence items effective after the prior analysis",
-    "claim": "No newer evidence alters the finding that non-raw material-related pricing and tariff surcharges or tariff income contributed to revenue and operating income growth in both Metal Cutting and Infrastructure.",
+    "basis": "inferred from the absence of segment content in P6",
+    "claim": "P6 gives no information on Metal Cutting organic growth, volumes or channel demand.",
     "facts": [
-     "P2",
-     "P3",
-     "P4"
+     "P6"
     ],
-    "quotes": [
-     "The increase in operating income was driven by the favorable timing of raw material-related pricing compared to costs of approximately $65 million, non-raw material-related pricing and tariff income, higher sales and production volumes and incremental year-over-year restructuring savings of approximately $2 million.",
-     "The increase in operating income was driven by the favorable timing of raw material-related pricing compared to costs of approximately $258 million, non-raw material-related pricing, and an incremental benefit of approximately $4 million from an advanced manufacturing production credit under the Inflation Reduction Act."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in P1, P2, and P3, with no evidence items effective after the prior analysis",
-    "claim": "No newer evidence alters the condition that customers must keep accepting productivity-based pricing without share loss to competitors while offsetting tariffs and general inflation.",
+    "basis": "inferred from the absence of end-market content in P6",
+    "claim": "P6 does not discuss Aerospace & Defense sales or their drivers.",
     "facts": [
-     "P1",
-     "P2",
-     "P3"
+     "P6"
     ],
-    "quotes": [
-     "With these strengths, we are able to sell products based on the value-added productivity we deliver to our customers, rather than competing solely on price.",
-     "We have been able to mitigate these impacts through price increases on our products, supplier diversification and inventory management initiatives."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in P2, P3, and P4, with no evidence items effective after the prior analysis",
-    "claim": "No newer evidence alters the finding that strategic focus on Aerospace & Defense, Hybrid / EV powertrains, and Energy, including data center power generation initiatives, is driving market share capture and organic sales growth.",
+    "basis": "inferred from the absence of end-market content in P6",
+    "claim": "P6 does not address Energy end-market growth or power generation demand.",
     "facts": [
-     "P2",
-     "P3",
-     "P4"
+     "P6"
     ],
-    "quotes": [
-     "Over the past four years, the Company has demonstrated an ability to target growth opportunities in Aerospace & Defense, Hybrid / EV powertrains and power generation to sustainably capture market share.",
-     "Sales increased in the Americas primarily due to pricing and indirect channel demand within General Engineering, data center power generation initiatives in Energy, and improving build rates in Aerospace & Defense."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in P2, P3, and P4, with no evidence items effective after the prior analysis",
-    "claim": "No newer evidence alters the condition that aerospace build rates, power generation investment, and broader industrial demand must keep improving alongside execution of Commercial Excellence initiatives.",
+    "basis": "inferred from the absence of end-market content in P6",
+    "claim": "P6 does not address Earthworks end-market sales.",
     "facts": [
-     "P2",
-     "P3",
-     "P4"
+     "P6"
     ],
-    "quotes": [
-     "While we continue to gain traction on growth initiatives, overall market conditions have been improving over the past year and the Company\u2019s underlying market and strategic growth assumptions remain largely unchanged from Investor Day.",
-     "Sales in the Aerospace & Defense end market increased as a result of pricing, improved build rates, and our global strategic focus, primarily in EMEA."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in P2 and P3, with no evidence items effective after the prior analysis",
-    "claim": "No newer evidence alters the finding that higher Metal Cutting sales and production volumes, indirect channel share gains in General Engineering, and mining and construction share gains in Earthworks drove organic revenue expansion.",
+    "basis": "inferred from the absence of restructuring content in P6",
+    "claim": "P6 says nothing about restructuring savings under the January 2025 program.",
     "facts": [
-     "P2",
-     "P3"
+     "P6"
     ],
-    "quotes": [
-     "General Engineering end market sales increased primarily due to pricing and share gain within the indirect channel.",
-     "Earthworks end market sales increased as a result of pricing, share gains in mining and construction, and higher demand in construction from availability of material."
+    "quotes": [],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "inferred from the absence of investment content in P6",
+    "claim": "P6 does not address R&D spending, digital partnerships or acquisition plans.",
+    "facts": [
+     "P6"
     ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in P3 and P4, with no evidence items effective after the prior analysis",
-    "claim": "No newer evidence alters the condition that unit sales and production volumes in Infrastructure and vehicle production in Transportation, which experienced weakness in EMEA, must stabilize or recover for volume-led growth to remain broad-based.",
+    "basis": "inferred from the absence of tax-credit content in P6",
+    "claim": "P6 does not mention the Inflation Reduction Act advanced manufacturing production credit.",
     "facts": [
-     "P3",
-     "P4"
+     "P6"
     ],
-    "quotes": [
-     "Transportation end market sales increased primarily due to pricing, partially offset by weaker vehicle production, particularly in EMEA.",
-     "These factors were partially offset by lower sales and production volumes, tariffs and general inflation, higher compensation costs, and a charge of approximately $3 million related to the write-off of certain fixed assets in the current quarter."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in P1, P2, and P3, with no evidence items effective after the prior analysis",
-    "claim": "No newer evidence alters the finding that stage-gate R&D innovation, digital manufacturing partnerships with Toolpath Labs, Inc. and ModuleWorks GmbH, and potential near-term acquisitions in core businesses represent strategic levers for future growth.",
+    "basis": "inferred from the absence of raw material content in P6",
+    "claim": "P6 contains nothing on tungsten supply, China concentration or export controls.",
     "facts": [
-     "P1",
-     "P2",
-     "P3"
+     "P6"
     ],
-    "quotes": [
-     "Recent initiatives include our strategic partnerships with Toolpath Labs, Inc. during fiscal 2025 and ModuleWorks GmbH during fiscal 2024, which support our digital manufacturing and intelligent machining solutions strategy.",
-     "We expect to continue to grow our business and further enhance our market position through the investment opportunities that exist within our core businesses, including potential acquisitions in the near term."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in F1, F3, P1, P2, and P4, with no evidence items effective after the prior analysis",
-    "claim": "No newer evidence alters the condition that Kennametal must secure tungsten despite China supply concentration and export controls and reverse negative operating cash flow driven by inventory and supplier advance payments.",
+    "basis": "inferred from the absence of cash flow content in P6",
+    "claim": "P6 gives no new cash flow, working capital or free operating cash flow information. The point's reliance on recovery in conversion cannot be updated.",
     "facts": [
-     "F1",
-     "F3",
-     "P1",
-     "P2",
-     "P4"
+     "P6"
     ],
-    "quotes": [
-     "In particular, the global tungsten market remains susceptible to supply constraints and price volatility due to the concentration of mining and processing capacity in China.",
-     "The decline was driven primarily by working capital requirements, including increased inventory values resulting from unprecedented tungsten price increases, as well as advance payments made to certain suppliers to secure raw material supply."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in P2, P3, and P4, with no evidence items effective after the prior analysis",
-    "claim": "No newer evidence alters the finding that restructuring savings of approximately $27 million in fiscal 2026 and approximately $3 million in the fiscal 2027 first quarter, along with an incremental approximately $4 million Inflation Reduction Act manufacturing credit in Infrastructure, supported operating income growth.",
+    "basis": "inferred from the absence of growth content in P6",
+    "claim": "P6 does not address end-market improvement, strategic growth initiatives or volume growth outside Metal Cutting.",
     "facts": [
-     "P2",
-     "P3",
-     "P4"
+     "P6"
     ],
-    "quotes": [
-     "The increase in operating income was driven by the favorable timing of raw material-related pricing compared to costs of approximately $316 million, non-raw material-related pricing and tariff surcharges in Metal Cutting, higher sales and production volumes and incremental year-over-year restructuring savings of approximately $27 million.",
-     "The increase in operating income was driven by the favorable timing of raw material-related pricing compared to costs of approximately $323 million, non-raw material-related pricing and tariff income, higher sales and production volumes in Metal Cutting, an incremental benefit of approximately $4 million from an advanced manufacturing production credit under the Inflation Reduction Act within the Infrastructure segment, and incremental year-over-year restructuring savings of approximately $3 million."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in P2, P3, and P4, with no evidence items effective after the prior analysis",
-    "claim": "No newer evidence alters management's expectation for higher full-year fiscal 2027 sales and adjusted EPS, which depends on achieving anticipated restructuring and Operational Excellence benefits without adverse macroeconomic, trade, or regulatory disruptions.",
+    "basis": "inferred from the absence of cost or margin content in P6",
+    "claim": "P6 says nothing about offsetting tariffs, inflation, compensation costs or currency effects through pricing.",
     "facts": [
-     "P2",
-     "P3",
-     "P4"
+     "P6"
     ],
-    "quotes": [
-     "This performance reinforces our confidence in the fiscal 2027 sales Outlook and higher full year EPS expectations.",
-     "We can give no assurance that any goal or plan set forth in forward-looking statements can be achieved and readers are cautioned not to place undue reliance on such statements, which speak only as of the date made."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in P1, P2, P3, and P4, with no evidence items effective after the prior analysis",
-    "claim": "No newer evidence alters the risk that China tungsten supply concentration, export controls, and volatile commodity costs risk raw material shortages, reversal of the $323 million quarterly pricing-timing benefit, and inventory net realizable value write-downs.",
+    "basis": "inferred from the absence of raw material content in P6",
+    "claim": "P6 does not address tungsten supply concentration, export controls, price volatility or inventory write-down risk.",
     "facts": [
-     "P1",
-     "P2",
-     "P3",
-     "P4"
+     "P6"
     ],
-    "quotes": [
-     "Recent export controls and other market factors have increased uncertainty regarding the availability and cost of tungsten products in international markets and have contributed to higher tungsten prices.",
-     "In addition, significant declines in raw material costs could reduce the net realizable value of our inventory, potentially requiring write-downs."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in F1, F3, P2, P3, and P4, with no evidence items effective after the prior analysis",
-    "claim": "No newer evidence alters the finding that working capital outflows drove quarterly operating cash flow to negative $201.3 million while long-term debt increased to 1,094,084 (table in thousands) and variable-rate term debt added $500.0 million.",
+    "basis": "inferred from the absence of balance sheet or cash flow content in P6",
+    "claim": "P6 gives no new inventory, supplier advance or cash flow data. The working capital absorption point is neither confirmed nor altered.",
     "facts": [
-     "F1",
-     "F3",
-     "P2",
-     "P3",
-     "P4"
+     "P6"
     ],
-    "quotes": [
-     "Net cash flow used in operating activities was $201.3 million during the three months ended September 30, 2026 compared to net cash flow provided by operating activities of $17.5 million during the prior year period.",
-     "Long-term debt, less current maturities (Note 10) | 1,094,084 | 685,280",
-     "The increase is primarily due to the addition of the $500.0 million variable-rate Term Loan and the replacement of the Company's 4.625% Senior Unsecured Notes due fiscal 2028 with 5.800% Senior Unsecured Notes due fiscal 2036 as part of the May 2026 refinancing transactions."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in P1, P2, P3, and P4, with no evidence items effective after the prior analysis",
-    "claim": "No newer evidence alters the risk that tariffs and evolving trade policies have raised raw material costs, disrupted business operations, and created ongoing uncertainty around tariff exposure and IEEPA refund recoveries.",
+    "basis": "inferred from the absence of debt content in P6",
+    "claim": "P6 contains no information on debt, the term loan, interest expense or the leverage covenant.",
     "facts": [
-     "P1",
-     "P2",
-     "P3",
-     "P4"
+     "P6"
     ],
-    "quotes": [
-     "These pressures, driven by tightening global supply, geopolitical factors and evolving trade policies have increased raw material costs and caused other business disruptions.",
-     "The Company has not recorded any liabilities associated with potential tariff recoveries, as any refunds received are expected to be reinvested in the business and no obligation to reimburse customers existed as of September 30, 2026."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in P1, P2, P3, P4, and F2, with no evidence items effective after the prior analysis",
-    "claim": "No newer evidence alters the risk that generating 57 percent of consolidated sales outside the United States exposes Kennametal to foreign currency swings, including Bolivia exchange movements that drove $11.1 million of quarterly other expense, and geopolitical conflicts.",
+    "basis": "inferred from the absence of international content in P6",
+    "claim": "P6 does not address international sales exposure, tariffs, trade policy or currency effects.",
     "facts": [
-     "P1",
-     "P2",
-     "P3",
-     "P4",
-     "F2"
+     "P6"
     ],
-    "quotes": [
-     "During 2026, we generated 57 percent of our consolidated sales in markets outside of the United States of America (U.S.), with principal international operations in Western Europe, China and India.",
-     "Other expense, net for the three months ended September 30, 2026 was $11.1 million compared to other income, net of $2.3 million during the three months ended September 30, 2025.",
-     "The unfavorable change was primarily due to exchange rate movements in Bolivia and other foreign currency transactions in the current quarter."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in P1, with no evidence items effective after the prior analysis",
-    "claim": "No newer evidence alters the risk that Kennametal faces uncertain legal proceedings and environmental remediation obligations under CERCLA as a potentially responsible party, with environmental accruals of $12.3 million that could change substantially.",
+    "basis": "inferred from the absence of impairment content in P6",
+    "claim": "P6 says nothing about goodwill, intangible assets or impairments.",
     "facts": [
-     "P1"
+     "P6"
     ],
-    "quotes": [
-     "As of June 30, 2026, the balance of these accruals was $12.3 million.",
-     "The accrued liabilities for all environmental concerns could change substantially due to factors such as the nature and extent of contamination, changes in remedial requirements, technological changes, discovery of new information, the financial strength of other PRPs, the identification of new PRPs and the involvement of and direction taken by the government or the courts on these matters."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in F1, F2, P2, and P3, with no evidence items effective after the prior analysis",
-    "claim": "No newer evidence alters the impairment risk on Kennametal's 278,273 goodwill and 52,992 net intangible assets (table in thousands) amid commodity, currency, and supply volatility, following a $5.0 million equity investment impairment and $0.6 million property impairment in the quarter.",
+    "basis": "inferred from the absence of environmental content in P6",
+    "claim": "P6 does not address Superfund or CERCLA exposure, environmental accruals or litigation.",
     "facts": [
-     "F1",
-     "F2",
-     "P2",
-     "P3"
+     "P6"
     ],
-    "quotes": [
-     "Goodwill (Note 17) | 278,273 | 279,213",
-     "Other intangible assets, less accumulated amortization of $182,795 and $181,878, respectively (Note 17) | 52,992 | 55,886",
-     "Continued volatility in commodity pricing, foreign exchange rates and supply availability could adversely affect our margins, operations and liquidity and may increase the risk of future impairment charges, including goodwill and other intangible assets.",
-     "Also included in other charges, net for the three months ended September 30, 2026 was an impairment of $5.0 million related to an equity investment and a charge of $0.6 million related to an impairment of property."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3 and P4, with no evidence items effective after the prior analysis",
-    "claim": "No newer evidence alters the finding that first-quarter diluted EPS of $3.48 relied heavily on pricing timing while Infrastructure experienced lower sales and production volumes, and second-quarter adjusted EPS guidance drops to $1.20 - $1.50.",
-    "facts": [
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "For the three months ended September 30, 2026, earnings per diluted share (EPS) was $3.48 compared to $0.30 in the prior year quarter.",
-     "Adjusted EPS is expected to be $1.20 - $1.50"
-    ],
+    "quotes": [],
     "support": "supported"
    }
   ],
   "unresolved_questions": [
    {
-    "basis": "Stated in [F1], [P3], and [P4]; exact inventory breakdown and reversal schedule cannot be determined because Note 9 and tungsten sensitivity tables are omitted.",
-    "claim": "What are the composition, valuation method, and write-down sensitivity of Inventories of 1,615,986 (table in thousands), and how much of the $323 million favorable raw material price-cost timing will reverse if tungsten prices stabilize or decline?",
+    "basis": "The driver is stated in the cited items. Whether it is temporary is inferred from the word 'timing'.",
+    "claim": "Will the favorable timing of raw-material pricing versus costs, about $323 million of the first-quarter operating income increase, persist or reverse as higher-cost tungsten moves through inventory?",
     "facts": [
-     "F1",
-     "F3",
-     "P2",
-     "P3",
-     "P4"
+     "P4",
+     "P5"
     ],
     "quotes": [
-     "Inventories (Note 9) | 1,615,986 | 1,108,450",
-     "The year-over-year increase of $341.7 million was driven by the favorable timing of raw material-related pricing compared to costs of approximately $323 million, non-raw material-related pricing and tariff income, higher sales and production volumes in Metal Cutting, an incremental benefit of approximately $4 million from an advanced manufacturing production credit under the Inflation Reduction Act within the Infrastructure segment, and incremental year-over-year restructuring savings of approximately $3 million.",
-     "In addition, significant declines in raw material costs could reduce the net realizable value of our inventory, potentially requiring write-downs.",
-     "At the current elevated tungsten prices levels, which have increased eightfold since the 2023 Investor Day, the Company expects to be able to achieve adjusted EBITDA margin of 16 to 19 percent in a steady-state tungsten environment."
+     "favorable timing of raw material-related pricing compared to costs of approximately $323 million"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in [F1], [F3], [P2], and [P3]; gap arises because Note 10 and the liquidity section of [P3] are omitted.",
-    "claim": "What are the interest rate margin, repayment schedule, and leverage ratio covenant headroom for the $500.0 million variable-rate Term Loan and total Long-term debt of 1,094,084 (table in thousands)?",
+    "basis": "The write-down risk is stated in the 10-Q MD&A. The size of any exposure is not given, so that part is inferred.",
+    "claim": "Will the inventory build to 1,615,986 from 1,108,450 at the prior year-end (table in thousands) convert to cash, or become exposed to net-realizable-value write-downs if tungsten prices fall?",
     "facts": [
      "F1",
      "F3",
-     "P2",
-     "P3"
+     "P4",
+     "P5"
     ],
     "quotes": [
-     "Long-term debt, less current maturities (Note 10) | 1,094,084 | 685,280",
-     "Term debt borrowings | 500,000 | 0",
-     "In connection with these transactions, the Company also entered into a new $500.0 million delayed-draw three-year term loan and amended its Credit Agreement to increase aggregate commitments by $200.0 million.",
-     "The increase is primarily due to the addition of the $500.0 million variable-rate Term Loan and the replacement of the Company's 4.625% Senior Unsecured Notes due fiscal 2028 with 5.800% Senior Unsecured Notes due fiscal 2036 as part of the May 2026 refinancing transactions."
+     "significant declines in raw material costs could reduce the net realizable value of our inventory, potentially requiring write-downs."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in [P2] and [P3]; exact dollar benefit in the quarter and total pending claim are not disclosed in the provided text.",
-    "claim": "How much in IEEPA tariff refunds was recognized as a reduction of cost of goods sold during the first quarter, and how much additional tariff recovery is the Company pursuing?",
+    "basis": "The covenant is stated in the 10-K. The 10-Q compliance statement and the actual ratio are not in the evidence, so the headroom question is inferred.",
+    "claim": "How much headroom does the company have under its maximum leverage covenant of 3.75 times trailing EBITDA, now that long-term debt is 1,094,084 (table in thousands) after the term loan draw?",
     "facts": [
-     "P2",
+     "F1",
+     "F3",
      "P3"
     ],
     "quotes": [
-     "Any related benefit recognized through June 30, 2026 was immaterial.",
+     "must be less than or equal to 3.75 times trailing twelve months EBITDA, adjusted for certain non-cash expenses"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Both figures are stated. The explanation for the gap is not stated and is inferred.",
+    "claim": "What explains the step-down from first-quarter diluted EPS of $3.48 to guided second-quarter adjusted EPS of $1.20 - $1.50, and how much of the raw-material timing benefit does the guidance assume unwinds?",
+    "facts": [
+     "P5",
+     "F2"
+    ],
+    "quotes": [
+     "Adjusted EPS is expected to be $1.20 - $1.50"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The assumption is stated in the release. The sensitivity to tungsten is not disclosed and is inferred.",
+    "claim": "Does the 16 to 19 percent adjusted EBITDA margin profile hold if tungsten prices move away from current levels, and how much of pricing is tied to tungsten costs?",
+    "facts": [
+     "P5",
+     "P2"
+    ],
+    "quotes": [
+     "Confirms commitment of 16 to 19 percent adjusted EBITDA margin profile beyond FY27, assumes tungsten stays at current levels"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The accounting treatment is stated. The amount and future refunds are not given.",
+    "claim": "How large were the tariff refunds booked as a reduction of cost of goods sold in the first quarter, and are more refunds expected?",
+    "facts": [
+     "P4",
+     "P3"
+    ],
+    "quotes": [
      "The benefit associated with tariff refunds received during the three months ended September 30, 2026 was recognized as a reduction of cost of goods sold."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in [P3] and [P4]; underlying second-half margin, tax, and adjustment assumptions are deferred to the conference call and omitted.",
-    "claim": "What tungsten price path and non-GAAP adjustments explain why full-year adjusted EPS guidance is $5.00 - $6.00 given first-quarter diluted EPS of $3.48 and second-quarter adjusted EPS guidance of $1.20 - $1.50?",
+    "basis": "The cause is stated. Whether it recurs is not stated and is inferred.",
+    "claim": "Is the $11.1 million other expense, net, caused by Bolivian exchange-rate movements, a one-time swing or a recurring exposure?",
     "facts": [
-     "F2",
+     "P4",
      "P3",
-     "P4"
+     "F2"
     ],
     "quotes": [
-     "For the three months ended September 30, 2026, earnings per diluted share (EPS) was $3.48 compared to $0.30 in the prior year quarter.",
-     "\u2022Adjusted EPS is expected to be $1.20 - $1.50",
-     "\u2022Adjusted EPS is expected to be $5.00 - $6.00",
-     "Reconciliations to the most directly comparable GAAP financial measures for the following forward-looking non-GAAP financial measures for the second quarter and full fiscal year of 2027 and the Company's longer-term financial targets have not been provided, including but not limited to, FOCF, adjusted net income, adjusted EBITDA margin and adjusted EPS."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [F2], [P3], and [P4]; the discrepancy between the $0.6 million property impairment and the approximately $5 million fixed-asset write-off cannot be resolved without Note 6.",
-    "claim": "Which equity investment and fixed assets drove the $5.0 million equity investment impairment, the $0.6 million property impairment, and the $5 million fixed-asset write-off, and how do they reconcile to Restructuring and other charges, net of 5,356 (table in thousands)?",
-    "facts": [
-     "F2",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "Restructuring and other charges, net (Note 6) | 5,356 | 1,589",
-     "We recorded a net benefit from the reversal of restructuring and related charges of $0.1 million for the three months ended September 30, 2026.",
-     "Also included in other charges, net for the three months ended September 30, 2026 was an impairment of $5.0 million related to an equity investment and a charge of $0.6 million related to an impairment of property.",
-     "These factors were partially offset by tariffs and general inflation, higher compensation costs, an impairment of an equity investment of approximately $5 million and a charge of approximately $5 million related to the write-off of certain fixed assets in the current quarter."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [F2], [P2], and [P3]; exact Bolivian transaction mechanics and ongoing exposure are not detailed in the provided MD&A excerpts.",
-    "claim": "What is the Company's currency and balance-sheet exposure in Bolivia, and what specific exchange rate movements caused Other expense (income), net to swing to an expense of 11,063 (table in thousands)?",
-    "facts": [
-     "F2",
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "Other expense (income), net | 11,063 | (2,322)",
-     "The increase of $3.5 million is primarily due to foreign currency transactions including preferential exchange rates in Bolivia, partially offset by higher net periodic pension expense.",
      "The unfavorable change was primarily due to exchange rate movements in Bolivia and other foreign currency transactions in the current quarter."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in [F1], [P2], and [P4]; the exact quarterly advance balance and supplier delivery terms are omitted.",
-    "claim": "What portion of Other current assets of 200,768 (table in thousands) consists of supplier advance payments to secure raw material supply, and over what delivery horizon will those advances convert to inventory?",
-    "facts": [
-     "F1",
-     "F3",
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "Other current assets | 200,768 | 159,092",
-     "Contributing to the change in certain assets and liabilities were an increase in inventories of $593.4 million resulting largely from rising tungsten prices, an increase in accounts receivable of $116.9 million, an increase of other current assets of $102.1 million, which consisted primarily of prepaid assets and advance payments made to certain vendors to secure raw material supply, a decrease in other of $12.2 million and a decrease in accrued pension and postretirement benefits of $7.1 million, partially offset by an increase in accounts payable and accrued liabilities of $226.1 million and an increase in accrued income taxes of $11.0 million.",
-     "The decline was driven primarily by working capital requirements, including increased inventory values resulting from unprecedented tungsten price increases, as well as advance payments made to certain suppliers to secure raw material supply."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [P2], [P3], and [P4]; qualifying product rules, gross credit amounts, and expiration terms are not disclosed.",
-    "claim": "Which Infrastructure segment products qualify for the Inflation Reduction Act advanced manufacturing production credit that provided an incremental $4 million benefit, and what is the expected ongoing magnitude and duration of the credit?",
-    "facts": [
-     "P2",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "The year-over-year change in the effective tax rate is primarily due to favorable geographical mix partially offset by prior year adjustments that include a benefit for the advanced manufacturing production credit under the Inflation Reduction Act of 2022 and $1.4 million for interest received to resolve an income tax dispute in India.",
-     "The increase in operating income was driven by the favorable timing of raw material-related pricing compared to costs of approximately $258 million, non-raw material-related pricing, and an incremental benefit of approximately $4 million from an advanced manufacturing production credit under the Inflation Reduction Act."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [F1], [P1], and [P2]; both Risk Factors sections were not found in the packet and the referenced financial statement notes are omitted.",
-    "claim": "What are the Company's full Risk Factors, legal and environmental contingencies, goodwill impairment assumptions, and future lease obligations for the innovation center in Germany?",
-    "facts": [
-     "F1",
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "Commitments and contingencies (Note 18)",
-     "As of June 30, 2026, the balance of these accruals was $12.3 million.",
-     "In 2025, the Company signed a material lease agreement related to a future innovation center in Germany."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [P6] and [P8], while [P5] carries Item 5.07 in its title without reproducing the voting results text.",
-    "claim": "What were the shareholder voting results for the Board nominees at the annual meeting, and which Board committees were Richard J. Harshman and Dawne Hickton assigned to?",
+    "basis": "The pause and the free operating cash flow figure are stated. The timing of a resumption is not stated.",
+    "claim": "When will operating cash flow turn positive and the paused share repurchase program resume, given first-quarter free operating cash flow of $(211,654) (table in thousands)?",
     "facts": [
      "P5",
-     "P6",
-     "P8"
+     "P3",
+     "F3"
     ],
     "quotes": [
-     "Neither Mr. Harshman, nor Ms. Hickton, will immediately be serving on any Committees of the Board but are expected to be appointed to serve on one or more Committees in the coming months.",
-     "Alvarado will succeed William M. Lambert, current Chairman of the Board, who will retire from the Board at the conclusion of the Company\u2019s Annual Meeting of Shareowners on October 27, 2026."
+     "The Company expects to reassess repurchase activity as cash flow generation improves."
     ],
     "support": "supported"
    }
@@ -2395,18 +1954,18 @@
  },
  "ticker": "KMT",
  "under_review": null,
- "upside": 1.017712798681349,
+ "upside": 0.5805226680315942,
  "valuation": null,
- "value_base": 48.18279136436193,
- "value_bear": 34.02732268657446,
- "value_bull": 69.19463444330384,
+ "value_base": 37.74273227100531,
+ "value_bear": 27.855132595195187,
+ "value_bull": 51.848803676477615,
  "value_per_filed_share": {
-  "base": 48.18279136436193,
-  "bear": 34.02732268657446,
-  "bull": 69.19463444330384
+  "base": 37.74273227100531,
+  "bear": 27.855132595195187,
+  "bull": 51.848803676477615
  },
  "valued": true,
  "verdict": "BUY",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return +30.2 points a year against the required return over 3 years"
+ "verdict_depends_on_rate": false,
+ "verdict_reason": "expected return +19.4 points a year against the required return over 3 years"
 }
