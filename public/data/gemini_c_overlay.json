@@ -2,7 +2,7 @@
  "count": 293,
  "effort": "high",
  "fill_complete": false,
- "generated_at": "2026-12-17T01:56:26Z",
+ "generated_at": "2026-12-17T01:59:14Z",
  "list_covered": 156,
  "list_names": 159,
  "model": "claude-sonnet-5-5",
@@ -18496,24 +18496,24 @@
    "verdict_reason": "some filed figures are years older than the latest annual report"
   },
   "XHR": {
-   "alpha_pts": 0.022935136758073238,
+   "alpha_pts": -2.7257630523323026,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-11-03T21:35:41.000Z",
     "accepted_utc": "2026-11-04T02:35:41Z",
     "accession": "0001628280-26-069588",
-    "decision_time": "2026-11-22T02:11:20Z",
+    "decision_time": "2026-12-17T01:56:54Z",
     "form": "10-Q",
     "period": "2026-09-30"
    },
    "claims": 83,
    "claims_supported": 79,
-   "date": "2026-11-22T02:11:20Z",
+   "date": "2026-12-17T01:56:54Z",
    "decided": {
     "method": "decided.v1",
-    "version": "decided.v3.1 2026-11-20 WO_NC10a"
+    "version": "decided.v3.6 2026-12-17 DA3"
    },
-   "equity_value": 1879364095.789385,
+   "equity_value": 1793495719.141972,
    "family": "real_estate",
    "far_from_price": false,
    "filed_shares": 92245835.0,
@@ -18523,40 +18523,72 @@
     "In February 2026, Xenia repaid in full the $51.8 million mortgage loan on Grand Bohemian Hotel Orlando, Autograph Collection (while P5 reports a February payoff of the $52 million mortgage loan secured by Hotel Beauden, Autograph Collection), and nine-month mortgage debt payoffs totaled (63,396) (table in thousands)."
    ],
    "in_code_book": false,
-   "ke": 0.08810416995838788,
+   "ke": 0.09953151149019607,
    "market_cap_at_publish": 2057606458,
-   "model": "gemini-4-hydrogen-high",
+   "model": "claude-sonnet-5-5",
    "news_count": 0,
    "no_value_reason": null,
    "pending_offer": null,
    "price_at_publish": 20.79,
    "qwen_book": null,
-   "rate_band_verdicts": null,
+   "rate": {
+    "beta": {
+     "beta_own": 0.8987786304115072,
+     "beta_se": 0.044933264294790706,
+     "beta_used": 0.8963929230740896,
+     "beta_used_unclamped": 0.8963929230740896,
+     "days": 1260,
+     "first_day": "2021-12-07",
+     "last_day": "2026-12-14",
+     "sector_loading": 0.7782300000000001,
+     "source": "own_vasicek",
+     "tau2": 0.1,
+     "ticker": "XHR",
+     "version": "m3q.beta.v3",
+     "weight_own": 0.9802095857142985,
+     "why": null
+    },
+    "closure_erp": 0.057041404694322756,
+    "ke": 0.09953151149019607,
+    "loading_adjusted": 0.7782300000000001,
+    "rf": 0.0484,
+    "version": "m3q.coe.v4"
+   },
+   "rate_band_verdicts": {
+    "high": "AVOID",
+    "low": "BUY"
+   },
+   "reading": {
+    "date": "2026-11-22T02:11:20Z",
+    "model": "gemini-4-hydrogen-high via agy",
+    "reused": true,
+    "run_dir": "cache/m3m/runs/XHR_20261122T021120Z_8eb207f8ec7f_1"
+   },
    "release_truncated": [
     "0001628280-26-069069"
    ],
-   "screener_commit": "1c6396ca5d60cb0d335576b3f6eb8abbb9c871dd",
+   "screener_commit": "691fb16b17290df53e6cdd49e01ccd146d9af5fc",
    "seed_base": {
-    "1000": 19.951023597332654,
-    "3000": 20.79583713170482
+    "1000": 19.718845251286155,
+    "3000": 19.166286400283195
    },
    "seeds_agree": true,
    "share_unit_note": null,
    "source": "on request (method_changed)",
    "under_review": null,
-   "upside": -0.08662607055766491,
-   "value_base": 20.373430364518736,
-   "value_bear": 13.946541900109446,
-   "value_bull": 28.519194026747073,
+   "upside": -0.12835823771409838,
+   "value_base": 19.442565825784676,
+   "value_bear": 15.157118467560299,
+   "value_bull": 23.085137509727165,
    "value_per_filed_share": {
-    "base": 20.373430364518736,
-    "bear": 13.946541900109446,
-    "bull": 28.519194026747073
+    "base": 19.442565825784676,
+    "bear": 15.157118467560299,
+    "bull": 23.085137509727165
    },
    "valued": true,
-   "verdict": "WATCH",
-   "verdict_depends_on_rate": null,
-   "verdict_reason": "expected return +0.0 points a year against the required return over 3 years (BUY needs 4 or more)"
+   "verdict": "AVOID",
+   "verdict_depends_on_rate": true,
+   "verdict_reason": "expected return -2.7 points a year against the required return over 3 years"
   },
   "YALA": {
    "alpha_pts": 29.81387101114833,
@@ -18771,10 +18803,10 @@
  },
  "valued_count": 196,
  "verdict_counts": {
-  "AVOID": 86,
+  "AVOID": 87,
   "BUY": 72,
   "NO_CALL": 110,
-  "WATCH": 25
+  "WATCH": 24
  },
  "verdict_rule": "Expected value = the bear, base and bull values weighted by the valuation's probabilities. BUY: its return over 3 years is 4 points a year or more above the required return, in both runs. WATCH: above zero. AVOID: zero or less. NO_CALL: not valued."
 }
