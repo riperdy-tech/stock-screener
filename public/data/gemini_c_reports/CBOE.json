@@ -1,31 +1,72 @@
 {
- "alpha_pts": -12.889353449690994,
+ "alpha_pts": -4.705990852236659,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-10-30T12:16:33.000Z",
   "accepted_utc": "2026-10-30T16:16:33Z",
   "accession": "0001628280-26-068447",
-  "decision_time": "2026-12-15T00:17:18Z",
+  "decision_time": "2026-12-17T02:01:24Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
  "claims": 94,
  "claims_supported": 86,
- "date": "2026-12-15T00:17:18Z",
+ "date": "2026-12-17T02:01:24Z",
  "decided": {
   "flags": [
-   "situation_unclear",
-   "run 1000: quotes_verified: 18 of 18",
+   "run 1000: base_year_not_representative",
+   "run 1000: quotes_verified: 11 of 11",
    "run 1000: acquisitions_paid_not_filed_taken_as_0",
    "run 1000: special_distributions_not_filed_taken_as_0",
-   "run 3000: quotes_verified: 17 of 17",
+   "run 1000: ebitda_margin_above_record: year 1 0.3864 (filed at most 0.3372); the read's margin and its capex may not fit together",
+   "run 3000: base_year_not_representative",
+   "run 3000: quotes_verified: 12 of 12",
    "run 3000: acquisitions_paid_not_filed_taken_as_0",
-   "run 3000: special_distributions_not_filed_taken_as_0"
+   "run 3000: special_distributions_not_filed_taken_as_0",
+   "run 3000: ebitda_margin_above_record: year 1 0.3864 (filed at most 0.3372); the read's margin and its capex may not fit together"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "year 1 growth 0.1607 and margin 0.3721, margin 0.2897 (persist), growth 0.0375, terminal RONIC 0.0989 (equity return r 0.0989), F 10",
-  "run_gap": 0.04420506549365915,
+  "old_defaults_inputs": "year 1 growth 0.1607 and margin 0.3721, margin 0.2897 (persist), growth 0.0375, terminal RONIC 0.0769 (equity return r 0.0769), F 10",
+  "rate": {
+   "beta": {
+    "beta_own": -0.11449818661456303,
+    "beta_se": 0.04276714789449279,
+    "beta_used": 0.5,
+    "beta_used_unclamped": -0.0966219536433626,
+    "days": 1260,
+    "first_day": "2021-12-07",
+    "last_day": "2026-12-14",
+    "sector_loading": 0.8807400000000001,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "CBOE",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9820382364627619,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.07692070234716138,
+   "loading_adjusted": 0.8807400000000001,
+   "rf": 0.0484,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.09688519399017434,
+   "ke_low": 0.05695621070414841,
+   "values_high": {
+    "base": 228.76296548845812,
+    "bear": 172.1640130264852,
+    "bull": 305.91358308894786
+   },
+   "values_low": {
+    "base": 561.0746578065414,
+    "bear": 332.6164829472008,
+    "bull": 953.5486267928147
+   }
+  },
+  "run_gap": 0.014294547375678889,
   "runs": {
    "1000": {
     "adjustments": {
@@ -55,7 +96,7 @@
         "quotes": [
          {
           "id": "F3",
-          "quote": "Proceeds from investments and divestiture, net of cash transferred to buyer | 124.1 | 9.5"
+          "quote": "Proceeds from investments and divestiture, net of cash transferred to buyer | 124.1"
          }
         ],
         "scale": "millions",
@@ -67,7 +108,7 @@
         "quotes": [
          {
           "id": "F3",
-          "quote": "Shares issued under employee stock purchase plan | 9.4 | 9.2"
+          "quote": "Shares issued under employee stock purchase plan | 9.4"
          }
         ],
         "scale": "millions",
@@ -81,7 +122,7 @@
       "flags": [],
       "gross_events": 265500000.0,
       "interim_end": "2026-09-30",
-      "market_cap": 39068540243.0,
+      "market_cap": 38992378904.0,
       "net_effect_on_excess_cash": 1500000.0,
       "shares": {
        "after": 105100000.0,
@@ -115,234 +156,246 @@
     },
     "confidence": "medium",
     "diagnostics": {
-     "da_rule": "vintages",
+     "da_rule": "net_rollforward",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 21130435405.94561,
-     "seam_ratio": 1.0329135704217087,
-     "tv_share": 0.3060372369089092,
-     "wedge_rate_5": -0.00841513904603375
+     "equity_value": 28632154908.797676,
+     "seam_ratio": 1.0122311131080806,
+     "tv_share": 0.5172207286450804,
+     "wedge_rate_5": -0.008803360657622635
     },
     "flags": [
-     "quotes_verified: 18 of 18",
+     "base_year_not_representative",
+     "quotes_verified: 11 of 11",
      "acquisitions_paid_not_filed_taken_as_0",
-     "special_distributions_not_filed_taken_as_0"
+     "special_distributions_not_filed_taken_as_0",
+     "ebitda_margin_above_record: year 1 0.3864 (filed at most 0.3372); the read's margin and its capex may not fit together"
     ],
     "inputs": {
-     "capex_to_revenue": 0.017,
-     "fade_years": 15,
-     "long_run_op_margin": 0.305,
+     "capex_to_revenue": 0.018,
+     "fade_years": 10,
+     "long_run_op_margin": 0.31,
      "op_margin": [
-      0.342,
-      0.335,
+      0.365,
+      0.35,
+      0.34,
       0.33,
-      0.325,
-      0.32
+      0.325
      ],
-     "return_on_new_investment_long_run": 0.35,
+     "return_on_new_investment_long_run": 0.3,
      "rev_growth": [
       0.15,
-      0.055,
-      0.065,
-      0.06,
-      0.055
+      0.07,
+      0.05,
+      0.045,
+      0.04
      ],
-     "terminal_growth": 0.0375
+     "terminal_growth": 0.035
     },
-    "old_defaults_inputs": "year 1 growth 0.1607 and margin 0.3721, margin 0.2897 (persist), growth 0.0375, terminal RONIC 0.0989 (equity return r 0.0989), F 10",
+    "old_defaults_inputs": "year 1 growth 0.1607 and margin 0.3721, margin 0.2897 (persist), growth 0.0375, terminal RONIC 0.0769 (equity return r 0.0769), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 8,
      "kept": 86
     },
     "ranges": {
      "long_run_op_margin": [
-      0.265,
-      0.34
+      0.26,
+      0.35
      ],
      "rev_growth_y3": [
-      0.03,
-      0.095
+      0.02,
+      0.08
      ],
      "terminal_growth": [
       0.025,
-      0.045
+      0.04
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": -0.11449818661456303,
+      "beta_se": 0.04276714789449279,
+      "beta_used": 0.5,
+      "beta_used_unclamped": -0.0966219536433626,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.8807400000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "CBOE",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9820382364627619,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.07692070234716138,
+     "loading_adjusted": 0.8807400000000001,
+     "rf": 0.0484,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.09688519399017434,
+     "ke_low": 0.05695621070414841,
+     "values_high": {
+      "base": 227.53635479877678,
+      "bear": 169.04741746228822,
+      "bull": 302.7942300933333
+     },
+     "values_low": {
+      "base": 555.651541306878,
+      "bear": 311.04402813378545,
+      "bull": 940.4875706658245
+     }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Pooled over those years: capital expenditure / revenue 0.0144; depreciation (without amortization of acquired intangibles) / revenue 0.0110."
-       },
-       {
-        "id": "F3",
-        "quote": "Purchases of property and equipment, data processing software, and leasehold improvements, net | (76.4) | (51.0)"
-       },
-       {
         "id": "P6",
         "quote": "Reaffirms capital expenditures for 2026 are expected to be in the range of $98 to $108 million."
        }
       ],
-      "quotes_given": 3,
-      "why": "Cboe's 5-year pooled capex-to-revenue ratio is 1.44%, but 9M 2026 capital spending rose to $76.4 million (1.88% of 9M revenue) and full-year 2026 guidance is $98-$108 million (~1.9% of revenue) to support platform upgrades and new offerings. Holding 1.70% across Years 1-5 blends current technology investment intensity with the lower historical baseline."
+      "quotes_given": 1,
+      "why": "Guided 2026 capex of $98 to $108M is about 1.9% of expected revenue of roughly $5.4B. As gross revenue grows, the ratio drifts slightly lower, to about 1.8%."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P4",
-        "quote": "On September 29, 2026, the Company announced a 25-year extension of its exclusive licensing agreement with S&P Dow Jones Indices (\u201cS&P DJI\u201d) that will continue the longstanding collaboration through 2051."
-       },
-       {
         "id": "P2",
-        "quote": "In 2025, approximately 68% of our total revenues less cost of revenues were generated by the options and futures segments, the majority of which was generated by products based on exclusively licensed indices (e.g., SPX options) and products based on our proprietary VIX methodology (e.g., VIX options and futures)."
+        "quote": "Loss of our right to exclusively list and trade certain index options and futures could have a material adverse effect on our financial performance."
        }
       ],
-      "quotes_given": 2,
-      "why": "The 25-year extension of Cboe's exclusive S&P Dow Jones Indices license through 2051, paired with proprietary VIX methodology and deeply integrated clearing and market data infrastructure, creates an unusually durable competitive moat. A 15-year fade after Year 5 bridges through 2045 within that exclusivity horizon."
+      "quotes_given": 1,
+      "why": "The exclusive-license franchise is durable and competitive pressure on multi-listed options and equities is gradual, so the fade from the year-5 position to steady state takes about a decade."
      },
      "long_run_op_margin": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Base year (the last filed fiscal year): ended 2025-12-31; base-year revenue $4,714.2 million."
+        "quote": "2022-12-31 | $3,958.5 million | 0.1327 | 0.1237"
        },
        {
-        "id": "P2",
-        "quote": "In 2025, approximately 68% of our total revenues less cost of revenues were generated by the options and futures segments, the majority of which was generated by products based on exclusively licensed indices (e.g., SPX options) and products based on our proprietary VIX methodology (e.g., VIX options and futures)."
+        "id": "REC",
+        "quote": "2023-12-31 | $3,773.5 million | -0.0467 | 0.2803"
        }
       ],
       "quotes_given": 2,
-      "why": "Cboe's 2021-2025 median GAAP operating margin was 26.83%, while 2025 reached 31.12% and 9M 2026 ex-gain hit 35.45%; structural improvements from exiting lower-margin units (CEDX, Japan, Australia, Canada), growing high-margin Data Vantage, and rolling off acquired intangible amortization (D&A/revenue down from 4.79% in 2021 to 2.60% in 2025) justify retaining roughly half of the margin expansion above the 5-year median at 30.5%."
+      "why": "Historic margins were 0.12 to 0.31, with a median of about 0.27 over 2021-2025. The portfolio is now leaner and the S&P exclusivity runs to 2051, so I set a level above the median but below the current peak, consistent with about half the gap persisting."
      },
      "op_margin": {
       "quotes": [
        {
-        "id": "F2",
-        "quote": "Gain on divestiture, net | 71.5 | 0.0 | 71.5 | 0.0"
-       },
-       {
-        "id": "F2",
-        "quote": "Operating income (loss) | 534.3 | 370.3 | 1,515.9 | 1,063.3"
+        "id": "P6",
+        "quote": "expected to be in the range of $830 to $845 million"
        },
        {
         "id": "P6",
-        "quote": "Decreases 2026 Adjusted Operating Expense Guidance2 to $830 to $845 million from $838 to $853 million"
-       },
-       {
-        "id": "P6",
-        "quote": "The increase in total options RPC was due to a product mix shift, with index options representing a higher percentage of total options volume, paired with a 3 percent increase in index options RPC."
+        "quote": "the non-taxable gain on divestiture related to the sale of Cboe Australia"
        }
       ],
-      "quotes_given": 4,
-      "why": "Excluding the non-recurring $71.5 million divestiture gain, 9M 2026 GAAP operating margin reached 35.45% ($1,444.4M on $4,074.4M) on operating leverage, mix shift toward higher-RPC index options, and strategic realignment cost reductions that lowered 2026 adjusted operating expense guidance to $830-$845 million. Year 1 is set at 34.2% to exclude the one-time divestiture gain and reflect Q4 seasonality, easing gradually to 32.0% by Year 5 as volume growth normalizes and competitive fee pressures offset lower intangible amortization."
+      "quotes_given": 2,
+      "why": "Year 1 benefits from the $71.5M divestiture gain and the guided adjusted opex of $830 to $845M against rapidly growing net revenue. The margin then fades as the gain drops out and volumes and volatility normalize. Fees paid for liquidity and regulatory pass-throughs keep the margin on gross revenue lower than net-revenue margins."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Base year: return on tangible capital 1.0000; tax rate 0.2978; total debt $1,442.9 million; cash counted as excess $2,252.6 million; net debt (debt less that cash) $-809.7 million."
-       },
-       {
-        "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0989."
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0769"
        }
       ],
-      "quotes_given": 2,
-      "why": "Cboe operates an asset-light exchange and data network with a 100.00% base-year return on tangible capital and low physical capital needs ($145.7M net PP&E vs. $4,217.0M goodwill and intangibles). While long-run competitive pressures and technology/product investments should pull marginal returns below the 100% cap, incremental organic reinvestment into new index/event contracts and market data feeds should still earn ~35%, well above the 9.89% cost of equity."
+      "quotes_given": 1,
+      "why": "The business is capital-light with high returns on tangible capital. I haircut for competition and set a return well above the 7.69% breakeven, so growth keeps adding value."
      },
      "rev_growth": {
       "quotes": [
        {
-        "id": "F2",
-        "quote": "Total revenues | $ 1,358.8 | $ 1,141.7 | $ 4,074.4 | $ 3,510.2"
+        "id": "P6",
+        "quote": "Net Revenue for the Quarter of $712.2 million, Up 18 percent"
        },
        {
         "id": "P6",
-        "quote": "Increases 2026 Organic Total Net Revenue Growth Target2 to 'high teens' from 'mid to high teens' and Cboe Data Vantage3 Organic Net Revenue Growth Target2 to 'mid teens' from 'low teens'"
-       },
-       {
-        "id": "P4",
-        "quote": "The sale of Cboe Australia closed on July 31, 2026, and the sale of Cboe Canada is expected to close after required approvals have been obtained."
+        "quote": "Organic total net revenue growth2 is expected to be in the 'high teens' range"
        }
       ],
-      "quotes_given": 3,
-      "why": "9M 2026 GAAP total revenues rose 16.07% year over year ($4,074.4M vs. $3,510.2M) and Cboe raised 2026 organic net revenue growth guidance to 'high teens' and Data Vantage to 'mid teens', supporting ~15% GAAP growth in Year 1 after partial-year Australia divestiture drag. Year 2 steps down to 5.5% from tough 2026 index-volume comparisons and the full-year exit of Cboe Australia and pending Cboe Canada sale, before settling at 5.5%-6.5% core growth driven by SPX/VIX options and Data Vantage."
+      "quotes_given": 2,
+      "why": "9M 2026 gross revenue is up about 16% ($4,074.4M vs $3,510.2M). Management raised its organic net revenue growth target to high teens, so year 1 is about 15% including the larger pass-through regulatory fees. Growth then normalizes toward the mid single digits as volumes normalize and the Australia and Canada sales remove revenue."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Cost of equity r 0.0989; long-run nominal growth anchor g_anchor 0.0375."
+        "quote": "Cost of equity r 0.0769; long-run nominal growth anchor g_anchor 0.0375"
        },
        {
         "id": "P4",
-        "quote": "On September 29, 2026, the Company announced a 25-year extension of its exclusive licensing agreement with S&P Dow Jones Indices (\u201cS&P DJI\u201d) that will continue the longstanding collaboration through 2051."
+        "quote": "a 25-year extension of its exclusive licensing agreement with S&P Dow Jones Indices"
        }
       ],
       "quotes_given": 2,
-      "why": "Cboe holds exclusive U.S. rights to SPX options through 2051 and proprietary VIX products tied directly to nominal U.S. equity market capitalization and hedging demand, alongside recurring Data Vantage fees. Over the very long run, nominal revenue growth aligns with the 3.75% nominal growth anchor."
+      "why": "Exchange volumes, data and index products grow roughly with nominal markets. Exclusive licenses support pricing, but competition and regulation limit it, so I set a rate just below the anchor."
      }
     },
     "risks": [
      {
-      "bear_value": 0.22,
+      "bear_value": 0.26,
       "input_hit": "long_run_op_margin",
-      "risk": "Legal or regulatory curtailment of exclusive index licensing rights, or migration of volume to economically similar substitutes (SPY multi-listed options, event prediction markets, OTC derivatives, or foreign venues), eroding Cboe's core proprietary pricing power."
+      "risk": "Volumes and volatility normalize, or fee competition and regulation (equity access fee cap, volume-based tiers, ORF model) compress margins toward the 2021-2025 median or below."
      },
      {
-      "bear_value": 0.015,
+      "bear_value": 0.01,
+      "input_hit": "rev_growth",
+      "risk": "Loss or adverse terms of exclusive SPX or VIX rights, or substitutes (prediction markets, SPY options, off-exchange venues), erode option volumes and growth."
+     },
+     {
+      "bear_value": 0.025,
       "input_hit": "terminal_growth",
-      "risk": "Intense fee competition in multi-listed options and equities, SEC/European market structure and market-data fee caps, and ongoing CAT funding disputes (following the $14.0M Q3 2026 reserve) compressing capture rates and raising compliance/bad-debt costs."
-     },
-     {
-      "bear_value": 0.15,
-      "input_hit": "return_on_new_investment_long_run",
-      "risk": "A sustained low-volatility market regime depressing derivatives trading volumes (~74% of 2025 net revenue comes from transaction and clearing fees) or costly technology/cybersecurity remediation and lower-return M&A."
+      "risk": "Lower long-run nominal growth because of market share losses in equities and Europe, and regulatory cuts to market data and tape-plan fees."
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.265,
+      "long_run_op_margin": 0.26,
       "rev_growth": [
-       0.11499999999999999,
-       0.019999999999999997,
-       0.03,
-       0.024999999999999994,
-       0.019999999999999997
+       0.12,
+       0.04000000000000001,
+       0.02,
+       0.014999999999999996,
+       0.009999999999999998
       ],
       "terminal_growth": 0.025
      },
      "bull": {
-      "long_run_op_margin": 0.34,
+      "long_run_op_margin": 0.35,
       "rev_growth": [
        0.18,
-       0.08499999999999999,
-       0.095,
-       0.09,
-       0.08499999999999999
+       0.1,
+       0.08,
+       0.075,
+       0.07
       ],
-      "terminal_growth": 0.045
+      "terminal_growth": 0.04
      }
     },
     "situation": {
-     "base_year_representative": "unclear",
-     "cyclical": "unclear",
+     "base_year_representative": "no",
+     "cyclical": "yes",
      "debt_level_representative": {
-      "answer": "unclear",
-      "why": "Total debt remained virtually unchanged from $1,442.9 million at December 31, 2025 to $1,444.3 million at September 30, 2026, but $649.8 million shifted into current portion of long-term debt and the filings in the packet do not state whether it will be repaid from cash or refinanced."
+      "answer": "yes",
+      "why": "Debt of about $1.4B is small against cash of $2.66B and rising earnings, and the company is net cash, so the level is modest relative to size."
      },
-     "margin_position": "GAAP operating margin rose to 31.12% in 2025 (above the 2021-2025 median of 26.83%) and 35.45% ex-divestiture gain in 9M 2026 due to strong mix shift toward high-fee proprietary index options and Data Vantage, declining acquired-intangible amortization, and strategic realignment cost cuts, partly offset by pass-through regulatory fee volatility and a $14.0 million CAT reserve.",
+     "margin_position": "The latest margin is above the company's own 5-year median. Volume-driven earnings (record 0DTE index options activity, higher volatility), cost cuts from exiting subscale businesses, and gains on sales have lifted the margin. About 9M 2026 is a further step up, at roughly 37% including a one-time divestiture gain. Pass-through regulatory fees and liquidity rebates are in gross revenue and depress the margin ratio, so margins sit well below net-revenue margins.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The 29.78% base-year tax rate is slightly above the 27.5% to 29.5% full-year 2026 adjusted effective tax rate guidance, making it broadly representative once the non-taxable Q3 2026 Australia divestiture gain is excluded."
+      "why": "The base-year rate of 0.2978 is consistent with the company's guidance for the effective tax rate on adjusted earnings of 27.5 to 29.5 percent."
      },
-     "why": "Cboe is not classically GDP-cyclical because market stress and volatility spikes drive counter-cyclical hedging demand (revenue grew 37.30% in 2020 and 13.27% in 2022), yet transaction and clearing fees (~74% of 2025 net revenue) still fluctuate with volatility regimes (revenue fell 4.67% in 2023). The 2025 base year reflects solid core performance, but Cboe has since sold Cboe Australia, agreed to sell Cboe Canada, decommissioned CEDX, and seen 9M 2026 operating margin expand further as high-margin SPX/VIX options and Data Vantage scale. Additionally, the base-year non-operating baseline K_0 of $-7.9 million embeds non-operating income offsetting $52.3 million of debt interest whose exact FY2025 one-off components are not broken out in the packet."
+     "why": "The 2025 margin of 0.3112 is already above the 2021-2025 median of about 0.268. 2026 is running higher still, on strong volumes, a $71.5M divestiture gain and cost reductions. Part of the improvement is structural (exited low-margin businesses, S&P license extended to 2051), but volume sensitivity means I expect only about half of the gap above the median to persist."
     },
-    "value_at_old_defaults": 172.1434546239936,
+    "value_at_old_defaults": 215.46472283164948,
     "values": {
-     "base": 241.47498652828395,
-     "bear": 169.96950412005205,
-     "bull": 338.37163751165497
+     "base": 313.99752866112294,
+     "bear": 213.43169031928105,
+     "bull": 449.16443763746497
     }
    },
    "3000": {
@@ -399,7 +452,7 @@
       "flags": [],
       "gross_events": 265500000.0,
       "interim_end": "2026-09-30",
-      "market_cap": 39068540243.0,
+      "market_cap": 38992378904.0,
       "net_effect_on_excess_cash": 1500000.0,
       "shares": {
        "after": 105100000.0,
@@ -433,65 +486,101 @@
     },
     "confidence": "medium",
     "diagnostics": {
-     "da_rule": "vintages",
+     "da_rule": "net_rollforward",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 22178726196.11895,
-     "seam_ratio": 1.0362498063134935,
-     "tv_share": 0.36694052914098485,
-     "wedge_rate_5": -0.009505457528761122
+     "equity_value": 29074605969.04964,
+     "seam_ratio": 1.0100561507793369,
+     "tv_share": 0.5668190371638303,
+     "wedge_rate_5": -0.009129160285998215
     },
     "flags": [
-     "quotes_verified: 17 of 17",
+     "base_year_not_representative",
+     "quotes_verified: 12 of 12",
      "acquisitions_paid_not_filed_taken_as_0",
-     "special_distributions_not_filed_taken_as_0"
+     "special_distributions_not_filed_taken_as_0",
+     "ebitda_margin_above_record: year 1 0.3864 (filed at most 0.3372); the read's margin and its capex may not fit together"
     ],
     "inputs": {
-     "capex_to_revenue": 0.0175,
-     "fade_years": 12,
-     "long_run_op_margin": 0.305,
+     "capex_to_revenue": 0.018,
+     "fade_years": 8,
+     "long_run_op_margin": 0.32,
      "op_margin": [
-      0.354,
-      0.348,
-      0.342,
-      0.335,
-      0.328
+      0.365,
+      0.35,
+      0.345,
+      0.34,
+      0.335
      ],
-     "return_on_new_investment_long_run": 0.5,
+     "return_on_new_investment_long_run": 0.35,
      "rev_growth": [
       0.15,
-      0.055,
-      0.075,
-      0.068,
-      0.06
+      0.05,
+      0.05,
+      0.045,
+      0.04
      ],
-     "terminal_growth": 0.0375
+     "terminal_growth": 0.035
     },
-    "old_defaults_inputs": "year 1 growth 0.1607 and margin 0.3721, margin 0.2897 (persist), growth 0.0375, terminal RONIC 0.0989 (equity return r 0.0989), F 10",
+    "old_defaults_inputs": "year 1 growth 0.1607 and margin 0.3721, margin 0.2897 (persist), growth 0.0375, terminal RONIC 0.0769 (equity return r 0.0769), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 8,
      "kept": 86
     },
     "ranges": {
      "long_run_op_margin": [
-      0.255,
-      0.35
+      0.27,
+      0.37
      ],
      "rev_growth_y3": [
-      0.03,
-      0.115
+      0.02,
+      0.08
      ],
      "terminal_growth": [
-      0.025,
-      0.0475
+      0.03,
+      0.04
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": -0.11449818661456303,
+      "beta_se": 0.04276714789449279,
+      "beta_used": 0.5,
+      "beta_used_unclamped": -0.0966219536433626,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.8807400000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "CBOE",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9820382364627619,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.07692070234716138,
+     "loading_adjusted": 0.8807400000000001,
+     "rf": 0.0484,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.09688519399017434,
+     "ke_low": 0.05695621070414841,
+     "values_high": {
+      "base": 229.98957617813946,
+      "bear": 175.2806085906822,
+      "bull": 309.03293608456244
+     },
+     "values_low": {
+      "base": 566.4977743062047,
+      "bear": 354.18893776061606,
+      "bull": 966.6096829198051
+     }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
-       {
-        "id": "REC",
-        "quote": "Pooled over those years: capital expenditure / revenue 0.0144; depreciation (without amortization of acquired intangibles) / revenue 0.0110."
-       },
        {
         "id": "P6",
         "quote": "Reaffirms capital expenditures for 2026 are expected to be in the range of $98 to $108 million."
@@ -501,176 +590,155 @@
         "quote": "Purchases of property and equipment, data processing software, and leasehold improvements, net | (76.4) | (51.0)"
        }
       ],
-      "quotes_given": 3,
-      "why": "Capital intensity averaged 1.44% of revenue over 2021-2025, but 2026 capex stepped up to $76.4 million in nine months (1.88% of revenue) with full-year guidance of $98-$108 million (~1.9% of revenue) for technology and data initiatives. Holding 1.75% across Years 1-5 blends elevated 2026 platform spending with modest moderation toward historical norms."
+      "quotes_given": 2,
+      "why": "2026 capex guidance of $98 to $108M on revenue near $5.4B is about 1.9%, above the pooled 1.44%. The capex line already includes data processing software. I use 1.8% as growth slows."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P4",
-        "quote": "On September 29, 2026, the Company announced a 25-year extension of its exclusive licensing agreement with S&P Dow Jones Indices (\u201cS&P DJI\u201d) that will continue the longstanding collaboration through 2051. Under the agreement, the Company will continue to have the exclusive rights to offer trading in its flagship SPX options."
+        "id": "P2",
+        "quote": "In 2025, approximately 68% of our total revenues less cost of revenues were generated by the options and futures segments"
        }
       ],
       "quotes_given": 1,
-      "why": "The 25-year extension of Cboe's exclusive S&P Dow Jones Indices license through 2051 secures its flagship SPX options and VIX ecosystem far longer than an ordinary company's moat, supporting a 12-year fade (years 6 to 17) rather than a rapid collapse, while still recognizing competition in non-exclusive segments."
+      "why": "The exclusive licences through 2051 and a diversified data business justify a long fade of 8 years rather than a short one. Competitive fee pressure and substitute products argue against a longer one."
      },
      "long_run_op_margin": {
       "quotes": [
        {
         "id": "REC",
+        "quote": "2023-12-31 | $3,773.5 million | -0.0467 | 0.2803"
+       },
+       {
+        "id": "REC",
         "quote": "2025-12-31 | $4,714.2 million | 0.1513 | 0.3112"
-       },
-       {
-        "id": "P2",
-        "quote": "In 2025, approximately 68% of our total revenues less cost of revenues were generated by the options and futures segments, the majority of which was generated by products based on exclusively licensed indices (e.g., SPX options) and products based on our proprietary VIX methodology (e.g., VIX options and futures)."
-       },
-       {
-        "id": "P2",
-        "quote": "These changes have resulted in significant pricing pressures on us, especially on transaction fees and incentives for multi-listed products."
        }
       ],
-      "quotes_given": 3,
-      "why": "Fading to 30.5% keeps roughly half of the gap between 2026's ~35.4% underlying margin and the 2021-2025 median of 26.83% while sitting just below 2025's 31.12%. This reflects Cboe's permanent portfolio pruning, lower ongoing intangible amortization, and exclusive SPX/VIX mix (68% of 2025 net revenue from Options and Futures), tempered by persistent pricing pressure in multi-listed options and cash equities."
+      "quotes_given": 2,
+      "why": "The margin is above the 5-year median, so I keep roughly half to two-thirds of the gap. Regulatory pass-through revenue dilutes the margin on gross revenue, and the exclusive SPX and VIX franchise supports a structurally higher level than 2021-2023. I settle at 0.32, between the median and the 2026 run-rate."
      },
      "op_margin": {
       "quotes": [
-       {
-        "id": "F2",
-        "quote": "Operating income (loss) | 534.3 | 370.3 | 1,515.9 | 1,063.3"
-       },
        {
         "id": "F2",
         "quote": "Gain on divestiture, net | 71.5 | 0.0 | 71.5 | 0.0"
        },
        {
         "id": "P6",
-        "quote": "Adjusted operating expenses2 in 2026 are expected to be in the range of $830 to $845 million, down from prior guidance of $838 to $853 million. The guidance excludes the expected amortization of acquired intangible assets of $59 million; the company adjusts for this amount in its non-GAAP reconciliation."
+        "quote": "were down $6.2 million compared to $210.2 million in the third quarter of 2025"
        }
       ],
-      "quotes_given": 3,
-      "why": "Nine-month 2026 GAAP operating margin was 37.21%, or 35.45% excluding the $71.5 million divestiture gain (excluded from Year 1 so disposal proceeds are not double-counted), aided by lowered 2026 adjusted operating expense guidance of $830-$845 million and lower acquired intangible amortization of $59 million. Margin then eases gradually from 35.4% in Year 1 to 32.8% in Year 5 as trading-volume tailwinds normalize and competitive fee pressure persists in multi-listed options and cash equities."
+      "quotes_given": 2,
+      "why": "2026 GAAP margin is lifted by the $71.5M divestiture gain and lower adjusted operating expenses. Year 1 is about 0.365. From year 2 the gain drops out and volume normalizes, so I fade the margin toward the long-run level."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Base year: return on tangible capital 1.0000; tax rate 0.2978; total debt $1,442.9 million; cash counted as excess $2,252.6 million; net debt (debt less that cash) $-809.7 million."
-       },
-       {
-        "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0989."
+        "quote": "return on tangible capital 1.0000"
        }
       ],
-      "quotes_given": 2,
-      "why": "Cboe operates an asset-light exchange and data platform that earned the 100% cap on tangible capital in 2025, well above the 9.89% cost of equity. A 50% long-run return on new investment preserves high incremental economics from adding products and data feeds onto existing infrastructure while prudently discounting from 100% for ongoing platform, clearing, and cybersecurity capital needs."
+      "quotes_given": 1,
+      "why": "The business is asset-light: tangible capital is small, so the base-year return on tangible capital is 1.0000. New returns will fade as competition and the cost of tech investment bite, but they remain far above the 0.0769 cost of equity. I use 0.35."
      },
      "rev_growth": {
       "quotes": [
        {
+        "id": "P6",
+        "quote": "Net Revenue for the Quarter of $712.2 million, Up 18 percent"
+       },
+       {
         "id": "F2",
         "quote": "Total revenues | $ 1,358.8 | $ 1,141.7 | $ 4,074.4 | $ 3,510.2"
-       },
-       {
-        "id": "P6",
-        "quote": "Organic total net revenue growth2 is expected to be in the 'high teens' range, up from prior guidance of 'mid to high teens' in 2026."
-       },
-       {
-        "id": "P4",
-        "quote": "The sale of Cboe Australia closed on July 31, 2026, and the sale of Cboe Canada is expected to close after required approvals have been obtained."
        }
       ],
-      "quotes_given": 3,
-      "why": "Nine-month 2026 GAAP revenue rose 16.1% to $4,074.4 million and management raised 2026 organic net revenue growth guidance to 'high teens', supporting ~15% Year 1 growth even after Cboe Australia closed on July 31, 2026. Year 2 slows to 5.5% to reflect the pending Cboe Canada sale and normalization from 2026's 0DTE surge before recovering to 7.5% in Year 3 (near Cboe's 7.9% 2018-2025 CAGR) and tapering to 6.0% by Year 5."
+      "quotes_given": 2,
+      "why": "Year 1 (2026) is set from nine-month revenue of $4,074.4M and guidance for high-teens organic net revenue growth. That puts the year near $5.4B, about 15% above 2025, net of the Australia sale and CEDX wind-down. Later years fade as volumes normalize from record 0DTE levels. Growth rests on Data Vantage, index options and prediction markets, with the Canada sale and lost exchange share as drags."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Cost of equity r 0.0989; long-run nominal growth anchor g_anchor 0.0375."
+        "quote": "long-run nominal growth anchor g_anchor 0.0375"
        },
        {
-        "id": "P2",
-        "quote": "In 2025, approximately 74% of our revenues less cost of revenues were generated by our transaction and clearing-based business. which is heavily oriented towards U.S. index and equity options."
+        "id": "P4",
+        "quote": "a 25-year extension of its exclusive licensing agreement with S&P Dow Jones Indices"
        }
       ],
       "quotes_given": 2,
-      "why": "Long-run perpetual growth is anchored at the 3.75% nominal growth benchmark because equity-linked notional volumes and proprietary Data Vantage subscriptions tend to scale with nominal capital markets, while mature exchange fee competition and regulatory oversight prevent perpetual compounding above nominal GDP."
+      "why": "The long-run nominal anchor is 0.0375. I use slightly less because options and equities volume growth is competitive and fee pressure persists, though the S&P exclusivity to 2051 protects the core franchise."
      }
     },
     "risks": [
      {
-      "bear_value": 0.21,
-      "input_hit": "long_run_op_margin",
-      "risk": "Loss, legal invalidation, or adverse commercial terms on exclusive index licenses (especially SPX) or proprietary VIX rights, or volume migration to economically similar substitutes such as SPY options or event prediction markets."
+      "bear_value": 0.0,
+      "input_hit": "rev_growth",
+      "risk": "Trading volumes and volatility normalize after record 0DTE and index options activity, stalling growth after 2026"
      },
      {
-      "bear_value": 0.25,
+      "bear_value": 0.27,
       "input_hit": "long_run_op_margin",
-      "risk": "Prolonged low-volatility market regime coupled with SEC/European fee regulation (equity access fee cap, Rule 611, Consolidated Data Plan, EU consolidated tape) and aggressive multi-listed exchange pricing."
-     },
-     {
-      "bear_value": 0.015,
-      "input_hit": "terminal_growth",
-      "risk": "Disintermediation from emerging settlement technologies such as tokenization and self-clearing, or regulatory constraints on market-data pricing power slowing secular growth."
+      "risk": "Competition, regulatory fee caps, or loss of share compress transaction fees and margin"
      },
      {
       "bear_value": 0.025,
-      "input_hit": "capex_to_revenue",
-      "risk": "Material cybersecurity breach, trading system outage, or mandatory market-structure/clearing infrastructure rebuild driving sustained elevated capital expenditures."
+      "input_hit": "terminal_growth",
+      "risk": "Substitute products or changes in exclusive-licence economics lower returns and growth"
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.255,
+      "long_run_op_margin": 0.27,
       "rev_growth": [
-       0.105,
-       0.010000000000000002,
-       0.03,
-       0.023000000000000007,
-       0.015
+       0.12,
+       0.02,
+       0.02,
+       0.014999999999999996,
+       0.009999999999999998
       ],
-      "terminal_growth": 0.025
+      "terminal_growth": 0.03
      },
      "bull": {
-      "long_run_op_margin": 0.35,
+      "long_run_op_margin": 0.37,
       "rev_growth": [
-       0.19,
-       0.095,
-       0.115,
-       0.10800000000000001,
-       0.1
+       0.18,
+       0.08,
+       0.08,
+       0.075,
+       0.07
       ],
-      "terminal_growth": 0.0475
+      "terminal_growth": 0.04
      }
     },
     "situation": {
-     "base_year_representative": "yes",
-     "cyclical": "no",
+     "base_year_representative": "no",
+     "cyclical": "yes",
      "debt_level_representative": {
-      "answer": "unclear",
-      "why": "Total debt was virtually unchanged from $1,442.9 million at year-end 2025 to $1,444.3 million at September 30, 2026, but $649.8 million became current without stated refinancing versus cash-repayment plans while unrestricted cash reached $2,662.6 million and buyback authorization expanded to approximately $1.0 billion."
+      "answer": "yes",
+      "why": "Total debt of about $1.44 billion is modest against operating income of over $1.5 billion in nine months and cash of $2.66 billion, and it was flat at $1,444.3 million at September 30, 2026."
      },
-     "margin_position": "GAAP operating margin expanded from 26.83% in 2024 to 31.12% in 2025 and 35.45% in the first nine months of 2026 (excluding the $71.5 million Cboe Australia divestiture gain) as high-margin proprietary index options (SPX 0DTE, VIX) and Data Vantage outgrew lower-margin cash equities, acquired intangible amortization declined, and Cboe exited or rationalized subscale businesses (Cboe Japan, CEDX, Australia, and pending Canada).",
+     "margin_position": "The 2025 GAAP margin of 0.3112 is above the 5-year median of about 0.27 (2021-2025: 0.2306, 0.1237, 0.2803, 0.2683, 0.3112). Reasons: record index-options volumes, higher access and data fees, cost cuts from the portfolio exits, and earlier years burdened by amortization and impairments. The 2026 nine-month margin is about 35.5% before the divestiture gain, with a pass-through regulatory fee gross-up in revenue. Part of this reflects elevated volume and should partly revert.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The 2025 effective tax rate of 29.78% is in line with Q3 2025's 30.1% and sits just above management's 27.5% to 29.5% full-year 2026 adjusted tax-rate guidance (the 25.42% nine-month 2026 GAAP rate was lowered by the non-taxable Australia divestiture gain)."
+      "why": "The base-year rate of 0.2978 sits close to the company's guided 27.5 to 29.5 percent effective tax rate on adjusted earnings."
      },
-     "why": "2025 reflects Cboe's core exchange and market-data earnings engine without the major impairment distortion seen in 2022, though 2026 is stepping up in both revenue and margin as 0DTE index options and Data Vantage scale while subscale units exit. Because 2025 still included Cboe Australia (sold July 31, 2026), Cboe Canada (pending sale), CEDX, and Japan, Year 1 and Year 2 forecasts adjust for those divestitures and wind-downs alongside 2026 actuals and guidance. Margin and growth also remain exposed to Section 31 regulatory fee pass-through swings in gross revenue and market-volatility cycles."
+     "why": "2025 revenue and margin were rising and 2026 is running well above them (9M revenue $4,074.4M vs $3,510.2M). Volumes are record-level and cyclical, and the revenue line is grossed up by regulatory fee pass-throughs with zero operating income effect. The base year is a reasonable but not stable anchor, so I fade growth and margin toward a lower, structural level. The S&P exclusive license through 2051 and the Data Vantage growth support a margin above the old median."
     },
-    "value_at_old_defaults": 172.1434546239936,
+    "value_at_old_defaults": 215.46472283164948,
     "values": {
-     "base": 252.39066833748913,
-     "bear": 165.1189059367827,
-     "bull": 395.23288607400883
+     "base": 318.5182923457475,
+     "bear": 227.32648093235048,
+     "bull": 459.8788038179406
     }
    }
   },
-  "situation_unclear": true,
-  "value_at_old_defaults": 172.1434546239936,
-  "value_at_old_defaults_quoted": 172.1434546239936,
-  "version": "decided.v3.1 2026-11-20 WO_NC10a"
+  "situation_unclear": false,
+  "value_at_old_defaults": 215.46472283164948,
+  "value_at_old_defaults_quoted": 215.46472283164948,
+  "version": "decided.v3.6 2026-12-17 DA3"
  },
- "equity_value": 25952640163.196377,
+ "equity_value": 33238706393.911045,
  "family": "operating",
  "far_from_price": false,
  "filed_shares": 105100000.0,
@@ -680,9 +748,9 @@
   "Cboe closed the sale of Cboe Australia to TMX Group Limited under an approximately $300 million definitive agreement covering Cboe Australia and Cboe Canada, recording a net gain on divestiture of $71.5 (table in millions)."
  ],
  "in_code_book": false,
- "ke": 0.09892399354704223,
+ "ke": 0.07692070234716138,
  "market_cap_at_publish": 38992378904,
- "model": "gemini-4-hydrogen-high",
+ "model": "claude-sonnet-5-5",
  "news": [
   {
    "day": "2026-12-16",
@@ -726,16 +794,25 @@
  "pending_offer": null,
  "price_at_publish": 373.74,
  "qwen_book": null,
- "rate_band_verdicts": null,
- "release_truncated": [],
- "screener_commit": "09574b81d8cc9ac87692339a29d2d0fb0f64815f",
- "seed_base": {
-  "1000": 241.47498652828395,
-  "3000": 252.39066833748913
+ "rate_band_verdicts": {
+  "high": "AVOID",
+  "low": "BUY"
  },
- "seeds_agree": false,
+ "reading": {
+  "date": "2026-12-15T00:17:18Z",
+  "model": "gemini-4-hydrogen-high via agy",
+  "reused": true,
+  "run_dir": "cache/m3m/runs/CBOE_20261215T001718Z_9c0b65c81d5d_1"
+ },
+ "release_truncated": [],
+ "screener_commit": "691fb16b17290df53e6cdd49e01ccd146d9af5fc",
+ "seed_base": {
+  "1000": 313.99752866112294,
+  "3000": 318.5182923457475
+ },
+ "seeds_agree": true,
  "share_unit_note": null,
- "source": "screener list refresh",
+ "source": "on request (method_changed)",
  "tasks": {
   "business_model": [
    {
@@ -2033,18 +2110,18 @@
  },
  "ticker": "CBOE",
  "under_review": null,
- "upside": -0.33441762486222537,
+ "upside": -0.14755889924681465,
  "valuation": null,
- "value_base": 246.93282743288654,
- "value_bear": 167.54420502841737,
- "value_bull": 366.8022617928319,
+ "value_base": 316.25791050343526,
+ "value_bear": 220.37908562581578,
+ "value_bull": 454.5216207277028,
  "value_per_filed_share": {
-  "base": 246.93282743288654,
-  "bear": 167.54420502841737,
-  "bull": 366.8022617928319
+  "base": 316.25791050343526,
+  "bear": 220.37908562581578,
+  "bull": 454.5216207277028
  },
  "valued": true,
  "verdict": "AVOID",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return -12.9 points a year against the required return over 3 years"
+ "verdict_depends_on_rate": true,
+ "verdict_reason": "expected return -4.7 points a year against the required return over 3 years"
 }
