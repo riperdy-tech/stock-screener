@@ -1,33 +1,29 @@
 {
- "alpha_pts": 6.980737998171467,
+ "alpha_pts": 0.10307697065423116,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-11-05T21:07:24.000Z",
   "accepted_utc": "2026-11-06T02:07:24Z",
   "accession": "0001403161-26-000134",
-  "decision_time": "2026-12-15T14:21:35Z",
+  "decision_time": "2026-12-18T12:33:21Z",
   "form": "10-K",
   "period": "2026-09-30"
  },
  "claims": 114,
  "claims_supported": 110,
- "date": "2026-12-15T14:21:35Z",
+ "date": "2026-12-18T12:33:21Z",
  "decided": {
   "flags": [
-   "run 1000: base_year_not_representative",
-   "run 1000: tax_rate_representative_no: The 16.34% GAAP effective tax rate in fiscal 2026 was lowered by a one-time $314 million deferred tax benefit from a change in U.S. taxation of certain foreign earnings and $284 million in legal settlement tax benefits, compared with Visa's non-GAAP effective tax rate of 17.9% in fiscal 2026 and 17.7% in fiscal 2025.",
    "run 1000: shares_from_ix_class_members:0001403161-26-000134:CommonClassAMember",
    "run 1000: shares_reconciled_with_class_eps",
-   "run 1000: quotes_verified: 18 of 18",
-   "run 3000: base_year_not_representative",
-   "run 3000: tax_rate_representative_no: The 16.34% base-year tax rate included a one-time $314 million deferred tax benefit and $284 million of legal settlement tax benefits, whereas Visa's non-GAAP effective tax rate was 17.9% for FY2026 (18.4% in Q4) alongside ongoing IRS and foreign tax examinations and global minimum tax rules.",
+   "run 1000: quotes_verified: 16 of 16",
    "run 3000: shares_from_ix_class_members:0001403161-26-000134:CommonClassAMember",
    "run 3000: shares_reconciled_with_class_eps",
-   "run 3000: quotes_verified: 20 of 20"
+   "run 3000: quotes_verified: 19 of 19"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "margin 0.6271 (persist), growth 0.0375, terminal RONIC 0.0710 (equity return r 0.0812), F 10",
+  "old_defaults_inputs": "margin 0.6271 (persist), growth 0.0375, terminal RONIC 0.0712 (equity return r 0.0814), F 10",
   "rate": {
    "beta": {
     "beta_own": 0.5641826693660649,
@@ -46,27 +42,27 @@
     "why": null
    },
    "closure_erp": 0.057041404694322756,
-   "ke": 0.08118024971631925,
+   "ke": 0.08138024971631924,
    "loading_adjusted": 0.87873,
-   "rf": 0.0488,
+   "rf": 0.049,
    "version": "m3q.coe.v4"
   },
   "rate_band": {
    "half_width": 0.019964491643012963,
-   "ke_high": 0.10114474135933221,
-   "ke_low": 0.06121575807330629,
+   "ke_high": 0.1013447413593322,
+   "ke_low": 0.06141575807330628,
    "values_high": {
-    "base": 317.602696136454,
-    "bear": 217.8550320642707,
-    "bull": 455.6025052687698
+    "base": 283.43440677528446,
+    "bear": 211.77195906249983,
+    "bull": 376.96167967637666
    },
    "values_low": {
-    "base": 933.998868619836,
-    "bear": 448.3960839656983,
-    "bull": 2393.489683642807
+    "base": 719.6569640912854,
+    "bear": 413.17833477826787,
+    "bull": 1273.1564618294797
    }
   },
-  "run_gap": 0.0018367738286196892,
+  "run_gap": 0.009717827230539905,
   "runs": {
    "1000": {
     "adjustments": {
@@ -77,72 +73,93 @@
        "quotes": [
         {
          "id": "P4",
-         "quote": "GAAP non-operating expense was $17 million for the fiscal full-year 2026, including $124 million of net equity investment gains. Excluding this item, non-GAAP non-operating expense was $141 million."
+         "quote": "Current year's results also included $124 million of net gains from equity investments and $305 million from the amortization of acquired intangible assets and acquisition-related costs."
+        },
+        {
+         "id": "F3",
+         "quote": "(Gains) losses on equity investments, net | (124) | 87 | 94"
         }
        ],
-       "quotes_given": 1,
+       "quotes_given": 2,
        "scale": "millions",
        "sign": "gain",
-       "what": "Net gains on equity investments included in non-operating income (expense)"
+       "what": "Net gains on equity investments inside FY26 non-operating income; Visa itself excludes them from non-GAAP results as not representative of continuing operations, and they flip sign year to year ($124M gain FY26, $87M loss FY25), so they should not be held in the earnings base for ever."
       }
      ],
      "capital_events": null,
-     "cash_interest_returned": 0.0,
-     "cash_not_free": null,
-     "excess_cash_after": 13788000000.0,
+     "cash_interest_returned": 23151094.40000004,
+     "cash_not_free": {
+      "amount": 628000000.0,
+      "printed": 628,
+      "quotes": [
+       {
+        "id": "F1",
+        "quote": "Restricted cash equivalents\u2014U.S. litigation escrow | 628 | 2,990"
+       },
+       {
+        "id": "P4",
+        "quote": "On September 18, 2026, Visa deposited $405 million into its litigation escrow account, which was previously established under the Company's U.S. retrospective responsibility plan to insulate the Company and class A common stockholders from financial liability for certain litigation cases."
+       }
+      ],
+      "quotes_given": 2,
+      "scale": "millions",
+      "what": "Restricted cash equivalents held in the U.S. litigation escrow under the U.S. retrospective responsibility plan; deposits into it fund covered litigation and adjust class B-to-class A conversion rates rather than returning cash to holders, so it is not freely spendable."
+     },
+     "excess_cash_after": 13160000000.0,
      "excess_cash_before": 13788000000.0,
-     "k0_after": 649291862.4000015,
+     "k0_after": 626140768.0000014,
      "k0_before": 525291862.4000015,
      "k0_interest": 758000000.0,
      "one_offs_charge": 0,
      "one_offs_gain": 124000000.0,
      "stamps": [
+      "cash_not_free_taken_out_of_excess_cash",
+      "interest_on_cash_not_free_returned_to_the_earnings_base",
+      "cash_not_free_counted_in_working_capital",
       "base_year_one_offs_taken_out_of_k0",
       "ronic0_not_readjusted"
      ],
-     "w_after": -0.26521142408992876,
+     "w_after": -0.25153040106311136,
      "w_before": -0.26521142408992876,
-     "x0_after": 22974993203.508003,
+     "x0_after": 22994362559.674225,
      "x0_before": 23078737766.210457
     },
     "confidence": "medium",
     "diagnostics": {
      "da_rule": "vintages",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 878228920052.572,
-     "seam_ratio": 1.068022533251904,
-     "tv_share": 0.4840327032381948,
-     "wedge_rate_5": -0.037316131425965744
+     "equity_value": 754511069180.1241,
+     "seam_ratio": 1.0653818535649024,
+     "tv_share": 0.5420907282662016,
+     "wedge_rate_5": -0.03983738296892036
     },
     "flags": [
-     "base_year_not_representative",
-     "tax_rate_representative_no: The 16.34% GAAP effective tax rate in fiscal 2026 was lowered by a one-time $314 million deferred tax benefit from a change in U.S. taxation of certain foreign earnings and $284 million in legal settlement tax benefits, compared with Visa's non-GAAP effective tax rate of 17.9% in fiscal 2026 and 17.7% in fiscal 2025.",
      "shares_from_ix_class_members:0001403161-26-000134:CommonClassAMember",
      "shares_reconciled_with_class_eps",
-     "quotes_verified: 18 of 18"
+     "quotes_verified: 16 of 16"
     ],
     "inputs": {
      "capex_to_revenue": 0.037,
-     "fade_years": 15,
-     "long_run_op_margin": 0.615,
+     "fade_years": 10,
+     "long_run_op_margin": 0.6,
      "op_margin": [
-      0.63,
-      0.635,
-      0.638,
-      0.638,
-      0.635
+      0.615,
+      0.615,
+      0.615,
+      0.615,
+      0.615
      ],
-     "return_on_new_investment_long_run": 0.5,
+     "return_on_new_investment_long_run": 0.35,
      "rev_growth": [
-      0.115,
+      0.11,
       0.105,
+      0.1,
       0.095,
-      0.088,
-      0.08
+      0.09
      ],
-     "terminal_growth": 0.04
+     "terminal_growth": 0.035
     },
-    "old_defaults_inputs": "margin 0.6271 (persist), growth 0.0375, terminal RONIC 0.0710 (equity return r 0.0812), F 10",
+    "old_defaults_inputs": "margin 0.6271 (persist), growth 0.0375, terminal RONIC 0.0712 (equity return r 0.0814), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 4,
      "kept": 110
@@ -150,15 +167,15 @@
     "ranges": {
      "long_run_op_margin": [
       0.55,
-      0.655
+      0.64
      ],
      "rev_growth_y3": [
-      0.065,
+      0.08,
       0.12
      ],
      "terminal_growth": [
-      0.025,
-      0.05
+      0.02,
+      0.042
      ]
     },
     "rate": {
@@ -179,24 +196,24 @@
       "why": null
      },
      "closure_erp": 0.057041404694322756,
-     "ke": 0.08118024971631925,
+     "ke": 0.08138024971631924,
      "loading_adjusted": 0.87873,
-     "rf": 0.0488,
+     "rf": 0.049,
      "version": "m3q.coe.v4"
     },
     "rate_band": {
      "half_width": 0.019964491643012963,
-     "ke_high": 0.10114474135933221,
-     "ke_low": 0.06121575807330629,
+     "ke_high": 0.1013447413593322,
+     "ke_low": 0.06141575807330628,
      "values_high": {
-      "base": 317.2310800530838,
-      "bear": 214.23135595104694,
-      "bull": 449.62233860207976
+      "base": 284.64924008134756,
+      "bear": 215.46631586306273,
+      "bull": 361.6018503982062
      },
      "values_low": {
-      "base": 933.4812557645595,
-      "bear": 439.0926750511587,
-      "bull": 2181.434341198097
+      "base": 723.6059399125511,
+      "bear": 421.52998096875893,
+      "bull": 1147.4699972346389
      }
     },
     "reasons": {
@@ -209,46 +226,38 @@
        {
         "id": "REC",
         "quote": "Pooled over those years: capital expenditure / revenue 0.0350; depreciation (without amortization of acquired intangibles) / revenue 0.0297."
-       },
-       {
-        "id": "P3",
-        "quote": "Network and processing expenses increased in fiscal 2026 over the prior year primarily due to continued investments in technology and processing network to support ongoing business growth and incremental costs from acquired businesses."
        }
       ],
-      "quotes_given": 3,
-      "why": "Visa's cash flow statement combines property, equipment, and capitalized technology/software outlays in a single line (no separate capitalized software or contract-cost capex lines appear), which averaged 3.50% of revenue over FY2022-FY2026 and stepped up to 3.70% in FY2025 and 3.64% in FY2026. Holding 3.7% in years 1-5 matches the recent run-rate to fund ongoing investments in VisaNet, tokenization, GenAI, and agentic/stablecoin infrastructure."
+      "quotes_given": 2,
+      "why": "The only capitalized outlay inside operating costs is purchases of property, equipment and technology - $1,671M, 3.64% of FY26 revenue, with the ratio drifting up each year - and the cash flow statement shows no capitalized software, subscriber-acquisition or customer-account lines; client incentives of $18.3B are contra-revenue, not capex, and business acquisitions are handled separately."
      },
      "fade_years": {
       "quotes": [
        {
         "id": "P1",
-        "quote": "Our foundation layer comprises the network infrastructure that enables connections to more than 18 billion cards, bank accounts and digital wallets with more than 400 million seller locations across more than 200 countries and territories."
+        "quote": "We are accelerating the migration to digital payments through our network of networks strategy."
        },
        {
-        "id": "P2",
-        "quote": "We and our competitors are developing or participating in alternative payment systems, including mobile payments, P2P services, RTP initiatives, ACH/direct debit solutions and cryptocurrency-based platforms, including stablecoin payments, that could reduce our role or disintermediate us from transaction processing."
+        "id": "P1",
+        "quote": "Tap to Pay has become the default way Visa cardholders pay, comprising 84% and 76% of face-to-face transactions globally and in the United States, respectively, in September 2026."
        }
       ],
       "quotes_given": 2,
-      "why": "A 15-year fade reflects the durability of Visa's two-sided global network connecting over 18 billion cards, bank accounts, and digital wallets with more than 400 million seller locations across 200+ countries and territories. While switching costs and tokenization protect near- and medium-term economics, long-term threats from real-time payment rails, CBDCs, stablecoins, and agentic commerce interfaces will gradually normalize excess growth and margins over a multi-decade horizon."
+      "why": "Ten years lets growth glide from ~9% in year 5 down to 3.5% while incumbent network advantages - 5 billion credentials, 84% tap-to-pay share, 60%+ tokenized ecommerce - erode only slowly; nothing in the filings pins a faster decline, and the addressable-spend runway argues against a short fade."
      },
      "long_run_op_margin": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "2022-09-30 | $29,310.0 million | 0.2159 | 0.6419"
+        "id": "P2",
+        "quote": "Regulators worldwide are expanding their authority over the payments industry, including IRFs, MDRs, network fees, operating rules, and related practices."
        },
        {
         "id": "P2",
-        "quote": "To remain competitive, we may need to adjust our pricing or offer incentives to our clients to maintain or grow payments volume, enter new market segments, adapt to regulatory changes, and expand their use and acceptance of Visa products and services."
-       },
-       {
-        "id": "P3",
-        "quote": "Client incentives increased in fiscal 2026 over the prior year primarily due to growth in payments volume."
+        "quote": "Continued pressures on pricing, incentives, fee discounts and rebates could moderate our growth."
        }
       ],
-      "quotes_given": 3,
-      "why": "Over the post-year-5 fade, Visa's global four-party scale moat keeps GAAP operating margins above 60%, but competitive pricing pressure, rising client incentives, and regulatory fee/routing scrutiny are likely to erode margins modestly from 63.5% in year 5 toward 61.5% in perpetuity. The [0.550, 0.655] range spans tighter interchange/routing caps and higher incentives on the downside against sustained 2017-2024 profitability if litigation subsides and VAS scales."
+      "quotes_given": 2,
+      "why": "A decade of GAAP margins between 59.98% and 66.15% defines the structural band, but regulators worldwide are expanding authority over IRFs, MDRs and network fees and clients keep extracting incentives, so I fade to 60% over the long run instead of holding the ~64% median; the 0.55 low bound reflects a world of binding fee caps, and 0.64 a return to the median with litigation normalizing."
      },
      "op_margin": {
       "quotes": [
@@ -257,16 +266,16 @@
         "quote": "2026-09-30 | $45,903.0 million | 0.1476 | 0.6124"
        },
        {
-        "id": "P4",
-        "quote": "Current year\u2019s results included special items of $1.7 billion for a litigation provision associated with the MDL case and other legal matters, $563 million for severance costs, $314 million for a deferred tax benefit recognized due to a change in the U.S. taxation of certain foreign earnings, and $282 million related to the donation of investments to the Visa Foundation."
+        "id": "F2",
+        "quote": "Litigation provision | 1,764 | 2,562 | 462"
        },
        {
-        "id": "P4",
-        "quote": "GAAP operating expenses were $17.8 billion for the fiscal full-year 2026, an 11% increase over the prior year's results, primarily driven by increases in personnel and marketing expenses."
+        "id": "P3",
+        "quote": "Non-GAAP operating expenses(2) | $14,919 | $12,906 | $11,609 | 16% | 11%"
        }
       ],
       "quotes_given": 3,
-      "why": "GAAP operating margin should rebound from 61.24% in FY2026 to 63.0%-63.8% over years 1-4 as non-recurring severance ($563 million) and Foundation investment donations ($282 million) roll off and event-driven marketing normalizes. We stop slightly below the 64.19% 5-year median and ease to 63.5% in year 5 to allow for recurring antitrust/litigation accruals ($15.9 billion of unresolved U.S. covered IRF claims remain), acquired intangible amortization, and higher-touch VAS and AI/network investments."
+      "why": "The FY26 GAAP margin of 0.6124 carried a $1,764M litigation provision plus severance and charitable items, and non-GAAP operating expenses grew 16% against 15% revenue growth, so the ex-item margin actually slipped; I hold GAAP margins near 61.5% rather than restoring the ~64% five-year median because litigation provisions recur every year and incentives keep compounding faster than revenue."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
@@ -276,110 +285,110 @@
        },
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0710."
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0712."
        }
       ],
       "quotes_given": 2,
-      "why": "Visa's asset-light network currently earns above the 1.0000 capped return on tangible capital (with negative/minimal net working capital and net capex of only 0.53% of revenue over the last five years). Setting long-run return on new investment at 0.50 (half the base-year cap and well above the 0.0710 break-even hurdle) assumes future AI, cybersecurity, data-center, and service-delivery investments require more incremental tangible capital than legacy card switching while preserving superior network returns."
+      "why": "Visa's base-year return on tangible capital is capped at 1.0000 and capex is only ~3.5% of revenue, so incremental capital earns far above the 0.0712 no-value threshold; 0.35 is deliberately conservative because much of Visa's growth is funded by client incentives and acquisitions that never appear as tangible capital."
      },
      "rev_growth": {
       "quotes": [
        {
         "id": "P4",
-        "quote": "Net revenue in the fiscal full-year 2026 was $45.9 billion, an increase of 15%, driven by the year-over-year growth in payments volume, cross-border volume and processed transactions. Net revenue increased 14% on a constant-dollar basis."
+        "quote": "We achieved record net revenue of $46 billion, up 15%, the strongest growth in over 15 years excluding the post-pandemic recovery and acquisitions."
        },
        {
-        "id": "P3",
-        "quote": "For fiscal 2026, 2025, and 2024, revenue from value-added services was $14.2 billion, $10.9 billion and $8.8 billion, respectively. Value-added services revenue in fiscal 2026 increased 31% over the prior year, reflecting growth across all portfolios, with the largest contributions from Issuing Solutions and Advisory and Other Services."
+        "id": "P4",
+        "quote": "Client incentives were $18.3 billion, up 16% over the prior year."
        },
        {
-        "id": "REC",
-        "quote": "2024-09-30 | $35,926.0 million | 0.1002 | 0.6568"
+        "id": "P4",
+        "quote": "The transaction is subject to customary closing conditions, including applicable regulatory approvals, and is expected to close by the end of the fiscal second quarter of 2027."
        }
       ],
       "quotes_given": 3,
-      "why": "After fiscal 2026's 14.76% surge (14% constant-dollar; Q4 at 13%), growth should moderate toward Visa's FY2023-FY2025 pace of 10.0%-11.4% as the 1-point FX tailwind and World Cup/Olympics uplift normalize, then taper from 11.5% in year 1 to 8.0% in year 5 as the revenue base scales past $65 billion. Ongoing 31% value-added services expansion ($14.2 billion in FY2026), 12% constant-dollar cross-border growth, and cash-to-digital conversion offset rising client incentives (+16% in FY2026)."
+      "why": "FY2026's 15% was flattered by acquisitions and event spending - management calls it the strongest growth in over 15 years excluding the post-pandemic recovery and acquisitions - while the durable drivers (payments volume +9% constant, processed transactions +9%, cross-border +13% constant, value-added services +31% to $14.2B) support low-double-digit growth fading to high-single digits as client incentives (+16% in FY26, +21% in Q4) keep outgrowing revenue. The pending $2.4B BioCatch deal, expected to close by the end of fiscal Q2 2027, adds modest inorganic help in years 1-2."
      },
      "terminal_growth": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Cost of equity r 0.0812; long-run nominal growth anchor g_anchor 0.0375."
+        "id": "P1",
+        "quote": "Of this spend opportunity, we are pursuing an estimated more than $20 trillion annual opportunity in consumer spend, spread across cash, check, legacy Automated Clearing House (ACH), A2A payments, real-time payments (RTP) or other less effective forms of digital payments."
        },
        {
-        "id": "P1",
-        "quote": "On an annual basis, we see more than $40 trillion(2) of addressable consumer spend, excluding Russia and China. Of this spend opportunity, we are pursuing an estimated more than $20 trillion annual opportunity in consumer spend, spread across cash, check, legacy Automated Clearing House (ACH), A2A payments, real-time payments (RTP) or other less effective forms of digital payments."
+        "id": "P2",
+        "quote": "The enactment of the U.S. GENIUS Act in July 2025 and the EU's crypto-asset framework, along with emerging regulatory frameworks in other countries, provide increasing regulatory certainty for stablecoins, which could disrupt existing payment networks, particularly in cross-border, B2B, and currency-unstable markets."
        }
       ],
       "quotes_given": 2,
-      "why": "A 4.0% terminal growth rate sits 25 bps above the 3.75% nominal growth anchor, reflecting global nominal consumption growth plus modest enduring expansion in digital payments, cross-border commerce, and value-added services across Visa's >$20 trillion remaining cash/check/legacy-rail opportunity. The [0.025, 0.050] range reflects disintermediation or lower inflation on the low end versus persistent digital and VAS pricing tailwinds on the high end."
+      "why": "Long-run nominal growth should track consumer spending plus the cash-to-digital migration Visa sizes at a more than $20 trillion annual opportunity, so I set 3.5%, just below the 0.0375 anchor; the 0.02 low bound reflects regulated stablecoins, national RTP rails and agentic-commerce interfaces disintermediating VisaNet, and 0.042 the migration running at full speed."
      }
     },
     "risks": [
      {
-      "bear_value": 0.53,
+      "bear_value": 0.54,
       "input_hit": "long_run_op_margin",
-      "risk": "Expanded regulatory caps on interchange fees and dual-network routing mandates (such as U.S. Regulation II revisions, the Credit Card Competition Act, and EU/domestic fee limits) reduce network pricing power and force higher client incentives"
+      "risk": "U.S. Regulation II rewrite, the reintroduced Credit Card Competition Act, or EU-style fee caps compress interchange-linked economics and force network-fee concessions across jurisdictions."
+     },
+     {
+      "bear_value": 0.58,
+      "input_hit": "op_margin",
+      "risk": "Client incentives keep compounding ~20% a year (Q4 FY26 +21%) as concentrated large issuer clients and sellers extract rebates and discounts faster than pricing offsets them."
      },
      {
       "bear_value": 0.02,
       "input_hit": "terminal_growth",
-      "risk": "Disintermediation of cross-border, B2B, and domestic retail flows by government-backed real-time payment networks, central bank digital currencies, and regulated stablecoins (under the U.S. GENIUS Act and EU crypto-asset rules) or AI interfaces steering payment credentials away from VisaNet"
+      "risk": "Regulated stablecoins under the GENIUS Act, national RTP rails, and agentic-commerce interfaces that control payment initiation disintermediate VisaNet, especially in cross-border and B2B flows."
      },
      {
       "bear_value": 0.05,
       "input_hit": "rev_growth",
-      "risk": "Macroeconomic downturn curbing consumer spending and cross-border travel combined with loss or renegotiation of a major concentrated financial institution issuer"
-     },
-     {
-      "bear_value": 0.55,
-      "input_hit": "op_margin",
-      "risk": "Adverse antitrust/interchange litigation outcomes beyond retrospective responsibility plan protections (given ~$15.9 billion in unresolved U.S. covered IRF claims) alongside rising AI/privacy/cybersecurity compliance costs"
+      "risk": "Consumer-spending recession plus revenue concentration among the largest financial institution clients, who can terminate on short notice, cuts volume and transaction growth."
      }
     ],
     "scenarios": {
      "bear": {
       "long_run_op_margin": 0.55,
       "rev_growth": [
-       0.085,
+       0.09,
+       0.08499999999999999,
+       0.08,
        0.075,
-       0.065,
-       0.057999999999999996,
-       0.05
+       0.06999999999999999
       ],
-      "terminal_growth": 0.025
+      "terminal_growth": 0.02
      },
      "bull": {
-      "long_run_op_margin": 0.655,
+      "long_run_op_margin": 0.64,
       "rev_growth": [
-       0.14,
        0.13,
+       0.12499999999999999,
        0.12,
-       0.11299999999999999,
-       0.105
+       0.11499999999999999,
+       0.10999999999999999
       ],
-      "terminal_growth": 0.05
+      "terminal_growth": 0.042
      }
     },
     "situation": {
-     "base_year_representative": "no",
+     "base_year_representative": "yes",
      "cyclical": "no",
      "debt_level_representative": {
       "answer": "yes",
-      "why": "Total debt of $22,071 million (0.79x fiscal 2026 operating income of $28,110 million, after $5,565 million of senior note repayments and $2,995 million of new issuance proceeds) reflects Visa's steady conservative leverage posture while returning excess cash through share repurchases and dividends."
+      "why": "Total debt of $22,071M is about 0.8x FY26 operating income of $28,110M, and Visa actively manages the stack (repaid $5,565M of senior notes and issued $3.0B in FY26), so this leverage looks like its steady state."
      },
-     "margin_position": "Visa's fiscal 2026 GAAP operating margin of 61.24% sits 295 bps below its 5-year median of 64.19% because operating expenses absorbed $1,764 million of litigation provisions, $563 million of severance costs, $282 million of non-cash Foundation donations, and elevated World Cup and Winter Olympics marketing, while its underlying non-GAAP operating margin held steady at 67.5%.",
+     "margin_position": "GAAP operating margin sits in the low 60s (61.24% in FY26 = 28,110/45,903), below the ~64% five-year median, and the shortfall is litigation provisions and event-year costs, not demand: the litigation provision ran $462M (FY24), $2,562M (FY25), $1,764M (FY26), while non-GAAP operating expenses of $14,919M imply a ~67.5% ex-item margin; rising client incentives (28.5% of gross revenue in FY26 vs 27.7% in FY24) are the persistent structural drag that keeps margins from re-expanding.",
      "tax_rate_representative": {
-      "answer": "no",
-      "why": "The 16.34% GAAP effective tax rate in fiscal 2026 was lowered by a one-time $314 million deferred tax benefit from a change in U.S. taxation of certain foreign earnings and $284 million in legal settlement tax benefits, compared with Visa's non-GAAP effective tax rate of 17.9% in fiscal 2026 and 17.7% in fiscal 2025."
+      "answer": "yes",
+      "why": "The GAAP effective rate has held at 16-17% for three consecutive fiscal years (16.3% in FY26, 17.9% on a non-GAAP basis), so 0.1634 looks payable, though global minimum taxes and open IRS disputes could nudge it up."
      },
-     "why": "Fiscal 2026 combined Visa's fastest ex-pandemic, ex-acquisition revenue growth in over 15 years at 14.76% (aided by ~1 percentage point of FX tailwind, major sporting sponsorships, and 31% value-added services growth) with unusually heavy GAAP operating charges totaling $2.6 billion across litigation provisions, severance, and charitable donations. In addition, non-operating results included $124 million of net equity investment gains and income taxes benefited from a one-time $314 million deferred tax adjustment. Thus, fiscal 2026 overstates sustainable near-term top-line growth while understating underlying operating profitability and the ongoing tax rate."
+     "why": "Visa is an asset-light, toll-like network whose GAAP operating margin has run roughly 60-66% for a decade, with year-to-year variance driven by litigation provisions and event marketing rather than volume cycles. Fiscal 2026 was a strong, broadly representative run-rate year - payments volume +9% constant, processed transactions +9%, cross-border +13% constant - but its 15% revenue growth was the best in over 15 years excluding post-pandemic recovery and acquisitions, so my growth path sits well below it. Client incentives growing 16% (21% in fiscal Q4) against 15% revenue growth is the main structural margin headwind, and I assume it continues."
     },
-    "value_at_old_defaults": 212.8913766907199,
+    "value_at_old_defaults": 212.482028396142,
     "values": {
-     "base": 475.3050219116599,
-     "bear": 286.95038019891416,
-     "bull": 758.4325341815687
+     "base": 409.3112567548996,
+     "bear": 284.93428932207024,
+     "bull": 554.2966662037371
     }
    },
    "3000": {
@@ -391,92 +400,105 @@
        "quotes": [
         {
          "id": "P4",
-         "quote": "GAAP non-operating expense was $17 million for the fiscal full-year 2026, including $124 million of net equity investment gains."
+         "quote": "Current year's results also included $124 million of net gains from equity investments and $305 million from the amortization of acquired intangible assets and acquisition-related costs."
         },
         {
-         "id": "P3",
-         "quote": "Gains and losses on equity investments include periodic non-cash fair value adjustments and gains and losses upon sale of an investment."
+         "id": "F3",
+         "quote": "(Gains) losses on equity investments, net | (124) | 87 | 94"
         }
        ],
        "quotes_given": 2,
        "scale": "millions",
        "sign": "gain",
-       "what": "net gains on equity investments"
+       "what": "Net gains on equity investments in fiscal 2026 non-operating income; these are strategic private-company positions whose gains and losses do not correlate to underlying performance."
       }
      ],
      "capital_events": null,
-     "cash_interest_returned": 0.0,
-     "cash_not_free": null,
-     "excess_cash_after": 13788000000.0,
+     "cash_interest_returned": 23151094.40000004,
+     "cash_not_free": {
+      "amount": 628000000.0,
+      "printed": 628,
+      "quotes": [
+       {
+        "id": "F1",
+        "quote": "Restricted cash equivalents\u2014U.S. litigation escrow | 628 | 2,990"
+       }
+      ],
+      "quotes_given": 1,
+      "scale": "millions",
+      "what": "Restricted cash equivalents in the U.S. litigation escrow, earmarked for U.S. covered litigation under the retrospective responsibility plan; not freely spendable."
+     },
+     "excess_cash_after": 13160000000.0,
      "excess_cash_before": 13788000000.0,
-     "k0_after": 649291862.4000015,
+     "k0_after": 626140768.0000014,
      "k0_before": 525291862.4000015,
      "k0_interest": 758000000.0,
      "one_offs_charge": 0,
      "one_offs_gain": 124000000.0,
      "stamps": [
+      "cash_not_free_taken_out_of_excess_cash",
+      "interest_on_cash_not_free_returned_to_the_earnings_base",
+      "cash_not_free_counted_in_working_capital",
       "base_year_one_offs_taken_out_of_k0",
       "ronic0_not_readjusted"
      ],
-     "w_after": -0.26521142408992876,
+     "w_after": -0.25153040106311136,
      "w_before": -0.26521142408992876,
-     "x0_after": 22974993203.508003,
+     "x0_after": 22994362559.674225,
      "x0_before": 23078737766.210457
     },
     "confidence": "medium",
     "diagnostics": {
      "da_rule": "vintages",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 879868450842.481,
-     "seam_ratio": 1.0675114724627075,
-     "tv_share": 0.48313076554566586,
-     "wedge_rate_5": -0.037580601547306
+     "equity_value": 747089184026.3942,
+     "seam_ratio": 1.0605315723033444,
+     "tv_share": 0.5405069544175554,
+     "wedge_rate_5": -0.03854265300829799
     },
     "flags": [
-     "base_year_not_representative",
-     "tax_rate_representative_no: The 16.34% base-year tax rate included a one-time $314 million deferred tax benefit and $284 million of legal settlement tax benefits, whereas Visa's non-GAAP effective tax rate was 17.9% for FY2026 (18.4% in Q4) alongside ongoing IRS and foreign tax examinations and global minimum tax rules.",
      "shares_from_ix_class_members:0001403161-26-000134:CommonClassAMember",
      "shares_reconciled_with_class_eps",
-     "quotes_verified: 20 of 20"
+     "quotes_verified: 19 of 19"
     ],
     "inputs": {
-     "capex_to_revenue": 0.037,
-     "fade_years": 15,
-     "long_run_op_margin": 0.615,
+     "capex_to_revenue": 0.036,
+     "fade_years": 10,
+     "long_run_op_margin": 0.625,
      "op_margin": [
-      0.63,
-      0.635,
-      0.638,
-      0.64,
-      0.64
+      0.615,
+      0.62,
+      0.6225,
+      0.625,
+      0.6275
      ],
-     "return_on_new_investment_long_run": 0.5,
+     "return_on_new_investment_long_run": 0.3,
      "rev_growth": [
-      0.115,
-      0.105,
+      0.11,
+      0.1,
       0.095,
-      0.088,
-      0.08
+      0.09,
+      0.085
      ],
-     "terminal_growth": 0.04
+     "terminal_growth": 0.035
     },
-    "old_defaults_inputs": "margin 0.6271 (persist), growth 0.0375, terminal RONIC 0.0710 (equity return r 0.0812), F 10",
+    "old_defaults_inputs": "margin 0.6271 (persist), growth 0.0375, terminal RONIC 0.0712 (equity return r 0.0814), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 4,
      "kept": 110
     },
     "ranges": {
      "long_run_op_margin": [
-      0.56,
-      0.655
+      0.575,
+      0.66
      ],
      "rev_growth_y3": [
-      0.068,
-      0.12
+      0.07,
+      0.125
      ],
      "terminal_growth": [
-      0.025,
-      0.052
+      0.02,
+      0.045
      ]
     },
     "rate": {
@@ -497,72 +519,68 @@
       "why": null
      },
      "closure_erp": 0.057041404694322756,
-     "ke": 0.08118024971631925,
+     "ke": 0.08138024971631924,
      "loading_adjusted": 0.87873,
-     "rf": 0.0488,
+     "rf": 0.049,
      "version": "m3q.coe.v4"
     },
     "rate_band": {
      "half_width": 0.019964491643012963,
-     "ke_high": 0.10114474135933221,
-     "ke_low": 0.06121575807330629,
+     "ke_high": 0.1013447413593322,
+     "ke_low": 0.06141575807330628,
      "values_high": {
-      "base": 317.9743122198242,
-      "bear": 221.47870817749447,
-      "bull": 461.5826719354598
+      "base": 282.21957346922136,
+      "bear": 208.07760226193696,
+      "bull": 392.3215089545471
      },
      "values_low": {
-      "base": 934.5164814751124,
-      "bear": 457.6994928802379,
-      "bull": 2605.5450260875173
+      "base": 715.7079882700198,
+      "bear": 404.82668858777674,
+      "bull": 1398.8429264243202
      }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Pooled over those years: capital expenditure / revenue 0.0350; depreciation (without amortization of acquired intangibles) / revenue 0.0297."
-       },
-       {
         "id": "F3",
         "quote": "Purchases of property, equipment and technology | (1,671) | (1,482) | (1,257)"
        },
        {
-        "id": "P3",
-        "quote": "Depreciation and amortization expenses include amortization of internally developed and purchased software, depreciation expense for property and equipment and amortization of finite-lived intangible assets obtained through acquisitions."
+        "id": "REC",
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0350; depreciation (without amortization of acquired intangibles) / revenue 0.0297."
        }
       ],
-      "quotes_given": 3,
-      "why": "Visa's investing cash flow line 'Purchases of property, equipment and technology' already captures both physical equipment and capitalized internally developed and purchased software, with no separate capitalized software or contract acquisition outlay on the cash flow statement. Setting capex at 3.70% of revenue aligns with FY2025 (3.70%) and FY2026 (3.64%) and sits modestly above the 5-year pooled rate of 3.50% to support continued VisaNet, AI, and tokenization spending."
+      "quotes_given": 2,
+      "why": "The only capitalized operating outlay in the cash flow statement is purchases of property, equipment and technology - $1,671M on $45,903M revenue (3.64%), versus 0.0350 pooled over the last five years; no finance-lease additions or other capitalized outlays appear, so I hold 0.036."
      },
      "fade_years": {
       "quotes": [
        {
         "id": "P1",
-        "quote": "Our foundation layer comprises the network infrastructure that enables connections to more than 18 billion cards, bank accounts and digital wallets with more than 400 million seller locations across more than 200 countries and territories."
-       },
-       {
-        "id": "P2",
-        "quote": "Central banks in numerous countries are developing or expanding national RTP networks, with some exploring cross-border RTP connectivity. An increasing number of jurisdictions are also pursuing central bank digital currencies for retail payments."
+        "quote": "Of this spend opportunity, we are pursuing an estimated more than $20 trillion annual opportunity in consumer spend, spread across cash, check, legacy Automated Clearing House (ACH), A2A payments, real-time payments (RTP) or other less effective forms of digital payments."
        }
       ],
-      "quotes_given": 2,
-      "why": "A 15-year fade reflects the durability of Visa's global two-sided network connecting over 18 billion endpoints and 400 million seller locations across more than 200 countries and territories. While that moat resists rapid erosion, sovereign real-time payment networks, central bank digital currencies, and regulatory intervention warrant a bounded 15-year transition to steady state."
+      "quotes_given": 1,
+      "why": "The cash/check conversion opportunity is measured in decades, so growth fades linearly over 10 years from year 5's 8.5% to the 3.5% terminal rate instead of dropping abruptly."
      },
      "long_run_op_margin": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "2022-09-30 | $29,310.0 million | 0.2159 | 0.6419"
+        "quote": "2025-09-30 | $40,000.0 million | 0.1134 | 0.5998"
+       },
+       {
+        "id": "REC",
+        "quote": "2024-09-30 | $35,926.0 million | 0.1002 | 0.6568"
        },
        {
         "id": "P2",
-        "quote": "To remain competitive, we may need to adjust our pricing or offer incentives to our clients to maintain or grow payments volume, enter new market segments, adapt to regulatory changes, and expand their use and acceptance of Visa products and services."
+        "quote": "Continued pressures on pricing, incentives, fee discounts and rebates could moderate our growth."
        }
       ],
-      "quotes_given": 2,
-      "why": "Over the long run, Visa's operating margin is projected to fade from 64.0% in year 5 to 61.5%, modestly below its 64.19% 5-year median. Persistent competitive pressure requiring higher client incentives, regulatory scrutiny on network and interchange fees, higher compliance/localization expenses, and rising value-added services mix should compress long-run profitability relative to historical peak levels."
+      "quotes_given": 3,
+      "why": "62.5% sits between litigation-light FY2024 (65.68%) and litigation-heavy FY2025 (59.98%), embedding a permanent ~3-4% of revenue litigation/charge drag plus continuing pressure from client incentives and fee regulation; the base rate that half the gap to the 5-year median (64.31%) persists points to the same ~62-63% area."
      },
      "op_margin": {
       "quotes": [
@@ -571,20 +589,24 @@
         "quote": "2026-09-30 | $45,903.0 million | 0.1476 | 0.6124"
        },
        {
-        "id": "P4",
-        "quote": "Severance costs | (563) | \u2014 | 125 | 438 | 0.23"
+        "id": "F2",
+        "quote": "Litigation provision | 1,764 | 2,562 | 462"
        },
        {
-        "id": "P4",
-        "quote": "Charitable contributions | (282) | \u2014 | 67 | 215 | 0.11"
+        "id": "P3",
+        "quote": "During fiscal 2026, we recorded additional accruals of $1.6 billion to address claims associated with the interchange multidistrict litigation."
        },
        {
-        "id": "P4",
-        "quote": "Litigation provision | (1,724) | \u2014 | 386 | 1,338 | 0.70"
+        "id": "P3",
+        "quote": "Non-GAAP operating expenses(2) | $14,919 | $12,906 | $11,609 | 16% | 11%"
+       },
+       {
+        "id": "P3",
+        "quote": "Marketing expenses increased in fiscal 2026 over the prior year primarily due to higher spending for client marketing and various campaigns, both driven in part by the FIFA World Cup 2026TM and the Olympic and Paralympic Winter Games Milano Cortina 2026."
        }
       ],
-      "quotes_given": 4,
-      "why": "GAAP operating margin is forecast to recover from FY2026's 61.24% toward 63.0%-64.0% over years 1 to 5 as non-recurring FY2026 severance ($563 million) and Visa Foundation donations ($282 million) roll off and litigation accruals moderate as U.S. covered claims resolve. Margin expansion stops near the 64.19% 5-year median rather than returning to FY2024's 65.68% due to rising client incentives, BioCatch integration/amortization, and growing mix of more personnel-intensive value-added services."
+      "quotes_given": 5,
+      "why": "On the filed GAAP basis the FY2026 margin is 61.24% including a $1,764M litigation provision; the FY2024-FY2026 swing is mostly litigation ($462M -> $2,562M -> $1,764M) and the $1.6B of FY2026 MDL accruals show this cost persists, while non-GAAP operating expenses of $14,919M imply a ~67.5% core margin. I forecast 61.5%-62.75%, above FY2026 as event-year marketing normalizes but below FY2024's litigation-light peak."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
@@ -594,43 +616,39 @@
        },
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0710."
-       },
-       {
-        "id": "F1",
-        "quote": "Property, equipment and technology, net | 5,066 | 4,236"
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0712."
        }
       ],
-      "quotes_given": 3,
-      "why": "Visa's asset-light four-party network carries only $5,066 million of net property, equipment and technology against $28,110 million of operating income, yielding a base-year return on tangible capital of 1.0000 (100% cap). Marginal long-run returns on new tangible investment are set at 50%, still far above the 7.10% zero-value-add threshold, to reflect ongoing high incremental network economics moderated by onshore localization requirements and technology investments."
+      "quotes_given": 2,
+      "why": "The base-year return on tangible capital is 1.0000 and growth adds no value below 0.0712; with capex only ~3.5% of revenue and expansion funded largely by expensed incentives and client-incentive liabilities, incremental capital earns returns far above the threshold - 0.30 is a deliberately conservative fraction of demonstrated returns."
      },
      "rev_growth": {
       "quotes": [
        {
-        "id": "P3",
-        "quote": "Net revenue increased 15% over the prior year, primarily due to the growth in nominal cross-border volume, processed transactions and nominal payments volume, partially offset by higher client incentives."
+        "id": "P4",
+        "quote": "We achieved record net revenue of $46 billion, up 15%, the strongest growth in over 15 years excluding the post-pandemic recovery and acquisitions."
        },
        {
         "id": "P4",
-        "quote": "Net revenue in the fiscal fourth quarter was $12.1 billion, an increase of 13%, driven by the year-over-year growth in payments volume, cross-border volume and processed transactions."
+        "quote": "Payments volume for the twelve months ended September 30, 2026 increased 9% over the prior year on a constant-dollar basis."
        },
        {
-        "id": "P1",
-        "quote": "Of this spend opportunity, we are pursuing an estimated more than $20 trillion annual opportunity in consumer spend, spread across cash, check, legacy Automated Clearing House (ACH), A2A payments, real-time payments (RTP) or other less effective forms of digital payments."
+        "id": "P4",
+        "quote": "Client incentives were $18.3 billion, up 16% over the prior year."
        }
       ],
       "quotes_given": 3,
-      "why": "Net revenue growth is modeled to moderate from FY2026's 14.76% (and Q4 FY2026's 13%) to 11.5% in year 1 and 8.0% by year 5 as Visa laps FY2026 FX tailwinds and Olympic/World Cup marketing spikes and absorbs faster-growing client incentives. Secular digitization across the >$20 trillion cash, check, and legacy payment opportunity, cross-border expansion, 31% value-added services momentum, and the pending $2.4 billion BioCatch acquisition support high-single to low-double-digit growth over years 1 to 5."
+      "why": "FY2026's 15% was flattered by event-year marketing, pricing modifications and ~1pp of FX, while the underlying drivers run at 9-13% (payments volume +9% constant, cross-border ex-intra-Europe +12%, processed transactions +9%) and client incentives (+16%, $18.3B) keep outgrowing gross revenue; I therefore fade from 11% to 8.5% rather than extrapolate the peak."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Cost of equity r 0.0812; long-run nominal growth anchor g_anchor 0.0375."
+        "quote": "Cost of equity r 0.0814; long-run nominal growth anchor g_anchor 0.0375."
        },
        {
-        "id": "P3",
-        "quote": "International | 28,480 | 24,367 | 21,146 | 17% | 15%"
+        "id": "P1",
+        "quote": "Of this spend opportunity, we are pursuing an estimated more than $20 trillion annual opportunity in consumer spend, spread across cash, check, legacy Automated Clearing House (ACH), A2A payments, real-time payments (RTP) or other less effective forms of digital payments."
        },
        {
         "id": "P2",
@@ -638,78 +656,83 @@
        }
       ],
       "quotes_given": 3,
-      "why": "Terminal nominal revenue growth of 4.00% sits slightly above the 3.75% anchor because Visa earns ad-valorem and transaction fees tied to global nominal consumption, with 62% of net revenue generated internationally where digital payment penetration continues to compound faster than U.S. GDP. Competition from real-time payment rails and regulated stablecoins prevents perpetual growth from materially exceeding global nominal economic growth."
+      "why": "3.5% runs just under the long-run nominal anchor (0.0375), balancing Visa's cash-to-digital conversion runway (an estimated more than $20 trillion annual consumer spend opportunity) against stablecoin/RTP/agentic disintermediation risk that could hold terminal growth near inflation."
      }
     },
     "risks": [
      {
-      "bear_value": 0.54,
-      "input_hit": "long_run_op_margin",
-      "risk": "Expanded interchange caps, mandatory credit/debit routing legislation (such as Regulation II revisions or the Credit Card Competition Act), escalating client incentives, and adverse antitrust litigation outcomes permanently compress net yield and operating margins."
+      "bear_value": 0.56,
+      "input_hit": "op_margin",
+      "risk": "Interchange/routing regulation (conflicting Regulation II rulings, reintroduced CCCA) plus continuing large MDL accruals force lower pricing or bigger provisions, compressing GAAP operating margin"
      },
      {
-      "bear_value": 0.02,
+      "bear_value": 0.06,
+      "input_hit": "rev_growth",
+      "risk": "Client incentives keep outgrowing gross revenue while RTP networks, wallets and closed-loop rivals force price concessions, slowing net revenue growth toward high single digits"
+     },
+     {
+      "bear_value": 0.015,
       "input_hit": "terminal_growth",
-      "risk": "Disintermediation from government-backed real-time payment networks, central bank digital currencies, closed-loop networks, agentic commerce interfaces, and regulated stablecoins erodes cross-border and domestic volume growth."
+      "risk": "Stablecoin rails and agentic-commerce customer interfaces bypass VisaNet over the long run, cutting terminal growth toward inflation"
      },
      {
-      "bear_value": 0.25,
-      "input_hit": "return_on_new_investment_long_run",
-      "risk": "Mandatory onshore processing/data localization rules and heavy AI, cybersecurity, and incentive capital requirements materially raise incremental capital intensity per dollar of growth."
+      "bear_value": 0.55,
+      "input_hit": "long_run_op_margin",
+      "risk": "Adverse MDL outcomes exceed accruals and the retrospective responsibility plans fail to insulate the P&L, directly hitting operating income"
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.56,
+      "long_run_op_margin": 0.575,
       "rev_growth": [
-       0.08800000000000001,
-       0.078,
-       0.068,
-       0.061,
-       0.053000000000000005
+       0.085,
+       0.07500000000000001,
+       0.07,
+       0.065,
+       0.06000000000000001
       ],
-      "terminal_growth": 0.025
+      "terminal_growth": 0.02
      },
      "bull": {
-      "long_run_op_margin": 0.655,
+      "long_run_op_margin": 0.66,
       "rev_growth": [
        0.14,
        0.13,
+       0.125,
        0.12,
-       0.11299999999999999,
-       0.105
+       0.115
       ],
-      "terminal_growth": 0.052
+      "terminal_growth": 0.045
      }
     },
     "situation": {
-     "base_year_representative": "no",
+     "base_year_representative": "yes",
      "cyclical": "no",
      "debt_level_representative": {
       "answer": "yes",
-      "why": "Visa actively manages senior note maturities through public offerings and repayments ($3.0 billion issued against $5.565 billion repaid in FY2026), maintaining modest gross debt of $22,071 million (~0.78x operating income) consistent with its ongoing capital structure."
+      "why": "Total debt of $22,071M is under 0.5x revenue and Visa repaid $5,565M of senior notes while issuing only $3.0B in fiscal 2026, so modest leverage is the steady state."
      },
-     "margin_position": "Visa's FY2026 GAAP operating margin of 61.24% sits 295 bps below its 5-year median of 64.19% (and 315 bps below its 10-year median of 64.39%) because FY2026 GAAP operating expenses absorbed $1,764 million of litigation provisions, $563 million of severance costs, and $282 million of charitable foundation donations.",
+     "margin_position": "Visa is an asset-light network toll-taker: it earns fees on $18 trillion of volume with capex of only ~3.5% of revenue, so GAAP operating margin is 61.24% in FY2026 (~67.5% on the non-GAAP basis that excludes litigation and other special items). The FY2024-to-FY2026 margin swing (65.68% -> 59.98% -> 61.24%) is driven mainly by the litigation provision ($462M -> $2,562M -> $1,764M), not by core economics.",
      "tax_rate_representative": {
-      "answer": "no",
-      "why": "The 16.34% base-year tax rate included a one-time $314 million deferred tax benefit and $284 million of legal settlement tax benefits, whereas Visa's non-GAAP effective tax rate was 17.9% for FY2026 (18.4% in Q4) alongside ongoing IRS and foreign tax examinations and global minimum tax rules."
+      "answer": "yes",
+      "why": "The filed 16.34% sits within Visa's three-year 16-18% range even though it embeds a one-time deferred tax benefit of $314 million, so a 16-18% rate is sustainable."
      },
-     "why": "FY2026 net revenue growth of 14.76% was the strongest in over 15 years excluding post-pandemic recovery and acquisitions, aided by roughly 1 percentage point of currency tailwinds and FIFA World Cup 2026 and Winter Olympics sponsorship demand that lifted value-added services by 31%. Meanwhile, GAAP operating margin of 61.24% was depressed below Visa's 64.19% five-year median by $1,764 million in litigation provisions, $563 million in severance, and $282 million in foundation donations. The 16.34% effective tax rate was also lowered by a one-time $314 million deferred tax benefit."
+     "why": "FY2026 shows normal operations: record net revenue of $45,903M and a 61.24% GAAP margin inside the historical 60-66% band. However, the 15% growth rate was exceptional - management calls it the strongest in over 15 years excluding post-pandemic recovery and acquisitions, helped by World Cup/Olympic-year marketing and pricing modifications - so I fade growth rather than extrapolate it. Volumes track nominal consumer spending, which fell only once in the filed history (FY2020, -4.9%), so I treat the business as non-cyclical."
     },
-    "value_at_old_defaults": 212.8913766907199,
+    "value_at_old_defaults": 212.482028396142,
     "values": {
-     "base": 476.1788522508676,
-     "bear": 297.76265406246733,
-     "bull": 797.5985726078615
+     "base": 405.3528741175315,
+     "bear": 274.44012164743606,
+     "bull": 618.2742458809512
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": 212.8913766907199,
-  "value_at_old_defaults_quoted": 212.8913766907199,
-  "version": "decided.v3.5 2026-12-15 DA2"
+  "value_at_old_defaults": 212.482028396142,
+  "value_at_old_defaults_quoted": 212.482028396142,
+  "version": "decided.v3.6 2026-12-17 DA3"
  },
- "equity_value": 907239874013.9698,
+ "equity_value": 776782248786.863,
  "family": "operating",
  "far_from_price": false,
  "filed_shares": 1907000000.0,
@@ -719,9 +742,9 @@
   "Visa accepted 3 million shares of class B-1 common stock and 120 million shares of class B-2 common stock in an exchange offer and issued 61 million shares of class B-3 common stock and 23 million shares of class C common stock."
  ],
  "in_code_book": false,
- "ke": 0.08118024971631925,
+ "ke": 0.08138024971631924,
  "market_cap_at_publish": 781066775463,
- "model": "gemini-4-hydrogen-high",
+ "model": "glm-5.3-flash",
  "news": [
   {
    "day": "2026-12-17",
@@ -985,11 +1008,17 @@
   "high": "AVOID",
   "low": "BUY"
  },
+ "reading": {
+  "date": "2026-12-15T14:21:35Z",
+  "model": "gemini-4-hydrogen-high via agy",
+  "reused": true,
+  "run_dir": "cache/m3m/runs/V_20261215T142135Z_59f8613947fd_1"
+ },
  "release_truncated": [],
- "screener_commit": "09574b81d8cc9ac87692339a29d2d0fb0f64815f",
+ "screener_commit": "cd3713f0b45de05557aade36a3a3a6097d8c1533",
  "seed_base": {
-  "1000": 475.3050219116599,
-  "3000": 476.1788522508676
+  "1000": 409.3112567548996,
+  "3000": 405.3528741175315
  },
  "seeds_agree": true,
  "share_unit_note": null,
@@ -2493,18 +2522,18 @@
  },
  "ticker": "V",
  "under_review": null,
- "upside": 0.1615394515740054,
+ "upside": -0.005485480641008178,
  "valuation": null,
- "value_base": 475.7419370812637,
- "value_bear": 292.35651713069075,
- "value_bull": 778.0155533947151,
+ "value_base": 407.33206543621554,
+ "value_bear": 279.6872054847531,
+ "value_bull": 586.2854560423441,
  "value_per_filed_share": {
-  "base": 475.7419370812637,
-  "bear": 292.35651713069075,
-  "bull": 778.0155533947151
+  "base": 407.33206543621554,
+  "bear": 279.6872054847531,
+  "bull": 586.2854560423441
  },
  "valued": true,
- "verdict": "BUY",
+ "verdict": "WATCH",
  "verdict_depends_on_rate": true,
- "verdict_reason": "expected return +7.0 points a year against the required return over 3 years"
+ "verdict_reason": "expected return +0.1 points a year against the required return over 3 years (BUY needs 4 or more)"
 }
