@@ -1,36 +1,65 @@
 {
- "alpha_pts": -12.926289062755153,
+ "alpha_pts": -30.231261440260692,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-12-01T12:07:52.000Z",
   "accepted_utc": "2026-12-01T17:07:52Z",
   "accession": "0001628280-26-076330",
-  "decision_time": "2026-12-08T04:02:43Z",
+  "decision_time": "2026-12-18T05:51:12Z",
   "form": "10-K",
   "period": "2026-10-02"
  },
  "claims": 69,
  "claims_supported": 68,
- "date": "2026-12-08T04:02:43Z",
+ "date": "2026-12-18T05:51:12Z",
  "decided": {
   "flags": [
-   "run 1000: margin_outside_filed_record: op_margin.y5 0.0790 (filed 0.0236 to 0.0771)",
-   "run 1000: margin_outside_filed_record: long_run_op_margin 0.0780 (filed 0.0236 to 0.0771)",
-   "run 1000: base_year_not_representative",
-   "run 1000: debt_level_representative_no: Debt of $1,057.5M is still falling and management targets net leverage below 3x by the end of fiscal 2027, so debt will shrink relative to earnings.",
-   "run 1000: confidence_low",
-   "run 1000: quotes_verified: 14 of 14",
-   "run 3000: margin_outside_filed_record: op_margin.y4 0.0790 (filed 0.0236 to 0.0771)",
-   "run 3000: margin_outside_filed_record: op_margin.y5 0.0800 (filed 0.0236 to 0.0771)",
-   "run 3000: margin_outside_filed_record: long_run_op_margin 0.0820 (filed 0.0236 to 0.0771)",
-   "run 3000: base_year_not_representative",
-   "run 3000: confidence_low",
-   "run 3000: quotes_verified: 14 of 14"
+   "run 1000: debt_level_representative_no: Management is repaying debt and targets net leverage below 3x by the end of fiscal 2027, so the $1,057.5 million of total debt is expected to fall.",
+   "run 1000: quotes_verified: 18 of 18",
+   "run 3000: quotes_verified: 18 of 18"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "margin 0.0518 (persist), growth 0.0375, terminal RONIC 0.0704 (equity return r 0.0935), F 10",
-  "run_gap": 0.03515715582888391,
+  "old_defaults_inputs": "margin 0.0518 (persist), growth 0.0375, terminal RONIC 0.0794 (equity return r 0.1121), F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 1.1129762637489893,
+    "beta_se": 0.055731959794439546,
+    "beta_used": 1.1068682675933461,
+    "beta_used_unclamped": 1.1068682675933461,
+    "days": 806,
+    "first_day": "2023-09-28",
+    "last_day": "2026-12-14",
+    "sector_loading": 0.91022,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "VSTS",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9698751789823625,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.11213732079509599,
+   "loading_adjusted": 0.91022,
+   "rf": 0.049,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.13210181243810895,
+   "ke_low": 0.09217282915208302,
+   "values_high": {
+    "base": 5.400728362515022,
+    "bear": 4.591993049072039,
+    "bull": 6.337046432540317
+   },
+   "values_low": {
+    "base": 7.1697123467654045,
+    "bear": 5.574545963825047,
+    "bull": 9.159985799445185
+   }
+  },
+  "run_gap": 0.039779962194244324,
   "runs": {
    "1000": {
     "adjustments": {
@@ -51,62 +80,96 @@
      "x0_after": 40425729.80090057,
      "x0_before": 40425729.80090057
     },
-    "confidence": "low",
+    "confidence": "medium",
     "diagnostics": {
      "da_rule": "pooled",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 1308290517.2639363,
-     "seam_ratio": 0.9415479020541098,
-     "tv_share": 0.3167375154349602,
-     "wedge_rate_5": -0.01011702613368204
+     "equity_value": 724404076.6758254,
+     "seam_ratio": 0.8533234199933829,
+     "tv_share": 0.25208598034068813,
+     "wedge_rate_5": -0.006970626627670465
     },
     "flags": [
-     "margin_outside_filed_record: op_margin.y5 0.0790 (filed 0.0236 to 0.0771)",
-     "margin_outside_filed_record: long_run_op_margin 0.0780 (filed 0.0236 to 0.0771)",
-     "base_year_not_representative",
-     "debt_level_representative_no: Debt of $1,057.5M is still falling and management targets net leverage below 3x by the end of fiscal 2027, so debt will shrink relative to earnings.",
-     "confidence_low",
-     "quotes_verified: 14 of 14"
+     "debt_level_representative_no: Management is repaying debt and targets net leverage below 3x by the end of fiscal 2027, so the $1,057.5 million of total debt is expected to fall.",
+     "quotes_verified: 18 of 18"
     ],
     "inputs": {
-     "capex_to_revenue": 0.028,
-     "fade_years": 10,
-     "long_run_op_margin": 0.078,
+     "capex_to_revenue": 0.03,
+     "fade_years": 5,
+     "long_run_op_margin": 0.06,
      "op_margin": [
-      0.065,
+      0.072,
+      0.072,
+      0.071,
       0.07,
-      0.074,
-      0.077,
-      0.079
+      0.068
      ],
      "return_on_new_investment_long_run": 0.1,
      "rev_growth": [
       0.01,
-      0.02,
-      0.025,
-      0.025,
-      0.025
+      0.015,
+      0.015,
+      0.015,
+      0.015
      ],
-     "terminal_growth": 0.03
+     "terminal_growth": 0.02
     },
-    "old_defaults_inputs": "margin 0.0518 (persist), growth 0.0375, terminal RONIC 0.0704 (equity return r 0.0935), F 10",
+    "old_defaults_inputs": "margin 0.0518 (persist), growth 0.0375, terminal RONIC 0.0794 (equity return r 0.1121), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 1,
      "kept": 68
     },
     "ranges": {
      "long_run_op_margin": [
-      0.065,
-      0.092
+      0.05,
+      0.07
      ],
      "rev_growth_y3": [
       0.0,
-      0.04
+      0.03
      ],
      "terminal_growth": [
-      0.025,
-      0.0375
+      0.01,
+      0.03
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 1.1129762637489893,
+      "beta_se": 0.055731959794439546,
+      "beta_used": 1.1068682675933461,
+      "beta_used_unclamped": 1.1068682675933461,
+      "days": 806,
+      "first_day": "2023-09-28",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.91022,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "VSTS",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9698751789823625,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.11213732079509599,
+     "loading_adjusted": 0.91022,
+     "rf": 0.049,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.13210181243810895,
+     "ke_low": 0.09217282915208302,
+     "values_high": {
+      "base": 5.527195864500687,
+      "bear": 4.740854724877444,
+      "bull": 6.488801260570715
+     },
+     "values_low": {
+      "base": 7.26777911850217,
+      "bear": 5.735773285947412,
+      "bull": 9.337706587834546
+     }
     },
     "reasons": {
      "capex_to_revenue": {
@@ -117,53 +180,57 @@
        },
        {
         "id": "REC",
-        "quote": "capital expenditure / revenue 0.0260"
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0260; depreciation (without amortization of acquired intangibles) / revenue 0.0408."
+       },
+       {
+        "id": "F1",
+        "quote": "Less - Accumulated depreciation | (1,083,267) | (1,075,092)"
        }
       ],
-      "quotes_given": 2,
-      "why": "Fiscal 2027 capital spending guidance of $70-80M is about 2.8% of revenue, above the 2.6% pooled average because management is reinvesting in plants."
+      "quotes_given": 3,
+      "why": "Guided capex of $70 to $80 million is about 2.6% to 3.0% of revenue, and the pooled history is 2.6%. Accumulated depreciation is about 63% of gross plant and depreciation runs above capex, so I use 3.0%. The packet does not show finance-lease additions, so the figure may still be low."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P4",
-        "quote": "In fiscal 2027, the Company is focused on driving commercial growth, streamlining operations, and continued network optimization"
+        "id": "P3",
+        "quote": "During fiscal 2027, the Company expects to continue its business transformation through additional initiatives focused on Operational Excellence, Commercial Excellence and Asset and Network Optimization."
        }
       ],
       "quotes_given": 1,
-      "why": "Ten years lets margin and growth settle gradually, given that the restructuring is still being executed."
+      "why": "A five-year fade lets the transformation gains and any volume recovery work through gradually, since the company says it will keep running the plan in fiscal 2027."
      },
      "long_run_op_margin": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "2023-09-29 | $2,825.3 million | 0.0515 | 0.0771"
+        "quote": "2024-09-27 | $2,805.8 million | -0.0069 | 0.0563"
        },
        {
-        "id": "P2",
-        "quote": "uniform rental is also a price-sensitive service and if existing or future competitors seek to gain customers or accounts by reducing prices, we may be required to lower prices"
+        "id": "P3",
+        "quote": "During fiscal 2026, the Company completed initiatives expected to generate annualized operating cost savings in excess of its previously announced target of at least $75 million."
        }
       ],
       "quotes_given": 2,
-      "why": "The margin was 7.2-7.7% before the recent slump, and completed savings should be mostly structural. Price-sensitive competition and number-two scale against Cintas cap it, so I settle near 7.8%, below fiscal 2023."
+      "why": "Base rates say about half the gap to the five-year median of 5.6% persists, which implies roughly 5.2%. The transformation savings are real, so I set 6.0%, above that base rate and below the guidance-implied 7.3% to 7.8%."
      },
      "op_margin": {
       "quotes": [
        {
-        "id": "P4",
-        "quote": "Adjusted EBITDA* of $345 million to $375 million"
+        "id": "F2",
+        "quote": "Operating Income | 125,157 | 64,431 | 157,951"
        },
        {
         "id": "P4",
-        "quote": "depreciation and amortization of approximately $140 million"
+        "quote": "is expected to be in a range of $345 million to $375 million"
        },
        {
-        "id": "P3",
-        "quote": "the Company completed initiatives expected to generate annualized operating cost savings in excess of its previously announced target of at least $75 million"
+        "id": "P4",
+        "quote": "The fiscal 2027 outlook also assumes depreciation and amortization of approximately $140 million, interest expense of approximately $90 million and an effective tax rate between 26% and 28%."
        }
       ],
       "quotes_given": 3,
-      "why": "Adjusted EBITDA guidance of $345-375M against $315M implies GAAP operating margin of about 7% in fiscal 2027. That is after about $140M of D&A, share-based pay and remaining transformation costs. I haircut it to 6.5% for execution, tariff and fuel risk, then let margin recover gradually."
+      "why": "Guidance for adjusted EBITDA of $345 to $375 million, less about $140 million of D&A and about $12 million of share-based pay, implies a GAAP margin of roughly 7.3% to 7.8% before new one-offs. I start at 7.2% and ease to 6.8% by year 5 to allow for further transformation and legal costs."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
@@ -173,101 +240,113 @@
        },
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value"
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0794."
+       },
+       {
+        "id": "P2",
+        "quote": "uniform rental is also a price-sensitive service"
        }
       ],
-      "quotes_given": 2,
-      "why": "The base return on tangible capital is 11.1% but depressed margins and the breakeven of 7.0% argue for a modest 10%, as route density gives decent but competed returns."
+      "quotes_given": 3,
+      "why": "Base-year return on tangible capital is 11.1%, well above the 7.9% level at which growth adds no value, so growth still creates value. I trim it to 10% because price competition limits returns on new work."
      },
      "rev_growth": {
       "quotes": [
        {
         "id": "P4",
-        "quote": "Revenue growth of Flat to 3% year-over-year"
+        "quote": "The Company expects fiscal 2027 revenue growth to be in a range of flat to 3%, reflecting the benefit of commercial investments in the business."
        },
        {
         "id": "P4",
-        "quote": "revenue was up modestly despite a 5.4% decline in pounds processed"
+        "quote": "despite a 5.4% decline in pounds processed"
        },
        {
-        "id": "P2",
-        "quote": "In recent quarters, we have experienced rental revenue declines resulting from lost business in excess of new business"
+        "id": "REC",
+        "quote": "2026-10-02 | $2,646.3 million | -0.0324 | 0.0473"
        }
       ],
       "quotes_given": 3,
-      "why": "Guidance of flat to 3% growth comes after shrinking volume, and growth rests on price and mix while pounds fall 5.4%. I use 1% in year 1, below the guidance midpoint, rising to 2.5% as retention improves, with a wide range."
+      "why": "Guidance is flat to 3% for fiscal 2027, but pounds processed are still falling and revenue fell in each of the last three years. I use 1% in year 1 and 1.5% after that."
      },
      "terminal_growth": {
       "quotes": [
+       {
+        "id": "P2",
+        "quote": "uniform rental is also a price-sensitive service"
+       },
+       {
+        "id": "P4",
+        "quote": "our first quarter of revenue growth in more than two years"
+       },
        {
         "id": "REC",
         "quote": "long-run nominal growth anchor g_anchor 0.0375"
        }
       ],
-      "quotes_given": 1,
-      "why": "A mature, fragmented rental business with outsourcing tailwinds but recent share loss. I set growth below the 3.75% nominal anchor."
+      "quotes_given": 3,
+      "why": "I set long-run growth at 2%, below the 3.75% anchor in the filed record, because volume is falling and rental is price-sensitive. Revenue grew only in the fourth quarter, the first such quarter in more than two years."
      }
     },
     "risks": [
      {
-      "bear_value": 0.06,
+      "bear_value": 0.05,
       "input_hit": "long_run_op_margin",
-      "risk": "Restructuring savings fade, or tariffs and fuel costs cannot be recovered, so margin stays near the current level"
+      "risk": "Transformation savings fall short, and competitive pricing and fuel or tariff costs keep margins near the base-year 4.7%"
      },
      {
       "bear_value": -0.01,
       "input_hit": "rev_growth",
-      "risk": "Customer losses continue and price-driven churn means volume keeps falling faster than price gains"
+      "risk": "Lost customers and falling pounds processed continue, so revenue shrinks rather than grows"
      },
      {
-      "bear_value": 0.02,
-      "input_hit": "terminal_growth",
-      "risk": "High leverage and 2028 term loan maturity force a costly refinancing and tighter terms"
+      "bear_value": 0.04,
+      "input_hit": "capex_to_revenue",
+      "risk": "Finance-lease additions or plant reinvestment run above the 3.0% capex assumption"
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.065,
+      "long_run_op_margin": 0.05,
       "rev_growth": [
-       -0.015000000000000001,
-       -0.005000000000000001,
+       -0.004999999999999999,
+       0.0,
        0.0,
        0.0,
        0.0
       ],
-      "terminal_growth": 0.025
+      "terminal_growth": 0.01
      },
      "bull": {
-      "long_run_op_margin": 0.092,
+      "long_run_op_margin": 0.07,
       "rev_growth": [
        0.025,
-       0.035,
-       0.04,
-       0.04,
-       0.04
+       0.03,
+       0.03,
+       0.03,
+       0.03
       ],
-      "terminal_growth": 0.0375
+      "terminal_growth": 0.03
      }
     },
     "situation": {
-     "base_year_representative": "no",
+     "base_year_representative": "unclear",
      "cyclical": "no",
      "debt_level_representative": {
       "answer": "no",
-      "why": "Debt of $1,057.5M is still falling and management targets net leverage below 3x by the end of fiscal 2027, so debt will shrink relative to earnings."
+      "why": "Management is repaying debt and targets net leverage below 3x by the end of fiscal 2027, so the $1,057.5 million of total debt is expected to fall."
      },
-     "margin_position": "The 4.73% GAAP operating margin is below the 5-year median of about 5.6% and well below the 7.2-7.7% of fiscal 2022-23. The cause is a year of lost volume and heavy one-off costs ($29.0M consulting, $8.4M severance, legal reserves). Cost cuts and pricing are now lifting margin back toward the earlier range.",
+     "margin_position": "GAAP operating margin fell to 2.4% in fiscal 2025 from 7.2% to 7.7% in fiscal 2022-2023 and recovered to 4.7% in fiscal 2026 as cost cuts and lower bad debt offset lower volume. It is still below the five-year median of 5.6%, and the base year carries about $37 million of transformation and severance costs.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The 25.2% base-year rate is close to the 26-28% rate management guides for fiscal 2027."
+      "why": "The base-year rate of 25.2% is close to management's 26% to 28% fiscal 2027 effective tax rate assumption."
      },
-     "why": "Fiscal 2026 GAAP operating income of 125.2M is depressed by about $54M of items that management adds back (transformation, severance, legal, share-based pay), net of disposal gains. Cash flow was inflated by a one-time working-capital release. Revenue was still falling, though Q4 was the first comparable-week growth. The base year is therefore a transition year, not a steady state."
+     "why": "The base-year margin of 4.7% is below the 5.6% five-year median and follows the 2025 low. It includes about $37 million of transformation and severance costs that will partly stop, but the company is still running the plan and revenue is still falling."
     },
-    "value_at_old_defaults": 5.814981589099979,
+    "value_at_old_defaults": 5.094369708007175,
     "values": {
-     "base": 10.636668673319653,
-     "bear": 7.9789212817310275,
-     "bull": 13.849869821018249
+     "base": 6.2305855565010315,
+     "bear": 5.16471100252185,
+     "bull": 7.585974012991221
     }
    },
    "3000": {
@@ -289,101 +368,142 @@
      "x0_after": 40425729.80090057,
      "x0_before": 40425729.80090057
     },
-    "confidence": "low",
+    "confidence": "medium",
     "diagnostics": {
      "da_rule": "pooled",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 1358355519.9445791,
-     "seam_ratio": 0.9474391776534252,
-     "tv_share": 0.31615812406719934,
-     "wedge_rate_5": -0.010639111589031096
+     "equity_value": 692632389.3654486,
+     "seam_ratio": 0.8582325522164682,
+     "tv_share": 0.2755257321396669,
+     "wedge_rate_5": -0.007948605914881045
     },
     "flags": [
-     "margin_outside_filed_record: op_margin.y4 0.0790 (filed 0.0236 to 0.0771)",
-     "margin_outside_filed_record: op_margin.y5 0.0800 (filed 0.0236 to 0.0771)",
-     "margin_outside_filed_record: long_run_op_margin 0.0820 (filed 0.0236 to 0.0771)",
-     "base_year_not_representative",
-     "confidence_low",
-     "quotes_verified: 14 of 14"
+     "quotes_verified: 18 of 18"
     ],
     "inputs": {
-     "capex_to_revenue": 0.027,
-     "fade_years": 10,
-     "long_run_op_margin": 0.082,
+     "capex_to_revenue": 0.028,
+     "fade_years": 5,
+     "long_run_op_margin": 0.06,
      "op_margin": [
+      0.068,
+      0.067,
       0.065,
-      0.072,
-      0.076,
-      0.079,
-      0.08
+      0.063,
+      0.062
      ],
-     "return_on_new_investment_long_run": 0.1,
+     "return_on_new_investment_long_run": 0.09,
      "rev_growth": [
-      0.008,
+      0.015,
       0.015,
       0.02,
-      0.025,
-      0.025
+      0.02,
+      0.02
      ],
-     "terminal_growth": 0.027
+     "terminal_growth": 0.025
     },
-    "old_defaults_inputs": "margin 0.0518 (persist), growth 0.0375, terminal RONIC 0.0704 (equity return r 0.0935), F 10",
+    "old_defaults_inputs": "margin 0.0518 (persist), growth 0.0375, terminal RONIC 0.0794 (equity return r 0.1121), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 1,
      "kept": 68
     },
     "ranges": {
      "long_run_op_margin": [
-      0.068,
-      0.095
+      0.05,
+      0.07
      ],
      "rev_growth_y3": [
       0.0,
       0.035
      ],
      "terminal_growth": [
-      0.02,
-      0.033
+      0.015,
+      0.03
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 1.1129762637489893,
+      "beta_se": 0.055731959794439546,
+      "beta_used": 1.1068682675933461,
+      "beta_used_unclamped": 1.1068682675933461,
+      "days": 806,
+      "first_day": "2023-09-28",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.91022,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "VSTS",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9698751789823625,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.11213732079509599,
+     "loading_adjusted": 0.91022,
+     "rf": 0.049,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.13210181243810895,
+     "ke_low": 0.09217282915208302,
+     "values_high": {
+      "base": 5.274260860529358,
+      "bear": 4.443131373266634,
+      "bull": 6.185291604509921
+     },
+     "values_low": {
+      "base": 7.071645575028638,
+      "bear": 5.413318641702682,
+      "bull": 8.982265011055823
+     }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
-        "id": "P4",
-        "quote": "which reflects capital expenditures of $70 million to $80 million"
+        "id": "F3",
+        "quote": "Purchases of property and equipment and other | (65,065) | (58,460) | (78,905)"
        },
        {
         "id": "REC",
         "quote": "Pooled over those years: capital expenditure / revenue 0.0260"
+       },
+       {
+        "id": "P4",
+        "quote": "which reflects capital expenditures of $70 million to $80 million"
        }
       ],
-      "quotes_given": 2,
-      "why": "FY2027 capex is guided to $70M to $80M, about 2.8% of revenue, versus a pooled 2.6% and an FY2025 trough of 2.1%. Management plans higher investment in plants and network, so I use 2.7%."
+      "quotes_given": 3,
+      "why": "Base-year purchases of property and equipment were 2.5% of revenue and the five-year pooled average is 2.6%. Management guides FY2027 capital expenditure to $70M to $80M, about 2.8% of revenue, so I use 2.8%."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P4",
-        "quote": "Targeting below 3x Net Leverage1 by the end of Fiscal 2027"
+        "id": "REC",
+        "quote": "Base year (the last filed fiscal year): ended 2026-10-02; base-year revenue $2,646.3 million."
        }
       ],
       "quotes_given": 1,
-      "why": "A 10-year fade lets the margin gains and growth settle gradually, given that restructuring benefits are only partly proven."
+      "why": "Margins are expected to ease gradually from the year-5 level to the long-run level as savings are competed away, so a five-year linear fade fits. The base-year figures are the starting point for that fade."
      },
      "long_run_op_margin": {
       "quotes": [
        {
-        "id": "P1",
-        "quote": "Our industry is local in nature, fragmented and highly competitive."
+        "id": "REC",
+        "quote": "2025-10-03 | $2,734.8 million | -0.0253 | 0.0236"
        },
        {
         "id": "REC",
-        "quote": "2023-09-29 | $2,825.3 million | 0.0515 | 0.0771"
+        "quote": "2024-09-27 | $2,805.8 million | -0.0069 | 0.0563"
+       },
+       {
+        "id": "P3",
+        "quote": "The decrease in the bad debt allowance was primarily due to a $15.0 million charge to the Company's allowance for credit losses during the second quarter of fiscal 2025"
        }
       ],
-      "quotes_given": 2,
-      "why": "Vestis is second in a fragmented, price-sensitive industry and reached 7.2-7.7% GAAP margins in FY2022-23. I fade to 8.2%, above those levels because of the structural cost savings but well below the margins of the leading rival. Sustaining it depends on retention and pricing discipline."
+      "quotes_given": 3,
+      "why": "The company's own five-year history runs from 2.4% to 7.7%, with a median of 5.6%. I set the long-run margin slightly above that median, since the cost savings are largely in place, and below the guidance-implied FY2027 level, since the filing says price-sensitive competition may force price cuts."
      },
      "op_margin": {
       "quotes": [
@@ -393,15 +513,19 @@
        },
        {
         "id": "P4",
-        "quote": "The fiscal 2027 outlook also assumes depreciation and amortization of approximately $140 million, interest expense of approximately $90 million and an effective tax rate between 26% and 28%."
+        "quote": "The fiscal 2027 outlook also assumes depreciation and amortization of approximately $140 million"
        },
        {
-        "id": "F2",
-        "quote": "Operating Income | 125,157 | 64,431 | 157,951"
+        "id": "REC",
+        "quote": "2026-10-02 | $2,646.3 million | -0.0324 | 0.0473"
+       },
+       {
+        "id": "P3",
+        "quote": "These decreases were partially offset by $29.0 million of third-party consulting costs related to the Company's business transformation."
        }
       ],
-      "quotes_given": 3,
-      "why": "FY2027 Adjusted EBITDA guidance of $345M to $375M, less about 140M of D&A, about 12M of share-based compensation and residual transformation and legal costs, implies a GAAP operating margin of roughly 7%. I haircut that for execution risk and for tariff and fuel costs in year 1, then let the margin build with the cost savings and mix."
+      "quotes_given": 4,
+      "why": "Guided FY2027 Adjusted EBITDA of $345M to $375M less about $140M of D&A implies a GAAP margin near 7%, which I haircut for transformation costs and execution risk. Margins then drift down toward the five-year median as the savings are competed away."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
@@ -411,11 +535,15 @@
        },
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0704."
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0794."
+       },
+       {
+        "id": "P2",
+        "quote": "may require us to reduce prices and/or result in reduced profits and loss of market share"
        }
       ],
-      "quotes_given": 2,
-      "why": "The base-year return on tangible capital is 11%, against a 7% return at which growth adds no value. I assume a return of about 10% on new capital, a modest premium to break-even given competition and pricing pressure."
+      "quotes_given": 3,
+      "why": "The base-year return on tangible capital is 11.1%, above the 7.9% at which growth adds no value. I set the long-run return on new investment at 9%, a little below the current level, because competition may limit pricing on new business."
      },
      "rev_growth": {
       "quotes": [
@@ -425,98 +553,103 @@
        },
        {
         "id": "P4",
-        "quote": "our first quarter of revenue growth in more than two years"
-       },
-       {
-        "id": "P2",
-        "quote": "In recent quarters, we have experienced rental revenue declines resulting from lost business in excess of new business"
+        "quote": "Excluding the impact of the additional operating week in the prior year period, revenue was up modestly despite a 5.4% decline in pounds processed"
        }
       ],
-      "quotes_given": 3,
-      "why": "Guidance is flat to 3% growth after a first quarter of comparable-week growth, but that growth came from price and mix while volume fell. I start below the 1.5% midpoint and build to 2.5% as pricing and retention efforts take hold, which is not yet proven."
+      "quotes_given": 2,
+      "why": "Management guides FY2027 revenue growth of flat to 3%, and the company says it can now grow revenue on price and mix. Volume is still falling, so I set years 1 and 2 at the lower half of the range and years 3 to 5 at about 2%."
      },
      "terminal_growth": {
       "quotes": [
        {
-        "id": "P3",
-        "quote": "Total overall volume (measured as pounds processed in our plants) decreased 2.7% versus the prior year, partially offset by strategic pricing improvements."
+        "id": "P1",
+        "quote": "The contracted and recurring nature of our business provides a meaningful level of predictability to annual revenue."
+       },
+       {
+        "id": "P2",
+        "quote": "uniform rental is also a price-sensitive service"
        }
       ],
-      "quotes_given": 1,
-      "why": "This is a mature, recurring rental business with shrinking volume and growth driven by price and mix. I set terminal growth below the 3.75% nominal anchor."
+      "quotes_given": 2,
+      "why": "Recurring contracted rental revenue supports low, steady growth, but uniform rental is price-sensitive and the company has been losing rental business. I set terminal growth at 2.5%, below the long-run nominal anchor, because volume has been shrinking."
      }
     },
     "risks": [
      {
+      "bear_value": 0.045,
+      "input_hit": "long_run_op_margin",
+      "risk": "The FY2027 margin guidance is missed because tariffs, fuel costs or transformation costs run higher than planned, which would cut the long-run margin."
+     },
+     {
       "bear_value": -0.01,
       "input_hit": "rev_growth",
-      "risk": "Customer losses and price-driven churn continue (volume down 5.4% in Q4), so revenue shrinks and the cost savings are offset"
+      "risk": "Volume keeps falling faster than price and mix can offset, so revenue shrinks in the later years."
      },
      {
-      "bear_value": 0.06,
-      "input_hit": "long_run_op_margin",
-      "risk": "Cost savings fade, tariffs or fuel costs cannot be passed through, or restructuring disrupts service, so margins stay near the FY2026 level"
+      "bear_value": 0.0794,
+      "input_hit": "return_on_new_investment_long_run",
+      "risk": "Competitive price cuts push the return on new investment down to the level at which growth adds no value."
      },
      {
-      "bear_value": 0.015,
-      "input_hit": "terminal_growth",
-      "risk": "Weak growth and leverage constrain the business, with refinancing needs for the 2028 Term Loan A-2 and no volume recovery"
+      "bear_value": 0.032,
+      "input_hit": "capex_to_revenue",
+      "risk": "Capital spending rises toward the level implied by the rental fleet and plant needs, lifting capex intensity."
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.068,
+      "long_run_op_margin": 0.05,
       "rev_growth": [
-       -0.012,
+       -0.005000000000000001,
        -0.005000000000000001,
        0.0,
-       0.005000000000000001,
-       0.005000000000000001
+       0.0,
+       0.0
       ],
-      "terminal_growth": 0.02
+      "terminal_growth": 0.015
      },
      "bull": {
-      "long_run_op_margin": 0.095,
+      "long_run_op_margin": 0.07,
       "rev_growth": [
-       0.023000000000000003,
+       0.030000000000000002,
        0.030000000000000002,
        0.035,
-       0.04000000000000001,
-       0.04000000000000001
+       0.035,
+       0.035
       ],
-      "terminal_growth": 0.033
+      "terminal_growth": 0.03
      }
     },
     "situation": {
-     "base_year_representative": "no",
+     "base_year_representative": "unclear",
      "cyclical": "no",
      "debt_level_representative": {
       "answer": "unclear",
-      "why": "Principal debt of $1,057.5M is still 3.6x net leverage and management targets below 3x by the end of FY2027, so debt should fall relative to size, but the pace depends on free cash flow and on refinancing the 2028 Term Loan A-2."
+      "why": "Management targets net leverage below 3x by the end of FY2027 and is prioritising repayment, but the Term Loan A-2 due September 2028 and Term Loan B-1 due February 2031 still need repayment or refinancing, so the debt level it will hold is not yet fixed."
      },
-     "margin_position": "The FY2026 GAAP operating margin of 4.7% is below the 5-year median of about 5.6% and well below the 7.2-7.7% of FY2022-23. It was depressed by a $15M bad-debt charge, separation costs, severance and $29.0M of consulting fees. It is recovering as the transformation plan cuts costs and pricing improves, but volume is still shrinking.",
+     "margin_position": "Operating margin fell to 2.4% in FY2025 after a $15.0M bad debt charge and high costs, recovered to 4.7% in FY2026 as restructuring savings cut SG&A, and remains below the five-year median of 5.6% because transformation costs were still expensed in FY2026.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The FY2026 effective rate was 25.2% and management guides 26% to 28% for FY2027, so a mid-20s rate is sustainable."
+      "why": "The FY2026 effective rate of 25.2% sits inside management's FY2027 guided range of 26% to 28%, although FY2025 was a benefit of 9.2%, so the rate is not stable year to year."
      },
-     "why": "FY2026 operating income of 125.2M is still burdened by about 40M of one-time transformation, severance and legal costs, but it also benefits from a 52-week year against a 53-week prior year. Run-rate margin is higher than the reported 4.7%, and management guides FY2027 Adjusted EBITDA of $345M to $375M. Revenue is still declining on a comparable basis, with pounds processed down, and cash flow was inflated by working-capital release, so I do not take the base year at face value."
+     "why": "Uniform rental is 95% recurring under multi-year contracts, so revenue is steady and not tied to a commodity price cycle. The FY2026 margin of 4.7% is below the five-year median of 5.6% and still carries $29.0M of transformation consulting costs, but it also predates the full run-rate of the cost savings. Management's FY2027 guidance implies a higher GAAP margin, which I take most of but haircut in year 1."
     },
-    "value_at_old_defaults": 5.814981589099979,
+    "value_at_old_defaults": 5.094369708007175,
     "values": {
-     "base": 11.017314910913136,
-     "bear": 8.445221770812136,
-     "bull": 13.96014305134486
+     "base": 5.9875667383153734,
+     "bear": 4.851113069785098,
+     "bull": 7.258920605899297
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": 5.814981589099979,
-  "value_at_old_defaults_quoted": 5.814981589099979,
-  "version": "decided.v3.1 2026-11-20 WO_NC10a"
+  "value_at_old_defaults": 5.094369708007175,
+  "value_at_old_defaults_quoted": 5.094369708007175,
+  "version": "decided.v3.6 2026-12-17 DA3"
  },
- "equity_value": 1447590456.5895462,
+ "equity_value": 816795699.0607716,
  "family": "operating",
- "far_from_price": false,
+ "far_from_price": true,
  "filed_shares": 133702000.0,
  "flags": [
   "Vestis approved and started a multi-year business transformation and restructuring plan. In fiscal 2026 it recognized $29.0 million of third-party consulting fees and $8.4 million of severance costs under the plan.",
@@ -524,9 +657,9 @@
   "The company repaid $111 million of debt during fiscal 2026, and its net leverage ratio improved to 3.6x."
  ],
  "in_code_book": false,
- "ke": 0.09349397915404685,
+ "ke": 0.11213732079509599,
  "market_cap_at_publish": 2110713566,
- "model": "claude-sonnet-5-5",
+ "model": "claude-haiku-5-5",
  "news": [
   {
    "day": "2026-12-17",
@@ -561,18 +694,27 @@
  "pending_offer": null,
  "price_at_publish": 15.96,
  "qwen_book": null,
- "rate_band_verdicts": null,
+ "rate_band_verdicts": {
+  "high": "AVOID",
+  "low": "AVOID"
+ },
+ "reading": {
+  "date": "2026-12-08T04:02:43Z",
+  "model": "gemini-4-hydrogen-high via agy",
+  "reused": true,
+  "run_dir": "cache/m3m/runs/VSTS_20261208T040243Z_a88dc31adf5e_1"
+ },
  "release_truncated": [
   "0001628280-26-076329"
  ],
- "screener_commit": "aa13c447fc81aae5a0a01eb1eb360c7e188a8ed9",
+ "screener_commit": "cd3713f0b45de05557aade36a3a3a6097d8c1533",
  "seed_base": {
-  "1000": 10.636668673319653,
-  "3000": 11.017314910913136
+  "1000": 6.2305855565010315,
+  "3000": 5.9875667383153734
  },
  "seeds_agree": true,
  "share_unit_note": null,
- "source": "screener list refresh",
+ "source": "on request (method_changed)",
  "tasks": {
   "business_model": [
    {
@@ -1410,18 +1552,18 @@
  },
  "ticker": "VSTS",
  "under_review": null,
- "upside": -0.3141701082004861,
+ "upside": -0.6130239023342822,
  "valuation": null,
- "value_base": 10.826991792116395,
- "value_bear": 8.212071526271583,
- "value_bull": 13.905006436181555,
+ "value_base": 6.109076147408203,
+ "value_bear": 5.007912036153474,
+ "value_bull": 7.422447309445259,
  "value_per_filed_share": {
-  "base": 10.826991792116395,
-  "bear": 8.212071526271583,
-  "bull": 13.905006436181555
+  "base": 6.109076147408203,
+  "bear": 5.007912036153474,
+  "bull": 7.422447309445259
  },
  "valued": true,
  "verdict": "AVOID",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return -12.9 points a year against the required return over 3 years"
+ "verdict_depends_on_rate": false,
+ "verdict_reason": "expected return -30.2 points a year against the required return over 3 years"
 }
