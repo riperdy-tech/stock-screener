@@ -2,7 +2,7 @@
  "count": 296,
  "effort": "high",
  "fill_complete": true,
- "generated_at": "2026-12-18T05:57:52Z",
+ "generated_at": "2026-12-18T06:02:01Z",
  "list_covered": 161,
  "list_names": 161,
  "model": "claude-haiku-5-5",
@@ -17751,24 +17751,24 @@
    "verdict_reason": "expected return -2.7 points a year against the required return over 3 years"
   },
   "TGTX": {
-   "alpha_pts": 8.179879461558667,
+   "alpha_pts": -17.483844874402124,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-11-09T21:33:15.000Z",
     "accepted_utc": "2026-11-10T02:33:15Z",
     "accession": "0001628280-26-072257",
-    "decision_time": "2026-11-20T09:46:20Z",
+    "decision_time": "2026-12-18T05:59:12Z",
     "form": "10-Q",
     "period": "2026-09-30"
    },
    "claims": 66,
    "claims_supported": 66,
-   "date": "2026-11-20T09:46:20Z",
+   "date": "2026-12-18T05:59:12Z",
    "decided": {
     "method": "decided.v1",
-    "version": "decided.v3.1 2026-11-20 WO_NC10a"
+    "version": "decided.v3.6 2026-12-17 DA3"
    },
-   "equity_value": 9609550181.947445,
+   "equity_value": 5147182906.79064,
    "family": "operating",
    "far_from_price": false,
    "filed_shares": 151147827.0,
@@ -17778,38 +17778,70 @@
     "The company repurchased about $100 million of its common stock in the third quarter of 2026 at an average price of $49.43 per share."
    ],
    "in_code_book": false,
-   "ke": 0.08335366516673551,
+   "ke": 0.10033736857565836,
    "market_cap_at_publish": 9508709861,
-   "model": "claude-sonnet-5-5",
+   "model": "claude-haiku-5-5",
    "news_count": 0,
    "no_value_reason": null,
    "pending_offer": null,
    "price_at_publish": 62.91,
    "qwen_book": null,
-   "rate_band_verdicts": null,
+   "rate": {
+    "beta": {
+     "beta_own": 0.9079726706952684,
+     "beta_se": 0.05970417397443646,
+     "beta_used": 0.9000018293863632,
+     "beta_used_unclamped": 0.9000018293863632,
+     "days": 1260,
+     "first_day": "2021-12-07",
+     "last_day": "2026-12-14",
+     "sector_loading": 0.67639,
+     "source": "own_vasicek",
+     "tau2": 0.1,
+     "ticker": "TGTX",
+     "version": "m3q.beta.v3",
+     "weight_own": 0.9655810113728507,
+     "why": null
+    },
+    "closure_erp": 0.057041404694322756,
+    "ke": 0.10033736857565836,
+    "loading_adjusted": 0.67639,
+    "rf": 0.049,
+    "version": "m3q.coe.v4"
+   },
+   "rate_band_verdicts": {
+    "high": "AVOID",
+    "low": "AVOID"
+   },
+   "reading": {
+    "date": "2026-11-20T09:46:20Z",
+    "model": "gemini-4-hydrogen-high via agy",
+    "reused": true,
+    "run_dir": "cache/m3m/runs/TGTX_20261120T094620Z_d142adaf155d_1"
+   },
    "release_truncated": [],
-   "screener_commit": "36df9bfc9d4903cf63c14e67a378c67723080252",
+   "screener_commit": "cd3713f0b45de05557aade36a3a3a6097d8c1533",
    "seed_base": {
-    "1000": 63.260092266455494,
-    "3000": 63.894235687560624
+    "1000": 33.49811064721795,
+    "3000": 34.6098206271184
    },
    "seeds_agree": true,
    "share_unit_note": null,
    "source": "on request (method_changed)",
    "under_review": null,
-   "upside": 0.010605047627022746,
-   "value_base": 63.577163977008055,
-   "value_bear": 25.70721241328239,
-   "value_bull": 160.19095845269143,
+   "upside": -0.4586875630834184,
+   "value_base": 34.053965637168176,
+   "value_bear": 19.294649635818615,
+   "value_bull": 62.33466407502433,
    "value_per_filed_share": {
-    "base": 63.577163977008055,
-    "bear": 25.70721241328239,
-    "bull": 160.19095845269143
+    "base": 34.053965637168176,
+    "bear": 19.294649635818615,
+    "bull": 62.33466407502433
    },
    "valued": true,
-   "verdict": "WATCH",
-   "verdict_depends_on_rate": null,
-   "verdict_reason": "expected return +8.2 points a year against the required return over 3 years; the two runs do not both reach BUY"
+   "verdict": "AVOID",
+   "verdict_depends_on_rate": false,
+   "verdict_reason": "expected return -17.5 points a year against the required return over 3 years"
   },
   "TLN": {
    "alpha_pts": -21.974119331312647,
@@ -20289,10 +20321,10 @@
  },
  "valued_count": 195,
  "verdict_counts": {
-  "AVOID": 92,
+  "AVOID": 93,
   "BUY": 70,
   "NO_CALL": 111,
-  "WATCH": 23
+  "WATCH": 22
  },
  "verdict_rule": "Expected value = the bear, base and bull values weighted by the valuation's probabilities. BUY: its return over 3 years is 4 points a year or more above the required return, in both runs. WATCH: above zero. AVOID: zero or less. NO_CALL: not valued."
 }
