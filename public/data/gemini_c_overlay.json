@@ -2,7 +2,7 @@
  "count": 296,
  "effort": "high",
  "fill_complete": true,
- "generated_at": "2026-12-18T12:13:36Z",
+ "generated_at": "2026-12-18T12:32:08Z",
  "list_covered": 161,
  "list_names": 161,
  "model": "glm-5.3-flash",
@@ -7078,49 +7078,99 @@
    "verdict_reason": "packet refused: qwen_c.sec_store.FetchFailed: fetch failed: status=502 https://www.sec.gov/Archives/edgar/data/1805077/000162828026062265/0001628280-26-062265.txt"
   },
   "EQNR": {
-   "alpha_pts": null,
+   "alpha_pts": 14.682857256140554,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-10-28T10:45:14.000Z",
     "accepted_utc": "2026-10-28T14:45:14Z",
     "accession": "0001140625-26-000027",
-    "decision_time": "2026-12-18T06:54:32Z",
+    "decision_time": "2026-12-18T12:13:52Z",
     "form": "6-K",
     "period": "2026-09-30"
    },
    "claims": 108,
    "claims_supported": 106,
-   "date": "2026-12-18T06:54:32Z",
+   "date": "2026-12-18T12:13:52Z",
+   "decided": {
+    "method": "decided.v1",
+    "version": "decided.v3.6 2026-12-17 DA3"
+   },
+   "equity_value": 122099302625.50647,
    "family": "commodity",
+   "far_from_price": false,
+   "filed_shares": 2601000000.0,
    "flags": [
     "Equinor agreed to acquire 87.71% of the Class A shares of Lackawanna Energy Center, a gas-fired power plant in Pennsylvania, US.",
     "Equinor agreed to sell its remaining 20% interest in the Peregrino field in Brazil, subject to regulatory and legal approvals.",
     "In the third quarter, net impairment losses were (485) (table in USD million), mainly on a cross-border producing asset on the Norwegian Continental Shelf."
    ],
    "in_code_book": false,
-   "ke": null,
-   "model": "claude-haiku-5-5",
+   "ke": 0.07752070234716138,
+   "market_cap_at_publish": 84069290839,
+   "model": "glm-5.3-flash",
    "news_count": 16,
-   "no_value_reason": "the cloud read's valuation inputs did not pass the code's checks, even after one repair, so no value is given",
+   "no_value_reason": null,
    "pending_offer": null,
+   "price_at_publish": 35.59,
    "qwen_book": null,
-   "rate_band_verdicts": null,
+   "rate": {
+    "beta": {
+     "beta_own": 0.11055179232830942,
+     "beta_se": 0.04817036439808241,
+     "beta_used": 0.5,
+     "beta_used_unclamped": 0.12356599108788532,
+     "days": 1260,
+     "first_day": "2021-12-07",
+     "last_day": "2026-12-14",
+     "sector_loading": 0.6844300000000001,
+     "source": "own_vasicek",
+     "tau2": 0.1,
+     "ticker": "EQNR",
+     "version": "m3q.beta.v3",
+     "weight_own": 0.9773223680815892,
+     "why": null
+    },
+    "closure_erp": 0.057041404694322756,
+    "ke": 0.07752070234716138,
+    "loading_adjusted": 0.6844300000000001,
+    "rf": 0.049,
+    "version": "m3q.coe.v4"
+   },
+   "rate_band_verdicts": {
+    "high": "WATCH",
+    "low": "BUY"
+   },
    "reading": {
     "date": "2026-12-18T06:54:32Z",
     "model": "claude-haiku-5-5 via the Claude Code command line",
-    "reused": false,
+    "reused": true,
     "run_dir": "cache/m3m_haiku/runs/EQNR_20261218T065432Z_234ca5721204_1"
    },
    "release_truncated": [
     "0001140625-26-000027"
    ],
    "screener_commit": "cd3713f0b45de05557aade36a3a3a6097d8c1533",
+   "seed_base": {
+    "1000": 53.037658445460806,
+    "3000": 40.84877187019199
+   },
+   "seeds_agree": false,
+   "share_unit_note": null,
    "source": "on request (method_changed)",
    "under_review": null,
-   "valued": false,
-   "verdict": "NO_CALL",
-   "verdict_depends_on_rate": null,
-   "verdict_reason": "the cloud read's valuation inputs did not pass the code's checks, even after one repair, so no value is given"
+   "upside": 0.45236508369432116,
+   "value_base": 46.9432151578264,
+   "value_bear": 24.61720906257272,
+   "value_bull": 90.34280966397631,
+   "value_per_filed_share": {
+    "base": 46.9432151578264,
+    "bear": 24.61720906257272,
+    "bull": 90.34280966397631
+   },
+   "valued": true,
+   "verdict": "BUY",
+   "verdict_depends_on_rate": true,
+   "verdict_reason": "expected return +14.7 points a year against the required return over 3 years"
   },
   "ESCA": {
    "alpha_pts": -12.387263998414753,
@@ -20486,11 +20536,11 @@
    "verdict_reason": "an offer to acquire the company is announced and pending: the price follows the offer's terms, not the company's standalone value (on the value alone: BUY, expected return +28.4 points a year against the required return over 3 years)"
   }
  },
- "valued_count": 195,
+ "valued_count": 196,
  "verdict_counts": {
   "AVOID": 94,
-  "BUY": 70,
-  "NO_CALL": 111,
+  "BUY": 71,
+  "NO_CALL": 110,
   "WATCH": 21
  },
  "verdict_rule": "Expected value = the bear, base and bull values weighted by the valuation's probabilities. BUY: its return over 3 years is 4 points a year or more above the required return, in both runs. WATCH: above zero. AVOID: zero or less. NO_CALL: not valued."
