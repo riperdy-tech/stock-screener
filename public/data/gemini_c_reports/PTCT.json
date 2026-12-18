@@ -1,36 +1,37 @@
 {
- "alpha_pts": 56.54516389038946,
+ "alpha_pts": 13.335215320884927,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-10-29T20:31:05.000Z",
   "accepted_utc": "2026-10-30T00:31:05Z",
   "accession": "0001104659-26-120223",
-  "decision_time": "2026-11-27T23:40:32Z",
+  "decision_time": "2026-12-18T02:09:43Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
- "claims": 94,
- "claims_supported": 66,
- "date": "2026-11-27T23:40:32Z",
+ "claims": 140,
+ "claims_supported": 134,
+ "date": "2026-12-18T02:09:43Z",
  "decided": {
   "flags": [
    "run 1000: base_year_not_representative",
-   "run 1000: tax_rate_representative_no: The base-year tax rate of 0.0201 reflects a low effective rate in a year of large one-offs, and 2026 cash taxes are rising (nine-month income tax expense of 25,001), so a higher normalized rate is likely.",
+   "run 1000: tax_rate_representative_no: The 0.0201 base-year tax rate reflects loss shelter on the large 2025 one-time income, and the 2026 nine-month income tax charge of (25,001) on pretax income of 53,995 shows the rate is already moving toward a normal level.",
+   "run 1000: debt_level_representative_no: Total debt was 286.6 million in the base year, but long-term debt was 536,268 (thousands) at September 30, 2026 after the 2031 notes were issued, and the 2.3B royalty-sale liability is not counted as debt.",
    "run 1000: confidence_low",
-   "run 1000: quotes_verified: 12 of 12",
-   "run 1000: share_count_change_unexplained: shares 88,311,494 to 83,544,284 (-4,767,210); issuing and buying back at 62.86 (half to double) explains +198,743 to +794,973",
-   "run 1000: acquisitions_paid_not_filed_taken_as_0",
+   "run 1000: quotes_verified: 20 of 20",
+   "run 1000: share_count_change_unexplained: shares 88,311,494 to 83,544,284 (-4,767,210); issuing and buying back at 61.36 (half to double) explains +203,602 to +814,407",
    "run 1000: buybacks_paid_not_filed_taken_as_0",
    "run 1000: special_distributions_not_filed_taken_as_0",
    "run 1000: disposals_received_not_filed_taken_as_0",
    "run 1000: shares_from_latest_interim",
    "run 3000: base_year_not_representative",
-   "run 3000: tax_rate_representative_no: The base-year rate of 0.0201 reflects the year of the one-off licence income, whereas 2026 nine-month tax was $25.0M on $54.0M pretax, so a higher rate is likely as profits grow.",
-   "run 3000: debt_level_representative_no: Debt was $286.6M at the 2025 year-end and is $536.3M after the 2031 convertible notes; a press report (N1) of a royalty deal whose proceeds retire debt means the level may change again, with terms unknown.",
+   "run 3000: tax_rate_representative_no: The base-year rate of 0.0201 comes from a year with the $1.0 billion Novartis upfront and an accumulated deficit of $2,964.2 million, while the 2026 nine-month line Income tax (expense) benefit | (10,605) | 38,970 | (25,001) | (18,093) shows tax expense is already rising toward a normal charge.",
+   "run 3000: debt_level_representative_no: The filed record's total debt of $286.6 million excludes the 2031 notes and the royalty-sale liability, since the 10-Q shows Long-term debt | 536,268 and Liability for sale of future royalties- noncurrent | 1,986,525, with non-cash interest of 196,861 on that liability in nine months.",
    "run 3000: confidence_low",
-   "run 3000: quotes_verified: 12 of 12",
-   "run 3000: share_count_change_unexplained: shares 88,311,494 to 83,544,284 (-4,767,210); issuing and buying back at 62.86 (half to double) explains +198,743 to +794,973",
+   "run 3000: quotes_verified: 20 of 20",
+   "run 3000: share_count_change_unexplained: shares 88,311,494 to 83,544,284 (-4,767,210); issuing and buying back at 61.36 (half to double) explains +203,602 to +814,407",
+   "run 3000: acquisitions_paid_read_figure_failed_its_check_dropped",
    "run 3000: acquisitions_paid_not_filed_taken_as_0",
    "run 3000: buybacks_paid_not_filed_taken_as_0",
    "run 3000: special_distributions_not_filed_taken_as_0",
@@ -38,19 +39,69 @@
    "run 3000: shares_from_latest_interim"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "year 1 growth -0.3672 and margin 0.2211, margin 0.0161 (persist), growth 0.0375, terminal RONIC 0.0809 (equity return r 0.0809), F 10",
-  "run_gap": 0.028399288008994373,
+  "old_defaults_inputs": "year 1 growth -0.3672 and margin 0.2211, margin 0.0161 (persist), growth 0.0375, terminal RONIC 0.0984 (equity return r 0.0984), F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 0.8705177108536533,
+    "beta_se": 0.05019104740378778,
+    "beta_used": 0.8657475272935249,
+    "beta_used_unclamped": 0.8657475272935249,
+    "days": 1260,
+    "first_day": "2021-12-07",
+    "last_day": "2026-12-14",
+    "sector_loading": 0.67639,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "PTCT",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9754276010408197,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.09838345506745919,
+   "loading_adjusted": 0.67639,
+   "rf": 0.049,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.11834794671047215,
+   "ke_low": 0.07841896342444622,
+   "values_high": {
+    "base": 70.01829896257193,
+    "bear": 43.796742681220614,
+    "bull": 104.55050997425943
+   },
+   "values_low": {
+    "base": 106.8664900297443,
+    "bear": 52.97370755743883,
+    "bull": 186.078424728948
+   }
+  },
+  "run_gap": 0.2162075940548057,
   "runs": {
    "1000": {
     "adjustments": {
      "base_year_one_offs": [],
      "capital_events": {
-      "excess_cash_after": 1970357000.0,
+      "excess_cash_after": 1859357000.0,
       "excess_cash_before": 1945371000.0,
       "figures": {
        "acquisitions_paid": {
-        "amount": 0.0,
-        "source": "none"
+        "amount": 111000000.0,
+        "printed": "111.0",
+        "quotes": [
+         {
+          "id": "P6",
+          "quote": "In Q3 2026, the Company acquired the ST-920 gene therapy for Fabry disease for $111.0 million upfront"
+         },
+         {
+          "id": "P6",
+          "quote": "paid an upfront cash consideration of $111.0 million"
+         }
+        ],
+        "scale": "millions",
+        "source": "read"
        },
        "buybacks_paid": {
         "amount": 0.0,
@@ -78,27 +129,26 @@
        }
       },
       "flags": [
-       "share_count_change_unexplained: shares 88,311,494 to 83,544,284 (-4,767,210); issuing and buying back at 62.86 (half to double) explains +198,743 to +794,973"
+       "share_count_change_unexplained: shares 88,311,494 to 83,544,284 (-4,767,210); issuing and buying back at 61.36 (half to double) explains +203,602 to +814,407"
       ],
-      "gross_events": 24986000.0,
+      "gross_events": 135986000.0,
       "interim_end": "2026-09-30",
-      "market_cap": 5251594163.0,
-      "net_effect_on_excess_cash": 24986000.0,
+      "market_cap": 5126277626.0,
+      "net_effect_on_excess_cash": -86014000.0,
       "shares": {
        "after": 83544284.0,
        "before": 88311494.0,
        "change": -4767210.0,
        "explained_range": [
-        198743.23894368438,
-        794972.9557747375
+        203601.69491525425,
+        814406.779661017
        ],
        "interim": 83544284.0,
-       "price_used": 62.86,
+       "price_used": 61.36,
        "replaced": true,
        "source": "xbrl"
       },
       "stamps": [
-       "acquisitions_paid_not_filed_taken_as_0",
        "buybacks_paid_not_filed_taken_as_0",
        "special_distributions_not_filed_taken_as_0",
        "disposals_received_not_filed_taken_as_0",
@@ -107,7 +157,7 @@
      },
      "cash_interest_returned": 0.0,
      "cash_not_free": null,
-     "excess_cash_after": 1970357000.0,
+     "excess_cash_after": 1859357000.0,
      "excess_cash_before": 1945371000.0,
      "k0_after": 249401971.97469878,
      "k0_before": 249401971.97469878,
@@ -115,7 +165,6 @@
      "one_offs_charge": 0,
      "one_offs_gain": 0,
      "stamps": [
-      "acquisitions_paid_not_filed_taken_as_0",
       "buybacks_paid_not_filed_taken_as_0",
       "special_distributions_not_filed_taken_as_0",
       "disposals_received_not_filed_taken_as_0",
@@ -128,77 +177,102 @@
     },
     "confidence": "low",
     "diagnostics": {
-     "da_rule": "pooled",
+     "da_rule": "vintages",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 11653410102.874489,
-     "seam_ratio": 1.0047564190254399,
-     "tv_share": 0.4288798166364237,
-     "wedge_rate_5": -0.14111851258044383
+     "equity_value": 5335630877.747118,
+     "seam_ratio": 1.0166868081311895,
+     "tv_share": 0.39378847168270975,
+     "wedge_rate_5": -0.0355200254972833
     },
     "flags": [
      "base_year_not_representative",
-     "tax_rate_representative_no: The base-year tax rate of 0.0201 reflects a low effective rate in a year of large one-offs, and 2026 cash taxes are rising (nine-month income tax expense of 25,001), so a higher normalized rate is likely.",
+     "tax_rate_representative_no: The 0.0201 base-year tax rate reflects loss shelter on the large 2025 one-time income, and the 2026 nine-month income tax charge of (25,001) on pretax income of 53,995 shows the rate is already moving toward a normal level.",
+     "debt_level_representative_no: Total debt was 286.6 million in the base year, but long-term debt was 536,268 (thousands) at September 30, 2026 after the 2031 notes were issued, and the 2.3B royalty-sale liability is not counted as debt.",
      "confidence_low",
-     "quotes_verified: 12 of 12",
-     "share_count_change_unexplained: shares 88,311,494 to 83,544,284 (-4,767,210); issuing and buying back at 62.86 (half to double) explains +198,743 to +794,973",
-     "acquisitions_paid_not_filed_taken_as_0",
+     "quotes_verified: 20 of 20",
+     "share_count_change_unexplained: shares 88,311,494 to 83,544,284 (-4,767,210); issuing and buying back at 61.36 (half to double) explains +203,602 to +814,407",
      "buybacks_paid_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
      "disposals_received_not_filed_taken_as_0",
      "shares_from_latest_interim"
     ],
     "inputs": {
-     "capex_to_revenue": 0.01,
+     "capex_to_revenue": 0.015,
      "fade_years": 10,
-     "long_run_op_margin": 0.38,
+     "long_run_op_margin": 0.35,
      "op_margin": [
-      0.19,
-      0.33,
-      0.4,
-      0.44,
-      0.46
+      0.28,
+      0.3,
+      0.32,
+      0.34,
+      0.36
      ],
-     "return_on_new_investment_long_run": 0.25,
+     "return_on_new_investment_long_run": 0.15,
      "rev_growth": [
-      -0.24,
-      0.22,
-      0.15,
+      -0.246,
+      0.16,
+      0.13,
       0.1,
       0.07
      ],
      "terminal_growth": 0.03
     },
-    "news": {
-     "cause": [
-      "2026-11-27: PTC Therapeutics entered a new royalty deal worth up to $1.5 billion to retire debt, which materially alters its debt and royalty-sale obligations though the undisclosed terms leave the net effect on intrinsic value unclear. (press report: Royalty Pharma PLC)",
-      "2026-11-25: PTC's potentially pivotal Huntington's disease trial met its primary endpoint, but questions about the data have raised doubts about the program's regulatory and commercial outlook. (press report: PTC's Huntington study was positive. Why did its stock fall?)"
-     ],
-     "cited": [],
-     "inputs": [],
-     "items": [
-      "N1",
-      "N2"
-     ],
-     "version": "decided.news.v1 2026-11-28"
-    },
-    "old_defaults_inputs": "year 1 growth -0.3672 and margin 0.2211, margin 0.0161 (persist), growth 0.0375, terminal RONIC 0.0809 (equity return r 0.0809), F 10",
+    "old_defaults_inputs": "year 1 growth -0.3672 and margin 0.2211, margin 0.0161 (persist), growth 0.0375, terminal RONIC 0.0984 (equity return r 0.0984), F 10",
     "prior_read_claims": {
-     "dropped_unsupported": 28,
-     "kept": 66
+     "dropped_unsupported": 6,
+     "kept": 134
     },
     "ranges": {
      "long_run_op_margin": [
       0.25,
-      0.48
+      0.4
      ],
      "rev_growth_y3": [
-      0.07,
-      0.22
+      0.08,
+      0.17
      ],
      "terminal_growth": [
       0.02,
-      0.04
+      0.035
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.8705177108536533,
+      "beta_se": 0.05019104740378778,
+      "beta_used": 0.8657475272935249,
+      "beta_used_unclamped": 0.8657475272935249,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.67639,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "PTCT",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9754276010408197,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.09838345506745919,
+     "loading_adjusted": 0.67639,
+     "rf": 0.049,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.11834794671047215,
+     "ke_low": 0.07841896342444622,
+     "values_high": {
+      "base": 76.47657536174609,
+      "bear": 46.62359306492204,
+      "bull": 109.97340474750843
+     },
+     "values_low": {
+      "base": 120.58043801755508,
+      "bear": 58.188162077938614,
+      "bull": 198.3264486648959
+     }
     },
     "reasons": {
      "capex_to_revenue": {
@@ -206,62 +280,82 @@
        {
         "id": "F3",
         "quote": "Purchases of fixed assets | (6,046) | (6,486)"
+       },
+       {
+        "id": "F3",
+        "quote": "Acquisition of product rights and licenses | (8,474) | (256,235)"
+       },
+       {
+        "id": "REC",
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0221"
        }
       ],
-      "quotes_given": 1,
-      "why": "Capex has been under 1% of revenue recently and is $6.0M for nine months against $991M of revenue. A 1% level allows for some manufacturing and facility needs for gene therapy."
+      "quotes_given": 3,
+      "why": "Nine-month 2026 capital spending plus product-rights purchases is about 1.5% of revenue, set against a pooled history of 2.2%. Capitalized product-rights purchases are included in capital spending."
      },
      "fade_years": {
       "quotes": [
        {
+        "id": "P1",
+        "quote": "There are an estimated 58,000 people living with PKU globally."
+       },
+       {
         "id": "P6",
-        "quote": "Potential FDA accelerated approval and commercial launch in 2027"
+        "quote": "Over 2,000 active patients worldwide as of September 30, 2026"
        }
       ],
-      "quotes_given": 1,
-      "why": "A 10-year fade lets the Sephience launch mature and the legacy DMD revenue decay, and gives time for the Fabry and votoplam optionality to resolve."
+      "quotes_given": 2,
+      "why": "Growth fades over 10 years because Sephience is still early in a global launch with 2,000-plus patients, and the PKU population is large enough to support a long ramp."
      },
      "long_run_op_margin": {
       "quotes": [
        {
-        "id": "P6",
-        "quote": "IP into 2039 and $2B+ global revenue potential."
+        "id": "REC",
+        "quote": "2024-12-31 | $806.8 million | -0.1397 | -0.3750"
        },
        {
-        "id": "P4",
-        "quote": "we have seen an increase in competition from generics"
+        "id": "P6",
+        "quote": "Non-GAAP R&D and SG&A expense guidance remains $680 to $720 million, excluding estimated non-cash, stock-based compensation expense of $95 million"
        }
       ],
       "quotes_given": 2,
-      "why": "A rare-disease portfolio with Sephience IP to 2039 and high gross margins supports a high long-run margin. Legacy DMD products are eroding, and the royalty revenue included in the margin is non-cash. R&D reinvestment and later competition pull the long-run margin below the peak."
+      "why": "Margins were negative for most of the filed history, so 0.35 assumes sustained Sephience scale with R&D and SG&A held near guidance. The range allows for the margin staying in the mid-20s if the ST-920 and votoplam spending rises."
      },
      "op_margin": {
       "quotes": [
+       {
+        "id": "F2",
+        "quote": "Income from operations | 25,114 | 3,016 | 219,050 | 938,284"
+       },
+       {
+        "id": "P6",
+        "quote": "paid an upfront cash consideration of $111.0 million which was recorded as Acquired in-process research and development expense"
+       },
        {
         "id": "P6",
         "quote": "GAAP R&D and SG&A expense guidance remains $775 to $815 million"
        },
        {
-        "id": "F2",
-        "quote": "Acquired in-process research and development | 111,000 | 111,000"
+        "id": "REC",
+        "quote": "2025-12-31 | $1,730.7 million | 1.1451 | 0.5009"
        }
       ],
-      "quotes_given": 2,
-      "why": "Year 1 is about 19% because it carries the $111M IPR&D charge and guided R&D and SG&A of $775-815M. Margins widen as Sephience revenue grows on a roughly flat cost base. Possible Fabry and votoplam launch costs and ex-US expansion cap the pace."
+      "quotes_given": 4,
+      "why": "Year 1 is 0.28 before the $111.0M ST-920 charge, which is treated as an acquisition cost handled by the code. Margins rise as product revenue grows faster than the guided R&D and SG&A base."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
-        "id": "F3",
-        "quote": "Purchases of fixed assets | (6,046) | (6,486)"
+        "id": "REC",
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0984."
        },
        {
         "id": "REC",
-        "quote": "Cost of equity r 0.0809"
+        "quote": "return on tangible capital 1.0000; tax rate 0.0201"
        }
       ],
       "quotes_given": 2,
-      "why": "The business needs little tangible capital: capex was only $6.0M in nine months. The filed return on tangible capital of 1.0 is not sustainable on new investment, which includes acquired assets and amortizing intangibles. A 25% return is assumed, well above the 8.09% cost of equity."
+      "why": "Tangible capital is small, so returns on tangible capital are high in the base year. A 0.15 long-run return sits above the 0.0984 growth-neutral threshold because R&D is expensed and growth is driven by intangible investment."
      },
      "rev_growth": {
       "quotes": [
@@ -270,93 +364,105 @@
         "quote": "Full-year 2026 expected total revenue increased to $1.29 to $1.32 billion"
        },
        {
-        "id": "P6",
-        "quote": "Sephience net product revenues were $181.9 million for the third quarter of 2026, representing 20% growth compared to the second quarter of 2026."
+        "id": "REC",
+        "quote": "Base year (the last filed fiscal year): ended 2025-12-31; base-year revenue $1,730.7 million."
        },
        {
-        "id": "REC",
-        "quote": "2025-12-31 | $1,730.7 million | 1.1451 | 0.5009"
+        "id": "F2",
+        "quote": "Total revenues | 229 | 9,258 | 50,967 | 998,430"
+       },
+       {
+        "id": "P6",
+        "quote": "$458M Global revenue YTD in first full year of launch"
        }
       ],
-      "quotes_given": 3,
-      "why": "Year 1 falls about 24% because the 2025 base holds the one-time Novartis upfront. Guidance for 2026 is $1.29-1.32B against a 2025 base of $1,730.7M. Growth then returns on Sephience (up 20% quarter on quarter in Q3), partly offset by falling Emflaza and a fragile Translarna."
+      "quotes_given": 4,
+      "why": "Year 1 is set by FY2026 guidance of $1.29 to $1.32 billion against a base year inflated by the Novartis upfront. Years 2 to 5 assume Sephience keeps growing while Emflaza erodes and Translarna's EEA position is at risk."
      },
      "terminal_growth": {
       "quotes": [
+       {
+        "id": "P6",
+        "quote": "IP into 2039 and $2B+ global revenue potential."
+       },
+       {
+        "id": "P3",
+        "quote": "With the expiration of this orphan drug exclusivity, we have seen an increase in competition from generics, which has, and we expect will continue to have, a negative impact on Emflaza net product revenue."
+       },
        {
         "id": "REC",
         "quote": "long-run nominal growth anchor g_anchor 0.0375"
        }
       ],
-      "quotes_given": 1,
-      "why": "Rare-disease sales mature after the launch phase, so terminal growth is kept slightly below the long-run nominal anchor."
+      "quotes_given": 3,
+      "why": "Terminal growth of 0.03 sits below the 0.0375 anchor because Emflaza faces generic erosion and Translarna's EEA position is at risk. Sephience's long IP life supports growth above zero."
      }
     },
     "risks": [
      {
-      "bear_value": 0.07,
+      "bear_value": 0.05,
       "input_hit": "rev_growth",
-      "risk": "Sephience uptake stalls or ex-US reimbursement is slow, leaving revenue much lower"
+      "risk": "Loss of Translarna EEA revenue after the CHMP negative opinion, with Translarna net product revenue at $48.5M in Q3 2026"
      },
      {
       "bear_value": 0.25,
       "input_hit": "long_run_op_margin",
-      "risk": "Translarna EEA loss and faster Emflaza generic erosion cut legacy revenue and margins"
+      "risk": "Sephience uptake or pricing and reimbursement stalls, so margins do not expand past the guided cost base"
      },
      {
-      "bear_value": 0.2,
-      "input_hit": "op_margin",
-      "risk": "Pipeline spending (Fabry launch, votoplam, vatiquinone) and acquired-asset costs keep the margin well below the ramp"
+      "bear_value": 0.0221,
+      "input_hit": "capex_to_revenue",
+      "risk": "Capital intensity rises toward the pooled history if the ST-920 program and further product-rights purchases continue"
      },
      {
       "bear_value": 0.02,
       "input_hit": "terminal_growth",
-      "risk": "Growth fades faster after the Sephience launch peak"
+      "risk": "Votoplam Phase 3 failure or a slower FDA path limits long-run growth from the pipeline"
      }
     ],
     "scenarios": {
      "bear": {
       "long_run_op_margin": 0.25,
       "rev_growth": [
-       -0.31999999999999995,
-       0.14,
-       0.07,
-       0.020000000000000018,
-       -0.009999999999999981
+       -0.296,
+       0.11,
+       0.08,
+       0.05,
+       0.020000000000000004
       ],
       "terminal_growth": 0.02
      },
      "bull": {
-      "long_run_op_margin": 0.48,
+      "long_run_op_margin": 0.4,
       "rev_growth": [
-       -0.16999999999999998,
-       0.29000000000000004,
-       0.22,
+       -0.206,
+       0.2,
        0.17,
-       0.14
+       0.14,
+       0.11000000000000001
       ],
-      "terminal_growth": 0.04
+      "terminal_growth": 0.035
      }
     },
     "situation": {
      "base_year_representative": "no",
      "cyclical": "no",
      "debt_level_representative": {
-      "answer": "unclear",
-      "why": "The $286.6M base-year debt is out of date: debt is now $536.3M after the 2031 notes, and a press report (N1) says a royalty deal worth up to $1.5B will retire debt, with terms unknown, so the future level cannot be pinned down."
+      "answer": "no",
+      "why": "Total debt was 286.6 million in the base year, but long-term debt was 536,268 (thousands) at September 30, 2026 after the 2031 notes were issued, and the 2.3B royalty-sale liability is not counted as debt."
      },
-     "margin_position": "The filed 2025 margin of 50% is inflated by the one-time $1.0 billion Novartis upfront, booked as collaboration revenue (nine months 2025: $998.4M). The underlying 2026 margin is about 20% after the $111M ST-920 IPR&D charge, and it should rise as Sephience scales against a roughly flat R&D and SG&A base. Royalty revenue of about $270M a year is reported in revenue but is non-cash, because the royalty was sold. It is offset by non-cash interest, which sits in the non-operating K_0.",
+     "margin_position": "The 50% base-year margin comes from a one-time license upfront, not from the running business. Operating margins were negative in most years from 2012 to 2024, and the 2026 margin before the ST-920 charge is about 28% as Sephience sales scale against a large fixed R&D and SG&A base.",
      "tax_rate_representative": {
       "answer": "no",
-      "why": "The base-year tax rate of 0.0201 reflects a low effective rate in a year of large one-offs, and 2026 cash taxes are rising (nine-month income tax expense of 25,001), so a higher normalized rate is likely."
+      "why": "The 0.0201 base-year tax rate reflects loss shelter on the large 2025 one-time income, and the 2026 nine-month income tax charge of (25,001) on pretax income of 53,995 shows the rate is already moving toward a normal level."
      },
-     "why": "FY2025 revenue of $1,730.7M includes about $1.0B of non-recurring Novartis licence revenue, so year 1 (2026) revenue falls to about $1.3B, which is the guided $1.29-1.32B. Growth after that comes from the Sephience launch, which was $181.9M in Q3 alone. Translarna and Emflaza are eroding. Evidence on 2027 and later is thin, so the ranges are wide."
+     "why": "FY2025 revenue of $1,730.7M included the Novartis upfront, which appears as collaboration revenue of 998,430 (thousands) in the nine months to September 30, 2025. FY2026 guidance implies revenue falls about 25% from that base. Year-1 margins are therefore set from 2026 guidance, and later years reflect Sephience growth against a cost base that is still largely fixed."
     },
-    "value_at_old_defaults": -5.186397644627686,
+    "value_at_old_defaults": -6.581207453505524,
     "values": {
-     "base": 173.26807587826212,
-     "bear": 69.15101992925933,
-     "bull": 406.10901406848325
+     "base": 92.17112939646438,
+     "bear": 51.131359650552604,
+     "bull": 140.0943852509504
     }
    },
    "3000": {
@@ -396,26 +502,27 @@
        }
       },
       "flags": [
-       "share_count_change_unexplained: shares 88,311,494 to 83,544,284 (-4,767,210); issuing and buying back at 62.86 (half to double) explains +198,743 to +794,973"
+       "share_count_change_unexplained: shares 88,311,494 to 83,544,284 (-4,767,210); issuing and buying back at 61.36 (half to double) explains +203,602 to +814,407"
       ],
       "gross_events": 24986000.0,
       "interim_end": "2026-09-30",
-      "market_cap": 5251594163.0,
+      "market_cap": 5126277626.0,
       "net_effect_on_excess_cash": 24986000.0,
       "shares": {
        "after": 83544284.0,
        "before": 88311494.0,
        "change": -4767210.0,
        "explained_range": [
-        198743.23894368438,
-        794972.9557747375
+        203601.69491525425,
+        814406.779661017
        ],
        "interim": 83544284.0,
-       "price_used": 62.86,
+       "price_used": 61.36,
        "replaced": true,
        "source": "xbrl"
       },
       "stamps": [
+       "acquisitions_paid_read_figure_failed_its_check_dropped",
        "acquisitions_paid_not_filed_taken_as_0",
        "buybacks_paid_not_filed_taken_as_0",
        "special_distributions_not_filed_taken_as_0",
@@ -433,6 +540,7 @@
      "one_offs_charge": 0,
      "one_offs_gain": 0,
      "stamps": [
+      "acquisitions_paid_read_figure_failed_its_check_dropped",
       "acquisitions_paid_not_filed_taken_as_0",
       "buybacks_paid_not_filed_taken_as_0",
       "special_distributions_not_filed_taken_as_0",
@@ -446,20 +554,21 @@
     },
     "confidence": "low",
     "diagnostics": {
-     "da_rule": "pooled",
+     "da_rule": "vintages",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 12042022053.527683,
-     "seam_ratio": 1.0111270987041547,
-     "tv_share": 0.4308949103189791,
-     "wedge_rate_5": -0.14162804630642226
+     "equity_value": 3861774999.750661,
+     "seam_ratio": 0.9930184969511239,
+     "tv_share": 0.35427988792691195,
+     "wedge_rate_5": -0.024979380714339045
     },
     "flags": [
      "base_year_not_representative",
-     "tax_rate_representative_no: The base-year rate of 0.0201 reflects the year of the one-off licence income, whereas 2026 nine-month tax was $25.0M on $54.0M pretax, so a higher rate is likely as profits grow.",
-     "debt_level_representative_no: Debt was $286.6M at the 2025 year-end and is $536.3M after the 2031 convertible notes; a press report (N1) of a royalty deal whose proceeds retire debt means the level may change again, with terms unknown.",
+     "tax_rate_representative_no: The base-year rate of 0.0201 comes from a year with the $1.0 billion Novartis upfront and an accumulated deficit of $2,964.2 million, while the 2026 nine-month line Income tax (expense) benefit | (10,605) | 38,970 | (25,001) | (18,093) shows tax expense is already rising toward a normal charge.",
+     "debt_level_representative_no: The filed record's total debt of $286.6 million excludes the 2031 notes and the royalty-sale liability, since the 10-Q shows Long-term debt | 536,268 and Liability for sale of future royalties- noncurrent | 1,986,525, with non-cash interest of 196,861 on that liability in nine months.",
      "confidence_low",
-     "quotes_verified: 12 of 12",
-     "share_count_change_unexplained: shares 88,311,494 to 83,544,284 (-4,767,210); issuing and buying back at 62.86 (half to double) explains +198,743 to +794,973",
+     "quotes_verified: 20 of 20",
+     "share_count_change_unexplained: shares 88,311,494 to 83,544,284 (-4,767,210); issuing and buying back at 61.36 (half to double) explains +203,602 to +814,407",
+     "acquisitions_paid_read_figure_failed_its_check_dropped",
      "acquisitions_paid_not_filed_taken_as_0",
      "buybacks_paid_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
@@ -467,57 +576,82 @@
      "shares_from_latest_interim"
     ],
     "inputs": {
-     "capex_to_revenue": 0.012,
+     "capex_to_revenue": 0.03,
      "fade_years": 10,
-     "long_run_op_margin": 0.35,
+     "long_run_op_margin": 0.3,
      "op_margin": [
-      0.23,
-      0.31,
-      0.38,
-      0.41,
-      0.42
+      0.28,
+      0.3,
+      0.32,
+      0.33,
+      0.34
      ],
-     "return_on_new_investment_long_run": 0.25,
+     "return_on_new_investment_long_run": 0.12,
      "rev_growth": [
-      -0.245,
-      0.26,
-      0.18,
-      0.12,
-      0.08
+      -0.246,
+      0.14,
+      0.11,
+      0.085,
+      0.065
      ],
      "terminal_growth": 0.03
     },
-    "news": {
-     "cause": [
-      "2026-11-27: PTC Therapeutics entered a new royalty deal worth up to $1.5 billion to retire debt, which materially alters its debt and royalty-sale obligations though the undisclosed terms leave the net effect on intrinsic value unclear. (press report: Royalty Pharma PLC)",
-      "2026-11-25: PTC's potentially pivotal Huntington's disease trial met its primary endpoint, but questions about the data have raised doubts about the program's regulatory and commercial outlook. (press report: PTC's Huntington study was positive. Why did its stock fall?)"
-     ],
-     "cited": [],
-     "inputs": [],
-     "items": [
-      "N1",
-      "N2"
-     ],
-     "version": "decided.news.v1 2026-11-28"
-    },
-    "old_defaults_inputs": "year 1 growth -0.3672 and margin 0.2211, margin 0.0161 (persist), growth 0.0375, terminal RONIC 0.0809 (equity return r 0.0809), F 10",
+    "old_defaults_inputs": "year 1 growth -0.3672 and margin 0.2211, margin 0.0161 (persist), growth 0.0375, terminal RONIC 0.0984 (equity return r 0.0984), F 10",
     "prior_read_claims": {
-     "dropped_unsupported": 28,
-     "kept": 66
+     "dropped_unsupported": 6,
+     "kept": 134
     },
     "ranges": {
      "long_run_op_margin": [
       0.22,
-      0.45
+      0.37
      ],
      "rev_growth_y3": [
-      0.08,
-      0.27
+      0.06,
+      0.16
      ],
      "terminal_growth": [
       0.02,
-      0.04
+      0.035
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.8705177108536533,
+      "beta_se": 0.05019104740378778,
+      "beta_used": 0.8657475272935249,
+      "beta_used_unclamped": 0.8657475272935249,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.67639,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "PTCT",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9754276010408197,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.09838345506745919,
+     "loading_adjusted": 0.67639,
+     "rf": 0.049,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.11834794671047215,
+     "ke_low": 0.07841896342444622,
+     "values_high": {
+      "base": 63.56002256339779,
+      "bear": 40.96989229751919,
+      "bull": 99.12761520101044
+     },
+     "values_low": {
+      "base": 93.15254204193351,
+      "bear": 47.75925303693904,
+      "bull": 173.8304007930001
+     }
     },
     "reasons": {
      "capex_to_revenue": {
@@ -527,129 +661,166 @@
         "quote": "Purchases of fixed assets | (6,046) | (6,486)"
        },
        {
+        "id": "F3",
+        "quote": "Acquisition of product rights and licenses | (8,474) | (256,235)"
+       },
+       {
+        "id": "F3",
+        "quote": "Milestone payable | 80,000 | $ 32,500"
+       },
+       {
         "id": "REC",
-        "quote": "capital expenditure / revenue 0.0221"
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0221"
        }
       ],
-      "quotes_given": 2,
-      "why": "Capex is tiny: $6.0M in nine months on about $1B of revenue. The pooled 0.0221 is skewed by earlier years with lower revenue, so I use a figure between recent and pooled levels."
+      "quotes_given": 4,
+      "why": "Property spending is tiny, but product-rights purchases and milestone-type outlays are capitalized and amortized, so I set 0.03, above the 0.0221 pooled property ratio, to cover them and the spending the growth needs."
      },
      "fade_years": {
       "quotes": [
        {
         "id": "P6",
-        "quote": "IP into 2039 and $2B+ global revenue potential."
+        "quote": "IP into 2039 and $2B+ global revenue potential"
        }
       ],
       "quotes_given": 1,
-      "why": "I use a 10-year fade because Sephience has IP into 2039, which supports above-anchor growth and margins for a long stretch. Translarna and Emflaza are eroding and the pipeline (ST-920, votoplam, vatiquinone) is unproven, so the fade should be neither very short nor very long."
+      "why": "A 10-year fade roughly matches the remaining Sephience IP horizon of 2039, which runs about nine years past the year-5 forecast."
      },
      "long_run_op_margin": {
       "quotes": [
        {
         "id": "P6",
-        "quote": "IP into 2039 and $2B+ global revenue potential."
+        "quote": "IP into 2039 and $2B+ global revenue potential"
+       },
+       {
+        "id": "P2",
+        "quote": "If countries cease to leverage these mechanisms, we would lose all, or a significant portion of, our ability to generate revenue from sales of Translarna in the EEA"
+       },
+       {
+        "id": "P6",
+        "quote": "Non-GAAP R&D and SG&A expense guidance remains $680 to $720 million, excluding estimated non-cash, stock-based compensation expense of $95 million"
        }
       ],
-      "quotes_given": 1,
-      "why": "PTC is a rare-disease company with high gross margins, but it must keep funding R&D and acquisitions, and Translarna and Emflaza are eroding. Management cites IP into 2039 and $2B+ Sephience revenue potential, which supports a mid-30s long-run margin. The range is wide because the pipeline outcome is unknown."
+      "quotes_given": 3,
+      "why": "The long-run 0.30 sits below the 2026 run-rate excluding the charge because Translarna's EEA revenue is at substantial risk and Emflaza faces generics, while pipeline R&D keeps costs up. It stays well above zero because the company claims Sephience has IP into 2039 and $2B+ revenue potential. The 2021 to 2024 losses are not a reversion target here because they predate a commercial product base."
      },
      "op_margin": {
       "quotes": [
+       {
+        "id": "P6",
+        "quote": "GAAP R&D and SG&A expense guidance remains $775 to $815 million"
+       },
        {
         "id": "F2",
         "quote": "Acquired in-process research and development | 111,000 | 111,000"
        },
        {
-        "id": "P6",
-        "quote": "GAAP R&D and SG&A expense guidance remains $775 to $815 million"
+        "id": "F2",
+        "quote": "Income from operations | 25,114 | 3,016 | 219,050 | 938,284"
+       },
+       {
+        "id": "F2",
+        "quote": "Amortization of acquired intangible assets | 12,595 | 7,534 | 36,017 | 15,393"
        }
       ],
-      "quotes_given": 2,
-      "why": "2026 absorbs a $111M acquired IPR&D charge, giving about 0.23 on nine-month operating income of $219M. GAAP R&D plus SG&A is guided flat at $775 to $815M, so revenue growth widens the margin from 2027, tempered by ST-920 launch costs and the Phase 3 and PROVE-FA studies."
+      "quotes_given": 4,
+      "why": "Year 1 at 0.28 is the 2026 GAAP operating margin before the $111M ST-920 charge, computed from guidance midpoint revenue less about $795M of GAAP R&D and SG&A and about $145M of cost of product and amortization. Margin rises as Sephience scale spreads the cost base; the charge is left out of the margin because the code takes the acquisition price from value."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "return on tangible capital 1.0000"
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0984."
        },
        {
-        "id": "F3",
-        "quote": "Trade and royalty receivables, net | (60,076) | (32,365)"
+        "id": "REC",
+        "quote": "Base year: return on tangible capital 1.0000; tax rate 0.0201; total debt $286.6 million; cash counted as excess $1,945.4 million"
        }
       ],
       "quotes_given": 2,
-      "why": "The business is asset-light: drug development is expensed and fixed assets are only $49M, so returns on tangible capital are high (1.0 in the base year). I assume a high but well-below-base return, because new growth increasingly requires acquisitions and working capital such as receivables and inventory."
+      "why": "0.12 is above the 0.0984 threshold, so new investment still adds some value, driven by rare-disease IP and pricing, offset by competition and generic erosion. The base-year tangible return of 1.0000 is not used as a forecast."
      },
      "rev_growth": {
       "quotes": [
        {
         "id": "P6",
-        "quote": "Full-year 2026 expected total revenue increased to $1.29 to $1.32 billion"
+        "quote": "Expected total revenue increased to $1.29 to $1.32 billion, with total product revenue guidance raised to $960 to $990 million from $850 to $950 million"
        },
        {
         "id": "P6",
-        "quote": "Sephience\u2122 (sepiapterin) Q3 2026 revenue of $182 million"
+        "quote": "Sephience net product revenues were $181.9 million for the third quarter of 2026, representing 20% growth compared to the second quarter of 2026."
        },
        {
         "id": "REC",
         "quote": "2025-12-31 | $1,730.7 million | 1.1451 | 0.5009"
+       },
+       {
+        "id": "P3",
+        "quote": "With the expiration of this orphan drug exclusivity, we have seen an increase in competition from generics, which has, and we expect will continue to have, a negative impact on Emflaza net product revenue."
        }
       ],
-      "quotes_given": 3,
-      "why": "Year 1 is a fall because the 2025 base holds the one-off Novartis licence revenue; 2026 guidance of $1.29 to $1.32B implies about -25%. After that, Sephience (Q3 run-rate over $700M a year, still growing) and a possible 2027 ST-920 launch drive growth that slows as the launch matures, while Translarna and Emflaza decline."
+      "quotes_given": 4,
+      "why": "Year 1 is FY2026 at the $1.305 billion midpoint of guidance, a 24.6% fall from the 2025 base that carries the Novartis upfront. Years 2 to 5 assume Sephience keeps growing, from about 14% tapering to 6.5%, while Translarna and Emflaza decline, which the Q3 2026 Sephience growth supports early but later growth is capped by EEA and generic risk."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "long-run nominal growth anchor g_anchor 0.0375"
+        "quote": "Cost of equity r 0.0984; long-run nominal growth anchor g_anchor 0.0375."
+       },
+       {
+        "id": "P3",
+        "quote": "With the expiration of this orphan drug exclusivity, we have seen an increase in competition from generics, which has, and we expect will continue to have, a negative impact on Emflaza net product revenue."
        }
       ],
-      "quotes_given": 1,
-      "why": "Growth beyond year 5 should converge toward the long-run nominal anchor. Rare-disease pricing is durable, but loss of exclusivity is a risk after 2039. A press report (N1) of a new royalty deal does not change long-run growth."
+      "quotes_given": 2,
+      "why": "0.03 is below the 0.0375 anchor because the 2039 patent horizon and Emflaza generic erosion argue against high perpetual growth, while orphan-protected rare disease franchises can still grow above inflation."
      }
     },
     "risks": [
      {
-      "bear_value": 0.08,
+      "bear_value": 0.04,
       "input_hit": "rev_growth",
-      "risk": "Sephience uptake stalls or ex-US reimbursement lags, leaving growth well below plan"
+      "risk": "Loss of Translarna EEA revenue after the EC's negative CHMP opinion, slowing year-2 growth"
+     },
+     {
+      "bear_value": 0.1,
+      "input_hit": "op_margin",
+      "risk": "Royalty revenue is non-cash and accrues to Royalty Pharma under the royalty sale, so the GAAP margin could fall if that revenue stops or is restated"
      },
      {
       "bear_value": 0.22,
       "input_hit": "long_run_op_margin",
-      "risk": "Operating costs rise with the ST-920 launch, Phase 3 and PROVE-FA studies, further acquisitions and an eroding DMD franchise, holding the margin down"
+      "risk": "Sephience uptake or pricing and reimbursement stalls, so the margin never reaches the low 30s"
      },
      {
-      "bear_value": 0.02,
-      "input_hit": "terminal_growth",
-      "risk": "Translarna loses EU country-level access and Emflaza generics erode faster, with votoplam accelerated approval delayed"
+      "bear_value": 0.09,
+      "input_hit": "return_on_new_investment_long_run",
+      "risk": "Pipeline setbacks, including votoplam accelerated approval not agreed with FDA and ST-920 BLA delay, lower the return on new investment"
      }
     ],
     "scenarios": {
      "bear": {
       "long_run_op_margin": 0.22,
       "rev_growth": [
-       -0.345,
-       0.16000000000000003,
-       0.08,
-       0.020000000000000004,
-       -0.01999999999999999
+       -0.296,
+       0.09000000000000001,
+       0.06,
+       0.035,
+       0.015
       ],
       "terminal_growth": 0.02
      },
      "bull": {
-      "long_run_op_margin": 0.45,
+      "long_run_op_margin": 0.37,
       "rev_growth": [
-       -0.15499999999999997,
-       0.35000000000000003,
-       0.27,
-       0.21000000000000002,
-       0.17000000000000004
+       -0.196,
+       0.19,
+       0.16,
+       0.135,
+       0.115
       ],
-      "terminal_growth": 0.04
+      "terminal_growth": 0.035
      }
     },
     "situation": {
@@ -657,39 +828,39 @@
      "cyclical": "no",
      "debt_level_representative": {
       "answer": "no",
-      "why": "Debt was $286.6M at the 2025 year-end and is $536.3M after the 2031 convertible notes; a press report (N1) of a royalty deal whose proceeds retire debt means the level may change again, with terms unknown."
+      "why": "The filed record's total debt of $286.6 million excludes the 2031 notes and the royalty-sale liability, since the 10-Q shows Long-term debt | 536,268 and Liability for sale of future royalties- noncurrent | 1,986,525, with non-cash interest of 196,861 on that liability in nine months."
      },
-     "margin_position": "The 2025 operating margin of 0.5009 is inflated by about $1.0 billion of one-off Novartis upfront licence revenue. Before that, PTC lost money for years because R&D and SG&A were large against a small product base. 2026 operating margin is about 0.22 to 0.23 on guidance, after a $111M acquired IPR&D charge. The margin is rising as the Sephience launch spreads a roughly flat cost base over more revenue.",
+     "margin_position": "The base-year margin of 0.5009 is inflated by the one-time $1.0 billion Novartis upfront recognized in 2025, while the 2024 margin was -0.3750. In 2026 the Sephience launch, royalty revenue and a GAAP R&D and SG&A base of about $795M bring the operating margin to about 0.28 before the one-off $111M ST-920 charge, which I estimate from guidance. Nine-month 2026 GAAP operating margin is about 0.22, and about 0.33 excluding that charge.",
      "tax_rate_representative": {
       "answer": "no",
-      "why": "The base-year rate of 0.0201 reflects the year of the one-off licence income, whereas 2026 nine-month tax was $25.0M on $54.0M pretax, so a higher rate is likely as profits grow."
+      "why": "The base-year rate of 0.0201 comes from a year with the $1.0 billion Novartis upfront and an accumulated deficit of $2,964.2 million, while the 2026 nine-month line Income tax (expense) benefit | (10,605) | 38,970 | (25,001) | (18,093) shows tax expense is already rising toward a normal charge."
      },
-     "why": "FY2025 revenue of $1,730.7M includes the $998M collaboration and license revenue booked in the first nine months of 2025, and that revenue will not recur. Year 1 (2026) revenue therefore falls, with guidance of $1.29 to $1.32B. Growth after that comes from Sephience, ST-920 and Novartis milestones, partly offset by erosion of Translarna and Emflaza. Reported revenue also includes Evrysdi royalty revenue (about $200M for nine months) that is non-cash because the royalty was sold. The matching interest cost sits below the operating line, so the non-operating cost held for ever should capture it."
+     "why": "The 2025 revenue of $1,730.7 million and margin of 0.5009 include the Novartis upfront, which shows as collaboration and license revenue of 998,430 (thousands) in the nine months to September 30, 2025. Income from operations was 938,284 in that period against 219,050 in 2026, so the base year does not represent the recurring business. The FY2026 guidance of $1.29 to $1.32 billion total revenue is the better anchor for year 1."
     },
-    "value_at_old_defaults": -5.186397644627686,
+    "value_at_old_defaults": -6.581207453505524,
     "values": {
-     "base": 178.2596443634063,
-     "bear": 60.021827399218374,
-     "bull": 496.2151604909549
+     "base": 74.18716599738316,
+     "bear": 43.69009136677527,
+     "bull": 124.62222080326511
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": -5.186397644627686,
-  "value_at_old_defaults_quoted": -5.186397644627686,
-  "version": "decided.v3.1 2026-11-20 WO_NC10a"
+  "value_at_old_defaults": -6.581207453505524,
+  "value_at_old_defaults_quoted": -6.581207453505524,
+  "version": "decided.v3.6 2026-12-17 DA3"
  },
- "equity_value": 14684065846.871248,
+ "equity_value": 6949142338.069745,
  "family": "operating",
- "far_from_price": true,
+ "far_from_price": false,
  "filed_shares": 83544284.0,
  "flags": [
-  "PTC acquired the ST-920 Fabry disease gene therapy assets from Sangamo for $111.0 million upfront, with up to $100.0 million more in contingent regulatory milestone payments. The upfront amount was expensed as acquired in-process R&D in the third quarter.",
-  "PTC withdrew its NDA resubmission for Translarna in the US and said further US development for nmDMD is not planned.",
-  "PTC sold its retained interest in the Evrysdi royalty to Royalty Pharma for $240.0 million upfront, plus up to three further payments of $20.0 million each if royalty thresholds are met. Royalty Pharma now owns all of the royalty."
+  "The company acquired ST-920, a Fabry disease gene therapy, from Sangamo Therapeutics for $111.0 million upfront.",
+  "The company sold its retained interest in the Roche Evrysdi royalty to Royalty Pharma for $240.0 million in upfront cash under Amendment No. 2.",
+  "Upon closing of the Novartis votoplam agreement, the company received an upfront payment of $1.0 billion."
  ],
  "in_code_book": false,
- "ke": 0.08089794340513287,
+ "ke": 0.09838345506745919,
  "loss_record": {
   "cause": "profit_in_newest_year",
   "explanation": "",
@@ -698,7 +869,7 @@
   "version": "thin_record.v1 2026-11-27"
  },
  "market_cap_at_publish": 5126277626,
- "model": "claude-sonnet-5-5",
+ "model": "claude-haiku-5-5",
  "news": [
   {
    "day": "2026-12-06",
@@ -720,44 +891,34 @@
    "why": "The inducement RSU grants represent routine new-hire equity compensation that touches the operating cost base condition without materially affecting intrinsic value."
   }
  ],
- "news_read": {
-  "evidence_file": "PTCT_20261127T234032Z.json",
-  "in_value": {
-   "inputs": [],
-   "runs": 2,
-   "runs_citing": 0,
-   "value_before": 156.50207533594306
-  },
-  "rows": 2,
-  "rows_left_out": 0,
-  "text_from": [
-   "headline_and_snippet",
-   "article"
-  ],
-  "warnings": [
-   "54efb16f08dc",
-   "63a30f7716d0"
-  ]
- },
  "no_value_reason": null,
  "pending_offer": null,
  "price_at_publish": 61.36,
  "qwen_book": null,
- "rate_band_verdicts": null,
- "release_truncated": [],
- "screener_commit": "6e1ae39647d91b93fdd83ac4d160ef14b62b0d6c",
- "seed_base": {
-  "1000": 173.26807587826212,
-  "3000": 178.2596443634063
+ "rate_band_verdicts": {
+  "high": "WATCH",
+  "low": "BUY"
  },
- "seeds_agree": true,
+ "reading": {
+  "date": "2026-12-18T02:09:43Z",
+  "model": "claude-haiku-5-5 via the Claude Code command line",
+  "reused": false,
+  "run_dir": "cache/m3m_haiku/runs/PTCT_20261218T020943Z_56469bcede1a_1"
+ },
+ "release_truncated": [],
+ "screener_commit": "cd3713f0b45de05557aade36a3a3a6097d8c1533",
+ "seed_base": {
+  "1000": 92.17112939646438,
+  "3000": 74.18716599738316
+ },
+ "seeds_agree": false,
  "share_unit_note": null,
- "source": "news warning (news:2026-11-27:54efb16f08dc)",
+ "source": "on request (method_changed)",
  "tasks": {
   "business_model": [
    {
-    "basis": "stated in the cited item (10-K Item 1).",
-    "claim": "PTC is a commercial-stage rare-disease biopharmaceutical company. It develops and sells medicines for children and adults with rare disorders, and its commercial portfolio is Sephience (PKU), Translarna and Emflaza (DMD), Upstaza/Kebilidi (AADC deficiency) and Tegsedi/Waylivra (Latin America and the Caribbean).",
+    "basis": "Stated in the cited 10-K Item 1 business description.",
+    "claim": "PTC describes itself as a global biopharmaceutical company that discovers, develops and commercializes medicines for children and adults with rare disorders.",
     "facts": [
      "P1"
     ],
@@ -767,167 +928,34 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the income statement (10-Q).",
-    "claim": "Revenue has three streams. For the nine months to the latest quarter end, total revenues were 990,877 (table in thousands): net product revenue 740,286, collaboration and license revenue 50,967 and royalty revenue 199,624. Net product revenue is the largest stream.",
+    "basis": "Stated in the cited 8-K earnings release.",
+    "claim": "Net product revenue across the commercial portfolio was $275.9 million in the third quarter of 2026, compared with $131.0 million in the third quarter of 2025.",
     "facts": [
-     "F2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the income statement (10-Q); the attribution of the increase to product revenue is inferred from the line items.",
-    "claim": "In the third quarter, total revenues were 357,807 (table in thousands) versus 211,007 a year earlier. Net product revenue was 275,894 versus 130,956, which is the main reason the quarter's revenue rose.",
-    "facts": [
-     "F2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items; the mechanism is partly inferred from the 10-K discussion of country-by-country launches.",
-    "claim": "Sephience (sepiapterin, for PKU) is the main growth driver. It recorded $181.9 million of net sales in the third quarter, split between $145 million in the US and $37 million outside the US. The company reports over 2,000 active patients worldwide.",
-    "facts": [
-     "P4",
      "P6"
     ],
     "quotes": [
-     "During the three months ended September 30, 2026, we recognized $181.9 million in net sales of Sephience.",
-     "Over 2,000 active patients worldwide as of September 30, 2026"
+     "Total net product revenue across the commercial portfolio was $275.9 million for the third quarter of 2026, compared to $131.0 million for the third quarter of 2025."
     ],
-    "support": "supported"
+    "support": "quote_not_found"
    },
    {
-    "basis": "stated in the cited items.",
-    "claim": "The DMD franchise is a mature, pressured revenue base. Translarna net sales were $48.5 million against $50.7 million a year earlier, and the third-quarter figure includes a government purchase order from Russia. Emflaza net sales were $25.1 million against $35.2 million, with generic competition after orphan exclusivity expired.",
+    "basis": "The royalty mechanism and the reported figure are stated in the cited items; the link between the 2025 sale and the reported royalty line is not stated and is left open.",
+    "claim": "Royalty revenue of $81.7 million in the third quarter of 2026 follows Roche's reported Evrysdi sales, which were approximately CHF 1,470 million year to date.",
     "facts": [
      "P6",
-     "P4",
-     "P1"
-    ],
-    "quotes": [
-     "Translarna third quarter 2026 revenue includes a government purchase order from Russia.",
-     "With the expiration of this orphan drug exclusivity, we have seen an increase in competition from generics, which has, and we expect will continue to have, a negative impact on Emflaza net product revenue."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items for the sale and the non-cash adjustment; the cash-flow reading is inferred from the cash flow line items.",
-    "claim": "Royalty revenue comes from Roche's sales of Evrysdi under the SMA collaboration. PTC recorded 81,684 (table in thousands) in the third quarter, but it has sold its royalty interest to Royalty Pharma. The cash flow statement therefore backs out non-cash royalty revenue of 199,624 for the nine months, and a liability for sale of future royalties (319,078 current, 1,986,525 noncurrent) sits on the balance sheet.",
-    "facts": [
-     "F2",
-     "F3",
-     "F1",
-     "P3",
-     "P6"
-    ],
-    "quotes": [
-     "As a result of the sale, Royalty Pharma owns 100% of the Royalty and we own 0% of the Royalty.",
-     "Non-cash royalty revenue related to sale of future royalties"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items; the link between the 2025 revenue figure and the upfront payment is inferred.",
-    "claim": "Collaboration and license revenue is lumpy and event-driven. It was 50,967 (table in thousands) for the nine months versus 998,430 a year earlier, a gap that tracks the $1.0 billion Novartis upfront payment (a comparison drawn across items). Under the Novartis votoplam agreement PTC can also receive up to $1.9 billion in milestones, a 40% share of US profits and losses, and tiered royalties on ex-US sales.",
-    "facts": [
-     "F2",
      "P3"
     ],
     "quotes": [
-     "we received an upfront payment of $1.0 billion on the effective date and can receive up to $1.9 billion in development, regulatory and sales milestones, a 40% share of U.S. profits and losses, and tiered double-digit royalties on ex-U.S. sales"
+     "Roche reported Evrysdi\u00ae (risdiplam) year-to-date sales of approximately CHF 1,470 million, resulting in royalty revenue of $81.7 million to PTC for the third quarter of 2026, compared to $70.8 million to PTC for the third quarter of 2025.",
+     "sales-based royalty payments on worldwide net sales of Roche\u2019s Evrysdi\u00ae (risdiplam) product"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the financial statements; the 'modest' characterization is inferred from the ratio.",
-    "claim": "Per-unit costs of sales are modest relative to revenue. In the third quarter, cost of product, collaboration and license sales was 23,664 (table in thousands) and amortization of acquired intangibles was 12,595, against total revenues of 357,807. Acquired intangibles rose to 443,686 on the balance sheet from 388,753.",
-    "facts": [
-     "F2",
-     "F1"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items.",
-    "claim": "The largest operating costs are R&D and SG&A. In the third quarter, R&D was 105,353 and SG&A was 80,081 (table in thousands). Management guides full-year GAAP R&D plus SG&A to $775 to $815 million, which includes about $95 million of stock-based compensation.",
-    "facts": [
-     "F2",
-     "P6"
-    ],
-    "quotes": [
-     "GAAP R&D and SG&A expense guidance remains $775 to $815 million"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items.",
-    "claim": "Business development adds one-off costs. The ST-920 Fabry gene therapy acquisition from Sangamo cost $111.0 million upfront and was expensed as acquired in-process R&D in the third quarter. Up to $100.0 million more is payable on contingent regulatory milestones, and the BLA submission is expected to be completed in Q4.",
-    "facts": [
-     "P6",
-     "P4",
-     "F2"
-    ],
-    "quotes": [
-     "Acquired in-process research and development expense was $111.0 million for the third quarter of 2026 and related to the purchase of the ST-920 program."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the financial statements; the non-cash composition is partly inferred from the cash flow statement.",
-    "claim": "Financing costs are a large drag on earnings. Third-quarter net interest expense was (45,866) (table in thousands) and the quarter included a (19,263) loss on extinguishment of debt. The company repurchased the 2026 Convertible Notes for 402,653 and issued 2031 Convertible Notes for 550,000. Net loss was (51,693) for the quarter even though income from operations was 25,114.",
-    "facts": [
-     "F2",
-     "F3"
-    ],
-    "quotes": [],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "stated in the 10-K MD&A. The evidence names payers, not the contracting customers who buy product from PTC.",
-    "claim": "Revenue depends on third-party payers. Product revenue relies on obtaining reimbursement from governments and insurers, negotiated country by country.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "The success of our products and any other product candidates we may develop depends largely on obtaining and maintaining reimbursement from governments and third-party insurers.",
-     "Each country, including each member state of the EEA, has its own pricing and reimbursement regulations."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the earnings release; this is management's own guidance, not a result.",
-    "claim": "Management raised its 2026 guidance. Total revenue is now expected at $1.29 to $1.32 billion, and product revenue was raised to $960 to $990 million from $850 to $950 million. Management says it is on track for cash flow breakeven this year.",
+    "basis": "Stated in the cited 8-K earnings release.",
+    "claim": "Sephience net product revenue was $181.9 million in the third quarter of 2026, representing 20% growth on the second quarter of 2026.",
     "facts": [
      "P6"
-    ],
-    "quotes": [
-     "Expected total revenue increased to $1.29 to $1.32 billion, with total product revenue guidance raised to $960 to $990 million from $850 to $950 million",
-     "putting us firmly on track to achieve our cash flow breakeven milestone this year"
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "stated in the cited items; the explanation of the prior-year comparison is inferred.",
-    "claim": "The company holds substantial liquidity but generated little operating cash this year. Cash, cash equivalents and marketable securities were $2,127.9 million. Net cash from operations was 44,760 for the nine months (table in thousands) versus 745,469 a year earlier, and the balance sheet shows a stockholders' deficit of (191,209).",
-    "facts": [
-     "P6",
-     "F3",
-     "F1"
-    ],
-    "quotes": [],
-    "support": "supported"
-   }
-  ],
-  "competitive_position": [
-   {
-    "basis": "Stated in the cited items (10-Q MD&A, earnings release, income statement).",
-    "claim": "Sephience is the main growth driver. Its third-quarter net product revenue was $181.9 million, up 20% on the prior quarter, and it lifted total net product revenue to $275.9 million from $131.0 million a year earlier.",
-    "facts": [
-     "P6",
-     "P4",
-     "F2"
     ],
     "quotes": [
      "Sephience net product revenues were $181.9 million for the third quarter of 2026, representing 20% growth compared to the second quarter of 2026."
@@ -935,21 +963,19 @@
     "support": "supported"
    },
    {
-    "basis": "Stated by the company in the 10-K Item 1 and the earnings presentation; the market-position conclusion is not independently verified.",
-    "claim": "The company positions Sephience as clinically differentiated in PKU. It cites a dual mechanism of action, a 70.3% greater blood Phe reduction than BH4 in the AMPLIPHY crossover study, intellectual property into 2039, and a worldwide PKU population of about 58,000.",
+    "basis": "Stated in the cited 8-K earnings release.",
+    "claim": "Of the $182 million of Sephience revenue in the third quarter of 2026, $145 million came from the US and $37 million from ex-US markets.",
     "facts": [
-     "P1",
      "P6"
     ],
     "quotes": [
-     "Sephience Provides Significantly Greater Phe Reduction Compared With BH4",
-     "IP into 2039 and $2B+ global revenue potential."
+     "Q3 2026 revenue of $182 million, including $145 million revenue in the US and $37 million revenue ex-US, up over 20% from Q2 2026"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the earnings release.",
-    "claim": "More than 2,000 patients were active on Sephience worldwide at quarter-end, and management raised full-year product revenue guidance to $960 to $990 million from $850 to $950 million.",
+    "basis": "Stated in the cited 8-K earnings release; the link to revenue is inferred.",
+    "claim": "Over 2,000 active Sephience patients worldwide were reported as of September 30, 2026.",
     "facts": [
      "P6"
     ],
@@ -959,12 +985,32 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-Q MD&A and the earnings release.",
-    "claim": "The legacy DMD franchise is under competitive and regulatory pressure. Emflaza faces generics after its orphan exclusivity ended, and Emflaza sales fell to $25.1 million from $35.2 million in the same quarter a year earlier.",
+    "basis": "Stated in the cited 8-K earnings release.",
+    "claim": "Translarna net product revenue was $48.5 million in the third quarter of 2026, compared with $50.7 million in the third quarter of 2025.",
     "facts": [
-     "P4",
-     "P6",
-     "P1"
+     "P6"
+    ],
+    "quotes": [
+     "Translarna\u2122 (ataluren) net product revenues were $48.5 million for the third quarter of 2026, compared to $50.7 million for the third quarter of 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited 8-K earnings release.",
+    "claim": "Emflaza net product revenue was $25.1 million in the third quarter of 2026, compared with $35.2 million in the third quarter of 2025.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Emflaza\u00ae (deflazacort) net product revenues were $25.1 million for the third quarter of 2026, compared to $35.2 million for the third quarter of 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited 10-Q MD&A.",
+    "claim": "Emflaza faces growing generic competition since its orphan drug exclusivity expired, and the company expects this to keep weighing on Emflaza net product revenue.",
+    "facts": [
+     "P4"
     ],
     "quotes": [
      "With the expiration of this orphan drug exclusivity, we have seen an increase in competition from generics, which has, and we expect will continue to have, a negative impact on Emflaza net product revenue."
@@ -972,224 +1018,176 @@
     "support": "supported"
    },
    {
-    "basis": "Risk language is stated in the 10-K; the sales figure and Russian order are stated in the earnings release.",
-    "claim": "Translarna's position rests on country-level permissions in the EU after the European Commission declined to renew its conditional authorization. The company flags a substantial risk of losing a significant portion of Translarna revenue in the EEA. Third-quarter Translarna sales were $48.5 million, including a Russian government purchase order.",
+    "basis": "Stated in the cited 10-K MD&A.",
+    "claim": "Translarna sales in the EEA are at substantial risk after the European Commission adopted the CHMP's negative opinion on renewing the authorization for nmDMD.",
     "facts": [
-     "P2",
-     "P6",
-     "P4"
-    ],
-    "quotes": [
-     "There is a substantial risk that as a result of the EC\u2019s adoption of the CHMP\u2019s negative opinion we will lose a significant portion of our ability to generate revenue from sales of Translarna in the EEA.",
-     "Translarna third quarter 2026 revenue includes a government purchase order from Russia."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-K MD&A and the cash flow statement; the conclusion about retained economics is inferred from those items.",
-    "claim": "The Evrysdi royalty is a reported revenue line, but PTC has sold its right to it. Royalty revenue was $81.7 million for the quarter, while Royalty Pharma owns 100% of the Royalty and PTC owns 0%, so the royalty is not a source of retained cash economics.",
-    "facts": [
-     "P6",
-     "P3",
-     "F3",
-     "F1"
-    ],
-    "quotes": [
-     "As a result of the sale, Royalty Pharma owns 100% of the Royalty and we own 0% of the Royalty."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Trial and agreement facts are stated in the 10-Q, 10-K and release; the competitor point is a dated secondary press report.",
-    "claim": "The Huntington's disease asset votoplam is partnered with Novartis, which runs the global Phase 3 trial of about 770 patients. PTC reported 52% slowing of progression at the 10 milligram dose in a Phase 2 extension, and a Type C meeting on a possible accelerated path is scheduled for the first quarter of 2027.",
-    "facts": [
-     "P4",
-     "P6",
      "P3"
     ],
     "quotes": [
-     "Due to FDA scheduling, a Type C meeting to discuss votoplam Phase 2 data and potential accelerated approval path is scheduled for the first quarter of 2027.",
-     "While the Phase 3 clinical trial remains the base case for votoplam approval, we are working with Novartis to finalize a plan to engage with FDA to discuss the 24-month results."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "Stated in a dated secondary press item; its current relevance is inferred to be uncertain.",
-    "claim": "Competitor activity in Huntington's disease is named as a threat in a secondary source: a May 2025 article described uniQure as ahead in the race for a disease-modifying therapy.",
-    "facts": [
-     "N2"
-    ],
-    "quotes": [
-     "At the moment, uniQure is considered to be out in front in the race to develop a disease-modifying Huntington's therapy"
+     "There is a substantial risk that as a result of the EC\u2019s adoption of the CHMP\u2019s negative opinion we will lose a significant portion of our ability to generate revenue from sales of Translarna in the EEA."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K MD&A and the earnings release.",
-    "claim": "Vatiquinone for Friedreich's ataxia suffered a regulatory setback and is now in a new study. The FDA said substantial evidence of efficacy was not demonstrated, and PROVE-FA, an open-label study of about 120 patients, started in the third quarter.",
+    "basis": "Stated in the cited 10-K MD&A.",
+    "claim": "Sales depend largely on obtaining and maintaining reimbursement from governments and third-party insurers.",
     "facts": [
-     "P3",
-     "P6"
-    ],
-    "quotes": [
-     "In August 2025, the FDA issued a complete response letter related to the NDA stating that substantial evidence of efficacy was not demonstrated for vatiquinone and that an additional adequate and well-controlled study would be needed to support NDA resubmission."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Acquisition terms are stated in the filings; the competitive framing is the company's own.",
-    "claim": "PTC is widening its pipeline into Fabry disease. It bought ST-920 for $111.0 million upfront, with up to $100.0 million more in contingent milestones, and expects to complete the BLA submission in the fourth quarter. The company describes enzyme replacement therapy, the existing standard of care, as having drawbacks.",
-    "facts": [
-     "P6",
-     "P4"
-    ],
-    "quotes": [
-     "Standard of care of enzyme replacement therapies (ERT) have several drawbacks"
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "Stated in the balance sheet and earnings release; the leverage reading is inferred from the figures.",
-    "claim": "PTC has large cash resources but a leveraged, deficit balance sheet. Cash and marketable securities were $2,127.9 million, against total debt of $536,268 (table in thousands), a stockholders' deficit of (191,209) (table in thousands) and a liability for sale of future royalties of 2,305,603 (table in thousands).",
-    "facts": [
-     "P6",
-     "F1"
-    ],
-    "quotes": [
-     "Cash, cash equivalents, and marketable securities were $2,127.9 million on September 30, 2026, compared to $1,945.4 million on December 31, 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Figures are stated in the statements; attributing the prior-year spike to the Novartis agreement is inferred from the 10-K description of the $1.0 billion upfront payment.",
-    "claim": "Operating profitability is thin and the year-over-year comparisons are distorted. Nine-month net income was $28,994 (table in thousands) against $817,609 the year before. The prior year included collaboration and license revenue of 998,430 (table in thousands), and nine-month operating cash flow fell to 44,760 from 745,469 (table in thousands).",
-    "facts": [
-     "F2",
-     "F3",
-     "P6"
-    ],
-    "quotes": [
-     "putting us firmly on track to achieve our cash flow breakeven milestone this year"
-    ],
-    "support": "supported"
-   }
-  ],
-  "financial_health": [
-   {
-    "basis": "stated in the balance sheet and the earnings release",
-    "claim": "Liquidity is large against near-term obligations. At the latest balance sheet date the company held cash and cash equivalents of 508,894 (table in thousands) and marketable securities of 1,619,024 (table in thousands). Current liabilities were 776,076 (table in thousands). Management's total for cash, cash equivalents and marketable securities was $2,127.9 million, against $1,945.4 million at the prior year-end.",
-    "facts": [
-     "F1",
-     "P6"
-    ],
-    "quotes": [
-     "Cash, cash equivalents, and marketable securities were $2,127.9 million on September 30, 2026, compared to $1,945.4 million on December 31, 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the balance sheet and cash flow statement; the link between the two is inferred",
-    "claim": "Cash has shifted from cash equivalents into marketable securities. Cash and cash equivalents fell from 984,648 to 508,894 (table in thousands). Marketable securities rose from 960,723 to 1,619,024 (table in thousands). Purchases of available-for-sale securities were (1,674,893) (table in thousands) in the first nine months.",
-    "facts": [
-     "F1",
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the balance sheet and the earnings release summary",
-    "claim": "Financial debt rose and is now all long-term. Total debt was 536,268 (table in thousands) at the latest balance sheet date, shown as long-term debt with no current portion. At the prior year-end the debt was a current portion of 286,631 (table in thousands) with no long-term debt.",
-    "facts": [
-     "F1",
-     "P6"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "balance sheet figures are stated; the repayment mechanism is inferred from F3 and P3",
-    "claim": "A much larger obligation is the liability for sale of future royalties. It is 319,078 current and 1,986,525 noncurrent (table in thousands), and the earnings release totals it at 2,305,603 (table in thousands). The company states that Royalty Pharma owns all of the Evrysdi royalty.",
-    "facts": [
-     "F1",
-     "P6",
      "P3"
     ],
     "quotes": [
-     "As a result of the sale, Royalty Pharma owns 100% of the Royalty and we own 0% of the Royalty."
+     "The success of our products and any other product candidates we may develop depends largely on obtaining and maintaining reimbursement from governments and third-party insurers."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the balance sheet",
-    "claim": "Total leverage on the balance sheet is high and equity is negative. Total liabilities were 3,398,924 against total assets of 3,207,715 (table in thousands), leaving a stockholders' deficit of (191,209) (table in thousands). The prior-year deficit was (205,313).",
+    "basis": "Stated in the cited 10-K MD&A; the revenue size of these programs is not given.",
+    "claim": "Some product is also supplied through early access programs in the EEA and other territories.",
     "facts": [
-     "F1"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "cash flow items are stated; that the 2026 notes are fully retired is inferred from the absence of current debt",
-    "claim": "The convertible notes that were due in 2026 were dealt with by a new 2031 issue. The 2026 notes had $287.5 million of principal and were due to mature in September 2026. In the first nine months the company paid (402,653) (table in thousands) to repurchase them and (12,879) (table in thousands) on conversion. It received 550,000 (table in thousands) from issuing the 2031 Convertible Notes, paid (14,572) (table in thousands) in issuance costs, and recorded a loss on extinguishment of debt of (19,263) (table in thousands).",
-    "facts": [
-     "P3",
-     "F3",
-     "F2",
-     "F1"
+     "P3"
     ],
     "quotes": [
-     "These notes are currently convertible and will mature and become due and payable on September 15, 2026 unless earlier redeemed or converted."
+     "We also have made, and expect to continue to make, product available under early access programs, or EAP programs, or similar styled programs both in countries in the EEA and other territories."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cash flow and income statements; the explanation of the gap is inferred from the revenue lines",
-    "claim": "Operating cash generation was thin in the first nine months. Net cash provided by operating activities was 44,760 (table in thousands), against 745,469 (table in thousands) a year earlier. The comparison is distorted because the prior-year period included collaboration and license revenue of 998,430 (table in thousands), against 50,967 (table in thousands) this year.",
+    "basis": "The figures come from the 10-Q statement of operations; the Novartis link is stated in general terms, and the cause of the drop is inferred because the evidence does not allocate the 2025 amount.",
+    "claim": "Collaboration and license revenue was 50,967 (table in thousands) for the nine months to September 30, 2026, against 998,430 (table in thousands) for the nine months to September 30, 2025.",
     "facts": [
-     "F3",
-     "F2"
+     "F2",
+     "P3"
     ],
-    "quotes": [],
+    "quotes": [
+     "we have recognized license revenues related to performance obligations completed pursuant to the Novartis Agreement"
+    ],
     "support": "supported"
    },
    {
-    "basis": "stated by management in the earnings release",
-    "claim": "Management says cash flow breakeven is expected this year, which implies cash generation is not yet self-sustaining. It raised full-year product revenue guidance to $960 to $990 million and expects GAAP R&D and SG&A expense of $775 to $815 million.",
+    "basis": "Stated in the cited 10-K MD&A.",
+    "claim": "Novartis paid the company an upfront payment of $1.0 billion and can pay up to $1.9 billion in milestones for the votoplam license.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "we received an upfront payment of $1.0 billion on the effective date and can receive up to $1.9 billion in development, regulatory and sales milestones"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited 10-K MD&A.",
+    "claim": "The company sold Royalty Pharma its retained interest in the Evrysdi royalty in December 2025 for $240.0 million of upfront cash.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "we sold to Royalty Pharma its retained interest in the Royalty in exchange for $240.0 million in upfront cash consideration"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited 10-K MD&A.",
+    "claim": "The company has financed its operations in part through proceeds from royalty purchase agreements, alongside convertible notes and stock offerings.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "proceeds from royalty purchase agreements"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The balance is in the cited summary balance sheet; the accounting mechanism is inferred from the cash flow line below.",
+    "claim": "The total liability for sale of future royalties was 2,305,603 (table in thousands) at September 30, 2026.",
     "facts": [
      "P6"
     ],
     "quotes": [
-     "putting us firmly on track to achieve our cash flow breakeven milestone this year",
-     "GAAP R&D and SG&A expense guidance remains $775 to $815 million"
+     "Total liability for sale of future royalties"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cash flow statement; the offsetting effect is inferred from the paired line items",
-    "claim": "Reported earnings are not the same as cash earnings, because large items on the income statement are non-cash. Royalty revenue of (199,624) (table in thousands) is removed as non-cash, and non-cash interest on the royalty liability adds back 196,861 (table in thousands). Net interest expense was (143,377) (table in thousands), while cash paid for interest was only 3,433 (table in thousands). Share-based compensation was 70,539 (table in thousands).",
+    "basis": "Stated in the cited 10-Q cash flow statement.",
+    "claim": "Non-cash interest on the liability for sale of future royalties was 196,861 (table in thousands) for the nine months to September 30, 2026.",
     "facts": [
-     "F3",
-     "F2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the balance sheet and cash flow statement; the link to growth is inferred",
-    "claim": "Working capital absorbed cash as sales grew. Trade and royalty receivables rose from 181,621 to 238,069 (table in thousands), and the cash flow statement shows outflows of (60,076) for receivables and (31,332) for inventory (table in thousands).",
-    "facts": [
-     "F1",
      "F3"
     ],
-    "quotes": [],
+    "quotes": [
+     "Non-cash interest expense on liability related to sale of future royalties"
+    ],
     "support": "supported"
    },
    {
-    "basis": "stated in the income statement and the earnings release",
-    "claim": "Third-quarter profitability was affected by a one-time asset purchase and a debt-related loss. The quarter showed income from operations of 25,114 (table in thousands) after an acquired in-process R&D charge of 111,000 (table in thousands), and a net loss of (51,693) (table in thousands) that also included a loss on extinguishment of debt of (19,263) (table in thousands). Total revenues were 357,807 (table in thousands), against 211,007 a year earlier.",
+    "basis": "The amount and label are in the cited 10-Q statements; the reason is inferred from the adjustment.",
+    "claim": "Royalty revenue of 199,624 (table in thousands) for the nine months to September 30, 2026 is backed out as non-cash in the cash flow statement.",
     "facts": [
      "F2",
+     "F3"
+    ],
+    "quotes": [
+     "Non-cash royalty revenue related to sale of future royalties"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited 10-Q cash flow statement.",
+    "claim": "Net cash provided by operating activities was 44,760 (table in thousands) for the nine months to September 30, 2026, against 745,469 (table in thousands) a year earlier.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Net cash provided by operating activities"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited 8-K earnings release.",
+    "claim": "GAAP research and development expense was $105.4 million in the third quarter of 2026, compared with $100.2 million a year earlier.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "GAAP R&D expenses were $105.4 million for the third quarter of 2026, compared to $100.2 million for the third quarter of 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited 8-K earnings release.",
+    "claim": "GAAP selling, general and administrative expense was $80.1 million in the third quarter of 2026, compared with $84.0 million a year earlier.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "GAAP SG&A expenses were $80.1 million for the third quarter of 2026, compared to $84.0 million for the third quarter of 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The amount is stated in the cited cash flow statement; the treatment as non-cash follows from its add-back position.",
+    "claim": "Share-based compensation was 70,539 (table in thousands) in the nine months to September 30, 2026, a non-cash cost.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Share-based compensation expense"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited 8-K earnings release.",
+    "claim": "The company bought the ST-920 Fabry gene therapy in the third quarter of 2026 for $111.0 million upfront, with up to $100.0 million more in contingent milestone payments on US regulatory approvals.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "In Q3 2026, the Company acquired the ST-920 gene therapy for Fabry disease for $111.0 million upfront, with up to an additional $100.0 million in contingent milestone payments based on US regulatory approvals."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited 8-K earnings release.",
+    "claim": "The $111.0 million upfront payment was recorded as acquired in-process research and development expense in the third quarter of 2026.",
+    "facts": [
      "P6"
     ],
     "quotes": [
@@ -1198,64 +1196,759 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the quarterly MD&A and cash flow statement; timing is not stated",
-    "claim": "There are identifiable future cash commitments beyond debt. Sangamo may receive contingent regulatory milestone payments of up to $100.0 million. The cash flow statement also discloses a non-cash milestone payable of 80,000 (table in thousands) for the nine months.",
+    "basis": "Stated in the cited 8-K earnings release; guidance is a company expectation, not a result.",
+    "claim": "The 2026 full-year guidance is total revenue of $1.29 to $1.32 billion, with product revenue guidance raised to $960 to $990 million from $850 to $950 million.",
     "facts": [
-     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "Expected total revenue increased to $1.29 to $1.32 billion, with total product revenue guidance raised to $960 to $990 million from $850 to $950 million"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the cited 8-K earnings release; guidance is a company expectation.",
+    "claim": "The 2026 GAAP R&D and SG&A expense guidance is $775 to $815 million.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "GAAP R&D and SG&A expense guidance remains $775 to $815 million"
+    ],
+    "support": "number_not_listed"
+   }
+  ],
+  "competitive_position": [
+   {
+    "basis": "Stated by the company in its 10-K Item 1 overview; a self-description, not independently checked.",
+    "claim": "The company describes itself as a global biopharmaceutical company focused on rare disorders.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "We are a global biopharmaceutical company dedicated to the discovery, development and commercialization of clinically differentiated medicines for children and adults living with rare disorders."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's 8-K earnings release (EX-99.1) for Q3 2026.",
+    "claim": "Sephience net product revenues were $181.9 million in the third quarter of 2026, 20% growth on the second quarter of 2026.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Sephience net product revenues were $181.9 million for the third quarter of 2026, representing 20% growth compared to the second quarter of 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's 8-K earnings release (EX-99.1) for Q3 2026.",
+    "claim": "The company reports over 2,000 active Sephience patients worldwide as of September 30, 2026.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Over 2,000 active patients worldwide as of September 30, 2026"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's 10-K Item 1 (filed February 2026); the packet does not list all approvals.",
+    "claim": "Sephience is approved in the United States, the EEA, Japan and additional geographies.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Sephience is approved in the United States, European Economic Area, or EEA, Japan and additional geographies."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's 10-K Item 1 as an estimate.",
+    "claim": "The company estimates about 58,000 people live with PKU globally, which is the patient base for Sephience.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "There are an estimated 58,000 people living with PKU globally."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's 10-K Item 1 as a mechanism and potential.",
+    "claim": "The company says Sephience's dual mechanism of action can effectively reduce blood Phe and may treat a broad range of PKU patients.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Through its novel dual mechanism of action, Sephience is able to effectively reduce blood Phe levels and has the potential to treat a broad range of PKU patients."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's investor presentation (EX-99.2) for October 2026; the slide's cited study is not in the packet.",
+    "claim": "A company slide presents Sephience as producing a 70.3% greater reduction in Phe than BH4.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Sephience Provides Significantly Greater Phe Reduction Compared With BH4",
+     "70.3% Greater reduction with Sephience p < 0.0001"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated on a company investor slide (EX-99.2); the slide footnote dates the figure to September 30, 2026.",
+    "claim": "A company slide reports $458M of global Sephience revenue year to date in the first full year of launch.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "$458M Global revenue YTD in first full year of launch"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated on a company investor slide (EX-99.2).",
+    "claim": "The company says it has IP protection into 2039 and sees $2B+ of global revenue potential for Sephience.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "IP into 2039 and $2B+ global revenue potential."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated on a company investor slide (EX-99.2); not independently checked.",
+    "claim": "The company says it has achieved regulatory authorization and market access for its rare disease therapies in over 50 countries.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Proven track record of achieving regulatory authorization, gaining market access and commercializing rare disease therapies in over 50 countries."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's 8-K earnings release (EX-99.1); Roche's sales figures are as reported by the company.",
+    "claim": "In the third quarter royalty revenue to PTC was $81.7 million, based on Roche's reported year-to-date Evrysdi sales of about CHF 1,470 million.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Roche reported Evrysdi\u00ae (risdiplam) year-to-date sales of approximately CHF 1,470 million",
+     "resulting in royalty revenue of $81.7 million to PTC for the third quarter of 2026"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's 10-K MD&A (filed February 2026).",
+    "claim": "The company says it sold its retained interest in the Evrysdi royalty to Royalty Pharma on December 29, 2025 for $240.0 million upfront, and now owns 0% of that royalty.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "we sold to Royalty Pharma its retained interest in the Royalty in exchange for $240.0 million in upfront cash consideration",
+     "As a result of the sale, Royalty Pharma owns 100% of the Royalty and we own 0% of the Royalty."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's 8-K earnings release (EX-99.1) for Q3 2026.",
+    "claim": "Cash, cash equivalents and marketable securities were $2,127.9 million at September 30, 2026, up from $1,945.4 million at December 31, 2025.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Cash, cash equivalents, and marketable securities were $2,127.9 million on September 30, 2026, compared to $1,945.4 million on December 31, 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's 10-Q cash flow statement (R7.htm), filed November 2026.",
+    "claim": "Net cash from operations was 44,760 (table in thousands) for the nine months to September 30, 2026, against 745,469 (table in thousands) a year earlier.",
+    "facts": [
      "F3"
     ],
     "quotes": [
-     "Sangamo may become entitled to receive contingent payments from the Company based on the achievement of certain regulatory milestone events up to $100.0 million."
+     "Net cash provided by operating activities | 44,760 | 745,469"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Management's statement in the 8-K earnings release (EX-99.1); a forward-looking claim, not a result.",
+    "claim": "Management says the company is on track to reach cash flow breakeven this year.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "putting us firmly on track to achieve our cash flow breakeven milestone this year"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's 8-K earnings release (EX-99.1) for Q3 2026.",
+    "claim": "Full-year 2026 total revenue guidance was raised to $1.29 to $1.32 billion, and product revenue guidance to $960 to $990 million from $850 to $950 million.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Expected total revenue increased to $1.29 to $1.32 billion, with total product revenue guidance raised to $960 to $990 million from $850 to $950 million"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's 8-K earnings release (EX-99.1) for Q3 2026.",
+    "claim": "In the third quarter total revenue was $358 million, including $276 million of product revenue, but the company posted a net loss of $51.7 million.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Q3 2026 total revenue of $358 million, including $276 million of product revenue",
+     "Net loss was $51.7 million for the third quarter of 2026, compared to net income of $15.9 million for the third quarter of 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's 8-K earnings release (EX-99.1) for Q3 2026.",
+    "claim": "Translarna's third-quarter net product revenue was $48.5 million, down from $50.7 million a year earlier.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Translarna\u2122 (ataluren) net product revenues were $48.5 million for the third quarter of 2026, compared to $50.7 million for the third quarter of 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's 10-K Item 1 (filed February 2026).",
+    "claim": "The company says it faces a substantial risk of losing much of its Translarna revenue in the EEA after the EC adopted a negative CHMP opinion.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "There is a substantial risk that as a result of the EC\u2019s adoption of the CHMP\u2019s negative opinion we will lose a significant portion of our ability to generate revenue from sales of Translarna in the EEA."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's 10-K Item 1 (filed February 2026).",
+    "claim": "The company withdrew its US NDA resubmission for Translarna after FDA feedback at the end of January 2026, and does not plan further US development for nmDMD.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Following feedback from FDA at the end of January 2026, we decided to withdraw the NDA resubmission for Translarna."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Revenue stated in the 8-K release (EX-99.1); the generic-competition effect is the company's statement in the 10-Q MD&A.",
+    "claim": "Emflaza net product revenue was $25.1 million in the third quarter, down from $35.2 million a year earlier, and the company links the trend to generic competition.",
+    "facts": [
+     "P6",
+     "P4"
+    ],
+    "quotes": [
+     "Emflaza\u00ae (deflazacort) net product revenues were $25.1 million for the third quarter of 2026, compared to $35.2 million for the third quarter of 2025.",
+     "With the expiration of this orphan drug exclusivity, we have seen an increase in competition from generics, which has, and we expect will continue to have, a negative impact on Emflaza net product revenue."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's 10-Q Item 2 MD&A (filed November 2026).",
+    "claim": "Emflaza's orphan drug exclusivity for younger DMD patients expired in June 2026.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "for the treatment of DMD in patients two years of age to less than five, which expired in June 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's 10-K Item 1 (filed February 2026).",
+    "claim": "In August 2025 the FDA issued a complete response letter for vatiquinone's NDA, saying substantial efficacy evidence had not been shown.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "stating that substantial evidence of efficacy was not demonstrated for vatiquinone"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's 8-K investor presentation (EX-99.2) for October 2026.",
+    "claim": "The company started a new vatiquinone study, PROVE-FA, in the third quarter of 2026 with about 120 patients aged 7 to 21 to support an NDA resubmission.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Global study will enroll approximately 120 patients ages 7 to 21"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated on a company investor slide (EX-99.2); sponsorship details from the same slide.",
+    "claim": "The votoplam global Phase 3 INVEST-HD study, sponsored and funded by Novartis, is enrolling with a target of about 770 early symptomatic patients.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Global Phase 3 INVEST-HD study actively enrolling at sites worldwide with target enrollment of approximately 770 early symptomatic patients",
+     "Study sponsored and funded by Novartis"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's 10-Q Item 2 MD&A (filed November 2026); the underlying data are not in the packet.",
+    "claim": "The company reports 52% slowing of disease progression on the cUHDRS at the 10 milligram votoplam dose in the PIVOT-HD extension.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "52% slowing of disease progression on the Composite Unified Huntington\u2019s Disease Rating Scale at the 10 milligram dose level"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's 8-K investor presentation (EX-99.2) for October 2026.",
+    "claim": "A Type C meeting with FDA on votoplam's potential accelerated approval path is now scheduled for Q1 2027.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Due to FDA scheduling, Type C meeting to discuss votoplam Phase 2 data and potential accelerated approval path now scheduled for Q1 2027"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 8-K earnings release (EX-99.1); contingent terms also described in the 10-Q MD&A (P4).",
+    "claim": "In the third quarter of 2026 the company bought the ST-920 Fabry gene therapy for $111.0 million upfront, with up to $100.0 million more in contingent milestones.",
+    "facts": [
+     "P6",
+     "P4"
+    ],
+    "quotes": [
+     "In Q3 2026, the Company acquired the ST-920 gene therapy for Fabry disease for $111.0 million upfront, with up to an additional $100.0 million in contingent milestone payments based on US regulatory approvals."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's 8-K earnings release and investor presentation for October 2026.",
+    "claim": "The company expects to complete the ST-920 BLA in Q4 2026 and says potential accelerated approval and launch could come in 2027.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "ST-920 Fabry disease BLA submission expected to be completed in Q4 2026",
+     "Potential FDA accelerated approval and commercial launch in 2027"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's 10-Q balance sheet (R2.htm), filed November 2026.",
+    "claim": "Stockholders' deficit was (191,209) (table in thousands) at September 30, 2026, against (205,313) (table in thousands) at December 31, 2025.",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Total stockholders' deficit | (191,209) | (205,313)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's 10-Q balance sheet (R2.htm), filed November 2026.",
+    "claim": "Liabilities for sale of future royalties were 319,078 (table in thousands) current and 1,986,525 (table in thousands) noncurrent at September 30, 2026.",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Liability for sale of future royalties- current | 319,078 | 283,000",
+     "Liability for sale of future royalties- noncurrent | 1,986,525 | 2,025,366"
+    ],
+    "support": "supported"
+   }
+  ],
+  "financial_health": [
+   {
+    "basis": "Stated in the company's earnings release (8-K, October 29, 2026).",
+    "claim": "Cash, cash equivalents and marketable securities were $2,127.9 million at September 30, 2026, against $1,945.4 million at December 31, 2025.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Cash, cash equivalents, and marketable securities were $2,127.9 million on September 30, 2026, compared to $1,945.4 million on December 31, 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q balance sheet.",
+    "claim": "Cash and cash equivalents on the balance sheet were $ 508,894 at September 30, 2026, against $ 984,648 at December 31, 2025 (table in thousands).",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Cash and cash equivalents | $ 508,894 | $ 984,648"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Balances stated in the 10-Q balance sheet; the shift into securities is inferred from the investing lines.",
+    "claim": "Marketable securities were 1,619,024 at September 30, 2026, against 960,723 at December 31, 2025 (table in thousands).",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Marketable securities | 1,619,024 | 960,723"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q balance sheet.",
+    "claim": "Total current assets of 2,537,784 exceeded total current liabilities of 776,076 at September 30, 2026 (table in thousands).",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Total current assets | 2,537,784 | 2,273,948",
+     "Total current liabilities | 776,076 | 968,427"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q balance sheet.",
+    "claim": "Total liabilities of 3,398,924 exceeded total assets of 3,207,715 at September 30, 2026, giving a stockholders' deficit of (191,209) (table in thousands).",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Total liabilities | 3,398,924 | 3,104,080",
+     "Total assets | 3,207,715 | 2,898,767",
+     "Total stockholders' deficit | (191,209) | (205,313)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The figure is stated in F1; the mechanism is inferred from F3 and P3.",
+    "claim": "Long-term debt was 536,268 at September 30, 2026 (table in thousands).",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Long-term debt | 536,268"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Amounts stated in F1; the mechanism is inferred from the item's title.",
+    "claim": "The balance sheet carried a liability for sale of future royalties of 319,078 as current and 1,986,525 as noncurrent at September 30, 2026 (table in thousands).",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Liability for sale of future royalties- current | 319,078 | 283,000",
+     "Liability for sale of future royalties- noncurrent | 1,986,525 | 2,025,366"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q cash flow statement; the Novartis effect is stated in the 10-K text.",
+    "claim": "Net cash provided by operating activities was 44,760 in the nine months ended September 30, 2026, against 745,469 in the same period of 2025 (table in thousands).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Net cash provided by operating activities | 44,760 | 745,469"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q cash flow statement.",
+    "claim": "Net income was $ 28,994 (table in thousands) in the nine months ended September 30, 2026, against $ 817,609 in 2025.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Net Income (Loss) | $ 28,994 | $ 817,609"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q income statement.",
+    "claim": "The company reported a net loss attributable to common stockholders of $ (51,693) (table in thousands) for the third quarter of 2026.",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [
+     "Net (loss) income attributable to common stockholders | $ (51,693) | $ 15,896 | $ 28,994 | $ 817,609"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Amount stated in F2; the link to ST-920 is stated in P6.",
+    "claim": "The third quarter of 2026 included acquired in-process research and development of 111,000 (table in thousands).",
+    "facts": [
+     "F2",
+     "P6"
+    ],
+    "quotes": [
+     "Acquired in-process research and development | 111,000 | 111,000",
+     "Acquired in-process research and development expense was $111.0 million for the third quarter of 2026 and related to the purchase of the ST-920 program."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the label of the F3 line; the mechanism is inferred from that label.",
+    "claim": "The cash flow statement removes royalty revenue of (199,624) as non-cash for the nine months ended September 30, 2026.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Non-cash royalty revenue related to sale of future royalties | (199,624) | (149,160)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q cash flow statement.",
+    "claim": "A non-cash interest expense of 196,861 on the royalty-sale liability was added back in the nine months ended September 30, 2026.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Non-cash interest expense on liability related to sale of future royalties | 196,861 | 149,305"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Amounts stated in F2 and F3; the link to non-cash interest is inferred.",
+    "claim": "Cash paid for interest was 3,433 in the nine months ended September 30, 2026, while interest expense, net was (143,377) (table in thousands).",
+    "facts": [
+     "F2",
+     "F3"
+    ],
+    "quotes": [
+     "Cash paid for interest | 3,433 | 5,702",
+     "Interest expense, net | (45,866) | (32,592) | (143,377) | (97,042)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q cash flow statement.",
+    "claim": "Share-based compensation expense of 70,539 was added back to net income in the nine months ended September 30, 2026.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Share-based compensation expense | 70,539 | 56,029"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q cash flow statement.",
+    "claim": "Trade and royalty receivables used (60,076) and inventory used (31,332) of operating cash in the nine months ended September 30, 2026.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Trade and royalty receivables, net | (60,076) | (32,365)",
+     "Inventory, net | (31,332) | (27,117)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q cash flow statement.",
+    "claim": "Purchases of fixed assets used (6,046) of cash in the nine months ended September 30, 2026.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Purchases of fixed assets | (6,046) | (6,486)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q cash flow statement.",
+    "claim": "Net cash used in investing activities was (658,704), and the net decrease in cash and cash equivalents was (472,999), in the nine months ended September 30, 2026 (table in thousands).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Net cash used in investing activities | (658,704) | (895,992)",
+     "Net decrease in cash and cash equivalents | (472,999) | (109,016)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Amounts stated in F3; the use of proceeds is inferred.",
+    "claim": "In the nine months ended September 30, 2026 the company received 550,000 from issuing 2031 Convertible Notes and paid (402,653) to repurchase 2026 Convertible Notes (table in thousands).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Proceeds from issuance of 2031 Convertible Notes | 550,000",
+     "Repurchase of the 2026 Convertible Notes | (402,653)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Due date stated in the 10-K; repurchase and conversion stated in F3; full retirement is inferred.",
+    "claim": "The 2026 Convertible Notes were due on September 15, 2026 unless earlier redeemed or converted.",
+    "facts": [
+     "P3",
+     "F3"
+    ],
+    "quotes": [
+     "These notes are currently convertible and will mature and become due and payable on September 15, 2026 unless earlier redeemed or converted."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K Item 7.",
+    "claim": "The annual report expected cash interest on the 2026 Convertible Notes to require $4.3 million a year.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "With respect to our outstanding 2026 Convertible Notes, cash interest payments are payable on a semi-annual basis in arrears, which will require total funding of $4.3 million annually."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K Item 7.",
+    "claim": "The company received $240.0 million in upfront cash on December 29, 2025 for its retained Evrysdi royalty interest, with three potential payments of $20.0 million each tied to royalty thresholds.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Pursuant to Amendment No. 2, on December 29, 2025, we sold to Royalty Pharma its retained interest in the Royalty in exchange for $240.0 million in upfront cash consideration",
+     "three potential additional cash purchase price payments of $20.0 million each"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K Item 7.",
+    "claim": "After the sale, Royalty Pharma owns 100% of the Evrysdi royalty and the company owns 0% of it.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "As a result of the sale, Royalty Pharma owns 100% of the Royalty and we own 0% of the Royalty."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K Item 7.",
+    "claim": "The at-the-market equity program had up to $93.0 million of shares left to sell at December 31, 2025, with no sales in 2023 through 2025.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "The remaining shares of our common stock available to be issued and sold, under the Sales Agreement, have an aggregate offering price of up to $93.0 million as of December 31, 2025.",
+     "We did not issue or sell any shares of common stock pursuant to the Sales Agreement during the years ended December 31, 2025, 2024 and 2023."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K Item 7.",
+    "claim": "The Blackstone Credit Agreement was terminated in October 2023, and all liens securing it were released.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "All liens and security interests securing the loans made pursuant to the Blackstone Credit Agreement were released upon termination."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K Item 7.",
+    "claim": "The Novartis agreement brought an upfront payment of $1.0 billion, received on the effective date in January 2025.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "we received an upfront payment of $1.0 billion on the effective date"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Management's statement in the release, not a measured result.",
+    "claim": "Management states the company is on track to achieve its cash flow breakeven milestone in 2026.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "putting us firmly on track to achieve our cash flow breakeven milestone this year"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated as guidance in the earnings release.",
+    "claim": "Full-year 2026 total revenue guidance is $1.29 to $1.32 billion, with product revenue guidance of $960 to $990 million.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Expected total revenue increased to $1.29 to $1.32 billion",
+     "with total product revenue guidance raised to $960 to $990 million from $850 to $950 million"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated as guidance in the earnings release.",
+    "claim": "Full-year 2026 GAAP research and development plus selling, general and administrative expense guidance is $775 to $815 million.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "GAAP R&D and SG&A expense guidance remains $775 to $815 million"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the earnings release.",
+    "claim": "The ST-920 acquisition cost $111.0 million upfront, with up to $100.0 million of further contingent milestone payments.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "In Q3 2026, the Company acquired the ST-920 gene therapy for Fabry disease for $111.0 million upfront, with up to an additional $100.0 million in contingent milestone payments based on US regulatory approvals."
     ],
     "support": "supported"
    }
   ],
   "growth_thesis": [
    {
-    "basis": "Revenue and patient figures are stated in the cited items. The condition for continuation is inferred.",
-    "claim": "Sephience (PKU) is the main growth driver. Its Q3 net revenue was $181.9 million, up 20% on the prior quarter, and it serves over 2,000 active patients. For this to continue, patient additions must keep compounding in the US and abroad.",
+    "basis": "Stated by the company in the release; the 10-Q MD&A gives the same $181.9 million figure.",
+    "claim": "Sephience net product revenue was $181.9 million in the third quarter, 20% above the second quarter.",
     "facts": [
      "P6",
      "P4"
     ],
     "quotes": [
-     "Sephience net product revenues were $181.9 million for the third quarter of 2026, representing 20% growth compared to the second quarter of 2026.",
-     "Over 2,000 active patients worldwide as of September 30, 2026"
+     "Sephience net product revenues were $181.9 million for the third quarter of 2026, representing 20% growth compared to the second quarter of 2026."
     ],
     "support": "supported"
    },
    {
-    "basis": "The mechanism is stated in the 10-K. The split between US and ex-US revenue is stated in the release.",
-    "claim": "Sephience's growth beyond the US depends on country-by-country pricing and reimbursement. In Q3, $145 million came from the US and $37 million from outside the US.",
-    "facts": [
-     "P6",
-     "P3"
-    ],
-    "quotes": [
-     "Q3 2026 revenue of $182 million, including $145 million revenue in the US and $37 million revenue ex-US, up over 20% from Q2 2026",
-     "In order to commence commercial sale of product pursuant to our Sephience marketing authorization in any particular country in the EEA, we must finalize pricing and reimbursement negotiations with the applicable government body in such country."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the release. The link to Sephience is inferred from the product revenue breakdown.",
-    "claim": "Management raised 2026 product revenue guidance to $960 to $990 million from $850 to $950 million. Q3 net product revenue was $275.9 million, against $131.0 million a year earlier. Meeting guidance requires the Q3 pace to hold through year-end.",
+    "basis": "Stated in the release; the 10-Q income statement table matches it in thousands.",
+    "claim": "Net product revenue across the commercial portfolio was $275.9 million in the third quarter, against $131.0 million a year earlier.",
     "facts": [
      "P6",
      "F2"
     ],
     "quotes": [
-     "Expected total revenue increased to $1.29 to $1.32 billion, with total product revenue guidance raised to $960 to $990 million from $850 to $950 million",
      "Total net product revenue across the commercial portfolio was $275.9 million for the third quarter of 2026, compared to $131.0 million for the third quarter of 2025, representing an over 100% increase."
     ],
     "support": "supported"
    },
    {
-    "basis": "Revenue figures and the sale are stated in the cited items. The cash-flow reading is inferred from the non-cash adjustment lines in F3.",
-    "claim": "Evrysdi royalty revenue is a second growth line, at $81.7 million in Q3 against $70.8 million a year earlier. It depends on continued growth in Roche's Evrysdi sales. The cash flow statement shows this revenue as non-cash, because the royalty has been sold.",
+    "basis": "Revenue figures stated in the release; the royalty description and the sale are stated in the 10-K; the reconciliation is not in the packet.",
+    "claim": "Royalty revenue, tied to Roche's Evrysdi sales, was $81.7 million in the third quarter against $70.8 million a year earlier.",
     "facts": [
      "P6",
-     "F3",
+     "F2",
      "P3"
     ],
     "quotes": [
@@ -1265,209 +1958,299 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the cited items. The reading of these products as a base to protect rather than a source of growth is inferred.",
-    "claim": "The DMD franchise is not growing, so it only supports growth if it stays stable. Translarna net revenue was $48.5 million against $50.7 million a year earlier, and Emflaza was $25.1 million against $35.2 million. Translarna's Q3 included a Russian government purchase order.",
+    "basis": "Stated by the company as guidance; it is not a reported result.",
+    "claim": "Management raised 2026 total product revenue guidance to $960 to $990 million, from $850 to $950 million.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Expected total revenue increased to $1.29 to $1.32 billion, with total product revenue guidance raised to $960 to $990 million from $850 to $950 million"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated by the company in the release.",
+    "claim": "Sephience had over 2,000 active patients worldwide at the end of the third quarter.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Over 2,000 active patients worldwide as of September 30, 2026"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated by the company in the release.",
+    "claim": "Third-quarter Sephience revenue was $182 million: $145 million in the US and $37 million ex-US.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Q3 2026 revenue of $182 million, including $145 million revenue in the US and $37 million revenue ex-US"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated by the company in an investor slide; these are planned timings.",
+    "claim": "Management plans further Sephience launches across more countries in 2026 and 2027.",
     "facts": [
      "P6",
-     "P4",
+     "P3"
+    ],
+    "quotes": [
+     "Sephience Global Launch Footprint Expansion Planned for 2026 and 2027"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K Item 7 and Item 1A.",
+    "claim": "Each EEA country launch requires pricing and reimbursement agreed with that country's government body.",
+    "facts": [
+     "P3",
      "P2"
     ],
     "quotes": [
-     "Translarna third quarter 2026 revenue includes a government purchase order from Russia.",
-     "With the expiration of this orphan drug exclusivity, we have seen an increase in competition from generics, which has, and we expect will continue to have, a negative impact on Emflaza net product revenue."
+     "In order to commence commercial sale of product pursuant to our Sephience marketing authorization in any particular country in the EEA, we must finalize pricing and reimbursement negotiations with the applicable government body in such country.",
+     "our ability to negotiate, secure and maintain adequate pricing, coverage and reimbursement terms on a timely basis, or at all;"
     ],
     "support": "supported"
    },
    {
-    "basis": "Terms and timing are stated in the cited items. Treating this as a future driver is inferred.",
-    "claim": "Votoplam (Huntington's disease, partnered with Novartis) is a pipeline driver. The Phase 3 INVEST-HD trial is enrolling about 770 patients, and a Type C FDA meeting on a potential accelerated approval path is now scheduled for Q1 2027. Revenue from it requires positive Phase 3 or accelerated-approval outcomes and Novartis milestone and profit-share payments.",
+    "basis": "Figures stated in the release; the generic competition and the EEA risk are stated in the 10-K.",
+    "claim": "Translarna and Emflaza net product revenue fell year over year in the third quarter: $48.5 million against $50.7 million, and $25.1 million against $35.2 million.",
     "facts": [
      "P6",
-     "P4",
-     "P3",
-     "F2"
+     "P3"
     ],
     "quotes": [
-     "Due to FDA scheduling, Type C meeting to discuss votoplam Phase 2 data and potential accelerated approval path now scheduled for Q1 2027",
-     "Under the Novartis Agreement, and upon the closing of the transaction contemplated by the Novartis Agreement in January 2025, we received an upfront payment of $1.0 billion on the effective date and can receive up to $1.9 billion in development, regulatory and sales milestones, a 40% share of U.S. profits and losses, and tiered double-digit royalties on ex-U.S. sales."
+     "Translarna\u2122 (ataluren) net product revenues were $48.5 million for the third quarter of 2026, compared to $50.7 million for the third quarter of 2025.",
+     "Emflaza\u00ae (deflazacort) net product revenues were $25.1 million for the third quarter of 2026, compared to $35.2 million for the third quarter of 2025.",
+     "There is a substantial risk that as a result of the EC\u2019s adoption of the CHMP\u2019s negative opinion we will lose a significant portion of our ability to generate revenue from sales of Translarna in the EEA."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the release and the 10-Q. The conditions for contribution are inferred.",
-    "claim": "ST-920, a Fabry disease gene therapy bought in Q3 for $111.0 million upfront, is a new product driver. The BLA is expected to be completed in Q4 2026, with potential accelerated approval and launch in 2027. This requires FDA acceptance and approval, and it adds up to $100.0 million of contingent milestone payments.",
+    "basis": "Stated by the company in the release and the 10-Q MD&A.",
+    "claim": "The company acquired the ST-920 Fabry gene therapy in the third quarter for $111.0 million upfront, with up to $100.0 million more in contingent milestone payments.",
     "facts": [
      "P6",
-     "P4",
-     "F2"
+     "P4"
     ],
     "quotes": [
-     "Potential FDA accelerated approval and commercial launch in 2027",
      "In Q3 2026, the Company acquired the ST-920 gene therapy for Fabry disease for $111.0 million upfront, with up to an additional $100.0 million in contingent milestone payments based on US regulatory approvals."
     ],
     "support": "supported"
    },
    {
-    "basis": "Figures and the breakeven statement are stated. The cost-versus-revenue mechanism is inferred.",
-    "claim": "The path to cash flow breakeven depends on revenue growth outpacing a roughly flat cost base. GAAP R&D and SG&A guidance is unchanged at $775 to $815 million. Q3 R&D was 105,353 (table in thousands) against 100,158 a year earlier, and SG&A was 80,081 against 84,046.",
+    "basis": "Stated by the company in the 10-Q MD&A and the release.",
+    "claim": "ST-920 revenue depends on a BLA submission completed in Q4 2026 and on FDA accelerated approval the company expects in 2027.",
     "facts": [
-     "P6",
-     "F2",
-     "F3"
+     "P4",
+     "P6"
     ],
     "quotes": [
-     "GAAP R&D and SG&A expense guidance remains $775 to $815 million",
-     "putting us firmly on track to achieve our cash flow breakeven milestone this year"
+     "A rolling biologics license application, or BLA, submission to the U.S. Food and Drug Administration, or FDA, for accelerated approval of ST-920 is expected to be completed in Q4 2026.",
+     "Potential FDA accelerated approval and commercial launch in 2027"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the cited statements. The link to sustaining growth is inferred.",
-    "claim": "Funding capacity supports the programs: cash, cash equivalents and marketable securities were $2,127.9 million at September 30, 2026. Debt rose to $536,268 (table in thousands) after the 2031 Convertible Notes, and the stockholders' deficit remains. Continued investment requires that liquidity and the debt load stay manageable.",
+    "basis": "Stated in the 10-K Item 7.",
+    "claim": "Novartis holds the votoplam program and can pay PTC up to $1.9 billion in development, regulatory and sales milestones.",
+    "facts": [
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "can receive up to $1.9 billion in development, regulatory and sales milestones"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated by the company in the 10-Q MD&A and the release.",
+    "claim": "Milestone timing depends on the Phase 3 trial Novartis started in April 2026 and an FDA meeting scheduled for Q1 2027.",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "In April 2026, Novartis announced that it had commenced the global Phase 3 clinical trial",
+     "Due to FDA scheduling, Type C meeting to discuss votoplam Phase 2 data and potential accelerated approval path now scheduled for Q1 2027",
+     "While the Phase 3 clinical trial remains the base case for votoplam approval"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Management statement and cash balance stated in the release; operating cash flow from the 10-Q cash flow table.",
+    "claim": "Management says it is firmly on track to reach cash flow breakeven this year, with $2,127.9 million of cash and marketable securities at the end of the third quarter.",
     "facts": [
      "P6",
-     "F1",
      "F3"
     ],
     "quotes": [
+     "putting us firmly on track to achieve our cash flow breakeven milestone this year",
      "Cash, cash equivalents, and marketable securities were $2,127.9 million on September 30, 2026, compared to $1,945.4 million on December 31, 2025."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "Stated in the cited items. The contribution as a driver is inferred.",
-    "claim": "Vatiquinone for Friedreich's ataxia is an earlier-stage option. The PROVE-FA open-label study of about 120 patients started in Q3 2026 to support an NDA resubmission, after an August 2025 FDA complete response letter. It would contribute only if the new study supports approval.",
-    "facts": [
-     "P6",
-     "P1"
-    ],
-    "quotes": [
-     "Vatiquinone PROVE-FA study to support NDA resubmission for treatment of Friedreich\u2019s ataxia initiated in Q3 2026"
     ],
     "support": "supported"
    }
   ],
   "material_events": [
    {
-    "basis": "Stated in the 10-Q MD&A and the earnings release; the expense is shown in the income statement.",
-    "claim": "PTC acquired the ST-920 Fabry disease gene therapy assets from Sangamo for $111.0 million upfront, with up to $100.0 million more in contingent regulatory milestone payments. The upfront amount was expensed as acquired in-process R&D in the third quarter.",
+    "basis": "Stated in the 10-Q MD&A (P4) and the 8-K earnings release (P6, filed with accession 0001104659-26-120200); the release says the upfront was recorded as acquired in-process R&D expense.",
+    "claim": "The company acquired ST-920, a Fabry disease gene therapy, from Sangamo Therapeutics for $111.0 million upfront.",
     "facts": [
      "P4",
-     "P6",
-     "F2"
-    ],
-    "quotes": [
-     "In September 2026, we acquired from Sangamo Therapeutics, Inc., or Sangamo, all rights, title and interest in and to the assets primarily related to ST-920 (isaralgagene civaparvovec), a one-time administered AAV gene therapy product candidate for Fabry disease.",
-     "In Q3 2026, the Company acquired the ST-920 gene therapy for Fabry disease for $111.0 million upfront, with up to an additional $100.0 million in contingent milestone payments based on US regulatory approvals."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the earnings release headline and guidance section.",
-    "claim": "PTC raised its full-year 2026 guidance, lifting total revenue to $1.29 to $1.32 billion and product revenue to $960 to $990 million. R&D and SG&A expense guidance was unchanged.",
-    "facts": [
      "P6"
     ],
     "quotes": [
-     "Full-year 2026 expected total revenue increased to $1.29 to $1.32 billion, with full-year product revenue guidance raised to $960 to $990 million"
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "Stated in the cash flow statement, income statement and balance sheet; the refinancing interpretation is inferred from those lines.",
-    "claim": "In the nine months to September 30, 2026, PTC issued 2031 Convertible Notes for 550,000 (table in thousands) and repurchased its 2026 Convertible Notes. It booked a loss on extinguishment of debt of 19,263 (table in thousands), shown in the three months to September 30, 2026. Total debt on the balance sheet moved from current debt at December 31, 2025 to long-term debt at September 30, 2026.",
-    "facts": [
-     "F1",
-     "F2",
-     "F3"
-    ],
-    "quotes": [
-     "Proceeds from issuance of 2031 Convertible Notes | 550,000",
-     "Loss on extinguishment of debt | 19,263"
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "Stated in the 10-Q MD&A.",
-    "claim": "PTC withdrew its NDA resubmission for Translarna in the US and said further US development for nmDMD is not planned.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "Following feedback from the FDA, we decided to withdraw the NDA resubmission for Translarna in February 2026."
+     "In September 2026, we acquired from Sangamo Therapeutics, Inc., or Sangamo, all rights, title and interest in and to the assets primarily related to ST-920",
+     "In Q3 2026, the Company acquired the ST-920 gene therapy for Fabry disease for $111.0 million upfront"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K MD&A.",
-    "claim": "PTC sold its retained interest in the Evrysdi royalty to Royalty Pharma for $240.0 million upfront, plus up to three further payments of $20.0 million each if royalty thresholds are met. Royalty Pharma now owns all of the royalty.",
+    "basis": "Stated in the 10-K MD&A (P3); the item also describes three possible additional payments of $20.0 million each, which are conditional and not yet received.",
+    "claim": "The company sold its retained interest in the Roche Evrysdi royalty to Royalty Pharma for $240.0 million in upfront cash under Amendment No. 2.",
     "facts": [
      "P3"
     ],
     "quotes": [
-     "on December 29, 2025, we sold to Royalty Pharma its retained interest in the Royalty in exchange for $240.0 million in upfront cash consideration",
-     "As a result of the sale, Royalty Pharma owns 100% of the Royalty and we own 0% of the Royalty."
+     "on December 29, 2025, we sold to Royalty Pharma its retained interest in the Royalty in exchange for $240.0 million in upfront cash consideration"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-Q MD&A.",
-    "claim": "Orphan drug exclusivity for Emflaza in patients aged two to under five expired, following the earlier expiry for patients five and older. PTC expects generic competition to keep weighing on Emflaza revenue.",
+    "basis": "Stated in the 10-K MD&A (P3).",
+    "claim": "Upon closing of the Novartis votoplam agreement, the company received an upfront payment of $1.0 billion.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "upon the closing of the transaction contemplated by the Novartis Agreement in January 2025, we received an upfront payment of $1.0 billion on the effective date"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K risk factors (P2); the item says individual EU countries may still allow continued commercial use of Translarna.",
+    "claim": "The European Commission adopted the CHMP opinion not to renew the conditional marketing authorization of Translarna for nmDMD in the EEA.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "In March 2025, the EC adopted the opinion of the CHMP to not renew the authorization of Translarna for the treatment of nmDMD"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K Item 1 (P1); the same event is repeated in the 10-K MD&A (P3).",
+    "claim": "The FDA issued a complete response letter for the vatiquinone NDA, stating that substantial evidence of efficacy was not demonstrated.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "In August 2025, the FDA issued a complete response letter related to the NDA"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K MD&A (P3); the 10-Q MD&A (P4) gives the withdrawal decision as February 2026.",
+    "claim": "After FDA feedback, the company decided to withdraw the Translarna NDA resubmission for nmDMD in the United States.",
+    "facts": [
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "Following feedback from FDA at the end of January 2026, we decided to withdraw the NDA resubmission for Translarna."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A (P4).",
+    "claim": "Orphan drug exclusivity for Emflaza in DMD patients aged two to under five expired.",
     "facts": [
      "P4"
     ],
     "quotes": [
-     "which expired in June 2026"
+     "for the treatment of DMD in patients two years of age to less than five, which expired in June 2026"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cash flow statement line items (F3), whose heading gives the scale as $ in Thousands; the item does not describe the transaction terms.",
+    "claim": "The company issued 2031 Convertible Notes (proceeds 550,000 (table in thousands)) and repurchased 2026 Convertible Notes (outflow 402,653 (table in thousands)) in the nine months to September 30, 2026.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Proceeds from issuance of 2031 Convertible Notes",
+     "Repurchase of the 2026 Convertible Notes"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 8-K Item 2.02 earnings release (P6).",
+    "claim": "The company raised full-year 2026 total revenue guidance to $1.29 to $1.32 billion and product revenue guidance to $960 to $990 million.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Expected total revenue increased to $1.29 to $1.32 billion, with total product revenue guidance raised to $960 to $990 million from $850 to $950 million"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A (P4); the trial is run by Novartis, not the company.",
+    "claim": "Novartis announced that it had commenced the global Phase 3 clinical trial of votoplam for Huntington's disease.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "In April 2026, Novartis announced that it had commenced the global Phase 3 clinical trial"
     ],
     "support": "supported"
    }
   ],
   "risks": [
    {
-    "basis": "Figures are stated in the cited statements and release. The liquidity risk is inferred from them.",
-    "claim": "Debt and interest cost have risen while operating cash generation has fallen: long-term debt was 536,268 (table in thousands) at September 30, 2026, nine-month net interest expense was 143,377 versus 97,042, and nine-month operating cash flow was 44,760 versus 745,469.",
+    "basis": "Balances stated in F1; the liquidity implication is inferred.",
+    "claim": "Cash and cash equivalents fell to $ 508,894 (table in thousands) at the end of the third quarter of 2026, from $ 984,648 (table in thousands) at the prior year-end.",
     "facts": [
-     "F1",
-     "F2",
-     "F3",
-     "P6"
+     "F1"
     ],
     "quotes": [
-     "Cash, cash equivalents, and marketable securities were $2,127.9 million on September 30, 2026, compared to $1,945.4 million on December 31, 2025."
+     "Cash and cash equivalents | $ 508,894 | $ 984,648"
     ],
     "support": "supported"
    },
    {
-    "basis": "Revenue split is stated in the release. The concentration risk is inferred.",
-    "claim": "Product revenue depends heavily on one launch: Sephience net product revenue was $181.9 million of $275.9 million total net product revenue in the third quarter, so a slowdown in Sephience uptake would hit the main growth driver.",
+    "basis": "Balances stated in P4 and F1; the link to risk is inferred.",
+    "claim": "The company carried a liability for sale of future royalties of 2,305,603 (table in thousands) and a total stockholders' deficit of (191,209) (table in thousands) at the end of the third quarter of 2026.",
     "facts": [
-     "P6",
-     "P4"
+     "P4",
+     "F1"
     ],
     "quotes": [
-     "Sephience net product revenues were $181.9 million for the third quarter of 2026, representing 20% growth compared to the second quarter of 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Guidance and the Russia order are stated in the release. The risk of a cut is inferred.",
-    "claim": "Full-year 2026 product revenue guidance was raised to $960 to $990 million from $850 to $950 million, so a Q4 shortfall, for example if the Russia purchase order in Translarna Q3 revenue does not recur, could force a cut.",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "Translarna third quarter 2026 revenue includes a government purchase order from Russia."
+     "Total stockholders' deficit | (191,209) | (205,313)"
     ],
     "support": "number_not_found"
    },
    {
-    "basis": "Risk language is stated in the 10-K. The revenue comparison is stated in the release. The link between them is inferred.",
-    "claim": "Translarna's EEA position remains fragile: the company states a substantial risk of losing a significant portion of Translarna revenue in the EEA after the EC adopted the CHMP negative opinion, yet Q3 net sales were $48.5 million versus $50.7 million a year earlier.",
+    "basis": "Figures stated in F3; the one-off explanation is inferred from P3 and F2.",
+    "claim": "Net cash provided by operating activities was 44,760 (table in thousands) for the nine months to the end of the third quarter of 2026, against 745,469 (table in thousands) a year earlier.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Net cash provided by operating activities | 44,760 | 745,469"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Risk stated in P2; sales figure stated in P4; the revenue impact is inferred.",
+    "claim": "The company warns of a substantial risk that it will lose much of its Translarna revenue in the EEA after the EC adopted a negative CHMP opinion; Translarna net sales for the third quarter were $48.5 million.",
     "facts": [
      "P2",
-     "P3",
-     "P4",
-     "P6"
+     "P4"
     ],
     "quotes": [
      "There is a substantial risk that as a result of the EC\u2019s adoption of the CHMP\u2019s negative opinion we will lose a significant portion of our ability to generate revenue from sales of Translarna in the EEA."
@@ -1475,265 +2258,20 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-Q MD&A and the release.",
-    "claim": "Emflaza is eroding from generic competition: Q3 net sales were $25.1 million versus $35.2 million a year earlier, and orphan exclusivity for the youngest age group expired in June 2026.",
+    "basis": "Complete response letter stated in P1; study start stated in P6; the risk is inferred.",
+    "claim": "Vatiquinone needs an additional adequate and well-controlled study before NDA resubmission after an FDA complete response letter; a new study, PROVE-FA, was started in the third quarter of 2026.",
     "facts": [
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "With the expiration of this orphan drug exclusivity, we have seen an increase in competition from generics, which has, and we expect will continue to have, a negative impact on Emflaza net product revenue."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Figures are stated in the statements. The interpretation of cash economics is inferred.",
-    "claim": "A large part of reported revenue is non-cash and the royalty stream has been sold: nine-month royalty revenue of 199,624 (table in thousands) is reversed as non-cash in the cash flow statement, liabilities for sale of future royalties are 1,986,525 noncurrent and 319,078 current, and Royalty Pharma now owns 100% of the Royalty.",
-    "facts": [
-     "F1",
-     "F2",
-     "F3",
-     "P3"
-    ],
-    "quotes": [
-     "As a result of the sale, Royalty Pharma owns 100% of the Royalty and we own 0% of the Royalty."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Schedule and base case are stated in the 10-Q and release. The consequence for milestones is inferred.",
-    "claim": "The votoplam path to accelerated approval is uncertain: the FDA Type C meeting on Phase 2 data was pushed to the first quarter of 2027, and the company says the Phase 3 trial remains the base case for approval.",
-    "facts": [
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "While the Phase 3 clinical trial remains the base case for votoplam approval, we are working with Novartis to finalize a plan to engage with FDA to discuss the 24-month results."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-Q and release. The failure risk is inferred.",
-    "claim": "Vatiquinone for Friedreich's ataxia still lacks an approval path: the FDA issued a complete response letter and required an additional study, which has only just started as an open-label study with a matched natural history control.",
-    "facts": [
-     "P4",
+     "P1",
      "P6"
     ],
     "quotes": [
      "In August 2025, the FDA issued a complete response letter related to the NDA stating that substantial evidence of efficacy was not demonstrated for vatiquinone and that an additional adequate and well-controlled study would be needed to support NDA resubmission."
     ],
     "support": "supported"
-   }
-  ],
-  "thesis_change": [
-   {
-    "basis": "inferred: N1 is the only item effective after the earlier analysis time and it does not mention Sephience",
-    "claim": "The only newer item, a press snippet about a royalty deal, says nothing on Sephience sales, so this point is not addressed.",
-    "facts": [],
-    "quotes": [],
-    "support": "no_citation"
    },
    {
-    "basis": "inferred: N1 has no revenue figures",
-    "claim": "The newer item does not address total net product revenue.",
-    "facts": [],
-    "quotes": [],
-    "support": "no_citation"
-   },
-   {
-    "basis": "inferred: N1 does not mention patients or reimbursement",
-    "claim": "The newer item does not address the Sephience patient base or reimbursement.",
-    "facts": [],
-    "quotes": [],
-    "support": "no_citation"
-   },
-   {
-    "basis": "inferred: N1 does not mention guidance",
-    "claim": "The newer item does not address full-year guidance.",
-    "facts": [],
-    "quotes": [],
-    "support": "no_citation"
-   },
-   {
-    "basis": "inferred: N1 only mentions a royalty deal and debt retirement",
-    "claim": "The newer item does not address operating cash flow or the cash flow breakeven message.",
-    "facts": [],
-    "quotes": [],
-    "support": "no_citation"
-   },
-   {
-    "basis": "press report (secondary); the underlying royalty is not named in the snippet",
-    "claim": "A press report describes a new royalty deal, but the snippet does not say which royalty is involved, so it cannot be tied to the Evrysdi royalty that Royalty Pharma already owns in full.",
-    "facts": [
-     "N1"
-    ],
-    "quotes": [
-     "PTC Therapeutics stock jumps on royalty deal worth up to $1.5 billion"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: N1 does not mention votoplam",
-    "claim": "The newer item does not address the votoplam program.",
-    "facts": [],
-    "quotes": [],
-    "support": "no_citation"
-   },
-   {
-    "basis": "inferred: N1 does not mention the FDA",
-    "claim": "The newer item does not address the FDA meeting on a votoplam accelerated-approval path.",
-    "facts": [],
-    "quotes": [],
-    "support": "no_citation"
-   },
-   {
-    "basis": "inferred: N1 does not mention ST-920",
-    "claim": "The newer item does not address the Fabry therapy acquisition.",
-    "facts": [],
-    "quotes": [],
-    "support": "no_citation"
-   },
-   {
-    "basis": "inferred: N1 does not mention ST-920",
-    "claim": "The newer item does not address the Fabry BLA or approval path.",
-    "facts": [],
-    "quotes": [],
-    "support": "no_citation"
-   },
-   {
-    "basis": "inferred: N1 does not mention the DMD products",
-    "claim": "The newer item does not address Translarna or Emflaza sales.",
-    "facts": [],
-    "quotes": [],
-    "support": "no_citation"
-   },
-   {
-    "basis": "inferred: N1 does not mention Translarna",
-    "claim": "The newer item does not address the Translarna EEA authorization risk.",
-    "facts": [],
-    "quotes": [],
-    "support": "no_citation"
-   },
-   {
-    "basis": "inferred: N1 does not mention vatiquinone",
-    "claim": "The newer item does not address vatiquinone.",
-    "facts": [],
-    "quotes": [],
-    "support": "no_citation"
-   },
-   {
-    "basis": "inferred: N1 has no income statement data",
-    "claim": "The newer item does not address operating income or net loss. It mentions debt retirement, but no interest or extinguishment figures are given.",
-    "facts": [],
-    "quotes": [],
-    "support": "no_citation"
-   },
-   {
-    "basis": "press report (secondary), not a company filing; the text is a truncated headline snippet",
-    "claim": "A press report says PTC announced a royalty deal worth up to $1.5 billion, with proceeds to be used to retire debt. This points to a change in the debt side of the financing structure that the earlier point described. Size of any debt reduction, timing and closing are not stated.",
-    "facts": [
-     "N1"
-    ],
-    "quotes": [
-     "Shares gain 12% as PTC says proceeds of deal will be used to retire debt"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: N1 does not mention Translarna",
-    "claim": "The newer item does not address the Translarna EEA risk.",
-    "facts": [],
-    "quotes": [],
-    "support": "no_citation"
-   },
-   {
-    "basis": "inferred: N1 does not mention Emflaza",
-    "claim": "The newer item does not address Emflaza generic competition.",
-    "facts": [],
-    "quotes": [],
-    "support": "no_citation"
-   },
-   {
-    "basis": "inferred: N1 does not mention Sephience",
-    "claim": "The newer item does not address Sephience concentration.",
-    "facts": [],
-    "quotes": [],
-    "support": "no_citation"
-   },
-   {
-    "basis": "press report (secondary), not a company filing; effect on the balance sheet is inferred",
-    "claim": "A press report of a new royalty deal with proceeds to retire debt bears on the royalty-sale and debt obligations in this point. The deal may alter both, but the royalty sold, the amount received and any new liability are not given, so the reported balance sheet figures are not updated.",
-    "facts": [
-     "N1"
-    ],
-    "quotes": [
-     "PTC Therapeutics stock jumps on royalty deal worth up to $1.5 billion"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: N1 does not mention cash flow",
-    "claim": "The newer item does not address operating cash flow, breakeven or guidance.",
-    "facts": [],
-    "quotes": [],
-    "support": "no_citation"
-   },
-   {
-    "basis": "inferred: N1 does not mention votoplam",
-    "claim": "The newer item does not address the votoplam FDA meeting timing.",
-    "facts": [],
-    "quotes": [],
-    "support": "no_citation"
-   },
-   {
-    "basis": "inferred: N1 does not mention vatiquinone",
-    "claim": "The newer item does not address vatiquinone's regulatory path.",
-    "facts": [],
-    "quotes": [],
-    "support": "no_citation"
-   }
-  ],
-  "unresolved_questions": [
-   {
-    "basis": "Management's statement is stated in P6. The cash flow figures are stated in F3. How they relate is inferred.",
-    "claim": "Management says the company is on track for cash flow breakeven this year, but nine-month operating cash flow was 44,760 (table in thousands) against 745,469 a year earlier. The evidence does not define the breakeven measure or show fourth-quarter cash flow.",
-    "facts": [
-     "F3",
-     "P6"
-    ],
-    "quotes": [
-     "putting us firmly on track to achieve our cash flow breakeven milestone this year",
-     "Net cash provided by operating activities | 44,760 | 745,469"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Headline only, from N1. Everything else is inferred.",
-    "claim": "A secondary press headline reports a royalty deal worth up to $1.5 billion whose proceeds are to retire debt, with shares up 12%. The evidence does not show who the counterparty is, when the deal was made, what is sold, or how it relates to the filings in the packet.",
-    "facts": [
-     "N1"
-    ],
-    "quotes": [
-     "PTC Therapeutics stock jumps on royalty deal worth up to $1.5 billion Shares gain 12% as PTC says proceeds of deal will be used to retire debt"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Cash flow and share counts are stated in F2 and F3. The link to dilution is inferred, and the conversion terms are absent from the packet.",
-    "claim": "What are the conversion terms, maturity and dilution potential of the 2031 Convertible Notes, which raised 550,000 (table in thousands)? Diluted weighted-average shares for nine months were 92,253,675 against basic 83,004,625.",
-    "facts": [
-     "F3",
-     "F2",
-     "F1"
-    ],
-    "quotes": [
-     "Proceeds from issuance of 2031 Convertible Notes | 550,000"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Meeting timing is stated in P4 and P6. The consequences are inferred.",
-    "claim": "Will the FDA accept an accelerated approval path for votoplam based on Phase 2 data? The Type C meeting is not scheduled until the first quarter of 2027, and the filing calls the Phase 3 trial the base case for approval.",
+    "basis": "Meeting timing stated in P4 and P6; the risk of no accelerated path is inferred.",
+    "claim": "The accelerated-approval path for votoplam is not yet agreed with FDA; a Type C meeting on the earlier study data is scheduled for the first quarter of 2027.",
     "facts": [
      "P4",
      "P6"
@@ -1744,34 +2282,77 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in P4 and P6. The outcome is unknown.",
-    "claim": "Will the BLA for ST-920 be completed on schedule and accepted by the FDA? Sangamo may receive up to $100.0 million of contingent payments after the $111.0 million upfront cost.",
+    "basis": "Guidance stated in P6; the shortfall risk is inferred from the forward-looking caveat in P6.",
+    "claim": "Full-year 2026 guidance was raised to total revenue of $1.29 to $1.32 billion and product revenue of $960 to $990 million, and the company cautions that actual results may differ materially.",
     "facts": [
-     "P4",
-     "P6",
-     "F2"
+     "P6"
     ],
     "quotes": [
-     "Subject to the terms and conditions of the Sangamo Purchase Agreement, Sangamo may become entitled to receive contingent payments from the Company based on the achievement of certain regulatory milestone events up to $100.0 million.",
-     "ST-920 Fabry disease BLA submission expected to be completed in Q4 2026"
+     "Expected total revenue increased to $1.29 to $1.32 billion, with total product revenue guidance raised to $960 to $990 million from $850 to $950 million"
     ],
-    "support": "supported"
+    "support": "number_not_found"
    },
    {
-    "basis": "The order is stated in P6. Its size and repeatability are not given.",
-    "claim": "How much of Translarna's net product revenue of $48.5 million for the quarter came from a one-time Russian government purchase order, and is it repeatable? The EEA authorization was not renewed.",
+    "basis": "Revenue stated in P6; the largest-line comparison uses the printed P6 figures; the dependence is inferred.",
+    "claim": "Sephience was the largest product line in the third quarter of 2026, at $181.9 million of net revenue, so the product growth case depends heavily on its uptake.",
     "facts": [
      "P6",
      "P2"
     ],
     "quotes": [
-     "Translarna third quarter 2026 revenue includes a government purchase order from Russia."
+     "Sephience net product revenues were $181.9 million for the third quarter of 2026, representing 20% growth compared to the second quarter of 2026."
     ],
     "support": "supported"
    },
    {
-    "basis": "Revenue figures and the expiry are stated. The pace of decline is not given.",
-    "claim": "How fast will Emflaza revenue decline as generic competition grows? Quarterly net sales were $25.1 million against $35.2 million a year earlier, and the second orphan exclusivity period has now expired.",
+    "basis": "Figures stated in P6 and F2; the effect on the breakeven goal is inferred.",
+    "claim": "The company reported a net loss of $51.7 million for the third quarter of 2026, against net income of $15.9 million for the third quarter of 2025.",
+    "facts": [
+     "P6",
+     "F2"
+    ],
+    "quotes": [
+     "Net loss was $51.7 million for the third quarter of 2026, compared to net income of $15.9 million for the third quarter of 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Payment and contingent amounts stated in P6; the value risk is inferred.",
+    "claim": "The company paid $111.0 million upfront for the Fabry gene therapy acquired from Sangamo, recorded as acquired in-process R&D, and may owe up to $100.0 million more on US regulatory milestones.",
+    "facts": [
+     "P6",
+     "P4"
+    ],
+    "quotes": [
+     "with up to an additional $100.0 million in contingent milestone payments based on US regulatory approvals"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Sale and 0% ownership stated in P3; the revenue effect is inferred.",
+    "claim": "The company sold its retained interest in the Evrysdi royalty to Royalty Pharma for $240.0 million in upfront cash, and now states it owns 0% of that royalty.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "As a result of the sale, Royalty Pharma owns 100% of the Royalty and we own 0% of the Royalty."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Share counts stated in F1; the cause is inferred from F3.",
+    "claim": "Shares outstanding were 83,535,767 at the end of the third quarter of 2026, up from 81,474,366 at the prior year-end.",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "issued and outstanding 83,535,767 shares at September 30, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Sales figures and the competition statement stated in P4 and P6; the forward effect is inferred.",
+    "claim": "Emflaza net sales fell to $25.1 million in the third quarter of 2026 from $35.2 million a year earlier, and the company expects generic competition to keep weighing on its revenue.",
     "facts": [
      "P4",
      "P6"
@@ -1780,58 +2361,211 @@
      "With the expiration of this orphan drug exclusivity, we have seen an increase in competition from generics, which has, and we expect will continue to have, a negative impact on Emflaza net product revenue."
     ],
     "support": "supported"
-   },
+   }
+  ],
+  "thesis_change": [],
+  "unresolved_questions": [
    {
-    "basis": "Figures are in F2. Any explanation is speculation and is not supported by the packet.",
-    "claim": "Why was income tax expense of (10,605) (table in thousands) recorded in a quarter with a pre-tax loss of (41,088), when the prior-year quarter showed a benefit?",
+    "basis": "Stated as a risk in P2. The packet gives no EEA-versus-other split of Translarna sales.",
+    "claim": "Will PTC keep earning Translarna revenue in the EEA after the EC adopted the CHMP negative opinion, and how much of Translarna revenue depends on it?",
     "facts": [
-     "F2"
+     "P2",
+     "P4"
     ],
     "quotes": [
-     "Income tax (expense) benefit | (10,605) | 38,970 | (25,001) | (18,093)"
+     "There is a substantial risk that as a result of the EC\u2019s adoption of the CHMP\u2019s negative opinion we will lose a significant portion of our ability to generate revenue from sales of Translarna in the EEA."
     ],
     "support": "supported"
    },
    {
-    "basis": "The amount is stated in F3. The trigger and timing are not.",
-    "claim": "Which obligation is behind the non-cash milestone payable of 80,000 (table in thousands), what triggered it, and when is it due in cash?",
+    "basis": "Inferred from the apparent conflict between P3 and F2. The packet does not explain the treatment.",
+    "claim": "Why does PTC still report royalty revenue of $81,684 (table in thousands) for the third quarter of 2026, after saying it sold its retained Evrysdi royalty interest and now owns 0% of the Royalty?",
     "facts": [
-     "F3",
-     "F1"
+     "P3",
+     "F2",
+     "F3"
     ],
     "quotes": [
-     "Milestone payable | 80,000 | $ 32,500"
+     "As a result of the sale, Royalty Pharma owns 100% of the Royalty and we own 0% of the Royalty.",
+     "Total revenues | $ 81,684 | $ 70,793 | $ 199,624 | $ 164,837"
     ],
     "support": "supported"
    },
    {
-    "basis": "Growth and guidance are stated in P6. The sustainability of growth is not.",
-    "claim": "Can Sephience growth of 20% quarter over quarter, with over 2,000 active patients, support the raised product revenue guidance of $960 to $990 million? The evidence does not show the guidance's assumptions or the share each product contributes.",
+    "basis": "Balances and the non-cash interest line are printed in F1 and F3. The settlement terms are not in the packet.",
+    "claim": "How will the liability for sale of future royalties, shown as 1,986,525 (table in thousands) non-current at September 30, 2026, be settled, and how is its interest accounted for?",
+    "facts": [
+     "F1",
+     "F3"
+    ],
+    "quotes": [
+     "Liability for sale of future royalties- noncurrent | 1,986,525 | 2,025,366",
+     "Non-cash interest expense on liability related to sale of future royalties | 196,861"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated as a condition in the P3 MD&A text. Whether the thresholds will be met is not in the packet.",
+    "claim": "Will PTC receive the three conditional $20.0 million payments that depend on Royalty Pharma receiving more than $347.0 million of Assigned Royalty Payments?",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "three potential additional cash purchase price payments of $20.0 million each conditioned upon receipt by Royalty Pharma of more than $347.0 million of Assigned Royalty Payments"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "P3 states the maturity terms before the notes were repaid. F3 shows nine-month repurchase and conversion amounts, but the packet does not state the remaining balance.",
+    "claim": "Were all of the 2026 Convertible Notes repaid or converted by their September 15, 2026 maturity, and what balance, if any, remained?",
+    "facts": [
+     "P3",
+     "F3"
+    ],
+    "quotes": [
+     "These notes are currently convertible and will mature and become due and payable on September 15, 2026 unless earlier redeemed or converted."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Both figures are printed in the cited statements. The packet does not say what the restricted cash is.",
+    "claim": "What makes up the difference between cash and cash equivalents of $508,894 (table in thousands) and cash and restricted cash of 525,335 (table in thousands) at September 30, 2026?",
+    "facts": [
+     "F1",
+     "F3"
+    ],
+    "quotes": [
+     "Cash and cash equivalents | $ 508,894 | $ 984,648",
+     "Cash and cash equivalents, and restricted cash end of period | 525,335 | 686,300"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Guidance is stated in P6. The nine-month figure is printed in F2. The packet does not contain fourth-quarter results.",
+    "claim": "Can PTC reach its full-year 2026 product revenue guidance of $960 to $990 million, given nine-month net product revenue of $740,286 (table in thousands)?",
     "facts": [
      "P6",
      "F2"
     ],
     "quotes": [
+     "Expected total revenue increased to $1.29 to $1.32 billion, with total product revenue guidance raised to $960 to $990 million from $850 to $950 million",
+     "Total revenues | $ 275,894 | $ 130,956 | $ 740,286 | $ 402,711"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The on-track statement comes from the CEO quote in P6. The packet does not define the breakeven measure.",
+    "claim": "Will PTC reach the cash flow breakeven milestone it says it is on track to achieve in 2026, given net cash provided by operating activities of 44,760 (table in thousands) for the nine months to September 30, 2026?",
+    "facts": [
+     "P6",
+     "F3"
+    ],
+    "quotes": [
+     "putting us firmly on track to achieve our cash flow breakeven milestone this year,",
+     "Net cash provided by operating activities | 44,760 | 745,469"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The meeting timing is stated in P4 and P6. The outcome is not in the packet.",
+    "claim": "Will FDA agree to an accelerated approval path for votoplam in Huntington's disease after the Type C meeting scheduled for the first quarter of 2027?",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "Due to FDA scheduling, a Type C meeting to discuss votoplam Phase 2 data and potential accelerated approval path is scheduled for the first quarter of 2027."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Timing and milestone amounts are stated in P6. The packet does not report that the BLA was completed.",
+    "claim": "Will the ST-920 BLA be completed in Q4 2026, and will the up to $100.0 million of contingent milestone payments become payable on US regulatory approvals?",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "ST-920 Fabry disease BLA submission expected to be completed in Q4 2026",
+     "with up to an additional $100.0 million in contingent milestone payments based on US regulatory approvals."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The study start is stated in P6. The results and the FDA's view are not in the packet.",
+    "claim": "Will the PROVE-FA study started in Q3 2026 produce data that support an NDA resubmission for vatiquinone in Friedreich's ataxia?",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Vatiquinone PROVE-FA study to support NDA resubmission for treatment of Friedreich\u2019s ataxia initiated in Q3 2026"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "P6 says the revenue includes a Russian government order but does not give its size.",
+    "claim": "How much of Translarna's third-quarter 2026 revenue of $48.5 million came from a government purchase order from Russia, and will such orders recur?",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Translarna (ataluren) net product revenues were $48.5 million for the third quarter of 2026, compared to $50.7 million for the third quarter of 2025.",
+     "Translarna third quarter 2026 revenue includes a government purchase order from Russia."
+    ],
+    "support": "quote_not_found"
+   },
+   {
+    "basis": "Expiry and quarterly revenue are stated in P4 and P6. The packet gives no forecast of future Emflaza revenue.",
+    "claim": "How far will Emflaza revenue fall now that orphan exclusivity for patients two years of age to less than five has expired and generic competition has grown, given $25.1 million in the third quarter of 2026 against $35.2 million a year earlier?",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "for the treatment of DMD in patients two years of age to less than five, which expired in June 2026",
+     "Emflaza\u00ae (deflazacort) net product revenues were $25.1 million for the third quarter of 2026, compared to $35.2 million for the third quarter of 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Quarterly revenue and growth are stated in P6. The packet does not give a regional split or a forward view.",
+    "claim": "Will Sephience growth continue after net product revenue of $181.9 million in the third quarter of 2026, up 20% from the second quarter of 2026?",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
      "Sephience net product revenues were $181.9 million for the third quarter of 2026, representing 20% growth compared to the second quarter of 2026."
     ],
-    "support": "number_not_listed"
+    "support": "supported"
+   },
+   {
+    "basis": "Both figures are printed in F2. The packet gives no tax footnote.",
+    "claim": "Why is there income tax expense of (10,605) (table in thousands) in the third quarter of 2026 when the pre-tax result is a loss of (41,088) (table in thousands)?",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [
+     "Income tax (expense) benefit | (10,605) | 38,970 | (25,001) | (18,093)",
+     "(Loss) income before income tax (expense) benefit | (41,088) | (23,074) | 53,995 | 835,702"
+    ],
+    "support": "supported"
    }
   ]
  },
  "ticker": "PTCT",
  "under_review": null,
- "upside": 1.8644694880345618,
+ "upside": 0.355592272807143,
  "valuation": null,
- "value_base": 175.7638601208342,
- "value_bear": 64.58642366423885,
- "value_bull": 451.16208727971906,
+ "value_base": 83.17914769692376,
+ "value_bear": 47.41072550866394,
+ "value_bull": 132.35830302710775,
  "value_per_filed_share": {
-  "base": 175.7638601208342,
-  "bear": 64.58642366423885,
-  "bull": 451.16208727971906
+  "base": 83.17914769692376,
+  "bear": 47.41072550866394,
+  "bull": 132.35830302710775
  },
  "valued": true,
  "verdict": "BUY",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return +56.5 points a year against the required return over 3 years"
+ "verdict_depends_on_rate": true,
+ "verdict_reason": "expected return +13.3 points a year against the required return over 3 years"
 }
