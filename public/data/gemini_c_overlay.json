@@ -2,7 +2,7 @@
  "count": 296,
  "effort": "high",
  "fill_complete": true,
- "generated_at": "2026-12-18T17:41:40Z",
+ "generated_at": "2026-12-18T17:55:22Z",
  "list_covered": 161,
  "list_names": 161,
  "model": "glm-5.3-flash",
@@ -11330,91 +11330,47 @@
    "verdict_reason": "expected return +16.0 points a year against the required return over 3 years"
   },
   "MA": {
-   "alpha_pts": 8.041976082789724,
+   "alpha_pts": null,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-10-29T14:19:30.000Z",
     "accepted_utc": "2026-10-29T18:19:30Z",
     "accession": "0001141391-26-000124",
-    "decision_time": "2026-12-15T10:09:30Z",
+    "decision_time": "2026-12-18T17:41:49Z",
     "form": "10-Q",
     "period": "2026-09-30"
    },
    "claims": 114,
    "claims_supported": 113,
-   "date": "2026-12-15T10:09:30Z",
-   "decided": {
-    "method": "decided.v1",
-    "version": "decided.v3.5 2026-12-15 DA2"
-   },
-   "equity_value": 685288298880.8173,
+   "date": "2026-12-18T17:41:49Z",
    "family": "operating",
-   "far_from_price": false,
-   "filed_shares": 906000000.0,
    "flags": [
     "Mastercard recorded a pre-tax restructuring charge of $202 million ($158 million after tax, or $0.18 per diluted share) in the nine months ended September 30, 2026, from a restructuring action in the first quarter of 2026.",
     "During 2024, Mastercard recorded a restructuring charge of $190 million ($147 million after tax, or $0.16 per diluted share) to streamline its organization.",
     "In June 2026, Mastercard completed a debt offering for an aggregate principal amount of $5.0 billion."
    ],
    "in_code_book": false,
-   "ke": 0.08169819888222088,
-   "market_cap_at_publish": 562424530136,
-   "model": "gemini-4-hydrogen-high",
+   "ke": null,
+   "model": "glm-5.3-flash",
    "news_count": 3,
-   "no_value_reason": null,
+   "no_value_reason": "the cloud read's valuation inputs did not pass the code's checks, even after one repair, so no value is given",
    "pending_offer": null,
-   "price_at_publish": 645.77,
    "qwen_book": null,
-   "rate": {
-    "beta": {
-     "beta_own": 0.5731039231137433,
-     "beta_se": 0.03471104000891031,
-     "beta_used": 0.5767424392600061,
-     "beta_used_unclamped": 0.5767424392600061,
-     "days": 1260,
-     "first_day": "2021-12-07",
-     "last_day": "2026-12-14",
-     "sector_loading": 0.87873,
-     "source": "own_vasicek",
-     "tau2": 0.1,
-     "ticker": "MA",
-     "version": "m3q.beta.v3",
-     "weight_own": 0.9880948766436021,
-     "why": null
-    },
-    "closure_erp": 0.057041404694322756,
-    "ke": 0.08169819888222088,
-    "loading_adjusted": 0.87873,
-    "rf": 0.0488,
-    "version": "m3q.coe.v4"
-   },
-   "rate_band_verdicts": {
-    "high": "AVOID",
-    "low": "BUY"
+   "rate_band_verdicts": null,
+   "reading": {
+    "date": "2026-12-15T10:09:30Z",
+    "model": "gemini-4-hydrogen-high via agy",
+    "reused": true,
+    "run_dir": "cache/m3m/runs/MA_20261215T100930Z_3097fc1f8082_1"
    },
    "release_truncated": [],
-   "screener_commit": "09574b81d8cc9ac87692339a29d2d0fb0f64815f",
-   "seed_base": {
-    "1000": 766.582049993241,
-    "3000": 746.1956517304177
-   },
-   "seeds_agree": true,
-   "share_unit_note": null,
+   "screener_commit": "cd3713f0b45de05557aade36a3a3a6097d8c1533",
    "source": "on request (method_changed)",
    "under_review": null,
-   "upside": 0.21845378741767818,
-   "value_base": 756.3888508618293,
-   "value_bear": 461.0887329107725,
-   "value_bull": 1229.231194303506,
-   "value_per_filed_share": {
-    "base": 756.3888508618293,
-    "bear": 461.0887329107725,
-    "bull": 1229.231194303506
-   },
-   "valued": true,
-   "verdict": "BUY",
-   "verdict_depends_on_rate": true,
-   "verdict_reason": "expected return +8.0 points a year against the required return over 3 years"
+   "valued": false,
+   "verdict": "NO_CALL",
+   "verdict_depends_on_rate": null,
+   "verdict_reason": "the cloud read's valuation inputs did not pass the code's checks, even after one repair, so no value is given"
   },
   "MATX": {
    "alpha_pts": -1.4944557304653494,
@@ -20618,11 +20574,11 @@
    "verdict_reason": "an offer to acquire the company is announced and pending: the price follows the offer's terms, not the company's standalone value (on the value alone: BUY, expected return +28.6 points a year against the required return over 3 years)"
   }
  },
- "valued_count": 196,
+ "valued_count": 195,
  "verdict_counts": {
   "AVOID": 97,
-  "BUY": 68,
-  "NO_CALL": 110,
+  "BUY": 67,
+  "NO_CALL": 111,
   "WATCH": 21
  },
  "verdict_rule": "Expected value = the bear, base and bull values weighted by the valuation's probabilities. BUY: its return over 3 years is 4 points a year or more above the required return, in both runs. WATCH: above zero. AVOID: zero or less. NO_CALL: not valued."
