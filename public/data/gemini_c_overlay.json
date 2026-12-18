@@ -2,10 +2,10 @@
  "count": 296,
  "effort": "high",
  "fill_complete": true,
- "generated_at": "2026-12-18T07:10:03Z",
+ "generated_at": "2026-12-18T08:42:24Z",
  "list_covered": 161,
  "list_names": 161,
- "model": "claude-haiku-5-5",
+ "model": "glm-5.3-flash",
  "note": "Gemini reading of SEC filings in the place of the local model; values per share from code using Gemini's choices, where both seeds agree. Paper only, not investment advice.",
  "schema": "gemini_c_site_v1",
  "tickers": {
@@ -7482,47 +7482,97 @@
    "verdict_reason": "expected return +37.0 points a year against the required return over 3 years"
   },
   "FTDR": {
-   "alpha_pts": null,
+   "alpha_pts": -6.704345627280301,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-11-05T21:05:49.000Z",
     "accepted_utc": "2026-11-06T02:05:49Z",
     "accession": "0001727263-26-000022",
-    "decision_time": "2026-12-18T05:11:33Z",
+    "decision_time": "2026-12-18T08:25:00Z",
     "form": "10-Q",
     "period": "2026-09-30"
    },
    "claims": 126,
    "claims_supported": 123,
-   "date": "2026-12-18T05:11:33Z",
-   "family": "financial",
+   "date": "2026-12-18T08:25:00Z",
+   "decided": {
+    "method": "decided.v1",
+    "version": "decided.v3.6 2026-12-17 DA3"
+   },
+   "equity_value": 4769678484.452725,
+   "family": "operating",
+   "far_from_price": false,
+   "filed_shares": 67588489.0,
    "flags": [
     "The Board approved a new $1 billion share repurchase authorization on October 30, 2026, which the company announced on November 5, 2026.",
     "The company raised its full-year 2026 outlook in its third-quarter 2026 earnings release.",
     "Frontdoor completed the acquisition of all outstanding common stock of 2-10 HBW for aggregate cash consideration of $585 million."
    ],
    "in_code_book": false,
-   "ke": null,
-   "model": "claude-haiku-5-5",
+   "ke": 0.08946556772561681,
+   "market_cap_at_publish": 5919399760,
+   "model": "glm-5.3-flash",
    "news_count": 0,
-   "no_value_reason": "the cloud read's valuation inputs did not pass the code's checks, even after one repair, so no value is given",
+   "no_value_reason": null,
    "pending_offer": null,
+   "price_at_publish": 87.58,
    "qwen_book": null,
-   "rate_band_verdicts": null,
+   "rate": {
+    "beta": {
+     "beta_own": 0.6998370538357492,
+     "beta_se": 0.04762572987646987,
+     "beta_used": 0.7094069289223568,
+     "beta_used_unclamped": 0.7094069289223568,
+     "days": 1260,
+     "first_day": "2021-12-07",
+     "last_day": "2026-12-14",
+     "sector_loading": 1.13132,
+     "source": "own_vasicek",
+     "tau2": 0.1,
+     "ticker": "FTDR",
+     "version": "m3q.beta.v3",
+     "weight_own": 0.977820965644921,
+     "why": null
+    },
+    "closure_erp": 0.057041404694322756,
+    "ke": 0.08946556772561681,
+    "loading_adjusted": 1.13132,
+    "rf": 0.049,
+    "version": "m3q.coe.v4"
+   },
+   "rate_band_verdicts": {
+    "high": "AVOID",
+    "low": "BUY"
+   },
    "reading": {
     "date": "2026-12-18T05:11:33Z",
     "model": "claude-haiku-5-5 via the Claude Code command line",
-    "reused": false,
+    "reused": true,
     "run_dir": "cache/m3m_haiku/runs/FTDR_20261218T051133Z_3b8c33bfcad7_1"
    },
    "release_truncated": [],
    "screener_commit": "cd3713f0b45de05557aade36a3a3a6097d8c1533",
-   "source": "screener list refresh",
+   "seed_base": {
+    "1000": 70.51253859814878,
+    "3000": 70.6262427245917
+   },
+   "seeds_agree": true,
+   "share_unit_note": null,
+   "source": "on request (method_changed)",
    "under_review": null,
-   "valued": false,
-   "verdict": "NO_CALL",
-   "verdict_depends_on_rate": null,
-   "verdict_reason": "the cloud read's valuation inputs did not pass the code's checks, even after one repair, so no value is given"
+   "upside": -0.1942293682066295,
+   "value_base": 70.56939066137025,
+   "value_bear": 53.511022527766656,
+   "value_bull": 94.89455275231728,
+   "value_per_filed_share": {
+    "base": 70.56939066137025,
+    "bear": 53.511022527766656,
+    "bull": 94.89455275231728
+   },
+   "valued": true,
+   "verdict": "AVOID",
+   "verdict_depends_on_rate": true,
+   "verdict_reason": "expected return -6.7 points a year against the required return over 3 years"
   },
   "GASS": {
    "alpha_pts": 39.167252728531,
@@ -15241,87 +15291,99 @@
    "verdict_reason": "too little filed history (fewer than 3 fiscal years, or no revenue in SEC's company facts)"
   },
   "RHP": {
-   "alpha_pts": -12.0976128565678,
+   "alpha_pts": -20.791390505786488,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-11-03T17:28:51.000Z",
     "accepted_utc": "2026-11-03T22:28:51Z",
     "accession": "0001104659-26-121837",
-    "decision_time": "2026-12-01T03:44:40Z",
+    "decision_time": "2026-12-18T07:10:14Z",
     "form": "10-Q",
     "period": "2026-09-30"
    },
-   "claims": 77,
-   "claims_supported": 72,
-   "date": "2026-12-01T03:44:40Z",
+   "claims": 123,
+   "claims_supported": 121,
+   "date": "2026-12-18T07:10:14Z",
    "decided": {
     "method": "decided.v1",
-    "version": "decided.v3.1 2026-11-20 WO_NC10a"
+    "version": "decided.v3.6 2026-12-17 DA3"
    },
-   "equity_value": 6138663879.540962,
+   "equity_value": 4645167329.652883,
    "family": "real_estate",
    "far_from_price": false,
    "filed_shares": 68989808.0,
    "flags": [
-    "The company completed the acquisition of the 1,592-room Grande Lakes Orlando Resort, which includes a JW Marriott and a Ritz-Carlton hotel. The cash flow statement shows 1,348,000 (table in thousands) for the purchase of business, net of cash acquired.",
-    "The company completed an underwritten public offering of about 5.9 million common shares at $117.00 per share, with proceeds used to fund the Grande Lakes Orlando acquisition.",
-    "The company completed a private placement of $700 million of 6.250% senior unsecured notes due 2035, with net proceeds used to fund the Grande Lakes Orlando acquisition."
+    "RHP completed the acquisition of the 1,592-room Grande Lakes Orlando Resort on September 1, 2026.",
+    "RHP sold about 5.9 million common shares at $117.00 each and placed $700 million of 6.250% senior notes to fund the Grande Lakes Orlando purchase.",
+    "RHP increased its revolving credit facility capacity from $700.0 million to $850.0 million, extended its maturity to 2030 and modified certain financial covenants."
    ],
    "in_code_book": false,
-   "ke": 0.08675255253618422,
+   "ke": 0.09079228641742863,
    "market_cap_at_publish": 8856911479,
-   "model": "claude-sonnet-5-5",
+   "model": "claude-haiku-5-5",
    "news_count": 1,
-   "news_read": {
-    "evidence_file": "RHP_20261201T034440Z.json",
-    "in_value": {
-     "inputs": [
-      "capex_to_revenue",
-      "fade_years"
-     ],
-     "runs": 2,
-     "runs_citing": 2,
-     "value_before": 84.87797163423721
-    },
-    "rows": 1,
-    "rows_left_out": 0,
-    "text_from": [
-     "article"
-    ],
-    "warnings": [
-     "b3a9bb51a4ad"
-    ]
-   },
    "no_value_reason": null,
    "pending_offer": null,
    "price_at_publish": 128.38,
    "qwen_book": null,
-   "rate_band_verdicts": null,
+   "rate": {
+    "beta": {
+     "beta_own": 0.7319330346242906,
+     "beta_se": 0.040705449127543765,
+     "beta_used": 0.7326658002443645,
+     "beta_used_unclamped": 0.7326658002443645,
+     "days": 1260,
+     "first_day": "2021-12-07",
+     "last_day": "2026-12-14",
+     "sector_loading": 0.7768900000000001,
+     "source": "own_vasicek",
+     "tau2": 0.1,
+     "ticker": "RHP",
+     "version": "m3q.beta.v3",
+     "weight_own": 0.9837007321568507,
+     "why": null
+    },
+    "closure_erp": 0.057041404694322756,
+    "ke": 0.09079228641742863,
+    "loading_adjusted": 0.7768900000000001,
+    "rf": 0.049,
+    "version": "m3q.coe.v4"
+   },
+   "rate_band_verdicts": {
+    "high": "AVOID",
+    "low": "AVOID"
+   },
+   "reading": {
+    "date": "2026-12-18T07:10:14Z",
+    "model": "claude-haiku-5-5 via the Claude Code command line",
+    "reused": false,
+    "run_dir": "cache/m3m_haiku/runs/RHP_20261218T071014Z_bea3d9b25068_1"
+   },
    "release_truncated": [
     "0001104659-26-121676"
    ],
-   "screener_commit": "5123646a14a3e688a8f3e08a6578b510beba4d85",
+   "screener_commit": "cd3713f0b45de05557aade36a3a3a6097d8c1533",
    "seed_base": {
-    "1000": 83.42860400782324,
-    "3000": 94.52996864224016
+    "1000": 66.5189830858939,
+    "3000": 68.14343921430681
    },
    "seeds_agree": true,
    "share_unit_note": null,
-   "source": "news warning (news:2026-11-25:b3a9bb51a4ad)",
+   "source": "on request (method_changed)",
    "under_review": null,
-   "upside": -0.3069069399535136,
-   "value_base": 88.9792863250317,
-   "value_bear": 71.23658898886332,
-   "value_bull": 111.21344557693496,
+   "upside": -0.47553192321423643,
+   "value_base": 67.33121115010036,
+   "value_bear": 52.099539463081925,
+   "value_bull": 85.52938248764147,
    "value_per_filed_share": {
-    "base": 88.9792863250317,
-    "bear": 71.23658898886332,
-    "bull": 111.21344557693496
+    "base": 67.33121115010036,
+    "bear": 52.099539463081925,
+    "bull": 85.52938248764147
    },
    "valued": true,
    "verdict": "AVOID",
-   "verdict_depends_on_rate": null,
-   "verdict_reason": "expected return -12.1 points a year against the required return over 3 years"
+   "verdict_depends_on_rate": false,
+   "verdict_reason": "expected return -20.8 points a year against the required return over 3 years"
   },
   "RLJ": {
    "alpha_pts": null,
@@ -20390,11 +20452,11 @@
    "verdict_reason": "an offer to acquire the company is announced and pending: the price follows the offer's terms, not the company's standalone value (on the value alone: BUY, expected return +28.4 points a year against the required return over 3 years)"
   }
  },
- "valued_count": 194,
+ "valued_count": 195,
  "verdict_counts": {
-  "AVOID": 93,
+  "AVOID": 94,
   "BUY": 70,
-  "NO_CALL": 112,
+  "NO_CALL": 111,
   "WATCH": 21
  },
  "verdict_rule": "Expected value = the bear, base and bull values weighted by the valuation's probabilities. BUY: its return over 3 years is 4 points a year or more above the required return, in both runs. WATCH: above zero. AVOID: zero or less. NO_CALL: not valued."
