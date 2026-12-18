@@ -1,495 +1,252 @@
 {
- "alpha_pts": -21.468081196329685,
+ "alpha_pts": null,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
- "claims": 61,
- "claims_supported": 57,
- "date": "2026-11-17T13:49:39Z",
- "decided": {
-  "flags": [
-   "run 1000: roe_outside_filed_record: roe.y1 0.9900 (filed 1.0669 to 35.5000)",
-   "run 1000: roe_outside_filed_record: roe.y2 0.9800 (filed 1.0669 to 35.5000)",
-   "run 1000: roe_outside_filed_record: roe.y3 0.9700 (filed 1.0669 to 35.5000)",
-   "run 1000: roe_outside_filed_record: roe.y4 0.9600 (filed 1.0669 to 35.5000)",
-   "run 1000: roe_outside_filed_record: roe.y5 0.9500 (filed 1.0669 to 35.5000)",
-   "run 1000: roe_outside_filed_record: long_run_roe 0.9000 (filed 1.0669 to 35.5000)",
-   "run 1000: base_year_not_representative",
-   "run 1000: confidence_low",
-   "run 1000: quotes_verified: 13 of 13",
-   "run 3000: roe_outside_filed_record: roe.y1 0.9900 (filed 1.0669 to 35.5000)",
-   "run 3000: roe_outside_filed_record: roe.y2 0.9900 (filed 1.0669 to 35.5000)",
-   "run 3000: roe_outside_filed_record: roe.y3 0.9800 (filed 1.0669 to 35.5000)",
-   "run 3000: roe_outside_filed_record: roe.y4 0.9600 (filed 1.0669 to 35.5000)",
-   "run 3000: roe_outside_filed_record: roe.y5 0.9400 (filed 1.0669 to 35.5000)",
-   "run 3000: roe_outside_filed_record: long_run_roe 0.8500 (filed 1.0669 to 35.5000)",
-   "run 3000: confidence_low",
-   "run 3000: quotes_verified: 11 of 11"
-  ],
-  "method": "decided.v1",
-  "old_defaults_inputs": "record_neutral_unavailable: rate_not_above_terminal_growth",
-  "route": "financial",
-  "run_gap": 0.032081444090728835,
-  "runs": {
-   "1000": {
-    "confidence": "low",
-    "diagnostics": {
-     "equity_value": 2994348533.942154,
-     "implied_pb": 13.517368783471486,
-     "seam_ratio": 1.023842391304348,
-     "tv_share": 0.35303264301351395
-    },
-    "flags": [
-     "roe_outside_filed_record: roe.y1 0.9900 (filed 1.0669 to 35.5000)",
-     "roe_outside_filed_record: roe.y2 0.9800 (filed 1.0669 to 35.5000)",
-     "roe_outside_filed_record: roe.y3 0.9700 (filed 1.0669 to 35.5000)",
-     "roe_outside_filed_record: roe.y4 0.9600 (filed 1.0669 to 35.5000)",
-     "roe_outside_filed_record: roe.y5 0.9500 (filed 1.0669 to 35.5000)",
-     "roe_outside_filed_record: long_run_roe 0.9000 (filed 1.0669 to 35.5000)",
-     "base_year_not_representative",
-     "confidence_low",
-     "quotes_verified: 13 of 13"
-    ],
-    "inputs": {
-     "book_growth": [
-      0.05,
-      0.02,
-      0.03,
-      0.03,
-      0.03
-     ],
-     "fade_years": 10,
-     "long_run_roe": 0.9,
-     "roe": [
-      0.99,
-      0.98,
-      0.97,
-      0.96,
-      0.95
-     ],
-     "terminal_growth": 0.035
-    },
-    "old_defaults_inputs": "record_neutral_unavailable: rate_not_above_terminal_growth",
-    "prior_read_claims": {
-     "dropped_unsupported": 4,
-     "kept": 57
-    },
-    "ranges": {
-     "book_growth_y3": [
-      -0.05,
-      0.1
-     ],
-     "long_run_roe": [
-      0.5,
-      0.99
-     ],
-     "terminal_growth": [
-      0.025,
-      0.045
-     ]
-    },
-    "reasons": {
-     "book_growth": {
-      "quotes": [
-       {
-        "id": "F3",
-        "quote": "Repurchases of common stock | (261) | (195)"
-       },
-       {
-        "id": "P6",
-        "quote": "We now expect to complete our current authorization in November."
-       },
-       {
-        "id": "P6",
-        "quote": "Company Announces New $1 Billion Share Repurchase Authorization"
-       }
-      ],
-      "quotes_given": 3,
-      "why": "Equity rose to $315M by September, but repurchases are running at about 80% of net income plus stock-based compensation. The current authorization is to be completed in November and a $1B authorization follows. Year 1 growth is therefore modest after fourth-quarter buybacks, and later growth is low as buybacks absorb most of the earnings."
-     },
-     "fade_years": {
-      "quotes": [
-       {
-        "id": "P1",
-        "quote": "76 percent of our revenue in 2025 was generated through existing customer renewals"
-       },
-       {
-        "id": "P6",
-        "quote": "Adjusted EBITDA(2) of $590 million to $600 million"
-       }
-      ],
-      "quotes_given": 2,
-      "why": "The business is a stable, recurring franchise, with 76% of revenue from renewals. Returns should fade gradually, not abruptly, toward the long-run level. Ten years is a middle choice given the leverage and competitive uncertainty."
-     },
-     "long_run_roe": {
-      "quotes": [
-       {
-        "id": "P1",
-        "quote": "Our business model generates strong Adjusted EBITDA margins and requires limited capital expenditures."
-       },
-       {
-        "id": "F1",
-        "quote": "Long-Term Debt | 1,125,000,000 | 1,144,000,000"
-       },
-       {
-        "id": "P4",
-        "quote": "unfavorable weather trends in 2026 as compared to 2025 resulted in a higher number of home warranty service requests per customer in the HVAC trade"
-       }
-      ],
-      "quotes_given": 3,
-      "why": "The model is capital-light, with limited capex and strong cash conversion, so returns on a small book stay very high. Over time, competition, claims inflation, weather and housing weakness should pull earnings per dollar of equity down. Leverage and equity that could drift near zero make this very uncertain, so the range is wide. The ceiling of 1 on this input is binding for the upper end."
-     },
-     "roe": {
-      "quotes": [
-       {
-        "id": "F2",
-        "quote": "Net Income | 116 | 106 | 283 | 253"
-       },
-       {
-        "id": "P3",
-        "quote": "approximately 14 percent, 44 percent, 41 percent and 1 percent of our net income"
-       },
-       {
-        "id": "REC",
-        "quote": "Base year (the last filed fiscal year): ended 2025-12-31; common equity at its end, which opens year 1, $242.0 million"
-       }
-      ],
-      "quotes_given": 3,
-      "why": "Nine-month 2026 net income was $283M, up from $253M. Fourth-quarter earnings are close to nil, because only 1% of 2025 net income came in the fourth quarter. Full-year 2026 net income is therefore about $290M, about 1.2x the $242M opening equity. The input range is capped below 1, so I use values just under 1 and let them drift lower for weather, claims and competition risk. The true year-1 estimate is above the cap, so these inputs understate it."
-     },
-     "terminal_growth": {
-      "quotes": [
-       {
-        "id": "P1",
-        "quote": "our compound annual revenue growth rate of seven percent from 2020 to 2025"
-       },
-       {
-        "id": "P4",
-        "quote": "Relatively unchanged existing home sales, driven by ongoing challenges in the real estate market, continue to constrain demand for home warranties."
-       }
-      ],
-      "quotes_given": 2,
-      "why": "Growth is anchored near nominal GDP. The company has grown revenue at 7% a year since 2020, helped by pricing and acquisitions. Existing home sales are flat and the market is mature and competitive, so I assume somewhat below that rate, near the long-run anchor."
-     }
-    },
-    "risks": [
-     {
-      "bear_value": 0.4,
-      "input_hit": "long_run_roe",
-      "risk": "Buybacks plus a weather- or inflation-driven claims shock push book equity toward zero or lower, or earnings fall, so return on equity is no longer meaningful or collapses."
-     },
-     {
-      "bear_value": 0.8,
-      "input_hit": "roe",
-      "risk": "Weak housing and heavier HVAC claims in a hot summer lower profits and put fiscal 2027 net income below plan."
-     },
-     {
-      "bear_value": -0.05,
-      "input_hit": "book_growth",
-      "risk": "Debt-funded buybacks or an earnings shortfall reduce book equity over the next few years."
-     }
-    ],
-    "route": "financial",
-    "scenarios": {
-     "bear": {
-      "book_growth": [
-       -0.03,
-       -0.06,
-       -0.05,
-       -0.05,
-       -0.05
-      ],
-      "long_run_roe": 0.5,
-      "terminal_growth": 0.025
-     },
-     "bull": {
-      "book_growth": [
-       0.12000000000000001,
-       0.09000000000000001,
-       0.1,
-       0.1,
-       0.1
-      ],
-      "long_run_roe": 0.99,
-      "terminal_growth": 0.045
-     }
-    },
-    "situation": {
-     "base_year_representative": "no",
-     "capital_constrained": "no",
-     "institution": "other",
-     "roe_position": "Frontdoor is a home-warranty and builder-warranty services company, not a bank or insurer. Its return on book equity is extremely high (1.07 in 2025) because buybacks have shrunk the equity base, not because profits are unusual. Treasury stock of $988M offsets retained earnings of $1,068M, leaving equity of $315M against about $283M of nine-month net income. The ratio is a leverage and buyback artefact. Underlying earnings are steady and growing, with 2026 net income likely near $290M. Fourth-quarter earnings are tiny because of seasonality.",
-     "why": "Nothing in the evidence shows regulatory capital limiting the company. The 2-10 HBW insurance-backed warranty unit does carry some regulatory capital (deferred reinsurance, unearned premium), but it is small against the group. Book equity growth is set by the payout choice: nearly all free cash flow goes to repurchases, with a new $1B authorization. The risk is that equity stays very small or near zero while debt of about $1.15B remains."
-    },
-    "value_at_old_defaults": null,
-    "values": {
-     "base": 43.90876839731678,
-     "bear": 22.771068323009377,
-     "bull": 78.40080267317092
-    }
-   },
-   "3000": {
-    "confidence": "low",
-    "diagnostics": {
-     "equity_value": 2899802101.899116,
-     "implied_pb": 13.09055841901314,
-     "seam_ratio": 1.0322962962962967,
-     "tv_share": 0.2904145870111102
-    },
-    "flags": [
-     "roe_outside_filed_record: roe.y1 0.9900 (filed 1.0669 to 35.5000)",
-     "roe_outside_filed_record: roe.y2 0.9900 (filed 1.0669 to 35.5000)",
-     "roe_outside_filed_record: roe.y3 0.9800 (filed 1.0669 to 35.5000)",
-     "roe_outside_filed_record: roe.y4 0.9600 (filed 1.0669 to 35.5000)",
-     "roe_outside_filed_record: roe.y5 0.9400 (filed 1.0669 to 35.5000)",
-     "roe_outside_filed_record: long_run_roe 0.8500 (filed 1.0669 to 35.5000)",
-     "confidence_low",
-     "quotes_verified: 11 of 11"
-    ],
-    "inputs": {
-     "book_growth": [
-      0.02,
-      0.03,
-      0.04,
-      0.04,
-      0.04
-     ],
-     "fade_years": 12,
-     "long_run_roe": 0.85,
-     "roe": [
-      0.99,
-      0.99,
-      0.98,
-      0.96,
-      0.94
-     ],
-     "terminal_growth": 0.03
-    },
-    "old_defaults_inputs": "record_neutral_unavailable: rate_not_above_terminal_growth",
-    "prior_read_claims": {
-     "dropped_unsupported": 4,
-     "kept": 57
-    },
-    "ranges": {
-     "book_growth_y3": [
-      0.0,
-      0.08
-     ],
-     "long_run_roe": [
-      0.6,
-      0.98
-     ],
-     "terminal_growth": [
-      0.02,
-      0.04
-     ]
-    },
-    "reasons": {
-     "book_growth": {
-      "quotes": [
-       {
-        "id": "P6",
-        "quote": "We now expect to complete our current authorization in November."
-       },
-       {
-        "id": "F3",
-        "quote": "Repurchases of common stock | (261) | (195)"
-       },
-       {
-        "id": "F1",
-        "quote": "Total Shareholders' Equity | 315,000,000 | 242,000,000"
-       }
-      ],
-      "quotes_given": 3,
-      "why": "Equity moved from $242 million to $315 million in nine months, but repurchases of $261 million nearly absorb earnings. The current authorization finishes in November, and a new $1 billion authorization follows, so book equity should grow only a few percent a year. Year 1 is about 2 percent, because Q4 buybacks will take back much of the nine-month increase."
-     },
-     "fade_years": {
-      "quotes": [
-       {
-        "id": "P3",
-        "quote": "approximately 14 percent, 44 percent, 41 percent and 1 percent of our net income"
-       }
-      ],
-      "quotes_given": 1,
-      "why": "The competitive position (leading nationwide provider, 17,000 contractor network, recurring renewals) supports a moderately long fade, but housing and claims-cost pressure argue against a permanent excess. Twelve years is a middle estimate. Earnings are concentrated in the summer quarters, which adds volatility around the path."
-     },
-     "long_run_roe": {
-      "quotes": [
-       {
-        "id": "P3",
-        "quote": "The home warranty category is highly competitive."
-       },
-       {
-        "id": "P6",
-        "quote": "Direct-to-consumer revenue declined 1%, due to lower realized price from our promotional pricing strategy"
-       }
-      ],
-      "quotes_given": 2,
-      "why": "A ROE near 1.0 comes from a capital-light business combined with aggressive buybacks, and I do not expect it to last forever. The market is highly competitive, there is promotional pricing pressure, and claims costs are inflating. I fade to about 0.85, still far above the 10.58 percent cost of equity, because the franchise is a scaled market leader with about 75 percent recurring renewals. The range is wide because the ratio depends on the capital structure chosen."
-     },
-     "roe": {
-      "quotes": [
-       {
-        "id": "F2",
-        "quote": "Net Income | 116 | 106 | 283 | 253"
-       },
-       {
-        "id": "P6",
-        "quote": "Adjusted EBITDA(2) of $590 million to $600 million"
-       },
-       {
-        "id": "REC",
-        "quote": "last 1.0669"
-       }
-      ],
-      "quotes_given": 3,
-      "why": "Year-1 income of about $290 million (nine months already $283 million, Q4 seasonally small) on opening equity of $242 million implies a ratio above 1, but the allowed range stops below 1, so I enter 0.99. Revenue, Adjusted EBITDA and EPS are all growing and guidance was raised. Weather, claims inflation and promotional pricing cap the upside, so I let it drift down slightly."
-     },
-     "terminal_growth": {
-      "quotes": [
-       {
-        "id": "P1",
-        "quote": "compound annual revenue growth rate of seven percent from 2020 to 2025"
-       },
-       {
-        "id": "P6",
-        "quote": "Revenue increased 6% to $655 million and was comprised of 3% from higher realized price and 3% from higher volume."
-       }
-      ],
-      "quotes_given": 2,
-      "why": "Revenue grew at a 7 percent CAGR from 2020 to 2025 and 6 percent in Q3 2026, with growth split between price and volume. Housing turnover is flat, which limits volume. A long-run growth rate of about 3 percent, slightly below the 3.75 percent anchor, reflects mature, price-led growth."
-     }
-    },
-    "risks": [
-     {
-      "bear_value": 0.8,
-      "input_hit": "roe",
-      "risk": "Adverse weather, tariff or parts inflation raises claims costs and cuts margins, while weak housing turnover and promotions limit pricing and volume."
-     },
-     {
-      "bear_value": 0.6,
-      "input_hit": "long_run_roe",
-      "risk": "Buybacks funded by debt, or earnings falling relative to equity, force a reset of capital structure, which would lower ROE through a higher equity base and higher interest costs."
-     },
-     {
-      "bear_value": 0.02,
-      "input_hit": "terminal_growth",
-      "risk": "Existing home sales stay weak and customer retention declines, so first-year sales no longer feed the renewal base."
-     }
-    ],
-    "route": "financial",
-    "scenarios": {
-     "bear": {
-      "book_growth": [
-       -0.02,
-       -0.010000000000000002,
-       0.0,
-       0.0,
-       0.0
-      ],
-      "long_run_roe": 0.6,
-      "terminal_growth": 0.02
-     },
-     "bull": {
-      "book_growth": [
-       0.06,
-       0.07,
-       0.08,
-       0.08,
-       0.08
-      ],
-      "long_run_roe": 0.98,
-      "terminal_growth": 0.04
-     }
-    },
-    "situation": {
-     "base_year_representative": "yes",
-     "capital_constrained": "no",
-     "institution": "other",
-     "roe_position": "Frontdoor is a home-warranty and builder-warranty services company, not a bank or insurer in the regulatory sense. Its return on opening common equity (1.07 in 2025) is very high because buybacks have pushed treasury stock to $988 million, which holds book equity at only $315 million at September 2026. The ratio reflects buyback policy as well as profitability. Earnings are real: nine-month 2026 net income was $283 million. Q4 is seasonally tiny, with about 1 percent of 2025 net income. The true ratio is likely at or just above 1.0. The checker caps return on equity below 1, so the inputs below sit at the top of the allowed range.",
-     "why": "No regulatory capital limit binds. The 2-10 HBW insurance-backed warranties carry some regulatory capital, but it is small. Book equity growth is limited by management's choice to return nearly all free cash flow through buybacks, with about $1.15 billion of debt outstanding. Equity should stay near $240-260 million while income to common is about $290-340 million, so the true ROE stays near or above 1.0. I enter values just under the cap and treat that as a downward bias."
-    },
-    "value_at_old_defaults": null,
-    "values": {
-     "base": 42.52235083759973,
-     "bear": 28.575938134555845,
-     "bull": 64.05320978553097
-    }
-   }
-  },
-  "situation_unclear": false,
-  "value_at_old_defaults": null,
-  "version": "decided.fin.v1 2026-11-18 WO_NC9b"
+ "based_on": {
+  "accepted": "2026-11-05T21:05:49.000Z",
+  "accepted_utc": "2026-11-06T02:05:49Z",
+  "accession": "0001727263-26-000022",
+  "decision_time": "2026-12-18T05:11:33Z",
+  "form": "10-Q",
+  "period": "2026-09-30"
  },
- "equity_value": 3219559191.50064,
+ "claims": 126,
+ "claims_supported": 123,
+ "date": "2026-12-18T05:11:33Z",
  "family": "financial",
- "far_from_price": false,
- "filed_shares": 74500000.0,
  "flags": [
-  "Frontdoor announced a new $1 Billion share repurchase authorization approved by its Board, saying the current authorization should be completed in November.",
-  "Frontdoor raised its full-year 2026 outlook to revenue of $2.205 billion to $2.215 billion and Adjusted EBITDA of $590 million to $600 million.",
-  "The Vice President, Chief Accounting Officer and Controller gave notice of her resignation, effective in September 2026. The company said it was not the result of any disagreement. The CFO took over principal accounting officer duties until a successor is appointed."
+  "The Board approved a new $1 billion share repurchase authorization on October 30, 2026, which the company announced on November 5, 2026.",
+  "The company raised its full-year 2026 outlook in its third-quarter 2026 earnings release.",
+  "Frontdoor completed the acquisition of all outstanding common stock of 2-10 HBW for aggregate cash consideration of $585 million."
  ],
  "in_code_book": false,
- "ke": 0.10578180622416283,
- "market_cap_at_publish": 5919399760,
- "model": "claude-sonnet-5-5",
+ "ke": null,
+ "model": "claude-haiku-5-5",
  "news": [],
- "no_value_reason": null,
+ "no_value_reason": "the cloud read's valuation inputs did not pass the code's checks, even after one repair, so no value is given",
  "pending_offer": null,
- "price_at_publish": 87.58,
  "qwen_book": null,
  "rate_band_verdicts": null,
- "screener_commit": "c11d60fc02dd794e7de6a1f1d58b97de3498a8a4",
- "seed_base": {
-  "1000": 43.90876839731678,
-  "3000": 42.52235083759973
+ "reading": {
+  "date": "2026-12-18T05:11:33Z",
+  "model": "claude-haiku-5-5 via the Claude Code command line",
+  "reused": false,
+  "run_dir": "cache/m3m_haiku/runs/FTDR_20261218T051133Z_3b8c33bfcad7_1"
  },
- "seeds_agree": true,
- "share_unit_note": null,
- "source": "valuation inputs decided by claude-sonnet-5-5 (new valuation method, 2026-11-18)",
+ "release_truncated": [],
+ "screener_commit": "cd3713f0b45de05557aade36a3a3a6097d8c1533",
+ "source": "screener list refresh",
  "tasks": {
   "business_model": [
    {
-    "basis": "Stated in the 10-K MD&A overview; the 29 comes from the same passage.",
-    "claim": "Frontdoor sells home warranties: annual service plans that cover repair or replacement of up to 29 home systems and appliances, with optional extras such as pools, spas and pumps.",
+    "basis": "Stated in P3 (plan terms) and P1 (repair guarantee and contractor completion).",
+    "claim": "Customers buy an annual home warranty service plan that covers repair or replacement of breakdowns in up to 29 home systems and appliances.",
     "facts": [
-     "P3"
+     "P3",
+     "P1"
     ],
     "quotes": [
-     "Frontdoor is the leading provider of home warranties and new home builder warranties in the United States, as measured by revenue"
+     "Our home warranty customers usually subscribe to an annual service plan agreement that covers the repair or replacement for breakdowns",
+     "coupled with the convenience of having repairs guaranteed by us and completed by experienced professionals whose quality levels are regularly monitored"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K and 10-Q MD&A.",
-    "claim": "Home warranty customers are homeowners. They are acquired through the real estate and direct-to-consumer channels, and most revenue comes from renewals: 76 percent in 2025 and 75 percent in the nine months of 2026.",
+    "basis": "Stated in P3.",
+    "claim": "Most revenue comes from home warranty contracts entered into with customers, which are typically annual contracts.",
     "facts": [
-     "P1",
-     "P3",
+     "P3"
+    ],
+    "quotes": [
+     "The majority of our revenue is generated from home warranty contracts entered into with our customers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3.",
+    "claim": "Revenue is recognized over time as services are performed, in proportion to the costs expected to be incurred under the contracts.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "We recognize revenue at the agreed upon contractual amount over time using the input method in proportion to the costs expected to be incurred in performing services under the contracts."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3.",
+    "claim": "Existing-customer renewals were 76 percent of total 2025 operating revenue.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "our total operating revenue included 76 percent of revenue derived from existing customer renewals"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P4.",
+    "claim": "Year to date to September 30, 2026, renewals were 75 percent of revenue and non-warranty and other revenue was 11 percent.",
+    "facts": [
      "P4"
     ],
     "quotes": [
-     "75 percent of revenue derived from existing customer renewals"
+     "For the nine months ended September 30, 2026, our total operating revenue included 75 percent of revenue derived from existing customer renewals",
+     "and 11 percent derived from the non-warranty and other revenue channels"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K Item 1 and MD&A footnote; the roughly $188 million is the company's own figure.",
-    "claim": "A second customer group is new home builders. The 2-10 HBW business offers builder-backed and insurance-backed warranties and had about 20,000 builder partners. It added roughly $188 million of 2025 revenue.",
+    "basis": "Stated in the P3 revenue table; the table gives its scale only in its heading.",
+    "claim": "Revenue is reported by customer channel: renewals, first-year real estate, first-year direct-to-consumer, and non-warranty and other.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Renewals | $1,587 | $1,437 | $150 | 10%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1; the mechanism follows P1's description of the channels.",
+    "claim": "New home warranty customers are acquired through real estate and direct-to-consumer channels.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "We acquire new customers for our home warranty business through two channels, real estate and DTC"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2.",
+    "claim": "Renewals depend on first-year sales from the real estate and direct-to-consumer channels and on customers' willingness to renew.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Sales in this channel are dependent upon the flow of sales from our first-year real estate and DTC channels"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1; the link to renewal is the company's own historical observation.",
+    "claim": "About 84 percent of home warranty customers are on a monthly auto-pay program, and auto-pay customers have historically been more likely to renew.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "approximately 84 percent of our home warranty customers are on a monthly auto-pay program",
+     "Auto-pay customers historically have been more likely to renew than non-auto-pay customers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1.",
+    "claim": "The company handles about 3.8 million service requests a year through about 17,000 independent contractor firms.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "we handle approximately 3.8 million home warranty service requests annually utilizing our nationwide network of approximately 17,000 qualified independent professional contractor firms"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1.",
+    "claim": "About 84 percent of 2025 home warranty service requests were completed by preferred contractors.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Our preferred contractor network completed approximately 84 percent of our home warranty service requests in 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1 (mechanism) and P3 (promotional price effect).",
+    "claim": "Plan prices in the renewal and direct-to-consumer channels are set by a dynamic pricing approach that uses company data.",
     "facts": [
      "P1",
      "P3"
     ],
     "quotes": [
-     "On December 19, 2024, we acquired 2-10 HBW, a leading provider of new home builder warranties and support services."
+     "We utilize dynamic pricing in our home warranty renewal and DTC channels",
+     "lower price realization resulting from our promotional strategies to drive incremental sales"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the Q3 earnings release and the 10-K.",
-    "claim": "The company also sells non-warranty services, mainly a New HVAC upgrade program and Moen smart water shut-off installation, mostly to its existing warranty customers. The 'Other' channel grew 32% in Q3 2026 to 78 (table in millions) from 59 (table in millions).",
+    "basis": "Stated in P3.",
+    "claim": "Revenue grew 14 percent to $2,093 million in 2025, from $1,843 million in 2024.",
     "facts": [
-     "P1",
+     "P3"
+    ],
+    "quotes": [
+     "Revenue increased 14 percent for the year ended December 31, 2025 compared to the year ended December 31, 2024.",
+     "We reported revenue of $2,093 million and $1,843 million for the years ended December 31, 2025 and 2024, respectively."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the P3 revenue footnote.",
+    "claim": "About $188 million of 2025 revenue came from the 2-10 HBW acquisition.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "includes approximately $188 million and $6 million, respectively, as a result of the 2-10 HBW Acquisition on December 19, 2024"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1.",
+    "claim": "New home builder warranties give builder members insurance cover against homeowner claims of structural failure for up to ten years after completion.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "we provide insurance coverage to protect against homeowner claims of structural failure up to ten years after completion of the home"
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Stated in P1; P6 also refers to reinsuring a large portion of builder risks.",
+    "claim": "Reinsurance spreads the risk of the builder-warranty business.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Our ability to diversify our risk through reinsurance further helps us to provide an attractive offering for builders."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3.",
+    "claim": "The 2-10 HBW acquisition, completed December 19, 2024, ended with $580 million of cash consideration paid.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Following the settlement of all contractual adjustments, the aggregate cash consideration paid was $580 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1.",
+    "claim": "Non-warranty services are sold mainly to existing warranty customers, through the company's website, its app and partners such as Moen.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Non-warranty services are marketed to our existing warranty customer base through our website and the American Home Shield app, as well as through strategic third-party partnerships, including Moen"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P6.",
+    "claim": "Other revenue rose 32% in the third quarter of 2026, mainly from the New HVAC upgrade program.",
+    "facts": [
      "P6"
     ],
     "quotes": [
@@ -498,11 +255,21 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the earnings release; the revenue figure matches the 10-Q income statement.",
-    "claim": "Revenue moves with price and volume. Q3 2026 revenue rose 6% to $655 million, split between higher realized price and higher volume.",
+    "basis": "Company outlook stated in P6; it is a forecast, not a result.",
+    "claim": "The 2026 outlook puts non-warranty and other revenue at $235 million to $240 million.",
     "facts": [
-     "P6",
-     "F2"
+     "P6"
+    ],
+    "quotes": [
+     "$235 million to $240 million in non-warranty and other revenue."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P6.",
+    "claim": "In the third quarter of 2026, revenue rose 6% to $655 million, with 3% from higher realized price and 3% from higher volume.",
+    "facts": [
+     "P6"
     ],
     "quotes": [
      "Revenue increased 6% to $655 million and was comprised of 3% from higher realized price and 3% from higher volume."
@@ -510,118 +277,184 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the earnings release channel table.",
-    "claim": "Renewals are the largest revenue line and their growth comes mainly from price. Q3 2026 renewal revenue was 479 (table in millions), up 4%, within total revenue of 655 (table in millions).",
+    "basis": "Company outlook stated in P6; it is a forecast, not a result.",
+    "claim": "The 2026 outlook assumes realized price up about 4% and volume up about 2%.",
     "facts": [
      "P6"
     ],
     "quotes": [
-     "Renewal revenue increased 4%, driven by higher realized price;"
+     "Realized price increase of approximately 4%.",
+     "Volume increase of approximately 2%."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-Q MD&A and the earnings release.",
-    "claim": "Volume is held back by the real estate market. Existing home sales were relatively unchanged in the first nine months of 2026, while the home warranty count still grew 1% to 2.14 million.",
+    "basis": "Company outlook stated in P6; it is a forecast, not a result.",
+    "claim": "The company expects 2026 revenue of $2.205 billion to $2.215 billion and Adjusted EBITDA of $590 million to $600 million.",
     "facts": [
-     "P4",
      "P6"
     ],
     "quotes": [
-     "Relatively unchanged existing home sales, driven by ongoing challenges in the real estate market, continue to constrain demand for home warranties."
+     "Revenue of $2.205 billion to $2.215 billion, approximately a 6% increase over full-year 2025.",
+     "Adjusted EBITDA(5) of $590 million to $600 million, and Adjusted EBITDA margin(5) of approximately 27%."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the MD&A; the figures come from the 10-Q income statement and the release.",
-    "claim": "The main costs are contract claims costs (contractor, parts and appliance costs), plus sales and marketing, customer service and corporate overhead. In Q3 2026 cost of services was 293 (table in millions) against 264 a year earlier, and gross margin was 55%.",
+    "basis": "Cost figures stated in P3; the link of cost of services to contract claims costs is stated in P3.",
+    "claim": "Cost of services rendered was $936 million in 2025, up from $852 million in 2024.",
     "facts": [
-     "P3",
-     "F2",
-     "P6"
+     "P3"
     ],
     "quotes": [
-     "Our operating expenses primarily include contract claims costs and expenses associated with sales and marketing, customer service and general corporate overhead."
+     "We reported cost of services rendered of $936 million and $852 million for the years ended December 31, 2025 and 2024, respectively."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the earnings release and the MD&A seasonality text.",
-    "claim": "Weather and seasonality drive claims. Summer HVAC work orders raise costs, and Q3 2026 included about $9 million of unfavorable HVAC weather.",
+    "basis": "Stated in P4.",
+    "claim": "Unfavorable 2026 weather raised service requests and contract claims costs in the HVAC trade.",
     "facts": [
-     "P3",
-     "P6"
-    ],
-    "quotes": [
-     "A higher number of service requests per member, primarily due to approximately $9 million of unfavorable weather in the HVAC trade;"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-Q MD&A and the 10-K risk factors.",
-    "claim": "Inflation and tariffs raise the cost of parts, equipment and labor. Management says the company has adjusted pricing in response and may not be able to pass all cost increases through.",
-    "facts": [
-     "P2",
      "P4"
     ],
     "quotes": [
-     "Our labor, parts and equipment costs continue to be impacted by inflation and geopolitical issues."
+     "unfavorable weather trends in 2026 as compared to 2025 resulted in a higher number of home warranty service requests per customer in the HVAC trade, which impacted contract claims costs."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K.",
-    "claim": "Repairs are delivered through a network of about 17,000 independent contractor firms, and preferred contractors complete most requests (about 84 percent in 2025). The company says preferred contractors are its most cost-effective providers.",
+    "basis": "Stated in P6.",
+    "claim": "In the third quarter of 2026, contract claims costs rose $7 million excluding the revenue-linked part, with about $9 million from unfavorable HVAC weather.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Contract claims costs(4) increased $7 million, excluding the impact of claims costs related to the change in revenue.",
+     "A higher number of service requests per member, primarily due to approximately $9 million of unfavorable weather in the HVAC trade"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P6.",
+    "claim": "Sales and marketing costs rose $4 million in the third quarter of 2026, mainly to grow the direct-to-consumer channel.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "$4 million of higher sales and marketing costs, primarily due to increased marketing investments to drive direct-to-consumer channel growth."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3.",
+    "claim": "Home warranty claims take about three months to settle on average, and claim accruals are estimated with actuarial projections.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Home warranty claims take approximately three months to settle, on average",
+     "Accruals for home warranty claims are made using internal actuarial projections"
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Stated in P3.",
+    "claim": "Summer HVAC work orders drive seasonality; in 2025 the second and third quarters carried 44 percent and 41 percent of net income.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Seasonal fluctuations are primarily driven by a higher number of HVAC work orders with respect to our home warranty business in the summer months.",
+     "approximately 14 percent, 44 percent, 41 percent and 1 percent of our net income"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P6.",
+    "claim": "Year to date to September 30, 2026, operating cash flow was $318 million and free cash flow was $298 million.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Net cash provided from operating activities was $318 million for the nine months ended September 30, 2026",
+     "Free Cash Flow(2) was $298 million for the nine months ended September 30, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1; this is the company's own characterisation.",
+    "claim": "The company describes its model as capital-light, with strong Adjusted EBITDA margins and limited capital expenditures.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "Our preferred contractor network completed approximately 84 percent of our home warranty service requests in 2025."
+     "Our business model generates strong Adjusted EBITDA margins and requires limited capital expenditures."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K, the cash flow statement and the release; the capital-light label is the company's own.",
-    "claim": "The business needs little capital spending and converts earnings to cash, which funds heavy share repurchases. Nine-month operating cash flow was 318 (table in millions), Free Cash Flow was 298 (table in millions), and repurchases of common stock were 261 (table in millions).",
+    "basis": "Stated in P1 and P3; Adjusted EBITDA is a non-GAAP measure as stated in P3.",
+    "claim": "Adjusted EBITDA is the company's main performance measure, and it was $553 million in 2025.",
     "facts": [
      "P1",
-     "F3",
+     "P3"
+    ],
+    "quotes": [
+     "We evaluate our operating and financial performance primarily based on Adjusted EBITDA",
+     "For the year ended December 31, 2025, we generated revenue, net income and Adjusted EBITDA of $2,093 million, $255 million and $553 million, respectively."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the P6 key business metrics table.",
+    "claim": "Customer retention rate was 79.7% as of September 30, 2026.",
+    "facts": [
      "P6"
     ],
     "quotes": [
-     "Our business model generates strong Adjusted EBITDA margins and requires limited capital expenditures."
+     "Customer retention rate | 79.7% | 79.4%"
     ],
     "support": "supported"
    }
   ],
   "competitive_position": [
    {
-    "basis": "Stated in the cited item (company self-description).",
-    "claim": "The company describes itself as the leading U.S. provider of home warranties and new home builder warranties by revenue, and reported about 2.1 million active home warranties at the latest fiscal year-end.",
+    "basis": "Stated in the cited item as the company's own description.",
+    "claim": "The company describes itself as the leading provider of home warranties and new home builder warranties in the United States, measured by revenue.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "Frontdoor is the leading provider of home warranties and new home builder warranties in the United States, as measured by revenue, and operates under the American Home Shield, HSA, OneGuard, Landmark and 2-10 HBW brands."
+     "Frontdoor is the leading provider of home warranties and new home builder warranties in the United States, as measured by revenue"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the cited item; the retention and cost benefit is management's belief.",
-    "claim": "A large independent contractor network, about 17,000 firms of which about 4,200 are preferred, is presented as a scale and cost advantage. Preferred contractors completed 84 percent of home warranty service requests.",
+    "basis": "Stated in the cited item as a company estimate.",
+    "claim": "The company estimates the home warranty category at over $4 billion in annual revenue.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "Our preferred contractor network completed approximately 84 percent of our home warranty service requests in 2025."
+     "The home warranty category is currently estimated to represent over $4 billion in annual revenue."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the cited items.",
-    "claim": "Most revenue is recurring: renewals were 76 percent of revenue in the last fiscal year and 75 percent in the first nine months of 2026, which the company says drives predictability.",
+    "basis": "Figure stated in the cited item; the mechanism is inferred from the annual-plan description in the same item.",
+    "claim": "Existing customer renewals generated 76 percent of 2025 revenue, which the company says was in line with historical averages.",
     "facts": [
-     "P1",
+     "P1"
+    ],
+    "quotes": [
+     "76 percent of our revenue in 2025 was generated through existing customer renewals"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item.",
+    "claim": "For the nine months to September 30, 2026, existing customer renewals were 75 percent of revenue.",
+    "facts": [
      "P4"
     ],
     "quotes": [
@@ -630,11 +463,66 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the cited items.",
-    "claim": "Third-quarter revenue rose 6% to $655 million, split between 3% from higher realized price and 3% from higher volume, with a gross profit margin of 55%.",
+    "basis": "Stated in the cited item; the date of the 84 percent figure is not separately stated.",
+    "claim": "About 84 percent of home warranty customers are on a monthly auto-pay program, which the company says supports renewal.",
     "facts": [
-     "P6",
-     "F2"
+     "P1"
+    ],
+    "quotes": [
+     "approximately 84 percent of our home warranty customers are on a monthly auto-pay program",
+     "Auto-pay customers historically have been more likely to renew than non-auto-pay customers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item.",
+    "claim": "The company maintains a nationwide network of about 17,000 independent professional contractor firms.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "We maintain and manage a nationwide network of approximately 17,000 independent professional contractor firms in a wide range of trades and with diverse skills and capabilities."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item.",
+    "claim": "The company had approximately 4,200 preferred contractors as of December 31, 2025.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "As of December 31, 2025, we had approximately 4,200 preferred contractors."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item; the link to retention and cost is the company's stated belief.",
+    "claim": "Preferred contractors completed about 84 percent of home warranty service requests in 2025.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Our preferred contractor network completed approximately 84 percent of our home warranty service requests in 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The company's own assertion in the cited item.",
+    "claim": "The company says it enjoys industry-leading brand awareness.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "we enjoy industry-leading brand awareness"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item (earnings release).",
+    "claim": "Third-quarter 2026 revenue rose 6% to $655 million, with 3% from higher realized price and 3% from higher volume.",
+    "facts": [
+     "P6"
     ],
     "quotes": [
      "Revenue increased 6% to $655 million and was comprised of 3% from higher realized price and 3% from higher volume."
@@ -642,530 +530,596 @@
     "support": "supported"
    },
    {
-    "basis": "Inferred from the income statement lines and the release table.",
-    "claim": "Third-quarter gross profit grew 3%, slower than the 6% revenue growth, because cost of services rose from 264 (table in millions) to 293 (table in millions).",
+    "basis": "Stated in the cited item (earnings release).",
+    "claim": "The number of home warranties grew 1% to 2.14 million in the third quarter of 2026.",
     "facts": [
-     "F2",
      "P6"
     ],
     "quotes": [
-     "Gross Profit | 362 | 353 | 3%"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the cited items.",
-    "claim": "The warranty base was roughly flat at the last fiscal year-end, with retention down slightly, but grew 1% to 2.14 million by the third quarter of 2026.",
-    "facts": [
-     "P3",
-     "P6"
-    ],
-    "quotes": [
-     "The decline in the number of home warranties as of December 31, 2025 was primarily driven by the challenging real estate market.",
      "Number of home warranties grew 1% to 2.14 million"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the cited item; the link to competitive pressure is inferred.",
-    "claim": "Direct-to-consumer revenue declined 1% in the third quarter because of lower realized price from the promotional pricing strategy, partly offset by volume. This points to pricing concessions to win new members.",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "Direct-to-consumer revenue declined 1%, due to lower realized price from our promotional pricing strategy that was partially offset by higher volume from growth in the number of new home warranty members"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the cited item.",
-    "claim": "Non-warranty and other revenue is a growing diversification area, up 32% in the third quarter to 78 (table in millions) from 59 (table in millions), primarily due to the New HVAC upgrade program.",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "Other revenue increased 32%, primarily due to the New HVAC upgrade program"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the cited items (P1 for the figures; the competition point is in P3).",
-    "claim": "The new home builder warranty business gives the company a second franchise: the company states roughly one in six new homes built in the U.S. is covered, with about 20,000 builder partners.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "From January to October 2025, approximately one in six new homes built in the U.S. are covered by a 2-10 HBW new home builder warranty."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the cited items.",
-    "claim": "Nine-month cash generation was strong relative to capital needs, with Free Cash Flow of $298 million and $259 million of share repurchases. This supports the company's description of a capital-light model.",
+    "basis": "Figures stated in the cited key-metrics table; the rolling 12-month basis is stated in the 10-K.",
+    "claim": "Customer retention rate was 79.7% as of September 30, 2026, compared with 79.4% a year earlier.",
     "facts": [
      "P6",
-     "F3"
+     "P3"
     ],
     "quotes": [
-     "Our capital-light business continued to generate strong cash flows and enabled us to accelerate share repurchases in the third-quarter."
+     "Customer retention rate | 79.7% | 79.4%",
+     "Customer retention rate is presented on a rolling 12-month basis in order to avoid seasonal anomalies."
     ],
     "support": "supported"
    },
    {
-    "basis": "Balance sheet figures are stated; the risk framing is from the 10-K risk factor grouping.",
-    "claim": "Leverage is a named risk. The balance sheet shows long-term debt of 1,125,000,000 against cash of 581,000,000 and total shareholders' equity of 315,000,000 (USD per statement heading), and the 10-K groups risks around significant indebtedness.",
+    "basis": "Stated in the cited item; free cash flow is a company-defined non-GAAP measure.",
+    "claim": "Operating cash flow was $318 million and free cash flow was $298 million for the nine months to September 30, 2026.",
     "facts": [
-     "F1",
+     "P6"
+    ],
+    "quotes": [
+     "Net cash provided from operating activities was $318 million for the nine months ended September 30, 2026",
+     "Free Cash Flow(2) was $298 million for the nine months ended September 30, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The company's own description in the cited items.",
+    "claim": "The company describes its business model as capital-light, with strong margins and limited capital expenditures.",
+    "facts": [
+     "P1",
+     "P6"
+    ],
+    "quotes": [
+     "Our business model generates strong Adjusted EBITDA margins and requires limited capital expenditures.",
+     "Our capital-light business continued to generate strong cash flows"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item (earnings release).",
+    "claim": "Gross profit margin was 55% in the third quarter of 2026.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Gross profit margin of 55%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item as a risk factor.",
+    "claim": "The company states that it operates in a highly competitive industry, where competition could reduce demand and add pricing pressure.",
+    "facts": [
      "P2"
     ],
     "quotes": [
-     "risks related to our significant indebtedness"
+     "We operate in a highly competitive industry.",
+     "Changes in the sources and intensity of competition in the industry in which we operate may impact the demand for our services and may also result in additional pricing pressure."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the cited items.",
-    "claim": "Competition is a named threat: the company says its industry is highly competitive, and competitors may bring pricing pressure and lower local cost structures.",
+    "basis": "Stated in the cited item as a risk factor.",
+    "claim": "Regional and local competitors may have lower labor, benefits and overhead costs than the company.",
     "facts": [
-     "P2",
-     "P4"
+     "P2"
     ],
     "quotes": [
-     "Changes in the sources and intensity of competition in the industry in which we operate may impact the demand for our services and may also result in additional pricing pressure.",
      "Regional and local competitors operating in a limited geographic area may have lower labor, employee benefits and overhead costs than us."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the cited items.",
-    "claim": "A weak real estate market is a named demand constraint: existing home sales remained relatively unchanged in the first nine months of 2026, which the company says constrains home warranty demand.",
+    "basis": "Stated in the cited item.",
+    "claim": "The company's new home builder warranty business faces competition from other builder warranty providers and from builders that self-insure.",
     "facts": [
-     "P4",
-     "P2"
+     "P3"
     ],
     "quotes": [
+     "Our new home builder warranty business faces competition from other providers of new home builder warranties and builders that self-insure."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited items.",
+    "claim": "Demand for home warranties depends on existing home sales, which the company reports as relatively unchanged and still constraining demand in 2026.",
+    "facts": [
+     "P2",
+     "P4"
+    ],
+    "quotes": [
+     "Demand for our home warranty services is affected by existing home sales, as our services are frequently purchased in connection with real estate transactions.",
      "Relatively unchanged existing home sales, driven by ongoing challenges in the real estate market, continue to constrain demand for home warranties."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the cited item.",
-    "claim": "Claims cost is exposed to weather: in the third quarter, a higher number of service requests per member included about $9 million of unfavorable HVAC weather, and contract claims costs rose $7 million excluding revenue-related claims costs.",
+    "basis": "Stated in the cited item as a risk factor.",
+    "claim": "The company has had to raise marketing spending over time to attract and retain customers and sustain growth.",
     "facts": [
-     "P6",
+     "P2"
+    ],
+    "quotes": [
+     "Historically, we have had to increase marketing expenditures over time to attract and retain customers and professional contractors and sustain growth."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item as a risk; the effect is described as possible.",
+    "claim": "The company names generative AI search platforms as a possible threat to the effectiveness of its paid and free search traffic.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "generative artificial intelligence powered search platforms, could adversely affect our paid search engine marketing efforts and free search engine traffic"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item (earnings release).",
+    "claim": "Direct-to-consumer revenue fell 1% in the third quarter of 2026, which the company attributes to lower realized price from promotional pricing.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Direct-to-consumer revenue declined 1%, due to lower realized price from our promotional pricing strategy"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item as a risk factor.",
+    "claim": "Promotional discounts may become more costly or be offered more often over time to win and keep customers.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "These efforts may become more costly or be offered at increasing frequency over time."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item as a risk factor.",
+    "claim": "Part of the non-warranty growth depends on the Moen partnership and on home insurers' support, which the company does not control.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "changes in home insurers' support for installation of water shut-off valves, all of which are beyond our control"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item as a risk factor.",
+    "claim": "The company depends on a third-party contractor network whose members are independent and not controlled by the company.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "these third-party contractors are independent parties that we do not control"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item.",
+    "claim": "Labor, parts and equipment costs continue to be affected by inflation and geopolitical issues.",
+    "facts": [
      "P4"
     ],
     "quotes": [
-     "primarily due to approximately $9 million of unfavorable weather in the HVAC trade"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the cited items.",
-    "claim": "Input costs, inflation and tariffs are a named margin threat, since parts and equipment costs continue to rise.",
-    "facts": [
-     "P4",
-     "P2"
-    ],
-    "quotes": [
-     "Our labor, parts and equipment costs continue to be impacted by inflation and geopolitical issues.",
-     "Further tariffs or countermeasures may increase our costs, decrease our margins or reduce the competitiveness of our products and services."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the cited item.",
-    "claim": "Dependence on independent contractors is a named threat: the company does not control them, and the preferred network is concentrated.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "However, these third-party contractors are independent parties that we do not control"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the cited item.",
-    "claim": "Customer acquisition relies on partners the company does not control: real estate brokers and agents for the real estate channel, and Moen and home insurers for the water shut-off program.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "These brokers and agents are independent parties that we do not control, and we cannot guarantee that our strategic partnership arrangements with them will continue at current levels or at all.",
-     "The success of this opportunity depends in part on Moen\u2019s marketing of their product and support of this program by home insurers."
+     "Our labor, parts and equipment costs continue to be impacted by inflation and geopolitical issues."
     ],
     "support": "supported"
    }
   ],
   "financial_health": [
    {
-    "basis": "Stated in the balance sheet (F1); the comparison is read directly from the printed lines.",
-    "claim": "Liquidity is comfortable on the balance sheet: cash was 581,000,000 dollars at September 30, 2026 (566,000,000 at year-end 2025), and total current assets of 724,000,000 exceeded total current liabilities of 414,000,000.",
+    "basis": "Stated in the 10-Q balance sheet (F1), in whole dollars as printed.",
+    "claim": "Cash and cash equivalents were $ 581,000,000 at September 30, 2026, up from $ 566,000,000 at December 31, 2025.",
     "facts": [
      "F1"
     ],
-    "quotes": [],
+    "quotes": [
+     "Cash and cash equivalents | $ 581,000,000 | $ 566,000,000"
+    ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the balance sheet (F1); the interpretation of equity is inferred from the treasury stock line.",
-    "claim": "Leverage is notable relative to equity: long-term debt was 1,125,000,000 dollars plus a current portion of 29,000,000, against total shareholders' equity of only 315,000,000 (242,000,000 at year-end 2025).",
+    "basis": "Stated by the company in its Q3 2026 earnings release (P6).",
+    "claim": "Of the $581 million of cash at September 30, 2026, $151 million is restricted net assets and $430 million is Unrestricted Cash.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Cash as of September 30, 2026 was $581 million and was comprised of $151 million of restricted net assets and $430 million of Unrestricted Cash.",
+     "We define \u201cUnrestricted Cash\u201d as cash not subject to third-party restrictions."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q balance sheet (F1); the comparison is direct.",
+    "claim": "Total current assets of 724,000,000 exceed total current liabilities of 414,000,000 at September 30, 2026.",
     "facts": [
      "F1"
     ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the income statement (F2) and the 10-Q MD&A overview (P4); the coverage reading is inferred.",
-    "claim": "Debt service looks well covered by operating earnings: nine-month interest expense was 57 (table in millions) against income before income taxes of 372 and Adjusted EBITDA of 528 million.",
-    "facts": [
-     "F2",
-     "P4"
-    ],
-    "quotes": [],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "Stated in the cash flow statement (F3) and the release (P6).",
-    "claim": "Cash generation is steady: nine-month net cash from operating activities was 318 (table in millions) versus 315 a year earlier, and Free Cash Flow was 298 versus 296 after property additions of 20.",
-    "facts": [
-     "F3",
-     "P6"
-    ],
     "quotes": [
-     "Generated $318 million of Operating Cash Flow and $298 million of Free Cash Flow(2)"
+     "Total Current Assets | 724,000,000 | 624,000,000",
+     "Total Current Liabilities | 414,000,000 | 402,000,000"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in F3 and P6; the link to contract assets is inferred.",
-    "claim": "Quality of cash generation is mixed: operating cash flow of 318 (table in millions) exceeded net income of 283, helped by non-cash items such as depreciation and amortization of 61 and stock-based compensation of 31. Working capital absorbed cash, with prepaid expenses and other current assets at (88).",
+    "basis": "Stated in the 10-Q balance sheet (F1).",
+    "claim": "Long-term debt was 1,125,000,000 at September 30, 2026, down from 1,144,000,000 at December 31, 2025.",
     "facts": [
-     "F3",
-     "P6"
+     "F1"
     ],
     "quotes": [
-     "partially offset by $74 million in cash used for working capital"
+     "Long-Term Debt | 1,125,000,000 | 1,144,000,000"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in F3 and P6; the allocation reading is inferred.",
-    "claim": "Most free cash flow is going to share repurchases, not debt reduction: nine-month repurchases of common stock were (261) (table in millions) versus (195) a year earlier, and debt repayments were (22). Financing used (281) in total and cash still rose by 15.",
+    "basis": "Stated in the 10-Q balance sheet (F1). Any ratio would be a computation not made here.",
+    "claim": "At September 30, 2026, long-term debt of 1,125,000,000 sits against total shareholders' equity of 315,000,000.",
     "facts": [
-     "F3",
-     "P6"
+     "F1"
     ],
     "quotes": [
-     "We now expect to complete our current authorization in November."
+     "Long-Term Debt | 1,125,000,000 | 1,144,000,000",
+     "Total Shareholders' Equity | 315,000,000 | 242,000,000"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated for the amounts (F1, F3, P6); the funding reading is inferred.",
-    "claim": "Near-term debt falling due is small: the current portion of long-term debt was 29,000,000 dollars, and scheduled debt payments were 22 million in the nine months. These were met from operating cash flow, with cash of 581,000,000 on hand.",
+    "basis": "Stated in the forward-looking statements of the Q3 2026 earnings release (P6).",
+    "claim": "The company names the effects of its significant indebtedness among the risks that could make its results differ from its forward-looking statements.",
     "facts": [
-     "F1",
-     "F3",
      "P6"
     ],
     "quotes": [
-     "$22 million of scheduled debt payments"
+     "the effects of our significant indebtedness, our ability to incur additional debt and the limitations contained in the agreements governing such indebtedness"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 2025 10-K Item 7 (P3).",
+    "claim": "The company entered into an amendment to its Credit Agreement, effective December 19, 2024, as part of its home builder warranty acquisition.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "As a part of the 2-10 HBW Acquisition, we entered into an amendment to our Credit Agreement, which became effective on December 19, 2024."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Q3 2026 release (P6) and matching the 10-Q cash flow statement (F3).",
+    "claim": "Net cash provided from operating activities was $318 million in the nine months ended September 30, 2026.",
+    "facts": [
+     "P6",
+     "F3"
+    ],
+    "quotes": [
+     "Net cash provided from operating activities was $318 million for the nine months ended September 30, 2026 and was comprised of $393 million in earnings adjusted for non-cash charges, partially offset by $74 million in cash used for working capital."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated by the company in P6.",
+    "claim": "In the nine months ended September 30, 2026, $393 million of earnings adjusted for non-cash charges was partly offset by $74 million of cash used for working capital.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Net cash provided from operating activities was $318 million for the nine months ended September 30, 2026 and was comprised of $393 million in earnings adjusted for non-cash charges, partially offset by $74 million in cash used for working capital."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q cash flow statement (F3); the 'largest outflow' comparison is across the lines shown.",
+    "claim": "In the nine months ended September 30, 2026, the change in prepaid expenses and other current assets was (88) (table in millions), the largest working-capital outflow in the cash flow statement.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Prepaid expenses and other current assets | (88) | (79)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated by the company in the non-GAAP reconciliation of P6.",
+    "claim": "Free Cash Flow was $298 million in the nine months ended September 30, 2026.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Free Cash Flow(2) was $298 million for the nine months ended September 30, 2026.",
+     "We define \u201cFree Cash Flow\u201d as net cash provided from operating activities less property additions."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated as outlook in the Q3 2026 earnings release (P6).",
+    "claim": "The company expects capital expenditures of approximately $30 million for full-year 2026.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Capital expenditures of approximately $30 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated by the company in P6.",
+    "claim": "In the nine months ended September 30, 2026, net cash used for financing activities was $281 million, mainly $259 million of share repurchases.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Net cash used for financing activities was $281 million for the nine months ended September 30, 2026 and was primarily comprised of $259 million of share repurchases (excluding taxes and fees) and $22 million of scheduled debt payments."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated by the company in P6, described as scheduled.",
+    "claim": "Scheduled debt payments were $22 million in the nine months ended September 30, 2026.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Net cash used for financing activities was $281 million for the nine months ended September 30, 2026 and was primarily comprised of $259 million of share repurchases (excluding taxes and fees) and $22 million of scheduled debt payments."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated by the company in P6.",
+    "claim": "The company expects to complete its existing $650 million share repurchase authorization in November 2026, ahead of schedule.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "The company expects to complete the existing 3-year, $650 million share repurchase authorization in November 2026, nearly one year ahead of schedule."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated by the company in P6.",
+    "claim": "On October 30, 2026, Frontdoor's board approved a new $1 billion share repurchase authorization, beginning in November 2026.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Additionally, on October 30, 2026, Frontdoor\u2019s Board of Directors approved a new, 3-year, $1 billion share repurchase authorization, beginning in November 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred by comparing two stated figures; the release does not link them.",
+    "claim": "Unrestricted Cash of $430 million at September 30, 2026 is larger than the current portion of long-term debt of 29,000,000.",
+    "facts": [
+     "P6",
+     "F1"
+    ],
+    "quotes": [
+     "Cash as of September 30, 2026 was $581 million and was comprised of $151 million of restricted net assets and $430 million of Unrestricted Cash.",
+     "Current portion of long-term debt | 29,000,000 | 29,000,000"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The line label 'Current portion of long-term debt' is stated; its timing is inferred from that label, not stated in the packet.",
+    "claim": "The balance sheet classes 29,000,000 of long-term debt as a current liability at September 30, 2026.",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Current portion of long-term debt | 29,000,000 | 29,000,000"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q balance sheet (F1).",
+    "claim": "Contract assets of 85,000,000 appear at September 30, 2026, against 0 at December 31, 2025.",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Contract assets | 85,000,000 | 0"
     ],
     "support": "supported"
    }
   ],
   "growth_thesis": [
    {
-    "basis": "Stated in the 8-K earnings release.",
-    "claim": "Third-quarter 2026 revenue grew 6% to $655 million, split evenly between higher realized price (3%) and higher volume (3%). Growth therefore has two legs rather than price alone.",
+    "basis": "Stated in the company release (P6). The revenue total matches the 10-Q income statement (F2). The pricing mechanism is described in the 10-K business section (P1).",
+    "claim": "Revenue rose 6% to $655 million in the third quarter, with 3% from higher realized price and 3% from higher volume.",
     "facts": [
      "P6",
+     "P1",
      "F2"
     ],
     "quotes": [
-     "Revenue increased 6% to $655 million and was comprised of 3% from higher realized price and 3% from higher volume."
+     "Revenue increased 6% to $655 million and was comprised of 3% from higher realized price and 3% from higher volume.",
+     "We utilize dynamic pricing in our home warranty renewal and DTC channels, which allows us to leverage our proprietary data platform to adjust our plan prices based on factors such as the strength of our independent contractor network or characteristics of homes in a market."
     ],
     "support": "supported"
    },
    {
-    "basis": "Renewal growth and share of revenue are stated in the cited items. The condition on customer acceptance of price is inferred from the risk-factor text.",
-    "claim": "Renewal pricing is the largest growth driver. Renewal revenue rose 4% to $479 (table in millions) from $461 (table in millions) on higher realized price. For this to continue, customers must keep accepting higher renewal prices and renewing. Renewals were 76 percent of 2025 revenue.",
+    "basis": "Inferred from the 10-K risk factor (P2) that ineffective pricing could reduce demand.",
+    "claim": "For price to keep driving renewal revenue, renewal customers must keep accepting the higher plan prices the company sets.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "To the extent our pricing strategies are ineffective, demand for our services may suffer."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company release (P6). The channel mechanism is stated in the 10-K risk factors (P2).",
+    "claim": "The number of home warranties grew 1% to 2.14 million, and real estate revenue rose 3% on higher volume.",
+    "facts": [
+     "P6",
+     "P2"
+    ],
+    "quotes": [
+     "Number of home warranties grew 1% to 2.14 million",
+     "Real estate revenue increased 3%, due to higher volume;",
+     "A significant percentage of our sales is generated through our first-year real estate and DTC home warranty acquisition channels, which feed our renewal channel."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A (P4) and the 10-K risk factors (P2). The condition itself is inferred from these.",
+    "claim": "For the warranty count to keep rising, first-year real estate and direct-to-consumer sales must keep feeding the renewal base, which depends on existing home sales recovering.",
+    "facts": [
+     "P2",
+     "P4"
+    ],
+    "quotes": [
+     "A significant percentage of our sales is generated through our first-year real estate and DTC home warranty acquisition channels, which feed our renewal channel.",
+     "Relatively unchanged existing home sales, driven by ongoing challenges in the real estate market, continue to constrain demand for home warranties."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company release (P6) and the 10-K business section (P1).",
+    "claim": "Other revenue rose 32% in the third quarter, led by the New HVAC upgrade program, and the company guides non-warranty and other revenue to $235 million to $240 million for 2026.",
     "facts": [
      "P6",
      "P1"
     ],
     "quotes": [
-     "Renewal revenue increased 4%, driven by higher realized price;",
-     "76 percent of our revenue in 2025 was generated through existing customer renewals, which was in line with historical averages, driving consistency and predictability in our revenues."
+     "Other revenue increased 32%, primarily due to the New HVAC upgrade program.",
+     "$235 million to $240 million in non-warranty and other revenue.",
+     "Non-warranty services are marketed to our existing warranty customer base through our website and the American Home Shield app, as well as through strategic third-party partnerships, including Moen, enabling incremental revenue opportunities beyond traditional warranty coverage."
     ],
     "support": "supported"
    },
    {
-    "basis": "Retention and the warranty count are stated; the link to future renewals is inferred from the 10-K description of the renewal channel.",
-    "claim": "Retention and the size of the warranty base are a condition for renewal growth. Full-year 2025 retention slipped to 79.2% from 79.9%, and the 2025 decline in warranty count was attributed to the real estate market. The base later grew 1% to 2.14 million warranties in the third quarter of 2026.",
+    "basis": "Stated as a risk in the 10-K risk factors (P2).",
+    "claim": "For non-warranty growth to continue, the Moen water shut-off program must keep succeeding, which depends in part on Moen's marketing and on home insurers' support.",
     "facts": [
-     "P3",
-     "P6"
+     "P2"
     ],
     "quotes": [
-     "The decline in the number of home warranties as of December 31, 2025 was primarily driven by the challenging real estate market.",
-     "Number of home warranties grew 1% to 2.14 million"
+     "The success of this opportunity depends in part on Moen\u2019s marketing of their product and support of this program by home insurers."
     ],
     "support": "supported"
    },
    {
-    "basis": "Growth is stated in the release. The conditions come from stated risk-factor text.",
-    "claim": "Non-warranty services are a fast-growing driver. Other revenue rose 32% to $78 (table in millions) from $59 (table in millions), primarily from the New HVAC upgrade program. Continued growth requires cross-selling to the existing customer base, plus partner support for Moen water shut-off installations.",
+    "basis": "Stated in the footnote to the 10-K MD&A revenue table (P3). The acquisition's role is described in the 10-K business section (P1).",
+    "claim": "The acquired 2-10 HBW business added approximately $188 million of revenue in 2025, against $6 million in 2024.",
     "facts": [
-     "P6",
+     "P3",
+     "P1"
+    ],
+    "quotes": [
+     "For the years ended December 31, 2025 and 2024, includes approximately $188 million and $6 million, respectively, as a result of the 2-10 HBW Acquisition on December 19, 2024.",
+     "Most recently, we acquired 2-10 HBW, which provides us opportunities for a new sales channel and a more diversified business portfolio as well as more home warranty customers and increased revenue."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K business section (P1) and risk factors (P2).",
+    "claim": "For builder-warranty growth to continue, repeat and multi-year builder relationships must hold.",
+    "facts": [
      "P1",
      "P2"
     ],
     "quotes": [
-     "Other revenue increased 32%, primarily due to the New HVAC upgrade program.",
-     "The success of this opportunity depends in part on Moen\u2019s marketing of their product and support of this program by home insurers."
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "Channel results and macro commentary are stated; the feeder relationship is stated in the 10-K risk factors, and its effect on future renewals is inferred.",
-    "claim": "Direct-to-consumer and real estate first-year channels feed future renewals but are growing slowly. In the third quarter, real estate revenue rose 3% on higher volume and DTC revenue fell 1%, as lower realized price from promotions offset higher volume. For growth to continue, promotional pricing must keep adding members without eroding value, and the housing market must not weaken.",
-    "facts": [
-     "P6",
-     "P4"
-    ],
-    "quotes": [
-     "Direct-to-consumer revenue declined 1%, due to lower realized price from our promotional pricing strategy that was partially offset by higher volume from growth in the number of new home warranty members;",
-     "Relatively unchanged existing home sales, driven by ongoing challenges in the real estate market, continue to constrain demand for home warranties."
+     "The majority of our new home builder warranty revenue comes from repeat builder partners and/or builders with multi-year agreements.",
+     "Since the closing of the 2-10 HBW Acquisition, we have lost certain key employees from 2-10 HBW."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the earnings release bridge and the 10-Q cost discussion.",
-    "claim": "Earnings grew faster than revenue, driven by revenue conversion and lower overhead. Third-quarter net income rose 10% to $116 million on 6% revenue growth, with $17 million from higher revenue conversion and $6 million from lower other general and administrative costs. Continuation requires claims costs to stay contained, since about $9 million of unfavorable HVAC weather already raised them in the quarter.",
+    "basis": "Stated in the company release (P6). Share counts come from the 10-Q income statement (F2).",
+    "claim": "Diluted EPS rose 16% to $1.65 while net income rose 10% to $116 million, and buybacks reached $259 million through September, up over 30% year-to-date.",
     "facts": [
      "P6",
      "F2"
     ],
     "quotes": [
-     "$17 million from higher revenue conversion(3).",
-     "$6 million of lower other general and administrative costs due to lower personnel costs.",
-     "primarily due to approximately $9 million of unfavorable weather in the HVAC trade"
+     "Net Income and EPS(1) increased 10% to $116 million and 16% to $1.65, respectively",
+     "Completed $259 million of share repurchases through September, up over 30% year-to-date"
     ],
     "support": "supported"
    },
    {
-    "basis": "Share count, EPS and repurchases are stated in the statements. The mechanism and the dependence on cash flow are inferred.",
-    "claim": "Share repurchases lift per-share growth beyond net income growth. Diluted EPS rose 16% to $1.65 while net income rose 10%, as diluted weighted shares fell to 70.3 from 74.4. Continued repurchases require sustained operating cash flow, and the company announced a new $1 Billion authorization.",
+    "basis": "Stated in the company release (P6). The cash flow lines are in the 10-Q statement (F3).",
+    "claim": "Operating cash flow was $318 million through September 2026, and the company expects to finish its current $650 million authorization in November 2026.",
     "facts": [
      "P6",
-     "F2",
      "F3"
     ],
     "quotes": [
-     "Company Announces New $1 Billion Share Repurchase Authorization",
-     "Repurchases of common stock | (261) | (195)"
+     "Generated $318 million of Operating Cash Flow and $298 million of Free Cash Flow(2)",
+     "The company expects to complete the existing 3-year, $650 million share repurchase authorization in November 2026, nearly one year ahead of schedule."
     ],
     "support": "supported"
    },
    {
-    "basis": "Guidance is stated in the release. The seasonality comment is inferred from the 10-K seasonality table.",
-    "claim": "Management raised its full-year 2026 outlook to revenue of $2.205 billion to $2.215 billion and Adjusted EBITDA of $590 million to $600 million. The outlook implies the third-quarter trends must hold through the seasonally weaker fourth quarter.",
+    "basis": "Stated in the company release (P6). The profit figures match the 10-Q income statement (F2).",
+    "claim": "Net income rose 10% to $116 million and Adjusted EBITDA rose 5% to $205 million in the third quarter, with $17 million from higher revenue conversion.",
     "facts": [
      "P6",
-     "P3"
+     "F2"
     ],
     "quotes": [
-     "Revenue of $2.205 billion to $2.215 billion",
-     "Adjusted EBITDA(2) of $590 million to $600 million"
+     "Third-quarter 2026 Net Income increased 10% to $116 million and Adjusted EBITDA(2) increased 5% to $205 million.",
+     "$17 million from higher revenue conversion(3)."
     ],
     "support": "supported"
    },
    {
-    "basis": "Revenue contribution and the acquisition date are stated. That the acquisition no longer drives year-over-year growth in 2026 is inferred from the closing date.",
-    "claim": "The 2-10 HBW new home builder warranty acquisition added scale. It contributed approximately $188 million of 2025 revenue versus $6 million in 2024. Since it closed on December 19, 2024, it is already in the base year, so 2026 growth must come from organic drivers and from continued builder warranty demand.",
+    "basis": "Inferred from the weather and claims-cost statements in the 10-Q MD&A (P4) and release (P6).",
+    "claim": "For profit to keep growing faster than revenue, contract claims costs must stay under control despite weather and inflation pressures.",
     "facts": [
-     "P3",
-     "P1"
+     "P4",
+     "P6"
     ],
     "quotes": [
-     "On December 19, 2024, we acquired 2-10 HBW, a leading provider of new home builder warranties and support services."
+     "For example, unfavorable weather trends in 2026 as compared to 2025 resulted in a higher number of home warranty service requests per customer in the HVAC trade, which impacted contract claims costs.",
+     "Contract claims costs(4) increased $7 million, excluding the impact of claims costs related to the change in revenue."
     ],
-    "support": "number_not_listed"
+    "support": "supported"
+   },
+   {
+    "basis": "Stated as management's forward-looking outlook in the company release (P6).",
+    "claim": "Management guides 2026 revenue to $2.205 billion to $2.215 billion, about 6% above 2025, assuming realized price up about 4% and volume up about 2%.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Revenue of $2.205 billion to $2.215 billion, approximately a 6% increase over full-year 2025.",
+     "Realized price increase of approximately 4%.",
+     "Volume increase of approximately 2%."
+    ],
+    "support": "supported"
    }
   ],
   "material_events": [
    {
-    "basis": "stated in the cited item (8-K earnings release, effective 2026-11-06)",
-    "claim": "Frontdoor announced a new $1 Billion share repurchase authorization approved by its Board, saying the current authorization should be completed in November.",
+    "basis": "Stated in the cited earnings release (8-K Item 2.02, EX-99.1), which gives the board approval date and the announcement date. Classifying it as material is my judgment.",
+    "claim": "The Board approved a new $1 billion share repurchase authorization on October 30, 2026, which the company announced on November 5, 2026.",
     "facts": [
      "P6"
     ],
     "quotes": [
-     "our Board of Directors approved a new $1 billion authorization"
+     "Company Announces New $1 Billion Share Repurchase Authorization",
+     "approved a new, 3-year, $1 billion share repurchase authorization"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (8-K earnings release)",
-    "claim": "Frontdoor raised its full-year 2026 outlook to revenue of $2.205 billion to $2.215 billion and Adjusted EBITDA of $590 million to $600 million.",
+    "basis": "Stated in the cited earnings release. The release's own heading is the only source for the event. Classifying it as material is my judgment.",
+    "claim": "The company raised its full-year 2026 outlook in its third-quarter 2026 earnings release.",
     "facts": [
      "P6"
-    ],
-    "quotes": [
-     "Raising Full-Year 2026 Outlook",
-     "Revenue of $2.205 billion to $2.215 billion"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (8-K Item 5.02, effective 2026-09-08)",
-    "claim": "The Vice President, Chief Accounting Officer and Controller gave notice of her resignation, effective in September 2026. The company said it was not the result of any disagreement. The CFO took over principal accounting officer duties until a successor is appointed.",
-    "facts": [
-     "P8"
-    ],
-    "quotes": [
-     "provided notice to the Company of her intention to resign effective September 18, 2026 to pursue other business opportunities"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (8-K Item 5.02, effective 2026-11-16)",
-    "claim": "Frontdoor hired Mary Hopkins as Vice President, Controller and Chief Accounting Officer, starting in December 2026, which fills the role vacated in September.",
-    "facts": [
-     "P7",
-     "P8"
-    ],
-    "quotes": [
-     "On November 10, 2026, the Company hired Mary Hopkins to serve as the Company\u2019s Vice President, Controller and Chief Accounting Officer, effective December 14, 2026."
-    ],
-    "support": "supported"
-   }
-  ],
-  "risks": [
-   {
-    "basis": "stated in P6 (bridge and commentary); P4 notes unfavorable 2026 weather versus 2025",
-    "claim": "Weather-driven claims costs can erode margin. In the third quarter, contract claims costs rose $7 million excluding the revenue effect, with approximately $9 million of unfavorable HVAC weather.",
-    "facts": [
-     "P6",
-     "P4"
-    ],
-    "quotes": [
-     "A higher number of service requests per member, primarily due to approximately $9 million of unfavorable weather in the HVAC trade;"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P4 and P6",
-    "claim": "Weak existing home sales and mixed consumer sentiment continue to constrain demand for home warranties, even though the warranty count has grown.",
-    "facts": [
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "Relatively unchanged existing home sales, driven by ongoing challenges in the real estate market, continue to constrain demand for home warranties."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P6",
-    "claim": "Direct-to-consumer revenue declined in the third quarter because promotional pricing lowered realized price, so growth in new members depends partly on discounting.",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "Direct-to-consumer revenue declined 1%, due to lower realized price from our promotional pricing strategy that was partially offset by higher volume from growth in the number of new home warranty members;"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred from F1 and F3 balances and flows plus the stated P6 authorization; no stress is stated in the evidence",
-    "claim": "Share repurchases are large relative to cash generation, and a new $1 billion authorization follows. Debt is sizable and equity is small.",
-    "facts": [
-     "F1",
-     "F3",
-     "P6"
-    ],
-    "quotes": [
-     "We now expect to complete our current authorization in November."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P7 and P8; the control-risk mechanism is inferred",
-    "claim": "Turnover in the chief accounting officer role leaves a gap in accounting leadership until a successor starts.",
-    "facts": [
-     "P8",
-     "P7"
-    ],
-    "quotes": [
-     "Ms. Shanks\u2019s decision to resign was not the result of any disagreement with the Company, the Company\u2019s management or the Board of Directors of the Company on any matter relating to the Company\u2019s operations, policies or practices."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated risk language in P4 and P2; no quantified impact in the evidence",
-    "claim": "Tariffs and trade policy changes could raise parts and appliance costs and compress margins.",
-    "facts": [
-     "P4",
-     "P2"
-    ],
-    "quotes": [
-     "Further tariffs or countermeasures may increase our costs, decrease our margins or reduce the competitiveness of our products and services."
-    ],
-    "support": "number_not_found"
-   }
-  ],
-  "thesis_change": [],
-  "unresolved_questions": [
-   {
-    "basis": "inferred: the release announces the authorization but its capital allocation detail is cut from the packet",
-    "claim": "How fast will the new $1 billion repurchase authorization be used, and how will it be funded, given the cash on hand of 581,000,000 and the existing debt?",
-    "facts": [
-     "P6",
-     "F1",
-     "F3"
-    ],
-    "quotes": [
-     "our Board of Directors approved a new $1 billion authorization"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: the balance appears on the balance sheet, but no cited item explains it",
-    "claim": "What are the new contract assets of 85,000,000 (none at December 31, 2025), and are they tied to the 32% growth in Other revenue?",
-    "facts": [
-     "F1",
-     "P6"
-    ],
-    "quotes": [
-     "Contract assets | 85,000,000 | 0",
-     "Other revenue increased 32%, primarily due to the New HVAC upgrade program"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: the retention table in the quarterly MD&A is cut from the packet",
-    "claim": "What was the customer retention rate at September 30, 2026, and is the 1% growth in home warranties accompanied by better retention than the 79.2% at year-end 2025?",
-    "facts": [
-     "P3",
-     "P6",
-     "P4"
-    ],
-    "quotes": [
-     "Customer retention rate | 79.2% | 79.9%",
-     "Number of home warranties grew 1% to 2.14 million"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated: the guidance ranges are in the release, but the individual outlook bullets are cut",
-    "claim": "What fourth-quarter outlook sits inside the raised full-year range, and how much does it assume for weather and claims costs after about $9 million of unfavorable HVAC weather in the third quarter?",
-    "facts": [
-     "P6",
-     "P4"
     ],
     "quotes": [
      "Raising Full-Year 2026 Outlook"
@@ -1173,27 +1127,417 @@
     "support": "supported"
    },
    {
-    "basis": "inferred: the two 8-Ks give the timing, but the controls section of the 10-Q is not in the packet",
-    "claim": "Did the departure of the chief accounting officer, with the CFO covering principal accounting officer duties until a successor starts, affect internal controls over the quarter's reporting?",
+    "basis": "Stated in the cited 10-K Item 7 (filed 2026-03-02), which describes a completed transaction. Classifying it as material is my judgment.",
+    "claim": "Frontdoor completed the acquisition of all outstanding common stock of 2-10 HBW for aggregate cash consideration of $585 million.",
     "facts": [
-     "P8",
-     "P7",
-     "F2"
+     "P3"
     ],
     "quotes": [
-     "Jason L. Bailey, the Company\u2019s Senior Vice President and Chief Financial Officer, will assume the responsibilities of the principal accounting officer until a successor is appointed."
+     "On December 19, 2024, we completed the acquisition of all of the issued and outstanding common stock of 2-10 HBW"
     ],
     "support": "supported"
    },
    {
-    "basis": "inferred: the balance sheet shows the change, and the cash flow statement shows no acquisition outflow",
-    "claim": "Why did goodwill rise from 959,000,000 to 963,000,000 in a period with no business acquisitions cash outflow?",
+    "basis": "Stated in the cited 8-K Item 5.02 body. Classifying it as material is my judgment.",
+    "claim": "The company hired Mary Hopkins as Vice President, Controller and Chief Accounting Officer, effective December 14, 2026.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "the Company hired Mary Hopkins to serve as the Company\u2019s Vice President, Controller and Chief Accounting Officer, effective December 14, 2026"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited 8-K Item 5.02 body. Classifying it as material is my judgment.",
+    "claim": "The Vice President, Chief Accounting Officer and Controller, Sally J. Shanks, gave notice on August 31, 2026 of her intention to resign effective September 18, 2026; the CFO was to assume the principal accounting officer duties until a successor was appointed.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "provided notice to the Company of her intention to resign effective September 18, 2026"
+    ],
+    "support": "supported"
+   }
+  ],
+  "risks": [
+   {
+    "basis": "Stated: the outlook figures are printed in the release. Inferred: that a fourth-quarter miss would threaten the full-year range.",
+    "claim": "Full-year Adjusted EBITDA guidance of $590 million to $600 million depends on a fourth-quarter outlook of $62 million to $72 million, so a shortfall in that quarter would put the full-year range at risk.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Adjusted EBITDA(2) of $590 million to $600 million",
+     "Adjusted EBITDA(5) of $62 million to $72 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: the weather cost and its cause are given in the release and the MD&A. Inferred: that the effect recurs in future summers.",
+    "claim": "Unfavorable weather raised HVAC service requests and added approximately $9 million to contract claims costs in the third quarter.",
+    "facts": [
+     "P6",
+     "P4"
+    ],
+    "quotes": [
+     "approximately $9 million of unfavorable weather in the HVAC trade",
+     "unfavorable weather trends in 2026 as compared to 2025 resulted in a higher number of home warranty service requests per customer in the HVAC trade"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: the risk factor and the third-quarter cost commentary. Inferred: that pricing may lag costs.",
+    "claim": "Rising parts, equipment and contractor costs can raise contract claims costs faster than the company can pass them on through pricing.",
+    "facts": [
+     "P2",
+     "P6"
+    ],
+    "quotes": [
+     "Increases in parts, appliance and home system prices and other operating costs could adversely impact our business, financial position, results of operations and cash flows.",
+     "Normal cost inflation across our contractor network, replacement parts and equipment, which was largely offset by process improvement initiatives"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: the tariff exposure is described in the risk factors and MD&A. Inferred: that the cost effect is material, since the filings give no amount.",
+    "claim": "Changes in U.S. tariffs and trade measures could raise the cost of parts used to repair covered home systems and appliances.",
+    "facts": [
+     "P2",
+     "P4"
+    ],
+    "quotes": [
+     "Changes to U.S. tariff and import/export regulations may increase the costs of parts, appliances and home systems and, in turn, adversely impact our business.",
+     "The United States has imposed, and continues to consider, tariffs and other trade measures affecting imported goods"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: the MD&A says existing home sales constrain demand. Inferred: the effect on warranty counts from the stated link.",
+    "claim": "Flat existing home sales constrain demand for home warranties, which are often bought alongside real estate transactions.",
+    "facts": [
+     "P4",
+     "P2"
+    ],
+    "quotes": [
+     "Relatively unchanged existing home sales, driven by ongoing challenges in the real estate market, continue to constrain demand for home warranties.",
+     "Demand for our home warranty services is affected by existing home sales, as our services are frequently purchased in connection with real estate transactions."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: the release gives the cause of the decline. Inferred: that promotional pricing may need to continue, which the filings do not say.",
+    "claim": "Direct-to-consumer revenue fell 1% in the third quarter because promotional pricing lowered realized price.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Direct-to-consumer revenue declined 1%, due to lower realized price from our promotional pricing strategy"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: the share of renewal revenue and the risk factor are printed. Inferred: the effect of weaker renewals on total revenue.",
+    "claim": "Renewals supplied 75 percent of year-to-date revenue, so weaker renewal behavior would hit most of the company's revenue.",
+    "facts": [
+     "P4",
+     "P2"
+    ],
+    "quotes": [
+     "our total operating revenue included 75 percent of revenue derived from existing customer renewals",
+     "Our largest home warranty sales channel is our renewal channel."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: the cause of the renewal growth is given. Inferred: that price-driven growth is less durable.",
+    "claim": "Renewal revenue growth in the third quarter came from higher realized price, so it depends on price increases holding.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Renewal revenue increased 4%, driven by higher realized price"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: the debt and cash balances and the rate risk. Inferred: the size of any effect, since the debt terms are not in the packet.",
+    "claim": "Long-term debt of 1,125,000,000 is large against cash of $ 581,000,000, so higher interest rates would raise the cost of servicing the debt.",
+    "facts": [
+     "F1",
+     "P6"
+    ],
+    "quotes": [
+     "Long-Term Debt | 1,125,000,000 | 1,144,000,000",
+     "increases in interest rates increasing the cost of servicing our indebtedness"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: the buyback and free cash flow figures. Inferred: that buybacks depend on cash generation.",
+    "claim": "Share repurchases of $259 million through September absorbed most of the $298 million Free Cash Flow, so cash returns depend on continued cash generation.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Completed $259 million of share repurchases through September",
+     "Free Cash Flow(2) was $298 million for the nine months ended September 30, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: the balances and the impairment policy. Inferred: that an impairment is possible, since no underperformance of the acquired business is reported.",
+    "claim": "Goodwill of 963,000,000 and intangible assets of 362,000,000 could be written down if the acquired businesses underperform.",
+    "facts": [
+     "F1",
+     "P3"
+    ],
+    "quotes": [
+     "Goodwill | 963,000,000 | 959,000,000",
+     "Intangible assets, net | 362,000,000 | 398,000,000"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: the resignation, the interim arrangement and the successor's start. Inferred: the reporting-error risk, since no error is reported.",
+    "claim": "The chief accounting officer resigned, and the chief financial officer took the principal accounting role until a successor joined, so accounting leadership changed during the year.",
+    "facts": [
+     "P8",
+     "P7"
+    ],
+    "quotes": [
+     "provided notice to the Company of her intention to resign effective September 18, 2026",
+     "will assume the responsibilities of the principal accounting officer until a successor is appointed",
+     "effective December 14, 2026"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: the share of requests and the termination risk. Inferred: the cost and service effect of a termination.",
+    "claim": "About 84 percent of home warranty service requests were completed by preferred contractors, so losing them would be costly and slow service.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "approximately 84 percent of our home warranty service requests were completed by our preferred contractor network in 2025.",
+     "When a contractor relationship is terminated, there is a risk that we may not be able to enter into a similar agreement with an alternate contractor in a timely manner or on favorable terms."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: the risk factor. Inferred: that the exposure is real, since no specific action is shown.",
+    "claim": "Regulators or claimants could pursue the company for the conduct of independent contractors, which the company does not control.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "we could be subject to claims from regulators or legal claims for the actions or omissions of such third-party contractors"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: the outlook figure and the partner dependence. Inferred: that the outlook would be missed if partners change.",
+    "claim": "The non-warranty and other revenue outlook of $235 million to $240 million depends on partners such as Moen and on home insurers' support.",
+    "facts": [
+     "P6",
+     "P2"
+    ],
+    "quotes": [
+     "$235 million to $240 million in non-warranty and other revenue",
+     "changes in home insurers' support for installation of water shut-off valves"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: from the stated composition of growth; the filings give no price-elasticity data.",
+    "claim": "Revenue growth depends on price more than volume in renewals, so a price reversal would weaken the main growth driver.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Renewal revenue increased 4%, driven by higher realized price"
+    ],
+    "support": "supported"
+   }
+  ],
+  "thesis_change": [],
+  "unresolved_questions": [
+   {
+    "basis": "Stated in P6 as an expectation. No later item in the packet reports the outcome.",
+    "claim": "Did Frontdoor complete its existing $650 million share repurchase authorization in November 2026, as its release expected?",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "The company expects to complete the existing 3-year, $650 million share repurchase authorization in November 2026, nearly one year ahead of schedule."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Both figures are printed in the cited items. The packet does not reconcile them, and the excluded taxes and fees are not quantified.",
+    "claim": "The release's $259 million of share repurchases through September excludes taxes and fees, while the cash flow statement shows (261) (table in millions) for repurchases of common stock. The gap is not explained.",
+    "facts": [
+     "P6",
+     "F3"
+    ],
+    "quotes": [
+     "Net cash used for financing activities was $281 million for the nine months ended September 30, 2026 and was primarily comprised of $259 million of share repurchases (excluding taxes and fees) and $22 million of scheduled debt payments.",
+     "Repurchases of common stock | (261) | (195)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P6 for the amounts. The funding plan and the cause of the restriction are not stated in any item.",
+    "claim": "How the new $1 billion share repurchase authorization will be funded is not stated. Cash at September 30, 2026 was $581 million, of which $151 million was restricted net assets, and the packet does not describe those restrictions.",
+    "facts": [
+     "P6",
+     "F1"
+    ],
+    "quotes": [
+     "Cash as of September 30, 2026 was $581 million and was comprised of $151 million of restricted net assets and $430 million of Unrestricted Cash.",
+     "on October 30, 2026, Frontdoor\u2019s Board of Directors approved a new, 3-year, $1 billion share repurchase authorization, beginning in November 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The balance is stated in F1. Its cause is inferred from the over-time revenue policy in P4 and is not stated.",
+    "claim": "The contract assets of 85,000,000 that appear at the end of the third quarter, against 0 at year-end 2025, are not explained.",
+    "facts": [
+     "F1",
+     "P4"
+    ],
+    "quotes": [
+     "Contract assets | 85,000,000 | 0",
+     "We recognize revenue at the agreed upon contractual amount over time using the input method in proportion to the costs expected to be incurred in performing services under the contracts."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The balances are stated in F1. The 10-K policy in P3 describes possible adjustments but does not attribute these movements to them.",
+    "claim": "Goodwill rose from 959,000,000 to 963,000,000 and intangible assets, net fell from 398,000,000 to 362,000,000 since year-end. The packet does not explain either movement.",
+    "facts": [
+     "F1",
+     "P3"
+    ],
+    "quotes": [
+     "Goodwill | 963,000,000 | 959,000,000",
+     "We may refine our estimates and make adjustments to the assets acquired and liabilities assumed over a measurement period, not to exceed one year."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The balance is stated in F1. The disposal is not described in any item in the packet.",
+    "claim": "The asset classed as held for sale at year-end (4,000,000) and how it left the balance sheet are not stated.",
     "facts": [
      "F1",
      "F3"
     ],
     "quotes": [
-     "Goodwill | 963,000,000 | 959,000,000"
+     "Assets held for sale | 0 | 4,000,000"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The hire and its effective date are stated in P7. The packet contains no item confirming her start or any later appointment.",
+    "claim": "Mary Hopkins was hired to be Chief Accounting Officer effective December 14, 2026. The packet does not show that she started, or that a successor took over the principal accounting officer role from Jason L. Bailey.",
+    "facts": [
+     "P7",
+     "P8"
+    ],
+    "quotes": [
+     "the Company hired Mary Hopkins to serve as the Company\u2019s Vice President, Controller and Chief Accounting Officer, effective December 14, 2026.",
+     "Upon Ms. Shanks\u2019s departure, Jason L. Bailey, the Company\u2019s Senior Vice President and Chief Financial Officer, will assume the responsibilities of the principal accounting officer until a successor is appointed."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The outlook is stated in P6. No Q4 or full-year actual appears in the packet.",
+    "claim": "Will full-year 2026 Adjusted EBITDA fall within the $590 million to $600 million outlook, with fourth-quarter Adjusted EBITDA of $62 million to $72 million? The packet cannot say.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Adjusted EBITDA(5) of $590 million to $600 million, and Adjusted EBITDA margin(5) of approximately 27%.",
+     "Adjusted EBITDA(5) of $62 million to $72 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The outlook is stated in P6. No Q4 or full-year actual appears in the packet.",
+    "claim": "Will full-year 2026 revenue fall within $2.205 billion to $2.215 billion, with fourth-quarter revenue of $453 million to $463 million? The packet cannot say.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Revenue of $2.205 billion to $2.215 billion, approximately a 6% increase over full-year 2025.",
+     "Revenue of $453 million to $463 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The 2025 figure and the 2026 outlook are stated in P3 and P6. P4 gives only a share of nine-month revenue, not dollars.",
+    "claim": "Will non-warranty and other revenue reach $235 million to $240 million in 2026? The packet gives 193 (table in millions) for full-year 2025 but does not give nine-month dollars for this channel.",
+    "facts": [
+     "P6",
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "$235 million to $240 million in non-warranty and other revenue.",
+     "Non-warranty and other | 193 | 116 | 77 | 66%",
+     "11 percent derived from the non-warranty and other revenue channels"
+    ],
+    "support": "quote_not_found"
+   },
+   {
+    "basis": "The gain is stated in F2. The hedge type is not stated in any item; the risk-factor text in P6 is only general.",
+    "claim": "Which derivative instruments produced the unrealized gain of 19 (table in millions) in other comprehensive income over the nine months is not stated.",
+    "facts": [
+     "F2",
+     "P6"
+    ],
+    "quotes": [
+     "Unrealized gain (loss) on derivative instruments, net of income taxes | 11 | (1) | 19 | (13)",
+     "increases in interest rates increasing the cost of servicing our indebtedness and counterparty credit risk due to instruments designed to minimize exposure to market risks"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The balances are stated in F1 and the repayments in F3. The maturity schedule and refinancing terms are not in any item.",
+    "claim": "How the long-term debt of 1,125,000,000 at quarter end, including the 29,000,000 current portion, will be repaid and when later maturities fall is not in the packet.",
+    "facts": [
+     "F1",
+     "F3"
+    ],
+    "quotes": [
+     "Long-Term Debt | 1,125,000,000 | 1,144,000,000",
+     "Repayments of debt | (22) | (22)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The screener fields are stated in S0 and the share count in F1. The packet does not say which count the screener uses.",
+    "claim": "Which share count and date underlie the screener market cap of 5919399760 at a price of 87.58 are not shown. The last count in the packet is 68,082,707 shares at September 30, 2026, and the timestamp zone is not stated.",
+    "facts": [
+     "S0",
+     "F1"
+    ],
+    "quotes": [
+     "marketCap: 5919399760",
+     "89,330,812 shares issued and 68,082,707 shares outstanding as of September 30, 2026"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "P6 and P1 name reinsurance as a risk tool but give no amounts or counterparty information.",
+    "claim": "How much of the new home builder warranty loss exposure is reinsured, and whether reinsurance recoveries are collectible, is not settled by the packet.",
+    "facts": [
+     "P6",
+     "P1"
+    ],
+    "quotes": [
+     "the availability of reinsurance to manage a substantial portion of our potential loss exposure for our new home builder warranty business",
+     "Our ability to diversify our risk through reinsurance further helps us to provide an attractive offering for builders."
     ],
     "support": "supported"
    }
@@ -1201,18 +1545,9 @@
  },
  "ticker": "FTDR",
  "under_review": null,
- "upside": -0.4561003949662896,
  "valuation": null,
- "value_base": 43.215559617458254,
- "value_bear": 25.67350322878261,
- "value_bull": 71.22700622935093,
- "value_per_filed_share": {
-  "base": 43.215559617458254,
-  "bear": 25.67350322878261,
-  "bull": 71.22700622935093
- },
- "valued": true,
- "verdict": "AVOID",
+ "valued": false,
+ "verdict": "NO_CALL",
  "verdict_depends_on_rate": null,
- "verdict_reason": "expected return -21.5 points a year against the required return over 3 years"
+ "verdict_reason": "the cloud read's valuation inputs did not pass the code's checks, even after one repair, so no value is given"
 }
