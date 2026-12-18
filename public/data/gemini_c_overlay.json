@@ -2,10 +2,10 @@
  "count": 296,
  "effort": "high",
  "fill_complete": true,
- "generated_at": "2026-12-18T23:17:54Z",
+ "generated_at": "2026-12-18T23:27:22Z",
  "list_covered": 161,
  "list_names": 161,
- "model": "claude-sonnet-5-5",
+ "model": "glm-5.3-flash",
  "note": "Gemini reading of SEC filings in the place of the local model; values per share from code using Gemini's choices, where both seeds agree. Paper only, not investment advice.",
  "schema": "gemini_c_site_v1",
  "tickers": {
@@ -66,96 +66,97 @@
    "verdict_reason": "too little filed history (fewer than 3 fiscal years, or no revenue in SEC's company facts)"
   },
   "ABBV": {
-   "alpha_pts": -13.830438964524413,
+   "alpha_pts": -14.624269353083976,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-11-03T18:43:40.000Z",
     "accepted_utc": "2026-11-03T23:43:40Z",
     "accession": "0001551152-26-000037",
-    "decision_time": "2026-12-06T01:08:12Z",
+    "decision_time": "2026-12-18T22:26:27Z",
     "form": "10-Q",
     "period": "2026-09-30"
    },
-   "claims": 127,
-   "claims_supported": 122,
-   "date": "2026-12-06T01:08:12Z",
+   "claims": 126,
+   "claims_supported": 113,
+   "date": "2026-12-18T22:26:27Z",
    "decided": {
     "method": "decided.v1",
-    "version": "decided.v3.1 2026-11-20 WO_NC10a"
+    "version": "decided.v3.6 2026-12-17 DA3"
    },
-   "equity_value": 317199488111.57794,
+   "equity_value": 293228021748.21985,
    "family": "operating",
    "far_from_price": false,
    "filed_shares": 1773000000.0,
    "flags": [
-    "AbbVie recorded $847 million in intangible asset impairment charges related to the Resonic and Durysta intangible assets.",
-    "AbbVie recorded $4.5 billion in intangible asset impairment charges.",
-    "AbbVie completed the acquisition of Apogee Therapeutics, adding immunology pipeline assets."
+    "AbbVie completed its acquisition of Apogee Therapeutics, adding zumilokibart for atopic dermatitis and APG273 for asthma to its immunology pipeline.",
+    "AbbVie raised its full-year 2026 adjusted diluted EPS guidance from $13.76 - $13.96 to $13.95 - $13.99, which includes an unfavorable impact of $0.69 per share from acquired IPR&D and milestones expense incurred year-to-date through the third quarter.",
+    "The board declared an increase in the quarterly cash dividend of approximately 5.2 percent, from $1.73 to $1.82 per share, beginning with the dividend payable on February 16, 2027."
    ],
    "in_code_book": false,
-   "ke": 0.08307008252433154,
+   "ke": 0.07752070234716138,
    "market_cap_at_publish": 503558518072,
-   "model": "gemini-4-hydrogen-high",
+   "model": "glm-5.3-flash",
    "news_count": 22,
-   "news_read": {
-    "evidence_file": "ABBV_20261206T010812Z.json",
-    "in_value": {
-     "inputs": [
-      "op_margin",
-      "rev_growth",
-      "terminal_growth"
-     ],
-     "runs": 2,
-     "runs_citing": 2,
-     "value_before": 212.79784425417546
-    },
-    "rows": 6,
-    "rows_left_out": 0,
-    "text_from": [
-     "article",
-     "headline_and_snippet",
-     "article",
-     "headline_and_snippet",
-     "article",
-     "article"
-    ],
-    "warnings": [
-     "1f53c8944b3b",
-     "392614d71a85",
-     "cfa052049f74",
-     "a72cf04111c8",
-     "0a9d0f7d0011",
-     "a426ea2f9d4b"
-    ]
-   },
    "no_value_reason": null,
    "pending_offer": null,
    "price_at_publish": 284.88,
    "qwen_book": null,
-   "rate_band_verdicts": null,
-   "release_truncated": [],
-   "screener_commit": "8023b1dbd138b7ffac80a322966b7460820cb8a8",
-   "seed_base": {
-    "1000": 136.5376365557988,
-    "3000": 221.27340474321755
+   "rate": {
+    "beta": {
+     "beta_own": 0.20976746266001814,
+     "beta_se": 0.03883241045042067,
+     "beta_used": 0.5,
+     "beta_used_unclamped": 0.21669939518287432,
+     "days": 1260,
+     "first_day": "2021-12-07",
+     "last_day": "2026-12-14",
+     "sector_loading": 0.67639,
+     "source": "own_vasicek",
+     "tau2": 0.1,
+     "ticker": "ABBV",
+     "version": "m3q.beta.v3",
+     "weight_own": 0.9851444540969405,
+     "why": null
+    },
+    "closure_erp": 0.057041404694322756,
+    "ke": 0.07752070234716138,
+    "loading_adjusted": 0.67639,
+    "rf": 0.049,
+    "version": "m3q.coe.v4"
    },
-   "seeds_agree": true,
+   "rate_band_verdicts": {
+    "high": "AVOID",
+    "low": "WATCH"
+   },
+   "reading": {
+    "date": "2026-12-18T22:26:27Z",
+    "model": "glm-5.3-flash via the Z.ai API",
+    "reused": false,
+    "run_dir": "cache/m3m_glm/runs/ABBV_20261218T222627Z_731587d11144_1"
+   },
+   "release_truncated": [],
+   "screener_commit": "cd3713f0b45de05557aade36a3a3a6097d8c1533",
+   "seed_base": {
+    "1000": 183.64865990337432,
+    "3000": 147.12181020178056
+   },
+   "seeds_agree": false,
    "share_unit_note": null,
-   "source": "news warning (news:2026-12-04:392614d71a85)",
+   "source": "on request (method_changed)",
    "under_review": null,
-   "upside": -0.3700841575949193,
-   "value_base": 178.90552064950816,
-   "value_bear": 116.23464724648593,
-   "value_bull": 282.3074556568594,
+   "upside": -0.41768828999077046,
+   "value_base": 165.38523505257746,
+   "value_bear": 98.7801378216854,
+   "value_bull": 306.1195271539924,
    "value_per_filed_share": {
-    "base": 178.90552064950816,
-    "bear": 116.23464724648593,
-    "bull": 282.3074556568594
+    "base": 165.38523505257746,
+    "bear": 98.7801378216854,
+    "bull": 306.1195271539924
    },
    "valued": true,
    "verdict": "AVOID",
-   "verdict_depends_on_rate": null,
-   "verdict_reason": "expected return -13.8 points a year against the required return over 3 years"
+   "verdict_depends_on_rate": true,
+   "verdict_reason": "expected return -14.6 points a year against the required return over 3 years"
   },
   "ACEL": {
    "alpha_pts": -2.0237579128494163,
