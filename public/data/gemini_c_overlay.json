@@ -2,7 +2,7 @@
  "count": 296,
  "effort": "high",
  "fill_complete": true,
- "generated_at": "2026-12-18T12:58:27Z",
+ "generated_at": "2026-12-18T13:46:00Z",
  "list_covered": 161,
  "list_names": 161,
  "model": "glm-5.3-flash",
@@ -3228,93 +3228,49 @@
    "verdict_reason": "expected return -9.2 points a year against the required return over 3 years"
   },
   "CBL": {
-   "alpha_pts": -4.551486040981883,
+   "alpha_pts": null,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-11-09T20:23:57.000Z",
     "accepted_utc": "2026-11-10T01:23:57Z",
     "accession": "0001193125-26-453440",
-    "decision_time": "2026-12-15T13:34:43Z",
+    "decision_time": "2026-12-18T12:58:37Z",
     "form": "10-Q",
     "period": "2026-09-30"
    },
    "claims": 120,
    "claims_supported": 114,
-   "date": "2026-12-15T13:34:43Z",
-   "decided": {
-    "method": "decided.v1",
-    "version": "decided.v3.5 2026-12-15 DA2"
-   },
-   "equity_value": 1271874969.9674983,
+   "date": "2026-12-18T12:58:37Z",
    "family": "real_estate",
-   "far_from_price": false,
-   "filed_shares": 30841000.0,
    "flags": [
     "CBL emerged from bankruptcy and adopted fresh start accounting.",
     "The five-year tax recognition period following CBL's emergence from bankruptcy expired, ending the ownership-change limitation on recognizing certain tax deductions.",
     "The foreclosure process for Alamance Crossing East was completed following an outstanding loan balance of $41.1 million."
    ],
    "in_code_book": false,
-   "ke": 0.08211166547223075,
-   "market_cap_at_publish": 1489180256,
-   "model": "gemini-4-hydrogen-high",
+   "ke": null,
+   "model": "glm-5.3-flash",
    "news_count": 0,
-   "no_value_reason": null,
+   "no_value_reason": "the cloud read's valuation inputs did not pass the code's checks, even after one repair, so no value is given",
    "pending_offer": null,
-   "price_at_publish": 48.13,
    "qwen_book": null,
-   "rate": {
-    "beta": {
-     "beta_own": 0.5802569257367772,
-     "beta_se": 0.043769740703093765,
-     "beta_used": 0.5839909737627168,
-     "beta_used_unclamped": 0.5839909737627168,
-     "days": 1260,
-     "first_day": "2021-12-07",
-     "last_day": "2026-12-14",
-     "sector_loading": 0.7789000000000001,
-     "source": "own_vasicek",
-     "tau2": 0.1,
-     "ticker": "CBL",
-     "version": "m3q.beta.v3",
-     "weight_own": 0.9812022239396502,
-     "why": null
-    },
-    "closure_erp": 0.057041404694322756,
-    "ke": 0.08211166547223075,
-    "loading_adjusted": 0.7789000000000001,
-    "rf": 0.0488,
-    "version": "m3q.coe.v4"
-   },
-   "rate_band_verdicts": {
-    "high": "AVOID",
-    "low": "WATCH"
+   "rate_band_verdicts": null,
+   "reading": {
+    "date": "2026-12-15T13:34:43Z",
+    "model": "gemini-4-hydrogen-high via agy",
+    "reused": true,
+    "run_dir": "cache/m3m/runs/CBL_20261215T133443Z_007368e9f7b8_1"
    },
    "release_truncated": [
     "0001193125-26-450022"
    ],
-   "screener_commit": "09574b81d8cc9ac87692339a29d2d0fb0f64815f",
-   "seed_base": {
-    "1000": 45.40393526500361,
-    "3000": 37.07555437330242
-   },
-   "seeds_agree": false,
-   "share_unit_note": null,
+   "screener_commit": "cd3713f0b45de05557aade36a3a3a6097d8c1533",
    "source": "on request (method_changed)",
    "under_review": null,
-   "upside": -0.1459227552587843,
-   "value_base": 41.23974481915302,
-   "value_bear": 24.772192806459934,
-   "value_bull": 61.98293896986216,
-   "value_per_filed_share": {
-    "base": 41.23974481915302,
-    "bear": 24.772192806459934,
-    "bull": 61.98293896986216
-   },
-   "valued": true,
-   "verdict": "AVOID",
-   "verdict_depends_on_rate": true,
-   "verdict_reason": "expected return -4.6 points a year against the required return over 3 years"
+   "valued": false,
+   "verdict": "NO_CALL",
+   "verdict_depends_on_rate": null,
+   "verdict_reason": "the cloud read's valuation inputs did not pass the code's checks, even after one repair, so no value is given"
   },
   "CBOE": {
    "alpha_pts": -3.7526390252201574,
@@ -20598,11 +20554,11 @@
    "verdict_reason": "an offer to acquire the company is announced and pending: the price follows the offer's terms, not the company's standalone value (on the value alone: BUY, expected return +28.4 points a year against the required return over 3 years)"
   }
  },
- "valued_count": 197,
+ "valued_count": 196,
  "verdict_counts": {
-  "AVOID": 95,
+  "AVOID": 94,
   "BUY": 70,
-  "NO_CALL": 109,
+  "NO_CALL": 110,
   "WATCH": 22
  },
  "verdict_rule": "Expected value = the bear, base and bull values weighted by the valuation's probabilities. BUY: its return over 3 years is 4 points a year or more above the required return, in both runs. WATCH: above zero. AVOID: zero or less. NO_CALL: not valued."
