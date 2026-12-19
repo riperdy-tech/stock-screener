@@ -1,35 +1,28 @@
 {
- "alpha_pts": 29.16066002807308,
+ "alpha_pts": 32.96444644724594,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-04-22T10:45:12.000Z",
   "accepted_utc": "2026-04-22T14:45:12Z",
   "accession": "0001193125-26-168267",
-  "decision_time": "2026-11-20T02:55:44Z",
+  "decision_time": "2026-12-19T02:40:47Z",
   "form": "20-F",
   "period": "2025-12-31"
  },
- "claims": 61,
- "claims_supported": 59,
- "date": "2026-11-19T12:49:41Z",
+ "claims": 84,
+ "claims_supported": 75,
+ "date": "2026-12-19T02:40:47Z",
  "decided": {
   "flags": [
-   "run 1000: growth_outside_filed_record: rev_growth.y1 0.0050 (filed 0.0067 to 1.1260)",
-   "run 1000: base_year_not_representative",
-   "run 1000: tax_rate_representative_no: The 2.6% base-year rate reflects 0% qualifying free-zone income, and the filing says certain UAE subsidiaries could face 9% if QFZP conditions are not met (2024 was 9.4%), and a rate nearer 9% or above is likely over time.",
-   "run 1000: confidence_low",
-   "run 1000: quotes_verified: 13 of 13",
+   "run 1000: quotes_verified: 25 of 27",
    "run 1000: acquisitions_paid_not_filed_taken_as_0",
    "run 1000: buybacks_paid_not_filed_taken_as_0",
    "run 1000: shares_issued_proceeds_not_filed_taken_as_0",
    "run 1000: special_distributions_not_filed_taken_as_0",
    "run 1000: disposals_received_not_filed_taken_as_0",
    "run 1000: shares_outstanding_at_interim_not_found_base_count_kept",
-   "run 3000: growth_outside_filed_record: rev_growth.y1 0.0000 (filed 0.0067 to 1.1260)",
-   "run 3000: base_year_not_representative",
-   "run 3000: tax_rate_representative_no: The 2.6% rate depends on 0% free-zone treatment for some UAE subsidiaries ('more likely than not' to qualify), and a 9% UAE rate, a 15% top-up tax or PRC 25% rates could apply.",
-   "run 3000: quotes_verified: 10 of 10",
+   "run 3000: quotes_verified: 15 of 16",
    "run 3000: acquisitions_paid_not_filed_taken_as_0",
    "run 3000: buybacks_paid_not_filed_taken_as_0",
    "run 3000: shares_issued_proceeds_not_filed_taken_as_0",
@@ -38,8 +31,46 @@
    "run 3000: shares_outstanding_at_interim_not_found_base_count_kept"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "margin 0.3307 (persist), growth 0.0375, terminal RONIC 0.1108 (equity return r 0.1108), F 10",
-  "run_gap": 0.04719118776440054,
+  "old_defaults_inputs": "margin 0.3307 (persist), growth 0.0375, terminal RONIC 0.0916 (equity return r 0.0916), F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 0.7336186711409698,
+    "beta_se": 0.05009756659831188,
+    "beta_used": 0.7468660686321087,
+    "beta_used_unclamped": 0.7468660686321087,
+    "days": 1260,
+    "first_day": "2021-12-07",
+    "last_day": "2026-12-14",
+    "sector_loading": 1.2747,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "YALA",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9755168090551681,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.09160228967330195,
+   "loading_adjusted": 1.2747,
+   "rf": 0.049,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.11156678131631491,
+   "ke_low": 0.07163779803028898,
+   "values_high": {
+    "base": 10.69628599690529,
+    "bear": 8.80780187761849,
+    "bull": 13.033590569702916
+   },
+   "values_low": {
+    "base": 15.937548135355685,
+    "bear": 11.160159978692572,
+    "bull": 23.133807781906036
+   }
+  },
+  "run_gap": 0.06680678305886385,
   "runs": {
    "1000": {
     "adjustments": {
@@ -51,12 +82,16 @@
         {
          "id": "F2",
          "quote": "Investment income (loss) | 3,310,028 | (2,805,945) | 1,728,308"
+        },
+        {
+         "id": "P3",
+         "quote": "Our investment income was US$3.3 million in 2025, compared to an investment loss of US$2.8 million in 2024, primarily due to changes in the fair value of wealth management products."
         }
        ],
-       "quotes_given": 1,
+       "quotes_given": 2,
        "scale": "units",
        "sign": "gain",
-       "what": "2025 investment income, mainly fair-value changes of wealth management products (a 2024 loss of 2,805,945 shows it does not recur steadily)"
+       "what": "investment income from fair-value changes of wealth management products; the same line was a US$2.8 million loss in 2024, so this gain is not a dependable perpetual component of earnings"
       }
      ],
      "capital_events": {
@@ -87,7 +122,7 @@
       "flags": [],
       "gross_events": 0.0,
       "interim_end": "2026-09-30",
-      "market_cap": 901864187.0,
+      "market_cap": 877571644.0,
       "net_effect_on_excess_cash": 0.0,
       "shares": {
        "after": 180082810.0,
@@ -129,6 +164,7 @@
      "stamps": [
       "cash_not_free_taken_out_of_excess_cash",
       "interest_on_cash_not_free_returned_to_the_earnings_base",
+      "cash_not_free_counted_in_working_capital",
       "base_year_one_offs_taken_out_of_k0",
       "ronic0_not_readjusted",
       "acquisitions_paid_not_filed_taken_as_0",
@@ -138,24 +174,22 @@
       "disposals_received_not_filed_taken_as_0",
       "shares_outstanding_at_interim_not_found_base_count_kept"
      ],
+     "w_after": 0.12105882260389168,
+     "w_before": 0.11630496524648862,
      "x0_after": 118526071.86595152,
      "x0_before": 121685132.48140684
     },
-    "confidence": "low",
+    "confidence": "medium",
     "diagnostics": {
-     "da_rule": "pooled",
+     "da_rule": "net_rollforward",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 1341315183.8120406,
-     "seam_ratio": 1.028569693124059,
-     "tv_share": 0.33475543248450634,
-     "wedge_rate_5": -0.008919978108116428
+     "equity_value": 1391243625.706017,
+     "seam_ratio": 1.0150109702715644,
+     "tv_share": 0.3445285376058888,
+     "wedge_rate_5": -0.0015275076015815751
     },
     "flags": [
-     "growth_outside_filed_record: rev_growth.y1 0.0050 (filed 0.0067 to 1.1260)",
-     "base_year_not_representative",
-     "tax_rate_representative_no: The 2.6% base-year rate reflects 0% qualifying free-zone income, and the filing says certain UAE subsidiaries could face 9% if QFZP conditions are not met (2024 was 9.4%), and a rate nearer 9% or above is likely over time.",
-     "confidence_low",
-     "quotes_verified: 13 of 13",
+     "quotes_verified: 25 of 27",
      "acquisitions_paid_not_filed_taken_as_0",
      "buybacks_paid_not_filed_taken_as_0",
      "shares_issued_proceeds_not_filed_taken_as_0",
@@ -164,65 +198,123 @@
      "shares_outstanding_at_interim_not_found_base_count_kept"
     ],
     "inputs": {
-     "capex_to_revenue": 0.005,
+     "capex_to_revenue": 0.01,
      "fade_years": 10,
-     "long_run_op_margin": 0.31,
+     "long_run_op_margin": 0.29,
      "op_margin": [
+      0.34,
+      0.33,
+      0.32,
       0.31,
-      0.31,
-      0.315,
-      0.315,
-      0.315
+      0.3
      ],
-     "return_on_new_investment_long_run": 0.35,
+     "return_on_new_investment_long_run": 0.2,
      "rev_growth": [
-      0.005,
-      0.04,
-      0.05,
-      0.045,
-      0.04
+      0.015,
+      0.025,
+      0.03,
+      0.03,
+      0.03
      ],
-     "terminal_growth": 0.035
+     "terminal_growth": 0.02
     },
-    "old_defaults_inputs": "margin 0.3307 (persist), growth 0.0375, terminal RONIC 0.1108 (equity return r 0.1108), F 10",
+    "old_defaults_inputs": "margin 0.3307 (persist), growth 0.0375, terminal RONIC 0.0916 (equity return r 0.0916), F 10",
     "prior_read_claims": {
-     "dropped_unsupported": 2,
-     "kept": 59
+     "dropped_unsupported": 9,
+     "kept": 75
     },
     "ranges": {
      "long_run_op_margin": [
-      0.26,
+      0.24,
       0.35
      ],
      "rev_growth_y3": [
-      0.0,
-      0.08
+      0.005,
+      0.05
      ],
      "terminal_growth": [
-      0.025,
-      0.04
+      0.01,
+      0.03
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.7336186711409698,
+      "beta_se": 0.05009756659831188,
+      "beta_used": 0.7468660686321087,
+      "beta_used_unclamped": 0.7468660686321087,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 1.2747,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "YALA",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9755168090551681,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.09160228967330195,
+     "loading_adjusted": 1.2747,
+     "rf": 0.049,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.11156678131631491,
+     "ke_low": 0.07163779803028898,
+     "values_high": {
+      "base": 10.452618801622265,
+      "bear": 9.012957201170783,
+      "bull": 12.336851029642103
+     },
+     "values_low": {
+      "base": 15.037202431943001,
+      "bear": 11.689135692459624,
+      "bull": 20.316865941652953
+     }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
+        "id": "F3",
+        "quote": "Purchase of property and equipment | (1,976,915) | (705,863) | (1,275,612)"
+       },
+       {
+        "id": "F3",
+        "quote": "Purchase of intangible asset | (105,312) | (29,786) | (67,784)"
+       },
+       {
+        "id": "F3",
+        "quote": "Operating lease right-of-use assets acquired in operating lease | 1,737,913 | 86,216 | 3,835,419"
+       },
+       {
+        "id": "P4",
+        "quote": "Operating lease right-of-use assets | 1,902,655 | 5,030,988"
+       },
+       {
         "id": "REC",
-        "quote": "capital expenditure / revenue 0.0044"
+        "quote": "2025-12-31 | 0.0058 | 0.0045"
        }
       ],
-      "quotes_given": 1,
-      "why": "Capital spending has been tiny in every recent year (pooled about 0.44% of revenue), and a slight increase allows for some office and infrastructure growth."
+      "quotes_given": 5,
+      "why": "P&E purchases were 0.58% of 2025 revenue and the five-year pooled ratio is 0.44%; I set 1.0% to also cover intangible purchases, P&E prepayments and the $1.74 million of 2025 lease right-of-use additions, since ROU assets jumped to $5.03 million by September 30, 2026 as the company takes on new leases."
      },
      "fade_years": {
       "quotes": [
        {
         "id": "P1",
-        "quote": "currently our flagship mobile applications, Yalla and Yalla Ludo, still contribute to the majority of our revenues"
+        "quote": "currently our flagship mobile applications, Yalla and Yalla Ludo, still contribute to the majority of our revenues."
+       },
+       {
+        "id": "P4",
+        "quote": "Meanwhile, our new gaming initiatives began contributing to revenues as anticipated, complementing our core business and diversifying our growth drivers."
        }
       ],
-      "quotes_given": 1,
-      "why": "A moderate 10-year fade reflects that the core business is mature and new games must prove they can scale, so growth and margin converge gradually rather than quickly."
+      "quotes_given": 2,
+      "why": "Ten years: long enough for the games ramp to mature and margins to settle near their median, short enough to respect that two flagship apps still contribute the majority of revenues and consumer apps can age fast."
      },
      "long_run_op_margin": {
       "quotes": [
@@ -231,139 +323,167 @@
         "quote": "2023-12-31 | $318.9 million | 0.0503 | 0.3022"
        },
        {
+        "id": "REC",
+        "quote": "2021-12-31 | $273.1 million | 1.0243 | 0.3040"
+       },
+       {
+        "id": "REC",
+        "quote": "2025-12-31 | $341.9 million | 0.0067 | 0.3574"
+       },
+       {
         "id": "P2",
-        "quote": "mainly due to lower commission fees paid to third-party payment platforms by US$4.9 million from 2024 to 2025 as a result of diversified payment channels"
+        "quote": "Some of our competitors may have longer operating histories and significantly greater financial, technical and marketing resources than we do"
        }
       ],
-      "quotes_given": 2,
-      "why": "The 2023 margin was 30.2% and the 2022 margin 25.9%, so 35.7% looks like a peak. A long-run margin of 31% keeps part of the commission-cost savings while allowing for continued reinvestment and competition in a platform that is not growing quickly."
+      "quotes_given": 4,
+      "why": "I fade to 29%, near the recent median (30.2% in 2023, 30.4% in 2021) rather than the 35.7% peak, consistent with the base-rate finding that roughly half the gap between the latest margin and the 5-year median persists; better-resourced competitors are the downside case."
      },
      "op_margin": {
       "quotes": [
        {
         "id": "P3",
-        "quote": "Net income was US$32.7 million in the third quarter of 2026, compared with US$40.7 million in the third quarter of 2025."
+        "quote": "we do not incur significant content acquisition cost, such as incentive fees to key users or costs for acquiring media content."
+       },
+       {
+        "id": "P3",
+        "quote": "Cost of revenues as a percentage of our total revenues decreased from 35.5% in 2024 to 32.7% in 2025."
        },
        {
         "id": "P4",
-        "quote": "While doubling our selling and marketing expenses year over year to support the promotion of new products"
-       },
-       {
-        "id": "REC",
-        "quote": "2025-12-31 | $341.9 million | 0.0067 | 0.3574"
+        "quote": "Net income was US$32.7 million in the third quarter of 2026, compared with US$40.7 million in the third quarter of 2025. Net margin1 was 36.2% in the third quarter of 2026."
        }
       ],
-      "quotes_given": 3,
-      "why": "Net income fell year over year in both Q2 and Q3 2026 even though interest income on a large cash pile supports pre-tax profit. That implies an operating margin of roughly 30-32%, below the 35.7% of 2025, with marketing and development costs elevated for new products."
+      "quotes_given": 5,
+      "why": "Two consecutive years at 35.7% reflect structural cost advantages - no content acquisition cost, selling and marketing down from 14.2% of revenue in 2023 to 10.1% in 2025, cost of revenues down to 32.7% on payment-channel diversification - but technology and product development spending jumped 18.0% in 2025 for the new-games push and Q3 2026 net income fell ~20% YoY on flat revenue, so I start at 34% and fade about one point a year."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "return on tangible capital 0.8390"
+        "quote": "Base year: return on tangible capital 0.8390; tax rate 0.0262; total debt $0.0 million; cash counted as excess $668.2 million; net debt (debt less that cash) $-668.2 million."
        },
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.1108."
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0044; depreciation (without amortization of acquired intangibles) / revenue 0.0040."
+       },
+       {
+        "id": "REC",
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0916."
        }
       ],
-      "quotes_given": 2,
-      "why": "The model is asset-light, with a 2025 return on tangible capital of 0.839, but competition and the need to spend on development headcount and marketing should push the long-run return on new capital well below that level, though still above the cost of equity."
+      "quotes_given": 3,
+      "why": "Base-year return on tangible capital is 83.9% because the platform needs almost no capital (pooled capex 0.44% of revenue); the real growth investment is expensed product development and game launches that have carried 35%+ margins, but I haircut the long-run return to 20% for competition and product aging - still more than double the 9.16% threshold at which growth adds no value."
      },
      "rev_growth": {
       "quotes": [
        {
-        "id": "P2",
-        "quote": "further increased by 0.7% to US$341.9 million in 2025"
+        "id": "P3",
+        "quote": "Our revenues increased by 6.5% from US$318.9 million in 2023 to US$339.7 million in 2024 and further increased by 0.7% to US$341.9 million in 2025."
        },
        {
         "id": "P4",
-        "quote": "Revenues were US$82.6 million in the second quarter of 2026, compared with US$84.6 million in the second quarter of 2025."
+        "quote": "Revenues were US$90.4 million in the third quarter of 2026, representing an increase of 0.9% from the third quarter of 2025."
        },
        {
-        "id": "P3",
-        "quote": "representing an increase of 0.9% from the third quarter of 2025"
+        "id": "P4",
+        "quote": "Revenues once again exceeded the upper end of our guidance, with game services revenue increasing by 13.7% year over year."
+       },
+       {
+        "id": "P4",
+        "quote": "Paying users (in thousands) | 11,366 | 12,073"
        }
       ],
-      "quotes_given": 3,
-      "why": "Growth stalled at 0.7% in 2025. In 2026, Q2 revenue fell and Q3 rose only 0.9%, so year 1 is near flat. Games revenue (+13.7% in Q3) and rising MAUs and paying users should lift growth to the mid single digits, but the legacy chat business limits the pace."
+      "quotes_given": 4,
+      "why": "Growth has stalled - +0.7% in 2025 and +0.9% YoY in Q3 2026 - but games services grew 13.7% YoY, paying users recovered 6.2% YoY to 12.1 million and MAUs reached 47.2 million, so I model a modest re-acceleration to ~3% by year 3 as new gaming initiatives scale against a mature chatting franchise (about 56% of Q3 2026 revenue)."
      },
      "terminal_growth": {
       "quotes": [
        {
+        "id": "P3",
+        "quote": "Our average MAUs increased by 14.4% from 36.2 million in the three months ended December 31, 2023 to 41.4 million in the three months ended December 31, 2024, and further increased by 8.2% to 44.8 million in the three months ended December 31, 2025."
+       },
+       {
+        "id": "P2",
+        "quote": "the economies of a number of our markets in MENA are highly dependent upon the oil and gas industry;"
+       },
+       {
+        "id": "P2",
+        "quote": "our revenue model for social networking and gaming community may not remain effective and we cannot guarantee that our future monetization strategies will be successfully implemented or generate sustainable revenues and profit;"
+       },
+       {
         "id": "REC",
-        "quote": "long-run nominal growth anchor g_anchor 0.0375"
+        "quote": "Cost of equity r 0.0916; long-run nominal growth anchor g_anchor 0.0375."
        }
       ],
-      "quotes_given": 1,
-      "why": "The business is a MENA-focused mobile platform with limited revenue concentration beyond two flagship apps. A growth rate slightly below the long-run nominal anchor reflects a maturing core and emerging-market exposure."
+      "quotes_given": 4,
+      "why": "2% forever, below the 3.75% nominal anchor: MENA user growth is real (MAUs +8.2% in Q4 2025 and 47.2 million by Q3 2026) but discretionary spending hinges on oil-dependent economies and the company itself does not guarantee its virtual-currency monetization model remains effective."
      }
     },
     "risks": [
      {
-      "bear_value": 0.25,
-      "input_hit": "long_run_op_margin",
-      "risk": "Margin compresses further as new-product marketing and technology headcount do not convert into revenue, or payment-platform commissions rise again"
-     },
-     {
       "bear_value": 0.0,
       "input_hit": "rev_growth",
-      "risk": "Flagship apps keep shrinking and new games fail to scale, leaving revenue flat"
+      "risk": "Flagship concentration and paying-user fragility: Yalla and Yalla Ludo still contribute the majority of revenues, paying users already fell from 12.3 million to 10.4 million in Q4 2025 on fewer third-party payment-platform promotions, and competitors with far greater resources are circling; if chatting keeps eroding faster than games replace it, revenue stalls or shrinks."
      },
      {
-      "bear_value": 0.01,
-      "input_hit": "rev_growth",
-      "risk": "Fall in paying users when third-party payment promotions are reduced, as happened in Q4 2025"
+      "bear_value": 0.27,
+      "input_hit": "op_margin",
+      "risk": "Margin compression: Q3 2026 net income fell about 20% year over year on +0.9% revenue with the cost detail omitted from the evidence, while technology/product development and user-acquisition spending are rising for the new-games push; a sustained squeeze would pull margins toward the 2021-2022 range."
      },
      {
-      "bear_value": 0.15,
+      "bear_value": 0.005,
+      "input_hit": "terminal_growth",
+      "risk": "Monetization durability: the company warns its virtual-currency revenue model may not remain effective and that MENA discretionary spending hinges on oil-dependent economies; a broken community flywheel compresses forever growth."
+     },
+     {
+      "bear_value": 0.12,
       "input_hit": "return_on_new_investment_long_run",
-      "risk": "Lower long-run return on new investment as competition in MENA gaming intensifies"
+      "risk": "Tax-regime risk: loss of qualifying free zone person status would lift UAE tax toward 9% (top-up tax 15% for large multinationals), and a PRC deemed-residency determination would expose global income to 25% enterprise income tax, cutting after-tax returns on new investment."
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.26,
+      "long_run_op_margin": 0.24,
       "rev_growth": [
-       -0.045000000000000005,
-       -0.010000000000000002,
-       0.0,
-       -0.0050000000000000044,
-       -0.010000000000000002
+       -0.009999999999999998,
+       3.469446951953614e-18,
+       0.005000000000000001,
+       0.005000000000000001,
+       0.005000000000000001
       ],
-      "terminal_growth": 0.025
+      "terminal_growth": 0.01
      },
      "bull": {
       "long_run_op_margin": 0.35,
       "rev_growth": [
-       0.034999999999999996,
-       0.07,
-       0.08,
-       0.075,
-       0.07
+       0.035,
+       0.045000000000000005,
+       0.05,
+       0.05,
+       0.05
       ],
-      "terminal_growth": 0.04
+      "terminal_growth": 0.03
      }
     },
     "situation": {
-     "base_year_representative": "no",
+     "base_year_representative": "unclear",
      "cyclical": "no",
      "debt_level_representative": {
       "answer": "yes",
-      "why": "The company has no borrowings and a very large net cash position, and nothing in the evidence suggests it will take on debt."
+      "why": "Both the December 31, 2025 and September 30, 2026 balance sheets show no borrowings of any kind - liabilities are deferred revenue, leases, taxes and payables - and 2025 financing cash flows contain only option proceeds and share repurchases, so zero debt is the steady state for this cash-rich company."
      },
-     "margin_position": "The 2025 operating margin of 35.7% is near its multi-year high (30.2% in 2023, 25.9% in 2022). It was lifted by lower payment-commission costs and a disciplined marketing budget. The 2026 interim results show compression, because selling and marketing spend doubled in Q2 to launch new products, and net income fell from the prior-year quarters. I expect the margin to settle around 31-32%.",
+     "margin_position": "Operating margin climbed from 30.2% in 2023 to 35.7% in both 2024 and 2025 because the virtual-gift model carries no content acquisition cost, user acquisition is largely organic (selling and marketing fell from 14.2% of revenue in 2023 to 10.1% in 2025) and payment commissions dropped with channel diversification. That is a structural feature of the asset-light model rather than a cyclical peak, but rising product-development spending for the new-games push and the unexplained Q3 2026 profit drop show it is not guaranteed.",
      "tax_rate_representative": {
-      "answer": "no",
-      "why": "The 2.6% base-year rate reflects 0% qualifying free-zone income, and the filing says certain UAE subsidiaries could face 9% if QFZP conditions are not met (2024 was 9.4%), and a rate nearer 9% or above is likely over time."
+      "answer": "yes",
+      "why": "The 2.6% base-year rate is structural rather than lucky - certain UAE subsidiaries apply 0% tax on qualifying income as QFZP while other UAE entities pay 9% and PRC entities 25%, and 2023 ran at a similar ~2.3% - though the QFZP status is conditional and the rate spiked to about 9.4% in 2024 when the UAE CT Law was first applied."
      },
-     "why": "Revenue was flat in 2025 (+0.7%) while the margin peaked, so 2025 is a high-margin, no-growth year. In 2026, revenue was down in Q2 and up only 0.9% in Q3, while net income fell year over year as new-product spending rose. Games revenue is growing and paying users have rebounded, which supports a modest re-acceleration, but the margin base should be reset lower."
+     "why": "Yalla is a zero-debt, asset-light MENA social-network and casual-games operator whose growth collapsed from 102% in 2021 to 0.7% in 2025 while operating margin reached its best level in the filed history (35.7% in both 2024 and 2025). Profitability is representative of the last two years, but the 0.7% growth and the 2.6% tax rate sit at the weak/favorable extremes of their recent ranges (tax was 9.4% in 2024), and the unexplained ~20% year-over-year drop in Q3 2026 net income on +0.9% revenue clouds the forward run-rate. About 84% of total assets are cash, term deposits and short-term investments, so operating capital needs are trivial and the equity is a cash-rich earnings stream."
     },
-    "value_at_old_defaults": 11.594964788697242,
+    "value_at_old_defaults": 13.341030721606558,
     "values": {
-     "base": 11.878209096898503,
-     "bear": 8.99625350865343,
-     "bull": 14.705703963672256
+     "base": 12.110609053488764,
+     "bear": 10.035178874994886,
+     "bull": 15.025028198069215
     }
    },
    "3000": {
@@ -371,22 +491,26 @@
      "base_year_one_offs": [
       {
        "amount": 3310028.0,
-       "printed": 3310028,
+       "printed": "3310028",
        "quotes": [
         {
          "id": "F2",
          "quote": "Investment income (loss) | 3,310,028 | (2,805,945) | 1,728,308"
+        },
+        {
+         "id": "P3",
+         "quote": "Our investment income was US$3.3 million in 2025, compared to an investment loss of US$2.8 million in 2024, primarily due to changes in the fair value of wealth management products."
         }
        ],
-       "quotes_given": 1,
+       "quotes_given": 2,
        "scale": "units",
        "sign": "gain",
-       "what": "2025 investment income, mainly fair-value changes on wealth management products. It was a loss in 2024, so it is volatile and unlikely to recur at this level."
+       "what": "investment income from changes in the fair value of wealth management products, sitting between operating income and pretax income and not recurring at that amount"
       }
      ],
      "capital_events": {
-      "excess_cash_after": 666404835.0,
-      "excess_cash_before": 666404835.0,
+      "excess_cash_after": 666597622.0,
+      "excess_cash_before": 666597622.0,
       "figures": {
        "acquisitions_paid": {
         "amount": 0.0,
@@ -412,7 +536,7 @@
       "flags": [],
       "gross_events": 0.0,
       "interim_end": "2026-09-30",
-      "market_cap": 901864187.0,
+      "market_cap": 877571644.0,
       "net_effect_on_excess_cash": 0.0,
       "shares": {
        "after": 180082810.0,
@@ -430,23 +554,23 @@
        "shares_outstanding_at_interim_not_found_base_count_kept"
       ]
      },
-     "cash_interest_returned": 73920.58988915659,
+     "cash_interest_returned": 66083.14023092367,
      "cash_not_free": {
-      "amount": 1818312.0,
-      "printed": 1818312,
+      "amount": 1625525.0,
+      "printed": "1625525",
       "quotes": [
        {
-        "id": "P3",
-        "quote": "Restricted cash | 1,625,525 | 1,818,312"
+        "id": "F1",
+        "quote": "Restricted cash | 1,625,525 | 1,975,616"
        }
       ],
       "quotes_given": 1,
       "scale": "units",
-      "what": "restricted cash at September 30, 2026"
+      "what": "restricted cash excluded from freely spendable cash"
      },
-     "excess_cash_after": 666404835.0,
+     "excess_cash_after": 666597622.0,
      "excess_cash_before": 668223147.0,
-     "k0_after": 498479.4186927499,
+     "k0_after": 506316.86835098267,
      "k0_before": -2737627.9914180934,
      "k0_interest": 0.0,
      "one_offs_charge": 0,
@@ -454,6 +578,7 @@
      "stamps": [
       "cash_not_free_taken_out_of_excess_cash",
       "interest_on_cash_not_free_returned_to_the_earnings_base",
+      "cash_not_free_counted_in_working_capital",
       "base_year_one_offs_taken_out_of_k0",
       "ronic0_not_readjusted",
       "acquisitions_paid_not_filed_taken_as_0",
@@ -463,23 +588,22 @@
       "disposals_received_not_filed_taken_as_0",
       "shares_outstanding_at_interim_not_found_base_count_kept"
      ],
-     "x0_after": 118533704.23321152,
+     "w_after": 0.12105882260389168,
+     "w_before": 0.11630496524648862,
+     "x0_after": 118526071.86595152,
      "x0_before": 121685132.48140684
     },
     "confidence": "medium",
     "diagnostics": {
-     "da_rule": "pooled",
+     "da_rule": "net_rollforward",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 1251656542.0194,
-     "seam_ratio": 1.0254103090123103,
-     "tv_share": 0.31551934201358506,
-     "wedge_rate_5": -0.008512397381925546
+     "equity_value": 1529727923.0742369,
+     "seam_ratio": 1.0138715247739452,
+     "tv_share": 0.3823349524930035,
+     "wedge_rate_5": -0.002562156171470939
     },
     "flags": [
-     "growth_outside_filed_record: rev_growth.y1 0.0000 (filed 0.0067 to 1.1260)",
-     "base_year_not_representative",
-     "tax_rate_representative_no: The 2.6% rate depends on 0% free-zone treatment for some UAE subsidiaries ('more likely than not' to qualify), and a 9% UAE rate, a 15% top-up tax or PRC 25% rates could apply.",
-     "quotes_verified: 10 of 10",
+     "quotes_verified: 15 of 16",
      "acquisitions_paid_not_filed_taken_as_0",
      "buybacks_paid_not_filed_taken_as_0",
      "shares_issued_proceeds_not_filed_taken_as_0",
@@ -488,206 +612,273 @@
      "shares_outstanding_at_interim_not_found_base_count_kept"
     ],
     "inputs": {
-     "capex_to_revenue": 0.005,
+     "capex_to_revenue": 0.012,
      "fade_years": 10,
-     "long_run_op_margin": 0.3,
+     "long_run_op_margin": 0.28,
      "op_margin": [
-      0.29,
-      0.295,
-      0.3,
-      0.305,
+      0.33,
+      0.33,
+      0.33,
+      0.32,
       0.31
      ],
-     "return_on_new_investment_long_run": 0.3,
+     "return_on_new_investment_long_run": 0.2,
      "rev_growth": [
-      0.0,
+      0.02,
+      0.03,
+      0.035,
       0.04,
-      0.05,
-      0.05,
       0.04
      ],
      "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "margin 0.3307 (persist), growth 0.0375, terminal RONIC 0.1108 (equity return r 0.1108), F 10",
+    "old_defaults_inputs": "margin 0.3307 (persist), growth 0.0375, terminal RONIC 0.0916 (equity return r 0.0916), F 10",
     "prior_read_claims": {
-     "dropped_unsupported": 2,
-     "kept": 59
+     "dropped_unsupported": 9,
+     "kept": 75
     },
     "ranges": {
      "long_run_op_margin": [
-      0.25,
-      0.34
+      0.2,
+      0.36
      ],
      "rev_growth_y3": [
       0.0,
-      0.08
+      0.06
      ],
      "terminal_growth": [
-      0.02,
+      0.0,
       0.04
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.7336186711409698,
+      "beta_se": 0.05009756659831188,
+      "beta_used": 0.7468660686321087,
+      "beta_used_unclamped": 0.7468660686321087,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 1.2747,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "YALA",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9755168090551681,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.09160228967330195,
+     "loading_adjusted": 1.2747,
+     "rf": 0.049,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.11156678131631491,
+     "ke_low": 0.07163779803028898,
+     "values_high": {
+      "base": 10.939953192188316,
+      "bear": 8.602646554066196,
+      "bull": 13.73033010976373
+     },
+     "values_low": {
+      "base": 16.83789383876837,
+      "bear": 10.631184264925523,
+      "bull": 25.950749622159115
+     }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "capital expenditure / revenue 0.0044"
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0044; depreciation (without amortization of acquired intangibles) / revenue 0.0040."
+       },
+       {
+        "id": "F3",
+        "quote": "Purchase of property and equipment | (1,976,915) | (705,863) | (1,275,612)"
+       },
+       {
+        "id": "F3",
+        "quote": "Operating lease right-of-use assets acquired in operating lease | 1,737,913 | 86,216 | 3,835,419"
+       }
+      ],
+      "quotes_given": 3,
+      "why": "The FILED RECORD's pooled 0.44% counts only the property-and-equipment line; adding the filed intangible purchases, P&E prepayments and operating-lease right-of-use additions (whose carrying amount is reduced inside depreciation) lifts 2025 to about 1.2% of revenue, so I hold 1.2% including the spending the games expansion needs."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "P4",
+        "quote": "Meanwhile, our new gaming initiatives began contributing to revenues as anticipated, complementing our core business and diversifying our growth drivers."
        }
       ],
       "quotes_given": 1,
-      "why": "Capital spending has been minimal, at 0.2-0.6% of revenue over the last five years, so I use 0.5%."
+      "why": "Ten years lets the new gaming initiatives and the move outside MENA play out and the margin fade gradually before the terminal period, fitting a company whose flagship apps are maturing while newer drivers are only now beginning to contribute."
      },
-     "fade_years": {
+     "long_run_op_margin": {
       "quotes": [
        {
         "id": "P1",
         "quote": "currently our flagship mobile applications, Yalla and Yalla Ludo, still contribute to the majority of our revenues."
        }
       ],
-      "quotes_given": 1,
-      "why": "Revenue is still concentrated in two flagship apps, and the new gaming products need time to prove durable, so a moderate 10-year fade is appropriate."
-     },
-     "long_run_op_margin": {
-      "quotes": [
-       {
-        "id": "P2",
-        "quote": "Operating income | 96,355 | 30.2 | 121,402 | 35.7 | 122,217 | 35.7"
-       },
-       {
-        "id": "REC",
-        "quote": "2022-12-31 | $303.6 million | 0.1116 | 0.2592"
-       }
-      ],
       "quotes_given": 2,
-      "why": "The history ranges from 25.9% to 35.7%. I fade to about 30%, below the 2025 peak, because of heavier spend on new products, possible tax and commission pressure, and the base rate that about half the gap to the median persists."
+      "why": "The base rate pulls the margin toward roughly the midpoint between the 35.7% latest margin and the ~30% five-year median visible in the FILED RECORD, and competition plus concentration in two flagship apps argue 35.7% cannot hold for ever, so I fade to 28%."
      },
      "op_margin": {
       "quotes": [
        {
-        "id": "P4",
-        "quote": "While doubling our selling and marketing expenses year over year to support the promotion of new products"
+        "id": "P3",
+        "quote": "Operating income | 96,355 | 30.2 | 121,402 | 35.7 | 122,217 | 35.7"
        },
        {
         "id": "P3",
-        "quote": "Net income was US$32.7 million in the third quarter of 2026, compared with US$40.7 million in the third quarter of 2025."
+        "quote": "Cost of revenues as a percentage of our total revenues decreased from 35.5% in 2024 to 32.7% in 2025."
+       },
+       {
+        "id": "P4",
+        "quote": "Net income was US$32.7 million in the third quarter of 2026, compared with US$40.7 million in the third quarter of 2025. Net margin1 was 36.2% in the third quarter of 2026."
        }
       ],
-      "quotes_given": 2,
-      "why": "Marketing doubled year over year in Q2 2026 and R&D headcount is growing, while Q3 net margin of 36.2% includes about 7% of revenue from interest income. That implies an operating margin near 29% in 2026, recovering slowly if the new titles scale."
+      "quotes_given": 3,
+      "why": "Two consecutive years printed a 35.7% operating margin on a no-content-cost, organically acquired user base, with cost of revenues down to 32.7% of revenue; but Q3 2026 net income fell to US$32.7 million from US$40.7 million on +0.9% revenue with the cost detail cut from the evidence, so I set year 1 at 33% and fade to 31% as games mix, user acquisition and new-market spending build."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "return on tangible capital 0.8390"
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0916."
+       },
+       {
+        "id": "REC",
+        "quote": "Base year: return on tangible capital 0.8390; tax rate 0.0262; total debt $0.0 million; cash counted as excess $668.2 million; net debt (debt less that cash) $-668.2 million."
        }
       ],
-      "quotes_given": 1,
-      "why": "The business is asset-light, with a base-year return on tangible capital of 0.839, but new investment in games and marketing and competition should push returns well below that. I use 30%, which is still above the 11.1% cost of equity."
+      "quotes_given": 2,
+      "why": "Growth adds no value below 9.16% per the FILED RECORD, and the base-year 83.9% return on tangible capital rests on a tiny tangible base because growth is funded by expensed technology and marketing spend rather than capex; I set 20%, well above break-even but far below the extraordinary base-year return, since competition should compress marginal returns."
      },
      "rev_growth": {
       "quotes": [
        {
-        "id": "P3",
+        "id": "P1",
+        "quote": "Our revenues increased by 6.5% from US$318.9 million in 2023 to US$339.7 million in 2024 and further increased by 0.7% to US$341.9 million in 2025."
+       },
+       {
+        "id": "P4",
         "quote": "Revenues were US$90.4 million in the third quarter of 2026, representing an increase of 0.9% from the third quarter of 2025."
        },
        {
         "id": "P4",
-        "quote": "Revenues were US$82.6 million in the second quarter of 2026, compared with US$84.6 million in the second quarter of 2025."
+        "quote": "with game services revenue increasing by 13.7% year over year."
        }
       ],
-      "quotes_given": 2,
-      "why": "Revenue was flat in 2025 and roughly flat in 2026 (Q2 down 2.4%, Q3 up 0.9%), so year 1 is about 0%. Growth then recovers to 4-5% as games services grow double digits and MAUs and paying users rise, though the flagship apps are mature."
+      "quotes_given": 3,
+      "why": "Growth has stalled: +6.5% in 2024, +0.7% in 2025 and +0.9% YoY in Q3 2026, because flat chat revenue offsets games growing 13.7%. I let the gaming initiatives and the paying-user recovery lift growth only gradually to 4% by year 5, well below the ~8-9% MAU growth, since ARPPU gains have so far mostly offset paying-user swings."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "long-run nominal growth anchor g_anchor 0.0375"
+        "quote": "Cost of equity r 0.0916; long-run nominal growth anchor g_anchor 0.0375."
+       },
+       {
+        "id": "P2",
+        "quote": "our revenue model for social networking and gaming community may not remain effective and we cannot guarantee that our future monetization strategies will be successfully implemented or generate sustainable revenues and profit;"
        }
       ],
-      "quotes_given": 1,
-      "why": "The company is a regional MENA business with a long runway in mobile adoption but is concentrated in mature flagship apps. I set growth slightly below the 3.75% anchor."
+      "quotes_given": 2,
+      "why": "MENA social networking and gaming should keep growing with the digital economy, but the virtual-currency monetization model is not guaranteed and two apps carry most of the revenue, so I set 3%, just under the 3.75% nominal anchor in the FILED RECORD."
      }
     },
     "risks": [
      {
-      "bear_value": -0.01,
+      "bear_value": -0.02,
       "input_hit": "rev_growth",
-      "risk": "Paying users and revenue stagnate or decline, because the flagship apps mature and the company depends on third-party payment-platform promotions"
+      "risk": "Chat revenue keeps declining and paying users fall again on fewer third-party payment platform promotions, leaving revenue flat to down for years."
      },
      {
-      "bear_value": 0.24,
+      "bear_value": 0.25,
+      "input_hit": "op_margin",
+      "risk": "The unexplained Q3 2026 profit decline proves structural as mid-core games bring content and licensing costs the chat model never carried."
+     },
+     {
+      "bear_value": 0.2,
       "input_hit": "long_run_op_margin",
-      "risk": "Margin stays compressed as marketing and R&D spend on new games fails to pay off, and tax rises (UAE 9% or top-up tax, PRC 25%)"
+      "risk": "Better-resourced competitors take users from the two flagship apps, eroding the franchise margin over the fade period."
      },
      {
-      "bear_value": 0.02,
+      "bear_value": 0.0,
       "input_hit": "terminal_growth",
-      "risk": "Long-run growth fades toward the low end because of MENA political and macro risk and entertainment competition"
+      "risk": "The virtual-currency monetization model stops working and the platform stagnates in real terms after the fade."
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.25,
+      "long_run_op_margin": 0.2,
       "rev_growth": [
-       -0.05,
-       -0.010000000000000002,
+       -0.015000000000000003,
+       -0.0050000000000000044,
        0.0,
-       0.0,
-       -0.010000000000000002
+       0.0049999999999999975,
+       0.0049999999999999975
       ],
-      "terminal_growth": 0.02
+      "terminal_growth": 0.0
      },
      "bull": {
-      "long_run_op_margin": 0.34,
+      "long_run_op_margin": 0.36,
       "rev_growth": [
-       0.03,
-       0.07,
-       0.08,
-       0.08,
-       0.07
+       0.045,
+       0.05499999999999999,
+       0.06,
+       0.065,
+       0.065
       ],
       "terminal_growth": 0.04
      }
     },
     "situation": {
-     "base_year_representative": "no",
+     "base_year_representative": "unclear",
      "cyclical": "no",
      "debt_level_representative": {
       "answer": "yes",
-      "why": "The company has no borrowings and large net cash, and nothing in the evidence suggests it will take on debt."
+      "why": "The FILED RECORD shows total debt of $0.0 million and net debt of $-668.2 million, and the balance sheets list only operating liabilities such as deferred revenue and leases, so a debt-free structure is the steady state."
      },
-     "margin_position": "The 2025 operating margin of 35.7% is the high point of the filed history, as the 2022 and 2023 margins were 25.9% and 30.2%. It was lifted by cheaper payment commissions and by marketing cut from 14.2% to 9.2% of revenue in 2024. Revenue is now flat while marketing and product-development spend rises, and interim net income is down about 20% year over year, so the margin is likely to fall in 2026 and recover only partly.",
+     "margin_position": "Operating margin is high and stable at 35.7% in both 2024 and 2025 (up from 30.2% in 2023) because the model carries no content acquisition or key-user incentive costs, user acquisition is largely organic, and diversified payment channels cut commission fees; the pressure on it is rising technology and marketing spend behind new gaming initiatives and new markets.",
      "tax_rate_representative": {
-      "answer": "no",
-      "why": "The 2.6% rate depends on 0% free-zone treatment for some UAE subsidiaries ('more likely than not' to qualify), and a 9% UAE rate, a 15% top-up tax or PRC 25% rates could apply."
+      "answer": "unclear",
+      "why": "The FILED RECORD's 2.6% rate depends on QFZP 0% treatment of qualifying UAE income (other UAE subsidiaries pay 9%, PRC subsidiaries 25% or 15%) and it swung from US$13.9 million of tax in 2024 to US$4.0 million in 2025, so the low rate may not persist."
      },
-     "why": "2025 had a peak margin, a very low 1.2% tax charge and 0.7% revenue growth. Interim 2026 results show falling profit (Q2 net income US$29.3 million against US$36.5 million; Q3 US$32.7 million against US$40.7 million) as the company spends on new games. Base-year operating income is a reasonable starting point, but the margin should step down in year 1."
+     "why": "The 35.7% operating margin repeats 2024 and looks like the current run-rate, but 2025 revenue growth of 0.7% was the weakest on record, the 2.6% effective tax rate is unusually low, and Q3 2026 net income fell to US$32.7 million from US$40.7 million for reasons the evidence omits. Base-year earnings may therefore overstate the forward run-rate, which is why I start margins below 35.7%."
     },
-    "value_at_old_defaults": 11.594964788697242,
+    "value_at_old_defaults": 13.341030721606558,
     "values": {
-     "base": 11.33058384416509,
-     "bear": 8.692337191358492,
-     "bull": 14.223521438317889
+     "base": 12.94763954237835,
+     "bear": 9.408905427156029,
+     "bull": 17.469080610877487
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": 11.594964788697242,
-  "value_at_old_defaults_quoted": 11.594964788697242,
-  "version": "decided.v3.1 2026-11-20 WO_NC10a"
+  "value_at_old_defaults": 13.341030721606558,
+  "value_at_old_defaults_quoted": 13.341030721606558,
+  "version": "decided.v3.6 2026-12-17 DA3"
  },
- "equity_value": 2089752324.767448,
+ "equity_value": 2256279910.411152,
  "family": "operating",
  "far_from_price": true,
  "filed_shares": 180082810.0,
- "flags": [],
+ "flags": [
+  "Yalla Group formally announced its unaudited third quarter financial results via a 6-K exhibit press release: revenues of US$90.4 million, up 0.9% year over year, and net income of US$32.7 million (net margin 36.2%), compared with US$40.7 million in the prior-year quarter.",
+  "In the same results release, management stated that revenues once again exceeded the upper end of guidance, with game services revenue up 13.7% year over year, paying users up 6.2% year over year to 12.1 million, average MAUs reaching 47,241 (table in thousands), and new gaming initiatives beginning to contribute to revenues as anticipated.",
+  "The annual report's consolidated statement of cash flows reports repurchase of ordinary shares of (56,564,713) as a financing outflow for fiscal 2025, compared with (13,911,356) for fiscal 2024 (statement denominated in U.S. dollars)."
+ ],
  "in_code_book": false,
- "ke": 0.11114375453902048,
+ "ke": 0.09160228967330195,
  "market_cap_at_publish": 877571676,
- "model": "gemini-4-hydrogen-high",
+ "model": "glm-5.3-flash",
  "news": [
   {
    "day": "2026-12-15",
@@ -721,132 +912,145 @@
  "pending_offer": null,
  "price_at_publish": 5.78,
  "qwen_book": null,
- "rate_band_verdicts": null,
- "screener_commit": "6d64d0af96751bb68dfa782658e8004d75ae87df",
+ "rate_band_verdicts": {
+  "high": "BUY",
+  "low": "BUY"
+ },
+ "reading": {
+  "date": "2026-12-19T02:40:47Z",
+  "model": "glm-5.3-flash via the Z.ai API",
+  "reused": false,
+  "run_dir": "cache/m3m_glm/runs/YALA_20261219T024047Z_354daafb8918_1"
+ },
+ "release_truncated": [],
+ "screener_commit": "ac08cc60ee0f634fcaa9e9d77ea3446989d68b1e",
  "seed_base": {
-  "1000": 11.878209096898503,
-  "3000": 11.33058384416509
+  "1000": 12.110609053488764,
+  "3000": 12.94763954237835
  },
  "seeds_agree": true,
  "share_unit_note": null,
- "source": "valuation inputs decided by claude-sonnet-5-5 (decided.v3.1: balance sheet moved to the newest interim; re-valued 2026-11-20)",
+ "source": "on request (method_changed)",
  "tasks": {
   "business_model": [
    {
-    "basis": "stated in P2",
-    "claim": "Yalla Group Limited operates a mobile social networking and gaming platform where users access basic group chatting functions for free and can purchase virtual currencies to buy virtual items, upgrade services, or play games.",
+    "basis": "Stated: company business description in the 20-F Item 4 business overview and Item 5 results discussion.",
+    "claim": "Yalla Group makes money primarily by providing group chatting and games services on its mobile platform, monetized through users purchasing virtual currencies.",
     "facts": [
      "P1",
-     "P2"
+     "P3"
     ],
     "quotes": [
-     "We operate a social networking and gaming platform using a revenue model whereby users can get free access to the basic functions on the platform for our group chatting service but have the options to purchase virtual currencies.",
+     "We primarily generate our revenue by providing group chatting and games services.",
      "Individual users consume virtual currencies to purchase virtual items and upgrade services or play games on our platform."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P1 and P2",
-    "claim": "The platform sells virtual items consisting mainly of virtual gifts and chat room or game privileges, along with upgrade services such as VIP rights or premium memberships, none of which are convertible into real money or resalable between users.",
+    "basis": "Stated: 20-F Item 5 revenue model description.",
+    "claim": "The model is freemium: basic group-chat access is free, and revenue arises only when users choose to purchase virtual currencies.",
     "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "Virtual items primarily consist of various virtual gifts and privileges in chat rooms or games.",
-     "Upgrade services primarily consist of VIP rights or premium membership on our platform.",
-     "While our users may receive virtual gifts and accumulate virtual currencies on our platform, none of the virtual gifts and virtual currencies are convertible into real money under any circumstance and our users are unable to sell such virtual items to other users through our platform."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1 and P2",
-    "claim": "The company serves individual users primarily in the Middle East and North Africa (MENA), particularly Arabic-speaking users, with products localized to regional customs and offline social leisure traditions.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "A substantial number of our users are Arabic-speaking, and activities on our platform mirror popular offline social leisure activities in MENA.",
-     "In addition, we launched three more casual game mobile applications targeting different regions, namely Yalla Baloot, a card game designed for Saudi Arabian users, 101 Okey Yalla, a board game designed for Turkish users, and Yalla Parchis, a South American version of Yalla Ludo."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1 and P3",
-    "claim": "Although Yalla has added Yalla Game Limited for mid-core and hard-core games alongside Yalla Baloot, 101 Okey Yalla, Yalla Parchis, YallaChat, and WeMuslim, its two flagship apps\u2014Yalla and Yalla Ludo\u2014still contribute the majority of revenues.",
-    "facts": [
-     "P1",
      "P3"
+    ],
+    "quotes": [
+     "We operate our social networking and gaming platform using a revenue model whereby users can get free access to the basic functions on the platform for our group chatting service but have the options to purchase virtual currencies."
+    ],
+    "support": "quote_not_found"
+   },
+   {
+    "basis": "Stated: 20-F Item 4 business overview.",
+    "claim": "Revenue comes from two flagship applications, Yalla (voice-centric group chat) and Yalla Ludo (casual games), which still contribute the majority of revenues, alongside a wider ecosystem of products such as YallaChat, WeMuslim, Yalla Baloot, 101 Okey Yalla and Yalla Parchis.",
+    "facts": [
+     "P1"
     ],
     "quotes": [
      "We operate two flagship mobile applications, Yalla, a voice-centric group chat platform, and Yalla Ludo, a casual gaming application featuring online versions of board games popular in MENA, with in-game voice chat and localized majlis functions.",
-     "Though we expect that these various new products will enable us to further diversify our revenue streams in the future, currently our flagship mobile applications, Yalla and Yalla Ludo, still contribute to the majority of our revenues."
+     "currently our flagship mobile applications, Yalla and Yalla Ludo, still contribute to the majority of our revenues.",
+     "In addition, our growing Yalla ecosystem includes YallaChat, an instant message, or IM, product tailored for Arabic users, WeMuslim, a product that supports Arabic users in observing their customs, and casual games such as Yalla Baloot and 101 Okey Yalla, developed to sustain vibrant local gaming communities in MENA."
     ],
-    "support": "number_not_listed"
+    "support": "supported"
    },
    {
-    "basis": "stated in F2, P3, and P4",
-    "claim": "The annual consolidated income statement reports a single Revenues line ($ 341,938,110 in 2025), whereas quarterly releases disaggregate revenue into chatting services (US$50.3 million in the third quarter of 2026) and games services (US$38.4 million in the third quarter of 2026), with management referring to games services as a segment (41.4% of total revenue in the second quarter of 2026).",
+    "basis": "Stated: 20-F Item 4 and Item 3.D; S0 lists the company as UAE-domiciled.",
+    "claim": "Customers are predominantly Arabic-speaking users with MENA as the key market; the platform was available in over 160 countries as of December 31, 2025, and the company describes itself as the largest MENA-based online social networking and gaming company by 2022 revenue (Frost and Sullivan).",
     "facts": [
-     "F2",
+     "P1",
+     "P2",
+     "S0"
+    ],
+    "quotes": [
+     "A substantial number of our users are Arabic-speaking, and activities on our platform mirror popular offline social leisure activities in MENA.",
+     "We are headquartered in the UAE, and MENA is our key market.",
+     "As of December 31, 2025, our mobile platform was available in over 160 countries, with Yalla in eight languages and Yalla Ludo in two languages.",
+     "we have built a large and vibrant Yalla community and are the largest MENA-based online social networking and gaming company in terms of revenue in 2022 according to Frost and Sullivan."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: 20-F Item 5; corroborated by the 20-F consolidated income statement (F2).",
+    "claim": "Annual revenues grew from US$318.9 million in 2023 to US$339.7 million in 2024 (+6.5%) and to US$341.9 million in 2025 (+0.7%), with growth decelerating sharply in 2025.",
+    "facts": [
      "P3",
+     "F2"
+    ],
+    "quotes": [
+     "Our revenues increased by 6.5% from US$318.9 million in 2023 to US$339.7 million in 2024 and further increased by 0.7% to US$341.9 million in 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: 20-F Item 5 key operating metrics discussion.",
+    "claim": "A key revenue driver is user-base growth: average MAUs rose 8.2% to 44.8 million in the fourth quarter of 2025, after 14.4% growth in the prior-year quarter.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Our average MAUs increased by 14.4% from 36.2 million in the three months ended December 31, 2023 to 41.4 million in the three months ended December 31, 2024, and further increased by 8.2% to 44.8 million in the three months ended December 31, 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: 20-F Item 5 paying-users and ARPPU discussion.",
+    "claim": "Monetization moved in opposite directions in Q4 2025: paying users fell from 12.3 million to 10.4 million, mainly on fewer promotion events held by third-party payment platforms, while ARPPU rose from US$7.2 to US$7.9 on enhanced social and gamification features.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "The number of paying users decreased from 12.3 million for the fourth quarter of 2024 to 10.4 million for the fourth quarter of 2025, primarily due to fewer promotion events held by third-party payment platforms in the same period.",
+     "Our ARPPU increased from US$7.2 in the fourth quarter of 2024 to US$7.9 in the same period of 2025 mainly because our enhanced social and gamification features derive users to spend more on our platform."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: unaudited Q3 2026 results furnished on Form 6-K; the absence of a formal segment note is inferred from the excerpts provided.",
+    "claim": "Revenue is disclosed in two service lines: in Q3 2026 chatting services generated US$50.3 million and games services US$38.4 million within total revenues of US$90.4 million (+0.9% year over year); no other reportable segment disclosure appears in the excerpts.",
+    "facts": [
      "P4"
     ],
     "quotes": [
-     "Revenues | $ 341,938,110 | $ 339,675,845 | $ 318,877,564",
+     "Revenues were US$90.4 million in the third quarter of 2026, representing an increase of 0.9% from the third quarter of 2025.",
      "Revenues generated from chatting services in the third quarter of 2026 were US$50.3 million.",
-     "Revenues generated from games services in the third quarter of 2026 were US$38.4 million.",
-     "Total revenues were US$82.6 million, with revenues from games services growing to US$34.2 million, increasing the segment\u2019s contribution to 41.4%."
+     "Revenues generated from games services in the third quarter of 2026 were US$38.4 million."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P2 and P3",
-    "claim": "Expanding the active user base drives revenue potential, with average MAUs rising 14.4% to 41.4 million in the fourth quarter of 2024, 8.2% to 44.8 million in the fourth quarter of 2025, and reaching 47,241 (table in thousands) in the third quarter of 2026.",
+    "basis": "Stated: founder/CEO quote in the 6-K press release exhibit.",
+    "claim": "Games services are the current growth engine: game services revenue increased 13.7% year over year in Q3 2026, and management said new gaming initiatives began contributing to revenues and diversifying growth drivers.",
     "facts": [
-     "P2",
+     "P4"
+    ],
+    "quotes": [
+     "Revenues once again exceeded the upper end of our guidance, with game services revenue increasing by 13.7% year over year.",
+     "Meanwhile, our new gaming initiatives began contributing to revenues as anticipated, complementing our core business and diversifying our growth drivers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: 20-F Item 5 costs and expenses discussion.",
+    "claim": "Cost of revenues consists mainly of commission fees paid to third-party payment platforms plus staff costs; it fell 7.1% to US$111.9 million in 2025, mainly because commission fees dropped US$4.9 million as payment channels were diversified.",
+    "facts": [
      "P3"
-    ],
-    "quotes": [
-     "Our average MAUs increased by 14.4% from 36.2 million in the three months ended December 31, 2023 to 41.4 million in the three months ended December 31, 2024, and further increased by 8.2% to 44.8 million in the three months ended December 31, 2025.",
-     "Average MAUs (in thousands) | 43,420 | 47,241"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2 and P3",
-    "claim": "Revenues are directly affected by paying users and ARPPU: in the fourth quarter of 2025 paying users fell from 12.3 million to 10.4 million due to fewer third-party payment platform promotions while ARPPU rose from US$7.2 to US$7.9, before paying users increased 6.2% year over year to 12.1 million in the third quarter of 2026.",
-    "facts": [
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "Our revenues are primarily affected by the number of paying users and ARPPU.",
-     "The number of paying users decreased from 12.3 million for the fourth quarter of 2024 to 10.4 million for the fourth quarter of 2025, primarily due to fewer promotion events held by third-party payment platforms in the same period.",
-     "Our ARPPU increased from US$7.2 in the fourth quarter of 2024 to US$7.9 in the same period of 2025 mainly because our enhanced social and gamification features derive users to spend more on our platform.",
-     "Our flagship products continued to demonstrate strong user engagement and community loyalty, driving a year-over-year increase of 6.2% in paying users to 12.1 million."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2",
-    "claim": "Because the platform centers on user-to-user interactions, the company avoids significant content acquisition costs such as incentive fees to key users or media content purchases, while benefiting from organic word-of-mouth user referrals.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "As our platform promotes users\u2019 interactions, we do not incur significant content acquisition cost, such as incentive fees to key users or costs for acquiring media content.",
-     "We benefit from organic user acquisition through word-of-mouth referrals, and we will also continue to focus on cost-effective user acquisition channels to manage selling and marketing expenses."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2",
-    "claim": "Cost of revenues consists mainly of third-party payment platform commission fees and platform operations staff costs, decreasing 7.1% from US$120.5 million in 2024 to US$111.9 million in 2025 primarily because diversified payment channels lowered commission fees by US$4.9 million.",
-    "facts": [
-     "P2"
     ],
     "quotes": [
      "Our cost of revenues consists primarily of (i) commission fees paid to third party payment platforms and (ii) staff cost and expenses related to the operations of our mobile platform.",
@@ -855,61 +1059,110 @@
     "support": "supported"
    },
    {
-    "basis": "stated in P2 and P4",
-    "claim": "Selling and marketing expenses are driven primarily by advertising and market promotion alongside staff, rental, and depreciation costs, increasing 10.2% from US$31.3 million in 2024 to US$34.6 million in 2025 as advertising and promotion rose US$7.3 million, and doubling year over year in the second quarter of 2026 to promote new products.",
+    "basis": "Stated: 20-F Item 5 comparison of 2025 and 2024 results.",
+    "claim": "Operating expenses rose in 2025 on user acquisition and hiring: selling and marketing +10.2% to US$34.6 million (advertising and market promotion +US$7.3 million), technology and product development +18.0% to US$34.3 million (staff costs +US$5.4 million), and general and administrative +4.1% to US$39.0 million (foreign exchange loss +US$2.1 million).",
     "facts": [
-     "P2",
+     "P3"
+    ],
+    "quotes": [
+     "Our selling and marketing expenses increased by 10.2% from US$31.3 million in 2024 to US$34.6 million in 2025, mainly due to an increase in advertising and market promotion expenses by US$7.3 million from 2024 to 2025 attributable to our continued user acquisition efforts and expanding product portfolio, and partially offset by a decrease of US$2.9 million in salaries and benefits for our selling and marketing staff.",
+     "Our technology and product development expenses increased by 18.0% from US$29.0 million in 2024 to US$34.3 million in 2025, mainly due to an increase in salaries and benefits for our technology and product development staff by US$5.4 million from 2024 to 2025, driven by an increase in the headcount of our technology and product development staff to support the development of new businesses and expansion of our product portfolio.",
+     "Our general and administrative expenses increased by 4.1% from US$37.4 million in 2024 to US$39.0 million in 2025.",
+     "The increase was mainly due to an increase in foreign exchange loss of US$2.1 million from 2024 to 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: 20-F Item 4 and Item 5; corroborated by the 20-F income statement (F2).",
+    "claim": "The asset-light model yields high profitability: the company states it incurs no significant content acquisition cost, and net income rose 10.4% to US$148.1 million in 2025.",
+    "facts": [
+     "P1",
+     "P3",
+     "F2"
+    ],
+    "quotes": [
+     "Therefore, we do not incur significant content acquisition cost, such as incentive fees to key users or costs for acquiring media content.",
+     "As a result of the foregoing, our net income increased by 10.4% from US$134.2 million in 2024 to US$148.1 million in 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: 20-F Item 5; the 20-F balance sheet (F1) corroborates the lower term-deposit position at year-end 2025.",
+    "claim": "A notable slice of pre-tax income is financial rather than operational: interest income was US$25.7 million in 2025, down from US$28.7 million in 2024, mainly because the term-deposit position decreased.",
+    "facts": [
+     "P3",
+     "F1"
+    ],
+    "quotes": [
+     "Our interest income decreased from US$28.7 million in 2024 to US$25.7 million in 2025, primarily due to the decreased position of term deposits."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: 20-F Item 5 taxation discussion.",
+    "claim": "Taxes are a cost driver tied to the UAE corporate tax regime: certain UAE subsidiaries apply a 0% rate as qualifying free zone persons while other UAE subsidiaries are taxed at 9%, and income tax expense fell from US$13.9 million in 2024 to US$4.0 million in 2025 mainly on lower UAE corporate tax.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Certain of our UAE subsidiaries apply 0% tax rate on their qualifying income, as QFZP for the years ended December 31, 2024 and 2025, while other UAE subsidiaries are subject to the corporate tax at a rate of 9%.",
+     "Our income tax expense decreased from US$13.9 million in 2024 to US$4.0 million in 2025, primarily due to a decrease in UAE corporate tax."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: unaudited Q3 2026 results furnished on Form 6-K; the 47,241 and 12,073 figures are the September 30, 2026 quarter values in the key operating data table whose row labels print (in thousands).",
+    "claim": "In the most recent reported quarter (Q3 2026), net income was US$32.7 million versus US$40.7 million a year earlier, while paying users rose 6.2% year over year to 12.1 million (12,073 in thousands per the key operating data table) and average MAUs reached 47,241 (in thousands).",
+    "facts": [
      "P4"
     ],
     "quotes": [
-     "Our selling and marketing expenses consist primarily of (i) advertising costs and market promotion expenses and (ii) staff cost, rental and depreciation related to selling and marketing functions.",
-     "Our selling and marketing expenses increased by 10.2% from US$31.3 million in 2024 to US$34.6 million in 2025, mainly due to an increase in advertising and market promotion expenses by US$7.3 million from 2024 to 2025 attributable to our continued user acquisition efforts and expanding product portfolio, and partially offset by a decrease of US$2.9 million in salaries and benefits for our selling and marketing staff.",
-     "While doubling our selling and marketing expenses year over year to support the promotion of new products, we maintained a healthy non-GAAP net margin of 41.7% through increased efficiency."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2",
-    "claim": "Technology and product development expenses consist mainly of staff and related costs for designing new platform features and self-developed games, growing 18.0% from US$29.0 million in 2024 to US$34.3 million in 2025 on a US$5.4 million rise in staff salaries and benefits from headcount expansion.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Our technology and product development expenses consist primarily of (i) staff cost and (ii) related expenses for the employees involved in designing and developing new features for our mobile platform and self-developed mobile games.",
-     "Our technology and product development expenses increased by 18.0% from US$29.0 million in 2024 to US$34.3 million in 2025, mainly due to an increase in salaries and benefits for our technology and product development staff by US$5.4 million from 2024 to 2025, driven by an increase in the headcount of our technology and product development staff to support the development of new businesses and expansion of our product portfolio."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2",
-    "claim": "General and administrative expenses consist primarily of staff costs, rental, depreciation, professional service fees, and corporate expenses, rising 4.1% from US$37.4 million in 2024 to US$39.0 million in 2025 mainly due to a US$2.1 million increase in foreign exchange loss.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Our general and administrative expenses consist primarily of (i) staff cost, rental and depreciation related to general and administrative personnel, (ii) professional service fees and (iii) other corporate expenses.",
-     "The increase was mainly due to an increase in foreign exchange loss of US$2.1 million from 2024 to 2025."
+     "Net income was US$32.7 million in the third quarter of 2026, compared with US$40.7 million in the third quarter of 2025.",
+     "Our flagship products continued to demonstrate strong user engagement and community loyalty, driving a year-over-year increase of 6.2% in paying users to 12.1 million."
     ],
     "support": "supported"
    }
   ],
   "competitive_position": [
    {
-    "basis": "stated in the cited items",
-    "claim": "Yalla states it was the largest MENA-based online social networking and gaming company by revenue in 2022 according to Frost and Sullivan, and continues to describe itself as the largest in MENA in the third quarter of 2026.",
+    "basis": "stated in P1 (Item 4.A) and the S0 screener record; price and marketCap are screener snapshots, not filing data",
+    "claim": "Yalla Group Limited's ADSs have traded on the NYSE under \"YALA\" since September 30, 2020; the screener classifies it as Technology / Software - Application in the United Arab Emirates and shows price 5.78 and marketCap 877571644 as of 2026-12-18 15:34.",
     "facts": [
-     "P1",
-     "P3"
+     "S0",
+     "P1"
     ],
     "quotes": [
-     "Leveraging the above advantages, we have built a large and vibrant Yalla community and are the largest MENA-based online social networking and gaming company in terms of revenue in 2022 according to Frost and Sullivan.",
-     "Yalla Group Limited (\u201cYalla\u201d or the \u201cCompany\u201d) (NYSE: YALA), the largest Middle East and North Africa (MENA)-based online social networking and gaming company, today announced its unaudited financial results for the third quarter ended September 30, 2026."
+     "Our ADSs, each representing one of our Class A ordinary share, have been listed on the New York Stock Exchange since September 30, 2020 under the symbol \u201cYALA.\u201d",
+     "price: 5.78",
+     "marketCap: 877571644"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item",
-    "claim": "Yalla's competitive position is anchored by its flagship applications Yalla and Yalla Ludo, which continue to generate the majority of revenues despite newer product launches.",
+    "basis": "stated in P1 (Item 4.B); self-reported ranking",
+    "claim": "The company states it is the largest MENA-based online social networking and gaming company in terms of revenue in 2022, according to Frost and Sullivan.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Leveraging the above advantages, we have built a large and vibrant Yalla community and are the largest MENA-based online social networking and gaming company in terms of revenue in 2022 according to Frost and Sullivan."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1 (Item 4.B); management's own characterization",
+    "claim": "Management says it pioneered voice-based online social networking and gaming in MENA by applying local cultural insights, which it presents as the source of its localized appeal.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Leveraging our cultural insights, we identified voice chats to be uniquely suitable for online social networking and gaming in MENA and pioneered the development of a social networking and gaming platform in the region."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1 (Item 4.B)",
+    "claim": "The revenue base remains concentrated in two flagship applications, Yalla and Yalla Ludo, which still contribute the majority of revenues.",
     "facts": [
      "P1"
     ],
@@ -920,37 +1173,313 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item",
-    "claim": "Management differentiates Yalla from other platforms through deep MENA cultural localization and an equal-status, active-participation community design.",
+    "basis": "stated in P1 and P3 (Item 5, Key Operating Metrics)",
+    "claim": "In the fourth quarter of 2025, approximately 44.8 million users visited the platform on average each month and paying users reached 10.4 million.",
+    "facts": [
+     "P1",
+     "P3"
+    ],
+    "quotes": [
+     "In the fourth quarter of 2025, approximately 44.8 million users visited our platform on average each month, and the number of paying users on our platform reached 10.4 million during the same period."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3 (Item 5, Key Operating Metrics)",
+    "claim": "Average MAUs rose from 36.2 million in the fourth quarter of 2023 to 41.4 million in the fourth quarter of 2024 (up 14.4%) and to 44.8 million in the fourth quarter of 2025 (up a further 8.2%).",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Our average MAUs increased by 14.4% from 36.2 million in the three months ended December 31, 2023 to 41.4 million in the three months ended December 31, 2024, and further increased by 8.2% to 44.8 million in the three months ended December 31, 2025.",
+     "Average MAUs have grown rapidly, primarily due to continued efforts in user acquisition to penetrate the market."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3 (Item 5)",
+    "claim": "ARPPU rose from US$7.2 in the fourth quarter of 2024 to US$7.9 in the fourth quarter of 2025, but paying users fell from 12.3 million to 10.4 million over the same period, primarily due to fewer promotion events held by third-party payment platforms.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Our ARPPU increased from US$7.2 in the fourth quarter of 2024 to US$7.9 in the same period of 2025 mainly because our enhanced social and gamification features derive users to spend more on our platform.",
+     "The number of paying users decreased from 12.3 million for the fourth quarter of 2024 to 10.4 million for the fourth quarter of 2025, primarily due to fewer promotion events held by third-party payment platforms in the same period."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1 and P3 (Item 5); F2 corroborates the full-precision income statement totals",
+    "claim": "Revenues grew from US$318.9 million in 2023 to US$339.7 million in 2024 (up 6.5%) and to US$341.9 million in 2025 (up 0.7%), while net income rose 10.4% to US$148.1 million in 2025; management credits a model with no significant content acquisition cost and cost-effective user acquisition.",
+    "facts": [
+     "P1",
+     "P3",
+     "F2"
+    ],
+    "quotes": [
+     "Our revenues increased by 6.5% from US$318.9 million in 2023 to US$339.7 million in 2024 and further increased by 0.7% to US$341.9 million in 2025.",
+     "As a result of the foregoing, our net income increased by 10.4% from US$134.2 million in 2024 to US$148.1 million in 2025.",
+     "Therefore, we do not incur significant content acquisition cost, such as incentive fees to key users or costs for acquiring media content.",
+     "Our user acquisition channels have been cost-effective.",
+     "As a result, we are able to achieve high profitability."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F1 (20-F consolidated balance sheet, heading shows USD ($))",
+    "claim": "At December 31, 2025 the balance sheet shows cash and cash equivalents of $ 526,972,019, term deposits of 84,800,000 and short-term investments of 141,251,128, against total liabilities of 94,172,576 (statement presented in USD).",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Cash and cash equivalents | $ 526,972,019 | $ 488,379,894",
+     "Term deposits | 84,800,000 | 94,983,813",
+     "Short-term investments | 141,251,128 | 70,932,713",
+     "Total liabilities | 94,172,576 | 103,822,653"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1 (Item 4.B); management description",
+    "claim": "The company is building a broader product portfolio \u2014 including an IM product for Arabic users, a customs-support product and additional casual games \u2014 and is exploring outside MENA with a Ludo game designed for South American markets, to diversify revenue streams.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "Our ability to faithfully preserve the traditional flavors of local offline social life also differentiates us from other platforms.",
-     "There are no differences of influencers and followers, or gurus and newbies.",
-     "We believe these social interactions foster a sense of community among users and enable our platform to attract and retain users more effectively compared to other platforms."
+     "In addition, our growing Yalla ecosystem includes YallaChat, an instant message, or IM, product tailored for Arabic users, WeMuslim, a product that supports Arabic users in observing their customs, and casual games such as Yalla Baloot and 101 Okey Yalla, developed to sustain vibrant local gaming communities in MENA.",
+     "We are also actively exploring outside of MENA with Yalla Parchis, a Ludo game designed for the South American markets."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items",
-    "claim": "Yalla's user-interaction model avoids significant content acquisition costs and relies on organic word-of-mouth referrals and cost-effective user acquisition to support profitability.",
+    "basis": "stated in P4 (6-K exhibit); the release is titled unaudited",
+    "claim": "Per the Q3 2026 release, revenues were US$90.4 million (up 0.9% year over year), games services revenues were US$38.4 million (up 13.7% per the CEO), paying users rose 6.2% to 12.1 million, average MAUs were 47,241 (table in thousands) versus 43,420 a year earlier, and the CEO said new gaming initiatives began contributing to revenues.",
     "facts": [
-     "P1",
+     "P4"
+    ],
+    "quotes": [
+     "Revenues were US$90.4 million in the third quarter of 2026, representing an increase of 0.9% from the third quarter of 2025.",
+     "Revenues generated from games services in the third quarter of 2026 were US$38.4 million.",
+     "Revenues once again exceeded the upper end of our guidance, with game services revenue increasing by 13.7% year over year.",
+     "Our flagship products continued to demonstrate strong user engagement and community loyalty, driving a year-over-year increase of 6.2% in paying users to 12.1 million.",
+     "Average MAUs (in thousands) | 43,420 | 47,241",
+     "Meanwhile, our new gaming initiatives began contributing to revenues as anticipated, complementing our core business and diversifying our growth drivers.",
+     "We delivered robust third quarter results, supported by the resilience of our legacy businesses and new contributions from our gaming initiatives,\u201d said Mr. Tao Yang, Founder, Chairman and CEO of Yalla."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2 (Item 3.D Risk Factors)",
+    "claim": "Named threat: Yalla directly competes with other social networking and gaming platforms for users, and some competitors have longer operating histories and significantly greater financial, technical and marketing resources.",
+    "facts": [
      "P2"
     ],
     "quotes": [
-     "Therefore, we do not incur significant content acquisition cost, such as incentive fees to key users or costs for acquiring media content.",
-     "We benefit from organic user acquisition through word-of-mouth referrals, and we will also continue to focus on cost-effective user acquisition channels to manage selling and marketing expenses."
+     "We face competition in several major aspects of our business.",
+     "Some of our competitors may have longer operating histories and significantly greater financial, technical and marketing resources than we do, and in turn may have an advantage in attracting and retaining users and potential business partners.",
+     "If we fail to compete effectively, we may lose users, which could in turn materially and adversely affect our business, financial condition and results of operations."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items",
-    "claim": "Average MAUs grew from 36.2 million in the three months ended December 31, 2023 to 44.8 million in the three months ended December 31, 2025, and reached 47,241 (table in thousands) in the three months ended September 30, 2026.",
+    "basis": "stated in P2 (Item 3.D Risk Factors)",
+    "claim": "Named threat: failing to retain users, keep them engaged or convert non-paying users into paying users could materially and adversely affect the business and its monetization.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "We may be unable to attract and retain users or convert non-paying users into paying users.",
+     "A decline in our user base may also adversely affect the engagement level of our users and vibrancy of the Yalla community, which may in turn reduce attractiveness of our platform and reduce our monetization opportunities."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2 (Item 3.D Risk Factors)",
+    "claim": "Named threat: the virtual-currency revenue model may not remain effective, and future monetization attempts are not guaranteed to be successful, profitable or widely accepted.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "We cannot guarantee that our attempts to monetize our user base will continue to be successful, profitable or widely accepted, and therefore the future revenue and income potential of our business are difficult to evaluate."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2 (Item 3.D Risk Factors); the payment-platform effect is stated in P3 (Item 5)",
+    "claim": "Named threat: the business relies on third-party payment platforms for virtual-currency purchases and on a limited number of providers of high quality audio processing solutions.",
     "facts": [
      "P2",
      "P3"
+    ],
+    "quotes": [
+     "In addition, we process purchases of our virtual currencies through third-party payment platforms.",
+     "In particular, there are only a limited number of providers of high quality audio processing solutions in the market."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2 (Item 3.D Risk Factors)",
+    "claim": "Named threat: the company is headquartered in the UAE with MENA as its key market, may be adversely affected by changes in UAE and PRC government policies, laws and regulations, and notes that MENA economies are highly dependent upon the oil and gas industry.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "We are headquartered in the UAE, and MENA is our key market.",
+     "our business may be adversely affected by changes in government policies, laws and regulations in the UAE;",
+     "the economies of a number of our markets in MENA are highly dependent upon the oil and gas industry;"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2 (Item 3.D Risk Factors)",
+    "claim": "Named threat: the Yalla community culture is described as vital to success, and failure to maintain it could materially and adversely affect operations.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "We believe that maintaining and promoting such a vibrant community culture is critical to retaining and expanding our user base."
+    ],
+    "support": "supported"
+   }
+  ],
+  "financial_health": [
+   {
+    "basis": "Stated in the 20-F consolidated balance sheet as of December 31, 2025.",
+    "claim": "At December 31, 2025 the company held cash and cash equivalents of $526,972,019, a further 84,800,000 in term deposits and 141,251,128 in short-term investments, against total current liabilities of only 88,315,651.",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Cash and cash equivalents | $ 526,972,019 | $ 488,379,894",
+     "Term deposits | 84,800,000 | 94,983,813",
+     "Short-term investments | 141,251,128 | 70,932,713",
+     "Total current liabilities | 88,315,651 | 101,661,136"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the unaudited balance sheet in the Q3 2026 6-K, read against the December 31, 2025 column of the 20-F balance sheet.",
+    "claim": "By September 30, 2026 cash and cash equivalents had fallen to $264,779,796 while term deposits rose to 216,640,733 and short-term investments to 288,934,364; total current assets of 807,899,914 still exceeded total current liabilities of 81,020,694.",
+    "facts": [
+     "P4",
+     "F1"
+    ],
+    "quotes": [
+     "Cash and cash equivalents | 526,972,019 | 264,779,796",
+     "Term deposits | 84,800,000 | 216,640,733",
+     "Short-term investments | 141,251,128 | 288,934,364",
+     "Total current assets | 796,307,898 | 807,899,914",
+     "Total current liabilities | 88,315,651 | 81,020,694"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the 20-F balance sheet; the absence of borrowings is inferred from the complete line-item listings on both balance sheets.",
+    "claim": "Neither the December 31, 2025 nor the September 30, 2026 balance sheet lists any short-term or long-term borrowings; total liabilities of 94,172,576, of which only 5,856,925 are non-current, consist of operational items such as deferred revenue and leases, against total equity of 802,046,915.",
+    "facts": [
+     "F1",
+     "P4"
+    ],
+    "quotes": [
+     "Total liabilities | 94,172,576 | 103,822,653",
+     "Total non-current liabilities | 5,856,925 | 2,161,517",
+     "Deferred revenue, current | 55,178,093 | 58,081,649",
+     "Total equity | 802,046,915 | 697,807,607"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 20-F consolidated statements of cash flows and comprehensive income.",
+    "claim": "Net cash provided by operating activities was 137,536,580 in 2025, down from 172,816,826 in 2024, even though net income rose to 148,139,844 from 134,151,207.",
+    "facts": [
+     "F3",
+     "F2"
+    ],
+    "quotes": [
+     "Net cash provided by operating activities | 137,536,580 | 172,816,826 | 139,319,553",
+     "Net income | 148,139,844 | 134,151,207 | 113,058,436"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 20-F consolidated statement of cash flows and its supplemental footnote.",
+    "claim": "The 2025 shortfall of operating cash flow versus net income reflects working-capital outflows, including (7,764,815) from income taxes payable and (1,066,013) from deferred revenue, while 10,316,583 of share-based compensation was a non-cash add-back; income taxes paid were US$7,999,564 in the UAE and US$3,022,992 in mainland China.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Income taxes payable | (7,764,815) | 8,197,819 | (19,911)",
+     "Deferred revenue | (1,066,013) | 11,523,078 | 10,601,086",
+     "Share-based compensation | 10,316,583 | 14,691,737 | 17,929,842",
+     "For the year ended December 31, 2025, income taxes paid amounted to US$7,999,564 in the United Arab Emirates (the \u201cUAE\u201d), and US$3,022,992 in mainland China."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 20-F income statement and cash flow statement, with the explanation in Item 5.",
+    "claim": "A slice of 2025 profit came from returns on the cash pile rather than the core business: interest income of 25,661,745 and investment income of 3,310,028, the latter arising from fair-value changes of wealth management products and backed out in the cash flow reconciliation.",
+    "facts": [
+     "F2",
+     "F3",
+     "P3"
+    ],
+    "quotes": [
+     "Interest income | 25,661,745 | 28,673,905 | 19,833,520",
+     "Investment income (loss) | 3,310,028 | (2,805,945) | 1,728,308",
+     "Investment (income) loss | (3,310,028) | 2,805,945 | (1,728,308)",
+     "Our investment income was US$3.3 million in 2025, compared to an investment loss of US$2.8 million in 2024, primarily due to changes in the fair value of wealth management products."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 20-F cash flow statement and Item 3.D risk factors; the refinancing conclusion is inferred from the absence of any debt line items.",
+    "claim": "There are no debt maturities shown to refinance: 2025 financing outflows were a (56,564,713) repurchase of ordinary shares within net financing cash used of (55,464,200), and the company states it does not expect to pay cash dividends in the foreseeable future.",
+    "facts": [
+     "F3",
+     "P2"
+    ],
+    "quotes": [
+     "Repurchase of ordinary shares | (56,564,713) | (13,911,356) | (8,512,608)",
+     "Net cash used in financing activities | (55,464,200) | (12,822,964) | (7,553,518)",
+     "because we do not expect to pay cash dividends in the foreseeable future"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the unaudited Q3 2026 results furnished on Form 6-K.",
+    "claim": "Cash-generating profitability continued into 2026: Q3 2026 revenues were US$90.4 million, up 0.9% year over year, with net income of US$32.7 million and a net margin of 36.2%, though below the US$40.7 million of Q3 2025.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Revenues were US$90.4 million in the third quarter of 2026, representing an increase of 0.9% from the third quarter of 2025.",
+     "Net income was US$32.7 million in the third quarter of 2026, compared with US$40.7 million in the third quarter of 2025.",
+     "Net margin1 was 36.2% in the third quarter of 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 20-F Item 5 key operating metrics and the Q3 2026 6-K.",
+    "claim": "The user base feeding that cash generation recovered: paying users fell from 12.3 million in Q4 2024 to 10.4 million in Q4 2025, mainly due to fewer third-party payment platform promotions, before rising to 12,073 thousand in Q3 2026, while ARPPU rose from US$7.2 to US$7.9.",
+    "facts": [
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "The number of paying users decreased from 12.3 million for the fourth quarter of 2024 to 10.4 million for the fourth quarter of 2025, primarily due to fewer promotion events held by third-party payment platforms in the same period.",
+     "Our ARPPU increased from US$7.2 in the fourth quarter of 2024 to US$7.9 in the same period of 2025 mainly because our enhanced social and gamification features derive users to spend more on our platform.",
+     "Paying users (in thousands) | 11,366 | 12,073"
+    ],
+    "support": "number_not_listed"
+   }
+  ],
+  "growth_thesis": [
+   {
+    "basis": "Stated in 20-F Item 5 key operating metrics and in the Q3 2026 6-K operating data table.",
+    "claim": "Driver - user base growth: average MAUs rose from 36.2 million (Q4 2023) to 41.4 million (Q4 2024) and 44.8 million (Q4 2025), and the Q3 2026 release reports 47,241 (table in thousands) against 43,420 a year earlier.",
+    "facts": [
+     "P3",
+     "P4"
     ],
     "quotes": [
      "Our average MAUs increased by 14.4% from 36.2 million in the three months ended December 31, 2023 to 41.4 million in the three months ended December 31, 2024, and further increased by 8.2% to 44.8 million in the three months ended December 31, 2025.",
@@ -959,292 +1488,9 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items",
-    "claim": "Paying users fell from 12.3 million in the fourth quarter of 2024 to 10.4 million in the fourth quarter of 2025 before rising 6.2% year over year to 12.1 million in the third quarter of 2026, while ARPPU rose from US$7.2 to US$7.9 between those fourth quarters.",
+    "basis": "Stated in 20-F Item 5 ARPPU discussion.",
+    "claim": "Driver - monetization per user: ARPPU rose from US$6.6 (Q4 2023) to US$7.2 (Q4 2024) and US$7.9 (Q4 2025), which the company attributes to enhanced social and gamification features.",
     "facts": [
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "The number of paying users decreased from 12.3 million for the fourth quarter of 2024 to 10.4 million for the fourth quarter of 2025, primarily due to fewer promotion events held by third-party payment platforms in the same period.",
-     "Our ARPPU increased from US$7.2 in the fourth quarter of 2024 to US$7.9 in the same period of 2025 mainly because our enhanced social and gamification features derive users to spend more on our platform.",
-     "Our flagship products continued to demonstrate strong user engagement and community loyalty, driving a year-over-year increase of 6.2% in paying users to 12.1 million."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items",
-    "claim": "Revenue growth slowed from 6.5% in 2024 to 0.7% in 2025 (US$341.9 million) and 0.9% year over year in the third quarter of 2026 (US$90.4 million), while game services revenue grew 13.7% year over year in the third quarter of 2026.",
-    "facts": [
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "Our revenues increased by 6.5% from US$318.9 million in 2023 to US$339.7 million in 2024 and further increased by 0.7% to US$341.9 million in 2025.",
-     "Revenues were US$90.4 million in the third quarter of 2026, representing an increase of 0.9% from the third quarter of 2025.",
-     "Revenues once again exceeded the upper end of our guidance, with game services revenue increasing by 13.7% year over year."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items",
-    "claim": "Net income grew 10.4% to US$148.1 million in 2025, whereas net margin narrowed to 35.5% in the second quarter of 2026 and 36.2% in the third quarter of 2026 as selling and marketing expenses doubled year over year in the second quarter of 2026.",
-    "facts": [
-     "P2",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "As a result of the foregoing, our net income increased by 10.4% from US$134.2 million in 2024 to US$148.1 million in 2025.",
-     "Net margin1 was 35.5% in the second quarter of 2026.",
-     "While doubling our selling and marketing expenses year over year to support the promotion of new products, we maintained a healthy non-GAAP net margin of 41.7% through increased efficiency.",
-     "Net margin1 was 36.2% in the third quarter of 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items",
-    "claim": "Yalla ended 2025 with $ 526,972,019 in cash and cash equivalents, 84,800,000 in term deposits, and 141,251,128 in short-term investments against 94,172,576 in total liabilities, providing balance sheet liquidity to fund expansion.",
-    "facts": [
-     "F1",
-     "P4"
-    ],
-    "quotes": [
-     "Cash and cash equivalents | $ 526,972,019 | $ 488,379,894",
-     "Term deposits | 84,800,000 | 94,983,813",
-     "Short-term investments | 141,251,128 | 70,932,713",
-     "Total liabilities | 94,172,576 | 103,822,653",
-     "Our balance sheet and cash flow remain ample to support our investments in business expansion as well as consistent shareholder returns."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Management identifies the MENA competitive landscape, competition among different forms of entertainment, shifting user preferences, and regional political, economic, and social conditions as threats to demand and operating results.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "social networking and gaming habits and trends in MENA, including competition among different forms of entertainment; and",
-     "growth and competitive landscape of the social networking and gaming industry in MENA.",
-     "Changes in any of these general industry conditions could affect demand for our services, as well as our results of operations."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Future performance is threatened if Yalla cannot continue expanding its user base, broadening content offerings, converting non-paying users, and maintaining cost-effective user acquisition channels.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Our ability to expand user base depends on our abilities to, among other things, deliver superior user experience, raise brand recognition, utilize cost-effective user acquisition channels and increase attractiveness and breadth of content offerings.",
-     "Our results of operations mainly depend on our ability to monetize our user base by converting non-paying users into paying users and keeping them active."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Yalla depends on third-party payment platforms that charge commission fees in cost of revenues and whose reduced promotional events caused paying users to decline in the fourth quarter of 2025.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Our cost of revenues consists primarily of (i) commission fees paid to third party payment platforms and (ii) staff cost and expenses related to the operations of our mobile platform.",
-     "The number of paying users decreased from 12.3 million for the fourth quarter of 2024 to 10.4 million for the fourth quarter of 2025, primarily due to fewer promotion events held by third-party payment platforms in the same period."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items",
-    "claim": "Diversifying beyond flagship applications has required higher investment, with technology and product development expenses rising 18.0% in 2025 and selling and marketing expenses doubling year over year in the second quarter of 2026.",
-    "facts": [
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "Our technology and product development expenses increased by 18.0% from US$29.0 million in 2024 to US$34.3 million in 2025, mainly due to an increase in salaries and benefits for our technology and product development staff by US$5.4 million from 2024 to 2025, driven by an increase in the headcount of our technology and product development staff to support the development of new businesses and expansion of our product portfolio.",
-     "While doubling our selling and marketing expenses year over year to support the promotion of new products, we maintained a healthy non-GAAP net margin of 41.7% through increased efficiency."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Yalla faces tax-rate threats if UAE subsidiaries fail Qualifying Free Zone Person conditions (subjecting them to a 9% corporate tax rate instead of 0%) or if PRC authorities deem its offshore entities PRC tax residents subject to a 25% rate.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Certain of our UAE subsidiaries apply 0% tax rate on their qualifying income, as QFZP for the years ended December 31, 2024 and 2025, while other UAE subsidiaries are subject to the corporate tax at a rate of 9%.",
-     "If a free zone person does not meet all the conditions, it will be subject to a rate of 9% on its taxable income.",
-     "If the PRC tax authorities subsequently determine that our company and our subsidiaries registered outside the mainland China are deemed resident enterprises, our company and our subsidiaries registered outside the mainland China will be subject to the PRC income tax at a rate of 25%."
-    ],
-    "support": "supported"
-   }
-  ],
-  "financial_health": [
-   {
-    "basis": "stated in the cited item: consolidated balance sheet lines in F1 and P3",
-    "claim": "Yalla held 807,899,914 (US$) in total current assets against 81,020,694 (US$) in total current liabilities as of September 30, 2026, compared with 796,307,898 (US$) and 88,315,651 (US$) as of December 31, 2025.",
-    "facts": [
-     "F1",
-     "P3"
-    ],
-    "quotes": [
-     "Total current assets | 796,307,898 | 807,899,914",
-     "Total current liabilities | 88,315,651 | 81,020,694",
-     "Total current assets | 796,307,898 | 691,702,024"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item: unaudited balance sheet in P3",
-    "claim": "Between December 31, 2025 and September 30, 2026, cash and cash equivalents decreased from 526,972,019 (US$) to 264,779,796 (US$), while term deposits rose from 84,800,000 (US$) to 216,640,733 (US$), short-term investments rose from 141,251,128 (US$) to 288,934,364 (US$), and long-term investments rose from 82,053,772 (US$) to 139,883,487 (US$).",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Cash and cash equivalents | 526,972,019 | 264,779,796",
-     "Term deposits | 84,800,000 | 216,640,733",
-     "Short-term investments | 141,251,128 | 288,934,364",
-     "Long-term investments | 82,053,772 | 139,883,487"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (liability, equity, and asset totals in F1 and P3) and inferred (absence of borrowings from no debt line items appearing on the balance sheets)",
-    "claim": "The consolidated balance sheets report no short-term or long-term debt or borrowings, with total liabilities of 94,172,576 (USD) versus total equity of 802,046,915 (USD) as of Dec. 31, 2025, and total liabilities of 87,626,751 (US$) against total assets of 969,935,906 (US$) as of September 30, 2026.",
-    "facts": [
-     "F1",
-     "P3"
-    ],
-    "quotes": [
-     "Total liabilities | 94,172,576 | 103,822,653",
-     "Total equity | 802,046,915 | 697,807,607",
-     "Total liabilities | 94,172,576 | 87,626,751",
-     "Total assets | 896,219,491 | 969,935,906"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item: balance sheet liability breakdown in P3",
-    "claim": "Reported liabilities consist primarily of operational obligations such as current deferred revenue of 48,766,033 (US$) and accrued expenses and other current liabilities of 28,764,386 (US$) as of September 30, 2026, while the only debt-like obligations shown are current operating lease liabilities of 1,790,810 (US$) and non-current operating lease liabilities of 1,912,916 (US$).",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Deferred revenue, current | 55,178,093 | 48,766,033",
-     "Accrued expenses and other current liabilities | 30,350,120 | 28,764,386",
-     "Operating lease liabilities, current | 357,525 | 1,790,810",
-     "Operating lease liabilities, non-current | 1,095,245 | 1,912,916"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item: consolidated statements of cash flows in F3",
-    "claim": "Net cash provided by operating activities was 137,536,580 (USD) in 2025, 172,816,826 (USD) in 2024, and 139,319,553 (USD) in 2023, against purchases of property and equipment of (1,976,915) (USD), (705,863) (USD), and (1,275,612) (USD), respectively.",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [
-     "Net cash provided by operating activities | 137,536,580 | 172,816,826 | 139,319,553",
-     "Purchase of property and equipment | (1,976,915) | (705,863) | (1,275,612)"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item: quarterly financial results releases in P3 and P4",
-    "claim": "Yalla reported net income of US$29.3 million in the second quarter of 2026 and US$32.7 million in the third quarter of 2026, and management stated in the second quarter release that its balance sheet and cash flow remained ample.",
-    "facts": [
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "Net income was US$29.3 million in the second quarter of 2026, compared with US$36.5 million in the second quarter of 2025.",
-     "Net income was US$32.7 million in the third quarter of 2026, compared with US$40.7 million in the third quarter of 2025.",
-     "Our balance sheet and cash flow remain ample to support our investments in business expansion as well as consistent shareholder returns."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item: operating cash flow reconciliation in F3",
-    "claim": "In 2025, net cash provided by operating activities of 137,536,580 (USD) fell below net income of $ 148,139,844 (USD) as the non-cash share-based compensation add-back of 10,316,583 (USD) was offset by non-cash investment income of (3,310,028) (USD), held-to-maturity debt security interest income of (2,372,957) (USD), and cash outflows for income taxes payable of (7,764,815) (USD) and prepayments and other current assets of (6,479,225) (USD).",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [
-     "Net income | $ 148,139,844 | $ 134,151,207 | $ 113,058,436",
-     "Share-based compensation | 10,316,583 | 14,691,737 | 17,929,842",
-     "Income taxes payable | (7,764,815) | 8,197,819 | (19,911)",
-     "Net cash provided by operating activities | 137,536,580 | 172,816,826 | 139,319,553"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item: consolidated income statement in F2 and operating review in P2",
-    "claim": "Income before income taxes of 152,120,375 (USD) in 2025 included 25,661,745 (USD) of interest income alongside 122,217,195 (USD) of operating income, supported by a model that Yalla states does not incur significant content acquisition costs.",
-    "facts": [
-     "F2",
-     "P2"
-    ],
-    "quotes": [
-     "Operating income | 122,217,195 | 121,401,613 | 96,354,189",
-     "Interest income | 25,661,745 | 28,673,905 | 19,833,520",
-     "Income before income taxes | 152,120,375 | 148,069,733 | 115,743,892",
-     "Therefore, we do not incur significant content acquisition cost, such as incentive fees to key users or costs for acquiring media content."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (current liabilities, cash, term deposits, and short-term investments in P3; financing cash flows in F3) and inferred (absence of refinancing need from no reported debt)",
-    "claim": "Yalla has no reported debt maturities requiring refinancing, as its only current lease obligation as of September 30, 2026 is current operating lease liabilities of 1,790,810 (US$) within total current liabilities of 81,020,694 (US$), which can be met from 264,779,796 (US$) in cash and cash equivalents, 216,640,733 (US$) in term deposits, and 288,934,364 (US$) in short-term investments.",
-    "facts": [
-     "P3",
-     "F3"
-    ],
-    "quotes": [
-     "Operating lease liabilities, current | 357,525 | 1,790,810",
-     "Total current liabilities | 88,315,651 | 81,020,694",
-     "Cash and cash equivalents | 526,972,019 | 264,779,796",
-     "Net cash used in financing activities | (55,464,200) | (12,822,964) | (7,553,518)"
-    ],
-    "support": "supported"
-   }
-  ],
-  "growth_thesis": [
-   {
-    "basis": "stated in the cited items (MAU figures and growth percentages are directly reported in P2, P3, and P4)",
-    "claim": "User base expansion is a core growth driver: average MAUs increased by 14.4% to 41.4 million in the fourth quarter of 2024, by 8.2% to 44.8 million in the fourth quarter of 2025, and by 12.3% year-over-year to 47.6 million in the second quarter of 2026, reaching 47,241 (table in thousands) in the third quarter of 2026.",
-    "facts": [
-     "P2",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "Our average MAUs increased by 14.4% from 36.2 million in the three months ended December 31, 2023 to 41.4 million in the three months ended December 31, 2024, and further increased by 8.2% to 44.8 million in the three months ended December 31, 2025.",
-     "Average MAUs have grown rapidly, primarily due to continued efforts in user acquisition to penetrate the market.",
-     "Meanwhile, our core products continued to build momentum, with refined operations and targeted marketing driving a sequential rebound in paying users for Yalla Ludo and a 12.3% year-over-year increase in overall average MAUs to 47.6 million."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items (P2 explicitly states the conditions for user base expansion; P2 and P4 show rising marketing spend)",
-    "claim": "For user base expansion to continue, Yalla must maintain superior user experience, brand recognition, cost-effective user acquisition channels, broader content offerings, and penetration of existing and underserved markets.",
-    "facts": [
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "We seek to further expand our user base by penetrating our existing markets and expanding into other underserved markets.",
-     "Our ability to expand user base depends on our abilities to, among other things, deliver superior user experience, raise brand recognition, utilize cost-effective user acquisition channels and increase attractiveness and breadth of content offerings."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items (P2 reports ARPPU figures and attributes the rise to social and gamification features)",
-    "claim": "Monetization gains have also driven growth, with ARPPU rising from US$6.6 in the fourth quarter of 2023 to US$7.2 in the fourth quarter of 2024 and US$7.9 in the fourth quarter of 2025 due to enhanced social and gamification features.",
-    "facts": [
-     "P2",
      "P3"
     ],
     "quotes": [
@@ -1254,101 +1500,185 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (P2 identifies conversion, activity, virtual items, and upgrade services as monetization drivers and notes the effect of fewer third-party promotions)",
-    "claim": "For monetization growth to continue, Yalla must keep converting non-paying users into active paying users, introduce new virtual items and upgrade services, and sustain spending without relying on third-party payment platform promotions.",
+    "basis": "Stated in the Q3 2026 6-K; the games focus is stated in 20-F Item 4.",
+    "claim": "Driver - new gaming initiatives: games services revenue was US$38.4 million in Q3 2026, up 13.7% year over year, and management says the initiatives began contributing to revenues and diversify the growth drivers.",
     "facts": [
-     "P2"
+     "P4",
+     "P1"
     ],
     "quotes": [
-     "Our results of operations mainly depend on our ability to monetize our user base by converting non-paying users into paying users and keeping them active.",
-     "We will also continue to introduce new virtual items and upgrade services on our platform.",
-     "The number of paying users decreased from 12.3 million for the fourth quarter of 2024 to 10.4 million for the fourth quarter of 2025, primarily due to fewer promotion events held by third-party payment platforms in the same period."
+     "Revenues generated from games services in the third quarter of 2026 were US$38.4 million.",
+     "Revenues once again exceeded the upper end of our guidance, with game services revenue increasing by 13.7% year over year.",
+     "Meanwhile, our new gaming initiatives began contributing to revenues as anticipated, complementing our core business and diversifying our growth drivers.",
+     "Besides our two flagship mobile applications Yalla and Yalla Ludo, we have also established Yalla Game Limited to focus on mid-core and hard-core game business in MENA."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items (P1 describes the gaming expansion; P3 and P4 report games services revenue growth and new gaming revenue contributions)",
-    "claim": "Games services and new gaming initiatives are a current growth driver, with games services revenue rising 11.6% year-over-year to US$34.2 million (41.4% of revenue) in the second quarter of 2026 and reaching US$38.4 million in the third quarter of 2026 after 13.7% year-over-year growth.",
+    "basis": "Stated in 20-F Item 4 business overview; the diversification benefit is prospective.",
+    "claim": "Driver - portfolio and geographic expansion: new products (YallaChat, WeMuslim, Yalla Baloot, 101 Okey Yalla, Yalla Parchis) are expected to diversify revenue, though the flagship apps still contribute the majority of revenues.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Though we expect that these various new products will enable us to further diversify our revenue streams in the future, currently our flagship mobile applications, Yalla and Yalla Ludo, still contribute to the majority of our revenues.",
+     "We are also actively exploring outside of MENA with Yalla Parchis, a Ludo game designed for the South American markets."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in 20-F Item 5 and in the Q3 2026 6-K.",
+    "claim": "Condition - paying users must recover and hold: they fell from 12.3 million (Q4 2024) to 10.4 million (Q4 2025) on fewer third-party payment platform promotions, then rose 6.2% year over year to 12.1 million in Q3 2026.",
+    "facts": [
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "The number of paying users decreased from 12.3 million for the fourth quarter of 2024 to 10.4 million for the fourth quarter of 2025, primarily due to fewer promotion events held by third-party payment platforms in the same period.",
+     "Our flagship products continued to demonstrate strong user engagement and community loyalty, driving a year-over-year increase of 6.2% in paying users to 12.1 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in 20-F Item 4 and Item 5; the net income comparison is stated in the Q3 2026 6-K.",
+    "claim": "Condition - the low-cost model must hold: the company states it incurs no significant content acquisition cost and acquires users cost-effectively, which it says enables high profitability.",
     "facts": [
      "P1",
      "P3",
      "P4"
     ],
     "quotes": [
-     "Through our subsidiary, Yalla Game Limited, we have expanded our capabilities in mid-core and hard-core games in the MENA region, leveraging our local expertise to bring innovative gaming content to our users.",
-     "Our revenues exceeded the upper end of our guidance, driven by an 11.6% year-over-year increase in revenues from games services.",
-     "Total revenues were US$82.6 million, with revenues from games services growing to US$34.2 million, increasing the segment\u2019s contribution to 41.4%.",
-     "Revenues generated from games services in the third quarter of 2026 were US$38.4 million.",
-     "Meanwhile, our new gaming initiatives began contributing to revenues as anticipated, complementing our core business and diversifying our growth drivers."
+     "Therefore, we do not incur significant content acquisition cost, such as incentive fees to key users or costs for acquiring media content.",
+     "Our user acquisition channels have been cost-effective.",
+     "Net income was US$32.7 million in the third quarter of 2026, compared with US$40.7 million in the third quarter of 2025."
     ],
     "support": "supported"
    },
    {
-    "basis": "inferred from P1, P2, and P4 (flagship concentration in P1, rising R&D expense share in P2, and doubled marketing expense with lower GAAP net income in P4)",
-    "claim": "For gaming and portfolio expansion to sustain growth, new products must diversify revenues beyond Yalla and Yalla Ludo while Yalla funds higher development headcount and new-product marketing without eroding profitability.",
+    "basis": "Stated in 20-F Item 5 results of operations.",
+    "claim": "Condition - payment-channel diversification must keep commission fees down: cost of revenues fell 7.1% to US$111.9 million in 2025 on US$4.9 million lower third-party payment platform commissions.",
     "facts": [
-     "P1",
-     "P2",
+     "P3"
+    ],
+    "quotes": [
+     "Our cost of revenues decreased by 7.1% from US$120.5 million in 2024 to US$111.9 million in 2025, mainly due to lower commission fees paid to third-party payment platforms by US$4.9 million from 2024 to 2025 as a result of diversified payment channels."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 20-F consolidated statements of cash flows and balance sheets.",
+    "claim": "Condition - internal cash must keep funding growth investment: 2025 net cash provided by operating activities was 137,536,580 (statement headed USD ($)), year-end cash and cash equivalents were $ 526,972,019, and the company repurchased ordinary shares shown as (56,564,713).",
+    "facts": [
+     "F3",
+     "F1"
+    ],
+    "quotes": [
+     "Net cash provided by operating activities | 137,536,580 | 172,816,826 | 139,319,553",
+     "Cash and cash equivalents | $ 526,972,019 | $ 488,379,894",
+     "Repurchase of ordinary shares | (56,564,713) | (13,911,356) | (8,512,608)"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in 20-F Item 3.D Risk Factors.",
+    "claim": "Condition - the virtual-currency revenue model must remain effective and users must be retained; the company states it cannot guarantee future monetization strategies will generate sustainable revenues and profit.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Our revenue model for social networking and gaming community may not remain effective and we cannot guarantee that our future monetization strategies will be successfully implemented or generate sustainable revenues and profit."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in 20-F Item 5 and in the Q3 2026 6-K.",
+    "claim": "Condition - the newer drivers must offset slowing core growth: total revenue rose 6.5% in 2024 but only 0.7% in 2025 and 0.9% year over year in Q3 2026.",
+    "facts": [
+     "P3",
      "P4"
     ],
     "quotes": [
-     "Though we expect that these various new products will enable us to further diversify our revenue streams in the future, currently our flagship mobile applications, Yalla and Yalla Ludo, still contribute to the majority of our revenues.",
-     "Technology and product development expenses as a percentage of our total revenues increased from 8.5% in 2024 to 10.0% in 2025.",
-     "While doubling our selling and marketing expenses year over year to support the promotion of new products, we maintained a healthy non-GAAP net margin of 41.7% through increased efficiency."
+     "Our revenues increased by 6.5% from US$318.9 million in 2023 to US$339.7 million in 2024 and further increased by 0.7% to US$341.9 million in 2025.",
+     "Revenues were US$90.4 million in the third quarter of 2026, representing an increase of 0.9% from the third quarter of 2025.",
+     "Revenues generated from chatting services in the third quarter of 2026 were US$50.3 million."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items (P1 and P2 describe cultural localization, absence of content acquisition costs, and word-of-mouth referrals)",
-    "claim": "Yalla's culturally localized MENA social-interaction model drives organic word-of-mouth acquisition and high profitability by avoiding significant content acquisition costs.",
+    "basis": "Share counts, EPS and repurchases are stated in the 20-F income statement and cash flow statement; the link between buybacks and per-share growth is inferred.",
+    "claim": "Driver - buybacks shrink the share count: weighted average basic shares fell from 160,429,693 (2024) to 155,977,062 (2025), consistent with diluted EPS rising from $ 0.74 to $ 0.83.",
     "facts": [
-     "P1",
-     "P2"
+     "F2",
+     "F3"
     ],
     "quotes": [
-     "We have developed the leading social networking and gaming platform tailored to the local cultures of our target markets, particularly MENA.",
-     "Therefore, we do not incur significant content acquisition cost, such as incentive fees to key users or costs for acquiring media content.",
-     "We benefit from organic user acquisition through word-of-mouth referrals, and we will also continue to focus on cost-effective user acquisition channels to manage selling and marketing expenses."
+     "-Basic | 155,977,062 | 160,429,693 | 159,264,843",
+     "-Diluted | $ 0.83 | $ 0.74 | $ 0.65",
+     "Repurchase of ordinary shares | (56,564,713) | (13,911,356) | (8,512,608)"
+    ],
+    "support": "number_not_listed"
+   }
+  ],
+  "material_events": [
+   {
+    "basis": "stated in the cited item \u2014 the 6-K exhibit is a dated PRNewswire release filed with the SEC announcing the unaudited results",
+    "claim": "Yalla Group formally announced its unaudited third quarter financial results via a 6-K exhibit press release: revenues of US$90.4 million, up 0.9% year over year, and net income of US$32.7 million (net margin 36.2%), compared with US$40.7 million in the prior-year quarter.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Yalla Group Limited Announces Unaudited Third Quarter 2026 Financial Results",
+     "DUBAI, UAE, November 16, 2026 /PRNewswire/ -- Yalla Group Limited (\u201cYalla\u201d or the \u201cCompany\u201d) (NYSE: YALA), the largest Middle East and North Africa (MENA)-based online social networking and gaming company, today announced its unaudited financial results for the third quarter ended September 30, 2026.",
+     "Revenues were US$90.4 million in the third quarter of 2026, representing an increase of 0.9% from the third quarter of 2025.",
+     "Net income was US$32.7 million in the third quarter of 2026, compared with US$40.7 million in the third quarter of 2025.",
+     "Net margin1 was 36.2% in the third quarter of 2026."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (P2 lists MENA mobile internet penetration, user preference adaptation, and entertainment competition as general factors affecting results)",
-    "claim": "For this core model to keep compounding, mobile internet penetration in MENA must grow and Yalla must adapt to shifting user preferences and entertainment competition.",
+    "basis": "stated in the cited item \u2014 direct quotations of the CEO and the key operating data table in the earnings release",
+    "claim": "In the same results release, management stated that revenues once again exceeded the upper end of guidance, with game services revenue up 13.7% year over year, paying users up 6.2% year over year to 12.1 million, average MAUs reaching 47,241 (table in thousands), and new gaming initiatives beginning to contribute to revenues as anticipated.",
     "facts": [
-     "P2"
+     "P4"
     ],
     "quotes": [
-     "Our business and operating results are affected by general factors affecting the social networking and gaming industry in our target markets, particularly MENA.",
-     "Changes in any of these general industry conditions could affect demand for our services, as well as our results of operations."
+     "Revenues once again exceeded the upper end of our guidance, with game services revenue increasing by 13.7% year over year.",
+     "Our flagship products continued to demonstrate strong user engagement and community loyalty, driving a year-over-year increase of 6.2% in paying users to 12.1 million.",
+     "Meanwhile, our new gaming initiatives began contributing to revenues as anticipated, complementing our core business and diversifying our growth drivers.",
+     "Average MAUs (in thousands) | 43,420 | 47,241"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item \u2014 financing activities section of the consolidated statement of cash flows in the 20-F",
+    "claim": "The annual report's consolidated statement of cash flows reports repurchase of ordinary shares of (56,564,713) as a financing outflow for fiscal 2025, compared with (13,911,356) for fiscal 2024 (statement denominated in U.S. dollars).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Repurchase of ordinary shares | (56,564,713) | (13,911,356) | (8,512,608)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item \u2014 taxation discussion and year-over-year results comparison in Item 5 of the 20-F",
+    "claim": "The UAE Corporate Tax Law took effect for financial years starting on or after June 1, 2023, and was the primary reason income tax expense increased from US$2.7 million in 2023 to US$13.9 million in 2024.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Our income tax expense increased from US$2.7 million in 2023 to US$13.9 million in 2024, primarily due to the introduction and implementation of the UAE Corporate Tax Law, which is effective for the financial years starting on or after June 1, 2023."
     ],
     "support": "supported"
    }
   ],
-  "material_events": [],
   "risks": [
    {
-    "basis": "stated in the cited items (20-F Item 5 and second and third quarter 2026 6-K releases)",
-    "claim": "Revenue growth slowed from 6.5% in 2024 to 0.7% in 2025, and revenues declined from US$84.6 million in the second quarter of 2025 to US$82.6 million in the second quarter of 2026.",
+    "basis": "Stated: the decline and its attribution are printed in P3 (20-F Item 5); the Q3 2026 rebound is printed in P4 (unaudited Q3 2026 release).",
+    "claim": "Paying users fell from 12.3 million in the fourth quarter of 2024 to 10.4 million in the fourth quarter of 2025, which the company attributes primarily to fewer promotion events held by third-party payment platforms.",
     "facts": [
-     "P2",
-     "P4",
-     "P3"
-    ],
-    "quotes": [
-     "Our revenues increased by 6.5% from US$318.9 million in 2023 to US$339.7 million in 2024 and further increased by 0.7% to US$341.9 million in 2025.",
-     "Revenues were US$82.6 million in the second quarter of 2026, compared with US$84.6 million in the second quarter of 2025.",
-     "Revenues were US$90.4 million in the third quarter of 2026, representing an increase of 0.9% from the third quarter of 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items (20-F Item 5 and second and third quarter 2026 6-K releases)",
-    "claim": "Paying users decreased from 12.3 million in the fourth quarter of 2024 to 10.4 million in the fourth quarter of 2025, primarily due to fewer promotion events held by third-party payment platforms, and declined to 10,861 (table in thousands) in the second quarter of 2026 from 11,186 (table in thousands) in the second quarter of 2025.",
-    "facts": [
-     "P2",
-     "P4",
-     "P3"
+     "P3",
+     "P4"
     ],
     "quotes": [
      "The number of paying users decreased from 12.3 million for the fourth quarter of 2024 to 10.4 million for the fourth quarter of 2025, primarily due to fewer promotion events held by third-party payment platforms in the same period.",
@@ -1358,87 +1688,208 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items (20-F Item 5 and second and third quarter 2026 6-K releases); causal link to 2026 net income decline is partly inferred because full 2026 expense lines are omitted",
-    "claim": "Higher user acquisition and product development spending compressed profitability, with 2025 non-GAAP operating income dipping to 132,534 (table in US$ thousands) from 136,093 (table in US$ thousands) in 2024, second-quarter 2026 net income falling to US$29.3 million from US$36.5 million in 2025 while selling and marketing expenses doubled year over year, and third-quarter 2026 net income falling to US$32.7 million from US$40.7 million in 2025.",
+    "basis": "Stated: the growth rates are printed in P3 (20-F Item 5); the Q3 2026 figures are printed in P4.",
+    "claim": "Revenue growth decelerated from 6.5% in 2024 to 0.7% in 2025.",
     "facts": [
-     "P2",
-     "P4",
-     "P3"
-    ],
-    "quotes": [
-     "Our technology and product development expenses increased by 18.0% from US$29.0 million in 2024 to US$34.3 million in 2025, mainly due to an increase in salaries and benefits for our technology and product development staff by US$5.4 million from 2024 to 2025, driven by an increase in the headcount of our technology and product development staff to support the development of new businesses and expansion of our product portfolio.",
-     "Net income was US$29.3 million in the second quarter of 2026, compared with US$36.5 million in the second quarter of 2025.",
-     "Net income was US$32.7 million in the third quarter of 2026, compared with US$40.7 million in the third quarter of 2025.",
-     "While doubling our selling and marketing expenses year over year to support the promotion of new products, we maintained a healthy non-GAAP net margin of 41.7% through increased efficiency."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items (20-F Item 4 and Item 5 and second and third quarter 2026 6-K releases)",
-    "claim": "Revenues remain concentrated in the flagship mobile applications Yalla and Yalla Ludo and in the MENA region, where political, economic, social, user-preference, and competitive shifts could reduce demand.",
-    "facts": [
-     "P1",
-     "P2",
      "P3",
      "P4"
     ],
     "quotes": [
-     "Though we expect that these various new products will enable us to further diversify our revenue streams in the future, currently our flagship mobile applications, Yalla and Yalla Ludo, still contribute to the majority of our revenues.",
-     "Our business and operating results are affected by general factors affecting the social networking and gaming industry in our target markets, particularly MENA.",
-     "Changes in any of these general industry conditions could affect demand for our services, as well as our results of operations."
+     "Our revenues increased by 6.5% from US$318.9 million in 2023 to US$339.7 million in 2024 and further increased by 0.7% to US$341.9 million in 2025.",
+     "Revenues were US$90.4 million in the third quarter of 2026, representing an increase of 0.9% from the third quarter of 2025.",
+     "Our total costs and expenses increased by 0.7% from US$218.3 million in 2024 to US$219.7 million in 2025.",
+     "Revenues once again exceeded the upper end of our guidance, with game services revenue increasing by 13.7% year over year."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (20-F Item 5)",
-    "claim": "UAE subsidiaries applying a 0% Qualifying Free Zone Person tax rate in 2024 and 2025 would become subject to a 9% UAE corporate tax rate on taxable income above AED375,000 if they fail to meet all statutory conditions.",
+    "basis": "Stated: the Q3 figures are printed in P4; the full-year 2025 comparison is printed in P3.",
+    "claim": "Net income fell to US$32.7 million in the third quarter of 2026 from US$40.7 million in the third quarter of 2025.",
     "facts": [
-     "P2"
+     "P4",
+     "P3"
     ],
     "quotes": [
-     "Under the CT Law, corporate tax is applicable to (amongst others) legal persons in the UAE at the rate of 9% on taxable income above AED375,000.",
+     "Net income was US$32.7 million in the third quarter of 2026, compared with US$40.7 million in the third quarter of 2025.",
+     "Net margin1 was 36.2% in the third quarter of 2026.",
+     "As a result of the foregoing, our net income increased by 10.4% from US$134.2 million in 2024 to US$148.1 million in 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: the concentration sentence is printed in P1 (20-F Item 4); the Q3 2026 revenue mix is printed in P4.",
+    "claim": "The two flagship applications, Yalla and Yalla Ludo, still contribute the majority of revenues.",
+    "facts": [
+     "P1",
+     "P4"
+    ],
+    "quotes": [
+     "Though we expect that these various new products will enable us to further diversify our revenue streams in the future, currently our flagship mobile applications, Yalla and Yalla Ludo, still contribute to the majority of our revenues.",
+     "Revenues generated from games services in the third quarter of 2026 were US$38.4 million.",
+     "Meanwhile, our new gaming initiatives began contributing to revenues as anticipated, complementing our core business and diversifying our growth drivers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: the tax rules, rates and management's belief are printed in P3 (20-F Item 5, Taxation); the risk is conditional on failing the QFZP conditions.",
+    "claim": "Certain UAE subsidiaries applied a 0% tax rate on qualifying income as QFZPs for 2024 and 2025, while other UAE subsidiaries are subject to 9%, and a free zone person that fails the QFZP conditions will be taxed at 9%.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
      "Certain of our UAE subsidiaries apply 0% tax rate on their qualifying income, as QFZP for the years ended December 31, 2024 and 2025, while other UAE subsidiaries are subject to the corporate tax at a rate of 9%.",
-     "If a free zone person does not meet all the conditions, it will be subject to a rate of 9% on its taxable income."
+     "If a free zone person does not meet all the conditions, it will be subject to a rate of 9% on its taxable income.",
+     "We believe that the subsidiaries are more likely than not that satisfying all the conditions for QFZP prescribed in the CT Law.",
+     "Our income tax expense decreased from US$13.9 million in 2024 to US$4.0 million in 2025, primarily due to a decrease in UAE corporate tax."
     ],
     "support": "number_not_found"
    },
    {
-    "basis": "stated in the cited item (20-F Item 5)",
-    "claim": "If PRC tax authorities determine that Yalla Group Limited and its non-mainland China subsidiaries have a de facto management body in mainland China and are deemed PRC resident enterprises, they will be subject to PRC income tax at a rate of 25% on global income.",
+    "basis": "Stated: the 25% consequence and management's position are printed in P3 (20-F Item 5); the interpretation-change risk is listed in P2 (Risk Factors).",
+    "claim": "If PRC tax authorities deemed the company or its offshore subsidiaries PRC resident enterprises, they would face the uniform 25% enterprise income tax rate on global income.",
     "facts": [
+     "P3",
      "P2"
     ],
     "quotes": [
      "A PRC resident enterprise is generally subject to certain Chinese tax reporting obligations and a uniform 25% enterprise income tax rate on its global income.",
      "If the PRC tax authorities subsequently determine that our company and our subsidiaries registered outside the mainland China are deemed resident enterprises, our company and our subsidiaries registered outside the mainland China will be subject to the PRC income tax at a rate of 25%.",
-     "As of December 31, 2024, we had not received any inquiry or notice from the tax authorities of mainland China in respect of the tax resident status of its offshore entities."
+     "We do not believe that it is more likely than not that our company and our subsidiaries registered outside the mainland China should be treated as residents for EIT Law purposes.",
+     "As of December 31, 2024, we had not received any inquiry or notice from the tax authorities of mainland China in respect of the tax resident status of its offshore entities.",
+     "there may be changes from time to time in the interpretation and application of the PRC laws and regulations, and any failure to comply with laws and regulations could have a material adverse effect on our business, results of operations, financial condition and the value of our ADSs."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items (20-F Item 5 and third quarter 2026 6-K release)",
-    "claim": "Non-operating returns expose pre-tax income to deposit-rate and fair-value swings, as interest income fell from US$28.7 million in 2024 to US$25.7 million in 2025 and investment results shifted from a US$2.8 million loss in 2024 and US$2.5 million impairment in 2023 to US$3.3 million income in 2025.",
+    "basis": "Stated: both bullets appear in the risk-factor summary in P2; no elaboration is included in the excerpt.",
+    "claim": "The company warns that its business may be adversely affected by changes in UAE government policies, laws and regulations and that it may be required to be listed in the UAE.",
     "facts": [
      "P2",
+     "P1"
+    ],
+    "quotes": [
+     "our business may be adversely affected by changes in government policies, laws and regulations in the UAE;",
+     "we may be required to be listed in the UAE;"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: the macro risk factors are listed in P2; the growth data are printed in P3 and P4; the downturn mechanism is inferred.",
+    "claim": "The company operates in emerging markets, and the economies of a number of its MENA markets are highly dependent upon the oil and gas industry.",
+    "facts": [
+     "P2",
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "investments in emerging markets are subject to greater risks than those in more developed markets;",
+     "the economies of a number of our markets in MENA are highly dependent upon the oil and gas industry;",
+     "Average MAUs (in thousands) | 43,420 | 47,241"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: the dependence language is printed in P2 (Risk Factors); the payment-platform sensitivity of paying users is printed in P3; no actual rupture is disclosed.",
+    "claim": "The company depends on third parties for audio processing, data storage, payment processing and outsourced customer service, and termination, price increases or failures by these providers could cause service interruptions, reduced revenues or increased costs.",
+    "facts": [
+     "P2",
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "If such third parties terminate their services to us or if they encounter technological or other difficulties, we may not be able to find alternative solutions in a timely manner or on terms satisfactory to us.",
+     "In particular, there are only a limited number of providers of high quality audio processing solutions in the market.",
+     "If any of these third-party payment platforms suffer from security breaches or leakage of user information, users may lose confidence in such payment systems or channels and refrain from purchasing our virtual currencies, in which case our results of operations would be negatively impacted."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: the competition risk is printed in P2; the user-growth figures are printed in P3 and P4.",
+    "claim": "The company competes with platforms that may have greater resources, and failure to compete effectively would cost it users.",
+    "facts": [
+     "P2",
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "If we fail to compete effectively, we may lose users, which could in turn materially and adversely affect our business, financial condition and results of operations.",
+     "Our average MAUs increased by 14.4% from 36.2 million in the three months ended December 31, 2023 to 41.4 million in the three months ended December 31, 2024, and further increased by 8.2% to 44.8 million in the three months ended December 31, 2025.",
+     "Average MAUs (in thousands) | 43,420 | 47,241"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: the culture risk is printed in P2 (Risk Factors); the Q3 2026 engagement data are printed in P4.",
+    "claim": "The company states that its community culture is vital and that operations may be materially and adversely affected if it fails to maintain the culture of the Yalla community.",
+    "facts": [
+     "P2",
+     "P4"
+    ],
+    "quotes": [
+     "Our operations may be materially and adversely affected if we fail to maintain the culture of the Yalla community.",
+     "Average MAUs (in thousands) | 43,420 | 47,241",
+     "Paying users (in thousands) | 11,366 | 12,073"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: the expansion risk is printed in P2; Yalla Parchis is described in P1; 2025 revenue is printed in P3.",
+    "claim": "The company plans to continue expanding into additional markets where it has limited operating experience, which may subject it to increased business, economic and other risks.",
+    "facts": [
+     "P2",
+     "P1",
      "P3"
     ],
     "quotes": [
-     "Our interest income decreased from US$28.7 million in 2024 to US$25.7 million in 2025, primarily due to the decreased position of term deposits.",
-     "Our investment income was US$3.3 million in 2025, compared to an investment loss of US$2.8 million in 2024, primarily due to changes in the fair value of wealth management products.",
-     "Our impairment loss of long-term investments was nil in 2024, compared to US$2.5 million in 2023."
+     "We plan to continue expanding into additional markets where we have limited operating experience and may be subject to increased business, economic and other risks that could affect our operating results.",
+     "We are also actively exploring outside of MENA with Yalla Parchis, a Ludo game designed for the South American markets."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items (20-F Item 5 and Consolidated Statements of Cash Flows)",
-    "claim": "Foreign exchange losses rose by US$2.1 million in 2025 while net cash provided by operating activities fell to 137,536,580 (table in USD) in 2025 from 172,816,826 (table in USD) in 2024 as income taxes paid rose to 11,022,556 (table in USD) and deferred revenue declined.",
+    "basis": "Stated: the dividend and price warnings are printed in P2; the price and market cap are in the S0 screener record (price as of 2026-12-18); the cash-flow items are printed in F3.",
+    "claim": "The company does not expect to pay cash dividends in the foreseeable future and warns that the ADS price may be volatile and could be pressured by substantial future ADS sales; the screener record shows a price of 5.78 and a market capitalization of 877571644.",
     "facts": [
      "P2",
+     "S0",
      "F3"
     ],
     "quotes": [
-     "The increase was mainly due to an increase in foreign exchange loss of US$2.1 million from 2024 to 2025.",
-     "For the year ended December 31, 2025, income taxes paid amounted to US$7,999,564 in the United Arab Emirates (the \u201cUAE\u201d), and US$3,022,992 in mainland China."
+     "because we do not expect to pay cash dividends in the foreseeable future, you may not receive any return on your investment unless you sell your Class A ordinary shares or ADSs for a price greater than that which you paid for them; and",
+     "the trading price of the ADSs may be volatile, which could result in substantial losses to you;",
+     "substantial future sales or perceived potential sales of the ADSs in the public market could cause the price of the ADSs to decline.",
+     "Net cash provided by operating activities | 137,536,580 | 172,816,826 | 139,319,553",
+     "Repurchase of ordinary shares | (56,564,713) | (13,911,356) | (8,512,608)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: the investment results are printed in P3 (20-F Item 5); the balance-sheet holdings are printed in F1; the risk framing is inferred.",
+    "claim": "Investment results swing with fair values: an investment loss of US$2.8 million in 2024 turned into income of US$3.3 million in 2025, and an impairment loss of US$2.5 million was recognized in 2023.",
+    "facts": [
+     "P3",
+     "F1"
+    ],
+    "quotes": [
+     "Our investment income was US$3.3 million in 2025, compared to an investment loss of US$2.8 million in 2024, primarily due to changes in the fair value of wealth management products.",
+     "Our impairment loss of long-term investments was nil in 2024, compared to US$2.5 million in 2023.",
+     "As a result of the foregoing, our net income increased by 10.4% from US$134.2 million in 2024 to US$148.1 million in 2025.",
+     "Our interest income decreased from US$28.7 million in 2024 to US$25.7 million in 2025, primarily due to the decreased position of term deposits."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: the balances are printed in P4's unaudited balance sheet; the risk framing and the reallocation reading are inferred, and the driver of the decline is not stated in the excerpt.",
+    "claim": "Cash and cash equivalents fell from 526,972,019 at December 31, 2025 to 264,779,796 at September 30, 2026 (table in US$).",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Cash and cash equivalents | 526,972,019 | 264,779,796",
+     "Term deposits | 84,800,000 | 216,640,733",
+     "Short-term investments | 141,251,128 | 288,934,364",
+     "Total current assets | 796,307,898 | 807,899,914",
+     "Total liabilities | 94,172,576 | 87,626,751"
     ],
     "support": "supported"
    }
@@ -1446,141 +1897,169 @@
   "thesis_change": [],
   "unresolved_questions": [
    {
-    "basis": "stated in P2, which points to Item 3. Key Information\u2014D. Risk Factors while the risk_factors section is not in the packet",
-    "claim": "What specific risk factors referenced in the Risk Factors section of the annual report could cause actual results to differ materially from Yalla's forward-looking statements?",
+    "basis": "stated \u2014 the 6-K furnished November 18, 2026 is the latest report in the packet and explicitly labels the third quarter results unaudited",
+    "claim": "What will the fourth quarter and full year 2026 revenues, net income and operating metrics be, given the latest results in the evidence are unaudited third quarter 2026 revenues of US$90.4 million?",
     "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Our actual results may differ materially from those anticipated in these forward-looking statements as a result of various factors, including those set forth under \u201cItem 3. Key Information\u2014D. Risk Factors\u201d or in other parts of this annual report."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2, which provides the inquiry status only as of December 31, 2024 even though the filing period is December 31, 2025",
-    "claim": "Has Yalla received any inquiry or notice from mainland China tax authorities after December 31, 2024 regarding whether its offshore entities are treated as PRC resident enterprises subject to a 25% enterprise income tax rate?",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "If the PRC tax authorities subsequently determine that our company and our subsidiaries registered outside the mainland China are deemed resident enterprises, our company and our subsidiaries registered outside the mainland China will be subject to the PRC income tax at a rate of 25%.",
-     "As of December 31, 2024, we had not received any inquiry or notice from the tax authorities of mainland China in respect of the tax resident status of its offshore entities."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2 and F2; P2 states management's belief that qualifying subsidiaries meet QFZP conditions without providing the tax rate reconciliation note",
-    "claim": "What subsidiary-level income mix or prior-year adjustments caused income tax expense to fall from US$13.9 million in 2024 to US$4.0 million in 2025, and have UAE tax authorities confirmed QFZP 0% tax eligibility for the qualifying subsidiaries?",
-    "facts": [
-     "P2",
-     "F2",
-     "F3"
-    ],
-    "quotes": [
-     "Our income tax expense decreased from US$13.9 million in 2024 to US$4.0 million in 2025, primarily due to a decrease in UAE corporate tax.",
-     "We believe that the subsidiaries are more likely than not that satisfying all the conditions for QFZP prescribed in the CT Law."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3, P4, F1, and P2; the balance sheets report asset shifts across cash, deposits, and investments without footnotes detailing the underlying instruments",
-    "claim": "What specific financial instruments, maturities, and issuers comprise Yalla's short-term investments of 288,934,364 (table in US$) and long-term investments of 139,883,487 (table in US$) as of September 30, 2026, while cash and cash equivalents moved from 526,972,019 (table in US$) at December 31, 2025 to 264,779,796 (table in US$) at September 30, 2026?",
-    "facts": [
-     "F1",
-     "P2",
-     "P3",
      "P4"
     ],
     "quotes": [
-     "Our investment income was US$3.3 million in 2025, compared to an investment loss of US$2.8 million in 2024, primarily due to changes in the fair value of wealth management products.",
-     "Our investment loss was US$2.8 million in 2024, compared to an investment income of US$1.7 million in 2023, primarily due to changes in fair value of certain debt securities recognized in 2024.",
-     "Short-term investments | 141,251,128 | 288,934,364"
+     "today announced its unaudited financial results for the third quarter ended September 30, 2026.",
+     "Revenues were US$90.4 million in the third quarter of 2026, representing an increase of 0.9% from the third quarter of 2025."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P3, where the expense commentary, condensed income statement, and outlook estimates are omitted from the excerpt",
-    "claim": "What cost and non-operating line items caused net income to decline from US$40.7 million in the third quarter of 2025 to US$32.7 million in the third quarter of 2026 despite revenues of US$90.4 million, and what is management's omitted outlook?",
+    "basis": "inferred \u2014 the Outlook section is visible in P4 but the guidance itself sits in omitted text",
+    "claim": "What revenue and net income guidance did management give in the Outlook section of the third quarter 2026 release, whose guidance figures were cut from the evidence?",
     "facts": [
-     "P3",
      "P4"
     ],
     "quotes": [
-     "Revenues were US$90.4 million in the third quarter of 2026, representing an increase of 0.9% from the third quarter of 2025.",
-     "Net income was US$32.7 million in the third quarter of 2026, compared with US$40.7 million in the third quarter of 2025.",
      "The above outlook is based on current market conditions and reflects the Company management\u2019s current and preliminary estimates of market and operating conditions and customer demand, which are all subject to change."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P3 and F3; the equity lines after Additional paid-in capital and the cash flow statement are omitted in P3",
-    "claim": "How much cash did Yalla spend on share repurchases and what were the treasury stock and retained earnings balances as of September 30, 2026, given Class A Ordinary Shares changed from 13,441 (table in US$) at December 31, 2025 to 12,791 (table in US$) at September 30, 2026?",
+    "basis": "stated \u2014 both balance sheet columns are printed in P4 and the December 31, 2025 column matches F1; the reasons for the reallocation are not shown",
+    "claim": "What drove the shift of cash and cash equivalents from 526,972,019 (balance sheet headed US$) at December 31, 2025 to 264,779,796 at September 30, 2026, alongside term deposits rising from 84,800,000 to 216,640,733 and short-term investments from 141,251,128 to 288,934,364?",
+    "facts": [
+     "P4",
+     "F1"
+    ],
+    "quotes": [
+     "Cash and cash equivalents | 526,972,019 | 264,779,796",
+     "Term deposits | 84,800,000 | 216,640,733",
+     "Short-term investments | 141,251,128 | 288,934,364"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated \u2014 headline revenue and net income are printed in P4, but the expense detail behind the decline is not visible",
+    "claim": "Why did net income decline to US$32.7 million in the third quarter of 2026 from US$40.7 million in the third quarter of 2025 despite the 0.9% revenue increase?",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Net income was US$32.7 million in the third quarter of 2026, compared with US$40.7 million in the third quarter of 2025.",
+     "Revenues were US$90.4 million in the third quarter of 2026, representing an increase of 0.9% from the third quarter of 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated \u2014 the CEO attributes part of the quarter's performance to new gaming initiatives but no figure for their contribution appears in the evidence",
+    "claim": "How much revenue do the new gaming initiatives contribute, and how is the US$38.4 million of third quarter 2026 games services revenue split between legacy titles and these initiatives?",
+    "facts": [
+     "P4",
+     "P1"
+    ],
+    "quotes": [
+     "Revenues generated from games services in the third quarter of 2026 were US$38.4 million.",
+     "Meanwhile, our new gaming initiatives began contributing to revenues as anticipated, complementing our core business and diversifying our growth drivers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred \u2014 the operating table in P4 shows MAU and paying user rows before omitted text, and no 2026 ARPPU figure appears in the packet",
+    "claim": "What was ARPPU in the third quarter of 2026, given the release's operating table lists only average MAUs and paying users while ARPPU was last shown at US$7.9 in the fourth quarter of 2025?",
+    "facts": [
+     "P4",
+     "P3"
+    ],
+    "quotes": [
+     "Average MAUs (in thousands) | 43,420 | 47,241",
+     "Paying users (in thousands) | 11,366 | 12,073",
+     "Our ARPPU increased from US$7.2 in the fourth quarter of 2024 to US$7.9 in the same period of 2025 mainly because our enhanced social and gamification features derive users to spend more on our platform."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated \u2014 the quarterly levels and the stated cause of the 2025 decline are printed in P3 and P4; whether the rebound holds is not established",
+    "claim": "Is the recovery in paying users to 12,073 (table in thousands) in the third quarter of 2026 sustainable after the fall to 10,444 (table in thousands) in the fourth quarter of 2025?",
+    "facts": [
+     "P4",
+     "P3"
+    ],
+    "quotes": [
+     "The number of paying users decreased from 12.3 million for the fourth quarter of 2024 to 10.4 million for the fourth quarter of 2025, primarily due to fewer promotion events held by third-party payment platforms in the same period.",
+     "Our flagship products continued to demonstrate strong user engagement and community loyalty, driving a year-over-year increase of 6.2% in paying users to 12.1 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated \u2014 the company expresses a belief that it is more likely than not to satisfy the QFZP conditions, but the treatment applies year by year and future compliance is not established",
+    "claim": "Will the qualifying free zone person status that gives certain UAE subsidiaries a 0% rate on qualifying income continue to hold, given income tax expense decreased from US$13.9 million in 2024 to US$4.0 million in 2025?",
     "facts": [
      "P3",
-     "F1",
+     "F2"
+    ],
+    "quotes": [
+     "Certain of our UAE subsidiaries apply 0% tax rate on their qualifying income, as QFZP for the years ended December 31, 2024 and 2025, while other UAE subsidiaries are subject to the corporate tax at a rate of 9%.",
+     "If a free zone person does not meet all the conditions, it will be subject to a rate of 9% on its taxable income.",
+     "Our income tax expense decreased from US$13.9 million in 2024 to US$4.0 million in 2025, primarily due to a decrease in UAE corporate tax."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated \u2014 the outflows are printed in F3; the program's parameters are not",
+    "claim": "What is the authorized size, remaining capacity and duration of the share repurchase program, given repurchases of ordinary shares of (56,564,713) in 2025 against (13,911,356) in 2024 (cash flow table in USD)?",
+    "facts": [
      "F3"
     ],
     "quotes": [
-     "Class A Ordinary Shares | 13,441 | 12,791",
      "Repurchase of ordinary shares | (56,564,713) | (13,911,356) | (8,512,608)"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P3 and P1; P3 breaks out only chatting and games services without product-level revenue figures or the remaining revenue category",
-    "claim": "What products or services generated the remainder of the US$90.4 million total revenues beyond chatting services (US$50.3 million) and games services (US$38.4 million) in the third quarter of 2026, and how much did new gaming initiatives contribute relative to Yalla and Yalla Ludo?",
+    "basis": "stated \u2014 the balance sheet line and the financing outflow are printed, but the share movements behind them are not described",
+    "claim": "Why did treasury stock decline to (42,497,929) at December 31, 2025 from (49,438,661) a year earlier even though the company repurchased (56,564,713) of ordinary shares in 2025?",
     "facts": [
-     "P1",
-     "P3"
+     "F1",
+     "F3"
     ],
     "quotes": [
-     "Revenues generated from chatting services in the third quarter of 2026 were US$50.3 million.",
-     "Revenues generated from games services in the third quarter of 2026 were US$38.4 million.",
-     "Meanwhile, our new gaming initiatives began contributing to revenues as anticipated, complementing our core business and diversifying our growth drivers.",
-     "Though we expect that these various new products will enable us to further diversify our revenue streams in the future, currently our flagship mobile applications, Yalla and Yalla Ludo, still contribute to the majority of our revenues."
+     "Treasury stock | (42,497,929) | (49,438,661)",
+     "Repurchase of ordinary shares | (56,564,713) | (13,911,356) | (8,512,608)"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in F2, F1, F3, and P1; the statements present share counts, two share classes, and option exercise proceeds without the EPS and share capital footnotes",
-    "claim": "What equity awards or other dilutive securities account for the gap between 155,977,062 basic weighted average shares and 180,082,810 diluted weighted average shares in 2025, and what are the voting rights and conversion terms of Class A versus Class B ordinary shares?",
+    "basis": "stated \u2014 the line is printed in both balance sheets, but no note in the packet describes its composition or the change",
+    "claim": "What makes up the long-term investments balance, which moved from 82,053,772 (balance sheet headed US$) at December 31, 2025 to 139,883,487 at September 30, 2026, and what caused the increase?",
     "facts": [
-     "F1",
-     "F2",
-     "F3",
-     "P1"
+     "P4",
+     "F1"
     ],
     "quotes": [
-     "Our ADSs, each representing one of our Class A ordinary share, have been listed on the New York Stock Exchange since September 30, 2020 under the symbol \u201cYALA.\u201d",
-     "-Basic | 155,977,062 | 160,429,693 | 159,264,843",
+     "Long-term investments | 82,053,772 | 139,883,487"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated \u2014 the screener record carries price and market cap but no share count, and the packet's only share counts are weighted averages for 2025",
+    "claim": "How many ordinary shares and ADSs were outstanding at the decision date, given the screener shows a price of 5.78 and a market cap of 877571644 as of 2026-12-18 while the 20-F reports only 2025 weighted average diluted shares of 180,082,810 (table in USD)?",
+    "facts": [
+     "S0",
+     "F2"
+    ],
+    "quotes": [
+     "price: 5.78",
+     "marketCap: 877571644",
      "-Diluted | 180,082,810 | 183,156,324 | 181,800,240"
     ],
-    "support": "supported"
+    "support": "number_not_listed"
    },
    {
-    "basis": "stated in P1, F1, and F2; P1 notes 60% ownership of Yalla Game Limited while F1 and F2 report aggregate non-controlling interest balances without naming minority owners",
-    "claim": "Which subsidiaries generated the (8,231,786) (table in USD) non-controlling interests equity deficit and 1,695,147 (table in USD) net loss attributable to non-controlling interests in 2025, and who holds the remaining interest in 60%-owned Yalla Game Limited?",
+    "basis": "stated \u2014 the operational footprint and the 2025 tax payments are disclosed; the revenue or asset split is not",
+    "claim": "What share of revenues, assets or profits is generated in mainland China versus the UAE and wider MENA, given the group operates subsidiaries in both and paid income taxes of US$7,999,564 in the UAE and US$3,022,992 in mainland China in 2025?",
     "facts": [
-     "F1",
-     "F2",
-     "P1"
+     "P1",
+     "P2",
+     "F3"
     ],
     "quotes": [
-     "In addition, we established FYXTECH Play Limited in the British Virgin Islands in August 2021 to hold 60% of interests of Yalla Game Limited, which was established under the laws of the Cayman Islands in August 2021.",
-     "Non-controlling interests | (8,231,786) | (6,544,517)",
-     "Net loss attributable to non-controlling interests | 1,695,147 | 1,533,034 | 4,284,341"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2, which attributes both paying user fluctuations and commission savings to third-party payment platforms without naming the platforms or channel shares",
-    "claim": "Which third-party payment platforms charge Yalla's commission fees and host the promotional events affecting paying user counts, and how sustainable is the cost-of-revenues reduction from diversified payment channels?",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "The number of paying users decreased from 12.3 million for the fourth quarter of 2024 to 10.4 million for the fourth quarter of 2025, primarily due to fewer promotion events held by third-party payment platforms in the same period.",
-     "Our cost of revenues decreased by 7.1% from US$120.5 million in 2024 to US$111.9 million in 2025, mainly due to lower commission fees paid to third-party payment platforms by US$4.9 million from 2024 to 2025 as a result of diversified payment channels."
+     "We are a Cayman Islands holding company and conduct our operations mainly through our operating subsidiaries in the UAE and China.",
+     "For the year ended December 31, 2025, income taxes paid amounted to US$7,999,564 in the United Arab Emirates (the \u201cUAE\u201d), and US$3,022,992 in mainland China."
     ],
     "support": "supported"
    }
@@ -1588,18 +2067,18 @@
  },
  "ticker": "YALA",
  "under_review": null,
- "upside": 1.381289622168079,
+ "upside": 1.5710491485953018,
  "valuation": null,
- "value_base": 11.604396470531796,
- "value_bear": 8.844295350005961,
- "value_bull": 14.464612700995072,
+ "value_base": 12.529124297933556,
+ "value_bear": 9.722042151075456,
+ "value_bull": 16.247054404473353,
  "value_per_filed_share": {
-  "base": 11.604396470531796,
-  "bear": 8.844295350005961,
-  "bull": 14.464612700995072
+  "base": 12.529124297933556,
+  "bear": 9.722042151075456,
+  "bull": 16.247054404473353
  },
  "valued": true,
  "verdict": "BUY",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return +29.2 points a year against the required return over 3 years"
+ "verdict_depends_on_rate": false,
+ "verdict_reason": "expected return +33.0 points a year against the required return over 3 years"
 }
