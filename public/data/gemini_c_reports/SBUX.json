@@ -1,33 +1,67 @@
 {
- "alpha_pts": -24.713823982294905,
+ "alpha_pts": -23.486426856484893,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-11-12T21:06:55.000Z",
   "accepted_utc": "2026-11-13T02:06:55Z",
   "accession": "0000829224-26-000162",
-  "decision_time": "2026-12-01T03:54:47Z",
+  "decision_time": "2026-12-19T00:50:58Z",
   "form": "10-K",
   "period": "2026-09-27"
  },
- "claims": 91,
- "claims_supported": 87,
- "date": "2026-12-01T03:54:47Z",
+ "claims": 104,
+ "claims_supported": 99,
+ "date": "2026-12-19T00:50:58Z",
  "decided": {
   "flags": [
+   "situation_unclear",
    "run 1000: base_year_not_representative",
-   "run 1000: tax_rate_representative_no: The record's 23.0% sits below the 24.8% non-GAAP rate management reports, and the GAAP rate was distorted by discrete China items.",
-   "run 1000: quotes_verified: 14 of 14",
-   "run 1000: press_reports_cited: N1 for rev_growth",
+   "run 1000: quotes_verified: 18 of 19",
    "run 3000: base_year_not_representative",
-   "run 3000: tax_rate_representative_no: The filed-record rate of 23.0% is below the 24.8% non-GAAP effective rate the company reports, while the GAAP rate of 34.2% is distorted by discrete items.",
-   "run 3000: confidence_low",
-   "run 3000: quotes_verified: 13 of 13",
-   "run 3000: press_reports_cited: N1 for rev_growth"
+   "run 3000: quotes_verified: 26 of 26"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "margin 0.1203 (persist), growth 0.0375, terminal RONIC 0.0468 (equity return r 0.1037), F 10",
-  "run_gap": 0.034534433063397825,
+  "old_defaults_inputs": "margin 0.1203 (persist), growth 0.0375, terminal RONIC 0.0443 (equity return r 0.0938), F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 0.7787278093991571,
+    "beta_se": 0.04281087297186894,
+    "beta_used": 0.785073710444683,
+    "beta_used_unclamped": 0.785073710444683,
+    "days": 1260,
+    "first_day": "2021-12-07",
+    "last_day": "2026-12-14",
+    "sector_loading": 1.13132,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "SBUX",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9820021508851003,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.09378170723234873,
+   "loading_adjusted": 1.13132,
+   "rf": 0.049,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.11374619887536169,
+   "ke_low": 0.07381721558933577,
+   "values_high": {
+    "base": 39.45941333677905,
+    "bear": 31.17025667400054,
+    "bull": 49.12895685488146
+   },
+   "values_low": {
+    "base": 69.69971516022474,
+    "bear": 48.28763277013718,
+    "bull": 99.68966185356214
+   }
+  },
+  "run_gap": 0.04538119089652597,
   "runs": {
    "1000": {
     "adjustments": {
@@ -37,14 +71,18 @@
        "printed": 536.3,
        "quotes": [
         {
+         "id": "F2",
+         "quote": "Net gain resulting from divestiture of certain operations | 536.3 | 0.0 | 0.0"
+        },
+        {
          "id": "P3",
-         "quote": "Net gain resulting from divestiture of certain operations was $536.3 million"
+         "quote": "Net gain resulting from divestiture of certain operations was $536.3 million, due to the divestiture of Starbucks retail operations in China during the third quarter of fiscal 2026."
         }
        ],
-       "quotes_given": 1,
+       "quotes_given": 2,
        "scale": "millions",
        "sign": "gain",
-       "what": "Net gain on divestiture of China retail operations, sitting below operating income and non-recurring"
+       "what": "Net gain resulting from the divestiture of Starbucks retail operations in China (Q3 fiscal 2026), a non-recurring item sitting between operating income and pretax income in the base year"
       }
      ],
      "capital_events": null,
@@ -68,115 +106,141 @@
     },
     "confidence": "medium",
     "diagnostics": {
-     "da_rule": "vintages",
+     "da_rule": "net_rollforward",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 49201840287.93454,
-     "seam_ratio": 1.0356411165033845,
-     "tv_share": 0.36104517617432863,
-     "wedge_rate_5": 0.002195521903404023
+     "equity_value": 53539172187.41387,
+     "seam_ratio": 1.0262867066562678,
+     "tv_share": 0.4014410400737188,
+     "wedge_rate_5": 0.0001968752505410687
     },
     "flags": [
      "base_year_not_representative",
-     "tax_rate_representative_no: The record's 23.0% sits below the 24.8% non-GAAP rate management reports, and the GAAP rate was distorted by discrete China items.",
-     "quotes_verified: 14 of 14",
-     "press_reports_cited: N1 for rev_growth"
+     "quotes_verified: 18 of 19"
     ],
     "inputs": {
-     "capex_to_revenue": 0.045,
+     "capex_to_revenue": 0.048,
      "fade_years": 10,
-     "long_run_op_margin": 0.14,
+     "long_run_op_margin": 0.138,
      "op_margin": [
-      0.132,
+      0.129,
+      0.133,
+      0.135,
       0.136,
-      0.139,
-      0.14,
-      0.14
+      0.137
      ],
-     "return_on_new_investment_long_run": 0.2,
+     "return_on_new_investment_long_run": 0.15,
      "rev_growth": [
       -0.01,
-      0.025,
-      0.04,
-      0.04,
-      0.038
+      0.03,
+      0.03,
+      0.03,
+      0.03
      ],
      "terminal_growth": 0.03
     },
-    "news": {
-     "cause": [
-      "2026-11-25: Starbucks reportedly hired banks to explore a multi-billion-dollar sale of its Japan business, which could provide deleveraging proceeds while shrinking direct international scale and shifting its market model. (press report: Starbucks Is Said to Engage Banks for Sale of Japan Business)",
-      "2026-11-26: Starbucks Korea, a licensed international market, posted its first quarterly operating loss after the 'Tank Day' promotion backlash and now says it expects to return to profit in the fourth quarter. (press report: Starbucks Korea expects return to profit in fourth quarter after \u2018Tank Day\u2019 backlash)"
-     ],
-     "cited": [
-      "N1"
-     ],
-     "inputs": [
-      "rev_growth"
-     ],
-     "items": [
-      "N1",
-      "N2"
-     ],
-     "left_out_for_length": [],
-     "version": "decided.news.v1 2026-11-28"
-    },
-    "old_defaults_inputs": "margin 0.1203 (persist), growth 0.0375, terminal RONIC 0.0468 (equity return r 0.1037), F 10",
+    "old_defaults_inputs": "margin 0.1203 (persist), growth 0.0375, terminal RONIC 0.0443 (equity return r 0.0938), F 10",
     "prior_read_claims": {
-     "dropped_unsupported": 4,
-     "kept": 87
+     "dropped_unsupported": 5,
+     "kept": 99
     },
     "ranges": {
      "long_run_op_margin": [
-      0.12,
+      0.11,
       0.155
      ],
      "rev_growth_y3": [
-      0.025,
-      0.05
+      0.01,
+      0.045
      ],
      "terminal_growth": [
       0.02,
       0.04
      ]
     },
+    "rate": {
+     "beta": {
+      "beta_own": 0.7787278093991571,
+      "beta_se": 0.04281087297186894,
+      "beta_used": 0.785073710444683,
+      "beta_used_unclamped": 0.785073710444683,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 1.13132,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "SBUX",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9820021508851003,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.09378170723234873,
+     "loading_adjusted": 1.13132,
+     "rf": 0.049,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.11374619887536169,
+     "ke_low": 0.07381721558933577,
+     "values_high": {
+      "base": 39.98701001878659,
+      "bear": 31.001391208712793,
+      "bull": 49.43643719909965
+     },
+     "values_low": {
+      "base": 72.48546047106066,
+      "bear": 48.59478438502202,
+      "bull": 105.25569442158763
+     }
+    },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
-        "id": "P3",
-        "quote": "Capital expenditures were $1.3 billion in fiscal 2026 and $2.3 billion in fiscal 2025."
+        "id": "F3",
+        "quote": "Additions to property, plant and equipment | (1,263.6) | (2,305.5) | (2,777.5)"
+       },
+       {
+        "id": "REC",
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0586; depreciation (without amortization of acquired intangibles) / revenue 0.0428."
        },
        {
         "id": "P3",
-        "quote": "which we expect to result in fewer company-operated coffeehouse openings in fiscal 2027"
+        "quote": "In North America, we will continue to grow our licensed business and invest in uplifts across our existing company-operated coffeehouse portfolio, while rebuilding our coffeehouse development capabilities to meet our standards, which we expect to result in fewer company-operated coffeehouse openings in fiscal 2027."
+       },
+       {
+        "id": "F3",
+        "quote": "Non-cash lease costs | 1,303.0 | 1,513.8 | 1,314.9"
        }
       ],
-      "quotes_given": 2,
-      "why": "FY2026 capex was 3.3% of revenue, after cuts and with China deconsolidated, against a 5-year pool of 5.9%. Fewer company-operated openings are planned for FY2027, but remodels and a rebuilt development pipeline will lift capex above the FY2026 level. I use 4.5%."
+      "quotes_given": 4,
+      "why": "FY2026's 3.3% of revenue is depressed (China deconsolidated mid-year and the turnaround cut capex to $1.3bn from $2.3bn), while the 5-year pooled 5.9% includes the now-divested company-operated China build-out; forward spending covers North America uplifts, technology and support of ~1,200 mostly licensed openings, so I hold 4.8%. Starbucks' D&A line excludes ROU amortization (non-cash lease costs are a separate cash-flow item), so no lease additions are layered into capex."
      },
      "fade_years": {
       "quotes": [
        {
         "id": "P2",
-        "quote": "period-over-period comparisons of our results of operations may not be meaningful"
+        "quote": "If these initiatives fail to deliver expected results or we do not fully realize their intended benefits, our financial performance may suffer."
+       },
+       {
+        "id": "P3",
+        "quote": "We will continue to test, learn, and refine our approach to deliver the best of Starbucks to drive durable, profitable, long-term growth."
        }
       ],
-      "quotes_given": 1,
-      "why": "A 10-year fade lets margin and growth normalize gradually while the restructuring and portfolio shifts, such as China and possibly Japan, work through."
+      "quotes_given": 2,
+      "why": "Ten years lets the comp assumption glide from the guided ~4% North America comps to the ~3% terminal rate and the small residual margin gap close gradually, because the turnaround benefits are still being proven rather than embedded in a multi-year run-rate."
      },
      "long_run_op_margin": {
       "quotes": [
        {
-        "id": "P2",
-        "quote": "which we expect to continue to drive lower revenues and higher operating margin as compared to the historical, company-operated model of that business"
-       },
-       {
-        "id": "P3",
-        "quote": "Operating margin expanded 50 basis points to 12.0%"
+        "id": "REC",
+        "quote": "2024-09-29 | $36,176.2 million | 0.0056 | 0.1495"
        }
       ],
       "quotes_given": 2,
-      "why": "The China JV shifts the mix to royalties and equity income, which management expects to give higher margin. The 5-year median is about 14.3% and North America runs at 12.0%. I fade to 14.0%, with a wide range because of labor investment and coffee-cost risk."
+      "why": "The licensed/JV conversion structurally raises margin on a smaller revenue base, equity investee income gets a full year of the China JV from fiscal 2027, and the record shows this franchise earned a 14.95% GAAP margin as recently as FY2024; I fade to 13.8% GAAP, just below that, because the labor investments and unhedged coffee costs are ongoing drags that pre-2020 margins did not carry."
      },
      "op_margin": {
       "quotes": [
@@ -187,100 +251,108 @@
        {
         "id": "P4",
         "quote": "Restructuring and impairments | 0.13"
+       },
+       {
+        "id": "P4",
+        "quote": "GAAP operating margin expanded 180 basis points year-over-year to 9.7%, primarily driven by sales leverage, partially offset by labor investments largely in support of \u201cBack to Starbucks\u201d"
        }
       ],
-      "quotes_given": 2,
-      "why": "Non-GAAP margin is guided to 13.5-14.0%, and GAAP is lower by about 0.4 points, since $0.13 per share of restructuring is still expected. I assume 13.2% in year 1, rising slowly to 14.0% as the China licensed mix, restructuring savings and sales leverage persist."
+      "quotes_given": 3,
+      "why": "FY2027 guidance of 13.5-14.0% non-GAAP, with only 0.13 per share of projected restructuring in the company's own GAAP projection, implies roughly 13.1-13.6% on the GAAP basis; I set year 1 at 12.9% with a haircut for execution risk, then let sales leverage, restructuring savings and the structurally higher-margin licensed/JV mix carry the margin to ~13.7% by year 5. This is still below FY2024's 14.95% because the Back to Starbucks labor investments are a persistent cost."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0468."
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0443."
        },
        {
-        "id": "P1",
-        "quote": "optimizing the mix of company-operated and licensed coffeehouses around the world"
+        "id": "P4",
+        "quote": "The company opened 303 net new coffeehouses in Q4, ending the period with 41,607 coffeehouses: 32% company-operated and 68% licensed"
+       },
+       {
+        "id": "REC",
+        "quote": "Base year: return on tangible capital 1.0000; tax rate 0.2303; total debt $13,276.9 million; cash counted as excess $3,864.2 million; net debt (debt less that cash) $9,412.7 million."
        }
       ],
-      "quotes_given": 2,
-      "why": "Tangible capital is tiny and equity negative, so the recorded 1.0 return is not usable. New growth is increasingly licensed and asset-light, but company-operated stores still need capital. I assume about 20%, well above the 4.68% break-even."
+      "quotes_given": 3,
+      "why": "Growth is increasingly licensed and royalty-based (68% of coffeehouses are licensed, and future openings are led by licensed International), which consumes little Starbucks capital, while company-operated openings and remodels still earn solid returns; 15% after-tax sits far above the record's 4.43% no-value threshold and far below the meaningless 100% base-year return on tangible capital that negative book equity produces."
      },
      "rev_growth": {
       "quotes": [
        {
         "id": "P4",
-        "quote": "Consolidated net revenues to decline by approximately 1% year over year, including approximately $700 million related to the 53rd week."
+        "quote": "Consolidated net revenues to decline by approximately 1% year over year, including approximately $700 million related to the 53rd week. The year-over-year decrease is primarily due to the transition of Starbucks China's retail operations to a licensed joint venture model;"
        },
        {
         "id": "P3",
-        "quote": "We expect moderation in net revenues in fiscal 2027"
+        "quote": "We expect moderation in net revenues in fiscal 2027, primarily driven by our International segment as we lap the divestiture of Starbucks retail operations in China and the impact of recent North America coffeehouse closures."
        },
        {
-        "id": "N1",
-        "quote": "Starbucks Is Said to Engage Banks for Sale of Japan Business"
+        "id": "P4",
+        "quote": "Approximately 1,200 net new coffeehouses globally across company-operated and licensed businesses, led by International."
        }
       ],
       "quotes_given": 3,
-      "why": "Year 1 follows guidance: about -1% on the China deconsolidation, even with a 53rd week worth about $700M. Year 2 laps that extra week, so comps and net new stores of about 1,200 give modest growth, then roughly 4% as comps of 3-4% and licensed international growth take over. A press report (N1) of a possible Japan sale is a downside to reported revenue if it completes; I do not include it."
+      "why": "Year 1 follows the company's own guidance of a ~1% decline caused by lapping the China company-operated business and ~250 North America coffeehouse closures. From year 2 the lapping is done and growth resumes near 3%: roughly 1,200 net new coffeehouses led by licensed International openings (which add product sales and royalties, including to a China JV aspiring to 20,000 locations), with the guided ~4% North America comps assumed to fade toward ~2% and the coffee-price-inflated Channel Development gain not repeated."
      },
      "terminal_growth": {
       "quotes": [
        {
-        "id": "P3",
-        "quote": "We expect our international business to continue to lead our global coffeehouse growth, supported by our licensed business model"
+        "id": "REC",
+        "quote": "Cost of equity r 0.0938; long-run nominal growth anchor g_anchor 0.0375."
        },
        {
-        "id": "REC",
-        "quote": "long-run nominal growth anchor g_anchor 0.0375"
+        "id": "P3",
+        "quote": "The joint venture is expected to reinvigorate sustainable growth in China through a focus on expansion, innovation and elevated customer experiences, with a shared long-term aspiration to grow to as many as 20,000 locations in China over time."
        }
       ],
       "quotes_given": 2,
-      "why": "A mature North America business plus international licensed growth supports growth a little below the 3.75% nominal anchor. I use 3.0%."
+      "why": "A mature global brand with ~1,200 net new coffeehouses a year on a 41,607-store base, royalty growth from a China JV aspiring to 20,000 locations, and modest pricing should compound nominal revenue around 3% for ever, a bit under the record's 3.75% nominal anchor."
      }
     },
     "risks": [
      {
-      "bear_value": 0.115,
-      "input_hit": "long_run_op_margin",
-      "risk": "North America comps slow below the guided about 4% and labor costs squeeze margin; North America is 76% of revenue and the main cash source"
+      "bear_value": 0.105,
+      "input_hit": "op_margin",
+      "risk": "Turnaround execution: the FY2027 margin guide implies a ~340bp non-GAAP jump, and unit-opening guidance was already cut once to ~440 from 600-650; if comps fade and restructuring savings disappoint, margins stall near the ex-restructuring FY2026 level (long-run margin at risk)."
      },
      {
-      "bear_value": 0.02,
+      "bear_value": 0.115,
+      "input_hit": "op_margin",
+      "risk": "Coffee and commodity costs: arabica is volatile, hedging and pass-through are limited, and the FY2026 Channel Development revenue gain was largely coffee-price driven, so cost spikes or a price reversal squeeze margin."
+     },
+     {
+      "bear_value": 0.01,
       "input_hit": "rev_growth",
-      "risk": "Weak traffic internationally (Q4 International transactions -2.8%), a possible Japan sale and licensee underperformance cut revenue growth"
+      "risk": "North America concentration (76% of revenue): if the guided ~4% comps decay \u2014 Q4 International transactions already fell 2.8% \u2014 growth reverts toward ~1% including the fading unit pipeline."
      },
      {
       "bear_value": 0.12,
-      "input_hit": "op_margin",
-      "risk": "Further store closures, restructuring charges and coffee or tariff cost spikes keep GAAP margins depressed"
-     },
-     {
-      "bear_value": 0.02,
-      "input_hit": "terminal_growth",
-      "risk": "Slower long-run growth if brand erosion or competition hits the mature US business"
+      "input_hit": "long_run_op_margin",
+      "risk": "Partner dependence: Nestl\u00e9 in Channel Development, a few large licensees running 68% of the coffeehouse base, and the 40%-owned China JV all sit inside revenue and equity income; partner underperformance would also depress the long-run margin."
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.12,
+      "long_run_op_margin": 0.11,
       "rev_growth": [
-       -0.025,
+       -0.03,
        0.010000000000000002,
-       0.025,
-       0.025,
-       0.023
+       0.010000000000000002,
+       0.010000000000000002,
+       0.010000000000000002
       ],
       "terminal_growth": 0.02
      },
      "bull": {
       "long_run_op_margin": 0.155,
       "rev_growth": [
-       1.734723475976807e-18,
-       0.035,
-       0.05,
-       0.05,
-       0.048
+       0.004999999999999999,
+       0.045,
+       0.045,
+       0.045,
+       0.045
       ],
       "terminal_growth": 0.04
      }
@@ -290,20 +362,20 @@
      "cyclical": "no",
      "debt_level_representative": {
       "answer": "yes",
-      "why": "Debt was already cut by $2.8B using China proceeds and management is returning to buybacks and dividends, so about $13.3B looks like a sustainable level, though lease liabilities add further fixed obligations."
+      "why": "The China-funded repayment of $2,815.9m cut total debt to $13,276.9m (net debt $9,412.7m per the record) against ~$5.0bn operating cash flow, and with buybacks only resuming in fiscal 2027 there is no stated plan to re-lever beyond this level."
      },
-     "margin_position": "FY2026 GAAP operating margin of 9.7% is well below the 5-year median of about 14.3%. Restructuring and impairments of $688.6M (1.8% of revenue), labor investment under 'Back to Starbucks', and a share of China profit booked below operating income explain the gap. Non-GAAP margin is 11.9%, and FY2027 guidance points to 13.5-14.0%.",
+     "margin_position": "The 9.7% GAAP margin sits below FY2024's 14.95% because two years of restructuring and impairments ($892.0m in FY2025, $688.6m in FY2026), transaction/transformation costs and deliberate labor investments (about 130 basis points in FY2026) compressed it, and comps only recovered in FY2026 (+6.2%). The cleaner underlying read is the 11.9% non-GAAP margin, and management guides FY2027 to 13.5-14.0% non-GAAP as sales leverage, restructuring savings and the higher-margin China licensed/JV mix take hold. Coffee input costs are the main commodity-style cyclicality, and they are largely unhedged.",
      "tax_rate_representative": {
-      "answer": "no",
-      "why": "The record's 23.0% sits below the 24.8% non-GAAP rate management reports, and the GAAP rate was distorted by discrete China items."
+      "answer": "yes",
+      "why": "FY2026's 34.2% GAAP rate was inflated by one-off China-related discrete items (a $273m indefinite-reinvestment impact plus divestiture effects), while the non-GAAP rate of 24.8% (Q4: 24.7%) sits close to the record's 23.03%, so a ~23-25% rate looks sustainable."
      },
-     "why": "FY2026 includes a one-off $536.3M China divestiture gain, heavy restructuring charges, and about 5 months of China as a company-operated business, which is now deconsolidated. Revenue is guided down about 1% in FY2027 on that change, and the margin should step up as the equity and licensed model replaces consolidated China. The base year therefore understates run-rate margin and overstates the revenue base for the continuing perimeter."
+     "why": "FY2026 is a turnaround transition year, not a steady state: GAAP earnings carry $688.6m of restructuring and impairments, $79.3m of transaction and $53.7m of transformation costs plus a $536.3m divestiture gain, operating income includes only about one quarter of China JV equity income, and capex was cut to a 3.3%-of-revenue low. The revenue base ($37,910.6m) is clean and comp-driven, but neither the 9.7% margin nor the 3.3% capex ratio should be extrapolated. Year 1 is anchored by the company's own FY2027 guidance issued on 2026-10-29."
     },
-    "value_at_old_defaults": 41.01703147321662,
+    "value_at_old_defaults": 46.33265977798719,
     "values": {
-     "base": 47.17370890188236,
-     "bear": 37.5634332054809,
-     "bull": 57.76756154277711
+     "base": 51.16837665943113,
+     "bear": 37.505721489487364,
+     "bull": 66.9335286969811
     }
    },
    "3000": {
@@ -316,12 +388,16 @@
         {
          "id": "F2",
          "quote": "Net gain resulting from divestiture of certain operations | 536.3 | 0.0 | 0.0"
+        },
+        {
+         "id": "P3",
+         "quote": "Net gain resulting from divestiture of certain operations was $536.3 million, due to the divestiture of Starbucks retail operations in China during the third quarter of fiscal 2026."
         }
        ],
-       "quotes_given": 1,
+       "quotes_given": 2,
        "scale": "millions",
        "sign": "gain",
-       "what": "Net gain on divestiture of China retail operations, between operating income and pretax income; it will not recur"
+       "what": "Net gain resulting from divestiture of Starbucks retail operations in China (Q3 FY2026), booked below operating income and above pretax income; it must not be held in perpetuity as non-operating income"
       }
      ],
      "capital_events": null,
@@ -343,79 +419,96 @@
      "x0_after": 2441272157.937934,
      "x0_before": 2854071295.664518
     },
-    "confidence": "low",
+    "confidence": "medium",
     "diagnostics": {
-     "da_rule": "vintages",
+     "da_rule": "net_rollforward",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 51064280165.37079,
-     "seam_ratio": 1.0348886120067302,
-     "tv_share": 0.3841998620074955,
-     "wedge_rate_5": 0.003202713972206505
+     "equity_value": 50995396989.16532,
+     "seam_ratio": 1.0175132317678783,
+     "tv_share": 0.36700127958808776,
+     "wedge_rate_5": 0.0003135954143627684
     },
     "flags": [
      "base_year_not_representative",
-     "tax_rate_representative_no: The filed-record rate of 23.0% is below the 24.8% non-GAAP effective rate the company reports, while the GAAP rate of 34.2% is distorted by discrete items.",
-     "confidence_low",
-     "quotes_verified: 13 of 13",
-     "press_reports_cited: N1 for rev_growth"
+     "quotes_verified: 26 of 26"
     ],
     "inputs": {
      "capex_to_revenue": 0.05,
      "fade_years": 10,
-     "long_run_op_margin": 0.142,
+     "long_run_op_margin": 0.135,
      "op_margin": [
-      0.131,
-      0.136,
-      0.139,
-      0.141,
-      0.142
+      0.13,
+      0.135,
+      0.14,
+      0.1425,
+      0.145
      ],
-     "return_on_new_investment_long_run": 0.22,
+     "return_on_new_investment_long_run": 0.15,
      "rev_growth": [
       -0.01,
+      0.02,
       0.025,
-      0.04,
-      0.04,
-      0.035
+      0.0275,
+      0.03
      ],
-     "terminal_growth": 0.035
+     "terminal_growth": 0.025
     },
-    "news": {
-     "cause": [
-      "2026-11-25: Starbucks reportedly hired banks to explore a multi-billion-dollar sale of its Japan business, which could provide deleveraging proceeds while shrinking direct international scale and shifting its market model. (press report: Starbucks Is Said to Engage Banks for Sale of Japan Business)",
-      "2026-11-26: Starbucks Korea, a licensed international market, posted its first quarterly operating loss after the 'Tank Day' promotion backlash and now says it expects to return to profit in the fourth quarter. (press report: Starbucks Korea expects return to profit in fourth quarter after \u2018Tank Day\u2019 backlash)"
-     ],
-     "cited": [
-      "N1"
-     ],
-     "inputs": [
-      "rev_growth"
-     ],
-     "items": [
-      "N1",
-      "N2"
-     ],
-     "left_out_for_length": [],
-     "version": "decided.news.v1 2026-11-28"
-    },
-    "old_defaults_inputs": "margin 0.1203 (persist), growth 0.0375, terminal RONIC 0.0468 (equity return r 0.1037), F 10",
+    "old_defaults_inputs": "margin 0.1203 (persist), growth 0.0375, terminal RONIC 0.0443 (equity return r 0.0938), F 10",
     "prior_read_claims": {
-     "dropped_unsupported": 4,
-     "kept": 87
+     "dropped_unsupported": 5,
+     "kept": 99
     },
     "ranges": {
      "long_run_op_margin": [
-      0.12,
-      0.158
+      0.115,
+      0.155
      ],
      "rev_growth_y3": [
-      0.01,
-      0.06
+      0.005,
+      0.045
      ],
      "terminal_growth": [
-      0.025,
-      0.04
+      0.015,
+      0.032
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.7787278093991571,
+      "beta_se": 0.04281087297186894,
+      "beta_used": 0.785073710444683,
+      "beta_used_unclamped": 0.785073710444683,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 1.13132,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "SBUX",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9820021508851003,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.09378170723234873,
+     "loading_adjusted": 1.13132,
+     "rf": 0.049,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.11374619887536169,
+     "ke_low": 0.07381721558933577,
+     "values_high": {
+      "base": 38.93181665477152,
+      "bear": 31.339122139288285,
+      "bull": 48.82147651066327
+     },
+     "values_low": {
+      "base": 66.91396984938883,
+      "bear": 47.98048115525235,
+      "bull": 94.12362928553665
+     }
     },
     "reasons": {
      "capex_to_revenue": {
@@ -426,35 +519,55 @@
        },
        {
         "id": "REC",
-        "quote": "Pooled over those years: capital expenditure / revenue 0.0586"
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0586; depreciation (without amortization of acquired intangibles) / revenue 0.0428."
+       },
+       {
+        "id": "REC",
+        "quote": "2026-09-27 | 0.0333 | 0.0421"
+       },
+       {
+        "id": "P3",
+        "quote": "In North America, we will continue to grow our licensed business and invest in uplifts across our existing company-operated coffeehouse portfolio, while rebuilding our coffeehouse development capabilities to meet our standards, which we expect to result in fewer company-operated coffeehouse openings in fiscal 2027."
+       },
+       {
+        "id": "P3",
+        "quote": "Capital expenditures were $1.3 billion in fiscal 2026 and $2.3 billion in fiscal 2025."
        }
       ],
-      "quotes_given": 2,
-      "why": "FY2026 capex of 3.3% of revenue was depressed by the China held-for-sale period and fell from $2.3B the prior year. The 5-year pooled ratio is 5.9%, and management is rebuilding development capability and remodeling stores, so I use about 5.0%, which reflects the smaller company-operated base after China."
+      "quotes_given": 5,
+      "why": "FY2026 capex of $1,263.6 million (3.33% of revenues) is artificially low after the China exit and paused development, while the five-year pooled ratio is 5.86%; with ~1,200 net new coffeehouses led by licensed openings (licensees fund those stores), fewer company-operated openings, and continued North America uplifts, I hold ~5%. No right-of-use addition schedule is filed in this packet, so lease-driven store growth is absorbed in this rate; the investing 'Other' line is not itemized as capitalized operating cost, so I do not add it."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P3",
-        "quote": "As our international business shifts toward a more predominantly licensed model, we will continue evolving how we support our licensed business partners."
+        "id": "P2",
+        "quote": "Our restructuring plans announced in fiscal 2025 and fiscal 2026 have resulted in, and may continue to result in, restructuring and impairment charges, cost savings, and changes in our coffeehouse base, to varying degrees across periods."
+       },
+       {
+        "id": "P2",
+        "quote": "period-over-period comparisons of our results of operations may not be meaningful and investors should not rely on our historical results as indicative of our future performance."
        }
       ],
-      "quotes_given": 1,
-      "why": "The restructuring and the move to a licensed model take years to settle, so I use a 10-year fade from year-5 growth and margin to the long-run level."
+      "quotes_given": 2,
+      "why": "The distortions in today's P&L - restructuring charges in FY2025 and FY2026, the China lapping, and remodel/uplift investment - play out over multiple periods, so I let margins and growth converge slowly over a decade rather than snapping to terminal values."
      },
      "long_run_op_margin": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "2023-10-01 | $35,975.6 million | 0.1155 | 0.1632"
+        "id": "P3",
+        "quote": "Operating margin expansion of 180 basis points was primarily due to sales leverage (approximately 210 basis points), partially offset by labor investments largely in support of our \u201cBack to Starbucks\u201d strategy (approximately 130 basis points)."
+       },
+       {
+        "id": "P4",
+        "quote": "Non-GAAP operating margin expanded 200 basis points year-over-year to 11.9%, including on a constant currency basis"
        },
        {
         "id": "REC",
-        "quote": "2024-09-29 | $36,176.2 million | 0.0056 | 0.1495"
+        "quote": "2026-09-27 | $37,910.6 million | 0.0195 | 0.0974"
        }
       ],
-      "quotes_given": 2,
-      "why": "The 5-year median margin is about 14.3%, and the current margin sits well below it, so a partial recovery is expected. The licensed and equity-income mix adds structural margin, offset by permanently higher labor investment. I set it at about 14.2%, with a wide range."
+      "quotes_given": 3,
+      "why": "The structural mix shift to licensed coffeehouses and the China JV raises the margin percentage on lower revenue, but recurring labor investments and volatile coffee costs cap the upside; 13.5% sits between the ~12% implied by the ordinary half-gap base rate (latest 9.74% toward the 14.32% five-year median) and the pre-investment 14.3%-16.3% of FY2022-FY2024."
      },
      "op_margin": {
       "quotes": [
@@ -468,132 +581,169 @@
        },
        {
         "id": "P3",
-        "quote": "We expect that the conversion to our licensed joint venture model will continue to drive lower revenues and higher operating margin for Starbucks"
+        "quote": "Restructuring and impairments | 688.6 | 892.0 | 1.8 | 2.4"
+       },
+       {
+        "id": "P2",
+        "quote": "For example, following the divestiture of our retail operations in China through our joint venture with Boyu Capital, we transitioned from recording revenues and expenses of such operations to recording our share of income from the joint venture, recognized as income from equity investees under the equity method of accounting, which we expect to continue to drive lower revenues and higher operating margin as compared to the historical, company-operated model of that business."
+       },
+       {
+        "id": "REC",
+        "quote": "2022-10-02 | $32,250.3 million | 0.1098 | 0.1432"
+       },
+       {
+        "id": "REC",
+        "quote": "2023-10-01 | $35,975.6 million | 0.1155 | 0.1632"
        }
       ],
-      "quotes_given": 3,
-      "why": "Guided non-GAAP margin of 13.5-14.0% less about 0.4 points of guided restructuring add-backs implies a GAAP margin of about 13.1-13.6% in year 1. I then drift slightly upward on China mix and G&A savings, but not to the guided top end, because labor investment persists and execution risk remains."
+      "quotes_given": 6,
+      "why": "FY2026 GAAP margin of 9.74% is depressed by $688.6 million of restructuring and impairments and ~130bps of labor investments; guided FY2027 non-GAAP margin of 13.5%-14.0% less a small residual restructuring charge (~0.13 of projected EPS pre-tax, about 0.4% of revenue) puts year-1 GAAP margin near 13%, and China JV income 'recognized as income from equity investees' sits inside operating income, lifting margin on a smaller revenue base. I fade to 14.5% by year 5, near the five-year median of 14.32% (FY2022 row) but below FY2023's 16.32% because labor investments and coffee costs persist."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0468."
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0443."
+       },
+       {
+        "id": "REC",
+        "quote": "Base year: return on tangible capital 1.0000; tax rate 0.2303; total debt $13,276.9 million; cash counted as excess $3,864.2 million; net debt (debt less that cash) $9,412.7 million."
+       },
+       {
+        "id": "P1",
+        "quote": "(1)Includes the transfer of 7,991 company-operated coffeehouses to licensed coffeehouses following the conversion of Starbucks retail operations in China to our licensed joint venture model in the third quarter of fiscal 2026."
        }
       ],
-      "quotes_given": 1,
-      "why": "Tangible capital is near zero or negative because of the shareholders' deficit, so the filed return of 1.0 is not usable. New investment is increasingly licensed and royalty-based, which needs little capital, while remodels and company-operated builds earn moderate returns. I assume 22%, well above the 4.68% break-even."
+      "quotes_given": 3,
+      "why": "Incremental growth is increasingly licensed and JV, where Starbucks contributes brand and IP rather than store capital, so returns on new investment should stay far above this company's 0.0443 no-value threshold; I use a deliberately conservative 15% after-tax instead of the printed base-year 1.0000, which is an artifact of negative tangible book equity."
      },
      "rev_growth": {
       "quotes": [
        {
         "id": "P4",
-        "quote": "Consolidated net revenues to decline by approximately 1% year over year, including approximately $700 million related to the 53rd week."
+        "quote": "Consolidated net revenues to decline by approximately 1% year over year, including approximately $700 million related to the 53rd week"
        },
        {
         "id": "P3",
         "quote": "We expect moderation in net revenues in fiscal 2027, primarily driven by our International segment as we lap the divestiture of Starbucks retail operations in China and the impact of recent North America coffeehouse closures."
        },
        {
-        "id": "N1",
-        "quote": "Starbucks Is Said to Engage Banks for Sale of Japan Business."
+        "id": "P1",
+        "quote": "Licensed coffeehouses | 7,274 | 40% | 20,936 | 89% | 28,210 | 68%"
+       },
+       {
+        "id": "REC",
+        "quote": "2026-09-27 | $37,910.6 million | 0.0195 | 0.0974"
        }
       ],
-      "quotes_given": 3,
-      "why": "Year 1 follows guidance of about -1%, which includes a 53rd week and the China deconsolidation. Year 2 laps that week and so grows more slowly than the underlying trend. Years 3-5 assume low-to-mid single-digit growth from North America comps of about 4% and licensed international openings, offset by fewer company-operated openings. A Japan sale, reported by the press (N1, not confirmed by any filing), would cut reported revenue further and is covered in the range, not the central path."
+      "quotes_given": 4,
+      "why": "Year 1 is set by guidance, which already folds in the 53rd week and the China lapping; thereafter I recover to 2-3%, deliberately below what unit growth alone would imply, because 68% of the 41,607 coffeehouses are licensed so openings add royalties and product sales rather than consolidated retail revenue, and the last three filed years grew only 0.6%-2.8%."
      },
      "terminal_growth": {
       "quotes": [
        {
+        "id": "P4",
+        "quote": "Approximately 1,200 net new coffeehouses globally across company-operated and licensed businesses, led by International."
+       },
+       {
+        "id": "P3",
+        "quote": "The joint venture is expected to reinvigorate sustainable growth in China through a focus on expansion, innovation and elevated customer experiences, with a shared long-term aspiration to grow to as many as 20,000 locations in China over time."
+       },
+       {
         "id": "REC",
-        "quote": "Cost of equity r 0.1037; long-run nominal growth anchor g_anchor 0.0375."
+        "quote": "Cost of equity r 0.0938; long-run nominal growth anchor g_anchor 0.0375."
        }
       ],
-      "quotes_given": 1,
-      "why": "A mature global brand growing through licensed openings and pricing should grow near nominal GDP, a little below the 3.75% anchor. Brand erosion and North America maturity argue against going higher."
+      "quotes_given": 3,
+      "why": "Forever growth is set below the 0.0375 nominal anchor because licensed/JV mix dilutes reported revenue growth per unit; ~1,200 net new coffeehouses per year on a 41,607 base (~2.9%) led by International, plus the China JV's stated aspiration to reach as many as 20,000 locations over time, support about 2.5% nominal."
      }
     },
     "risks": [
      {
-      "bear_value": 0.12,
-      "input_hit": "long_run_op_margin",
-      "risk": "North America comps slow sharply from 6.6% (guided to about 4%) and labor costs stay elevated, so margins do not recover"
-     },
-     {
-      "bear_value": 0.015,
+      "bear_value": 0.0,
       "input_hit": "rev_growth",
-      "risk": "Traffic weakness (Q4 International transactions -2.8%), closures and a possible Japan sale (press report) reduce revenue growth"
+      "risk": "North America (76% of net revenues) comp momentum fades after the Back to Starbucks boost - Q4 International comps already rose only 0.9% on a 2.8% transaction decline - and the company has already cut net-new-opening guidance once, so revenue growth stalls below my path"
      },
      {
-      "bear_value": 0.115,
+      "bear_value": 0.11,
       "input_hit": "op_margin",
-      "risk": "Coffee cost spikes and tariffs cannot be passed on, and further restructuring charges recur"
+      "risk": "Arabica coffee, dairy and tariff-driven cost spikes with limited hedging and limited pass-through compress coffeehouse margins below the guided recovery"
+     },
+     {
+      "bear_value": 0.1,
+      "input_hit": "long_run_op_margin",
+      "risk": "Back to Starbucks savings do not materialize and restructuring charges, impairments and closures recur, leaving GAAP margins stuck near current levels instead of fading to 13.5%"
+     },
+     {
+      "bear_value": 0.0443,
+      "input_hit": "return_on_new_investment_long_run",
+      "risk": "As growth shifts to licensed/JV structures, Starbucks' share of unit economics degrades and returns on new investment fall toward the no-value threshold"
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.12,
+      "long_run_op_margin": 0.115,
       "rev_growth": [
-       -0.04,
-       -0.0049999999999999975,
-       0.010000000000000002,
-       0.010000000000000002,
-       0.0050000000000000044
+       -0.03,
+       0.0,
+       0.005000000000000001,
+       0.0075,
+       0.009999999999999998
       ],
-      "terminal_growth": 0.025
+      "terminal_growth": 0.015
      },
      "bull": {
-      "long_run_op_margin": 0.158,
+      "long_run_op_margin": 0.155,
       "rev_growth": [
        0.009999999999999997,
+       0.039999999999999994,
        0.045,
-       0.06,
-       0.06,
-       0.055
+       0.0475,
+       0.049999999999999996
       ],
-      "terminal_growth": 0.04
+      "terminal_growth": 0.032
      }
     },
     "situation": {
      "base_year_representative": "no",
-     "cyclical": "no",
+     "cyclical": "unclear",
      "debt_level_representative": {
       "answer": "yes",
-      "why": "Debt of about $13.3B follows $2.8B of repayment funded by the China proceeds, and the company says it will resume buybacks, so leverage should hold roughly steady against a growing earnings base."
+      "why": "Total debt of $13,276.9 million, after repaying $2,815.9 million of long-term debt with divestiture proceeds, looks like the maintained level because operating cash flow less capex roughly covers the ~$2.8 billion dividend plus resumed buybacks rather than further debt reduction."
      },
-     "margin_position": "The FY2026 GAAP operating margin of 9.7% is below the 5-year median of about 14.3% because of $688.6M of restructuring and impairments, labor investment under 'Back to Starbucks', and the China conversion. Management guides non-GAAP margin to 13.5-14.0% for FY2027, so I expect a partial recovery toward the earlier 14-16% range, with only part of the guided gain assumed to be permanent.",
+     "margin_position": "The GAAP margin is depressed by restructuring and impairments of $688.6 million (1.8% of revenues) and roughly 130bps of Back to Starbucks labor investments; underlying non-GAAP margin was 11.9% in FY2026 and is guided to 13.5%-14.0% for FY2027, while the shift to licensed and JV operation (China retail deconsolidated to the equity method) mechanically lifts the margin percentage on a smaller revenue base.",
      "tax_rate_representative": {
-      "answer": "no",
-      "why": "The filed-record rate of 23.0% is below the 24.8% non-GAAP effective rate the company reports, while the GAAP rate of 34.2% is distorted by discrete items."
+      "answer": "yes",
+      "why": "The filed-record tax rate of 0.2303 sits just under the non-GAAP effective tax rate of 24.8%, and the GAAP 34.2% was inflated by discrete China-related items (roughly 420bps plus 240bps) that should not repeat."
      },
-     "why": "FY2026 includes a $536.3M non-operating divestiture gain, $688.6M of restructuring and impairment charges, and a 34.2% effective tax rate driven by discrete items. China was consolidated for only part of the year, so FY2027 revenue is guided down about 1% even though the underlying business is growing. FY2027 also has a 53rd week worth about $700M of revenue, which makes year 1 and year 2 growth non-comparable."
+     "why": "FY2026 consolidates China retail for only about half the year, carries $688.6 million of restructuring and impairments, and books a $536.3 million divestiture gain, so the printed 9.74% margin and 2.0% growth understate the ongoing business; management itself says period-over-period comparisons may not be meaningful and investors should not rely on historical results as indicative of future performance. Demand has proven fairly resilient - comps rose 6.2% in FY2026 - but the 2020 recession year (revenue -11.28%, margin 6.64% in the filed record) shows real macro sensitivity and coffee input costs are volatile, so the cyclical label is genuinely ambiguous. My forecast therefore starts from guidance-anchored recovery rather than the depressed base-year print."
     },
-    "value_at_old_defaults": 41.01703147321662,
+    "value_at_old_defaults": 46.33265977798719,
     "values": {
-     "base": 48.83145078230963,
-     "bear": 34.89310730060674,
-     "bull": 62.11869164230189
+     "base": 48.89781518230209,
+     "bear": 37.62838080005631,
+     "bull": 64.09824236604364
     }
    }
   },
-  "situation_unclear": false,
-  "value_at_old_defaults": 41.01703147321662,
-  "value_at_old_defaults_quoted": 41.01703147321662,
-  "version": "decided.v3.1 2026-11-20 WO_NC10a"
+  "situation_unclear": true,
+  "value_at_old_defaults": 46.33265977798719,
+  "value_at_old_defaults_quoted": 46.33265977798719,
+  "version": "decided.v3.6 2026-12-17 DA3"
  },
- "equity_value": 54886149791.45256,
+ "equity_value": 57207841875.918884,
  "family": "operating",
  "far_from_price": true,
  "filed_shares": 1143400000.0,
  "flags": [
-  "The sale of Starbucks China retail operations closed. Boyu Capital acquired 60% and Starbucks kept 40% in a joint venture, which produced a net gain of $536.3 million.",
-  "Starbucks announced and executed a fourth-quarter fiscal 2026 restructuring plan that closed approximately 250 company-operated North America coffeehouses.",
-  "A third-quarter fiscal 2026 restructuring plan led to a reassessment and impairment of the Starbucks Reserve and Roastery asset group. Total restructuring and impairments for the year were 688.6 (table in millions)."
+  "Starbucks closed the divestiture of its China retail operations in the third quarter of fiscal 2026, forming a joint venture in which Boyu Capital holds a 60% stake and Starbucks retains a 40% ownership interest, producing a pre-tax gain of $536.3 million and moving 7,991 coffeehouses to the licensed model.",
+  "In the second quarter of fiscal 2026, management approved and executed a restructuring plan relocating certain support-organization functions to an additional office in Nashville, Tennessee.",
+  "In the third quarter of fiscal 2026, Starbucks announced and executed a restructuring plan to transform its global support organization and non-retail facilities and reduce the future operational complexity of Starbucks Reserve and Roastery locations."
  ],
  "in_code_book": false,
- "ke": 0.10372608446256018,
- "market_cap_at_publish": 117179474803,
- "model": "claude-sonnet-5-5",
+ "ke": 0.09378170723234873,
+ "market_cap_at_publish": 119573681606,
+ "model": "glm-5.3-flash",
  "news": [
   {
    "day": "2026-12-18",
@@ -1293,437 +1443,593 @@
    "why": "The report notes Starbucks extended its dividend-increase streak to 16 years with smaller raises amid a competing buyback plan, heavy debt, and negative equity, touching its payout and leverage constraints."
   }
  ],
- "news_read": {
-  "evidence_file": "SBUX_20261201T035447Z.json",
-  "in_value": {
-   "inputs": [
-    "rev_growth"
-   ],
-   "runs": 2,
-   "runs_citing": 2,
-   "value_before": 45.40992565733819
-  },
-  "rows": 2,
-  "rows_left_out": 0,
-  "text_from": [
-   "headline_and_snippet",
-   "headline_and_snippet"
-  ],
-  "warnings": [
-   "1cb797196e96",
-   "78f2e1148f3e"
-  ]
- },
  "no_value_reason": null,
  "pending_offer": null,
- "price_at_publish": 102.78,
+ "price_at_publish": 104.88,
  "qwen_book": null,
- "rate_band_verdicts": null,
- "release_truncated": [],
- "screener_commit": "5123646a14a3e688a8f3e08a6578b510beba4d85",
- "seed_base": {
-  "1000": 47.17370890188236,
-  "3000": 48.83145078230963
+ "rate_band_verdicts": {
+  "high": "AVOID",
+  "low": "AVOID"
  },
- "seeds_agree": true,
+ "reading": {
+  "date": "2026-12-19T00:50:58Z",
+  "model": "glm-5.3-flash via the Z.ai API",
+  "reused": false,
+  "run_dir": "cache/m3m_glm/runs/SBUX_20261219T005058Z_db8cafc1c941_1"
+ },
+ "release_truncated": [],
+ "screener_commit": "ac08cc60ee0f634fcaa9e9d77ea3446989d68b1e",
+ "seed_base": {
+  "1000": 51.16837665943113,
+  "3000": 48.89781518230209
+ },
+ "seeds_agree": false,
  "share_unit_note": null,
- "source": "news warning (news:2026-11-25:1cb797196e96)",
+ "source": "on request (method_changed)",
  "tasks": {
   "business_model": [
    {
-    "basis": "stated in P1 Item 1",
-    "claim": "Starbucks roasts, markets and retails specialty coffee, tea and food. It sells through company-operated coffeehouses and licensed coffeehouses, and through grocery and foodservice channels via its Nestl\u00e9 alliance, in 91 markets.",
+    "basis": "Stated in P1, fiscal 2026 10-K Item 1.",
+    "claim": "Starbucks is the premier roaster, marketer, and retailer of specialty coffee operating in 91 markets; it sells handcrafted coffee, tea, other beverages and food through company-operated coffeehouses, and sells coffee and tea products and licenses its trademarks through licensed coffeehouses, grocery and foodservice channels under the Global Coffee Alliance with Nestl\u00e9, with brands including Starbucks Coffee\u00ae, Teavana\u00ae, Ethos\u00ae and Starbucks Reserve\u00ae.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "Starbucks is the premier roaster, marketer, and retailer of specialty coffee in the world, operating in 91 markets."
+     "Starbucks is the premier roaster, marketer, and retailer of specialty coffee in the world, operating in 91 markets.",
+     "We purchase and roast high-quality coffees that we sell, along with handcrafted coffee, tea, and other beverages and a variety of high-quality food items through company-operated coffeehouses (previously referred to as \u201cstores\u201d).",
+     "We also sell a variety of coffee and tea products and license our trademarks through other channels, such as licensed coffeehouses as well as grocery and foodservice through our Global Coffee Alliance with Nestl\u00e9 S.A. (\u201cNestl\u00e9\u201d).",
+     "In addition to our flagship Starbucks Coffee\u00ae brand, we sell goods and services under the following brands: Teavana\u00ae, Ethos\u00ae, and Starbucks Reserve\u00ae."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in F2 and P1",
-    "claim": "Fiscal 2026 net revenues were 37,910.6 (table in millions): company-operated coffeehouses 30,940.2, licensed coffeehouses 4,615.8 and other 2,354.6. Company-operated coffeehouses made up 82% of the total, so most revenue is direct retail sales to consumers.",
+    "basis": "Stated in P1.",
+    "claim": "The majority of revenues come from coffeehouses: company-operated coffeehouses accounted for 82% of total net revenues during fiscal 2026 (including the impact of converting China retail operations to licensed coffeehouses).",
     "facts": [
-     "F2",
      "P1"
     ],
     "quotes": [
-     "Revenue from company-operated coffeehouses accounted for 82% of total net revenues during fiscal 2026"
+     "We generate the majority of our revenues through company-operated coffeehouses and licensed coffeehouses.",
+     "Revenue from company-operated coffeehouses accounted for 82% of total net revenues during fiscal 2026, which includes the impact of converting Starbucks retail operations in China from company-operated to licensed coffeehouses in the third quarter of fiscal 2026."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P1 and P2",
-    "claim": "Starbucks has three reportable segments: North America, International and Channel Development. Unallocated corporate costs sit in Corporate and Other. North America is the largest at 76% of revenue, and the company says its results depend heavily on it.",
+    "basis": "Counts stated in P1 coffeehouse table and P4 Q4 release.",
+    "claim": "At the end of fiscal 2026 Starbucks had 41,607 coffeehouses worldwide: 13,397 company-operated (32% of total) and 28,210 licensed (68%).",
     "facts": [
      "P1",
+     "P4"
+    ],
+    "quotes": [
+     "The company opened 303 net new coffeehouses in Q4, ending the period with 41,607 coffeehouses: 32% company-operated and 68% licensed",
+     "Company-operated coffeehouses | 10,902 | 60% | 2,495 | 11% | 13,397 | 32%",
+     "Licensed coffeehouses | 7,274 | 40% | 20,936 | 89% | 28,210 | 68%",
+     "(1)Includes the transfer of 7,991 company-operated coffeehouses to licensed coffeehouses following the conversion of Starbucks retail operations in China to our licensed joint venture model in the third quarter of fiscal 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1.",
+    "claim": "Starbucks reports three operating segments \u2014 North America (U.S. and Canada), International, and Channel Development \u2014 which provided 76%, 18% and 6% of fiscal 2026 total net revenues, respectively.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "We have three reportable operating segments: 1) North America, which is inclusive of the U.S. and Canada; 2) International, which is inclusive of China, Japan, Asia Pacific, Europe, Middle East, Africa, Latin America, and the Caribbean; and 3) Channel Development.",
+     "Revenues from our reportable operating segments as a percentage of total net revenues for fiscal 2026 were as follows: North America (76%), International (18%), and Channel Development (6%)."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2 risk factors.",
+    "claim": "Starbucks' financial performance is substantially dependent on the North America segment, which accounted for approximately 76% of total net revenues in fiscal 2026.",
+    "facts": [
      "P2"
     ],
     "quotes": [
-     "Revenues from our reportable operating segments as a percentage of total net revenues for fiscal 2026 were as follows: North America (76%), International (18%), and Channel Development (6%).",
      "Our financial performance is substantially dependent on our North America operating segment, which accounted for approximately 76% of total net revenues in fiscal 2026."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the P1 coffeehouse table",
-    "claim": "The coffeehouse base is mostly licensed by count: 41,607 coffeehouses at fiscal year end, of which 13,397 (32%) are company-operated and 28,210 (68%) are licensed. North America is 60% company-operated, while International is 89% licensed.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "We generate the majority of our revenues through company-operated coffeehouses and licensed coffeehouses."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3 MD&A",
-    "claim": "Licensed coffeehouse revenue comes from product sales to licensees and royalties from them. It grew mainly from existing International licensees and the new China joint venture, partly offset by lower equipment sales to licensees.",
+    "basis": "Stated in P3 MD&A overview.",
+    "claim": "Consolidated net revenues increased 2% to $37.9 billion in fiscal 2026 from $37.2 billion in fiscal 2025, driven by higher comparable coffeehouse sales, higher international licensed revenues including the newly formed China joint venture, and higher Global Coffee Alliance revenue; the increase was partially offset by lower International company-operated revenues after the China conversion.",
     "facts": [
      "P3"
     ],
     "quotes": [
-     "higher product sales to, and royalty revenues from, our existing licensees in our International segment ($217 million)"
+     "Consolidated net revenues increased 2% to $37.9 billion in fiscal 2026 compared to $37.2 billion in fiscal 2025, primarily driven by higher comparable coffeehouse sales, higher revenues from our international licensed coffeehouse business, including the newly formed China joint venture, and an increase in revenue in the Global Coffee Alliance.",
+     "This increase was partially offset by lower company-operated coffeehouse revenues in our International segment following the conversion of Starbucks retail operations in China to our licensed joint venture model in the third quarter of fiscal 2026."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P1 and P3",
-    "claim": "Channel Development sells packaged coffee, ready-to-drink drinks and foodservice products outside the coffeehouses, largely through partners. It is high-margin: 2,172.7 of revenue and 1,016.2 of operating income (table in millions), a 46.8% operating margin. Its revenue growth was mainly driven by elevated coffee prices.",
+    "basis": "Comp result stated in P4; metric definition stated in P3.",
+    "claim": "Global comparable coffeehouse sales increased 6.2% in fiscal 2026, driven by a 3.2% increase in comparable transactions and a 3.0% increase in average ticket; the metric covers company-operated coffeehouses open 13 months or longer and excludes currency effects.",
+    "facts": [
+     "P4",
+     "P3"
+    ],
+    "quotes": [
+     "Global comparable coffeehouse sales increased 6.2%, primarily driven by a 3.2% increase in comparable transactions and a 3.0% increase in average ticket",
+     "The comparable coffeehouse sales metric includes company-operated coffeehouses open 13 months or longer, and excludes the effects of foreign currency exchange rates."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3.",
+    "claim": "Company-operated coffeehouse revenue increased $195 million in fiscal 2026, primarily from a 6.2% comparable-sales increase worth $1.7 billion, partially offset by a $1.5 billion impact from converting China retail operations to the licensed joint venture model.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Company-operated coffeehouse revenue increased $195 million, primarily driven by a 6.2% increase in comparable coffeehouse sales ($1.7 billion) attributable to a 3.2% increase in comparable transactions and a 3.0% increase in average ticket.",
+     "This was partially offset by the conversion of Starbucks retail operations in China to our licensed joint venture model in the third quarter of fiscal 2026 ($1.5 billion)."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3.",
+    "claim": "Licensed coffeehouses revenue increased $265 million in fiscal 2026, primarily from higher product sales to, and royalty revenues from, existing International licensees ($217 million) and the newly formed China joint venture ($105 million), partially offset by lower equipment sales to licensees ($56 million).",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Licensed coffeehouses revenue increased $265 million, primarily driven by higher product sales to, and royalty revenues from, our existing licensees in our International segment ($217 million) and our newly formed China joint venture ($105 million) following the conversion of Starbucks retail operations in China to our licensed joint venture model.",
+     "This was partially offset by lower equipment sales to our licensees globally ($56 million)."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3.",
+    "claim": "Other revenues increased $265 million in fiscal 2026, primarily from a $266 million increase in Global Coffee Alliance revenue largely due to elevated coffee prices; Channel Development segment net revenues increased $301 million, or 16%.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Other revenues increased $265 million, primarily due to an increase in revenue in the Global Coffee Alliance ($266 million) largely due to elevated coffee prices.",
+     "Channel Development total net revenues for fiscal 2026 increased $301 million, or 16%, compared to fiscal 2025, primarily due to an increase in revenue in the Global Coffee Alliance ($266 million) driven largely by elevated coffee prices."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3 segment discussion.",
+    "claim": "In fiscal 2026, operating income was $3.5 billion in North America (12.0% operating margin), $1.2 billion in International (17.7% margin) and $1.0 billion in Channel Development (46.8% margin).",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "North America operating income for fiscal 2026 increased 9% to $3.5 billion, compared to $3.2 billion in fiscal 2025.",
+     "Operating margin expanded 50 basis points to 12.0%, primarily driven by sales leverage (approximately 290 basis points), partially offset by labor investments largely in support of our \u201cBack to Starbucks\u201d strategy (approximately 180 basis points).",
+     "International operating income for fiscal 2026 increased 25% to $1.2 billion, compared to $950.0 million in fiscal 2025.",
+     "Operating margin expanded 560 basis points to 17.7%, primarily due to the conversion of Starbucks retail operations in China to our licensed joint venture model in the third quarter of fiscal 2026 (approximately 330 basis points) and lower coffeehouse operating and depreciation and amortization costs after classifying assets for Starbucks retail operations in China as held for sale in the first and second quarters of fiscal 2026 (approximately 200 basis points).",
+     "Channel Development operating income for fiscal 2026 increased 15% to $1.0 billion, compared to $885 million in fiscal 2025.",
+     "Operating margin contracted 50 basis points to 46.8%, primarily driven by lower North American Coffee Partnership joint venture income (Refer to Note 6, Equity Investments, to the consolidated financial statements included in Item 8 of Part II of this 10-K, for further discussion) growth relative to segment revenue growth (approximately 170 basis points)."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3; equity-method description stated in P2.",
+    "claim": "In the third quarter of fiscal 2026, Boyu Capital acquired a 60% stake in Starbucks China retail operations while Starbucks retained a 40% ownership and licenses the brand to the joint venture; Starbucks now records its share of JV income under the equity method plus product sales and royalties, which it expects to drive lower revenues and higher operating margin; International segment net revenues decreased $1.1 billion, or 14%, in fiscal 2026, including a $1.5 billion company-operated revenue impact from the conversion.",
+    "facts": [
+     "P3",
+     "P2"
+    ],
+    "quotes": [
+     "In the third quarter of fiscal 2026, the transaction closed, and under the terms of the agreement, Boyu Capital acquired a 60% stake in Starbucks China retail operations, while Starbucks retained a 40% ownership interest and continues to own and license the brand and intellectual property to the joint venture.",
+     "For example, following the divestiture of our retail operations in China through our joint venture with Boyu Capital, we transitioned from recording revenues and expenses of such operations to recording our share of income from the joint venture, recognized as income from equity investees under the equity method of accounting, which we expect to continue to drive lower revenues and higher operating margin as compared to the historical, company-operated model of that business.",
+     "International total net revenues for fiscal 2026 decreased $1.1 billion, or 14%, primarily driven by lower company-operated coffeehouse revenues following the conversion of Starbucks retail operations in China to our licensed joint venture model in the third quarter of fiscal 2026 ($1.5 billion)."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Gain and proceeds use stated in P3; debt balances stated in F1 and F3 (tables headed $ in Millions).",
+    "claim": "The China divestiture generated a net gain of $536.3 million in fiscal 2026; a portion of the proceeds was used for debt reduction, with long-term debt of $11,777.9 (table in millions) at fiscal 2026 year-end versus $14,575.9 (table in millions) a year earlier and long-term debt repayments of (2,815.9) (table in millions) during the year.",
+    "facts": [
+     "P3",
+     "F1",
+     "F3"
+    ],
+    "quotes": [
+     "Net gain resulting from divestiture of certain operations was $536.3 million, due to the divestiture of Starbucks retail operations in China during the third quarter of fiscal 2026.",
+     "We used a portion of our transaction proceeds for debt reduction, strengthening our balance sheet and allowing us to execute our long-term growth strategy with greater financial flexibility.",
+     "Long-term debt | 11,777.9 | 14,575.9",
+     "Repayments of long-term debt | (2,815.9) | (1,250.0) | (1,825.1)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3.",
+    "claim": "Fiscal 2026 operating margin was 9.7% versus 7.9% in fiscal 2025; the 180 basis points of expansion was primarily due to sales leverage (approximately 210 basis points), partially offset by labor investments (approximately 130 basis points).",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Fiscal 2026 operating margin was 9.7% compared to 7.9% in fiscal 2025.",
+     "Operating margin expansion of 180 basis points was primarily due to sales leverage (approximately 210 basis points), partially offset by labor investments largely in support of our \u201cBack to Starbucks\u201d strategy (approximately 130 basis points)."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Amounts stated in F2 (table headed $ in Millions); grouping by cost type inferred from line labels.",
+    "claim": "The largest operating cost lines in fiscal 2026 were coffeehouse operating expenses of $17,189.8 (table in millions) and product and distribution costs of $12,235.2 (table in millions), followed by general and administrative expenses of $2,372.9 (table in millions).",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [
+     "Coffeehouse operating expenses | 17,189.8 | 17,058.9 | 15,286.5",
+     "Product and distribution costs | 12,235.2 | 11,658.2 | 11,180.6",
+     "General and administrative expenses | 2,372.9 | 2,617.2 | 2,523.3"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Headcount stated in P1; expense ratio stated in P3.",
+    "claim": "Starbucks employed approximately 306,000 people worldwide at fiscal 2026 year-end, and coffeehouse operating expenses as a percentage of company-operated coffeehouse revenues increased 10 basis points in fiscal 2026, primarily due to labor investments (approximately 210 basis points), partially offset by sales leverage.",
     "facts": [
      "P1",
      "P3"
     ],
     "quotes": [
-     "A large portion of our Channel Development business operates under a licensed model of the Global Coffee Alliance with Nestl\u00e9, while our global ready-to-drink businesses operate under collaborative relationships with PepsiCo, Inc., Nestl\u00e9, and others.",
-     "primarily due to an increase in revenue in the Global Coffee Alliance ($266 million) driven largely by elevated coffee prices"
+     "As of September 27, 2026, Starbucks employed approximately 306,000 people worldwide.",
+     "Coffeehouse operating expenses as a percentage of company-operated coffeehouse revenues increased 10 basis points, primarily due to labor investments largely in support of our \u201cBack to Starbucks\u201d strategy (approximately 210 basis points), partially offset by sales leverage."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P3",
-    "claim": "Company-operated revenue is driven by comparable coffeehouse sales, which rose 6.2% in fiscal 2026 on a 3.2% rise in transactions and a 3.0% rise in average ticket. Management names new openings, comparable sales and operating margin as the main growth drivers.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "a 6.2% increase in comparable coffeehouse sales ($1.7 billion) attributable to a 3.2% increase in comparable transactions and a 3.0% increase in average ticket",
-     "We believe our financial results and long-term growth model will continue to be driven by new coffeehouse openings, comparable coffeehouse sales, and operating margin management, underpinned by disciplined capital allocation."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3 segment tables",
-    "claim": "North America earned 3,454.2 of operating income on 28,897.8 of revenue (table in millions), a 12.0% margin. International earned 1,191.1 on 6,744.4, a 17.7% margin, helped by the China conversion.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Operating margin expanded 50 basis points to 12.0%, primarily driven by sales leverage"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3 operating expense table",
-    "claim": "The main costs are product and distribution costs (12,235.2, 32.3% of revenue) and coffeehouse operating expenses (17,189.8, 45.3% of revenue), with figures in millions. Coffeehouse operating expenses were 55.6% of company-operated revenue.",
-    "facts": [
-     "P3",
-     "F2"
-    ],
-    "quotes": [
-     "Product and distribution costs as a percentage of total net revenues increased 90 basis points largely due to mix shifts (90 basis points)."
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "stated in P3",
-    "claim": "Labor investment is a key cost driver. Higher labor spending under the 'Back to Starbucks' strategy added about 210 basis points to company-operated coffeehouse costs, and sales leverage offset most of it, leaving the ratio up 10 basis points.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "partially offset by sales leverage"
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "stated in P2, P3 and F2",
-    "claim": "The China retail business was moved to a joint venture in which Boyu Capital took 60% and Starbucks kept 40%. Starbucks now books equity income, product sales and royalties instead of store revenue and costs. This lowers revenue and raises margin, and the divestiture produced a 536.3 pre-tax gain (table in millions).",
-    "facts": [
-     "P2",
-     "P3",
-     "F2"
-    ],
-    "quotes": [
-     "Boyu Capital acquired a 60% stake in Starbucks China retail operations, while Starbucks retained a 40% ownership interest",
-     "which we expect to continue to drive lower revenues and higher operating margin as compared to the historical, company-operated model of that business"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2 risk factors",
-    "claim": "Coffee and other commodity prices are a major cost and risk. The company has limited ability to hedge fully and may be unable to pass cost increases through to customers or licensees.",
+    "basis": "Stated in P2 as risk-factor discussion.",
+    "claim": "Coffee is the pivotal commodity input: high-quality arabica typically trades at a premium above the \u201cC\u201d commodity price, Starbucks has limited ability to fully hedge against price increases, and it may have limited ability to pass increased costs along to licensees.",
     "facts": [
      "P2"
     ],
     "quotes": [
-     "The availability and price of coffee beans and other commodities are highly volatile."
+     "We purchase, roast, and sell high-quality arabica coffee, which typically trades at a premium above the \u201cC\u201d commodity price.",
+     "Given coffee\u2019s central role in our operations and our limited ability to fully hedge against price increases, rising costs or supply shortages could materially impact our profitability and ability to meet customer demand.",
+     "We supply strategic products, including coffee, to our licensees, and we may have limited ability to pass along increased costs."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in F2 and P3",
-    "claim": "Restructuring and store-closure charges are a recurring cost item. They were 688.6 in fiscal 2026 and 892.0 in fiscal 2025 (table in millions). A fourth-quarter 2026 plan closed more coffeehouses.",
+    "basis": "Stated in P2; licensed model description in P1.",
+    "claim": "The Channel Development business is heavily reliant on Nestl\u00e9, which holds global rights to distribute certain Starbucks-branded packaged goods, and a large portion of Channel Development operates under the licensed Global Coffee Alliance model.",
+    "facts": [
+     "P2",
+     "P1"
+    ],
+    "quotes": [
+     "Our Channel Development business is heavily reliant on Nestl\u00e9, which holds global rights to distribute certain Starbucks branded packaged goods.",
+     "A large portion of our Channel Development business operates under a licensed model of the Global Coffee Alliance with Nestl\u00e9, while our global ready-to-drink businesses operate under collaborative relationships with PepsiCo, Inc., Nestl\u00e9, and others."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Income stated in F2 and P3; ready-to-drink partnerships stated in P1.",
+    "claim": "Income from equity investees added $294.8 (table in millions) in fiscal 2026, an increase of $47 million primarily due to income from the new China joint venture; global ready-to-drink businesses operate under collaborative relationships with PepsiCo, Nestl\u00e9 and others.",
     "facts": [
      "F2",
-     "P3"
+     "P3",
+     "P1"
     ],
     "quotes": [
-     "In the fourth quarter of fiscal 2026, we announced and executed an additional fiscal 2026 restructuring plan involving the further closure of coffeehouses."
+     "Income from equity investees | 294.8 | 247.8 | 301.2",
+     "Income from equity investees increased $47 million, primarily due to income from our China joint venture, which was formed upon the conversion of Starbucks retail operations in China to our licensed joint venture model in the third quarter of fiscal 2026.",
+     "A large portion of our Channel Development business operates under a licensed model of the Global Coffee Alliance with Nestl\u00e9, while our global ready-to-drink businesses operate under collaborative relationships with PepsiCo, Inc., Nestl\u00e9, and others."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in F3, F1 and P3",
-    "claim": "Operating cash flow was 4,988.4 in fiscal 2026 (table in millions). Cash went mainly to dividends (2,824.7), long-term debt repayment (2,815.9) and capital expenditure (1,263.6), and there were no share repurchases. Shareholders' equity is a deficit.",
+    "basis": "Stated in P3 and P4.",
+    "claim": "Under the \u201cBack to Starbucks\u201d restructuring plans, restructuring and impairments decreased $203 million in fiscal 2026 versus fiscal 2025, and in September 2026 the company closed approximately 250 company-operated North America coffeehouses that did not deliver the expected experience and financial performance.",
     "facts": [
-     "F3",
-     "F1",
-     "P3"
+     "P3",
+     "P4"
     ],
     "quotes": [
-     "We returned $2.8 billion to our shareholders in both fiscal 2026 and fiscal 2025, through dividends."
+     "Restructuring and impairments decreased $203 million, driven by lower impacts compared to the prior year associated with the simplification of our support organization and the closure of coffeehouses, partially offset by increased costs associated with the current year impairment of Starbucks Reserve and Roastery (\u201cSiren Retail\u201d) coffeehouse locations.",
+     "As part of its efforts to strengthen its coffeehouse portfolio under its \u201cBack to Starbucks\u201d strategy, the company further assessed its existing North America store portfolio and in September 2026, closed approximately 250 company-operated North America coffeehouses that do not deliver the coffeehouse experience and financial performance expected of the brand."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the P4 earnings release",
-    "claim": "Company guidance for fiscal 2027 points to roughly 1% lower consolidated revenue, driven by the China transition. It also targets non-GAAP operating margin of 13.5% to 14.0%.",
+    "basis": "Stated in P3; partly forward-looking company expectations.",
+    "claim": "Management frames the long-term growth model around new coffeehouse openings, comparable coffeehouse sales and operating margin management under disciplined capital allocation; capital expenditures fell to $1.3 billion in fiscal 2026 from $2.3 billion in fiscal 2025; the international business is expected to lead global coffeehouse growth via the licensed model, with fewer company-operated openings expected in fiscal 2027.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "We believe our financial results and long-term growth model will continue to be driven by new coffeehouse openings, comparable coffeehouse sales, and operating margin management, underpinned by disciplined capital allocation.",
+     "Capital expenditures were $1.3 billion in fiscal 2026 and $2.3 billion in fiscal 2025.",
+     "We expect our international business to continue to lead our global coffeehouse growth, supported by our licensed business model and significant opportunities for development in markets globally.",
+     "In North America, we will continue to grow our licensed business and invest in uplifts across our existing company-operated coffeehouse portfolio, while rebuilding our coffeehouse development capabilities to meet our standards, which we expect to result in fewer company-operated coffeehouse openings in fiscal 2027."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Company guidance stated in P4; forward-looking.",
+    "claim": "For fiscal 2027 the company guides to consolidated net revenues declining approximately 1% year over year (including approximately $700 million related to the 53rd week), North America comparable coffeehouse sales growth of approximately 4.0%, non-GAAP consolidated operating margin of 13.5% to 14.0%, and approximately 1,200 net new coffeehouses globally led by International.",
     "facts": [
      "P4"
     ],
     "quotes": [
-     "Non-GAAP consolidated operating margin of 13.5% to 14.0%"
+     "Consolidated net revenues to decline by approximately 1% year over year, including approximately $700 million related to the 53rd week.",
+     "North America comparable coffeehouse sales growth of approximately 4.0%;",
+     "Non-GAAP consolidated operating margin of 13.5% to 14.0%;",
+     "Approximately 1,200 net new coffeehouses globally across company-operated and licensed businesses, led by International."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Dividend totals stated in P3; declaration and repurchase plans stated in P4.",
+    "claim": "Starbucks returned $2.8 billion to shareholders through dividends in fiscal 2026 and fiscal 2025, declared a cash dividend of $0.63 per share payable in November 2026, and plans to resume share repurchases in fiscal 2027.",
+    "facts": [
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "We returned $2.8 billion to our shareholders in both fiscal 2026 and fiscal 2025, through dividends.",
+     "The Board declared a cash dividend of $0.63 per share, payable on November 27, 2026 to shareholders of record on November 13, 2026.",
+     "\u201cOur recently increased dividend and plans to resume share repurchases in fiscal 2027 underscore our confidence and disciplined focus on driving sustainable long-term value.\u201d"
     ],
     "support": "supported"
    }
   ],
   "competitive_position": [
    {
-    "basis": "stated in the cited items; the 'premier' description is the company's own.",
-    "claim": "Starbucks has a large global footprint, operating in 91 markets with 41,607 coffeehouses, 32% company-operated and 68% licensed.",
+    "basis": "stated in 10-K Item 1 and the Q4 FY2026 earnings release",
+    "claim": "Starbucks describes itself as the premier roaster, marketer, and retailer of specialty coffee in the world, operating in 91 markets with 41,607 coffeehouses at fiscal 2026 year-end, 32% company-operated and 68% licensed.",
     "facts": [
      "P1",
      "P4"
     ],
     "quotes": [
      "Starbucks is the premier roaster, marketer, and retailer of specialty coffee in the world, operating in 91 markets.",
-     "ending the period with 41,607 coffeehouses: 32% company-operated and 68% licensed"
+     "The company opened 303 net new coffeehouses in Q4, ending the period with 41,607 coffeehouses: 32% company-operated and 68% licensed"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items.",
-    "claim": "Demand is growing at the existing base. Net revenues rose 2% to $37.9 billion from $37.2 billion, and global comparable coffeehouse sales rose 6.2% on a 3.2% rise in transactions and a 3.0% rise in ticket.",
+    "basis": "stated in 10-K Item 1 and Item 1A",
+    "claim": "The competitive position is brand-led, built on flagship Starbucks Coffee plus Teavana, Ethos, and Starbucks Reserve, and the company itself flags that brand-damaging developments have previously triggered boycotts.",
     "facts": [
-     "P3",
-     "P4"
+     "P1",
+     "P2"
     ],
     "quotes": [
-     "Total net revenues increased 2% to $37.9 billion in fiscal 2026 compared to $37.2 billion in fiscal 2025.",
-     "Global comparable coffeehouse sales increased 6.2%, primarily driven by a 3.2% increase in comparable transactions and a 3.0% increase in average ticket"
+     "In addition to our flagship Starbucks Coffee\u00ae brand, we sell goods and services under the following brands: Teavana\u00ae, Ethos\u00ae, and Starbucks Reserve\u00ae.",
+     "Developments affecting the value of our brands have in the past, and may in the future, trigger boycotts of our coffeehouses, products, and brand."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P3; the comparison with the earlier year is inferred from the F2 table.",
-    "claim": "Profitability improved. Operating margin was 9.7% against 7.9% the year before, a 180 basis point expansion that management attributes mainly to sales leverage of about 210 basis points, partly offset by labor investment.",
+    "basis": "stated in MD&A (fiscal 2026 results)",
+    "claim": "Fiscal 2026 net revenues rose 2% to $37.9 billion from $37.2 billion, led by a 6.2% increase in comparable coffeehouse sales ($1.7 billion) from a 3.2% rise in comparable transactions and a 3.0% rise in average ticket.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Consolidated net revenues increased 2% to $37.9 billion in fiscal 2026 compared to $37.2 billion in fiscal 2025",
+     "primarily driven by a 6.2% increase in comparable coffeehouse sales ($1.7 billion) attributable to a 3.2% increase in comparable transactions and a 3.0% increase in average ticket"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in MD&A Financial Highlights; fiscal 2024 figure from Consolidated Statements of Earnings",
+    "claim": "Consolidated operating income rose to $3.7 billion in fiscal 2026 from $2.9 billion in fiscal 2025, with GAAP operating margin up 180 basis points to 9.7% as sales leverage (about 210 basis points) outweighed Back to Starbucks labor investments (about 130 basis points); fiscal 2024 operating income of 5,408.8 (table in millions) shows recovery is incomplete.",
     "facts": [
      "P3",
      "F2"
     ],
     "quotes": [
+     "Consolidated operating income increased to $3.7 billion in fiscal 2026 compared to $2.9 billion in fiscal 2025.",
      "Fiscal 2026 operating margin was 9.7% compared to 7.9% in fiscal 2025.",
-     "Operating margin expansion of 180 basis points was primarily due to sales leverage (approximately 210 basis points)"
+     "Operating margin expansion of 180 basis points was primarily due to sales leverage (approximately 210 basis points), partially offset by labor investments largely in support of our \u201cBack to Starbucks\u201d strategy (approximately 130 basis points)."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items.",
-    "claim": "North America is the core of the franchise and also the main concentration risk. It was about 76% of net revenues, with comparable sales up 6.6% and an operating margin of 12.0%.",
+    "basis": "stated in the Q4 FY2026 earnings release",
+    "claim": "Q4 FY2026 global comparable coffeehouse sales rose 7.2% and full-year GAAP diluted EPS rose 36% to $2.21 (non-GAAP $2.72, up 28%), while Q4 net revenues fell 4% to $9.1 billion reflecting the Starbucks China transaction.",
     "facts": [
-     "P2",
-     "P3"
+     "P4"
     ],
     "quotes": [
-     "Our financial performance is substantially dependent on our North America operating segment, which accounted for approximately 76% of total net revenues in fiscal 2026."
+     "Global comparable coffeehouse sales increased 7.2%, primarily driven by a 5.2% increase in average ticket and a 1.8% increase in comparable transactions",
+     "GAAP earnings per share of $2.21 increased 36% over prior year",
+     "Non-GAAP earnings per share of $2.72 increased 28% over prior year, or 27% on a constant currency basis",
+     "Q4 Consolidated Net Revenues Down 4% to $9.1 billion, Reflecting the Starbucks China Transaction"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items.",
-    "claim": "The China retail business was converted to a joint venture with Boyu Capital (60% Boyu, 40% Starbucks). This produced a $536.3 million gain and cash proceeds, and shifts China from revenue to equity income, which management expects to give lower revenues and higher margin.",
+    "basis": "stated in MD&A, 10-K Item 1 coffeehouse table footnote, and the earnings release",
+    "claim": "Starbucks sold a 60% stake in its China retail operations to Boyu Capital, retaining 40% and licensing the brand; 7,991 coffeehouses converted to licensed, a pre-tax gain of $536.3 million was recorded, and the company expects the licensed joint venture model to drive lower revenues and higher operating margin.",
     "facts": [
      "P3",
-     "F2",
-     "F3"
+     "P1",
+     "P4"
     ],
     "quotes": [
-     "Boyu Capital acquired a 60% stake in Starbucks China retail operations, while Starbucks retained a 40% ownership interest",
+     "In the third quarter of fiscal 2026, the transaction closed, and under the terms of the agreement, Boyu Capital acquired a 60% stake in Starbucks China retail operations, while Starbucks retained a 40% ownership interest and continues to own and license the brand and intellectual property to the joint venture.",
+     "(1)Includes the transfer of 7,991 company-operated coffeehouses to licensed coffeehouses following the conversion of Starbucks retail operations in China to our licensed joint venture model in the third quarter of fiscal 2026.",
+     "The divestiture of Starbucks retail operations in China in the third quarter of fiscal 2026 resulted in a pre-tax gain of $536.3 million",
      "We expect that the conversion to our licensed joint venture model will continue to drive lower revenues and higher operating margin for Starbucks"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in F2 and P3; the concentration risk is stated in P2 (quoted in the counter): \"our retail licensed operations are concentrated among a few large licensees\".",
-    "claim": "The licensed model is a growing part of the business. Licensed coffeehouse revenue rose to $4,615.8 (table in millions) from $4,350.4 (table in millions), and management expects International to lead global coffeehouse growth through licensing.",
+    "basis": "stated in Consolidated Statements of Earnings, 10-K Item 1 footnote, and the September 2026 8-K",
+    "claim": "Restructuring and impairments ran 688.6 (table in millions) in fiscal 2026 after 892.0 (table in millions) in fiscal 2025, with 266 and 250 coffeehouses closed under the fiscal 2025 and fiscal 2026 plans, and fiscal 2026 net new opening guidance was cut to approximately 440 from 600 to 650.",
     "facts": [
      "F2",
-     "P3",
-     "P2"
-    ],
-    "quotes": [
-     "We expect our international business to continue to lead our global coffeehouse growth, supported by our licensed business model and significant opportunities for development in markets globally."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items.",
-    "claim": "The Channel Development segment is highly profitable but depends on Nestl\u00e9. Segment revenue was $2,172.7 (table in millions) with a 46.8% operating margin, and the company calls the segment heavily reliant on Nestl\u00e9.",
-    "facts": [
-     "P3",
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "Our Channel Development business is heavily reliant on Nestl\u00e9, which holds global rights to distribute certain Starbucks branded packaged goods.",
-     "an increase in revenue in the Global Coffee Alliance ($266 million) largely due to elevated coffee prices"
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "stated in the cited items.",
-    "claim": "Portfolio pruning is a visible weakness. Restructuring and impairments were 688.6 (table in millions). About 250 North America coffeehouses were closed, and full-year net new openings guidance was cut to about 440 from 600 to 650.",
-    "facts": [
-     "F2",
-     "P4",
+     "P1",
      "P5"
     ],
     "quotes": [
-     "closed approximately 250 company-operated North America coffeehouses that do not deliver the coffeehouse experience and financial performance expected of the brand",
+     "(2)Includes 266 and 250 coffeehouses closed in the year ended September 27, 2026, as part of our \u201cBack to Starbucks\u201d restructuring plans announced in the fourth quarters of fiscal 2025 and fiscal 2026, respectively.",
      "The Company expects that full fiscal year 2026 net new global company-operated and licensed coffeehouse openings will be approximately 440, compared with its prior guidance of 600 to 650 net new openings."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item.",
-    "claim": "International momentum is weaker than North America in the latest quarter. Fourth-quarter International comparable sales rose only 0.9%, with transactions down 2.8%.",
+    "basis": "stated in Consolidated Statements of Cash Flows and the earnings release",
+    "claim": "Fiscal 2026 operating cash flow of 4,988.4 (table in millions) covered capital expenditures of (1,263.6) (table in millions) and dividends paid of (2,824.7) (table in millions); the quarterly dividend was raised to $0.63 per share (66 consecutive quarters of payouts, 16.6% CAGR) and repurchases, which were 0.0 (table in millions) in fiscal 2026, are planned to resume in fiscal 2027.",
     "facts": [
+     "F3",
      "P4"
     ],
     "quotes": [
-     "International comparable coffeehouse sales increased 0.9%, primarily driven by a 3.7% increase in average ticket, partially offset by a 2.8% decline in comparable transactions"
+     "The Board declared a cash dividend of $0.63 per share, payable on November 27, 2026 to shareholders of record on November 13, 2026.",
+     "The company had 66 consecutive quarters of dividend payouts with CAGR of 16.6% over that time period, demonstrating the company's commitment to consistent value creation for shareholders.",
+     "Our recently increased dividend and plans to resume share repurchases in fiscal 2027 underscore our confidence and disciplined focus on driving sustainable long-term value."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items; the mechanism is inferred from the cash flow statement and P3.",
-    "claim": "Cash generation and balance-sheet capacity support the competitive position but leave limited cushion. Operating cash flow of 4,988.4 (table in millions) covered capital spending of 1,263.6 and dividends of 2,824.7, and debt repayments were 2,815.9, yet shareholders' equity is a deficit of (7,669.1).",
+    "basis": "stated in Consolidated Statements of Cash Flows, Balance Sheets, and the MD&A liquidity section",
+    "claim": "The company repaid 2,815.9 (table in millions) of long-term debt in fiscal 2026, reducing long-term debt to 11,777.9 (table in millions) from 14,575.9 (table in millions), held $4.2 billion of cash and investments with an undrawn $3.0 billion revolver, yet still reports a total deficit of (7,661.8) (table in millions).",
     "facts": [
      "F3",
      "F1",
      "P3"
     ],
     "quotes": [
-     "We used a portion of our transaction proceeds for debt reduction, strengthening our balance sheet and allowing us to execute our long-term growth strategy with greater financial flexibility."
+     "We used a portion of our transaction proceeds for debt reduction, strengthening our balance sheet and allowing us to execute our long-term growth strategy with greater financial flexibility.",
+     "No amounts were outstanding under our 2025 credit facility as of September 27, 2026 or September 28, 2025.",
+     "Our cash and investments were $4.2 billion and $3.7 billion as of September 27, 2026, and September 28, 2025, respectively."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items.",
-    "claim": "Management guides to a lower revenue line but higher margin next fiscal year. It expects a net revenue decline of about 1%, North America comparable sales growth of about 4.0%, and a non-GAAP operating margin of 13.5% to 14.0%.",
+    "basis": "stated in Item 1A Risk Factors and MD&A segment results",
+    "claim": "North America, at 76% of fiscal 2026 net revenues with operating income of $3.5 billion (up 9%) and a 12.0% margin, is the concentration the company itself names as its key dependence.",
     "facts": [
-     "P4",
+     "P2",
      "P3"
     ],
     "quotes": [
-     "Non-GAAP consolidated operating margin of 13.5% to 14.0%",
-     "We expect moderation in net revenues in fiscal 2027, primarily driven by our International segment"
+     "Our financial performance is substantially dependent on our North America operating segment, which accounted for approximately 76% of total net revenues in fiscal 2026.",
+     "North America operating income for fiscal 2026 increased 9% to $3.5 billion, compared to $3.2 billion in fiscal 2025.",
+     "Given its maturity and role as the primary source of operating cash flow, reduced performance in North America could limit our ability to fund international expansion, strategic initiatives, and shareholder returns."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the risk-factor and forward-looking-statement text.",
-    "claim": "The evidence names several threats to the competitive position: substantial competition including pricing actions, volatile coffee and commodity costs, and tariff and trade-policy changes.",
+    "basis": "stated in Item 1A Risk Factors (commodity and trade-policy risks)",
+    "claim": "Coffee and other commodity cost volatility, tariffs on procurement, and limited hedging or pass-through ability are named threats to profitability.",
     "facts": [
-     "P4",
      "P2"
     ],
     "quotes": [
-     "substantial competition from new entrants, consolidations by competitors, and other competitive activities",
-     "The availability and price of coffee beans and other commodities are highly volatile."
+     "Given coffee\u2019s central role in our operations and our limited ability to fully hedge against price increases, rising costs or supply shortages could materially impact our profitability and ability to meet customer demand.",
+     "Changes in applicable tariffs have also affected, and in the future may affect, our costs to procure coffee.",
+     "We supply strategic products, including coffee, to our licensees, and we may have limited ability to pass along increased costs."
     ],
     "support": "supported"
    },
    {
-    "basis": "press snippet for the sale report; store count from the P1 table; the link between them is inferred.",
-    "claim": "A secondary press report says Starbucks has engaged advisers to prepare a possible sale of its Japan business. Japan had 1,945 company-operated coffeehouses, so a sale would continue the shift away from company-operated markets if it occurred.",
+    "basis": "stated in Item 1A Risk Factors, MD&A Channel Development section, and Item 1 coffeehouse table",
+    "claim": "Channel Development (revenues of 2,172.7 (table in millions); 46.8% operating margin) is heavily reliant on Nestl\u00e9, and the licensed fleet of 28,210 coffeehouses (68% of total) is concentrated among a few large licensees.",
     "facts": [
-     "N1",
+     "P2",
+     "P3",
      "P1"
     ],
     "quotes": [
-     "Starbucks Corp. has tapped advisers to prepare for a potential sale of its Japan business for several billion dollars"
+     "Our Channel Development business is heavily reliant on Nestl\u00e9, which holds global rights to distribute certain Starbucks branded packaged goods.",
+     "Additionally, our retail licensed operations are concentrated among a few large licensees, and their inability to access capital or grow effectively, including their inability to meet coffeehouse development and renovation targets, could adversely affect performance in key markets.",
+     "Licensed coffeehouses | 7,274 | 40% | 20,936 | 89% | 28,210 | 68%"
     ],
     "support": "supported"
    },
    {
-    "basis": "press snippet only; relevance to group brand risk is inferred.",
-    "claim": "A secondary press item describes brand backlash in Starbucks Korea, with the unit expecting a return to profit in the fourth quarter.",
+    "basis": "stated in Item 1A Risk Factors (brand, marketing, and pricing risk)",
+    "claim": "The company names competitive risk in marketing and pricing: underperformance versus competitors could reduce sales and market share, and customers may not absorb future cost increases.",
     "facts": [
-     "N2"
+     "P2"
     ],
     "quotes": [
-     "The company says revenue has recovered enough to cover its costs, putting it on track for a fourth-quarter turnaround."
+     "If our marketing or pricing strategies underperform relative to competitors, our sales and market share could decline.",
+     "For example, there is no guarantee future cost increases will be absorbed by customers."
     ],
     "support": "supported"
+   },
+   {
+    "basis": "stated in 10-K Item 1 human capital section and MD&A",
+    "claim": "Labor is a named pressure point: partners in approximately 6% of U.S. company-operated coffeehouses are union-represented, and labor investments (about 210 basis points within coffeehouse operating expenses) weighed on margins.",
+    "facts": [
+     "P1",
+     "P3"
+    ],
+    "quotes": [
+     "Partners in approximately 6% of Starbucks U.S. company-operated coffeehouses are represented by unions.",
+     "Coffeehouse operating expenses as a percentage of company-operated coffeehouse revenues increased 10 basis points, primarily due to labor investments largely in support of our \u201cBack to Starbucks\u201d strategy (approximately 210 basis points), partially offset by sales leverage."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the Q4 FY2026 earnings release guidance, MD&A outlook, and Item 1A comparability caution",
+    "claim": "Fiscal 2027 guidance implies approximately 1% revenue decline (including approximately $700 million related to the 53rd week), North America comparable sales growth of approximately 4.0%, non-GAAP operating margin of 13.5% to 14.0%, non-GAAP EPS of $3.15 to $3.25, and approximately 1,200 net new coffeehouses led by International; the company cautions that period-over-period comparisons may not be meaningful.",
+    "facts": [
+     "P4",
+     "P2",
+     "P3"
+    ],
+    "quotes": [
+     "Consolidated net revenues to decline by approximately 1% year over year, including approximately $700 million related to the 53rd week.",
+     "North America comparable coffeehouse sales growth of approximately 4.0%;",
+     "Non-GAAP consolidated operating margin of 13.5% to 14.0%;",
+     "Non-GAAP earnings per share of $3.15 to $3.25, including slightly more than ten cents related to the 53rd week; and",
+     "Approximately 1,200 net new coffeehouses globally across company-operated and licensed businesses, led by International.",
+     "Accordingly, period-over-period comparisons of our results of operations may not be meaningful and investors should not rely on our historical results as indicative of our future performance.",
+     "We expect moderation in net revenues in fiscal 2027, primarily driven by our International segment as we lap the divestiture of Starbucks retail operations in China and the impact of recent North America coffeehouse closures."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the screener stocks.json record",
+    "claim": "Per the screener record, SBUX traded at 102.78 with marketCap 117179474803 (price as-of 2026-12-18 15:42), classified in Consumer Cyclical / Restaurants.",
+    "facts": [
+     "S0"
+    ],
+    "quotes": [
+     "marketCap: 117179474803",
+     "price: 102.78"
+    ],
+    "support": "number_not_listed"
    }
   ],
   "financial_health": [
    {
-    "basis": "stated in the cited balance sheet; the cash movement is read from the cash flow statement",
-    "claim": "Cash and cash equivalents were 3,679.9 (table in millions) at fiscal year-end, up from 3,219.8, with a further 184.3 of short-term investments.",
+    "basis": "stated: balance sheet line in F1 and cash and investment overview in P3 MD&A.",
+    "claim": "Starbucks ended fiscal 2026 with cash and cash equivalents of $3,679.9 (table in millions) and short-term investments of 184.3 (table in millions), which management summarizes as cash and investments of $4.2 billion.",
     "facts": [
-     "F1"
+     "F1",
+     "P3"
     ],
-    "quotes": [],
+    "quotes": [
+     "Cash and cash equivalents | $ 3,679.9 | $ 3,219.8",
+     "Short-term investments | 184.3 | 247.2",
+     "Our cash and investments were $4.2 billion and $3.7 billion as of September 27, 2026, and September 28, 2025, respectively."
+    ],
     "support": "supported"
    },
    {
-    "basis": "stated in the balance sheet; the explanation of what is in current liabilities is inferred from line items",
-    "claim": "Current assets of 7,671.4 (table in millions) are below current liabilities of 10,113.8, so working capital is negative.",
-    "facts": [
-     "F1"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the MD&A",
-    "claim": "A $3.0 billion unsecured revolving credit facility was undrawn at year-end and matures June 13, 2030. The company states it was in compliance with its covenants.",
+    "basis": "stated: P3 Borrowing Capacity section.",
+    "claim": "Liquidity is backed by an undrawn $3.0 billion five-year revolving credit facility maturing June 13, 2030, with no amounts outstanding at September 27, 2026 and compliance with all applicable covenants.",
     "facts": [
      "P3"
     ],
     "quotes": [
+     "Our $3.0 billion unsecured five-year revolving credit facility (the \u201c2025 credit facility\u201d), of which $150.0 million may be used for issuances of letters of credit, is currently set to mature on June 13, 2030.",
      "No amounts were outstanding under our 2025 credit facility as of September 27, 2026 or September 28, 2025.",
      "As of September 27, 2026, we were in compliance with all applicable covenants."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the MD&A",
-    "claim": "Cash and investments were $4.2 billion, of which approximately $1.3 billion of cash and short-term investments was held in foreign subsidiaries.",
+    "basis": "stated: P3.",
+    "claim": "Approximately $1.3 billion of cash and short-term investments were held in foreign subsidiaries as of September 27, 2026.",
     "facts": [
      "P3"
     ],
@@ -1733,405 +2039,213 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the balance sheet and cash flow statement; the link between the two is inferred",
-    "claim": "Funded debt fell: long-term debt was 11,777.9 (table in millions) versus 14,575.9 a year earlier, with a further 1,499.0 classed as current.",
+    "basis": "inferred: direct comparison of the two printed totals in F1.",
+    "claim": "Total current liabilities of 10,113.8 (table in millions) exceeded total current assets of 7,671.4 (table in millions) at September 27, 2026.",
     "facts": [
      "F1"
     ],
-    "quotes": [],
+    "quotes": [
+     "Total current assets | 7,671.4 | 7,382.3",
+     "Total current liabilities | 10,113.8 | 10,210.4"
+    ],
     "support": "supported"
    },
    {
-    "basis": "stated in the balance sheet; the mechanism is inferred",
-    "claim": "The company runs a shareholders' deficit: total liabilities were 36,051.7 (table in millions) against total assets of 28,389.9, leaving a total deficit of (7,661.8).",
+    "basis": "the deficit is a stated line in F1; liabilities exceeding assets is a direct comparison of stated totals.",
+    "claim": "Total liabilities of 36,051.7 (table in millions) exceeded total assets of 28,389.9 (table in millions) at September 27, 2026, leaving a total deficit of (7,661.8) (table in millions).",
     "facts": [
      "F1"
     ],
-    "quotes": [],
+    "quotes": [
+     "Total liabilities | 36,051.7 | 40,108.9",
+     "TOTAL ASSETS | 28,389.9 | 32,019.7",
+     "Total deficit | (7,661.8) | (8,089.2)"
+    ],
     "support": "supported"
    },
    {
-    "basis": "stated in the balance sheet",
-    "claim": "Operating lease liabilities add fixed obligations beyond financial debt: 7,792.4 non-current plus 1,344.3 current (table in millions).",
+    "basis": "stated: F1 balance sheet lines.",
+    "claim": "Long-term debt was 11,777.9 (table in millions) at September 27, 2026, down from 14,575.9 (table in millions) at September 28, 2025, with 1,499.0 (table in millions) classified as current.",
     "facts": [
      "F1"
     ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the income statement; the explanation is in the MD&A text but not cited here, so the mechanism is partly inferred from the lower debt balance",
-    "claim": "Interest expense was 531.3 (table in millions) against operating income of 3,691.1, and interest expense was lower than the prior year's 542.6.",
-    "facts": [
-     "F2"
+    "quotes": [
+     "Long-term debt | 11,777.9 | 14,575.9",
+     "Current portion of long-term debt | 1,499.0 | 1,498.9"
     ],
-    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in the cash flow statement",
-    "claim": "Operating cash flow was 4,988.4 (table in millions), up from 4,747.5 the prior year but below 6,095.6 two years earlier.",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cash flow statement; the mechanism is inferred",
-    "claim": "Cash uses were led by dividends of 2,824.7 (table in millions) and capital spending of 1,263.6, which fell from 2,305.5. No shares were repurchased in the last two fiscal years, against 1,266.7 two years earlier.",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the income statement and cash flow statement",
-    "claim": "Reported earnings are inflated by a non-cash divestiture gain of 536.3 (table in millions), which the cash flow statement subtracts. The related cash proceeds of 2,544.2 appear in investing activities, not operating cash flow.",
-    "facts": [
-     "F2",
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "figures stated in the statements; the explanation of the tax gap is inferred from the MD&A mention of the discrete charge, which is not quoted here",
-    "claim": "Operating cash flow includes timing support from income taxes payable (427.3 inflow, table in millions). Cash taxes paid were 684.0 against income tax expense of 1,315.0.",
-    "facts": [
-     "F2",
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cash flow statement; interpretation inferred",
-    "claim": "Lease accounting is a large offsetting item in operating cash flow: non-cash lease costs of 1,303.0 (table in millions) are added back, while the operating lease liability line reduces cash by 1,630.5.",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated on the balance sheet; how the company will repay the amount is inferred",
-    "claim": "The next debt maturity visible in the evidence is the current portion of long-term debt, 1,499.0 (table in millions), which is less than cash and equivalents of 3,679.9.",
+    "basis": "stated: F1 lines; the characterization of leases as fixed commitments is inferred.",
+    "claim": "Operating lease liabilities of 7,792.4 (table in millions) long-term and 1,344.3 (table in millions) current stood against an operating lease right-of-use asset of 7,858.9 (table in millions) at September 27, 2026, a fixed commitment alongside financial debt.",
     "facts": [
      "F1"
     ],
-    "quotes": [],
+    "quotes": [
+     "Operating lease liability | 7,792.4 | 8,972.2",
+     "Current portion of operating lease liability | 1,344.3 | 1,564.5",
+     "Operating lease, right-of-use asset | 7,858.9 | 9,315.7"
+    ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cash flow statement and MD&A",
-    "claim": "In the latest fiscal year the company repaid 2,815.9 (table in millions) of long-term debt and issued none, compared with 1,748.5 of issuance in the prior year. Management says it used part of the China transaction proceeds for debt reduction.",
+    "basis": "stated: F3 financing section and P3 divestiture discussion.",
+    "claim": "Starbucks repaid (2,815.9) (table in millions) of long-term debt in fiscal 2026 and states it used part of the China transaction proceeds, which generated net proceeds of 2,544.2 (table in millions), for debt reduction.",
     "facts": [
      "F3",
      "P3"
     ],
     "quotes": [
+     "Repayments of long-term debt | (2,815.9) | (1,250.0) | (1,825.1)",
+     "Net proceeds from the divestiture of certain operations | 2,544.2 | 0.0 | 0.0",
      "We used a portion of our transaction proceeds for debt reduction, strengthening our balance sheet and allowing us to execute our long-term growth strategy with greater financial flexibility."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the earnings release",
-    "claim": "Competing calls on cash are signalled: the Board declared a $0.63 per share dividend, and management referred to plans to resume share repurchases in fiscal 2027.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "Our recently increased dividend and plans to resume share repurchases in fiscal 2027 underscore our confidence and disciplined focus on driving sustainable long-term value."
-    ],
-    "support": "supported"
-   }
-  ],
-  "growth_thesis": [
-   {
-    "basis": "Stated in the cited items; the mechanism is inferred.",
-    "claim": "Comparable coffeehouse sales growth is the main revenue driver: global comparable sales rose 6.2%, helped by both more transactions (3.2%) and higher average ticket (3.0%).",
-    "facts": [
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "Global comparable coffeehouse sales increased 6.2%, primarily driven by a 3.2% increase in comparable transactions and a 3.0% increase in average ticket"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Guidance is stated; the link to the largest segment is inferred from the segment revenue mix.",
-    "claim": "For this to continue, North America comparable sales must keep growing. Management guides to approximately 4.0% for the next fiscal year, against 6.6% achieved in the latest year.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "North America comparable coffeehouse sales growth of approximately 4.0%"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "The margin figures and the drivers are stated in the MD&A; the fixed-cost mechanism is inferred.",
-    "claim": "Operating margin expanded to 9.7% from 7.9%, up 180 basis points. Sales leverage (approximately 210 basis points) outweighed labor investments (approximately 130 basis points).",
-    "facts": [
-     "P3",
-     "F2"
-    ],
-    "quotes": [
-     "Fiscal 2026 operating margin was 9.7% compared to 7.9% in fiscal 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated guidance; the comparison to the latest-year non-GAAP margin is read directly from the release.",
-    "claim": "Management guides next-year non-GAAP operating margin to 13.5% to 14.0%, up from 11.9% in the latest year, so margin expansion must continue.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "Non-GAAP consolidated operating margin of 13.5% to 14.0%",
-     "Non-GAAP operating margin expanded 200 basis points year-over-year to 11.9%"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the filing and release.",
-    "claim": "The China retail conversion to a joint venture changes the mix toward higher margin and lower revenue. Boyu Capital took 60% and Starbucks kept 40%; International operating margin rose to 17.7% from 12.1%, about 330 basis points of it from the conversion.",
-    "facts": [
-     "P2",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "which we expect to continue to drive lower revenues and higher operating margin as compared to the historical, company-operated model of that business"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated by management; the licensee dependency is stated in the risk factors.",
-    "claim": "International licensed growth is a stated driver: licensees and the new China joint venture added product sales and royalty revenue ($217 million and $105 million), and licensed coffeehouses are 68% of the portfolio.",
-    "facts": [
-     "P3",
-     "P1"
-    ],
-    "quotes": [
-     "We expect our international business to continue to lead our global coffeehouse growth, supported by our licensed business model and significant opportunities for development in markets globally."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the release and the 8-K.",
-    "claim": "Net new coffeehouse growth is guided at approximately 1,200 next fiscal year, led by International, with fewer company-operated openings. The unit-growth guide for the latest year was earlier cut to approximately 440 after about 250 closures in North America.",
-    "facts": [
-     "P4",
-     "P3",
-     "P5"
-    ],
-    "quotes": [
-     "Approximately 1,200 net new coffeehouses globally across company-operated and licensed businesses, led by International",
-     "The Company expects that full fiscal year 2026 net new global company-operated and licensed coffeehouse openings will be approximately 440, compared with its prior guidance of 600 to 650 net new openings."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the cited items; the dependence on coffee prices is inferred from the stated cause.",
-    "claim": "Global Coffee Alliance revenue added $266 million, largely due to elevated coffee prices. This depends on prices staying high, or volume growing, and in Q4 Channel Development revenue fell 9% to $494.4 million.",
-    "facts": [
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "Other revenues increased $265 million, primarily due to an increase in revenue in the Global Coffee Alliance ($266 million) largely due to elevated coffee prices."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the statements and filings; the condition is inferred.",
-    "claim": "Lower restructuring charges helped reported profit. Restructuring and impairments were 688.6 (table in millions) against 892.0 the year before, and North America Q4 operating margin was 12.3% against 4.5%. This requires the closure and restructuring costs to stay smaller.",
-    "facts": [
-     "F2",
-     "P4",
-     "P2"
-    ],
-    "quotes": [
-     "Operating margin of 12.3% expanded from 4.5% in the prior year, primarily driven by lower restructuring costs and sales leverage.",
-     "Our restructuring plans announced in fiscal 2025 and fiscal 2026 have resulted in, and may continue to result in, restructuring and impairment charges, cost savings, and changes in our coffeehouse base, to varying degrees across periods."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the cash flow statement and MD&A; the earnings link is inferred.",
-    "claim": "Cash generation funds the shareholder payout and deleveraging. Operating cash flow was 4,988.4 (table in millions), capex fell to 1,263.6 from 2,305.5, and long-term debt repayments of 2,815.9 and dividends of 2,824.7 followed. Interest expense fell $11 million on lower debt.",
+    "basis": "stated: F3 cash flow statement; P3 financial highlights.",
+    "claim": "Cash provided by operating activities was 4,988.4 (table in millions) in fiscal 2026, up from 4,747.5 (table in millions) in fiscal 2025, while additions to property, plant and equipment fell to (1,263.6) (table in millions) from (2,305.5) (table in millions).",
     "facts": [
      "F3",
-     "P3",
-     "F1"
-    ],
-    "quotes": [
-     "Interest expense decreased $11 million, primarily due to reduced debt balances in the current year, partially offset by reduced savings from cross-currency interest rate hedging."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the release and MD&A.",
-    "claim": "Earnings per share growth: GAAP diluted EPS was $2.21 against $1.63 and non-GAAP EPS $2.72. Next-year non-GAAP EPS is guided to $3.15 to $3.25, which includes a contribution from an extra week in a longer fiscal year.",
-    "facts": [
-     "P4",
      "P3"
     ],
     "quotes": [
-     "Non-GAAP earnings per share of $3.15 to $3.25, including slightly more than ten cents related to the 53rd week"
+     "Cash Provided by (Used in) Operating Activity, Including Discontinued Operation | 4,988.4 | 4,747.5 | 6,095.6",
+     "Additions to property, plant and equipment | (1,263.6) | (2,305.5) | (2,777.5)",
+     "Capital expenditures were $1.3 billion in fiscal 2026 and $2.3 billion in fiscal 2025."
     ],
     "support": "supported"
-   }
-  ],
-  "material_events": [
+   },
    {
-    "basis": "Stated in the 10-K MD&A (P3) and the income statement (F2).",
-    "claim": "The sale of Starbucks China retail operations closed. Boyu Capital acquired 60% and Starbucks kept 40% in a joint venture, which produced a net gain of $536.3 million.",
+    "basis": "inferred from the structure of the F3 reconciliation; the figures themselves are stated.",
+    "claim": "Operating cash flow is not inflated by the one-time China divestiture: the (536.3) (table in millions) gain is reversed as a non-cash item in operating activities, the cash proceeds of 2,544.2 (table in millions) appear in investing activities, and the reported 4,988.4 (table in millions) of operating cash flow therefore reflects ongoing operations.",
     "facts": [
-     "P3",
-     "F2"
+     "F3"
     ],
     "quotes": [
-     "In the third quarter of fiscal 2026, the transaction closed, and under the terms of the agreement, Boyu Capital acquired a 60% stake in Starbucks China retail operations, while Starbucks retained a 40% ownership interest and continues to own and license the brand and intellectual property to the joint venture.",
+     "Net gain resulting from divestiture of certain operations | (536.3) | 0.0 | 0.0",
+     "Net proceeds from the divestiture of certain operations | 2,544.2 | 0.0 | 0.0"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated: F2 income statement, P3 other income discussion, and P4 non-GAAP reconciliation.",
+    "claim": "Fiscal 2026 net earnings attributable to Starbucks of $2,526.7 (table in millions) include a $536.3 million net gain from the China divestiture; non-GAAP EPS of $2.72, which excludes that gain and other items, compares with GAAP diluted EPS of $2.21.",
+    "facts": [
+     "F2",
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "Net earnings attributable to Starbucks | $ 2,526.7 | $ 1,856.4 | $ 3,760.9",
      "Net gain resulting from divestiture of certain operations was $536.3 million, due to the divestiture of Starbucks retail operations in China during the third quarter of fiscal 2026."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 8-K (P5) and the earnings release (P4).",
-    "claim": "Starbucks announced and executed a fourth-quarter fiscal 2026 restructuring plan that closed approximately 250 company-operated North America coffeehouses.",
+    "basis": "stated: F3 financing section and P3 financial highlights.",
+    "claim": "Financing activities used (5,644.7) (table in millions) in fiscal 2026, including cash dividends of (2,824.7) (table in millions) and long-term debt repayments of (2,815.9) (table in millions) with no share repurchases (0.0 (table in millions)), as the company returned $2.8 billion to shareholders through dividends.",
     "facts": [
-     "P5",
-     "P4",
+     "F3",
      "P3"
     ],
     "quotes": [
-     "This is based on approximately 250 closures in North America as part of today\u2019s announcement, partially offset by higher net new coffeehouse openings across the Company\u2019s International markets.",
-     "the company further assessed its existing North America store portfolio and in September 2026, closed approximately 250 company-operated North America coffeehouses that do not deliver the coffeehouse experience and financial performance expected of the brand."
+     "Net cash provided by/(used in) financing activities | (5,644.7) | (2,298.0) | (3,718.2)",
+     "Cash dividends paid | (2,824.7) | (2,771.4) | (2,585.0)",
+     "Repurchase of common stock | 0.0 | 0.0 | (1,266.7)",
+     "We returned $2.8 billion to our shareholders in both fiscal 2026 and fiscal 2025, through dividends."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the MD&A (P3); the total comes from the income statement (F2).",
-    "claim": "A third-quarter fiscal 2026 restructuring plan led to a reassessment and impairment of the Starbucks Reserve and Roastery asset group. Total restructuring and impairments for the year were 688.6 (table in millions).",
+    "basis": "stated: P4 company updates and CFO quote; the competing-use framing is inferred.",
+    "claim": "The Board declared a cash dividend of $0.63 per share payable November 27, 2026, and the chief financial officer stated plans to resume share repurchases in fiscal 2027, commitments that will compete with debt service for cash.",
     "facts": [
-     "P3",
-     "F2"
-    ],
-    "quotes": [
-     "In the third quarter of fiscal 2026, we announced and executed an additional fiscal 2026 restructuring plan focused on further transformation of our global support organization and non-retail facilities, as well as reducing the future operational complexity of our Starbucks Reserve and Roastery locations resulting in a reassessment and impairment of the associated asset group."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the MD&A (P3); also referenced in the Business section (P1).",
-    "claim": "Management approved and executed a restructuring plan to relocate certain support organization functions to an additional office in Nashville, Tennessee.",
-    "facts": [
-     "P3",
-     "P1"
-    ],
-    "quotes": [
-     "In the second quarter of fiscal 2026, management approved and executed a restructuring plan to relocate certain functions of our support organization to an additional office in Nashville, Tennessee"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "The source is a secondary press report (Bloomberg), published 2026-11-25. It is not a company filing.",
-    "claim": "A press report says Starbucks has engaged banks to prepare for a potential sale of its Japan business. No sale has been announced.",
-    "facts": [
-     "N1"
-    ],
-    "quotes": [
-     "Starbucks Is Said to Engage Banks for Sale of Japan Business"
-    ],
-    "support": "supported"
-   }
-  ],
-  "risks": [
-   {
-    "basis": "stated in the cited items (risk factor and segment results); the link to future harm is inferred",
-    "claim": "Results depend heavily on North America, which was 76% of fiscal 2026 net revenues. The 10-K says a slowdown there, especially in the U.S., could limit funding for international expansion, strategic initiatives and shareholder returns.",
-    "facts": [
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "We are highly dependent on the financial performance of our North America operating segment."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items; the possibility of a miss is inferred from the company's own forward-looking-statement caution",
-    "claim": "Management guides to lower consolidated net revenues in fiscal 2027, a decline of approximately 1% that includes approximately $700 million from a 53rd week. It also expects fewer company-operated openings. Missing the new guidance is a risk the company itself lists.",
-    "facts": [
-     "P3",
      "P4"
     ],
     "quotes": [
-     "We expect moderation in net revenues in fiscal 2027, primarily driven by our International segment as we lap the divestiture of Starbucks retail operations in China and the impact of recent North America coffeehouse closures.",
-     "Consolidated net revenues to decline by approximately 1% year over year, including approximately $700 million related to the 53rd week."
+     "The Board declared a cash dividend of $0.63 per share, payable on November 27, 2026 to shareholders of record on November 13, 2026.",
+     "Our recently increased dividend and plans to resume share repurchases in fiscal 2027 underscore our confidence and disciplined focus on driving sustainable long-term value."
     ],
     "support": "supported"
    },
    {
-    "basis": "figures stated in the cited statements; the risk characterisation is inferred and the evidence does not show it is imminent",
-    "claim": "The balance sheet carries heavy leverage. Long-term debt is 11,777.9 and the current portion is 1,499.0 (table in millions), against a total deficit of (7,661.8). Cash dividends paid of 2,824.7 were large relative to operating cash flow of 4,988.4 and capital expenditure of 1,263.6.",
+    "basis": "stated classification in F1 and figures in F2/F3; 'within a year' as the meaning of 'current portion' is inferred.",
+    "claim": "Debt falling due within a year of the September 27, 2026 balance sheet is the current portion of long-term debt of 1,499.0 (table in millions); fiscal 2026 interest expense was (531.3) (table in millions) and cash interest paid was 603.0 (table in millions).",
+    "facts": [
+     "F1",
+     "F2",
+     "F3"
+    ],
+    "quotes": [
+     "Current portion of long-term debt | 1,499.0 | 1,498.9",
+     "Interest expense | (531.3) | (542.6) | (562.0)",
+     "Interest, net of capitalized interest | 603.0 | 588.3 | 570.7"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred: each source is stated separately in F1, F3 and P3; combining them into repayment capacity is the analyst's inference.",
+    "claim": "Near-term debt service can be met from cash and cash equivalents of $3,679.9 (table in millions), fiscal 2026 operating cash flow of 4,988.4 (table in millions), and the undrawn $3.0 billion revolving credit facility maturing June 13, 2030.",
     "facts": [
      "F1",
      "F3",
      "P3"
     ],
     "quotes": [
+     "Cash and cash equivalents | $ 3,679.9 | $ 3,219.8",
+     "Cash Provided by (Used in) Operating Activity, Including Discontinued Operation | 4,988.4 | 4,747.5 | 6,095.6",
      "No amounts were outstanding under our 2025 credit facility as of September 27, 2026 or September 28, 2025."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items; the implication for comparability is stated in the risk factor",
-    "claim": "Fiscal 2026 earnings growth was helped by one-off items, so it may not recur. GAAP diluted EPS was $2.21 against non-GAAP EPS of $2.72, a $536.3 million pre-tax divestiture gain is included, and restructuring and impairments were 688.6 after 892.0 the year before (table in millions).",
+    "basis": "stated: P3 MD&A outlook and P4 guidance; both are forward-looking statements.",
+    "claim": "Management expects moderation in net revenues in fiscal 2027, primarily from lapping the China divestiture and recent North America coffeehouse closures, and guides consolidated net revenues to decline by approximately 1% year over year, including approximately $700 million related to the 53rd week.",
     "facts": [
-     "F2",
-     "P2",
+     "P3",
      "P4"
     ],
     "quotes": [
-     "The divestiture of Starbucks retail operations in China in the third quarter of fiscal 2026 resulted in a pre-tax gain of $536.3 million",
-     "Accordingly, period-over-period comparisons of our results of operations may not be meaningful and investors should not rely on our historical results as indicative of our future performance."
+     "We expect moderation in net revenues in fiscal 2027, primarily driven by our International segment as we lap the divestiture of Starbucks retail operations in China and the impact of recent North America coffeehouse closures.",
+     "Consolidated net revenues to decline by approximately 1% year over year, including approximately $700 million related to the 53rd week;"
     ],
-    "support": "supported"
-   },
+    "support": "quote_not_found"
+   }
+  ],
+  "growth_thesis": [
    {
-    "basis": "stated in the cited items; the harm mechanism is inferred from the risk-factor text",
-    "claim": "Restructuring execution risk is visible in the coffeehouse count. In September 2026 the company closed about 250 North America coffeehouses and cut fiscal 2026 net-new-opening guidance to approximately 440 from 600 to 650.",
+    "basis": "CEO and CFO statements quoted in the earnings release; strategy description stated in 10-K Item 1.",
+    "claim": "The Back to Starbucks program is the umbrella growth thesis: management states it began as a turnaround plan and now calls it the growth plan after a return to comp growth, margin expansion and stronger earnings.",
     "facts": [
-     "P5",
      "P4",
+     "P1",
      "P2"
     ],
     "quotes": [
-     "The Company expects that full fiscal year 2026 net new global company-operated and licensed coffeehouse openings will be approximately 440, compared with its prior guidance of 600 to 650 net new openings."
+     "Back to Starbucks started as our turnaround plan.",
+     "In fiscal 2026, we returned to comp growth, expanded margin and delivered stronger earnings, and we intend to build on that progress in fiscal 2027",
+     "In the fourth quarter of fiscal 2024, we announced our \u201cBack to Starbucks\u201d strategy, which was implemented with the goal to bring customers back to our coffeehouses and return to growth by revitalizing those coffeehouses, enhancing the customer experience, and improving efficiency."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the risk factor and MD&A; no event is shown, so the risk is inferred as potential only",
-    "claim": "The business relies on partners: Nestl\u00e9 for the Channel Development business, large licensees, and a China joint venture in which Starbucks keeps a 40% stake after Boyu Capital took 60%. Partner underperformance could hurt results that Starbucks does not directly control.",
+    "basis": "Stated results in the fiscal 2026 earnings release and MD&A; the 4.0% figure is company guidance for fiscal 2027.",
+    "claim": "Comparable coffeehouse sales growth is the core top-line driver: global comps rose 6.2% on 3.2% higher comparable transactions and a 3.0% higher average ticket, adding $1.7 billion to company-operated revenue and lifting total net revenues 2% to $37.9 billion in fiscal 2026.",
     "facts": [
-     "P2",
+     "P4",
      "P3"
     ],
     "quotes": [
-     "Our Channel Development business is heavily reliant on Nestl\u00e9, which holds global rights to distribute certain Starbucks branded packaged goods."
+     "Global comparable coffeehouse sales increased 6.2%, primarily driven by a 3.2% increase in comparable transactions and a 3.0% increase in average ticket",
+     "Company-operated coffeehouse revenue increased $195 million, primarily driven by a 6.2% increase in comparable coffeehouse sales ($1.7 billion) attributable to a 3.2% increase in comparable transactions and a 3.0% increase in average ticket.",
+     "Consolidated net revenues increased 2% to $37.9 billion, including on a constant currency basis"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the earnings release; the implication is inferred from a single quarter",
-    "claim": "International momentum looks weaker than the headline. Q4 International comparable coffeehouse sales rose only 0.9%, with a 3.7% increase in average ticket partly offset by a 2.8% decline in comparable transactions.",
+    "basis": "Stated in the fourth-quarter segment highlights of the fiscal 2026 earnings release.",
+    "claim": "For comp-led growth to continue, comparable transaction growth must hold or recover: fourth-quarter international comps rose only 0.9%, carried by a 3.7% average-ticket gain against a 2.8% decline in comparable transactions.",
     "facts": [
      "P4"
     ],
@@ -2141,255 +2255,619 @@
     "support": "supported"
    },
    {
-    "basis": "inferred from a secondary news snippet; the 10-K risk-factor language is general",
-    "claim": "A press report says Starbucks has engaged advisers for a potential sale of its Japan business. If it went ahead, it would be another portfolio change affecting revenue and comparability.",
+    "basis": "Counts and guidance stated in the earnings release; expansion intent stated in MD&A; the opening-guidance revision is stated in the September 2026 8-K.",
+    "claim": "Coffeehouse expansion led by licensed International growth is a stated driver: fiscal 2027 guidance targets approximately 1,200 net new coffeehouses globally, on a base of 41,607 coffeehouses at fiscal 2026 year-end that is 68% licensed.",
     "facts": [
-     "N1",
+     "P4",
+     "P3",
+     "P5"
+    ],
+    "quotes": [
+     "Approximately 1,200 net new coffeehouses globally across company-operated and licensed businesses, led by International.",
+     "The company opened 303 net new coffeehouses in Q4, ending the period with 41,607 coffeehouses: 32% company-operated and 68% licensed",
+     "We expect our international business to continue to lead our global coffeehouse growth, supported by our licensed business model and significant opportunities for development in markets globally."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated risk factors in the fiscal 2026 10-K.",
+    "claim": "Unit growth continues only if licensees deliver: retail licensed operations are concentrated among a few large licensees, coffeehouse development costs have risen, and large-licensee underperformance could adversely affect key markets.",
+    "facts": [
      "P2"
     ],
     "quotes": [
-     "Starbucks Corp. has tapped advisers to prepare for a potential sale of its Japan business for several billion dollars"
+     "Additionally, our retail licensed operations are concentrated among a few large licensees, and their inability to access capital or grow effectively, including their inability to meet coffeehouse development and renovation targets, could adversely affect performance in key markets.",
+     "Coffeehouse development costs have risen due to construction labor inflation and increased material and equipment expenses.",
+     "A failure by any of our large regional licensees or Channel Development business partners to grow the relevant Starbucks business, or otherwise perform its obligations under agreements with us, could adversely affect our performance."
     ],
-    "support": "supported"
-   }
-  ],
-  "thesis_change": [
-   {
-    "basis": "inferred: the newer items cover a possible Japan sale and Korea profitability, not comps.",
-    "claim": "Neither newer item addresses comparable sales growth or the North America comps guidance.",
-    "facts": [
-     "N1",
-     "N2"
-    ],
-    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "inferred from the content of the two press snippets.",
-    "claim": "The newer items say nothing about consolidated operating margin, sales leverage or labor investment.",
+    "basis": "Stated in MD&A; the location figure is explicitly an aspiration, not a dated plan.",
+    "claim": "The China licensed joint venture is a growth driver: Starbucks retained a 40% ownership interest after Boyu Capital acquired a 60% stake, the conversion added $105 million of licensed revenue, and the parties share an aspiration to grow to as many as 20,000 locations in China over time.",
     "facts": [
-     "N1",
-     "N2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: neither snippet mentions guidance.",
-    "claim": "The newer items do not touch the next-year non-GAAP operating margin guidance.",
-    "facts": [
-     "N1",
-     "N2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred from the content of the two press snippets.",
-    "claim": "The newer items do not address restructuring savings, G&A or restructuring charges.",
-    "facts": [
-     "N1",
-     "N2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: neither snippet mentions China.",
-    "claim": "The newer items do not address the China retail joint venture or its effect on earnings mix. The Japan report concerns a different market.",
-    "facts": [
-     "N1",
-     "N2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in a press report (secondary source, Bloomberg); the effect on the earlier point is inferred.",
-    "claim": "A press report says Starbucks has engaged advisers to prepare for a possible sale of its Japan business. If completed, this would alter the international company-operated base that the earlier point treated as a growth source. The report does not say a sale has been agreed or whether the expansion guidance changes.",
-    "facts": [
-     "N1",
-     "P1"
+     "P3"
     ],
     "quotes": [
-     "Starbucks Corp. has tapped advisers to prepare for a potential sale of its Japan business for several billion dollars"
+     "In the third quarter of fiscal 2026, the transaction closed, and under the terms of the agreement, Boyu Capital acquired a 60% stake in Starbucks China retail operations, while Starbucks retained a 40% ownership interest and continues to own and license the brand and intellectual property to the joint venture.",
+     "The joint venture is expected to reinvigorate sustainable growth in China through a focus on expansion, innovation and elevated customer experiences, with a shared long-term aspiration to grow to as many as 20,000 locations in China over time.",
+     "Licensed coffeehouses revenue increased $265 million, primarily driven by higher product sales to, and royalty revenues from, our existing licensees in our International segment ($217 million) and our newly formed China joint venture ($105 million) following the conversion of Starbucks retail operations in China to our licensed joint venture model."
     ],
     "support": "supported"
    },
    {
-    "basis": "inferred from the content of the two press snippets.",
-    "claim": "The newer items say nothing about Channel Development, the Global Coffee Alliance or coffee prices.",
+    "basis": "Stated in MD&A results of operations; operating income also shown in the consolidated statements of earnings; the margin guidance is stated in the earnings release.",
+    "claim": "Margin expansion is the earnings driver: operating income rose to $3,691.1 (table in millions) from $2,936.6 (table in millions) as operating margin expanded 180 basis points to 9.7% in fiscal 2026, driven by sales leverage (approximately 210 basis points) net of labor investments (approximately 130 basis points), with $292 million of restructuring-related G&A savings.",
     "facts": [
-     "N1",
-     "N2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: the snippets cover Japan and Korea only.",
-    "claim": "The newer items do not address North America performance or openings.",
-    "facts": [
-     "N1",
-     "N2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred from the snippet, which states no use of proceeds.",
-    "claim": "The newer items give no cash flow, capex, dividend or debt information. The Japan sale report gives only a rough price range and no terms or use of proceeds.",
-    "facts": [
-     "N1"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred from the content of the two press snippets.",
-    "claim": "The newer items do not address the guided fiscal 2027 revenue decline.",
-    "facts": [
-     "N1",
-     "N2"
-    ],
-    "quotes": [],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "inferred from the content of the two press snippets.",
-    "claim": "The newer items give no balance sheet, debt or dividend data.",
-    "facts": [
-     "N1",
-     "N2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: the snippets cover Japan and Korea only.",
-    "claim": "The newer items do not address North America dependence, the closures or the opening guidance.",
-    "facts": [
-     "N1",
-     "N2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred from the content of the two press snippets.",
-    "claim": "The newer items do not mention restructuring charges.",
-    "facts": [
-     "N1",
-     "N2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred from the content of the two press snippets.",
-    "claim": "The newer items do not mention Nestl\u00e9 or the deferred revenue liability.",
-    "facts": [
-     "N1",
-     "N2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in a press report (secondary source, mezha.net); the link to the earlier point is inferred.",
-    "claim": "A press report says Starbucks Korea expects a return to profit in the fourth quarter. It does not give the international segment's comparable sales or transactions, so it does not settle the earlier point about weak fourth-quarter international momentum.",
-    "facts": [
-     "N2"
+     "P3",
+     "F2",
+     "P4"
     ],
     "quotes": [
-     "Starbucks Korea expects return to profit in fourth quarter after \u2018Tank Day\u2019 backlash"
+     "Operating margin expansion of 180 basis points was primarily due to sales leverage (approximately 210 basis points), partially offset by labor investments largely in support of our \u201cBack to Starbucks\u201d strategy (approximately 130 basis points).",
+     "General and administrative expenses decreased $244 million, largely due to restructuring-related savings and operational efficiencies ($292 million), the conversion of Starbucks retail operations in China to our licensed joint venture model in the third quarter of fiscal 2026 ($83 million), and lapping of the Leadership Experience 2025 ($81 million)."
     ],
     "support": "supported"
    },
    {
-    "basis": "inferred from the content of the two press snippets.",
-    "claim": "The newer items say nothing about coffee prices or product and distribution costs.",
-    "facts": [
-     "N1",
-     "N2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   }
-  ],
-  "unresolved_questions": [
-   {
-    "basis": "Inferred: the report is secondary, and the Japan coffeehouse count comes from the 10-K Item 1 table.",
-    "claim": "Will Starbucks actually sell its Japan business, and on what terms? A press report says advisers were tapped, and Japan had 1,945 company-operated coffeehouses at fiscal 2026 year-end.",
-    "facts": [
-     "N1",
-     "P1"
-    ],
-    "quotes": [
-     "Starbucks Is Said to Engage Banks for Sale of Japan Business"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the earnings release guidance; whether it is achieved is not answerable from the packet.",
-    "claim": "Can Starbucks reach fiscal 2027 non-GAAP EPS of $3.15 to $3.25, up from $2.72 in fiscal 2026, while consolidated revenue is guided down about 1% on the China deconsolidation?",
+    "basis": "Company guidance stated in the fiscal 2026 earnings release; forward-looking and non-GAAP.",
+    "claim": "Fiscal 2027 guidance frames an earnings-led rather than revenue-led year: non-GAAP EPS of $3.15 to $3.25 versus $2.72 in fiscal 2026 and non-GAAP operating margin of 13.5% to 14.0%, while consolidated net revenues are guided to decline approximately 1%.",
     "facts": [
      "P4"
     ],
     "quotes": [
-     "Non-GAAP earnings per share of $3.15 to $3.25, including slightly more than ten cents related to the 53rd week"
+     "Non-GAAP earnings per share of $3.15 to $3.25, including slightly more than ten cents related to the 53rd week",
+     "Non-GAAP consolidated operating margin of 13.5% to 14.0%",
+     "Consolidated net revenues to decline by approximately 1% year over year, including approximately $700 million related to the 53rd week.",
+     "Non-GAAP earnings per share of $2.72 increased 28% over prior year, or 27% on a constant currency basis"
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Growth stated in MD&A; reliance stated in 10-K risk factors.",
+    "claim": "Channel Development is a secondary revenue driver: segment revenues rose $301 million, or 16%, in fiscal 2026, but the Global Coffee Alliance gain of $266 million was driven largely by elevated coffee prices, so it persists only while commodity prices and Nestl\u00e9 execution hold.",
+    "facts": [
+     "P3",
+     "P2"
+    ],
+    "quotes": [
+     "Channel Development total net revenues for fiscal 2026 increased $301 million, or 16%, compared to fiscal 2025, primarily due to an increase in revenue in the Global Coffee Alliance ($266 million) driven largely by elevated coffee prices.",
+     "Our Channel Development business is heavily reliant on Nestl\u00e9, which holds global rights to distribute certain Starbucks branded packaged goods."
     ],
     "support": "supported"
    },
    {
-    "basis": "Inferred from comparing guidance with reported Q4 and full-year figures; no explanation is given in the packet.",
-    "claim": "Why is North America comparable sales growth guided to about 4.0% for fiscal 2027 when Q4 fiscal 2026 was 7.9% and the full year was 6.6%? The evidence does not say whether this is conservatism, lapping, or slowing demand.",
+    "basis": "Balance sheet and cash flow figures stated in the 10-K statements; the buyback plan is a CFO statement in the earnings release and is forward-looking.",
+    "claim": "Deleveraging funded by the China divestiture supports the growth plan: net divestiture proceeds of 2,544.2 (table in millions) accompanied long-term debt falling to 11,777.9 (table in millions) from 14,575.9 (table in millions), while the dividend was raised to $0.63 per share and share repurchases are planned to resume in fiscal 2027.",
     "facts": [
-     "P4",
-     "P3"
+     "F3",
+     "F1",
+     "P3",
+     "P4"
     ],
     "quotes": [
+     "We used a portion of our transaction proceeds for debt reduction, strengthening our balance sheet and allowing us to execute our long-term growth strategy with greater financial flexibility.",
+     "Our recently increased dividend and plans to resume share repurchases in fiscal 2027 underscore our confidence and disciplined focus on driving sustainable long-term value.",
+     "The Board declared a cash dividend of $0.63 per share, payable on November 27, 2026 to shareholders of record on November 13, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Strategic intent stated in MD&A and 10-K Item 1; no measured benefit is disclosed in the evidence.",
+    "claim": "Experience and technology initiatives are positioned as growth enablers \u2014 the Green Apron Service model, more personalized digital experiences, and artificial intelligence in digital and drive-thru channels \u2014 but the evidence does not quantify their payoff.",
+    "facts": [
+     "P3",
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "The Green Apron Service model includes new routines and tools that give partners more time to focus on craft and connection, supported by technology that improves order flow and speed of service.",
+     "enabling technological efficiencies \u2014 including the use of artificial intelligence to enhance our digital and drive-thru channels \u2014 and improvements related to our staffing, scheduling and point-of-sale systems",
+     "Likewise, if we do not continuously strengthen our capabilities in marketing, data analytics (including artificial intelligence and machine learning) and innovation to understand and maintain or grow consumer interest, brand loyalty, and market share while strategically expanding into other profitable categories of the commercial beverage industry, our business could be negatively affected."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Concentration stated in Item 1A of the 10-K; the 4.0% comp assumption is company guidance.",
+    "claim": "North America must keep growing for the thesis to hold: the segment generated approximately 76% of fiscal 2026 net revenues, and fiscal 2027 guidance assumes North America comparable coffeehouse sales growth of approximately 4.0%.",
+    "facts": [
+     "P2",
+     "P4"
+    ],
+    "quotes": [
+     "Our financial performance is substantially dependent on our North America operating segment, which accounted for approximately 76% of total net revenues in fiscal 2026.",
+     "A slowdown or decline in this segment\u2014particularly in the U.S.\u2014has in the past, and could in the future, materially impact our overall business, as other segments may not offset the shortfall.",
      "North America comparable coffeehouse sales growth of approximately 4.0%"
     ],
     "support": "supported"
    },
    {
-    "basis": "Repurchase intent is stated in the release; the size, timing and funding are not given anywhere in the packet.",
-    "claim": "How large will the resumed share repurchases be, and how will they be funded alongside dividends of 2,824.7 (table in millions) and the 1,499.0 (table in millions) of long-term debt due within a year? Repurchases were 0.0 in fiscal 2026 and 2025.",
+    "basis": "Stated risk factors in the fiscal 2026 10-K; the Global Coffee Alliance linkage is stated in MD&A.",
+    "claim": "Input costs are a gating condition: coffee prices are volatile, Starbucks has limited ability to hedge, tariffs have already affected coffee procurement costs, and there is no guarantee future cost increases will be absorbed by customers.",
     "facts": [
-     "P4",
-     "F3",
-     "F1"
-    ],
-    "quotes": [
-     "plans to resume share repurchases in fiscal 2027"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Inferred from the 'plan to close' wording and the projected restructuring add-back; the amount of expected future charges is not stated.",
-    "claim": "Will further North America coffeehouse closures and restructuring charges follow the roughly 250 closures in September 2026? Restructuring and impairments were 688.6 (table in millions) in fiscal 2026, and guidance still adds back 0.13 per share for fiscal 2027.",
-    "facts": [
-     "P3",
-     "P4",
-     "P5",
-     "F2"
-    ],
-    "quotes": [
-     "closed, or plan to close, coffeehouses that did not deliver the coffeehouse experience and financial performance expected of the brand"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Inferred: the filings give the accounting treatment, but the venture's stand-alone earnings are not in the packet.",
-    "claim": "What will the 40% China joint venture contribute to income from equity investees on a full-year basis? Equity investments rose to 1,784.1 from 466.2 (table in millions), but only part of fiscal 2026 included the venture.",
-    "facts": [
-     "F1",
-     "F2",
+     "P2",
      "P3"
     ],
     "quotes": [
-     "recognized as income from equity investees under the equity method of accounting"
+     "Given coffee\u2019s central role in our operations and our limited ability to fully hedge against price increases, rising costs or supply shortages could materially impact our profitability and ability to meet customer demand.",
+     "Changes in applicable tariffs have also affected, and in the future may affect, our costs to procure coffee.",
+     "For example, there is no guarantee future cost increases will be absorbed by customers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated risk factors; potential risks rather than observed demand deterioration.",
+    "claim": "Sustained consumer demand is required: the risk factors flag reduced discretionary spending and shifts toward wellness, nutrition, or weight-management medications as potential drags on sales.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Financial performance may be adversely affected by reduced discretionary spending, lack of acceptance of new products, brands, or platforms, or declining demand for existing offerings.",
+     "Shifts in consumer behavior, including increased focus on wellness, nutrition, functional ingredients, or weight-management products and services (such as widespread use of targeted weight-loss medications) may also impact sales."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Charge stated in the consolidated statements of earnings; expectations stated in MD&A; risk stated in Item 1A.",
+    "claim": "The restructuring must convert portfolio actions into savings: fiscal 2026 carried 688.6 (table in millions) of restructuring and impairments, management expects fiscal 2027 revenue moderation as closures and the China divestiture are lapped, and the 10-K warns financial performance may suffer if benefits are not realized.",
+    "facts": [
+     "F2",
+     "P3",
+     "P2"
+    ],
+    "quotes": [
+     "If these initiatives fail to deliver expected results or we do not fully realize their intended benefits, our financial performance may suffer.",
+     "We expect moderation in net revenues in fiscal 2027, primarily driven by our International segment as we lap the divestiture of Starbucks retail operations in China and the impact of recent North America coffeehouse closures."
+    ],
+    "support": "supported"
+   }
+  ],
+  "material_events": [
+   {
+    "basis": "stated \u2014 P3 (MD&A) and P4 (earnings release) describe the announced agreement and closed transaction; P1 footnote gives the coffeehouse transfer count; F2 reports the divestiture gain line.",
+    "claim": "Starbucks closed the divestiture of its China retail operations in the third quarter of fiscal 2026, forming a joint venture in which Boyu Capital holds a 60% stake and Starbucks retains a 40% ownership interest, producing a pre-tax gain of $536.3 million and moving 7,991 coffeehouses to the licensed model.",
+    "facts": [
+     "P3",
+     "P4",
+     "P1",
+     "F2"
+    ],
+    "quotes": [
+     "In the third quarter of fiscal 2026, the transaction closed, and under the terms of the agreement, Boyu Capital acquired a 60% stake in Starbucks China retail operations, while Starbucks retained a 40% ownership interest and continues to own and license the brand and intellectual property to the joint venture.",
+     "In the first quarter of fiscal 2026, we announced that the Company entered into an agreement to form a joint venture with Boyu Capital to operate Starbucks retail in China (the \u201cdisposal group\u201d), marking a significant milestone in the Company\u2019s long-term strategy to unlock sustainable, disciplined growth in one of the Company\u2019s critical growth markets.",
+     "The divestiture of Starbucks retail operations in China in the third quarter of fiscal 2026 resulted in a pre-tax gain of $536.3 million",
+     "(1)Includes the transfer of 7,991 company-operated coffeehouses to licensed coffeehouses following the conversion of Starbucks retail operations in China to our licensed joint venture model in the third quarter of fiscal 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1 and P3 (MD&A Restructuring section); the count is quantified in the P4 coffeehouse-data footnote.",
+    "claim": "Starbucks approved and executed a \u201cBack to Starbucks\u201d restructuring plan in the fourth quarter of fiscal 2025, closing coffeehouses without a viable path to profitability, including 627 coffeehouses closed in fiscal 2025 under that plan.",
+    "facts": [
+     "P1",
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "In support of our \u201cBack to Starbucks\u201d strategy, as part of the restructuring plan announced and executed in the fourth quarter of fiscal 2025, we closed coffeehouses that did not demonstrate a viable path to profitability or meet our standards of delivering a warm, welcoming space for our customers and partners.",
+     "In fiscal 2025, we approved and executed restructuring plans involving the closure of coffeehouses and the transformation of our support organization.",
+     "(3)Includes 627 coffeehouses closed in the quarter and year ended September 28, 2025, as part of our \u201cBack to Starbucks\u201d fourth quarter of fiscal 2025 restructuring plan."
+    ],
+    "support": "quote_not_found"
+   },
+   {
+    "basis": "stated in P3 (MD&A Restructuring section) and P1 (Item 1).",
+    "claim": "In the second quarter of fiscal 2026, management approved and executed a restructuring plan relocating certain support-organization functions to an additional office in Nashville, Tennessee.",
+    "facts": [
+     "P3",
+     "P1"
+    ],
+    "quotes": [
+     "In the second quarter of fiscal 2026, management approved and executed a restructuring plan to relocate certain functions of our support organization to an additional office in Nashville, Tennessee, further supporting the Company\u2019s \u201cBack to Starbucks\u201d strategy and the intention to establish a more strategic presence in the Southeast region of the United States.",
+     "In fiscal 2026, we approved and executed restructuring plans to close additional coffeehouses, relocate certain support organization functions to an additional office in Nashville, Tennessee, continue the transformation of our global support organization and non-retail facilities, and reduce the future operational complexity of our Starbucks Reserve and Roastery locations."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3 (MD&A Restructuring section).",
+    "claim": "In the third quarter of fiscal 2026, Starbucks announced and executed a restructuring plan to transform its global support organization and non-retail facilities and reduce the future operational complexity of Starbucks Reserve and Roastery locations.",
+    "facts": [
+     "P3",
+     "P1"
+    ],
+    "quotes": [
+     "In the third quarter of fiscal 2026, we announced and executed an additional fiscal 2026 restructuring plan focused on further transformation of our global support organization and non-retail facilities, as well as reducing the future operational complexity of our Starbucks Reserve and Roastery locations resulting in a reassessment and impairment of the associated asset group."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3; the evidence does not quantify the Reserve/Roastery impairment amount separately.",
+    "claim": "The fiscal 2026 third-quarter restructuring resulted in a reassessment and impairment of the Starbucks Reserve and Roastery (\u201cSiren Retail\u201d) asset group.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "In the third quarter of fiscal 2026, we announced and executed an additional fiscal 2026 restructuring plan focused on further transformation of our global support organization and non-retail facilities, as well as reducing the future operational complexity of our Starbucks Reserve and Roastery locations resulting in a reassessment and impairment of the associated asset group.",
+     "Restructuring and impairments decreased $203 million, driven by lower impacts compared to the prior year associated with the simplification of our support organization and the closure of coffeehouses, partially offset by increased costs associated with the current year impairment of Starbucks Reserve and Roastery (\u201cSiren Retail\u201d) coffeehouse locations."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated \u2014 P5 is the 8-K announcing the closures; P4 reports they were executed in September 2026; P3 describes the fourth-quarter fiscal 2026 plan.",
+    "claim": "In September 2026, Starbucks closed approximately 250 company-operated North America coffeehouses under its fourth-quarter fiscal 2026 \u201cBack to Starbucks\u201d restructuring plan.",
+    "facts": [
+     "P4",
+     "P5",
+     "P3"
+    ],
+    "quotes": [
+     "As part of its efforts to strengthen its coffeehouse portfolio under its \u201cBack to Starbucks\u201d strategy, the company further assessed its existing North America store portfolio and in September 2026, closed approximately 250 company-operated North America coffeehouses that do not deliver the coffeehouse experience and financial performance expected of the brand.",
+     "This is based on approximately 250 closures in North America as part of today\u2019s announcement, partially offset by higher net new coffeehouse openings across the Company\u2019s International markets.",
+     "In the fourth quarter of fiscal 2026, we announced and executed an additional fiscal 2026 restructuring plan involving the further closure of coffeehouses."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the Item 7.01 disclosure of the 8-K, which is dated September 24, 2026.",
+    "claim": "Starbucks revised its fiscal 2026 guidance for net new global company-operated and licensed coffeehouse openings to approximately 440, compared with its prior guidance of 600 to 650.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "The Company expects that full fiscal year 2026 net new global company-operated and licensed coffeehouse openings will be approximately 440, compared with its prior guidance of 600 to 650 net new openings."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the October 29, 2026 earnings release (CFO quote); execution is pending in fiscal 2027.",
+    "claim": "Starbucks announced plans to resume share repurchases in fiscal 2027.",
+    "facts": [
+     "P4",
+     "F3"
+    ],
+    "quotes": [
+     "\u201cOur recently increased dividend and plans to resume share repurchases in fiscal 2027 underscore our confidence and disciplined focus on driving sustainable long-term value.\u201d"
+    ],
+    "support": "supported"
+   }
+  ],
+  "risks": [
+   {
+    "basis": "Stated \u2014 explicit risk-factor language in the fiscal 2026 10-K (P2) with restructuring plans described in MD&A (P3); the counter-figures are stated results in P3/P4.",
+    "claim": "Starbucks warns that its 'Back to Starbucks' strategic initiatives and restructuring plans may not deliver the expected results, and that restructuring has resulted and may continue to result in significant additional costs.",
+    "facts": [
+     "P2",
+     "P3"
+    ],
+    "quotes": [
+     "If these initiatives fail to deliver expected results or we do not fully realize their intended benefits, our financial performance may suffer.",
+     "We have in the past and may in the future undertake restructuring initiatives, which have resulted, and may continue to result, in the incurrence of significant additional costs",
+     "In the fourth quarter of fiscal 2026, we announced and executed an additional fiscal 2026 restructuring plan involving the further closure of coffeehouses."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated \u2014 fiscal 2027 guidance in the Q4 fiscal 2026 earnings release (P4) and the moderation expectation in MD&A (P3).",
+    "claim": "Starbucks guides fiscal 2027 consolidated net revenues to decline approximately 1% year over year, including approximately $700 million related to the 53rd week.",
+    "facts": [
+     "P4",
+     "P3"
+    ],
+    "quotes": [
+     "Consolidated net revenues to decline by approximately 1% year over year, including approximately $700 million related to the 53rd week.",
+     "We expect moderation in net revenues in fiscal 2027, primarily driven by our International segment as we lap the divestiture of Starbucks retail operations in China and the impact of recent North America coffeehouse closures."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated \u2014 Item 7.01 disclosure in the September 2026 8-K (P5), with actual additions reported in the Q4 earnings release (P4); note this is a downward revision of guidance rather than a full withdrawal.",
+    "claim": "Starbucks lowered its fiscal 2026 guidance for net new global coffeehouse openings to approximately 440, from prior guidance of 600 to 650.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "The Company expects that full fiscal year 2026 net new global company-operated and licensed coffeehouse openings will be approximately 440, compared with its prior guidance of 600 to 650 net new openings.",
+     "This is based on approximately 250 closures in North America as part of today's announcement, partially offset by higher net new coffeehouse openings across the Company's International markets."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated \u2014 explicit concentration risk factor in the fiscal 2026 10-K (P2); counter-figures stated in P3/P4.",
+    "claim": "Starbucks states its financial performance is substantially dependent on North America, which generated approximately 76% of fiscal 2026 total net revenues.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Our financial performance is substantially dependent on our North America operating segment, which accounted for approximately 76% of total net revenues in fiscal 2026.",
+     "Given its maturity and role as the primary source of operating cash flow, reduced performance in North America could limit our ability to fund international expansion, strategic initiatives, and shareholder returns."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated \u2014 reliance risk factor in P2; segment revenue shares in P1; counter-figures in P3.",
+    "claim": "Channel Development, which contributed 6% of fiscal 2026 net revenues, is heavily reliant on Nestl\u00e9, and licensed retail operations are concentrated among a few large licensees whose failure to perform could materially hurt results.",
+    "facts": [
+     "P2",
+     "P1"
+    ],
+    "quotes": [
+     "Our Channel Development business is heavily reliant on Nestl\u00e9, which holds global rights to distribute certain Starbucks branded packaged goods.",
+     "If Nestl\u00e9 fails to meet its obligations or support our brand, it could materially impact Channel Development and our overall financial results.",
+     "North America (76%), International (18%), and Channel Development (6%)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated \u2014 commodity risk factor in P2; fiscal 2026 margin and cost outcomes in P3.",
+    "claim": "Volatile coffee and commodity costs, with limited hedging and limited ability to pass increased costs along, could materially impact Starbucks' profitability.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Given coffee's central role in our operations and our limited ability to fully hedge against price increases, rising costs or supply shortages could materially impact our profitability and ability to meet customer demand.",
+     "We supply strategic products, including coffee, to our licensees, and we may have limited ability to pass along increased costs."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated \u2014 trade-policy risk factor in P2; margin and EPS outcomes stated in P3/P4.",
+    "claim": "Changes in U.S. and foreign trade policies, including tariffs, have in the past adversely affected Starbucks and could again affect its costs and operations.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Changes in applicable tariffs have also affected, and in the future may affect, our costs to procure coffee.",
+     "such changes have in the past adversely affected, and could in the future adversely affect, our financial condition, results of operations, reputation, and our relationships with customers, suppliers, and employees in the short- or long-term."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated \u2014 divestiture description in MD&A (P3); JV risk factor and comparability warning in P2.",
+    "claim": "After Boyu Capital acquired a 60% stake in its China retail operations, Starbucks retains a 40% interest and depends on equity-method income and royalties from the joint venture, whose underperformance would hit results.",
+    "facts": [
+     "P3",
+     "P2"
+    ],
+    "quotes": [
+     "Boyu Capital acquired a 60% stake in Starbucks China retail operations, while Starbucks retained a 40% ownership interest and continues to own and license the brand and intellectual property to the joint venture.",
+     "If our joint ventures are unable to appropriately manage and develop business opportunities, we could fail to achieve the expected increases in operating results or the anticipated synergies and cost savings.",
+     "period-over-period comparisons of our results of operations may not be meaningful and investors should not rely on our historical results as indicative of our future performance"
+    ],
+    "support": "quote_not_found"
+   },
+   {
+    "basis": "Balance sheet figures stated in F1; credit rating deterioration listed in the P2 risk factor; liquidity and covenant status stated in P3.",
+    "claim": "Starbucks reports total liabilities of $36,051.7 (table in millions) exceeding total assets of $28,389.9 (table in millions), a total shareholders' deficit of $(7,669.1) (table in millions), and long-term debt of $11,777.9 (table in millions), and lists credit rating deterioration among its risks.",
+    "facts": [
+     "F1",
+     "P2"
+    ],
+    "quotes": [
+     "credit rating deterioration"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Union percentage stated in P1; labor risks listed among forward-looking statement factors in P4; margin outcome stated in P3.",
+    "claim": "Partners in approximately 6% of Starbucks U.S. company-operated coffeehouses are represented by unions, and the company flags labor costs, union organizing, and work stoppages among its risks.",
+    "facts": [
+     "P1",
+     "P4"
+    ],
+    "quotes": [
+     "Partners in approximately 6% of Starbucks U.S. company-operated coffeehouses are represented by unions.",
+     "changes in the availability and cost of labor, including any union organizing efforts and our responses to such efforts"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated \u2014 brand risk factor and international risk bullets in P2; demand metrics stated in P4.",
+    "claim": "Starbucks states that developments affecting its brand value have in the past and may in the future trigger boycotts of its coffeehouses, products, and brand.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Developments affecting the value of our brands have in the past, and may in the future, trigger boycotts of our coffeehouses, products, and brand.",
+     "Negative commentary about Starbucks, even if inaccurate or malicious, has in the past, and could in the future, damage the value of our brand",
+     "Uncertainty in economic, legal, regulatory, social, and political conditions, including rising anti-American sentiment in certain markets"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated as a risk factor in P2; the absence of any incident disclosure is inferred from the items provided.",
+    "claim": "Starbucks warns that food- or beverage-safety incidents, including a widespread product recall, could cause significant financial losses and reputational damage.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "A widespread product recall could lead to significant financial losses from recall costs, inventory destruction, lost sales, and reputational damage."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated \u2014 Q4 and full-year comparable sales disclosures in the earnings release (P4).",
+    "claim": "In Q4 fiscal 2026, International comparable coffeehouse sales rose 0.9% on a 3.7% higher average ticket while comparable transactions fell 2.8%.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "International comparable coffeehouse sales increased 0.9%, primarily driven by a 3.7% increase in average ticket, partially offset by a 2.8% decline in comparable transactions",
+     "International comparable coffeehouse sales increased 3.7%, primarily driven by a 2.0% increase in average ticket and a 1.6% increase in comparable transactions"
+    ],
+    "support": "supported"
+   }
+  ],
+  "thesis_change": [],
+  "unresolved_questions": [
+   {
+    "basis": "stated \u2014 the gain and net cash proceeds are disclosed; the allocation is described only qualitatively",
+    "claim": "What was the total consideration for the divestiture of Starbucks retail operations in China \u2014 which produced a $536.3 million pre-tax gain and net proceeds of 2,544.2 (table in millions) \u2014 and how exactly were the proceeds allocated between debt reduction and other uses?",
+    "facts": [
+     "P3",
+     "F3"
+    ],
+    "quotes": [
+     "We used a portion of our transaction proceeds for debt reduction, strengthening our balance sheet and allowing us to execute our long-term growth strategy with greater financial flexibility.",
+     "Net proceeds from the divestiture of certain operations | 2,544.2 | 0.0 | 0.0"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred \u2014 the equity investments jump coincides with the JV closing described in P3; the note detail is omitted",
+    "claim": "What is the carrying value and fair value of Starbucks' retained 40% interest in the China joint venture, which lifted the equity investments line to 1,784.1 (table in millions) from 466.2 (table in millions)?",
+    "facts": [
+     "P3",
+     "F1"
+    ],
+    "quotes": [
+     "Boyu Capital acquired a 60% stake in Starbucks China retail operations, while Starbucks retained a 40% ownership interest",
+     "Equity investments | 1,784.1 | 466.2"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated \u2014 P3 attributes the increase to the China JV formed in the third quarter of fiscal 2026",
+    "claim": "How much income from equity investees will the China joint venture contribute in a full fiscal year, given that the $47 million fiscal 2026 increase reflects only a partial year of ownership?",
+    "facts": [
+     "P3",
+     "F2"
+    ],
+    "quotes": [
+     "Income from equity investees increased $47 million, primarily due to income from our China joint venture, which was formed upon the conversion of Starbucks retail operations in China to our licensed joint venture model in the third quarter of fiscal 2026.",
+     "Income from equity investees | 294.8 | 247.8 | 301.2"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated \u2014 charges are disclosed; expected savings are described only qualitatively",
+    "claim": "What are the total expected costs, remaining charges and quantified cost savings of the fiscal 2025 and fiscal 2026 'Back to Starbucks' restructuring plans, which generated restructuring and impairments of 688.6 (table in millions) in fiscal 2026 and 892.0 (table in millions) in fiscal 2025?",
+    "facts": [
+     "P3",
+     "F2",
+     "P5"
+    ],
+    "quotes": [
+     "Under the plan, the Company expects to capture cost savings through a more streamlined support structure, and a simplified operating model for Starbucks Reserve and Roastery locations.",
+     "The Company expects that full fiscal year 2026 net new global company-operated and licensed coffeehouse openings will be approximately 440, compared with its prior guidance of 600 to 650 net new openings."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated \u2014 the targets are in the earnings release; whether they are met cannot be known until fiscal 2027 results are reported",
+    "claim": "Will Starbucks meet its fiscal 2027 guidance \u2014 consolidated net revenues declining approximately 1% year over year, North America comparable coffeehouse sales growth of approximately 4.0%, non-GAAP consolidated operating margin of 13.5% to 14.0%, and non-GAAP EPS of $3.15 to $3.25 \u2014 including the impact of the 53rd week?",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Consolidated net revenues to decline by approximately 1% year over year, including approximately $700 million related to the 53rd week.",
+     "North America comparable coffeehouse sales growth of approximately 4.0%;",
+     "Non-GAAP consolidated operating margin of 13.5% to 14.0%;",
+     "Non-GAAP earnings per share of $3.15 to $3.25, including slightly more than ten cents related to the 53rd week"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated \u2014 the CFO quote announces plans to resume repurchases; no authorization, size or timing is disclosed",
+    "claim": "What will be the size, authorization and timing of the share repurchases Starbucks plans to resume in fiscal 2027, given repurchase of common stock of 0.0 (table in millions) in both fiscal 2026 and fiscal 2025?",
+    "facts": [
+     "P4",
+     "F3"
+    ],
+    "quotes": [
+     "Our recently increased dividend and plans to resume share repurchases in fiscal 2027 underscore our confidence and disciplined focus on driving sustainable long-term value.",
+     "Repurchase of common stock | 0.0 | 0.0 | (1,266.7)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred \u2014 the balance sheet shows the decline, but its composition requires the omitted goodwill and divestiture notes",
+    "claim": "How much of the decline in goodwill to 1,249.2 (table in millions) from 3,368.9 (table in millions) reflects the China divestiture versus impairment charges, and does the remaining balance face further impairment risk?",
+    "facts": [
+     "F1",
+     "P2"
+    ],
+    "quotes": [
+     "Goodwill | 1,249.2 | 3,368.9",
+     "This has in the past required, and may in the future require, us to assess potential impairment of assets, including goodwill and intangibles."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated \u2014 balances and repayments are disclosed; the maturity ladder is in the omitted debt note",
+    "claim": "What is the maturity schedule of the remaining long-term debt of 11,777.9 (table in millions) after fiscal 2026 repayments of (2,815.9) (table in millions), and how will upcoming maturities be refinanced?",
+    "facts": [
+     "F1",
+     "F3",
+     "P3"
+    ],
+    "quotes": [
+     "Long-term debt | 11,777.9 | 14,575.9",
+     "Repayments of long-term debt | (2,815.9) | (1,250.0) | (1,825.1)",
+     "Our $3.0 billion unsecured five-year revolving credit facility (the \u201c2025 credit facility\u201d), of which $150.0 million may be used for issuances of letters of credit, is currently set to mature on June 13, 2030."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated \u2014 both the fiscal 2027 target and the fiscal 2026 cut are disclosed; feasibility is unproven",
+    "claim": "Can Starbucks reach approximately 1,200 net new coffeehouses globally in fiscal 2027, led by International, after cutting fiscal 2026 opening guidance to approximately 440 from a prior 600 to 650 and expecting fewer company-operated openings?",
+    "facts": [
+     "P4",
+     "P5",
+     "P3"
+    ],
+    "quotes": [
+     "Approximately 1,200 net new coffeehouses globally across company-operated and licensed businesses, led by International.",
+     "The Company expects that full fiscal year 2026 net new global company-operated and licensed coffeehouse openings will be approximately 440, compared with its prior guidance of 600 to 650 net new openings.",
+     "which we expect to result in fewer company-operated coffeehouse openings in fiscal 2027."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated \u2014 the drivers of the fiscal 2026 rate are quantified; the recurring rate is not stated",
+    "claim": "What will Starbucks' effective tax rate normalize to in fiscal 2027, given the fiscal 2026 rate of 34.2% versus 25.9% was inflated by a $273 million discrete China-related impact and other transaction effects?",
+    "facts": [
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "The increase was primarily due to the $273 million discrete impact of changes in indefinite reinvestment assertions as a result of classifying Starbucks retail operations in China as held for sale in the first quarter of fiscal 2026 (approximately 420 basis points), impacts resulting from the divestiture of Starbucks retail operations in China during the third quarter of fiscal 2026 (approximately 240 basis points), and lapping the discrete impact of a tax status change for a certain foreign entity in the first quarter of fiscal 2025 (approximately 120 basis points).",
+     "Effective tax rate of 34.2% compared to 25.9% in the prior year."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated \u2014 the aspiration appears in MD&A without milestones",
+    "claim": "What is the timetable and investment plan behind the shared aspiration to grow the China joint venture to as many as 20,000 locations over time?",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "with a shared long-term aspiration to grow to as many as 20,000 locations in China over time."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred \u2014 the packet's latest filing is the October 29, 2026 earnings release and the packet notes no 10-Q follows the annual report",
+    "claim": "What were Starbucks' first-quarter fiscal 2027 results, given that the latest evidence is the October 29, 2026 release for Q4 and full fiscal 2026 and no 10-Q follows the annual report?",
+    "facts": [
+     "P4",
+     "S0"
+    ],
+    "quotes": [
+     "SEATTLE; October 29, 2026 \u2013 Starbucks Corporation (Nasdaq: SBUX) today reported financial results for its 13-week fiscal fourth quarter and 52-week fiscal year ended September 27, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated \u2014 the coverage figure is disclosed; trend and cost impact are not quantified",
+    "claim": "How will union representation \u2014 partners in approximately 6% of U.S. company-operated coffeehouses \u2014 evolve, and what cost or operational impact will it have?",
+    "facts": [
+     "P1",
+     "P4"
+    ],
+    "quotes": [
+     "Partners in approximately 6% of Starbucks U.S. company-operated coffeehouses are represented by unions.",
+     "changes in the availability and cost of labor, including any union organizing efforts and our responses to such efforts;"
     ],
     "support": "supported"
    }
@@ -2397,18 +2875,18 @@
  },
  "ticker": "SBUX",
  "under_review": null,
- "upside": -0.531606112045423,
+ "upside": -0.5215682823547996,
  "valuation": null,
- "value_base": 48.002579842096,
- "value_bear": 36.22827025304382,
- "value_bull": 59.9431265925395,
+ "value_base": 50.033095920866614,
+ "value_bear": 37.56705114477184,
+ "value_bull": 65.51588553151237,
  "value_per_filed_share": {
-  "base": 48.002579842096,
-  "bear": 36.22827025304382,
-  "bull": 59.9431265925395
+  "base": 50.033095920866614,
+  "bear": 37.56705114477184,
+  "bull": 65.51588553151237
  },
  "valued": true,
  "verdict": "AVOID",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return -24.7 points a year against the required return over 3 years"
+ "verdict_depends_on_rate": false,
+ "verdict_reason": "expected return -23.5 points a year against the required return over 3 years"
 }
