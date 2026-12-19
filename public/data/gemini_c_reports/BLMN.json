@@ -1,47 +1,97 @@
 {
- "alpha_pts": 13.185020302764688,
+ "alpha_pts": -5.0173524213861205,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-11-06T12:05:40.000Z",
   "accepted_utc": "2026-11-06T17:05:40Z",
   "accession": "0001546417-26-000045",
-  "decision_time": "2026-12-03T18:04:46Z",
+  "decision_time": "2026-12-19T02:02:00Z",
   "form": "10-Q",
   "period": "2026-09-27"
  },
  "claims": 91,
  "claims_supported": 91,
- "date": "2026-12-03T18:04:46Z",
+ "date": "2026-12-19T02:02:00Z",
  "decided": {
   "flags": [
-   "run 1000: return_above_base_year: long-run 0.1000 against the base year's 0.0932",
+   "situation_unclear",
    "run 1000: base_year_not_representative",
-   "run 1000: tax_rate_representative_no: No, because federal FICA tip credits are driven by U.S. restaurant sales rather than pre-tax profits, causing wide swings in the effective tax rate at low earnings levels (including a $10.6 million net tax benefit on $80.9 million of pre-tax income in 9M 2026).",
-   "run 1000: debt_level_representative_no: No, because management suspended the common dividend in October 2025 to direct available free cash flow toward debt paydown and has already reduced total debt from $787.4 million at year-end 2025 to $768.0 million as of September 27, 2026.",
    "run 1000: earnings_base_not_positive_in_base_year",
-   "run 1000: quotes_verified: 24 of 24",
+   "run 1000: quotes_verified: 17 of 17",
    "run 1000: acquisitions_paid_not_filed_taken_as_0",
    "run 1000: buybacks_paid_not_filed_taken_as_0",
    "run 1000: shares_issued_proceeds_not_filed_taken_as_0",
    "run 1000: special_distributions_not_filed_taken_as_0",
    "run 3000: base_year_not_representative",
-   "run 3000: tax_rate_representative_no: Sales-driven federal FICA tip credits produced net GAAP income tax benefits in both FY2025 and 9M 2026 rather than a 9.27% tax expense, leaving future effective tax rates sensitive to pre-tax margin recovery, realization of $247.4 million in net deferred tax assets, and tax audit or Pillar Two outcomes.",
-   "run 3000: debt_level_representative_no: Management suspended the common dividend in October 2025 specifically to direct free cash flow toward debt paydown and already reduced long-term debt, net from $787.4 million at year-end 2025 to $768.0 million as of September 27, 2026.",
+   "run 3000: tax_rate_representative_no: The record's 0.0927 rate is flattered by FICA tip credits and a tax benefit recognized on depressed pretax income (a $10.6M nine-month benefit in 2026 against $80.9M pretax income, but a $6.4M Q3 provision), so a normalized rate on recovered earnings will be higher.",
    "run 3000: earnings_base_not_positive_in_base_year",
-   "run 3000: quotes_verified: 19 of 19",
+   "run 3000: quotes_verified: 21 of 21",
    "run 3000: acquisitions_paid_not_filed_taken_as_0",
    "run 3000: buybacks_paid_not_filed_taken_as_0",
    "run 3000: shares_issued_proceeds_not_filed_taken_as_0",
    "run 3000: special_distributions_not_filed_taken_as_0"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "year 1 growth 0.0131 and margin 0.0384, margin 0.0386 (persist), growth 0.0375, terminal RONIC 0.0731 (equity return r 0.1049), F 10",
-  "run_gap": 0.03288847573825829,
+  "old_defaults_inputs": "year 1 growth 0.0131 and margin 0.0384, margin 0.0386 (persist), growth 0.0375, terminal RONIC 0.0755 (equity return r 0.1125), F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 1.113260375431394,
+    "beta_se": 0.06388318205643473,
+    "beta_used": 1.1139685006937607,
+    "beta_used_unclamped": 1.1139685006937607,
+    "days": 1260,
+    "first_day": "2021-12-07",
+    "last_day": "2026-12-14",
+    "sector_loading": 1.13132,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "BLMN",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9607895911857622,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.11254232806480077,
+   "loading_adjusted": 1.13132,
+   "rf": 0.049,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.13250681970781375,
+   "ke_low": 0.09257783642178781,
+   "values_high": {
+    "base": 7.877093259531332,
+    "bear": 5.501150799839293,
+    "bull": 10.80638690481723
+   },
+   "values_low": {
+    "base": 11.066419209680067,
+    "bear": 6.640675397357007,
+    "bull": 17.06296770104104
+   }
+  },
+  "run_gap": 0.2568508564334066,
   "runs": {
    "1000": {
     "adjustments": {
-     "base_year_one_offs": [],
+     "base_year_one_offs": [
+      {
+       "amount": 14400000.0,
+       "printed": 14.4,
+       "quotes": [
+        {
+         "id": "P3",
+         "quote": "Interest expense, net decreased primarily due to $14.4 million of interest income on the final installment related to the Brazil Sale Transaction."
+        }
+       ],
+       "quotes_given": 1,
+       "scale": "millions",
+       "sign": "gain",
+       "what": "Interest income on the final installment of the Brazil Sale Transaction, recorded within interest expense, net in FY2025; the installment ended, so it will not recur"
+      }
+     ],
      "capital_events": {
       "excess_cash_after": 59461000.0,
       "excess_cash_before": 59461000.0,
@@ -76,7 +126,7 @@
       "flags": [],
       "gross_events": 0.0,
       "interim_end": "2026-09-27",
-      "market_cap": 959569241.0,
+      "market_cap": 901257630.0,
       "net_effect_on_excess_cash": 0.0,
       "shares": {
        "after": 85307000.0,
@@ -96,12 +146,14 @@
      "cash_not_free": null,
      "excess_cash_after": 59461000.0,
      "excess_cash_before": 59461000.0,
-     "k0_after": 53277827.6280169,
+     "k0_after": 67677827.62801689,
      "k0_before": 53277827.6280169,
      "k0_interest": 58559000.0,
      "one_offs_charge": 0,
-     "one_offs_gain": 0,
+     "one_offs_gain": 14400000.0,
      "stamps": [
+      "base_year_one_offs_taken_out_of_k0",
+      "ronic0_not_readjusted",
       "acquisitions_paid_not_filed_taken_as_0",
       "buybacks_paid_not_filed_taken_as_0",
       "shares_issued_proceeds_not_filed_taken_as_0",
@@ -109,69 +161,104 @@
      ],
      "w_after": -0.1689761566998551,
      "w_before": -0.1689761566998551,
-     "x0_after": -11150367.009173002,
+     "x0_after": -24215260.17057532,
      "x0_before": -11150367.009173002
     },
     "confidence": "medium",
     "diagnostics": {
-     "da_rule": "pooled",
+     "da_rule": "net_rollforward",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 1120817691.5988336,
-     "seam_ratio": 0.9985497731721492,
-     "tv_share": 0.4594642728383255,
-     "wedge_rate_5": -0.0031343793001288494
+     "equity_value": 558873383.2379602,
+     "seam_ratio": 0.9741377990774173,
+     "tv_share": 0.20284996823826393,
+     "wedge_rate_5": -0.0019818683595877714
     },
     "flags": [
-     "return_above_base_year: long-run 0.1000 against the base year's 0.0932",
      "base_year_not_representative",
-     "tax_rate_representative_no: No, because federal FICA tip credits are driven by U.S. restaurant sales rather than pre-tax profits, causing wide swings in the effective tax rate at low earnings levels (including a $10.6 million net tax benefit on $80.9 million of pre-tax income in 9M 2026).",
-     "debt_level_representative_no: No, because management suspended the common dividend in October 2025 to direct available free cash flow toward debt paydown and has already reduced total debt from $787.4 million at year-end 2025 to $768.0 million as of September 27, 2026.",
      "earnings_base_not_positive_in_base_year",
-     "quotes_verified: 24 of 24",
+     "quotes_verified: 17 of 17",
      "acquisitions_paid_not_filed_taken_as_0",
      "buybacks_paid_not_filed_taken_as_0",
      "shares_issued_proceeds_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0"
     ],
     "inputs": {
-     "capex_to_revenue": 0.044,
-     "fade_years": 5,
-     "long_run_op_margin": 0.044,
+     "capex_to_revenue": 0.047,
+     "fade_years": 10,
+     "long_run_op_margin": 0.03,
      "op_margin": [
       0.034,
+      0.032,
+      0.033,
       0.034,
-      0.038,
-      0.042,
-      0.044
+      0.035
      ],
-     "return_on_new_investment_long_run": 0.1,
+     "return_on_new_investment_long_run": 0.08,
      "rev_growth": [
-      0.009,
-      0.005,
+      0.012,
       0.015,
-      0.02,
-      0.022
+      0.016,
+      0.016,
+      0.016
      ],
      "terminal_growth": 0.02
     },
-    "old_defaults_inputs": "year 1 growth 0.0131 and margin 0.0384, margin 0.0386 (persist), growth 0.0375, terminal RONIC 0.0731 (equity return r 0.1049), F 10",
+    "old_defaults_inputs": "year 1 growth 0.0131 and margin 0.0384, margin 0.0386 (persist), growth 0.0375, terminal RONIC 0.0755 (equity return r 0.1125), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 0,
      "kept": 91
     },
     "ranges": {
      "long_run_op_margin": [
-      0.03,
-      0.055
+      0.02,
+      0.042
      ],
      "rev_growth_y3": [
-      -0.01,
-      0.035
+      0.0,
+      0.03
      ],
      "terminal_growth": [
-      0.005,
+      0.01,
       0.03
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 1.113260375431394,
+      "beta_se": 0.06388318205643473,
+      "beta_used": 1.1139685006937607,
+      "beta_used_unclamped": 1.1139685006937607,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 1.13132,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "BLMN",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9607895911857622,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.11254232806480077,
+     "loading_adjusted": 1.13132,
+     "rf": 0.049,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.13250681970781375,
+     "ke_low": 0.09257783642178781,
+     "values_high": {
+      "base": 6.96139335768454,
+      "bear": 5.12885093993876,
+      "bull": 9.428977961271055
+     },
+     "values_low": {
+      "base": 9.475399059941543,
+      "bear": 6.030300790871542,
+      "bull": 14.693630669613322
+     }
     },
     "reasons": {
      "capex_to_revenue": {
@@ -181,427 +268,75 @@
         "quote": "Pooled over those years: capital expenditure / revenue 0.0494; depreciation (without amortization of acquired intangibles) / revenue 0.0403."
        },
        {
-        "id": "F3",
-        "quote": "Capital expenditures | (115,179) | (124,451)"
+        "id": "P1",
+        "quote": "As a part of this strategy, we plan to remodel nearly all of our Outback Steakhouse restaurants by the end of 2028."
        },
        {
-        "id": "P3",
-        "quote": "We have slowed down our new unit development to focus on refreshing our existing restaurants."
+        "id": "F3",
+        "quote": "Capital expenditures | (115,179) | (124,451)"
        }
       ],
       "quotes_given": 3,
-      "why": "Capex averaged 4.94% of revenue over the past five years (vs. 4.03% ex-intangible depreciation) and ran at 3.81% of revenue in 9M 2026 ($115.2 million). Because management slowed new-unit openings to prioritize remodeling nearly all Outback restaurants through 2028, Years 1-5 capex is held at 4.4% of revenue-lower than the 2023-2024 expansion peak but slightly above maintenance depreciation."
+      "why": "Pooled five-year capex/revenue is 4.94% and the turnaround keeps it there: nearly all Outbacks are to be remodeled by end-2028 while new-unit development is slowed; 9M 2026 capex was $115.2M (3.8% of revenue) with another $31.2M sitting in current liabilities, so I hold 4.7%. Operating-lease ROU additions are not separately filed in this packet, and the balance-sheet lease liabilities (~$1.20B) are already carried as debt by the code."
      },
      "fade_years": {
       "quotes": [
        {
         "id": "P1",
         "quote": "As a part of this strategy, we plan to remodel nearly all of our Outback Steakhouse restaurants by the end of 2028."
-       },
-       {
-        "id": "P3",
-        "quote": "We believe our turnaround strategy, with consistent execution and disciplined investments, will firmly place Outback Steakhouse and more broadly, Bloomin\u2019 Brands, on the right course for sustainable, long-term and profitable growth."
        }
       ],
-      "quotes_given": 2,
-      "why": "A 5-year fade after Year 5 smoothly transitions BLMN's Year 5 growth (2.2%) to terminal growth (2.0%) once the Outback Steakhouse remodel cycle completes at the end of 2028 and turnaround investments normalize. Mature casual dining brands rarely sustain multi-decade excess return spreads."
+      "quotes_given": 1,
+      "why": "The remodel program runs through end-2028 and turnaround margin effects need years to prove out, so I fade from year-5 margins to the long-run level over ten years rather than snapping to steady state."
      },
      "long_run_op_margin": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "2019-12-29 | $4,139.4 million | 0.0031 | 0.0462"
+        "id": "P3",
+        "quote": "Food and beverage cost increased as a percentage of Restaurant sales due to 1.1% from commodity inflation and 0.6% from unfavorable product mix."
        },
        {
         "id": "REC",
         "quote": "2025-12-28 | $3,956.0 million | 0.0014 | 0.0094"
-       },
+       }
+      ],
+      "quotes_given": 2,
+      "why": "Steady-state arithmetic on this company's own lines - restaurant-level margin ~11.7-12.4% of restaurant sales, less D&A ~4.5% and G&A ~6% of revenue, plus ~1.2% of high-margin franchise income, less a normal ~0.5-1% impairment/closure charge - lands near 3% GAAP, well below the pre-Brazil-sale 6.8-7.6% years because consolidated Brazil earnings are gone and beef/labor inflation against soft traffic is structural."
+     },
+     "op_margin": {
+      "quotes": [
        {
         "id": "P3",
         "quote": "Operating income and restaurant-level operating margins of 0.9% and 11.7%, respectively, as compared to 3.5% and 13.3%, respectively for 2024;"
        },
        {
-        "id": "P3",
-        "quote": "Non-Guest Facing Productivity Savings: we are focused on cost savings in areas that will not impact the guest, such as indirect spend and contract negotiations."
-       }
-      ],
-      "quotes_given": 4,
-      "why": "Rather than remaining at the impairment-depressed 0.94% base year or reverting to the 2021-2023 post-pandemic peak (~7%), BLMN's long-run GAAP margin should settle at 4.4%, just below its 2010-2025 and pre-COVID 2010-2019 historical median of ~4.6%. Non-guest-facing productivity savings and higher-margin international franchising help offset competitive casual dining pressures, protein/labor inflation, and modest recurring store-closure/impairment drag."
-     },
-     "op_margin": {
-      "quotes": [
-       {
-        "id": "F2",
-        "quote": "Income (loss) from operations | 18,584 | (36,420) | 115,950 | 50,461"
-       },
-       {
-        "id": "F2",
-        "quote": "Total revenues | $ 944,345 | $ 928,813 | $ 3,019,827 | $ 2,980,773"
-       },
-       {
-        "id": "P3",
-        "quote": "Adjusted operating income margin | 3.5% | 5.0%"
+        "id": "P6",
+        "quote": "Adjusted operating income margin (2) | 0.3% | 0.8% | (0.5)%"
        },
        {
         "id": "P6",
-        "quote": "Diluted earnings per share (1) | $0.07 to $0.12"
+        "quote": "For Q3 2026, includes $13.2 million of gift card breakage revenue as a result of a change in accounting estimate."
        }
       ],
-      "quotes_given": 4,
-      "why": "Year 1 GAAP operating margin recovers to ~3.4% based on 9M 2026 operating income of $116.0 million (3.84% margin) and Q4 2026 EPS guidance of $0.07 to $0.12. Year 2 holds at 3.4% as BLMN laps Q3 2026 breakage and property-sale gains amid ongoing beef and wage inflation, then productivity savings, remodel completion, and growing international franchise mix expand GAAP margins toward 4.4% by Year 5."
+      "quotes_given": 3,
+      "why": "2025's 0.94% GAAP margin is not the run-rate (adjusted operating margin was 3.5%), and 9M 2026 GAAP operating income of $116.0M (3.8% of revenue) plus raised EPS guidance put year 1 near 3.4%; but Q3 2026 adjusted operating margin fell to 0.3% from 0.8% and the $13.2M breakage benefit reverses, so I dip year 2 and only grind up to ~3.5% by year 5, embedding a smaller normalized impairment/closure drag than 2024-2025."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Base year: return on tangible capital 0.0932; tax rate 0.0927; total debt $787.4 million; cash counted as excess $59.5 million; net debt (debt less that cash) $728.0 million."
-       },
-       {
-        "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0731."
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0755."
        },
        {
         "id": "P1",
         "quote": "The Joey was designed to increase return on investment through a reduced restaurant footprint with a more efficient layout."
        }
       ],
-      "quotes_given": 3,
-      "why": "Even in the depressed base year, BLMN earned a 9.32% return on tangible capital (aided by negative net working capital from gift card unearned revenue), above its 7.31% break-even hurdle. Shifting growth toward capital-light international franchising and smaller-footprint 'Joey' stores supports a modest ~10.0% long-run return on incremental investment, constrained by competitive casual dining capital requirements."
+      "quotes_given": 2,
+      "why": "Base-year return on tangible capital is 9.3% and the no-value threshold after leverage is 7.55%; remodels and the smaller Joey format are explicitly ROI-driven, so long-run returns on new capital sit modestly above the threshold at 8%."
      },
      "rev_growth": {
       "quotes": [
-       {
-        "id": "P6",
-        "quote": "U.S. comparable restaurant sales | 1% to 2% | 1% to 1.5%"
-       },
-       {
-        "id": "P6",
-        "quote": "For Q3 2026, includes $13.2 million of gift card breakage revenue as a result of a change in accounting estimate."
-       },
-       {
-        "id": "P6",
-        "quote": "Combined U.S. | (1.8)% | (0.1)% | (1.8)% | (2.1)%"
-       },
-       {
-        "id": "P1",
-        "quote": "We opened 15 Outback Steakhouse restaurants during 2025 and plan to open approximately six additional locations in 2026."
-       }
-      ],
-      "quotes_given": 4,
-      "why": "Nine-month 2026 revenue grew 1.3% (0.9% excluding the $13.2 million gift card breakage adjustment) and full-year U.S. comp guidance is 1% to 1.5% alongside slower U.S. openings (~6 in 2026 vs. 15 in 2025), supporting ~0.9% growth in Year 1. Year 2 slows to 0.5% as BLMN laps the breakage boost, absorbs remodel disruptions, and offsets -1.8% traffic trends with check growth, before Outback remodels (through 2028) and international franchise growth lift growth toward ~1.5%-2.2% in Years 3-5."
-     },
-     "terminal_growth": {
-      "quotes": [
-       {
-        "id": "REC",
-        "quote": "2010-12-31 | $3,628.3 million | n/a | 0.0466"
-       },
-       {
-        "id": "REC",
-        "quote": "Base year (the last filed fiscal year): ended 2025-12-28; base-year revenue $3,956.0 million."
-       },
-       {
-        "id": "REC",
-        "quote": "Cost of equity r 0.1049; long-run nominal growth anchor g_anchor 0.0375."
-       },
-       {
-        "id": "P2",
-        "quote": "Further, if this competitive environment and the breadth of alternatives result in a decline in casual dining customer traffic, it could make our financial operations dependent on our ability to increase our market share within the hyper-competitive casual dining segment."
-       }
-      ],
-      "quotes_given": 4,
-      "why": "BLMN's revenue has been essentially flat to slightly declining over the past 15 years ($3.63 billion in 2010, $4.14 billion in 2019, $3.96 billion in 2025) as persistent casual dining traffic headwinds offset menu pricing. Consequently, long-run nominal growth is estimated at 2.0%-roughly in line with inflation and modest international franchise expansion, and below the 3.75% nominal GDP anchor."
-     }
-    },
-    "risks": [
-     {
-      "bear_value": 0.028,
-      "input_hit": "long_run_op_margin",
-      "risk": "Continued U.S. guest traffic declines (-1.8% in 9M 2026) and beef/labor inflation (with >80% of beef sourced from four suppliers) prevent margin recovery above recent ~3% adjusted levels after normal closure/impairment drag."
-     },
-     {
-      "bear_value": 0.0,
-      "input_hit": "terminal_growth",
-      "risk": "Out West Chapter 11 bankruptcy (61 Outback units), competition from fast-casual/grocery alternatives, and failure of the Outback turnaround cause ongoing U.S. unit closures and stagnant long-run nominal sales."
-     },
-     {
-      "bear_value": 0.06,
-      "input_hit": "capex_to_revenue",
-      "risk": "Outback system-wide remodels through 2028 and potential capital needs if BLMN acquires Out West's restaurants push capital intensity back toward 2023-2024 levels without commensurate sales uplift."
-     },
-     {
-      "bear_value": 0.065,
-      "input_hit": "return_on_new_investment_long_run",
-      "risk": "Remodel and store investments earn below the 7.31% break-even return on tangible capital in a saturated casual dining market."
-     }
-    ],
-    "scenarios": {
-     "bear": {
-      "long_run_op_margin": 0.03,
-      "rev_growth": [
-       -0.016,
-       -0.02,
-       -0.010000000000000002,
-       -0.005000000000000001,
-       -0.0030000000000000027
-      ],
-      "terminal_growth": 0.005
-     },
-     "bull": {
-      "long_run_op_margin": 0.055,
-      "rev_growth": [
-       0.029000000000000005,
-       0.025000000000000005,
-       0.035,
-       0.04000000000000001,
-       0.042
-      ],
-      "terminal_growth": 0.03
-     }
-    },
-    "situation": {
-     "base_year_representative": "no",
-     "cyclical": "yes",
-     "debt_level_representative": {
-      "answer": "no",
-      "why": "No, because management suspended the common dividend in October 2025 to direct available free cash flow toward debt paydown and has already reduced total debt from $787.4 million at year-end 2025 to $768.0 million as of September 27, 2026."
-     },
-     "margin_position": "Base-year 2025 GAAP operating margin fell to 0.94%, well below its 2010-2025 historical median of roughly 4.6% and 2021-2023 post-pandemic highs, due to persistent U.S. guest traffic declines, commodity and wage inflation, and $102.9 million of impairment, goodwill write-down, closure, severance, and foreign-exchange forward charges (3.5% adjusted margin).",
-     "tax_rate_representative": {
-      "answer": "no",
-      "why": "No, because federal FICA tip credits are driven by U.S. restaurant sales rather than pre-tax profits, causing wide swings in the effective tax rate at low earnings levels (including a $10.6 million net tax benefit on $80.9 million of pre-tax income in 9M 2026)."
-     },
-     "why": "Base-year 2025 GAAP operating income of $37.2 million (0.94% margin) was depressed by $102.9 million of asset impairments, store-closure costs, Bonefish Grill goodwill impairment, severance/transformational charges, and foreign currency forward contract losses, whereas 2025 adjusted operating margin was 3.5% and 9M 2026 GAAP operating margin has rebounded to 3.84% (3.5% adjusted). Management also suspended the dividend in October 2025, slowed new unit development to fund an Outback Steakhouse remodel and turnaround program through 2028, and faces Chapter 11 proceedings at its 61-unit Out West franchisee."
-    },
-    "value_at_old_defaults": 14.331136260996029,
-    "values": {
-     "base": 15.115371750444867,
-     "bear": 9.335242804888876,
-     "bull": 21.569521622643524
-    }
-   },
-   "3000": {
-    "adjustments": {
-     "base_year_one_offs": [],
-     "capital_events": {
-      "excess_cash_after": 59461000.0,
-      "excess_cash_before": 59461000.0,
-      "figures": {
-       "acquisitions_paid": {
-        "amount": 0.0,
-        "source": "none"
-       },
-       "buybacks_paid": {
-        "amount": 0.0,
-        "source": "none"
-       },
-       "disposals_received": {
-        "accn": "0001546417-26-000045",
-        "amount": 0.0,
-        "end": "2026-09-27",
-        "filed": "2026-11-06",
-        "form": "10-Q",
-        "source": "xbrl",
-        "start": "2025-12-29",
-        "tag": "us-gaap:ProceedsFromDivestitureOfBusinessesNetOfCashDivested"
-       },
-       "shares_issued_proceeds": {
-        "amount": 0.0,
-        "source": "none"
-       },
-       "special_distributions": {
-        "amount": 0.0,
-        "source": "none"
-       }
-      },
-      "flags": [],
-      "gross_events": 0.0,
-      "interim_end": "2026-09-27",
-      "market_cap": 959569241.0,
-      "net_effect_on_excess_cash": 0.0,
-      "shares": {
-       "after": 85307000.0,
-       "before": 85307000.0,
-       "interim": 85752395.0,
-       "replaced": false,
-       "source": "xbrl"
-      },
-      "stamps": [
-       "acquisitions_paid_not_filed_taken_as_0",
-       "buybacks_paid_not_filed_taken_as_0",
-       "shares_issued_proceeds_not_filed_taken_as_0",
-       "special_distributions_not_filed_taken_as_0"
-      ]
-     },
-     "cash_interest_returned": 0.0,
-     "cash_not_free": null,
-     "excess_cash_after": 59461000.0,
-     "excess_cash_before": 59461000.0,
-     "k0_after": 53277827.6280169,
-     "k0_before": 53277827.6280169,
-     "k0_interest": 58559000.0,
-     "one_offs_charge": 0,
-     "one_offs_gain": 0,
-     "stamps": [
-      "acquisitions_paid_not_filed_taken_as_0",
-      "buybacks_paid_not_filed_taken_as_0",
-      "shares_issued_proceeds_not_filed_taken_as_0",
-      "special_distributions_not_filed_taken_as_0"
-     ],
-     "w_after": -0.1689761566998551,
-     "w_before": -0.1689761566998551,
-     "x0_after": -11150367.009173002,
-     "x0_before": -11150367.009173002
-    },
-    "confidence": "medium",
-    "diagnostics": {
-     "da_rule": "pooled",
-     "depreciation_kept_rate": 0.0,
-     "equity_value": 1082798883.9112144,
-     "seam_ratio": 0.9850110771766503,
-     "tv_share": 0.442643788101277,
-     "wedge_rate_5": -0.004729535867746163
-    },
-    "flags": [
-     "base_year_not_representative",
-     "tax_rate_representative_no: Sales-driven federal FICA tip credits produced net GAAP income tax benefits in both FY2025 and 9M 2026 rather than a 9.27% tax expense, leaving future effective tax rates sensitive to pre-tax margin recovery, realization of $247.4 million in net deferred tax assets, and tax audit or Pillar Two outcomes.",
-     "debt_level_representative_no: Management suspended the common dividend in October 2025 specifically to direct free cash flow toward debt paydown and already reduced long-term debt, net from $787.4 million at year-end 2025 to $768.0 million as of September 27, 2026.",
-     "earnings_base_not_positive_in_base_year",
-     "quotes_verified: 19 of 19",
-     "acquisitions_paid_not_filed_taken_as_0",
-     "buybacks_paid_not_filed_taken_as_0",
-     "shares_issued_proceeds_not_filed_taken_as_0",
-     "special_distributions_not_filed_taken_as_0"
-    ],
-    "inputs": {
-     "capex_to_revenue": 0.044,
-     "fade_years": 5,
-     "long_run_op_margin": 0.042,
-     "op_margin": [
-      0.034,
-      0.036,
-      0.039,
-      0.042,
-      0.043
-     ],
-     "return_on_new_investment_long_run": 0.085,
-     "rev_growth": [
-      0.01,
-      0.012,
-      0.018,
-      0.022,
-      0.025
-     ],
-     "terminal_growth": 0.022
-    },
-    "old_defaults_inputs": "year 1 growth 0.0131 and margin 0.0384, margin 0.0386 (persist), growth 0.0375, terminal RONIC 0.0731 (equity return r 0.1049), F 10",
-    "prior_read_claims": {
-     "dropped_unsupported": 0,
-     "kept": 91
-    },
-    "ranges": {
-     "long_run_op_margin": [
-      0.028,
-      0.054
-     ],
-     "rev_growth_y3": [
-      -0.002,
-      0.038
-     ],
-     "terminal_growth": [
-      0.012,
-      0.03
-     ]
-    },
-    "reasons": {
-     "capex_to_revenue": {
-      "quotes": [
-       {
-        "id": "REC",
-        "quote": "Pooled over those years: capital expenditure / revenue 0.0494; depreciation (without amortization of acquired intangibles) / revenue 0.0403."
-       },
-       {
-        "id": "F3",
-        "quote": "Capital expenditures | (115,179) | (124,451)"
-       },
-       {
-        "id": "P1",
-        "quote": "We opened 15 Outback Steakhouse restaurants during 2025 and plan to open approximately six additional locations in 2026."
-       }
-      ],
-      "quotes_given": 3,
-      "why": "Capex/revenue of 4.4% sits above the 4.03% pooled maintenance depreciation rate to fund the program to remodel nearly all Outback Steakhouse units through 2028, while remaining below the 4.94% 5-year pooled average (and near FY2025's 4.55% and 9M 2026's 3.81%) because management curtailed new U.S. openings."
-     },
-     "fade_years": {
-      "quotes": [
-       {
-        "id": "P1",
-        "quote": "As a part of this strategy, we plan to remodel nearly all of our Outback Steakhouse restaurants by the end of 2028."
-       },
-       {
-        "id": "P3",
-        "quote": "We have slowed down our new unit development to focus on refreshing our existing restaurants."
-       }
-      ],
-      "quotes_given": 2,
-      "why": "A 5-year fade is appropriate because Bloomin' Brands is a mature, low-barrier casual dining operator whose post-2028 remodel cycle and productivity initiatives should already bring Year 5 revenue growth (2.5%) and operating margin (4.3%) close to steady-state economics."
-     },
-     "long_run_op_margin": {
-      "quotes": [
-       {
-        "id": "REC",
-        "quote": "2010-12-31 | $3,628.3 million | n/a | 0.0466"
-       },
-       {
-        "id": "REC",
-        "quote": "2025-12-28 | $3,956.0 million | 0.0014 | 0.0094"
-       },
-       {
-        "id": "P2",
-        "quote": "During 2025, we purchased more than 80% of our beef raw materials from four beef suppliers that represent a significant portion of the total beef marketplace."
-       }
-      ],
-      "quotes_given": 3,
-      "why": "Long-run GAAP operating margin fades to 4.2%, aligned with Bloomin' Brands' pre-pandemic 2010-2019 GAAP record (~4.4% average) and adjusted 2024-2026 performance after deducting normal recurring store impairment and closure charges (~0.3%-0.5% of sales). Intense casual-dining competition and persistent protein and labor inflation prevent a return to the 2021-2023 ~6.8%-7.6% peak."
-     },
-     "op_margin": {
-      "quotes": [
-       {
-        "id": "F2",
-        "quote": "Income (loss) from operations | 18,584 | (36,420) | 115,950 | 50,461"
-       },
-       {
-        "id": "P6",
-        "quote": "Diluted earnings per share (1) | $0.85 to $0.95 | $1.06 to $1.11"
-       },
-       {
-        "id": "P3",
-        "quote": "Adjusted operating income margin | 3.5% | 5.0%"
-       }
-      ],
-      "quotes_given": 3,
-      "why": "Year 1 GAAP operating margin of 3.4% combines 9M 2026 GAAP operating income of $116.0 million (3.84%) with implied Q4 operating profit supporting full-year EPS guidance of $1.06 to $1.11. Margins then recover gradually from 3.6% in Year 2 to 4.3% in Year 5 as non-guest-facing productivity savings and lower restructuring/closure charges offset beef and wage inflation."
-     },
-     "return_on_new_investment_long_run": {
-      "quotes": [
-       {
-        "id": "REC",
-        "quote": "Base year: return on tangible capital 0.0932; tax rate 0.0927; total debt $787.4 million; cash counted as excess $59.5 million; net debt (debt less that cash) $728.0 million."
-       },
-       {
-        "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0731."
-       }
-      ],
-      "quotes_given": 2,
-      "why": "Long-run incremental return on tangible capital is set at 8.5%, slightly below the 9.32% base-year return on tangible capital and ~120 bps above the 7.31% value-neutral hurdle. Casual dining lacks durable pricing moats, and capital is directed defensively toward remodels rather than high-ROIC unit expansion."
-     },
-     "rev_growth": {
-      "quotes": [
-       {
-        "id": "F2",
-        "quote": "Total revenues | $ 944,345 | $ 928,813 | $ 3,019,827 | $ 2,980,773"
-       },
        {
         "id": "P6",
         "quote": "U.S. comparable restaurant sales | 1% to 2% | 1% to 1.5%"
@@ -611,70 +346,69 @@
         "quote": "U.S. comparable restaurant sales | 0% to 1%"
        },
        {
+        "id": "P1",
+        "quote": "We opened 15 Outback Steakhouse restaurants during 2025 and plan to open approximately six additional locations in 2026."
+       },
+       {
         "id": "P6",
         "quote": "Combined U.S. | (1.8)% | (0.1)% | (1.8)% | (2.1)%"
        }
       ],
       "quotes_given": 4,
-      "why": "FY2026 growth of 1.0% reflects 9M 2026 revenue up 1.3% (including $13.2 million in gift card breakage estimate change), Q4 2026 U.S. comp guidance of 0% to 1%, and a slightly smaller company-owned store base. Years 2 to 5 build modestly from 1.2% to 2.5% as Outback remodels finish by 2028 to help narrow -1.8% traffic declines alongside ~2%-3% check growth, without assuming completion of the unapproved Out West auction."
+      "why": "Year 1 is essentially set: nine-month 2026 revenue grew 1.3% and the company guides U.S. comps of 1% to 1.5% with only 0% to 1% in Q4. After that, growth is pricing-led comps (Q3 2026 check +3.7% vs traffic -1.8%) on an almost flat store base - about six more Outbacks planned for 2026 after 15 in 2025, with underperformers still closing - so I hold ~1.5-1.6%; I exclude any Out West acquisition because completion is expressly not assured."
      },
      "terminal_growth": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Cost of equity r 0.1049; long-run nominal growth anchor g_anchor 0.0375."
+        "id": "P3",
+        "quote": "Combined U.S. | (1.4)% | (4.4)%"
        },
        {
-        "id": "P2",
-        "quote": "Further, we face growing competition from quick service and fast-casual restaurants, the supermarket industry and meal kit and food delivery providers, with the improvement of prepared food offerings."
+        "id": "P6",
+        "quote": "Combined U.S. | (1.8)% | (0.1)% | (1.8)% | (2.1)%"
        }
       ],
       "quotes_given": 2,
-      "why": "Nominal terminal growth of 2.2% is set below the 3.75% macro anchor because revenue grew only from $3,628.3 million in 2010 to $3,956.0 million in 2025 (~0.6% CAGR) amid secular competition from fast-casual, grocery, and delivery alternatives. Long-run growth relies mainly on modest menu pricing and international franchise royalties rather than domestic traffic or unit expansion."
+      "why": "With units roughly flat and traffic still shrinking (combined U.S. traffic -1.4% in 2025 and -1.8% in Q3 2026), forever-growth is menu pricing of ~2.5-3% net of continued modest traffic erosion, i.e. ~2% nominal, deliberately below the 3.75% anchor."
      }
     },
     "risks": [
      {
-      "bear_value": 0.022,
-      "input_hit": "long_run_op_margin",
-      "risk": "Sustained beef and labor wage inflation combined with ongoing negative guest traffic (-1.8% in 9M 2026) prevents store-level margin recovery and forces recurring restaurant impairments and closures."
+      "bear_value": 0.02,
+      "input_hit": "op_margin",
+      "risk": "Out West Chapter 11 resolution: losing the auction forfeits royalties on 61 units and could trigger lease-guarantee and DIP losses, while winning it adds 61 distressed, low-margin company-owned units plus transition costs - either path pressures margins."
      },
      {
-      "bear_value": 0.005,
-      "input_hit": "terminal_growth",
-      "risk": "Secular share losses to fast-casual chains, supermarket prepared meals, and delivery apps continue eroding dine-in traffic even after remodels, stalling long-run nominal revenue growth."
+      "bear_value": 0.0,
+      "input_hit": "rev_growth",
+      "risk": "Traffic decline persists and the turnaround fails, so 3%+ check growth can no longer offset volume losses and comps go negative again."
      },
      {
-      "bear_value": 0.06,
-      "input_hit": "capex_to_revenue",
-      "risk": "Higher remodel costs across the Outback estate through 2028 and capital outlays to acquire and refurbish the 61 Out West Chapter 11 restaurants elevate capital intensity."
-     },
-     {
-      "bear_value": 0.055,
-      "input_hit": "return_on_new_investment_long_run",
-      "risk": "Out West Chapter 11 lease guarantees, up to $5.5 million DIP exposure, or low ROI on Outback remodels depresses incremental returns below the 7.31% cost-of-capital hurdle."
+      "bear_value": 0.025,
+      "input_hit": "op_margin",
+      "risk": "Beef concentration (more than 80% of beef raw materials from four suppliers) plus wage-rate inflation compresses restaurant-level margin faster than productivity savings and pricing offset."
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.028,
+      "long_run_op_margin": 0.02,
       "rev_growth": [
-       -0.009999999999999997,
-       -0.007999999999999997,
-       -0.0019999999999999983,
-       0.0020000000000000018,
-       0.0050000000000000044
+       -0.004,
+       -0.0010000000000000009,
+       0.0,
+       0.0,
+       0.0
       ],
-      "terminal_growth": 0.012
+      "terminal_growth": 0.01
      },
      "bull": {
-      "long_run_op_margin": 0.054,
+      "long_run_op_margin": 0.042,
       "rev_growth": [
+       0.026,
+       0.028999999999999998,
        0.03,
-       0.032,
-       0.038,
-       0.041999999999999996,
-       0.045
+       0.03,
+       0.03
       ],
       "terminal_growth": 0.03
      }
@@ -683,30 +417,412 @@
      "base_year_representative": "no",
      "cyclical": "yes",
      "debt_level_representative": {
-      "answer": "no",
-      "why": "Management suspended the common dividend in October 2025 specifically to direct free cash flow toward debt paydown and already reduced long-term debt, net from $787.4 million at year-end 2025 to $768.0 million as of September 27, 2026."
+      "answer": "yes",
+      "why": "Debt drifted from $787.4M to $768.0M over nine months and management says it expects to use free cash flow to pay down debt with the dividend suspended, so roughly this level relative to revenue is the right planning assumption."
      },
-     "margin_position": "Base-year 2025 GAAP operating margin is depressed at 0.94% due to beef and wage inflation, negative U.S. guest traffic (-1.4%), and $102.9 million of restructuring, store-closure, Bonefish Grill goodwill impairment ($28.2 million), and FX forward costs; excluding those items, adjusted operating margin was 3.5%, and 9M 2026 GAAP operating margin has already rebounded to 3.84%.",
+     "margin_position": "The 2025 GAAP operating margin of 0.94% is far below the company's own recent history (3.54% in 2024, and 6.8-7.6% in 2021-2023 when Brazil was still consolidated). It was crushed by $45.1M of impairment/closure charges, a $28.2M Bonefish goodwill impairment and $22.8M of severance/transformational costs, while beef and wage inflation outran menu pricing against negative traffic; adjusted operating margin was 3.5% and restaurant-level margin 11.7%.",
+     "tax_rate_representative": {
+      "answer": "yes",
+      "why": "The 9.27% base-year rate rests on FICA tip credits that scale with U.S. restaurant sales rather than with profit, so a low effective rate is repeatable even though quarterly signs swing (9M 2026 was a $10.6M net benefit)."
+     },
+     "why": "FY2025 is a turnaround-trough year, not a run-rate: roughly $96M of charges (impairments/closures $45.1M, Bonefish goodwill $28.2M, severance and transformational costs $22.8M) sit inside operating income and a one-time $14.4M Brazil installment interest income sits below it. Traffic is still negative (-1.8% combined U.S. in Q3 2026) but comps have turned positive on check growth and FY2026 EPS guidance was raised. My margins therefore start near what 2026 results imply and embed a normalized, smaller impairment drag rather than 2025's elevated charges."
+    },
+    "value_at_old_defaults": 13.726395477999931,
+    "values": {
+     "base": 7.96650206077723,
+     "bear": 5.523998801606381,
+     "bull": 11.41999750271398
+    }
+   },
+   "3000": {
+    "adjustments": {
+     "base_year_one_offs": [
+      {
+       "amount": 14400000.0,
+       "printed": "14.4",
+       "quotes": [
+        {
+         "id": "P3",
+         "quote": "Interest expense, net decreased primarily due to $14.4 million of interest income on the final installment related to the Brazil Sale Transaction."
+        }
+       ],
+       "quotes_given": 1,
+       "scale": "millions",
+       "sign": "gain",
+       "what": "Interest income on the final installment related to the Brazil Sale Transaction \u2014 non-operating and non-recurring since the final installment was received in 2025"
+      }
+     ],
+     "capital_events": {
+      "excess_cash_after": 59461000.0,
+      "excess_cash_before": 59461000.0,
+      "figures": {
+       "acquisitions_paid": {
+        "amount": 0.0,
+        "source": "none"
+       },
+       "buybacks_paid": {
+        "amount": 0.0,
+        "source": "none"
+       },
+       "disposals_received": {
+        "accn": "0001546417-26-000045",
+        "amount": 0.0,
+        "end": "2026-09-27",
+        "filed": "2026-11-06",
+        "form": "10-Q",
+        "source": "xbrl",
+        "start": "2025-12-29",
+        "tag": "us-gaap:ProceedsFromDivestitureOfBusinessesNetOfCashDivested"
+       },
+       "shares_issued_proceeds": {
+        "amount": 0.0,
+        "source": "none"
+       },
+       "special_distributions": {
+        "amount": 0.0,
+        "source": "none"
+       }
+      },
+      "flags": [],
+      "gross_events": 0.0,
+      "interim_end": "2026-09-27",
+      "market_cap": 901257630.0,
+      "net_effect_on_excess_cash": 0.0,
+      "shares": {
+       "after": 85307000.0,
+       "before": 85307000.0,
+       "interim": 85752395.0,
+       "replaced": false,
+       "source": "xbrl"
+      },
+      "stamps": [
+       "acquisitions_paid_not_filed_taken_as_0",
+       "buybacks_paid_not_filed_taken_as_0",
+       "shares_issued_proceeds_not_filed_taken_as_0",
+       "special_distributions_not_filed_taken_as_0"
+      ]
+     },
+     "cash_interest_returned": 0.0,
+     "cash_not_free": null,
+     "excess_cash_after": 59461000.0,
+     "excess_cash_before": 59461000.0,
+     "k0_after": 67677827.62801689,
+     "k0_before": 53277827.6280169,
+     "k0_interest": 58559000.0,
+     "one_offs_charge": 0,
+     "one_offs_gain": 14400000.0,
+     "stamps": [
+      "base_year_one_offs_taken_out_of_k0",
+      "ronic0_not_readjusted",
+      "acquisitions_paid_not_filed_taken_as_0",
+      "buybacks_paid_not_filed_taken_as_0",
+      "shares_issued_proceeds_not_filed_taken_as_0",
+      "special_distributions_not_filed_taken_as_0"
+     ],
+     "w_after": -0.1689761566998551,
+     "w_before": -0.1689761566998551,
+     "x0_after": -24215260.17057532,
+     "x0_before": -11150367.009173002
+    },
+    "confidence": "medium",
+    "diagnostics": {
+     "da_rule": "net_rollforward",
+     "depreciation_kept_rate": 0.0,
+     "equity_value": 739363870.5995483,
+     "seam_ratio": 0.9834020271537682,
+     "tv_share": 0.39787687709058245,
+     "wedge_rate_5": -0.002462476616195387
+    },
+    "flags": [
+     "base_year_not_representative",
+     "tax_rate_representative_no: The record's 0.0927 rate is flattered by FICA tip credits and a tax benefit recognized on depressed pretax income (a $10.6M nine-month benefit in 2026 against $80.9M pretax income, but a $6.4M Q3 provision), so a normalized rate on recovered earnings will be higher.",
+     "earnings_base_not_positive_in_base_year",
+     "quotes_verified: 21 of 21",
+     "acquisitions_paid_not_filed_taken_as_0",
+     "buybacks_paid_not_filed_taken_as_0",
+     "shares_issued_proceeds_not_filed_taken_as_0",
+     "special_distributions_not_filed_taken_as_0"
+    ],
+    "inputs": {
+     "capex_to_revenue": 0.05,
+     "fade_years": 5,
+     "long_run_op_margin": 0.038,
+     "op_margin": [
+      0.035,
+      0.035,
+      0.037,
+      0.038,
+      0.039
+     ],
+     "return_on_new_investment_long_run": 0.08,
+     "rev_growth": [
+      0.012,
+      0.025,
+      0.02,
+      0.02,
+      0.02
+     ],
+     "terminal_growth": 0.02
+    },
+    "old_defaults_inputs": "year 1 growth 0.0131 and margin 0.0384, margin 0.0386 (persist), growth 0.0375, terminal RONIC 0.0755 (equity return r 0.1125), F 10",
+    "prior_read_claims": {
+     "dropped_unsupported": 0,
+     "kept": 91
+    },
+    "ranges": {
+     "long_run_op_margin": [
+      0.025,
+      0.048
+     ],
+     "rev_growth_y3": [
+      0.0,
+      0.045
+     ],
+     "terminal_growth": [
+      0.005,
+      0.03
+     ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 1.113260375431394,
+      "beta_se": 0.06388318205643473,
+      "beta_used": 1.1139685006937607,
+      "beta_used_unclamped": 1.1139685006937607,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 1.13132,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "BLMN",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9607895911857622,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.11254232806480077,
+     "loading_adjusted": 1.13132,
+     "rf": 0.049,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.13250681970781375,
+     "ke_low": 0.09257783642178781,
+     "values_high": {
+      "base": 8.792793161378123,
+      "bear": 5.873450659739825,
+      "bull": 12.183795848363404
+     },
+     "values_low": {
+      "base": 12.657439359418591,
+      "bear": 7.2510500038424714,
+      "bull": 19.432304732468758
+     }
+    },
+    "reasons": {
+     "capex_to_revenue": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0494; depreciation (without amortization of acquired intangibles) / revenue 0.0403."
+       },
+       {
+        "id": "P1",
+        "quote": "As a part of this strategy, we plan to remodel nearly all of our Outback Steakhouse restaurants by the end of 2028."
+       },
+       {
+        "id": "F3",
+        "quote": "Capital expenditures | (115,179) | (124,451)"
+       }
+      ],
+      "quotes_given": 3,
+      "why": "0.05, near the five-year pooled ratio of 0.0494: the pledge to remodel nearly all Outbacks by end-2028 and to invest in Out West units if acquired keeps spend elevated even though nine-month 2026 capex ran at only ~3.8% of revenue."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "P1",
+        "quote": "As a part of this strategy, we plan to remodel nearly all of our Outback Steakhouse restaurants by the end of 2028."
+       }
+      ],
+      "quotes_given": 1,
+      "why": "5 years: the remodel program runs to the end of 2028 (year 3 of the forecast), and any Out West integration plus its traffic payoff need roughly two more years before margin and growth settle at the long-run level."
+     },
+     "long_run_op_margin": {
+      "quotes": [
+       {
+        "id": "P3",
+        "quote": "Adjusted income from operations | $140,034 | $198,144"
+       },
+       {
+        "id": "P3",
+        "quote": "We believe our turnaround strategy, with consistent execution and disciplined investments, will firmly place Outback Steakhouse and more broadly, Bloomin\u2019 Brands, on the right course for sustainable, long-term and profitable growth."
+       },
+       {
+        "id": "P6",
+        "quote": "Adjusted restaurant-level operating margin (2) | 9.3% | 9.5% | (0.2)%"
+       }
+      ],
+      "quotes_given": 3,
+      "why": "3.8% is roughly the adjusted 3.5% earned in FY2025 ($140.0M adjusted operating income) plus a normal recurring impairment/closure load that GAAP must carry in this concept portfolio. Management asserts the turnaround restores profitable growth, but adjusted restaurant-level margin is still slipping (9.3% vs 9.5%), so I fade only modestly above today's underlying level rather than back to the 2010s median."
+     },
+     "op_margin": {
+      "quotes": [
+       {
+        "id": "P3",
+        "quote": "Operating income and restaurant-level operating margins of 0.9% and 11.7%, respectively, as compared to 3.5% and 13.3%, respectively for 2024;"
+       },
+       {
+        "id": "P6",
+        "quote": "(1)For Q3 2026, includes $13.2 million of gift card breakage revenue as a result of a change in accounting estimate."
+       },
+       {
+        "id": "P6",
+        "quote": "Adjusted operating income margin (2) | 0.3% | 0.8% | (0.5)%"
+       },
+       {
+        "id": "P6",
+        "quote": "Diluted earnings per share (1) | $0.85 to $0.95 | $1.06 to $1.11"
+       }
+      ],
+      "quotes_given": 4,
+      "why": "y1 ~3.5% GAAP: the 9-month GAAP operating margin is 3.8% but flattered by a $13.2M gift-card breakage gain and a $2.9M surplus-property gain \u2014 underlying adjusted operating margin is only 3.5% for 39 weeks and 0.3% in Q3 \u2014 and guidance implies FY2026 diluted EPS of $1.06-$1.11. I hold y2 flat as those one-off benefits lapse, then build to ~3.9% by y5 on remodel traffic and productivity savings, still below the pre-2024 norm given persistent labor and commodity inflation."
+     },
+     "return_on_new_investment_long_run": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0755."
+       },
+       {
+        "id": "REC",
+        "quote": "Base year: return on tangible capital 0.0932; tax rate 0.0927; total debt $787.4 million; cash counted as excess $59.5 million; net debt (debt less that cash) $728.0 million."
+       },
+       {
+        "id": "P1",
+        "quote": "The Joey was designed to increase return on investment through a reduced restaurant footprint with a more efficient layout."
+       }
+      ],
+      "quotes_given": 3,
+      "why": "0.08, just above the 0.0755 no-value return in the filed record: base-year return on tangible capital is 0.0932, but incremental capital is mostly remodels and small-format Joey units built to lift unit-level returns in a business with only ~11-12% four-wall margins."
+     },
+     "rev_growth": {
+      "quotes": [
+       {
+        "id": "P6",
+        "quote": "U.S. comparable restaurant sales | 1% to 2% | 1% to 1.5%"
+       },
+       {
+        "id": "P6",
+        "quote": "U.S. comparable restaurant sales | 0% to 1%"
+       },
+       {
+        "id": "P4",
+        "quote": "On November 2, 2026, Out West, an independently owned franchisee currently operating 61 Outback Steakhouse restaurants in the western United States, filed voluntary petitions for relief under Chapter 11 of the U.S. Bankruptcy Code in the Bankruptcy Court."
+       },
+       {
+        "id": "P6",
+        "quote": "International Franchise total | 354 | 8 | (1) | 361"
+       }
+      ],
+      "quotes_given": 4,
+      "why": "FY2026 is essentially set: nine-month revenue grew 1.3% on price-led comps and guidance points to 1-1.5% U.S. comps for the year with 0-1% in Q4, so y1 is ~1.2%. y2-y3 carry a modest premium for the possible consolidation of 61 Out West restaurants (stalking-horse bid outstanding) and international franchise unit growth, then ~2% nominal, because traffic is still declining and U.S. development is deliberately slowed."
+     },
+     "terminal_growth": {
+      "quotes": [
+       {
+        "id": "P6",
+        "quote": "Combined U.S. | (1.8)% | (0.1)% | (1.8)% | (2.1)%"
+       },
+       {
+        "id": "P3",
+        "quote": "We have slowed down our new unit development to focus on refreshing our existing restaurants."
+       },
+       {
+        "id": "REC",
+        "quote": "Cost of equity r 0.1125; long-run nominal growth anchor g_anchor 0.0375."
+       }
+      ],
+      "quotes_given": 3,
+      "why": "~2% forever: combined average-check gains of 3.5% are being offset by (1.8)% traffic and a deliberately slowed U.S. pipeline, leaving pricing plus modest international franchise openings as the long-run engine; this sits below the 3.75% nominal anchor because the U.S. base is still shrinking."
+     }
+    },
+    "risks": [
+     {
+      "bear_value": 0.0,
+      "input_hit": "rev_growth",
+      "risk": "Out West Chapter 11 resolution: winning the auction consolidates 61 distressed, low-margin units at an unquantified price with added capex, while losing it (or unit closures) cuts royalties; lease guarantees and up to $5.5M of DIP financing add cash exposure either way"
+     },
+     {
+      "bear_value": 0.0,
+      "input_hit": "terminal_growth",
+      "risk": "Comps are all check: if the (1.8)% traffic decline persists once pricing moderates, nominal growth stalls or turns negative long-run"
+     },
+     {
+      "bear_value": 0.028,
+      "input_hit": "op_margin",
+      "risk": "Commodity inflation (beef, with more than 80% of raw materials from four suppliers) and wage-rate inflation outrun pricing and productivity savings"
+     },
+     {
+      "bear_value": 0.025,
+      "input_hit": "long_run_op_margin",
+      "risk": "Turnaround fails to lift four-wall economics \u2014 adjusted restaurant-level margin already slipped to 9.3% from 9.5% \u2014 leaving GAAP margin near the depressed 2025 level with recurring impairments"
+     }
+    ],
+    "scenarios": {
+     "bear": {
+      "long_run_op_margin": 0.025,
+      "rev_growth": [
+       -0.008,
+       0.005000000000000001,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "terminal_growth": 0.005
+     },
+     "bull": {
+      "long_run_op_margin": 0.048,
+      "rev_growth": [
+       0.037,
+       0.05,
+       0.045,
+       0.045,
+       0.045
+      ],
+      "terminal_growth": 0.03
+     }
+    },
+    "situation": {
+     "base_year_representative": "no",
+     "cyclical": "no",
+     "debt_level_representative": {
+      "answer": "unclear",
+      "why": "Debt has held around $767.9-787.4M and management says it expects to use free cash flow to pay debt down, but the potential Out West asset purchase could keep or raise borrowings relative to the company's size."
+     },
+     "margin_position": "The FY2025 GAAP operating margin of 0.9% is depressed by non-recurring charges \u2014 $45.1M impairment/closure provisions, a $28.2M Bonefish goodwill impairment, $22.8M severance/transformational costs and $9.3M FX forward costs \u2014 while ongoing restaurant-level margin was compressed by commodity and wage inflation (11.7% vs 13.3% in 2024). Underlying adjusted operating margin is ~3.5% (vs 5.0% in 2024), and Q3-2026 adjusted operating margin was still only 0.3%, so normalized GAAP earnings power sits near 3.5%, not at the 0.9% base year.",
      "tax_rate_representative": {
       "answer": "no",
-      "why": "Sales-driven federal FICA tip credits produced net GAAP income tax benefits in both FY2025 and 9M 2026 rather than a 9.27% tax expense, leaving future effective tax rates sensitive to pre-tax margin recovery, realization of $247.4 million in net deferred tax assets, and tax audit or Pillar Two outcomes."
+      "why": "The record's 0.0927 rate is flattered by FICA tip credits and a tax benefit recognized on depressed pretax income (a $10.6M nine-month benefit in 2026 against $80.9M pretax income, but a $6.4M Q3 provision), so a normalized rate on recovered earnings will be higher."
      },
-     "why": "FY2025 GAAP operating income of $37.2 million (0.94% margin) was heavily depressed by $28.2 million of Bonefish Grill goodwill impairment, $45.1 million in store impairment and closure charges, and $22.8 million in severance and transformational expenses. Adjusted operating margin was 3.5% in FY2025 and 9M 2026 GAAP operating margin recovered to 3.84% ($116.0 million on $3,019.8 million revenue). Base-year net interest expense also benefited from $14.4 million of one-time interest income on the Brazil sale installment."
+     "why": "Revenue is flat (~0.1% growth in FY2025) with negative traffic offset by pricing, and the company is mid-turnaround: remodels through 2028, dividend suspended, debt paydown prioritized. The 0.9% base-year GAAP margin overstates weakness because of impairment/transformational charges, but Q3-2026 adjusted margins show the underlying business has not yet inflected. Growth and margin therefore depend on turnaround execution, and the Out West franchisee bankruptcy adds an unquantified capital event to years 1-3."
     },
-    "value_at_old_defaults": 14.331136260996029,
+    "value_at_old_defaults": 13.726395477999931,
     "values": {
-     "base": 14.626292744860237,
-     "bear": 9.431536478978904,
-     "bull": 20.787288885146793
+     "base": 10.314210384693185,
+     "bear": 6.452806504492028,
+     "bull": 14.923309181296014
     }
    }
   },
-  "situation_unclear": false,
-  "value_at_old_defaults": 14.331136260996029,
-  "value_at_old_defaults_quoted": 14.331136260996029,
-  "version": "decided.v3.1 2026-11-20 WO_NC10a"
+  "situation_unclear": true,
+  "value_at_old_defaults": 13.726395477999931,
+  "value_at_old_defaults_quoted": 13.726395477999931,
+  "version": "decided.v3.6 2026-12-17 DA3"
  },
- "equity_value": 1268586086.550496,
+ "equity_value": 779736368.2928723,
  "family": "operating",
  "far_from_price": false,
  "filed_shares": 85307000.0,
@@ -716,52 +832,62 @@
   "Bloomin\u2019 Brands agreed to provide up to $5.5 million of debtor-in-possession financing to support Out West\u2019s operations during the bankruptcy process, having received interim Bankruptcy Court approval."
  ],
  "in_code_book": false,
- "ke": 0.10492608446256019,
+ "ke": 0.11254232806480077,
  "loss_record": {
-  "cause": "one_off_charges",
-  "explanation": "While continuing operations generated positive adjusted operating and net income in both years, GAAP pretax losses in 2024 (-$58.8 million) and 2025 (-$8.2 million) were driven by $194.1 million and $102.9 million in pre-tax charges, including a $135.8 million loss on extinguishment of debt in 2024, restaurant closure and asset impairment charges, a $28.2 million Bonefish Grill goodwill impairment in 2025, and severance and transformational costs. The provided evidence does not include details for the 2020 pretax loss.",
-  "label": "the losses came from write-downs, restructuring or other charges that do not recur",
+  "cause": "financing_burden",
+  "explanation": "In the recent loss years the restaurant operations themselves were profitable before financing items \u2014 operating income was $139.8 million in 2024 and $37.2 million in 2025 \u2014 but interest expense plus the 2024 loss on extinguishment of debt pushed pretax income negative ($58.8 million loss in 2024 and $8.2 million loss in 2025).",
+  "label": "the operations earn a profit before interest; interest or other financing cost made the loss",
+  "loss_year_notes": [],
+  "loss_years_read": [
+   {
+    "accession": "0001546417-21-000023",
+    "form": "10-K",
+    "id": "L1",
+    "period": "2020-12-27"
+   }
+  ],
   "quotes": [
    {
     "id": "P3",
-    "quote": "Total adjustments, before income taxes | 102,871 | 194,133"
+    "quote": "Income from operations | 0.9 | 3.5\nLoss on extinguishment of debt | \u2014 | (3.4)\nInterest expense, net | (1.1) | (1.6)\nLoss before benefit for income taxes | (0.2) | (1.5)"
    },
    {
     "id": "P3",
-    "quote": "Loss on extinguishment of debt (2) | \u2014 | 135,797"
+    "quote": "Operating income of $37.2 million as compared to $139.8 million in 2024"
    },
    {
     "id": "P3",
-    "quote": "Goodwill impairment includes charges for the Bonefish Grill reporting unit of $28.2 million during 2025."
-   },
-   {
-    "id": "P3",
-    "quote": "Fiscal year 2025 primarily includes costs related to the closure of 21 U.S. restaurants and the decision not to renew the leases of 22 restaurants and asset impairments related to five underperforming U.S. restaurants. Fiscal year 2024 primarily includes asset impairment related to older, underperforming restaurants and other asset impairment and closure-related costs in connection with previous restaurant closures."
-   },
-   {
-    "id": "P3",
-    "quote": "Includes severance, professional fees and other costs incurred as a result of transformational and restructuring activities."
+    "quote": "Loss on extinguishment of debt during 2024 was in connection with the repurchase of $83.6 million of the outstanding convertible senior notes due in 2025"
    }
   ],
-  "version": "why_losses.v1 2026-11-18 WO_NC5"
+  "version": "why_losses.v2 2026-12-06 loss years"
  },
  "market_cap_at_publish": 921838204,
- "model": "gemini-4-hydrogen-high",
+ "model": "glm-5.3-flash",
  "news": [],
  "no_value_reason": null,
  "pending_offer": null,
  "price_at_publish": 10.75,
  "qwen_book": null,
- "rate_band_verdicts": null,
- "release_truncated": [],
- "screener_commit": "4e9e19870e72f5b82a3135d7ad09e6b546fbe735",
- "seed_base": {
-  "1000": 15.115371750444867,
-  "3000": 14.626292744860237
+ "rate_band_verdicts": {
+  "high": "AVOID",
+  "low": "WATCH"
  },
- "seeds_agree": true,
+ "reading": {
+  "date": "2026-12-03T18:04:46Z",
+  "model": "gemini-4-hydrogen-high via agy",
+  "reused": true,
+  "run_dir": "cache/m3m/runs/BLMN_20261203T180446Z_395cb39a387d_1"
+ },
+ "release_truncated": [],
+ "screener_commit": "ac08cc60ee0f634fcaa9e9d77ea3446989d68b1e",
+ "seed_base": {
+  "1000": 7.96650206077723,
+  "3000": 10.314210384693185
+ },
+ "seeds_agree": false,
  "share_unit_note": null,
- "source": "screener list refresh",
+ "source": "on request (method_changed)",
  "tasks": {
   "business_model": [
    {
@@ -2025,18 +2151,18 @@
  },
  "ticker": "BLMN",
  "under_review": null,
- "upside": 0.3761483100243652,
+ "upside": -0.15415051696764748,
  "valuation": null,
- "value_base": 14.870832247652551,
- "value_bear": 9.38338964193389,
- "value_bull": 21.178405253895157,
+ "value_base": 9.140356222735207,
+ "value_bear": 5.988402653049205,
+ "value_bull": 13.171653342004998,
  "value_per_filed_share": {
-  "base": 14.870832247652551,
-  "bear": 9.38338964193389,
-  "bull": 21.178405253895157
+  "base": 9.140356222735207,
+  "bear": 5.988402653049205,
+  "bull": 13.171653342004998
  },
  "valued": true,
- "verdict": "BUY",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return +13.2 points a year against the required return over 3 years"
+ "verdict": "AVOID",
+ "verdict_depends_on_rate": true,
+ "verdict_reason": "expected return -5.0 points a year against the required return over 3 years"
 }
