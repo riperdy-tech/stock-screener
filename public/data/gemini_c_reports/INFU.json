@@ -1,39 +1,75 @@
 {
- "alpha_pts": -14.648891330271086,
+ "alpha_pts": -21.551295486750575,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-11-09T21:32:28.000Z",
   "accepted_utc": "2026-11-10T02:32:28Z",
   "accession": "0001628280-26-072256",
-  "decision_time": "2026-12-08T03:52:21Z",
+  "decision_time": "2026-12-19T02:23:19Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
  "claims": 66,
  "claims_supported": 64,
- "date": "2026-12-08T03:52:21Z",
+ "date": "2026-12-19T02:23:19Z",
  "decided": {
   "flags": [
    "run 1000: base_year_not_representative",
-   "run 1000: tax_rate_representative_no: The 37.6% 2025 rate was inflated by permanent differences, and the 2026 nine-month rate was about 25% (2,428 on 9,832 of pretax income), so a long-run rate near the mid-to-high 20s is more likely.",
-   "run 1000: quotes_verified: 12 of 12",
-   "run 1000: share_count_change_unexplained: shares 21,097,323 to 20,033,488 (-1,063,835); issuing and buying back at 15.20 (half to double) explains -475,921 to -118,980",
+   "run 1000: quotes_verified: 21 of 21",
+   "run 1000: share_count_change_unexplained: shares 21,097,323 to 20,033,488 (-1,063,835); issuing and buying back at 15.31 (half to double) explains -472,502 to -118,125",
+   "run 1000: buybacks_paid_read_figure_failed_its_check_dropped",
    "run 1000: special_distributions_not_filed_taken_as_0",
    "run 1000: disposals_received_not_filed_taken_as_0",
    "run 1000: shares_from_latest_interim",
-   "run 3000: base_year_not_representative",
-   "run 3000: tax_rate_representative_no: The 37.6% base-year rate was inflated by permanent differences, and the nine-month 2026 provision of 2,428 on pretax income of 9,832 is about 25%.",
-   "run 3000: confidence_low",
-   "run 3000: quotes_verified: 12 of 12",
-   "run 3000: share_count_change_unexplained: shares 21,097,323 to 20,033,488 (-1,063,835); issuing and buying back at 15.20 (half to double) explains -475,921 to -118,980",
+   "run 3000: tax_rate_representative_no: The 37.6% recorded for 2025 sits between 54% in 2024 and the 24.7% actually running in the first nine months of 2026 ($2,428 provision on $9,832 pretax), because equity-compensation permanent differences and state/foreign taxes swing the rate, so the base-year rate is likely on the high side of what persists.",
+   "run 3000: quotes_verified: 19 of 19",
+   "run 3000: share_count_change_unexplained: shares 21,097,323 to 20,033,488 (-1,063,835); issuing and buying back at 15.31 (half to double) explains -472,502 to -118,125",
    "run 3000: special_distributions_not_filed_taken_as_0",
    "run 3000: disposals_received_not_filed_taken_as_0",
    "run 3000: shares_from_latest_interim"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "year 1 growth 0.0093 and margin 0.0969, margin 0.0578 (persist), growth 0.0375, terminal RONIC 0.0723 (equity return r 0.0823), F 10",
-  "run_gap": 0.05752458029363672,
+  "old_defaults_inputs": "year 1 growth 0.0093 and margin 0.0969, margin 0.0578 (persist), growth 0.0375, terminal RONIC 0.0793 (equity return r 0.0914), F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 0.7458826438514069,
+    "beta_se": 0.06068629329602683,
+    "beta_used": 0.7434142569597517,
+    "beta_used_unclamped": 0.7434142569597517,
+    "days": 1260,
+    "first_day": "2021-12-07",
+    "last_day": "2026-12-14",
+    "sector_loading": 0.67639,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "INFU",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9644798822601529,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.09140539348677044,
+   "loading_adjusted": 0.67639,
+   "rf": 0.049,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.11136988512978341,
+   "ke_low": 0.07144090184375748,
+   "values_high": {
+    "base": 6.13148354271589,
+    "bear": 4.90552114813541,
+    "bull": 7.700681473316114
+   },
+   "values_low": {
+    "base": 10.674160881477661,
+    "bear": 7.463795040211025,
+    "bull": 15.632763144971868
+   }
+  },
+  "run_gap": 0.16841135335025645,
   "runs": {
    "1000": {
     "adjustments": {
@@ -58,7 +94,6 @@
         "end": "2026-09-30",
         "filed": "2026-11-09",
         "form": "10-Q",
-        "read_amount": 4963000.0,
         "source": "xbrl",
         "start": "2026-01-01",
         "tag": "us-gaap:PaymentsForRepurchaseOfCommonStock"
@@ -85,26 +120,27 @@
        }
       },
       "flags": [
-       "share_count_change_unexplained: shares 21,097,323 to 20,033,488 (-1,063,835); issuing and buying back at 15.20 (half to double) explains -475,921 to -118,980"
+       "share_count_change_unexplained: shares 21,097,323 to 20,033,488 (-1,063,835); issuing and buying back at 15.31 (half to double) explains -472,502 to -118,125"
       ],
       "gross_events": 6309000.0,
       "interim_end": "2026-09-30",
-      "market_cap": 304509001.0,
+      "market_cap": 306712727.0,
       "net_effect_on_excess_cash": -3617000.0,
       "shares": {
        "after": 20033488.0,
        "before": 21097323.0,
        "change": -1063835.0,
        "explained_range": [
-        -475921.052631579,
-        -118980.26315789475
+        -472501.63291966036,
+        -118125.40822991509
        ],
        "interim": 20033488.0,
-       "price_used": 15.2,
+       "price_used": 15.31,
        "replaced": true,
        "source": "xbrl"
       },
       "stamps": [
+       "buybacks_paid_read_figure_failed_its_check_dropped",
        "special_distributions_not_filed_taken_as_0",
        "disposals_received_not_filed_taken_as_0",
        "shares_from_latest_interim"
@@ -120,6 +156,7 @@
      "one_offs_charge": 0,
      "one_offs_gain": 0,
      "stamps": [
+      "buybacks_paid_read_figure_failed_its_check_dropped",
       "special_distributions_not_filed_taken_as_0",
       "disposals_received_not_filed_taken_as_0",
       "shares_from_latest_interim"
@@ -133,59 +170,97 @@
     "diagnostics": {
      "da_rule": "pooled",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 184513328.8095998,
-     "seam_ratio": 0.9883942163798654,
-     "tv_share": 0.4369110248803123,
-     "wedge_rate_5": -0.03573538169746726
+     "equity_value": 153906087.01556763,
+     "seam_ratio": 0.9956477850484335,
+     "tv_share": 0.3305801326664161,
+     "wedge_rate_5": -0.03345136398012161
     },
     "flags": [
      "base_year_not_representative",
-     "tax_rate_representative_no: The 37.6% 2025 rate was inflated by permanent differences, and the 2026 nine-month rate was about 25% (2,428 on 9,832 of pretax income), so a long-run rate near the mid-to-high 20s is more likely.",
-     "quotes_verified: 12 of 12",
-     "share_count_change_unexplained: shares 21,097,323 to 20,033,488 (-1,063,835); issuing and buying back at 15.20 (half to double) explains -475,921 to -118,980",
+     "quotes_verified: 21 of 21",
+     "share_count_change_unexplained: shares 21,097,323 to 20,033,488 (-1,063,835); issuing and buying back at 15.31 (half to double) explains -472,502 to -118,125",
+     "buybacks_paid_read_figure_failed_its_check_dropped",
      "special_distributions_not_filed_taken_as_0",
      "disposals_received_not_filed_taken_as_0",
      "shares_from_latest_interim"
     ],
     "inputs": {
      "capex_to_revenue": 0.07,
-     "fade_years": 8,
-     "long_run_op_margin": 0.11,
+     "fade_years": 10,
+     "long_run_op_margin": 0.105,
      "op_margin": [
-      0.095,
+      0.1,
       0.105,
+      0.108,
       0.11,
-      0.113,
-      0.115
+      0.112
      ],
-     "return_on_new_investment_long_run": 0.1,
+     "return_on_new_investment_long_run": 0.11,
      "rev_growth": [
-      0.023,
-      0.07,
-      0.065,
+      0.015,
       0.055,
-      0.045
+      0.05,
+      0.045,
+      0.04
      ],
      "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "year 1 growth 0.0093 and margin 0.0969, margin 0.0578 (persist), growth 0.0375, terminal RONIC 0.0723 (equity return r 0.0823), F 10",
+    "old_defaults_inputs": "year 1 growth 0.0093 and margin 0.0969, margin 0.0578 (persist), growth 0.0375, terminal RONIC 0.0793 (equity return r 0.0914), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 2,
      "kept": 64
     },
     "ranges": {
      "long_run_op_margin": [
-      0.09,
-      0.13
+      0.085,
+      0.125
      ],
      "rev_growth_y3": [
       0.03,
-      0.09
+      0.075
      ],
      "terminal_growth": [
       0.02,
-      0.04
+      0.0375
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.7458826438514069,
+      "beta_se": 0.06068629329602683,
+      "beta_used": 0.7434142569597517,
+      "beta_used_unclamped": 0.7434142569597517,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.67639,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "INFU",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9644798822601529,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.09140539348677044,
+     "loading_adjusted": 0.67639,
+     "rf": 0.049,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.11136988512978341,
+     "ke_low": 0.07144090184375748,
+     "values_high": {
+      "base": 6.674674453916243,
+      "bear": 5.470157026788546,
+      "bull": 8.459153135514043
+     },
+     "values_low": {
+      "base": 11.496918405233135,
+      "bear": 8.313470129392602,
+      "bull": 16.806292305319644
+     }
     },
     "reasons": {
      "capex_to_revenue": {
@@ -196,35 +271,43 @@
        },
        {
         "id": "F3",
-        "quote": "Depreciation | 9,001 | 9,236"
+        "quote": "Purchase of property and equipment | (321) | (427)"
+       },
+       {
+        "id": "P6",
+        "quote": "Capital expenditures during the nine-month period of 2026 included purchases of medical devices totaling $8.7 million, which was $3.4 million, or 63%, higher than the amount purchased during the same prior year period mainly due to normal variations in the timing of purchases of medical equipment used to replace devices taken out of service or to support new customer growth."
        }
       ],
-      "quotes_given": 2,
-      "why": "The filed-record ratio of 0.0075 appears to omit pump purchases. Medical equipment purchases are about 8% of revenue (8,712 on 108,206) before sale proceeds, against depreciation of about 9% of revenue, so a fleet growing at 4-7% needs about 7% net of proceeds. 2026 purchases may include timing effects."
+      "quotes_given": 3,
+      "why": "7% of revenue: the FILED RECORD's pooled 0.0075 capex ratio captures only the property-and-equipment line and misses the rental fleet, which is the real capital base; the 9M-2026 statement shows $8,712 thousand of medical-equipment purchases plus $321 thousand of property and equipment (an 8.3% nine-month run-rate), which management partly attributes to purchase timing, so 7% funds both fleet replacement and the 4-5.5% growth I assume."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P6",
-        "quote": "pro-forma net revenue growth is estimated to be between 6% and 8% for 2026"
+        "id": "P1",
+        "quote": "Current barriers to entry for potential competitors are created by our: (i) growing number of third-party payer networks under contract, which included nearly 840 third-party payer networks as of December 31, 2025;"
        }
       ],
       "quotes_given": 1,
-      "why": "The restructuring and ERP gains arrive within a few years, and growth then fades from about 4.5% toward 3%, so a moderate 8-year fade fits."
+      "why": "10 years: long enough for the current barriers \u2014 nearly 840 contracted payer networks, a large rentable fleet and seven locations \u2014 to either endure or erode through a full reimbursement-policy cycle, so the fade from 4% growth and 11.2% margin to the long-run 3% and 10.5% is gradual rather than a step."
      },
      "long_run_op_margin": {
       "quotes": [
        {
-        "id": "P6",
-        "quote": "Adjusted EBITDA margin (non-GAAP) to be in the low-to-mid 20% range"
+        "id": "REC",
+        "quote": "2014-12-31 | $66.5 million | 0.0675 | 0.1403"
        },
        {
         "id": "REC",
-        "quote": "2014-12-31 | $66.5 million | 0.0675 | 0.1403"
+        "quote": "2017-12-31 | $71.1 million | 0.0082 | -0.0536"
+       },
+       {
+        "id": "P2",
+        "quote": "While we monitor reimbursement levels to identify specific payer reimbursement rates that have eroded and renegotiate such rates, we may not be able to maintain or improve overall reimbursement levels, thereby compromising the adequacy of the predicted customer concessions."
        }
       ],
-      "quotes_given": 2,
-      "why": "Adjusted EBITDA margin in the low-to-mid 20s, less depreciation of about 8-9% of revenue and stock compensation of about 3%, implies a GAAP operating margin of about 10-12%. This is below the 14% reached in 2014, because reimbursement is frozen or indexed to CMS rates and the mix is moving to lower-margin wound care."
+      "quotes_given": 3,
+      "why": "10.5%: above the 8.31% of 2025 because the GE exit, the completed ERP go-live and wound-care scale are structural, but below Year 5's 11.2% because this company's margin history is violent \u2014 a 14.0% operating margin in 2014 collapsed to negative by 2017 \u2014 and only part of any margin gap versus the 5-year median tends to persist. Payer rates that erode and are not fully renegotiated are the standing mechanism for reversion."
      },
      "op_margin": {
       "quotes": [
@@ -233,91 +316,124 @@
         "quote": "Operating income | 4,746 | 3,811 | 10,488 | 8,206"
        },
        {
-        "id": "REC",
-        "quote": "2025-12-31 | $143.4 million | 0.0636 | 0.0831"
+        "id": "P3",
+        "quote": "Additionally, the amount for 2025 included a one-time accrued severance expense of $1.0 million for the Company's outgoing CEO, which was substantially in accordance with his employment agreement."
+       },
+       {
+        "id": "P6",
+        "quote": "Adjusted EBITDA margin was 24.9%, an increase of 2.1% vs. prior year."
+       },
+       {
+        "id": "P6",
+        "quote": "project expenses have and are expected to continue to taper down during future quarterly periods"
        }
       ],
-      "quotes_given": 2,
-      "why": "Nine-month operating income of 10,488 on revenue of 108,206 is 9.7%, and Q3 was 12.6%. Savings from the GE restructuring and lower ERP spend support a gradual rise from a 9.5% full-year 2026, but Wound Care dilution, wage and healthcare cost inflation, and a non-repeating bonus accrual reduction cap it. Year 1 is set below the nine-month rate because Q4 carries the new workflow-automation spending and the ERP-related billing disruption."
+      "quotes_given": 4,
+      "why": "On the FILED RECORD basis (operating income/revenue) the 9M-2026 margin is 9.69% (10,488 on 108,206) versus 8.31% for 2025, and Q3-2026 ran 12.63%, so Year 1 at 10.0% reflects the actual nine months plus a Q4 like Q4-2025's 10.25%. I improve only gradually to 11.2% by Year 5 as ERP project costs taper after the March 1, 2026 go-live and the 2025 severance does not repeat, while wound-care mix and wage/healthcare inflation push back; guidance of Adjusted EBITDA margins in the low-to-mid 20% range nets to roughly 10-12% GAAP operating margin once ~8.8% D&A, ~3.4% stock compensation and ~0.4% equipment reserves are counted as real costs."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Base year: return on tangible capital 0.1122"
+        "quote": "Base year: return on tangible capital 0.1122; tax rate 0.3762; total debt $19.6 million; cash counted as excess $3.2 million; net debt (debt less that cash) $16.4 million."
        },
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0723."
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0793."
+       },
+       {
+        "id": "P3",
+        "quote": "The unfavorable gross margin mix was mainly related to the increase in revenue related to wound care treatments, which is a lower gross margin but less capital intensive business than other Patient Services revenue categories."
+       },
+       {
+        "id": "F3",
+        "quote": "Accounts receivable | (8,159) | (2,167)"
        }
       ],
-      "quotes_given": 2,
-      "why": "The base-year return on tangible capital is 11.2% against a break-even of 7.2%. The business is an owned pump fleet with direct payer billing, so new investment should earn a little below the current return as growth shifts to lower-margin wound care."
+      "quotes_given": 4,
+      "why": "11%: the base-year after-tax return on tangible capital was 11.22% and growth adds no value below 7.93%, so incremental fleet plus the less capital intensive wound-care lines should earn around the corporate average; I stay close to the current ROC rather than above it because payer billing absorbs working capital \u2014 receivables rose $8.2 million in nine months."
      },
      "rev_growth": {
       "quotes": [
        {
-        "id": "P6",
-        "quote": "pro-forma net revenue growth is estimated to be between 6% and 8% for 2026"
+        "id": "F2",
+        "quote": "Net revenues | $ 37,589 | $ 36,488 | $ 108,206 | $ 107,206"
+       },
+       {
+        "id": "P3",
+        "quote": "During 2025, we restructured our biomedical services contract with GE Healthcare and, consequently, we are starting 2026 at a reduced revenue volume of $7.1 million, or 5.5% annually."
        },
        {
         "id": "P6",
-        "quote": "we started 2026 at a reduced revenue volume of $7.1 million for the full year"
+        "quote": "After adjusting for the impact of the GE Healthcare contract restructuring, we continue to expect pro-forma revenue growth of 6% to 8% for 2026 and Adjusted EBITDA margins in the low-to-mid 20% range."
+       },
+       {
+        "id": "P6",
+        "quote": "Pro-forma growth has accelerated each quarter this year, up from 1.7% in the first quarter and 7.5% in the second quarter."
        }
       ],
-      "quotes_given": 2,
-      "why": "Year 1 reported growth is held down by the $7.1 million GE contract reduction, which is about 5% of revenue, so 2026 lands near 2% even on the 6-8% pro-forma guidance. After 2026 the drag is gone, and growth runs near 7% on Oncology and Wound Care, then fades toward the mid-single digits. Wound Care's 112% Q3 jump comes off an easy comparison and is unlikely to last."
+      "quotes_given": 4,
+      "why": "Year 1 is FY2026 and is effectively in hand: nine-month net revenues of $108,206 versus $107,206 are +1.0%, and the reaffirmed guidance of 6-8% pro-forma growth translates to only ~1-2% reported growth because 2026 absorbs the full $7.1 million GE Healthcare volume reduction. From Year 2 the GE headwind laps, so I run 5.5% fading to 4.0%, between the 6.4-7.2% reported growth of 2024-2025 and the accelerating pro-forma trend (1.7%, 7.5%, 10.2% through 2026), trimmed for the chance that the 112% Q3 Wound Care surge was largely a launch comparison."
      },
      "terminal_growth": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "long-run nominal growth anchor g_anchor 0.0375"
+        "id": "P1",
+        "quote": "Colorectal cancer is the third most prevalent form of cancer in the U.S., according to the American Cancer Society, and the standard of care for the treatment of colorectal cancer relies upon continuous chemotherapy infusions delivered via ambulatory infusion pumps."
+       },
+       {
+        "id": "P2",
+        "quote": "Our contracts for reimbursement with third-party payers are often for a term of one year, with automatic one-year renewals, unless we or the contracted payer elect not to renew."
        }
       ],
-      "quotes_given": 1,
-      "why": "Oncology infusion is a mature standard-of-care niche with oral-alternative risk, but the company adds adjacent therapies through its payer network. Long-run growth is set a little below the nominal anchor."
+      "quotes_given": 2,
+      "why": "3.0%, just under the 3.75% anchor: continuous infusion is the standard of care for colorectal cancer and the therapy set keeps widening (NPWT, compression devices, pain management), but the payer book is a rolling set of one-year evergreen contracts and oral-therapy substitution is a named tail risk, so I do not underwrite anchor-level growth in perpetuity."
      }
     },
     "risks": [
      {
-      "bear_value": 0.03,
+      "bear_value": 0.02,
       "input_hit": "rev_growth",
-      "risk": "Reimbursement cuts or payer changes, or a shift of colorectal treatment to oral drugs, reduce Oncology volume and pricing"
+      "risk": "Third-party reimbursement cuts or losses among the one-year evergreen payer contracts, or substitution of oral regimens for continuous infusion, cut oncology volumes and price."
+     },
+     {
+      "bear_value": 0.085,
+      "input_hit": "op_margin",
+      "risk": "The postponed Q3 earnings release, which the company attributed to needing additional time to complete its quarter-end financial reporting process, plus ERP billing disruptions (~$5.0 million of temporary working-capital pressure) point to control weakness; remediation costs, bad-debt accruals and delayed collections drag margins and cash conversion."
      },
      {
       "bear_value": 0.08,
       "input_hit": "long_run_op_margin",
-      "risk": "Wound Care dilution and wage and healthcare inflation keep margins near the 2025 level, and the ERP-related billing and reporting problems persist"
+      "risk": "Margin gains reverse: wage and healthcare-cost inflation, wound-care mix dilution (Patient Services gross margin down 3.3 points to 61.5%) and normalization of the Q3-2026 bonus-accrual reduction."
      },
      {
-      "bear_value": 0.085,
-      "input_hit": "capex_to_revenue",
-      "risk": "Fleet replacement needs are higher than expected, or ERP-related receivables are not fully collected, lowering free cash flow"
+      "bear_value": 0.03,
+      "input_hit": "rev_growth",
+      "risk": "One major supplier for new electronic infusion pumps; a supply disruption or pump end-of-life stalls the rental fleet and growth."
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.09,
+      "long_run_op_margin": 0.085,
       "rev_growth": [
-       -0.012000000000000004,
-       0.035,
+       -0.0050000000000000044,
+       0.034999999999999996,
        0.03,
-       0.019999999999999997,
-       0.009999999999999995
+       0.024999999999999994,
+       0.019999999999999997
       ],
       "terminal_growth": 0.02
      },
      "bull": {
-      "long_run_op_margin": 0.13,
+      "long_run_op_margin": 0.125,
       "rev_growth": [
-       0.047999999999999994,
-       0.095,
-       0.09,
+       0.039999999999999994,
        0.07999999999999999,
-       0.06999999999999999
+       0.075,
+       0.06999999999999999,
+       0.065
       ],
-      "terminal_growth": 0.04
+      "terminal_growth": 0.0375
      }
     },
     "situation": {
@@ -325,20 +441,20 @@
      "cyclical": "no",
      "debt_level_representative": {
       "answer": "yes",
-      "why": "Debt of about $19.6 million is a small revolver draw, about 0.32x net debt to Adjusted EBITDA and essentially unchanged at $19.7 million at the latest balance sheet, with a $75.0 million facility maturing in 2030."
+      "why": "Net debt fell to $10.6 million (0.32x trailing Adjusted EBITDA) against a 3.50x covenant ceiling, with the $75.0 million revolver maturing July 15, 2030, so this low-leverage level is a sustainable steady state."
      },
-     "margin_position": "The 2025 operating margin of 8.3% is low against the 2014 peak of 14%. The 2026 margin is higher, at 9.7% for nine months and 12.6% in Q3, because the restructured GE Healthcare biomedical contract cut costs by more than it cut revenue, and ERP project spending is falling. Wound Care growth dilutes Patient Services gross margin, which limits further gains.",
+     "margin_position": "The 8.31% base-year GAAP operating margin is below the current run-rate: 2025 absorbed a one-time $1.0 million CEO severance accrual and peak ERP implementation spend, and from 2026 the GE Healthcare restructuring removes low-margin biomedical revenue while cutting related costs by more. From here the path is a tug-of-war \u2014 GE savings, the completed ERP go-live and wound-care scale lift margin, while lower-margin wound-care mix and wage/healthcare inflation pull it back.",
      "tax_rate_representative": {
-      "answer": "no",
-      "why": "The 37.6% 2025 rate was inflated by permanent differences, and the 2026 nine-month rate was about 25% (2,428 on 9,832 of pretax income), so a long-run rate near the mid-to-high 20s is more likely."
+      "answer": "unclear",
+      "why": "The base-year effective rate was 37.6% but the 9M-2026 rate runs near 25% (2,428 of provision on 9,832 of pre-tax income), and the 10-K attributes deviations from statutory to state, local and foreign taxes plus permanent differences, so whether ~37.6% is repeatable is genuinely uncertain."
      },
-     "why": "2025 includes a $1.0 million outgoing-CEO severance and heavy ERP project spend, and it carries the full GE volume that was later cut by $7.1 million. 2026 is already running at a higher margin and a different revenue mix. Year 1 reported growth is therefore held low, near 2%, by the GE drag, even though management guides to 6-8% pro-forma."
+     "why": "FY2025's margin is depressed roughly 2 points by identifiable non-recurring operating costs, and FY2026's reported growth bridge is distorted by the $7.1 million GE Healthcare reduction, so neither the 8.31% margin nor the ~1.5% Year-1 growth should be extrapolated raw; I build Year 1 from the 9M-2026 actuals (9.69% margin, +1.0% revenue). Demand is utilization-driven \u2014 cancer-treatment volumes and payer collections \u2014 not macro-cyclical, and revenue grew every year from 2019 through 2025. The 2016-2018 margin collapse is why I fade the margin in perpetuity rather than extrapolate the 2026 exit rate."
     },
-    "value_at_old_defaults": 7.320158077772953,
+    "value_at_old_defaults": 6.871441777312253,
     "values": {
-     "base": 9.897506584477256,
-     "bear": 6.952448879831569,
-     "bull": 13.686775696960758
+     "base": 8.339067124269693,
+     "bear": 6.5281419116105495,
+     "bull": 11.12269609665155
     }
    },
    "3000": {
@@ -375,7 +491,7 @@
        },
        "shares_issued_proceeds": {
         "amount": 1346000.0,
-        "printed": 1346,
+        "printed": "1346",
         "quotes": [
          {
           "id": "F3",
@@ -391,22 +507,22 @@
        }
       },
       "flags": [
-       "share_count_change_unexplained: shares 21,097,323 to 20,033,488 (-1,063,835); issuing and buying back at 15.20 (half to double) explains -475,921 to -118,980"
+       "share_count_change_unexplained: shares 21,097,323 to 20,033,488 (-1,063,835); issuing and buying back at 15.31 (half to double) explains -472,502 to -118,125"
       ],
       "gross_events": 6309000.0,
       "interim_end": "2026-09-30",
-      "market_cap": 304509001.0,
+      "market_cap": 306712727.0,
       "net_effect_on_excess_cash": -3617000.0,
       "shares": {
        "after": 20033488.0,
        "before": 21097323.0,
        "change": -1063835.0,
        "explained_range": [
-        -475921.052631579,
-        -118980.26315789475
+        -472501.63291966036,
+        -118125.40822991509
        ],
        "interim": 20033488.0,
-       "price_used": 15.2,
+       "price_used": 15.31,
        "replaced": true,
        "source": "xbrl"
       },
@@ -435,64 +551,100 @@
      "x0_after": 7120128.042086675,
      "x0_before": 7120128.042086675
     },
-    "confidence": "low",
+    "confidence": "medium",
     "diagnostics": {
      "da_rule": "pooled",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 174218404.0961156,
-     "seam_ratio": 0.9961555734019951,
-     "tv_share": 0.44371574951245507,
-     "wedge_rate_5": -0.03263229591273084
+     "equity_value": 130061132.89262488,
+     "seam_ratio": 0.9632686560696002,
+     "tv_share": 0.47753504902777766,
+     "wedge_rate_5": -0.020944444246036475
     },
     "flags": [
-     "base_year_not_representative",
-     "tax_rate_representative_no: The 37.6% base-year rate was inflated by permanent differences, and the nine-month 2026 provision of 2,428 on pretax income of 9,832 is about 25%.",
-     "confidence_low",
-     "quotes_verified: 12 of 12",
-     "share_count_change_unexplained: shares 21,097,323 to 20,033,488 (-1,063,835); issuing and buying back at 15.20 (half to double) explains -475,921 to -118,980",
+     "tax_rate_representative_no: The 37.6% recorded for 2025 sits between 54% in 2024 and the 24.7% actually running in the first nine months of 2026 ($2,428 provision on $9,832 pretax), because equity-compensation permanent differences and state/foreign taxes swing the rate, so the base-year rate is likely on the high side of what persists.",
+     "quotes_verified: 19 of 19",
+     "share_count_change_unexplained: shares 21,097,323 to 20,033,488 (-1,063,835); issuing and buying back at 15.31 (half to double) explains -472,502 to -118,125",
      "special_distributions_not_filed_taken_as_0",
      "disposals_received_not_filed_taken_as_0",
      "shares_from_latest_interim"
     ],
     "inputs": {
-     "capex_to_revenue": 0.075,
-     "fade_years": 8,
+     "capex_to_revenue": 0.085,
+     "fade_years": 5,
      "long_run_op_margin": 0.105,
      "op_margin": [
-      0.098,
+      0.1,
       0.105,
-      0.108,
+      0.11,
       0.11,
       0.11
      ],
-     "return_on_new_investment_long_run": 0.1,
+     "return_on_new_investment_long_run": 0.09,
      "rev_growth": [
       0.02,
-      0.065,
       0.06,
-      0.055,
-      0.05
+      0.05,
+      0.045,
+      0.04
      ],
      "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "year 1 growth 0.0093 and margin 0.0969, margin 0.0578 (persist), growth 0.0375, terminal RONIC 0.0723 (equity return r 0.0823), F 10",
+    "old_defaults_inputs": "year 1 growth 0.0093 and margin 0.0969, margin 0.0578 (persist), growth 0.0375, terminal RONIC 0.0793 (equity return r 0.0914), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 2,
      "kept": 64
     },
     "ranges": {
      "long_run_op_margin": [
-      0.085,
-      0.125
+      0.075,
+      0.13
      ],
      "rev_growth_y3": [
       0.03,
-      0.085
+      0.07
      ],
      "terminal_growth": [
       0.02,
-      0.0375
+      0.04
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.7458826438514069,
+      "beta_se": 0.06068629329602683,
+      "beta_used": 0.7434142569597517,
+      "beta_used_unclamped": 0.7434142569597517,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.67639,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "INFU",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9644798822601529,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.09140539348677044,
+     "loading_adjusted": 0.67639,
+     "rf": 0.049,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.11136988512978341,
+     "ke_low": 0.07144090184375748,
+     "values_high": {
+      "base": 5.588292631515538,
+      "bear": 4.340885269482275,
+      "bull": 6.942209811118184
+     },
+     "values_low": {
+      "base": 9.851403357722187,
+      "bear": 6.614119951029447,
+      "bull": 14.45923398462409
+     }
     },
     "reasons": {
      "capex_to_revenue": {
@@ -502,36 +654,48 @@
         "quote": "Purchase of medical equipment | (8,712) | (5,341)"
        },
        {
+        "id": "F3",
+        "quote": "Purchase of property and equipment | (321) | (427)"
+       },
+       {
         "id": "REC",
-        "quote": "depreciation (without amortization of acquired intangibles) / revenue 0.0919"
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0075; depreciation (without amortization of acquired intangibles) / revenue 0.0919."
+       },
+       {
+        "id": "P6",
+        "quote": "Capital expenditures during the nine-month period of 2026 included purchases of medical devices totaling $8.7 million, which was $3.4 million, or 63%, higher than the amount purchased during the same prior year period mainly due to normal variations in the timing of purchases of medical equipment used to replace devices taken out of service or to support new customer growth."
        }
       ],
-      "quotes_given": 2,
-      "why": "The filed capex ratio of 0.0075 appears to exclude the pump fleet. Medical equipment purchases are about $8.7 million for nine months, or roughly 8% of revenue. They are partly offset by sale proceeds and roughly match depreciation at 9.2% of revenue, so I use 7.5%."
+      "quotes_given": 4,
+      "why": "The pooled 0.0075 in the FILED RECORD captures only the property-and-equipment line, but this rental-fleet business also buys medical equipment every year - $8,712 plus $321 in the first nine months of 2026, about 8.35% of revenue - so I hold 8.5%, near fleet depreciation of roughly 9% of revenue, to sustain and modestly grow the fleet; management attributes the 63% jump partly to timing but also to supporting new customer growth."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P2",
-        "quote": "The industry in which we operate is intensely competitive and ever-changing."
+        "id": "P6",
+        "quote": "project expenses have and are expected to continue to taper down during future quarterly periods"
        }
       ],
       "quotes_given": 1,
-      "why": "Growth and margin fade over 8 years. Competition is intense and payer contracts are evergreen, but the payer network and fleet offer some protection."
+      "why": "Five years lets the ERP taper, the GE transition and the wound-care ramp settle into the steady state, consistent with management's statement that project expenses continue to taper over coming quarterly periods."
      },
      "long_run_op_margin": {
       "quotes": [
        {
         "id": "P6",
-        "quote": "to be in the low-to-mid 20% range"
+        "quote": "After adjusting for the impact of the GE Healthcare contract restructuring, we continue to expect pro-forma revenue growth of 6% to 8% for 2026 and Adjusted EBITDA margins in the low-to-mid 20% range."
        },
        {
-        "id": "F3",
-        "quote": "Depreciation | 9,001 | 9,236"
+        "id": "P6",
+        "quote": "Stock compensation costs | 1,244 | 1,322 | 3,719 | 3,091"
+       },
+       {
+        "id": "REC",
+        "quote": "2022-12-31 | $109.9 million | 0.0736 | 0.0150"
        }
       ],
-      "quotes_given": 2,
-      "why": "Management guides Adjusted EBITDA margin to the low-to-mid 20s. Depreciation of about 9% of revenue and stock compensation of about 3% are real costs, which implies a GAAP operating margin of roughly 10-11%. I hold it near the middle, below the Q3 peak, because the reimbursement and competitive risks are not diversified away."
+      "quotes_given": 3,
+      "why": "Management's low-to-mid-20s Adjusted EBITDA margin guidance less depreciation near 9% of revenue and stock compensation near 3.3% of revenue implies a GAAP operating margin near 11%; I set 10.5% to haircut for reimbursement pressure and the company's own 1.5-3.3% margins as recently as 2021-2023."
      },
      "op_margin": {
       "quotes": [
@@ -540,121 +704,147 @@
         "quote": "Operating income | 4,746 | 3,811 | 10,488 | 8,206"
        },
        {
-        "id": "REC",
-        "quote": "2025-12-31 | $143.4 million | 0.0636 | 0.0831"
+        "id": "P3",
+        "quote": "This was a necessary change that will have an immediate favorable impact on our reported earnings and cash flows since we also expect an even larger reduction in our expenses."
+       },
+       {
+        "id": "P6",
+        "quote": "The decrease in gross margin reflected an unfavorable product mix change toward lower gross margin revenue categories."
        }
       ],
-      "quotes_given": 2,
-      "why": "The nine-month operating margin of about 9.7% is already above FY2025's 8.3%, and year 1 is set near 10%. After that I allow only gradual gains, because Wound Care mix dilution and wage and healthcare inflation partly offset the lower ERP spend."
+      "quotes_given": 3,
+      "why": "Nine-month 2026 operating income of 10,488 on revenue of 108,206 is a 9.7% margin with Q4 seasonally stronger (Q4 2025 ran ~10.3%), so year 1 is ~10%; margins rise to ~11% because the GE restructuring cut expenses more than revenue and ERP project costs taper, capped by the unfavorable mix shift to lower-margin wound-care revenue and wage/healthcare inflation."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Base year: return on tangible capital 0.1122"
+        "quote": "Base year: return on tangible capital 0.1122; tax rate 0.3762; total debt $19.6 million; cash counted as excess $3.2 million; net debt (debt less that cash) $16.4 million."
        },
        {
-        "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0723."
+        "id": "P3",
+        "quote": "The unfavorable gross margin mix was mainly related to the increase in revenue related to wound care treatments, which is a lower gross margin but less capital intensive business than other Patient Services revenue categories."
        }
       ],
       "quotes_given": 2,
-      "why": "Base-year return on tangible capital is 11.2% against a 7.2% breakeven. I assume new fleet and Wound Care investment earns a bit less than that, so growth adds modest value."
+      "why": "The base year earns 0.1122 on tangible capital and growth adds no value below 0.0793; because the new growth engines (wound care, compression therapy) are lower-gross-margin but less capital-intensive than pump rentals, I set 0.09, between the fleet's current return and break-even."
      },
      "rev_growth": {
       "quotes": [
        {
-        "id": "P6",
-        "quote": "pro-forma net revenue growth is estimated to be between 6% and 8% for 2026"
+        "id": "P3",
+        "quote": "During 2025, we restructured our biomedical services contract with GE Healthcare and, consequently, we are starting 2026 at a reduced revenue volume of $7.1 million, or 5.5% annually."
        },
        {
         "id": "P6",
-        "quote": "we started 2026 at a reduced revenue volume of $7.1 million for the full year"
+        "quote": "After adjusting for the impact of the GE Healthcare contract restructuring, we continue to expect pro-forma revenue growth of 6% to 8% for 2026 and Adjusted EBITDA margins in the low-to-mid 20% range."
+       },
+       {
+        "id": "P6",
+        "quote": "Wound Care revenue increased $2.0 million, or 112%, compared to the prior-year period, including approximately $1.6 million of growth from our compression therapy product lines focused on lymphedema treatment."
+       },
+       {
+        "id": "P6",
+        "quote": "Pro-forma growth has accelerated each quarter this year, up from 1.7% in the first quarter and 7.5% in the second quarter."
        }
       ],
-      "quotes_given": 2,
-      "why": "Year 1 is held to about 2% reported growth because the restructured GE contract removes $7.1 million of revenue. From year 2 growth follows management's 6-8% pro-forma guidance, led by Patient Services, and fades as the Wound Care comparison gets harder."
+      "quotes_given": 4,
+      "why": "Year 1 is ~2% reported growth because the GE Healthcare restructuring starts 2026 at a reduced revenue volume of $7.1 million (about 5% of 2025 revenue) even though management reaffirmed 6-8% pro-forma growth; years 2-5 fade from 6% to 4% as the 112% wound-care surge from two new compression suppliers laps launch-year comparisons while oncology compounds near its recent 7.2%, and pro-forma growth accelerated through 2026 (1.7%, 7.5%, then 10.2%)."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "long-run nominal growth anchor g_anchor 0.0375"
+        "quote": "Cost of equity r 0.0914; long-run nominal growth anchor g_anchor 0.0375."
+       },
+       {
+        "id": "P2",
+        "quote": "If future clinical studies demonstrate that oral medications or other therapies that do not use our electronic ambulatory pumps are at least as effective as continuous infusion therapy, our business could be adversely affected."
        }
       ],
-      "quotes_given": 1,
-      "why": "Oncology infusion and Wound Care are growing, but the business depends on reimbursement and is concentrated in oncology, so I set terminal growth below the long-run anchor."
+      "quotes_given": 2,
+      "why": "3% runs just below the 0.0375 long-run nominal anchor, reflecting continued healthcare volume plus new therapy categories, discounted for payer rate pressure and the tail risk that oral or other non-pump regimens displace continuous infusion."
      }
     },
     "risks": [
      {
-      "bear_value": 0.08,
-      "input_hit": "op_margin",
-      "risk": "Reimbursement cuts, a payer billing-rule change, or the post-ERP billing and receivables disruption (the Q3 release was postponed for 'additional time to complete its quarter-end financial reporting process') leads to write-offs, lower collections and weaker control confidence."
+      "bear_value": 0.075,
+      "input_hit": "long_run_op_margin",
+      "risk": "Third-party reimbursement compression or rising concessions cut net revenue and margin across the forecast; revenues are substantially dependent on payer collections."
+     },
+     {
+      "bear_value": 0.0,
+      "input_hit": "terminal_growth",
+      "risk": "Oral chemotherapy or other non-pump regimens displace continuous infusion, structurally shrinking the oncology rental base rather than letting it grow."
      },
      {
       "bear_value": 0.085,
-      "input_hit": "long_run_op_margin",
-      "risk": "Wound Care dilution continues and the GE-related cost savings and bonus accrual reductions do not repeat, so the long-run margin stays near the FY2025 level."
+      "input_hit": "op_margin",
+      "risk": "ERP-related billing disruption and the postponed quarter-end reporting process leave receivables unconverted and force bad-debt write-offs in Q4 2026 and 2027, hitting margins and cash conversion."
      },
      {
-      "bear_value": 0.09,
+      "bear_value": 0.1,
       "input_hit": "capex_to_revenue",
-      "risk": "Higher ongoing fleet purchases than assumed, since 2026 equipment purchases are up 63% year over year, raise capital intensity."
+      "risk": "Medical-equipment purchases stay at the elevated 2026 pace (63% above prior year) rather than reverting, permanently raising fleet capital intensity and compressing free cash flow."
+     },
+     {
+      "bear_value": 0.03,
+      "input_hit": "rev_growth",
+      "risk": "Wound-care growth stalls after easy launch comparisons and biomedical volume lost from the GE restructuring is not fully replaced, pushing growth below the 6-8% pro-forma guidance."
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.085,
+      "long_run_op_margin": 0.075,
       "rev_growth": [
-       -0.009999999999999998,
-       0.035,
+       -3.469446951953614e-18,
+       0.039999999999999994,
        0.03,
-       0.025,
-       0.020000000000000004
+       0.024999999999999994,
+       0.019999999999999997
       ],
       "terminal_growth": 0.02
      },
      "bull": {
-      "long_run_op_margin": 0.125,
+      "long_run_op_margin": 0.13,
       "rev_growth": [
-       0.04500000000000001,
-       0.09000000000000001,
-       0.085,
-       0.08000000000000002,
-       0.07500000000000001
+       0.04000000000000001,
+       0.08,
+       0.07,
+       0.065,
+       0.060000000000000005
       ],
-      "terminal_growth": 0.0375
+      "terminal_growth": 0.04
      }
     },
     "situation": {
-     "base_year_representative": "no",
+     "base_year_representative": "yes",
      "cyclical": "no",
      "debt_level_representative": {
       "answer": "yes",
-      "why": "Debt has stayed near $19.6-19.7 million at 0.32x net debt to Adjusted EBITDA, with a large undrawn revolver."
+      "why": "Net debt of $10.6 million is 0.32x trailing Adjusted EBITDA against a 3.50x covenant maximum, interest expense is falling ($767 for nine months 2026 versus $1,039 a year earlier), and the $75.0 million revolver matures July 15, 2030, so this lightly levered level is sustainable."
      },
-     "margin_position": "The GAAP operating margin rose from 5.1% in 2024 to 8.3% in 2025. The nine months of 2026 are at about 9.7%, with Q3 at 12.6%. The rise comes from the restructured GE Healthcare biomedical contract, which cut costs by more than revenue, from falling ERP project spend, and from lower management bonus accruals. Patient Services gross margin is being diluted by lower-margin Wound Care. Margins are above the 5-year history but not cyclically elevated.",
+     "margin_position": "2025's 8.3% GAAP operating margin is far above the 1.5-3.3% of 2021-2023 yet still roughly 2 points below underlying run-rate because of a one-time CEO severance accrual and heavy ERP upgrade spending; identifiable management actions (GE Healthcare cost cuts that removed more expense than revenue, procurement and biomedical productivity gains, ERP cost taper after the March 2026 go-live) are lifting margins toward a low-to-mid-20s Adjusted EBITDA margin, roughly a 10-11% GAAP operating margin, while the mix shift to lower-margin wound care and wage/healthcare inflation cap how far it can run.",
      "tax_rate_representative": {
       "answer": "no",
-      "why": "The 37.6% base-year rate was inflated by permanent differences, and the nine-month 2026 provision of 2,428 on pretax income of 9,832 is about 25%."
+      "why": "The 37.6% recorded for 2025 sits between 54% in 2024 and the 24.7% actually running in the first nine months of 2026 ($2,428 provision on $9,832 pretax), because equity-compensation permanent differences and state/foreign taxes swing the rate, so the base-year rate is likely on the high side of what persists."
      },
-     "why": "FY2025 operating margin of 8.3% sits below the 2026 run-rate of about 10%. FY2025 also included a $1.0 million CEO severance, ERP project costs, and the GE revenue that has since been restructured away. Year 1 (FY2026) revenue growth is held down by the $7.1 million GE reduction, so reported growth is low even though pro-forma growth is 6-8%. Margins are likely to move up modestly from the base year, and I expect only part of the recent gain to persist."
+     "why": "InfuSystem rents ambulatory infusion pumps to outpatient oncology clinics and bills payers directly, supported by a $33.1 million net rental fleet, and growth has shifted to Patient Services (Q3 2026 +15.4%, led by compression-therapy wound care) while the restructured GE Healthcare contract removes about $7.1 million of annual low-margin biomedical revenue from 2026. The result is ~2% reported growth in year 1 against 6-8% pro-forma guidance, with GAAP operating margin stepping up from 8.3% toward 10-11%. Demand follows cancer treatment protocols rather than the macro cycle, so the swing factors are reimbursement policy, payer collections and therapy mix, not economic cycles."
     },
-    "value_at_old_defaults": 7.320158077772953,
+    "value_at_old_defaults": 6.871441777312253,
     "values": {
-     "base": 9.344074642347742,
-     "bear": 6.700278373954964,
-     "bull": 12.784537016059755
+     "base": 7.043746863280409,
+     "bear": 5.178258619524522,
+     "bull": 9.258508117097877
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": 7.320158077772953,
-  "value_at_old_defaults_quoted": 7.320158077772953,
-  "version": "decided.v3.1 2026-11-20 WO_NC10a"
+  "value_at_old_defaults": 6.871441777312253,
+  "value_at_old_defaults_quoted": 6.871441777312253,
+  "version": "decided.v3.6 2026-12-17 DA3"
  },
- "equity_value": 192737993.30431193,
+ "equity_value": 154085709.71290857,
  "family": "operating",
  "far_from_price": false,
  "filed_shares": 20033488.0,
@@ -664,24 +854,33 @@
   "Invoicing and billing process disruptions tied to the ERP implementation caused about $5.0 million of temporary working capital pressure in the third quarter of 2026."
  ],
  "in_code_book": false,
- "ke": 0.08233811730413121,
+ "ke": 0.09140539348677044,
  "market_cap_at_publish": 304509039,
- "model": "claude-sonnet-5-5",
+ "model": "glm-5.3-flash",
  "news": [],
  "no_value_reason": null,
  "pending_offer": null,
  "price_at_publish": 15.2,
  "qwen_book": null,
- "rate_band_verdicts": null,
+ "rate_band_verdicts": {
+  "high": "AVOID",
+  "low": "AVOID"
+ },
+ "reading": {
+  "date": "2026-12-08T03:52:21Z",
+  "model": "gemini-4-hydrogen-high via agy",
+  "reused": true,
+  "run_dir": "cache/m3m/runs/INFU_20261208T035221Z_bfbd212b6c94_1"
+ },
  "release_truncated": [],
- "screener_commit": "aa13c447fc81aae5a0a01eb1eb360c7e188a8ed9",
+ "screener_commit": "ac08cc60ee0f634fcaa9e9d77ea3446989d68b1e",
  "seed_base": {
-  "1000": 9.897506584477256,
-  "3000": 9.344074642347742
+  "1000": 8.339067124269693,
+  "3000": 7.043746863280409
  },
  "seeds_agree": true,
  "share_unit_note": null,
- "source": "screener list refresh",
+ "source": "on request (method_changed)",
  "tasks": {
   "business_model": [
    {
@@ -1487,18 +1686,18 @@
  },
  "ticker": "INFU",
  "under_review": null,
- "upside": -0.36705329359923555,
+ "upside": -0.4939864175496328,
  "valuation": null,
- "value_base": 9.620790613412499,
- "value_bear": 6.826363626893267,
- "value_bull": 13.235656356510257,
+ "value_base": 7.691406993775051,
+ "value_bear": 5.853200265567535,
+ "value_bull": 10.190602106874714,
  "value_per_filed_share": {
-  "base": 9.620790613412499,
-  "bear": 6.826363626893267,
-  "bull": 13.235656356510257
+  "base": 7.691406993775051,
+  "bear": 5.853200265567535,
+  "bull": 10.190602106874714
  },
  "valued": true,
  "verdict": "AVOID",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return -14.6 points a year against the required return over 3 years"
+ "verdict_depends_on_rate": false,
+ "verdict_reason": "expected return -21.6 points a year against the required return over 3 years"
 }
