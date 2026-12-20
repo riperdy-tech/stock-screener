@@ -2,7 +2,7 @@
  "count": 296,
  "effort": "medium",
  "fill_complete": true,
- "generated_at": "2026-12-20T14:12:15Z",
+ "generated_at": "2026-12-20T14:14:33Z",
  "list_covered": 161,
  "list_names": 161,
  "model": "gemini-helium-medium",
@@ -2331,26 +2331,26 @@
    "verdict_reason": "implied borrowing cost outside the allowed range"
   },
   "BDN": {
-   "alpha_pts": 12.145310777868279,
+   "alpha_pts": 44.440680757579045,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-10-29T19:21:42.000Z",
     "accepted_utc": "2026-10-29T23:21:42Z",
     "accession": "0000790816-26-000045",
-    "decision_time": "2026-11-27T03:52:28Z",
+    "decision_time": "2026-12-20T14:12:28Z",
     "form": "10-Q",
     "period": "2026-09-30"
    },
    "claims": 87,
    "claims_supported": 81,
-   "date": "2026-11-27T03:52:28Z",
+   "date": "2026-12-20T14:12:28Z",
    "decided": {
     "method": "decided.v1",
-    "version": "decided.v3.1 2026-11-20 WO_NC10a"
+    "version": "decided.v3.8.4 2026-12-20 G2"
    },
-   "equity_value": 702678170.1118946,
+   "equity_value": 1372120712.4007576,
    "family": "real_estate",
-   "far_from_price": false,
+   "far_from_price": true,
    "filed_shares": 170045584.0,
    "flags": [
     "The company recorded a non-cash impairment charge of $29.1 million in the third quarter, bringing the nine-month charge to $41.0 million.",
@@ -2358,11 +2358,20 @@
     "The company repaid its $57.3 million C-PACE loan ahead of a Philadelphia property sale and recorded a $6.3 million loss on extinguishment."
    ],
    "in_code_book": false,
-   "ke": 0.08651648297658487,
+   "ke": 0.09231581005861753,
    "loss_record": {
     "cause": "financing_burden",
-    "explanation": "Operations are profitable before interest: nine-month 2026 operating income is $68.1 million, and about $12.3 million even without the $55.8 million disposition gain. Interest expense of $121.9 million (plus $4.1 million of financing-cost amortization) is far larger and drives the net loss. Impairments are also large, but they recur every year (2024 and 2025), so they do not explain the thin record as well as interest does.",
+    "explanation": "In the reported 2026 periods and Q3 2025, Brandywine earned positive operating income before interest\u2014$68,097 thousand in the nine months ended September 30, 2026 (positive even before net disposition gains and impairment charges) and $25,197 thousand in Q3 2025. Large interest expense ($121,855 thousand in 9M 2026 and $97,104 thousand in 9M 2025), deferred financing cost amortization, and a $15,441 thousand loss on early extinguishment of debt, alongside equity losses in unconsolidated ventures, turned operating income into pretax losses.",
     "label": "the operations earn a profit before interest; interest or other financing cost made the loss",
+    "loss_year_notes": [],
+    "loss_years_read": [
+     {
+      "accession": "0000790816-24-000014",
+      "form": "10-K",
+      "id": "L1",
+      "period": "2023-12-31"
+     }
+    ],
     "quotes": [
      {
       "id": "F2",
@@ -2374,42 +2383,82 @@
      },
      {
       "id": "F2",
+      "quote": "Interest expense - amortization of deferred financing costs | (1,322) | (1,336) | (4,054) | (3,763)"
+     },
+     {
+      "id": "F2",
+      "quote": "Loss on early extinguishment of debt | (15,417) | 0 | (15,441) | 0"
+     },
+     {
+      "id": "F2",
       "quote": "Net loss before income taxes | (22,099) | (25,998) | (102,414) | (141,905)"
      }
     ],
-    "version": "why_losses.v1 2026-11-18 WO_NC5"
+    "version": "why_losses.v2 2026-12-06 loss years"
    },
    "market_cap_at_publish": 504861127,
-   "model": "claude-sonnet-5-5",
+   "model": "gemini-helium-medium",
    "news_count": 2,
    "no_value_reason": null,
    "pending_offer": null,
    "price_at_publish": 2.96,
    "qwen_book": null,
-   "rate_band_verdicts": null,
+   "rate": {
+    "beta": {
+     "beta_own": 0.7428254168267584,
+     "beta_se": 0.048628661136210435,
+     "beta_used": 0.7435968711836282,
+     "beta_used_unclamped": 0.7435968711836282,
+     "days": 1260,
+     "first_day": "2021-12-07",
+     "last_day": "2026-12-14",
+     "sector_loading": 0.7762200000000001,
+     "source": "own_vasicek",
+     "tau2": 0.1,
+     "ticker": "BDN",
+     "version": "m3q.beta.v3",
+     "weight_own": 0.9768988176056094,
+     "why": null
+    },
+    "closure_erp": 0.057041404694322756,
+    "ke": 0.09231581005861753,
+    "loading_adjusted": 0.7762200000000001,
+    "rf": 0.0499,
+    "version": "m3q.coe.v4"
+   },
+   "rate_band_verdicts": {
+    "high": "WATCH",
+    "low": "BUY"
+   },
+   "reading": {
+    "date": "2026-11-27T03:52:28Z",
+    "model": "gemini-4-hydrogen-high via agy",
+    "reused": true,
+    "run_dir": "cache/m3m/runs/BDN_20261127T035228Z_d89ed88aaf11_1"
+   },
    "release_truncated": [],
-   "screener_commit": "6e1ae39647d91b93fdd83ac4d160ef14b62b0d6c",
+   "screener_commit": "ac08cc60ee0f634fcaa9e9d77ea3446989d68b1e",
    "seed_base": {
-    "1000": 2.7170526170608804,
-    "3000": 5.547533308462415
+    "1000": 12.34611551505541,
+    "3000": 3.7921537669126275
    },
    "seeds_agree": false,
    "share_unit_note": null,
    "source": "on request (method_changed)",
    "under_review": null,
-   "upside": 0.3918246672849792,
-   "value_base": 4.132292962761648,
-   "value_bear": 1.1820219615858538,
-   "value_bull": 6.8242611531860184,
+   "upside": 1.7178181068410079,
+   "value_base": 8.069134640984018,
+   "value_bear": 5.5285744869824045,
+   "value_bull": 11.301223937195928,
    "value_per_filed_share": {
-    "base": 4.132292962761648,
-    "bear": 1.1820219615858538,
-    "bull": 6.8242611531860184
+    "base": 8.069134640984018,
+    "bear": 5.5285744869824045,
+    "bull": 11.301223937195928
    },
    "valued": true,
-   "verdict": "WATCH",
-   "verdict_depends_on_rate": null,
-   "verdict_reason": "expected return +12.1 points a year against the required return over 3 years; the two runs do not both reach BUY"
+   "verdict": "BUY",
+   "verdict_depends_on_rate": true,
+   "verdict_reason": "expected return +44.4 points a year against the required return over 3 years"
   },
   "BFH": {
    "alpha_pts": 17.437482727956123,
@@ -20891,9 +20940,9 @@
  "valued_count": 195,
  "verdict_counts": {
   "AVOID": 96,
-  "BUY": 68,
+  "BUY": 69,
   "NO_CALL": 106,
-  "WATCH": 26
+  "WATCH": 25
  },
  "verdict_rule": "Expected value = the bear, base and bull values weighted by the valuation's probabilities. BUY: its return over 3 years is 4 points a year or more above the required return, in both runs. WATCH: above zero. AVOID: zero or less. NO_CALL: not valued."
 }
