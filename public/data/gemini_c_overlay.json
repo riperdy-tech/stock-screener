@@ -2,7 +2,7 @@
  "count": 296,
  "effort": "high",
  "fill_complete": true,
- "generated_at": "2026-12-20T22:58:12Z",
+ "generated_at": "2026-12-20T23:14:43Z",
  "list_covered": 161,
  "list_names": 161,
  "model": "glm-5.3-flash",
@@ -8881,24 +8881,24 @@
    "verdict_reason": "expected return -11.6 points a year against the required return over 3 years"
   },
   "GMED": {
-   "alpha_pts": 3.89454798906326,
+   "alpha_pts": -8.672501806422655,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-11-05T22:08:04.000Z",
     "accepted_utc": "2026-11-06T03:08:04Z",
     "accession": "0001628280-26-071165",
-    "decision_time": "2026-11-21T13:13:08Z",
+    "decision_time": "2026-12-20T22:58:21Z",
     "form": "10-Q",
     "period": "2026-09-30"
    },
    "claims": 60,
    "claims_supported": 59,
-   "date": "2026-11-21T13:13:08Z",
+   "date": "2026-12-20T22:58:21Z",
    "decided": {
     "method": "decided.v1",
-    "version": "decided.v3.1 2026-11-20 WO_NC10a"
+    "version": "decided.v3.8.5 2026-12-21 G2"
    },
-   "equity_value": 11696270514.473755,
+   "equity_value": 8251375545.34205,
    "family": "operating",
    "far_from_price": false,
    "filed_shares": 137056000.0,
@@ -8907,38 +8907,70 @@
     "In its Q3 2026 earnings release the company cut its full-year 2026 revenue guidance to $3.09 billion from the previous range of $3.18 billion to $3.22 billion. It reaffirmed non-GAAP diluted EPS guidance of $4.95 to $5.05."
    ],
    "in_code_book": false,
-   "ke": 0.08292580428593418,
+   "ke": 0.09974119764512174,
    "market_cap_at_publish": 10359285356,
-   "model": "claude-sonnet-5-5",
+   "model": "glm-5.3-flash",
    "news_count": 0,
    "no_value_reason": null,
    "pending_offer": null,
    "price_at_publish": 78.2,
    "qwen_book": null,
-   "rate_band_verdicts": null,
+   "rate": {
+    "beta": {
+     "beta_own": 0.8781198950407457,
+     "beta_se": 0.04685286419110337,
+     "beta_used": 0.8737722696734772,
+     "beta_used_unclamped": 0.8737722696734772,
+     "days": 1260,
+     "first_day": "2021-12-13",
+     "last_day": "2026-12-18",
+     "sector_loading": 0.6757200000000001,
+     "source": "own_vasicek",
+     "tau2": 0.1,
+     "ticker": "GMED",
+     "version": "m3q.beta.v3",
+     "weight_own": 0.9785196263743455,
+     "why": null
+    },
+    "closure_erp": 0.057041404694322756,
+    "ke": 0.09974119764512174,
+    "loading_adjusted": 0.6757200000000001,
+    "rf": 0.0499,
+    "version": "m3q.coe.v4"
+   },
+   "rate_band_verdicts": {
+    "high": "AVOID",
+    "low": "WATCH"
+   },
+   "reading": {
+    "date": "2026-11-21T13:13:08Z",
+    "model": "gemini-4-hydrogen-high via agy",
+    "reused": true,
+    "run_dir": "cache/m3m/runs/GMED_20261121T131308Z_54e0e3ab06e8_1"
+   },
    "release_truncated": [],
-   "screener_commit": "1c6396ca5d60cb0d335576b3f6eb8abbb9c871dd",
+   "screener_commit": "ac08cc60ee0f634fcaa9e9d77ea3446989d68b1e",
    "seed_base": {
-    "1000": 86.87461105021237,
-    "3000": 83.80409713438014
+    "1000": 58.917093261673074,
+    "3000": 61.491725693236596
    },
    "seeds_agree": true,
    "share_unit_note": null,
-   "source": "on request (operator)",
+   "source": "on request (method_changed)",
    "under_review": null,
-   "upside": 0.1290615242777713,
-   "value_base": 85.33935409229625,
-   "value_bear": 62.03894092763743,
-   "value_bull": 115.05845076505247,
+   "upside": -0.2034802342264922,
+   "value_base": 60.20440947745483,
+   "value_bear": 49.216434570715144,
+   "value_bull": 74.85534842948312,
    "value_per_filed_share": {
-    "base": 85.33935409229625,
-    "bear": 62.03894092763743,
-    "bull": 115.05845076505247
+    "base": 60.20440947745483,
+    "bear": 49.216434570715144,
+    "bull": 74.85534842948312
    },
    "valued": true,
-   "verdict": "WATCH",
-   "verdict_depends_on_rate": null,
-   "verdict_reason": "expected return +3.9 points a year against the required return over 3 years (BUY needs 4 or more)"
+   "verdict": "AVOID",
+   "verdict_depends_on_rate": true,
+   "verdict_reason": "expected return -8.7 points a year against the required return over 3 years"
   },
   "GNE": {
    "alpha_pts": null,
@@ -21510,10 +21542,10 @@
  },
  "valued_count": 194,
  "verdict_counts": {
-  "AVOID": 95,
+  "AVOID": 96,
   "BUY": 65,
   "NO_CALL": 107,
-  "WATCH": 29
+  "WATCH": 28
  },
  "verdict_rule": "Expected value = the bear, base and bull values weighted by the valuation's probabilities. BUY: its return over 3 years is 4 points a year or more above the required return, in both runs. WATCH: above zero. AVOID: zero or less. NO_CALL: not valued."
 }
