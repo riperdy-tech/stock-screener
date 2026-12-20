@@ -1,42 +1,77 @@
 {
- "alpha_pts": -0.5038350174752931,
+ "alpha_pts": -1.981549190253583,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-12-02T21:47:13.000Z",
   "accepted_utc": "2026-12-03T02:47:13Z",
   "accession": "0000764478-26-000049",
-  "decision_time": "2026-12-12T00:19:46Z",
+  "decision_time": "2026-12-20T14:06:50Z",
   "form": "10-Q",
   "period": "2026-10-31"
  },
- "claims": 70,
- "claims_supported": 63,
- "date": "2026-12-12T00:19:46Z",
+ "claims": 95,
+ "claims_supported": 94,
+ "date": "2026-12-20T14:06:50Z",
  "decided": {
   "flags": [
    "run 1000: base_year_not_representative",
-   "run 1000: tax_rate_representative_no: The base-year 24.0% was lowered by restructuring-related tax effects, while the company guides an adjusted rate of about 25.5% and the nine-month rate is 26.3%.",
-   "run 1000: quotes_verified: 12 of 12",
+   "run 1000: quotes_verified: 19 of 19",
    "run 1000: acquisitions_paid_not_filed_taken_as_0",
    "run 1000: special_distributions_not_filed_taken_as_0",
    "run 1000: disposals_received_not_filed_taken_as_0",
    "run 1000: shares_from_latest_interim",
    "run 3000: base_year_not_representative",
-   "run 3000: tax_rate_representative_no: The base-year rate of 24.0% is below the 25.5% adjusted rate that management guides for FY27.",
-   "run 3000: quotes_verified: 12 of 12",
+   "run 3000: quotes_verified: 19 of 19",
    "run 3000: acquisitions_paid_not_filed_taken_as_0",
    "run 3000: special_distributions_not_filed_taken_as_0",
    "run 3000: disposals_received_not_filed_taken_as_0",
    "run 3000: shares_from_latest_interim"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "year 1 growth 0.0385 and margin 0.0429, margin 0.0348 (persist), growth 0.0375, terminal RONIC 0.1035 (equity return r 0.1035), F 10",
-  "run_gap": 0.025885906545305884,
+  "old_defaults_inputs": "year 1 growth 0.0385 and margin 0.0429, margin 0.0348 (persist), growth 0.0375, terminal RONIC 0.1009 (equity return r 0.1009), F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 0.8871683661688032,
+    "beta_se": 0.05267056690347845,
+    "beta_used": 0.8937587629671903,
+    "beta_used_unclamped": 0.8937587629671903,
+    "days": 1260,
+    "first_day": "2021-12-07",
+    "last_day": "2026-12-14",
+    "sector_loading": 1.13132,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "BBY",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.973006951888991,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.10088125529750878,
+   "loading_adjusted": 1.13132,
+   "rf": 0.0499,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.12084574694052175,
+   "ke_low": 0.08091676365449582,
+   "values_high": {
+    "base": 75.19016463792678,
+    "bear": 59.601061068781405,
+    "bull": 93.1537773384514
+   },
+   "values_low": {
+    "base": 113.43358982486214,
+    "bear": 81.27623905902064,
+    "bull": 156.5537364319489
+   }
+  },
+  "run_gap": 0.016040155673235478,
   "runs": {
    "1000": {
     "adjustments": {
-     "base_year_one_offs": [],
      "capital_events": {
       "excess_cash_after": 1568000000.0,
       "excess_cash_before": 1738000000.0,
@@ -79,18 +114,18 @@
       "flags": [],
       "gross_events": 200000000.0,
       "interim_end": "2026-10-31",
-      "market_cap": 20706556806.0,
+      "market_cap": 19498343360.0,
       "net_effect_on_excess_cash": -170000000.0,
       "shares": {
        "after": 208672334.0,
        "before": 212100000.0,
        "change": -3427666.0,
        "explained_range": [
-        -3426383.150256979,
-        -856595.7875642447
+        -3638698.6301369863,
+        -909674.6575342466
        ],
        "interim": 208672334.0,
-       "price_used": 99.23,
+       "price_used": 93.44,
        "replaced": true,
        "source": "xbrl"
       },
@@ -108,8 +143,90 @@
      "k0_after": 54742155.64516115,
      "k0_before": 54742155.64516115,
      "k0_interest": 47000000.0,
-     "one_offs_charge": 0,
-     "one_offs_gain": 0,
+     "non_operating": {
+      "flags": [],
+      "items": [],
+      "k_other0": 7742155.645161271,
+      "k_recur": 7742155.645161271,
+      "mode": "base_year_default",
+      "profile": {
+       "flagged": false,
+       "flips": false,
+       "high": 24963669.354838707,
+       "impact_median_prior": 0.007073361504620665,
+       "impact_zero": 0.0035497674557876083,
+       "k_other0": 7742155.645161271,
+       "low": -24711019.99999997,
+       "mad_prior": 8874935.403225802,
+       "median": -6961149.193548366,
+       "median_prior": -7685070.612710439,
+       "op": {
+        "base_only": false,
+        "excess0": -361000000.0,
+        "gp_above_sga": true,
+        "k_cost": false,
+        "k_offsets": false,
+        "leak": false,
+        "n_material": 0,
+        "n_years": 5,
+        "tripped": false,
+        "years": {
+         "2022-01-29": {
+          "excess": 34000000.0,
+          "gp": 11640000000.0,
+          "material": false,
+          "oi": 3039000000.0,
+          "revenue": 51761000000.0,
+          "sga": 8635000000.0
+         },
+         "2023-01-28": {
+          "excess": -147000000.0,
+          "gp": 9912000000.0,
+          "material": false,
+          "oi": 1795000000.0,
+          "revenue": 46298000000.0,
+          "sga": 7970000000.0
+         },
+         "2024-02-03": {
+          "excess": -153000000.0,
+          "gp": 9603000000.0,
+          "material": false,
+          "oi": 1574000000.0,
+          "revenue": 43452000000.0,
+          "sga": 7876000000.0
+         },
+         "2025-02-01": {
+          "excess": -472000000.0,
+          "gp": 9385000000.0,
+          "material": false,
+          "oi": 1262000000.0,
+          "revenue": 41528000000.0,
+          "sga": 7651000000.0
+         },
+         "2026-01-31": {
+          "excess": -361000000.0,
+          "gp": 9373000000.0,
+          "material": false,
+          "oi": 1389000000.0,
+          "revenue": 41691000000.0,
+          "sga": 7623000000.0
+         }
+        }
+       },
+       "price": 93.44,
+       "same_sign": false,
+       "short": false,
+       "sign_changes": 3,
+       "spike": false,
+       "trend": false,
+       "value_basis": "record_neutral",
+       "years": 5
+      },
+      "unused_answer": null,
+      "value_affine": true,
+      "value_slope": -4.4000081557200586e-08
+     },
+     "nonop_taken_out": 0.0,
      "stamps": [
       "acquisitions_paid_not_filed_taken_as_0",
       "special_distributions_not_filed_taken_as_0",
@@ -123,128 +240,181 @@
     },
     "confidence": "medium",
     "diagnostics": {
-     "da_rule": "pooled",
+     "da_rule": "net_rollforward",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 16834344166.824165,
-     "seam_ratio": 1.0042926363369078,
-     "tv_share": 0.2933281212333839,
-     "wedge_rate_5": -0.0035370978813045783
+     "equity_value": 15602235421.00272,
+     "seam_ratio": 1.007289498287303,
+     "tv_share": 0.34552908609914723,
+     "wedge_rate_5": -0.0006937079796715663
     },
     "flags": [
      "base_year_not_representative",
-     "tax_rate_representative_no: The base-year 24.0% was lowered by restructuring-related tax effects, while the company guides an adjusted rate of about 25.5% and the nine-month rate is 26.3%.",
-     "quotes_verified: 12 of 12",
+     "quotes_verified: 19 of 19",
      "acquisitions_paid_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
      "disposals_received_not_filed_taken_as_0",
      "shares_from_latest_interim"
     ],
     "inputs": {
-     "capex_to_revenue": 0.0174,
-     "fade_years": 10,
-     "long_run_op_margin": 0.042,
+     "capex_to_revenue": 0.0175,
+     "fade_years": 8,
+     "long_run_op_margin": 0.04,
      "op_margin": [
-      0.0455,
       0.045,
-      0.044,
-      0.043,
-      0.0425
+      0.042,
+      0.042,
+      0.041,
+      0.041
      ],
-     "return_on_new_investment_long_run": 0.3,
+     "return_on_new_investment_long_run": 0.25,
      "rev_growth": [
       0.035,
-      0.02,
-      0.018,
+      0.025,
+      0.022,
       0.02,
       0.02
      ],
-     "terminal_growth": 0.025
+     "terminal_growth": 0.02
     },
-    "old_defaults_inputs": "year 1 growth 0.0385 and margin 0.0429, margin 0.0348 (persist), growth 0.0375, terminal RONIC 0.1035 (equity return r 0.1035), F 10",
+    "old_defaults_inputs": "year 1 growth 0.0385 and margin 0.0429, margin 0.0348 (persist), growth 0.0375, terminal RONIC 0.1009 (equity return r 0.1009), F 10",
     "prior_read_claims": {
-     "dropped_unsupported": 7,
-     "kept": 63
+     "dropped_unsupported": 1,
+     "kept": 94
     },
     "ranges": {
      "long_run_op_margin": [
-      0.034,
+      0.031,
       0.048
      ],
      "rev_growth_y3": [
-      0.005,
-      0.03
+      -0.01,
+      0.045
      ],
      "terminal_growth": [
-      0.018,
+      0.01,
       0.03
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.8871683661688032,
+      "beta_se": 0.05267056690347845,
+      "beta_used": 0.8937587629671903,
+      "beta_used_unclamped": 0.8937587629671903,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 1.13132,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "BBY",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.973006951888991,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.10088125529750878,
+     "loading_adjusted": 1.13132,
+     "rf": 0.0499,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.12084574694052175,
+     "ke_low": 0.08091676365449582,
+     "values_high": {
+      "base": 74.62142006324709,
+      "bear": 58.05691381605004,
+      "bull": 93.57360304639808
+     },
+     "values_low": {
+      "base": 112.45175536381333,
+      "bear": 78.57417425928648,
+      "bull": 157.82139864272824
+     }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
+        "id": "REC",
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0172; depreciation (without amortization of acquired intangibles) / revenue 0.0196."
+       },
+       {
         "id": "P5",
         "quote": "Capital expenditures of approximately $750 million, which is unchanged"
        },
        {
-        "id": "REC",
-        "quote": "Pooled over those years: capital expenditure / revenue 0.0172"
+        "id": "F3",
+        "quote": "Additions to property and equipment | (536) | (529)"
        }
       ],
-      "quotes_given": 2,
-      "why": "Guided capital expenditures of about $750 million on about $43.15 billion of revenue is 1.74%, which matches the 5-year pooled ratio."
+      "quotes_given": 3,
+      "why": "Capex to revenue of 1.75% closely matches both the 5-year pooled historical ratio (1.72%) and FY27 capital expenditure guidance of approximately $750 million on ~$43.15 billion of expected revenue (~1.74%). No other capitalized outlays beyond additions to property and equipment are broken out on the cash flow statement."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P1",
-        "quote": "Some of our competitors have lower cost operating structures and seek to compete for sales primarily on price."
+        "id": "P2",
+        "quote": "In fiscal 2026, our 20 largest suppliers accounted for approximately 80% of the merchandise we purchased, with five suppliers \u2013 Apple, Samsung, HP, LG and Sony \u2013 representing approximately 55% of total merchandise purchased."
+       },
+       {
+        "id": "P3",
+        "quote": "We currently expect to increase our Domestic segment Best Buy store count by approximately 4 stores by the end of fiscal 2027."
        }
       ],
-      "quotes_given": 1,
-      "why": "Competitors with lower-cost structures and price-matching pressure should erode the above-median margin gradually, so I use a 10-year fade."
+      "quotes_given": 2,
+      "why": "An 8-year fade reflects Best Buy's durable omnichannel scale and vendor relationships while recognizing that intense competition and the absence of long-term written supply contracts constrain how long excess margins and returns can persist."
      },
      "long_run_op_margin": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "2026-01-31 | $41,691.0 million | 0.0039 | 0.0333"
+        "id": "P3",
+        "quote": "Restructuring charges | $190 | $(3) | $153"
        },
        {
-        "id": "P5",
-        "quote": "primarily driven by IEEPA tariff refunds of $41 million and growth in Marketplace and Best Buy Ads"
+        "id": "P3",
+        "quote": "Goodwill and intangible asset impairments | $171 | $475 | $-"
+       },
+       {
+        "id": "P2",
+        "quote": "Because our strategy is based on offering superior levels of customer service and a full range of complementary services, our cost structure may be higher than some of our competitors, creating additional margin pressure."
        }
       ],
-      "quotes_given": 2,
-      "why": "The latest margin sits above the 5-year median, and the base rate says about half of such a gap persists, which puts the long-run level near 4.2%. Best Buy Ads and Marketplace support the margin, while price competition and the Domestic margin (partly tariff refunds) limit it."
+      "quotes_given": 3,
+      "why": "A 4.0% GAAP long-run operating margin sits modestly below Best Buy's 18-year GAAP median (~4.4%) and FY24-FY26 adjusted margins (4.1%-4.3%), reflecting a balanced allowance for both higher-margin Ads/Marketplace mix and Best Buy's recurring GAAP restructuring/impairment charges plus structural price-matching and service-cost pressures."
      },
      "op_margin": {
       "quotes": [
        {
         "id": "P5",
-        "quote": "Adjusted operating income rate2 of approximately 4.5%"
+        "quote": "Adjusted operating income rate2 of approximately 4.5%, compared to prior guidance of 4.4% to 4.5%"
        },
        {
-        "id": "F2",
-        "quote": "Operating income | 452 | 198 | 1,243 | 668"
+        "id": "P4",
+        "quote": "In the third quarter and first nine months of fiscal 2027, $41 million and $75 million, respectively, of tariffs imposed under the International Emergency Economic Powers Act (\"IEEPA\") were refunded pursuant to the U.S. Supreme Court decision on February 20, 2026, that such tariffs were unauthorized. These refunds, in aggregate, represent substantially all of the tariff refunds we have requested."
+       },
+       {
+        "id": "P3",
+        "quote": "Adjusted operating income | $1,785 | $1,755 | $1,788"
        }
       ],
-      "quotes_given": 2,
-      "why": "Year 1 uses the guided adjusted rate of about 4.5%, with GAAP close to it because Q3 and nine-month restructuring adjustments were small credits. I then fade the margin toward the long-run level as tariff refunds stop and product margin rates and SG&A rates stay under pressure."
+      "quotes_given": 3,
+      "why": "FY27 (Year 1) is set at 4.5%, aligned with management's adjusted operating income rate guidance, which includes $75 million (~17 bps) of one-time IEEPA tariff refunds in 9M FY27. Years 2-5 step down to 4.1%-4.2% as those non-recurring refunds roll off, partially offset by Best Buy Ads and Best Buy Marketplace scaling against competitive pricing pressure and occasional GAAP restructuring drag."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Base year: return on tangible capital 0.7112"
+        "quote": "Base year: return on tangible capital 0.7112; tax rate 0.2400; total debt $1,176.0 million; cash counted as excess $1,738.0 million; net debt (debt less that cash) $-562.0 million."
        },
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.1035."
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.1009."
        }
       ],
       "quotes_given": 2,
-      "why": "The base-year return on tangible capital is very high because vendor payables fund inventory and stores are leased. New investment should earn far less as competition erodes returns, so I set 0.30, still well above the 0.1035 hurdle."
+      "why": "Best Buy's FY26 return on tangible capital was 71.12% owing to supplier-financed inventory and an asset-light store model, well above the 10.09% zero-value threshold. In the long run, incremental returns should fade meaningfully due to retail competition and required technology investments, but stay well above the cost of capital at 25% as asset-light Ads and Marketplace revenue grow."
      },
      "rev_growth": {
       "quotes": [
@@ -254,60 +424,77 @@
        },
        {
         "id": "P5",
-        "quote": "The company expects Q4 FY27 comparable sales to be in the range of 2.0% to 4.0%"
+        "quote": "The company expects Q4 FY27 comparable sales to be in the range of 2.0% to 4.0% and adjusted operating income rate to be in the range of 4.9% to 5.1%."
+       },
+       {
+        "id": "REC",
+        "quote": "Base year (the last filed fiscal year): ended 2026-01-31; base-year revenue $41,691.0 million."
        }
       ],
-      "quotes_given": 2,
-      "why": "Year 1 follows raised guidance of $43.0-43.3 billion (about 3.5% over the $41,691 million base) driven by a favorable product cycle and share gains. Management guides Q4 comparable sales to 2.0-4.0%, a slower pace than Q3, and I fade to about 2% as the cycle normalizes and Marketplace and Ads add modestly."
+      "quotes_given": 3,
+      "why": "Year 1 growth of 3.5% matches the midpoint of management's raised FY27 revenue guidance ($43.0 billion to $43.3 billion versus FY26 revenue of $41,691.0 million), supported by 6.1% Q3 FY27 and 4.1% 9M FY27 comparable sales growth. Thereafter growth moderates to 2.0%-2.5% as the product replacement cycle cools (Q4 FY27 comps guided to 2.0%-4.0%) and store count remains roughly flat."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Cost of equity r 0.1035; long-run nominal growth anchor g_anchor 0.0375."
+        "quote": "2008-03-01 | $40,023.0 million | n/a | 0.0540"
+       },
+       {
+        "id": "REC",
+        "quote": "2026-01-31 | $41,691.0 million | 0.0039 | 0.0333"
+       },
+       {
+        "id": "REC",
+        "quote": "Cost of equity r 0.1009; long-run nominal growth anchor g_anchor 0.0375."
        }
       ],
-      "quotes_given": 1,
-      "why": "A mature omnichannel electronics retailer with a roughly 1,000-store base and low-single-digit comparable sales should grow below the nominal anchor, so I set 2.5%."
+      "quotes_given": 3,
+      "why": "Long-run nominal growth is set at 2.0%, below the 3.75% nominal GDP anchor, because Best Buy is a mature U.S./Canada electronics retailer whose revenue was nearly flat over 2008-2026 ($40.0 billion to $41.7 billion) with a stable-to-slightly shrinking physical footprint."
      }
     },
     "risks": [
      {
-      "bear_value": 0.01,
-      "input_hit": "rev_growth",
-      "risk": "The product cycle fades and the holiday season disappoints, so comparable sales fall back to flat or negative."
-     },
-     {
-      "bear_value": 0.034,
+      "bear_value": 0.028,
       "input_hit": "long_run_op_margin",
-      "risk": "Tariffs, memory-component costs and vendor or price pressure compress product margin as refunds end, taking the long-run margin back toward the 2024-26 levels."
+      "risk": "New U.S. tariffs or trade restrictions on vendor-imported consumer electronics from China, Mexico, and Southeast Asia cannot be fully passed through to customers, compressing gross and operating margins."
      },
      {
-      "bear_value": 0.012,
-      "input_hit": "terminal_growth",
-      "risk": "Structural share loss to e-commerce, vendors' direct channels and AI-driven shopping lowers long-run growth."
+      "bear_value": -0.04,
+      "input_hit": "rev_growth",
+      "risk": "Macroeconomic downturn, weak consumer confidence, or lengthened device replacement cycles reverse the FY27 comparable sales recovery, echoing FY23-FY25 revenue declines."
+     },
+     {
+      "bear_value": 0.1,
+      "input_hit": "return_on_new_investment_long_run",
+      "risk": "Intensifying price competition from lower-cost online/multichannel rivals, AI-driven shopping tools, and direct-to-consumer vendor channels erodes pricing power and ancillary service attachment."
+     },
+     {
+      "bear_value": 0.03,
+      "input_hit": "op_margin",
+      "risk": "High supplier concentration without long-term written contracts (top five vendors represent ~55% of purchases) leads to unfavorable allocations, terms, or promotional funding cuts."
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.034,
+      "long_run_op_margin": 0.031,
       "rev_growth": [
-       0.022000000000000006,
-       0.007000000000000003,
-       0.005000000000000001,
-       0.007000000000000003,
-       0.007000000000000003
+       0.0030000000000000027,
+       -0.006999999999999999,
+       -0.010000000000000002,
+       -0.012,
+       -0.012
       ],
-      "terminal_growth": 0.018
+      "terminal_growth": 0.01
      },
      "bull": {
       "long_run_op_margin": 0.048,
       "rev_growth": [
-       0.047,
-       0.032,
-       0.03,
-       0.032,
-       0.032
+       0.058,
+       0.048,
+       0.045,
+       0.043,
+       0.043
       ],
       "terminal_growth": 0.03
      }
@@ -317,25 +504,24 @@
      "cyclical": "yes",
      "debt_level_representative": {
       "answer": "yes",
-      "why": "Financial debt of about $1.2 billion is small against equity of $3.2 billion and operating income, and the nine-month cash flow shows only $10 million of repayments with no new borrowing."
+      "why": "Total debt of $1,176.0 million at FY26 year-end is essentially unchanged at $1,159 million ($10 million current plus $1,149 million long-term) as of October 31, 2026, maintaining a net cash position."
      },
-     "margin_position": "The base-year GAAP margin of 3.33% is depressed by $190 million of restructuring and $171 million of Best Buy Health impairments (adjusted margin 4.3%). Fiscal 2027 is running higher at 4.3% GAAP for nine months, helped by a computing and mobile product cycle, share gains and one-off tariff refunds. That is above the 5-year median of about 3.6% but below the 2021-22 peak of about 5.9%.",
+     "margin_position": "GAAP operating margin was 3.33% in FY26, depressed by $190 million of restructuring charges and $171 million of Best Buy Health goodwill and intangible impairments; adjusted operating margin was 4.3% (guided to ~4.5% in FY27 including $75 million of one-time IEEPA tariff refunds), near Best Buy's 18-year GAAP median of 4.40%.",
      "tax_rate_representative": {
-      "answer": "no",
-      "why": "The base-year 24.0% was lowered by restructuring-related tax effects, while the company guides an adjusted rate of about 25.5% and the nine-month rate is 26.3%."
+      "answer": "yes",
+      "why": "The FY26 GAAP effective tax rate of 24.0% is close to the 24.8% adjusted effective tax rate and FY27 adjusted effective tax rate guidance of approximately 25.5%."
      },
-     "why": "Fiscal 2026 GAAP operating income carries about $361 million of restructuring and impairment charges, so it understates run-rate earnings. Year 1 (fiscal 2027) is already largely reported and guided, with revenue of $43.0-43.3 billion and an adjusted operating margin of about 4.5%. I keep part of the product-cycle and tariff-refund strength but fade it, because demand for consumer electronics is discretionary and cyclical."
+     "why": "Best Buy's FY26 GAAP operating income of $1,389 million (3.33% margin) was weighed down by $190 million in restructuring charges and $171 million in Best Buy Health goodwill and intangible impairments, plus $21 million of long-lived asset impairments. Excluding those items, adjusted operating income was $1,785 million (4.3% of revenue), and FY27 guidance points to revenue of $43.0-$43.3 billion and ~4.5% adjusted operating margin (aided by $75 million of non-recurring IEEPA tariff refunds in the first nine months of FY27). The business is a mature, cyclical consumer electronics retailer with strong working-capital efficiency but high vendor concentration and tariff exposure."
     },
-    "value_at_old_defaults": 82.23564028086244,
+    "value_at_old_defaults": 79.97468825653901,
     "values": {
-     "base": 95.34217041360442,
-     "bear": 79.12243520114781,
-     "bull": 112.04793344367997
+     "base": 88.9207353729932,
+     "bear": 66.18662380768154,
+     "bull": 116.59489628336007
     }
    },
    "3000": {
     "adjustments": {
-     "base_year_one_offs": [],
      "capital_events": {
       "excess_cash_after": 1568000000.0,
       "excess_cash_before": 1738000000.0,
@@ -378,18 +564,18 @@
       "flags": [],
       "gross_events": 200000000.0,
       "interim_end": "2026-10-31",
-      "market_cap": 20706556806.0,
+      "market_cap": 19498343360.0,
       "net_effect_on_excess_cash": -170000000.0,
       "shares": {
        "after": 208672334.0,
        "before": 212100000.0,
        "change": -3427666.0,
        "explained_range": [
-        -3426383.150256979,
-        -856595.7875642447
+        -3638698.6301369863,
+        -909674.6575342466
        ],
        "interim": 208672334.0,
-       "price_used": 99.23,
+       "price_used": 93.44,
        "replaced": true,
        "source": "xbrl"
       },
@@ -407,8 +593,90 @@
      "k0_after": 54742155.64516115,
      "k0_before": 54742155.64516115,
      "k0_interest": 47000000.0,
-     "one_offs_charge": 0,
-     "one_offs_gain": 0,
+     "non_operating": {
+      "flags": [],
+      "items": [],
+      "k_other0": 7742155.645161271,
+      "k_recur": 7742155.645161271,
+      "mode": "base_year_default",
+      "profile": {
+       "flagged": false,
+       "flips": false,
+       "high": 24963669.354838707,
+       "impact_median_prior": 0.007073361504620665,
+       "impact_zero": 0.0035497674557876083,
+       "k_other0": 7742155.645161271,
+       "low": -24711019.99999997,
+       "mad_prior": 8874935.403225802,
+       "median": -6961149.193548366,
+       "median_prior": -7685070.612710439,
+       "op": {
+        "base_only": false,
+        "excess0": -361000000.0,
+        "gp_above_sga": true,
+        "k_cost": false,
+        "k_offsets": false,
+        "leak": false,
+        "n_material": 0,
+        "n_years": 5,
+        "tripped": false,
+        "years": {
+         "2022-01-29": {
+          "excess": 34000000.0,
+          "gp": 11640000000.0,
+          "material": false,
+          "oi": 3039000000.0,
+          "revenue": 51761000000.0,
+          "sga": 8635000000.0
+         },
+         "2023-01-28": {
+          "excess": -147000000.0,
+          "gp": 9912000000.0,
+          "material": false,
+          "oi": 1795000000.0,
+          "revenue": 46298000000.0,
+          "sga": 7970000000.0
+         },
+         "2024-02-03": {
+          "excess": -153000000.0,
+          "gp": 9603000000.0,
+          "material": false,
+          "oi": 1574000000.0,
+          "revenue": 43452000000.0,
+          "sga": 7876000000.0
+         },
+         "2025-02-01": {
+          "excess": -472000000.0,
+          "gp": 9385000000.0,
+          "material": false,
+          "oi": 1262000000.0,
+          "revenue": 41528000000.0,
+          "sga": 7651000000.0
+         },
+         "2026-01-31": {
+          "excess": -361000000.0,
+          "gp": 9373000000.0,
+          "material": false,
+          "oi": 1389000000.0,
+          "revenue": 41691000000.0,
+          "sga": 7623000000.0
+         }
+        }
+       },
+       "price": 93.44,
+       "same_sign": false,
+       "short": false,
+       "sign_changes": 3,
+       "spike": false,
+       "trend": false,
+       "value_basis": "record_neutral",
+       "years": 5
+      },
+      "unused_answer": null,
+      "value_affine": true,
+      "value_slope": -4.378706990507908e-08
+     },
+     "nonop_taken_out": 0.0,
      "stamps": [
       "acquisitions_paid_not_filed_taken_as_0",
       "special_distributions_not_filed_taken_as_0",
@@ -422,106 +690,123 @@
     },
     "confidence": "medium",
     "diagnostics": {
-     "da_rule": "pooled",
+     "da_rule": "net_rollforward",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 16367333665.302086,
-     "seam_ratio": 0.9938305630738697,
-     "tv_share": 0.33479094543548743,
-     "wedge_rate_5": -0.0034541145339328427
+     "equity_value": 15877808096.587795,
+     "seam_ratio": 0.9997520535985138,
+     "tv_share": 0.43790416680202626,
+     "wedge_rate_5": -0.0007200903299231195
     },
     "flags": [
      "base_year_not_representative",
-     "tax_rate_representative_no: The base-year rate of 24.0% is below the 25.5% adjusted rate that management guides for FY27.",
-     "quotes_verified: 12 of 12",
+     "quotes_verified: 19 of 19",
      "acquisitions_paid_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
      "disposals_received_not_filed_taken_as_0",
      "shares_from_latest_interim"
     ],
     "inputs": {
-     "capex_to_revenue": 0.0172,
-     "fade_years": 8,
-     "long_run_op_margin": 0.042,
+     "capex_to_revenue": 0.0174,
+     "fade_years": 5,
+     "long_run_op_margin": 0.041,
      "op_margin": [
       0.045,
-      0.0445,
-      0.044,
-      0.0435,
-      0.043
+      0.043,
+      0.043,
+      0.042,
+      0.042
      ],
      "return_on_new_investment_long_run": 0.25,
      "rev_growth": [
       0.035,
+      0.025,
+      0.022,
       0.02,
-      0.015,
-      0.015,
-      0.015
+      0.02
      ],
-     "terminal_growth": 0.025
+     "terminal_growth": 0.02
     },
-    "old_defaults_inputs": "year 1 growth 0.0385 and margin 0.0429, margin 0.0348 (persist), growth 0.0375, terminal RONIC 0.1035 (equity return r 0.1035), F 10",
+    "old_defaults_inputs": "year 1 growth 0.0385 and margin 0.0429, margin 0.0348 (persist), growth 0.0375, terminal RONIC 0.1009 (equity return r 0.1009), F 10",
     "prior_read_claims": {
-     "dropped_unsupported": 7,
-     "kept": 63
+     "dropped_unsupported": 1,
+     "kept": 94
     },
     "ranges": {
      "long_run_op_margin": [
-      0.036,
-      0.048
+      0.032,
+      0.049
      ],
      "rev_growth_y3": [
       0.0,
-      0.03
+      0.04
      ],
      "terminal_growth": [
-      0.015,
-      0.032
+      0.01,
+      0.03
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.8871683661688032,
+      "beta_se": 0.05267056690347845,
+      "beta_used": 0.8937587629671903,
+      "beta_used_unclamped": 0.8937587629671903,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 1.13132,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "BBY",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.973006951888991,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.10088125529750878,
+     "loading_adjusted": 1.13132,
+     "rf": 0.0499,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.12084574694052175,
+     "ke_low": 0.08091676365449582,
+     "values_high": {
+      "base": 75.75890921260648,
+      "bear": 61.14520832151276,
+      "bull": 92.73395163050473
+     },
+     "values_low": {
+      "base": 114.41542428591094,
+      "bear": 83.97830385875478,
+      "bull": 155.2860742211695
+     }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "capital expenditure / revenue 0.0172"
-       },
-       {
         "id": "P5",
         "quote": "Capital expenditures of approximately $750 million, which is unchanged"
+       },
+       {
+        "id": "REC",
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0172; depreciation (without amortization of acquired intangibles) / revenue 0.0196."
+       },
+       {
+        "id": "F3",
+        "quote": "Additions to property and equipment | (536) | (529)"
        }
       ],
-      "quotes_given": 2,
-      "why": "Pooled history is 1.72% of revenue, and FY27 guidance of about $750M on about $43B of revenue is consistent at about 1.7%."
+      "quotes_given": 3,
+      "why": "FY27 capital expenditures guidance of approximately $750 million represents 1.74% of midpoint guided revenue ($43.15 billion), closely matching the 5-year pooled ratio of 1.72% and 9M FY27 additions to property and equipment of $536 million. No other capitalized cash outlays are disclosed on the cash flow statement."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P5",
-        "quote": "Raises FY27 Comparable Sales Guidance to 3.4% to 4.0%"
-       }
-      ],
-      "quotes_given": 1,
-      "why": "Moving from the elevated product-cycle margin to a normal margin should take several years. The base rate says about half of a margin gap persists 2 to 10 years later, so I use 8 years."
-     },
-     "long_run_op_margin": {
-      "quotes": [
-       {
-        "id": "P1",
-        "quote": "Some of our competitors have lower cost operating structures and seek to compete for sales primarily on price."
-       },
-       {
         "id": "REC",
         "quote": "2025-02-01 | $41,528.0 million | -0.0443 | 0.0304"
-       }
-      ],
-      "quotes_given": 2,
-      "why": "The filed history puts the margin at roughly 3.0% to 5.9% since FY2015 with a median near 4.4%. Lower-cost competitors and vendor concentration cap the upside, while Ads and Marketplace add some mix benefit, so I set 4.2%."
-     },
-     "op_margin": {
-      "quotes": [
-       {
-        "id": "P5",
-        "quote": "Adjusted operating income rate2 of approximately 4.5%"
        },
        {
         "id": "REC",
@@ -529,21 +814,61 @@
        }
       ],
       "quotes_given": 2,
-      "why": "Year 1 is anchored on guidance of about 4.5% adjusted. GAAP is close to adjusted because the restructuring charges are now small credits. I then drift the margin down as tariff refunds end and Marketplace and Ads investment and incentive compensation raise the SG&A rate."
+      "why": "Because revenue growth is already at 2.0% and operating margin is near its long-run level (4.2% vs. 4.1%) by year 5, a 5-year fade smoothly transitions Best Buy to steady state without assuming an extended competitive-advantage runway."
+     },
+     "long_run_op_margin": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "2022-01-29 | $51,761.0 million | 0.0952 | 0.0587"
+       },
+       {
+        "id": "REC",
+        "quote": "2026-01-31 | $41,691.0 million | 0.0039 | 0.0333"
+       },
+       {
+        "id": "P3",
+        "quote": "Adjusted operating income | $1,785 | $1,755 | $1,788"
+       }
+      ],
+      "quotes_given": 3,
+      "why": "A long-run GAAP operating margin of 4.1% sits modestly below the 2017\u20132026 median (~4.4%) and well below the pandemic peak (5.87%), balancing higher-margin services/advertising/marketplace mix against persistent specialty-retail price transparency, lower-cost rivals, and periodic restructuring."
+     },
+     "op_margin": {
+      "quotes": [
+       {
+        "id": "P5",
+        "quote": "Adjusted operating income rate2 of approximately 4.5%, compared to prior guidance of 4.4% to 4.5%"
+       },
+       {
+        "id": "P4",
+        "quote": "In the third quarter and first nine months of fiscal 2027, $41 million and $75 million, respectively, of tariffs imposed under the International Emergency Economic Powers Act (\"IEEPA\") were refunded pursuant to the U.S. Supreme Court decision on February 20, 2026, that such tariffs were unauthorized."
+       },
+       {
+        "id": "P5",
+        "quote": "The higher gross profit rate was primarily driven by IEEPA tariff refunds of $41 million and growth in Marketplace and Best Buy Ads. The previous items were partially offset by lower product margin rates."
+       }
+      ],
+      "quotes_given": 3,
+      "why": "Year 1 is anchored to FY27 adjusted operating margin guidance of ~4.5% (9M FY27 GAAP margin is 4.3%). Years 2\u20135 step down to 4.2%\u20134.3% because the $75 million in 9M FY27 IEEPA tariff refunds (~17 bps of annual revenue) will not recur, and underlying product margin pressure partially offsets growth in higher-margin Ads and Marketplace."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Base year: return on tangible capital 0.7112"
+        "quote": "Base year: return on tangible capital 0.7112; tax rate 0.2400; total debt $1,176.0 million; cash counted as excess $1,738.0 million; net debt (debt less that cash) $-562.0 million."
        },
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.1035"
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.1009."
+       },
+       {
+        "id": "P3",
+        "quote": "We believe this will unlock potential new commission and advertising revenue, without requiring inventory investment."
        }
       ],
-      "quotes_given": 2,
-      "why": "The base-year return on tangible capital of 71% is inflated by vendor-funded working capital and a small tangible base. New investment in stores, technology and Marketplace should earn far less, but still well above the 10.35% break-even."
+      "quotes_given": 3,
+      "why": "Base-year return on tangible capital is 71.12% because vendor payables finance most inventory and Marketplace/Ads require minimal inventory investment. Competitive intensity limits incremental returns on new capital relative to the legacy base, so 25% reflects a sharp fade while remaining comfortably above the 10.09% no-value-added hurdle."
      },
      "rev_growth": {
       "quotes": [
@@ -553,62 +878,80 @@
        },
        {
         "id": "P5",
-        "quote": "The company expects Q4 FY27 comparable sales to be in the range of 2.0% to 4.0%"
+        "quote": "The company expects Q4 FY27 comparable sales to be in the range of 2.0% to 4.0% and adjusted operating income rate to be in the range of 4.9% to 5.1%."
+       },
+       {
+        "id": "P4",
+        "quote": "Total stores | 1,064 | 1,083"
        }
       ],
-      "quotes_given": 2,
-      "why": "Year 1 (FY27) follows raised guidance of $43.0B to $43.3B, which is about 3.5% growth on $41.7B. Growth then fades toward low single digits as the product cycle and market-share gains normalize, since Q4 comparable sales are already guided lower than Q3."
+      "quotes_given": 3,
+      "why": "Year 1 reflects management's raised FY27 revenue guidance midpoint ($43.15 billion vs. $41.69 billion base year, +3.5%). Thereafter, growth moderates toward 2.0%\u20132.5% as the current computing/mobile upgrade cycle cools and a mature, slightly shrinking physical footprint (1,064 vs. 1,083 stores) offsets incremental Best Buy Ads and Marketplace expansion."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "long-run nominal growth anchor g_anchor 0.0375"
+        "quote": "Cost of equity r 0.1009; long-run nominal growth anchor g_anchor 0.0375."
+       },
+       {
+        "id": "P4",
+        "quote": "Total stores | 1,064 | 1,083"
        }
       ],
-      "quotes_given": 1,
-      "why": "This is a mature, share-stable consumer electronics retailer with a flat revenue history since FY2008. I set long-run growth below the 3.75% nominal anchor, near inflation-ish levels."
+      "quotes_given": 2,
+      "why": "Best Buy is a mature U.S. and Canadian specialty retailer with flat-to-slightly declining store count and cyclical consumer electronics demand, so terminal nominal growth of 2.0% is set below the 3.75% economy-wide anchor."
      }
     },
     "risks": [
      {
-      "bear_value": 0.005,
-      "input_hit": "rev_growth",
-      "risk": "Product cycle in computing and mobile fades and discretionary demand weakens, so growth falls back to roughly the FY26 pace."
-     },
-     {
-      "bear_value": 0.036,
+      "bear_value": 0.032,
       "input_hit": "long_run_op_margin",
-      "risk": "Tariff refunds end, product margins stay pressured, and Marketplace and Ads investment plus incentive pay push up SG&A. Lower-cost competitors and AI-driven price comparison add pressure, so the margin settles near the FY25 trough."
+      "risk": "New or modified tariffs on vendor imports from China, Mexico, and Southeast Asia raise product costs that cannot be fully passed through to price-sensitive shoppers."
      },
      {
-      "bear_value": 0.038,
-      "input_hit": "op_margin",
-      "risk": "New tariffs or memory-component cost increases cannot be fully passed on, and supplier concentration (five vendors at about 55% of purchases) weakens terms."
+      "bear_value": 0.034,
+      "input_hit": "long_run_op_margin",
+      "risk": "High supplier concentration (top 20 vendors = ~80% of purchases; top 5 = ~55% without long-term contracts) and memory component supply constraints erode product margins and availability."
+     },
+     {
+      "bear_value": 0.03,
+      "input_hit": "long_run_op_margin",
+      "risk": "Price-matching, lower-cost online rivals, and AI-driven shopping tools compress gross margins faster than higher-margin Best Buy Ads and Marketplace can offset."
+     },
+     {
+      "bear_value": 0.005,
+      "input_hit": "terminal_growth",
+      "risk": "Macroeconomic slowdown lengthens consumer electronics replacement cycles and depresses discretionary demand in core categories."
+     },
+     {
+      "bear_value": 0.12,
+      "input_hit": "return_on_new_investment_long_run",
+      "risk": "Strategic investments in Marketplace, Best Buy Ads, or technology fail to generate expected returns (similar to past Best Buy Health impairments)."
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.036,
+      "long_run_op_margin": 0.032,
       "rev_growth": [
-       0.020000000000000004,
-       0.005000000000000001,
+       0.013000000000000005,
+       0.0030000000000000027,
        0.0,
-       0.0,
-       0.0
+       -0.0019999999999999983,
+       -0.0019999999999999983
       ],
-      "terminal_growth": 0.015
+      "terminal_growth": 0.01
      },
      "bull": {
-      "long_run_op_margin": 0.048,
+      "long_run_op_margin": 0.049,
       "rev_growth": [
-       0.05,
-       0.035,
-       0.03,
-       0.03,
-       0.03
+       0.053000000000000005,
+       0.043000000000000003,
+       0.04,
+       0.038000000000000006,
+       0.038000000000000006
       ],
-      "terminal_growth": 0.032
+      "terminal_growth": 0.03
      }
     },
     "situation": {
@@ -616,41 +959,41 @@
      "cyclical": "yes",
      "debt_level_representative": {
       "answer": "yes",
-      "why": "Funded debt is small at about $1.2B against $3.2B of equity and rising earnings; operating leases are the larger fixed claim and sit outside this debt figure."
+      "why": "Total debt in the base year was $1,176 million ($11 million current plus $1,165 million long-term), and moved only slightly to $1,159 million ($10 million current plus $1,149 million long-term) as of October 31, 2026, reflecting a stable, low-leverage capital structure."
      },
-     "margin_position": "The FY26 GAAP margin of 3.33% is held down by $190M of restructuring and $171M of Best Buy Health impairments (adjusted 4.3%). FY27 is running near 4.5% adjusted, helped by a strong computing and mobile product cycle and one-off tariff refunds. That is close to or slightly above the company's own multi-year median of about 4.4%, so I expect a mild fade rather than further expansion.",
+     "margin_position": "GAAP operating margin in the base year (FY26 ended 2026-01-31) was 3.33%, depressed by $190 million of restructuring charges and $171 million of Best Buy Health goodwill and intangible impairments; adjusted operating margin was 4.3% ($1,785 million), and 9M FY27 GAAP operating margin rebounded to 4.3% aided by a $(22) million restructuring credit and $75 million of non-recurring IEEPA tariff refunds.",
      "tax_rate_representative": {
-      "answer": "no",
-      "why": "The base-year rate of 24.0% is below the 25.5% adjusted rate that management guides for FY27."
+      "answer": "yes",
+      "why": "The base-year effective tax rate of 24.0% (adjusted 24.8%) is close to the 24.5% U.S. statutory rate noted in the 10-K and broadly in line with FY24 (23.5%) and guided FY27 adjusted effective tax rate (~25.5%)."
      },
-     "why": "The FY26 base year carries large restructuring and impairment charges that depress GAAP operating margin. It also has almost no growth (0.4%). FY27 is clearly stronger, with comparable sales up 4.1% over nine months and guidance raised. I use guidance for year 1 and fade growth and margin as the product cycle and tariff refunds roll off."
+     "why": "FY26 GAAP operating income of $1,389 million (3.33% margin) was heavily weighed down by $190 million in restructuring charges and $171 million in Best Buy Health impairments, whereas adjusted operating income was $1,785 million (4.3%). In addition, FY27 comparable sales have accelerated to a guided 3.4% to 4.0% on stronger computing, mobile, and emerging categories, with Q3 FY27 operating margin at 4.4%. The base year therefore understates Best Buy's normalized earning power."
     },
-    "value_at_old_defaults": 82.23564028086244,
+    "value_at_old_defaults": 79.97468825653901,
     "values": {
-     "base": 92.90568718897718,
-     "bear": 77.348741892979,
-     "bull": 111.8819571942399
+     "base": 90.35856935137737,
+     "bear": 70.1456713469922,
+     "bull": 115.17890530009366
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": 82.23564028086244,
-  "value_at_old_defaults_quoted": 82.23564028086244,
-  "version": "decided.v3.1 2026-11-20 WO_NC10a"
+  "value_at_old_defaults": 79.97468825653901,
+  "value_at_old_defaults_quoted": 79.97468825653901,
+  "version": "decided.v3.8.4 2026-12-20 G2"
  },
- "equity_value": 19641059908.215176,
+ "equity_value": 18705315477.365818,
  "family": "operating",
  "far_from_price": false,
  "filed_shares": 208672334.0,
  "flags": [
-  "Best Buy recorded goodwill and intangible asset impairments of $171 (table in millions) related to Best Buy Health in fiscal 2026. The 10-Q income statement shows the same amount in the quarter ended Nov. 01, 2025, and none in the periods ended Oct. 31, 2026.",
-  "Best Buy ran a labor and store optimization restructuring initiative that began in the second quarter of fiscal 2026. It also ran a Best Buy Health restructuring that began in the first quarter of fiscal 2026. Fiscal 2026 restructuring charges were $190 (table in millions).",
-  "Best Buy received refunds of IEEPA tariffs of $41 million in the third quarter and $75 million in the first nine months of fiscal 2027. These followed the Supreme Court ruling of February 20, 2026 that the tariffs were unauthorized. The company says these refunds represent substantially all it has requested."
+  "Best Buy recorded $171 (table in millions) in goodwill and intangible asset impairments related to Best Buy Health in fiscal 2026.",
+  "Best Buy recorded $190 (table in millions) in restructuring charges in fiscal 2026 from a labor and store optimization initiative and a Best Buy Health optimization initiative.",
+  "Best Buy exited a component of its Best Buy Health business in fiscal 2026, recording impairment charges and a loss on disposal."
  ],
  "in_code_book": false,
- "ke": 0.10346625836155851,
+ "ke": 0.10088125529750878,
  "market_cap_at_publish": 20015849090,
- "model": "claude-sonnet-5-5",
+ "model": "gemini-helium-medium",
  "news": [
   {
    "day": "2026-12-17",
@@ -828,124 +1171,192 @@
  "pending_offer": null,
  "price_at_publish": 95.92,
  "qwen_book": null,
- "rate_band_verdicts": null,
+ "rate_band_verdicts": {
+  "high": "AVOID",
+  "low": "BUY"
+ },
+ "reading": {
+  "date": "2026-12-20T14:06:50Z",
+  "model": "gemini-helium-medium via agy",
+  "reused": false,
+  "run_dir": "cache/m3m_helium/runs/BBY_20261220T140650Z_0497b0620ce7_1"
+ },
  "release_truncated": [],
- "screener_commit": "afb691b1ebe42158b57548370643e333316e51c1",
+ "screener_commit": "ac08cc60ee0f634fcaa9e9d77ea3446989d68b1e",
  "seed_base": {
-  "1000": 95.34217041360442,
-  "3000": 92.90568718897718
+  "1000": 88.9207353729932,
+  "3000": 90.35856935137737
  },
  "seeds_agree": true,
  "share_unit_note": null,
- "source": "screener list refresh",
+ "source": "on request (method_changed)",
  "tasks": {
   "business_model": [
    {
-    "basis": "Stated in the 10-K Item 1 business description.",
-    "claim": "Best Buy is an omnichannel technology retailer. Customers buy online, in its stores or through in-home services, and it operates in the U.S. and Canada.",
+    "basis": "stated in S0 and P1",
+    "claim": "Best Buy Co., Inc. operates in the Consumer Cyclical sector and Specialty Retail industry, serving customers in the United States and Canada through an omnichannel platform (online, retail stores, and in-home).",
     "facts": [
+     "S0",
      "P1"
     ],
     "quotes": [
-     "whether they come to us online, visit our stores or invite us into their homes",
-     "We have operations in the U.S. and Canada."
+     "sector: Consumer Cyclical",
+     "industry: Specialty Retail",
+     "We have operations in the U.S. and Canada.",
+     "Both segments operate an omnichannel platform that allows customers to come to us online, visit our stores or invite us into their homes."
     ],
     "support": "supported"
    },
    {
-    "basis": "Segment definitions are stated in P1. Latest-quarter segment revenue is stated in the P5 earnings release text.",
-    "claim": "It reports two segments, Domestic (U.S. operations plus Best Buy Health) and International (all Canadian operations). Domestic is far larger: revenue of $9.4 billion against $820 million for International in the latest quarter.",
+    "basis": "stated in P1 and P4",
+    "claim": "The company reports two segments: Domestic (all U.S. states, districts, and territories plus Best Buy Health) and International (all operations in Canada).",
     "facts": [
      "P1",
-     "P5"
+     "P4"
     ],
     "quotes": [
-     "We have two reportable segments: Domestic and International."
+     "We have two reportable segments: Domestic and International.",
+     "The Domestic segment is comprised of our operations in all states, districts and territories of the U.S. and our Best Buy Health business.",
+     "The International segment is comprised of all our operations in Canada."
     ],
-    "support": "number_not_found"
+    "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K Item 1 category list. The categories were later reclassified, as noted in P4.",
-    "claim": "The business sells goods and services across six revenue categories: Computing and Mobile Phones, Consumer Electronics, Appliances, Entertainment, Services and Other. Services covers advertising, delivery, installation, marketplace commissions, memberships, repair and warranty-related services.",
+    "basis": "stated in P3",
+    "claim": "In fiscal 2026, consolidated revenue was $41,691 (table in millions), comprising $38,278 (table in millions) from Domestic and $3,413 (table in millions) from International.",
     "facts": [
-     "P1"
+     "P3"
+    ],
+    "quotes": [
+     "Selected consolidated financial data was as follows ($ in millions, except per share amounts):",
+     "Revenue | $41,691 | $41,528 | $43,452",
+     "Revenue | $38,278 | $38,238 | $40,097",
+     "Revenue | $3,413 | $3,290 | $3,355"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1 and P4",
+    "claim": "Both segments generate revenue across six categories: Computing and Mobile Phones, Consumer Electronics, Appliances, Entertainment, Services, and Other.",
+    "facts": [
+     "P1",
+     "P4"
     ],
     "quotes": [
      "Our Domestic and International segments have offerings in six revenue categories."
     ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "Stated in the P5 revenue mix table, which uses the recast category definitions.",
-    "claim": "In the Domestic segment's latest quarter, Computing and Mobile Phones was the largest category at 49% of revenue. Consumer Electronics was 25%, Appliances 10%, Services 9% and Entertainment 7%.",
-    "facts": [
-     "P5"
-    ],
-    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Figures are stated in F2 and P4. The drivers are stated in management's discussion in P4.",
-    "claim": "Comparable sales growth is the main revenue driver reported. Revenue rose to $10,236 (table in millions) from $9,672 (table in millions) in the latest quarter, and comparable sales rose 6.1%. Management cites computing, mobile phones and emerging categories such as AI glasses and trading cards, plus favorable product cycles and market share gains.",
+    "basis": "stated in P3 (prior to the fiscal 2027 revenue category reclassification disclosed in P4)",
+    "claim": "In fiscal 2026, Domestic segment revenue mix was 47% Computing and Mobile Phones, 28% Consumer Electronics, 11% Appliances, 7% Entertainment, 6% Services, and 1% Other.",
     "facts": [
-     "F2",
-     "P4",
+     "P3"
+    ],
+    "quotes": [
+     "Computing and Mobile Phones | 47% | 45% | 5.7% | 3.4%",
+     "Consumer Electronics | 28% | 29% | (5.4)% | (5.2)%",
+     "Appliances | 11% | 12% | (8.9)% | (14.8)%",
+     "Entertainment | 7% | 7% | 6.8% | (11.9)%",
+     "Services | 6% | 6% | 1.0% | 8.4%",
+     "Other | 1% | 1% | (6.3)% | 15.9%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P4",
+    "claim": "Beginning in the first quarter of fiscal 2027, Best Buy reclassified credit card revenue and digital content revenue (including digital gaming, software, and subscriptions) from various product categories into Services revenue without changing total revenue or net earnings.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "The reclassification primarily relates to credit card revenue and digital content revenue (including digital gaming, software and subscriptions) that were previously included in various product revenue categories and, following the reclassification, are now included within services revenue.",
+     "The reclassification impacts only the presentation of revenue by category and does not affect previously reported total revenue, total comparable sales, net earnings or cash flows."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3 and P5",
+    "claim": "Best Buy's digital channel represents roughly one-third of Domestic revenue: 34.4% in fiscal 2026 and 33.2% in Q3 FY27 (versus 31.8% in the prior-year quarter).",
+    "facts": [
+     "P3",
      "P5"
     ],
     "quotes": [
+     "Online revenue as a % of total segment revenue | 34.4% | 34.0% | 32.7%",
+     "Domestic online revenue of $3.1 billion increased 10.8% on a comparable basis, and as a percentage of total Domestic revenue, online revenue was 33.2% versus 31.8% last year."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P4 (and fulfillment mechanism stated in P1)",
+    "claim": "Physical stores anchor the omnichannel fulfillment network, with 1,064 total stores open as of October 31, 2026, compared with 1,083 as of November 1, 2025.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Total stores | 1,064 | 1,083"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3 and P5",
+    "claim": "Best Buy is scaling higher-margin profit streams through Best Buy Ads (its retail media network) and Best Buy Marketplace (launched in the Domestic segment in fiscal 2026), generating commission and advertising revenue without requiring inventory investment.",
+    "facts": [
+     "P3",
+     "P5"
+    ],
+    "quotes": [
+     "During fiscal 2026, we launched Best Buy Marketplace within our Domestic segment, which we believe will complement our existing product assortment with access to a broader range of products offered by marketplace sellers.",
+     "We believe this will unlock potential new commission and advertising revenue, without requiring inventory investment.",
+     "We also continued to scale Marketplace and Best Buy Ads, which are contributing to topline growth and supporting gross profit rate expansion."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P4",
+    "claim": "Revenue moves with comparable sales (driven by product cycles, market share, services, and emerging categories such as computing, mobile phones, AI glasses, and trading cards), reaching $10.2 billion in Q3 FY27 (comparable sales up 6.1%) and $29.0 billion in the first nine months of fiscal 2027 (comparable sales up 4.1%).",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "In the third quarter and first nine months of fiscal 2027, we generated $10.2 billion and $29.0 billion in revenue, respectively, and our comparable sales grew 6.1% and 4.1%, respectively, driven by growth in most of our categories.",
      "Comparable sales increased in the third quarter of fiscal 2027, primarily driven by computing, mobile phones and emerging categories such as AI glasses and trading cards."
     ],
     "support": "supported"
    },
    {
-    "basis": "Strategy is stated in the 10-K MD&A (P3). Contribution to gross profit is stated in the P5 release.",
-    "claim": "Management is building higher-margin profit streams alongside product retail: the Best Buy Ads retail media network and Best Buy Marketplace. It says these can add commission and advertising revenue without inventory investment, and they supported the gross profit rate in the latest quarter.",
+    "basis": "stated in F2",
+    "claim": "Primary operating expenses are Cost of sales ($22,067 in the nine months ended October 31, 2026; table in millions) and SG&A ($5,663; table in millions).",
     "facts": [
-     "P3",
+     "F2"
+    ],
+    "quotes": [
+     "Cost of sales | 7,792 | 7,424 | 22,067 | 21,386",
+     "Selling, general and administrative expenses | 1,999 | 1,884 | 5,663 | 5,434"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P4 and P5",
+    "claim": "Gross profit rate is driven by product margin rates, growth in Marketplace and Best Buy Ads, supply chain costs, and tariff impacts or refunds, including $41 million of IEEPA tariff refunds in Q3 FY27 and $75 million in the first nine months of fiscal 2027 recorded as reductions to Cost of sales.",
+    "facts": [
+     "P4",
      "P5"
     ],
     "quotes": [
-     "We believe this will unlock potential new commission and advertising revenue, without requiring inventory investment."
+     "In the third quarter and first nine months of fiscal 2027, $41 million and $75 million, respectively, of tariffs imposed under the International Emergency Economic Powers Act (\"IEEPA\") were refunded pursuant to the U.S. Supreme Court decision on February 20, 2026, that such tariffs were unauthorized.",
+     "Tariff refunds are recorded as a reduction to Cost of Sales on our Condensed Consolidated Statements of Earnings in the fiscal period received.",
+     "The higher gross profit rate was primarily driven by IEEPA tariff refunds of $41 million and growth in Marketplace and Best Buy Ads.",
+     "The previous items were partially offset by lower product margin rates."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the income statement (F2) and the MD&A table (P4).",
-    "claim": "Cost of sales and SG&A are the two large cost lines. In the latest quarter, gross profit of 2,444 (table in millions) was 23.9% of revenue, and SG&A of 1,999 (table in millions) was 19.5% of revenue, leaving operating income of 452 (table in millions).",
-    "facts": [
-     "F2",
-     "P4"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the P5 earnings release.",
-    "claim": "Domestic gross profit rate rose to 24.1% from 23.3% in the latest quarter. The release attributes this to IEEPA tariff refunds of $41 million and growth in Marketplace and Best Buy Ads, partly offset by lower product margin rates.",
-    "facts": [
-     "P5"
-    ],
-    "quotes": [
-     "The higher gross profit rate was primarily driven by IEEPA tariff refunds of $41 million and growth in Marketplace and Best Buy Ads."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Refund amounts and accounting are stated in P4. The import share is stated in P3.",
-    "claim": "Tariff refunds reduce cost of sales when received. They were $41 million in the latest quarter and $75 million over nine months. Best Buy directly imports only a small share of its assortment but depends heavily on vendor imports.",
+    "basis": "stated in P3 and P5",
+    "claim": "SG&A rate is influenced by employee compensation (including incentive compensation), strategic investments in Marketplace and Best Buy Ads, efficiency and cost-reduction initiatives, and sales-volume leverage.",
     "facts": [
      "P3",
-     "P4"
-    ],
-    "quotes": [
-     "Tariff refunds are recorded as a reduction to Cost of Sales on our Condensed Consolidated Statements of Earnings in the fiscal period received."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the P5 earnings release.",
-    "claim": "Domestic adjusted SG&A rose to 19.6% of revenue from 19.2%. The release attributes this mainly to higher incentive compensation and investment in Marketplace and Best Buy Ads, partly offset by leverage from higher sales volume.",
-    "facts": [
      "P5"
     ],
     "quotes": [
@@ -954,17 +1365,8 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the P5 segment table and text.",
-    "claim": "Domestic is more profitable than International. Latest-quarter adjusted operating income was 4.5% of revenue for Domestic and 2.9% for International. International gross profit rate fell to 21.6% from 22.8% on lower product margin rates.",
-    "facts": [
-     "P5"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-K Item 1 and Item 1A.",
-    "claim": "Supply is concentrated in a few vendors. The 20 largest suppliers made up about 80% of merchandise purchased, with five suppliers (Apple, Samsung, HP, LG and Sony) at about 55%. Best Buy generally has no long-term written supply contracts.",
+    "basis": "stated in P1 and P2",
+    "claim": "Merchandise sourcing is heavily concentrated: in fiscal 2026, the 20 largest suppliers accounted for approximately 80% of merchandise purchased, with five suppliers (Apple, Samsung, HP, LG, and Sony) representing approximately 55%, generally without long-term written supply contracts.",
     "facts": [
      "P1",
      "P2"
@@ -973,99 +1375,104 @@
      "In fiscal 2026, our 20 largest suppliers accounted for approximately 80% of the merchandise we purchased, with five suppliers \u2013 Apple, Samsung, HP, LG and Sony \u2013 representing approximately 55% of total merchandise purchased.",
      "We generally do not have long-term written contracts with our vendors that would require them to continue supplying us with merchandise or that secure any of the key terms of our arrangements."
     ],
-    "support": "number_not_found"
+    "support": "supported"
    },
    {
-    "basis": "Seasonality is stated in P1. The balance sheet figures are stated in F1.",
-    "claim": "The business is seasonal and uses working capital. It builds inventory ahead of holiday demand, and the fiscal fourth quarter produces a large share of revenue and earnings. Inventory was 8,904 (table in millions) at the latest quarter-end against 5,230 (table in millions) at fiscal year-end, with accounts payable of 8,557 against 4,745.",
+    "basis": "stated in P2 and P3",
+    "claim": "Although Best Buy directly imports approximately 1% to 3% of its assortment, its supply chain is heavily reliant on vendor imports from countries including China, Mexico, and Southeast Asia, exposing costs to tariffs and geopolitical trade disruptions.",
     "facts": [
-     "F1",
-     "P1"
+     "P2",
+     "P3"
     ],
     "quotes": [
-     "Our working capital needs typically increase in the months leading up to the holiday shopping season as we purchase inventory in advance of expected sales.",
-     "A large proportion of our revenue and earnings is generated in the fiscal fourth quarter, which includes the majority of the holiday shopping season."
+     "While we directly import approximately 1% to 3% of our overall assortment, our global supply chain for consumer electronics is heavily reliant on vendor imports from foreign countries (including products sourced from China, Mexico and Southeast Asia)."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K Item 1 and Item 1A.",
-    "claim": "Competition and pricing limit margins. Best Buy faces multi-channel retailers, e-commerce businesses, vendors and mobile carriers, some with lower cost structures that compete mainly on price. It maintains price-matching policies.",
+    "basis": "stated in P1 and F1",
+    "claim": "The business is strongly seasonal, generating a large proportion of revenue and earnings during the fiscal fourth quarter holiday shopping season, which drives pre-holiday inventory and accounts payable build-ups (Merchandise inventories rose from 5,230 to 8,904 and Accounts payable rose from 4,745 to 8,557 between January 31, 2026 and October 31, 2026; table in millions).",
+    "facts": [
+     "P1",
+     "F1"
+    ],
+    "quotes": [
+     "A large proportion of our revenue and earnings is generated in the fiscal fourth quarter, which includes the majority of the holiday shopping season.",
+     "Our working capital needs typically increase in the months leading up to the holiday shopping season as we purchase inventory in advance of expected sales.",
+     "Merchandise inventories | 8,904 | 5,230 | 7,993",
+     "Accounts payable | 8,557 | 4,745 | 7,319"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1 and P2",
+    "claim": "Best Buy faces competition from multi-channel retailers, e-commerce businesses, technology service providers, traditional store-based retailers, vendors, and mobile network carriers, and uses price-matching policies to remain price competitive.",
     "facts": [
      "P1",
      "P2"
     ],
     "quotes": [
-     "Some of our competitors have lower cost operating structures and seek to compete for sales primarily on price."
+     "Our competitors are primarily multi-channel retailers, e-commerce businesses, technology service providers, traditional store-based retailers, vendors and mobile network carriers who offer their products and services directly to customers.",
+     "In addition, we have price-matching policies that allow customers to request that we match a price offered by certain retail stores and online operators."
     ],
     "support": "supported"
    }
   ],
   "competitive_position": [
    {
-    "basis": "Stated in the 10-K Item 1; the 'advantage' view is management's belief, not independently evidenced.",
-    "claim": "Best Buy is an omnichannel specialty retailer of consumer technology with a physical store base of 1,068 stores at fiscal 2026 year-end across the U.S. and Canada. Management says its stores are an important competitive advantage.",
+    "basis": "stated in P1 as management's belief and operating description",
+    "claim": "Best Buy operates an omnichannel platform across the U.S. and Canada, combining online, in-store, and in-home capabilities that management views as key competitive advantages.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "We had 1,068 stores at the end of fiscal 2026 throughout our Domestic and International segments."
+     "We believe our ability to help customers online, in our stores and in their homes, and to connect technology product and solutions with customer needs, provide us key competitive advantages.",
+     "We have operations in the U.S. and Canada."
     ],
     "support": "supported"
    },
    {
-    "basis": "Revenue and comparable sales are stated in the filings and release. The share-gain claim is management's assertion.",
-    "claim": "Sales momentum is strong in the latest quarter. Q3 FY27 revenue was 10,236 versus 9,672 a year earlier (table in millions), and comparable sales rose 6.1%. Management attributes this to a product cycle and market share gains.",
+    "basis": "stated in P1",
+    "claim": "The physical store footprint totaled 1,068 stores at the end of fiscal 2026 and includes vendor store-within-a-store concepts designed for closer vendor partnerships and customer experience.",
     "facts": [
-     "F2",
-     "P4",
-     "P5"
+     "P1"
     ],
     "quotes": [
-     "Disciplined execution, a compelling product cycle and continued market share gains helped drive broad-based topline momentum across nearly all product categories, our services offerings, and both our digital and store channels."
+     "We had 1,068 stores at the end of fiscal 2026 throughout our Domestic and International segments.",
+     "Our stores are a vital component of our omnichannel strategy, and we believe they are an important competitive advantage.",
+     "We also have vendor store-within-a-store concepts to allow closer vendor partnerships and a higher quality customer experience."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in 10-K MD&A.",
-    "claim": "The position has improved from a weak base. Fiscal 2026 comparable sales returned to growth at 0.5% after declines in prior years, and management says it stabilized its market share.",
+    "basis": "stated in P3",
+    "claim": "Management reported that Best Buy stabilized its market share position in fiscal 2026 as consolidated comparable sales returned to growth of 0.5% on revenue of $41,691 (table in millions).",
     "facts": [
      "P3"
     ],
     "quotes": [
-     "our comparable sales returned to growth and we stabilized our market share position while navigating a complex and often evolving tariff situation"
+     "In fiscal 2026, our comparable sales returned to growth and we stabilized our market share position while navigating a complex and often evolving tariff situation."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the earnings release and 10-Q MD&A.",
-    "claim": "Gross margin is higher in Q3 FY27, with the gross profit rate at 23.9% versus 23.2%. The Domestic rate was 24.1% versus 23.3%, helped by one-time tariff refunds and by growth in Marketplace and Best Buy Ads, and partly offset by lower product margin rates.",
+    "basis": "stated in P4 and P5",
+    "claim": "In Q3 FY27 and the first nine months of FY27, comparable sales increased 6.1% and 4.1%, respectively, which management attributed in part to market share gains.",
     "facts": [
-     "F2",
      "P4",
      "P5"
     ],
     "quotes": [
-     "The higher gross profit rate was primarily driven by IEEPA tariff refunds of $41 million and growth in Marketplace and Best Buy Ads."
+     "Revenue growth was broad-based across nearly all product categories, our services offerings and both our digital and store channels, supported by favorable product cycles and market share gains.",
+     "Our team delivered strong third quarter performance, with comparable sales growth of 6.1% which was ahead of our expectations and our highest in five years"
     ],
     "support": "supported"
    },
    {
-    "basis": "Figures are stated in the statements and the release. The comparison with the adjusted measure is inferred.",
-    "claim": "Profitability recovered against a year earlier that carried impairments. Q3 operating income was 452 versus 198, and net earnings were 353 versus 140 (table in millions). On an adjusted basis the operating margin rose less, to 4.4% from 4.0%.",
+    "basis": "stated in P3 and P5",
+    "claim": "Digital reach is a substantial part of the Domestic business, representing 34.4% of Domestic segment revenue in fiscal 2026 ($13,166, table in millions) and 33.2% ($3.1 billion) in Q3 FY27 with 10.8% comparable online sales growth.",
     "facts": [
-     "F2",
-     "P5"
-    ],
-    "quotes": [
-     "Adjusted operating income as a % of revenue | 4.4% | 4.0%"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the earnings release.",
-    "claim": "Digital is a growing part of the Domestic business. Q3 comparable online sales rose 10.8%, and online was 33.2% of Domestic revenue versus 31.8% a year earlier.",
-    "facts": [
+     "P3",
      "P5"
     ],
     "quotes": [
@@ -1074,59 +1481,121 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K and the release; the margin mechanism is partly inferred.",
-    "claim": "The company is pursuing new profit streams, Best Buy Ads and Best Buy Marketplace, to strengthen its position. Domestic Services comparable sales rose 8.7% in Q3.",
+    "basis": "stated in P3 and P5",
+    "claim": "Best Buy is scaling Best Buy Ads and Best Buy Marketplace to expand its assortment without inventory investment and support gross profit rate expansion.",
     "facts": [
      "P3",
      "P5"
     ],
     "quotes": [
-     "Our multi-year strategy remains consistent, which is to strengthen our position in retail as a leading omnichannel destination for technology, while at the same time scaling new profit streams."
+     "We believe this will unlock potential new commission and advertising revenue, without requiring inventory investment.",
+     "We also continued to scale Marketplace and Best Buy Ads, which are contributing to topline growth and supporting gross profit rate expansion."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K Items 1 and 1A.",
-    "claim": "Supplier concentration is a named threat. The five largest suppliers were about 55% of merchandise purchased in fiscal 2026 and the 20 largest about 80%. The company generally has no long-term supply contracts.",
+    "basis": "stated in P1 and P2",
+    "claim": "Best Buy faces intense competition from multi-channel retailers, e-commerce businesses, technology service providers, traditional store-based retailers, vendors, and mobile network carriers selling directly to customers.",
     "facts": [
      "P1",
      "P2"
     ],
     "quotes": [
+     "We compete against many local, regional, national and international retailers (both online and brick and mortar), as well as against some of our vendors and mobile network carriers that are leveraging their own direct-to-customer channels to market and sell products."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1 and P2",
+    "claim": "Best Buy's service-heavy operating model creates a potentially higher cost structure than lower-cost competitors, pressuring margins alongside price-matching policies and real-time digital price comparison amplified by AI shopping tools.",
+    "facts": [
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "Because our strategy is based on offering superior levels of customer service and a full range of complementary services, our cost structure may be higher than some of our competitors, creating additional margin pressure.",
+     "Further, our flexibility to modify selling prices is limited due to digital technology that enables consumers to compare prices on a real-time basis, a challenge that is further amplified by the increasing use of AI-driven tools and shopping platforms."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2",
+    "claim": "AI-driven disruption poses a competitive threat if Best Buy fails to adapt to AI-driven search and shopping bots or keep pace with competitors' strategic use of AI.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Inability to quickly adapt to changes in customer behavior (e.g., AI-driven search, AI shopping bots) could have an adverse impact our financial results.",
+     "Further, as our competitors develop and expand their strategic use of AI, our operations and profitability could be adversely impacted if we fail to execute or maintain our own focused AI strategy that drives technological advancement and innovation."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2",
+    "claim": "Best Buy faces diverse competition for advertising spend through retail media networks and competes against third-party sellers on its own Best Buy Marketplace platform.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Competition is becoming increasingly diverse, including through the expansion of retail media networks, such as our retail media network, Best Buy Ads, which competes for brand marketing spend and advertiser attention.",
+     "Additionally, as our Best Buy Marketplace platform expands, where third-party sellers can sell products on our platform, we face the added challenge of competing not only with external sellers but also with third-party sellers on our own platform."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1 and P2",
+    "claim": "Heavy reliance on a concentrated supplier base without long-term written supply contracts is a structural threat, with 20 suppliers representing approximately 80% of fiscal 2026 merchandise purchases and 5 suppliers (Apple, Samsung, HP, LG, and Sony) representing approximately 55%.",
+    "facts": [
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "In fiscal 2026, our 20 largest suppliers accounted for approximately 80% of the merchandise we purchased, with five suppliers \u2013 Apple, Samsung, HP, LG and Sony \u2013 representing approximately 55% of total merchandise purchased.",
      "We generally do not have long-term written contracts with our vendors that would require them to continue supplying us with merchandise or that secure any of the key terms of our arrangements."
     ],
     "support": "number_not_listed"
    },
    {
-    "basis": "Stated in the 10-K.",
-    "claim": "Competitive pressure on price and cost structure is named as a threat. Some competitors have lower cost operating structures, and Best Buy's service-heavy model may carry higher costs.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "Some of our competitors have lower cost operating structures and seek to compete for sales primarily on price.",
-     "Because our strategy is based on offering superior levels of customer service and a full range of complementary services, our cost structure may be higher than some of our competitors, creating additional margin pressure."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-K risk factors and MD&A.",
-    "claim": "Technology shifts and AI-driven shopping are listed as competitive threats. New entrants and AI shopping behaviour could change how customers find and buy products.",
+    "basis": "stated in P2",
+    "claim": "Dependence on a small number of mobile network carriers exposes Best Buy to contract, upgrade, or direct-channel changes that can reduce upgrade volumes and profitability.",
     "facts": [
      "P2"
     ],
     "quotes": [
-     "Inability to quickly adapt to changes in customer behavior (e.g., AI-driven search, AI shopping bots) could have an adverse impact our financial results."
+     "We are also dependent on a small number of mobile carriers to allow us to offer mobile devices with carrier connections.",
+     "In addition, our carriers may also serve customers through their own stores, websites, mobile applications and call centers or through other competing retail channels."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K risk factors and MD&A.",
-    "claim": "Tariffs and supply-chain exposure threaten costs. Only about 1% to 3% of the assortment is imported directly, but the supply chain is heavily reliant on vendor imports from China, Mexico and Southeast Asia. The 10-K also cites memory component cost and availability constraints.",
+    "basis": "stated in P2",
+    "claim": "Best Buy's services strategy faces threats from lower-cost competitors eroding premium service value, membership margin pressure, and shifting online purchasing reducing ancillary service attachment.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "pressure from lower-cost competitors that could erode the value proposition of our premium services;",
+     "margin pressure from membership offerings;"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2 and P3; refund amounts stated in P4",
+    "claim": "Indirect exposure to tariffs and vendor imports from China, Mexico, and Southeast Asia\u2014despite direct imports being only approximately 1% to 3% of assortment\u2014creates cost and pricing risk.",
     "facts": [
      "P2",
      "P3"
+    ],
+    "quotes": [
+     "While we directly import approximately 1% to 3% of our overall assortment, our global supply chain for consumer electronics is heavily reliant on vendor imports from foreign countries (including products sourced from China, Mexico and Southeast Asia)."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2",
+    "claim": "Industry-wide memory component supply constraints pose a risk to product costs, availability, and margins.",
+    "facts": [
+     "P2"
     ],
     "quotes": [
      "Globally, the cost and availability of memory components have been, and may continue to be, affected by industry-wide supply constraints."
@@ -1134,285 +1603,370 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the earnings release segment data.",
-    "claim": "The International segment is weaker than Domestic. Q3 comparable sales rose 4.9%, but the gross profit rate fell to 21.6% from 22.8% and adjusted operating income fell to 24 from 28 (table in millions).",
+    "basis": "stated in P2",
+    "claim": "Brand perception and reputation face risks from third-party Marketplace seller failures, fraud impersonating Geek Squad, and rapid social media dissemination of negative or fictitious information.",
     "facts": [
-     "P5"
+     "P2"
     ],
     "quotes": [
-     "The lower gross profit rate was primarily due to lower product margin rates."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-K MD&A and the income statement.",
-    "claim": "The Best Buy Health business has been a drag. Goodwill and intangible impairments tied to it were 171 in Q3 of the prior year (table in millions), reflecting revised growth and margin projections.",
-    "facts": [
-     "F2",
-     "P3"
-    ],
-    "quotes": [
-     "The impairments reflect downward revisions of our revenue growth rates and margin rates compared to previous projections, in part due to pressures in the Medicaid and Medicare Advantage markets."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Figures are stated in the statements; the funding interpretation is inferred.",
-    "claim": "Working-capital and cash position support operations. Inventory of 8,904 is largely matched by accounts payable of 8,557, and operating cash flow for nine months was 1,563 versus 684 (table in millions). Working capital needs rise before the holiday season.",
-    "facts": [
-     "F1",
-     "F3",
-     "P1"
-    ],
-    "quotes": [
-     "Our working capital needs typically increase in the months leading up to the holiday shopping season as we purchase inventory in advance of expected sales."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the earnings release.",
-    "claim": "Management raised FY27 guidance, which signals confidence in the current position. Comparable sales guidance is now 3.4% to 4.0%, and Q4 comparable sales are expected at 2.0% to 4.0%.",
-    "facts": [
-     "P5"
-    ],
-    "quotes": [
-     "Raises FY27 Comparable Sales Guidance to 3.4% to 4.0%"
+     "As we grow certain areas of the business (including Best Buy Marketplace, where there is a risk that third-party sellers, products, partners and services may fail to meet customer expectations), our reputation may be negatively affected.",
+     "Third parties may commit fraud (e.g., AI-driven fraud or impersonation of Geek Squad agents) while using our brand without our permission, possibly harming brand perception or reputation."
     ],
     "support": "supported"
    }
   ],
   "financial_health": [
    {
-    "basis": "stated in the balance sheet",
-    "claim": "Cash and cash equivalents were 1,990 (table in millions) at the latest quarter end, up from 1,738 at the prior fiscal year-end and 923 a year earlier.",
+    "basis": "stated in the cited item (F1)",
+    "claim": "Cash and cash equivalents stood at $ 1,990 as of Oct. 31, 2026, up from $ 1,738 as of Jan. 31, 2026 and $ 923 as of Nov. 01, 2025 (table in millions).",
     "facts": [
      "F1"
     ],
-    "quotes": [],
+    "quotes": [
+     "Cash and cash equivalents | $ 1,990 | $ 1,738 | $ 923"
+    ],
     "support": "supported"
    },
    {
-    "basis": "stated in the balance sheet; the observation about inventory share is inferred from its line items",
-    "claim": "Total current assets were 12,498 (table in millions) against total current liabilities of 11,446. Merchandise inventories of 8,904 make up most of current assets.",
+    "basis": "stated in the cited item (F3)",
+    "claim": "Total cash, cash equivalents and restricted cash at end of period reached $ 2,265 as of Oct. 31, 2026, compared with $ 1,194 as of Nov. 01, 2025 (table in millions).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Cash, cash equivalents and restricted cash at end of period | $ 2,265 | $ 1,194"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item (F1)",
+    "claim": "Total current assets were 12,498 and total current liabilities were 11,446 as of Oct. 31, 2026, compared with 8,504 and 7,679 as of Jan. 31, 2026 (table in millions).",
     "facts": [
      "F1"
     ],
-    "quotes": [],
+    "quotes": [
+     "Total current assets | 12,498 | 8,504 | 10,573",
+     "Total current liabilities | 11,446 | 7,679 | 10,113"
+    ],
     "support": "supported"
    },
    {
-    "basis": "balance-sheet figures are stated; the funding mechanism is inferred from the balance sheet and the 10-K working capital text",
-    "claim": "Inventory and payables rose together into the holiday build. Merchandise inventories were 8,904 (table in millions) against 5,230 at fiscal year-end, and accounts payable were 8,557 against 4,745. Vendors therefore fund most of the seasonal inventory build.",
+    "basis": "stated in the cited item (P1)",
+    "claim": "The company funds operations through available cash and cash equivalents and operating cash flows, and maintains a revolving credit facility for additional working capital needs, general corporate purposes, investments and growth opportunities.",
     "facts": [
-     "F1",
      "P1"
     ],
     "quotes": [
+     "We fund our business operations through a combination of available cash and cash equivalents and cash flows generated from operations.",
+     "In addition, our revolving credit facility is available for additional working capital needs, for general corporate purposes, investments and growth opportunities."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item (F1)",
+    "claim": "Long-term debt was 1,149 and the current portion of long-term debt was 10 as of Oct. 31, 2026, slightly below 1,165 and 11 as of Jan. 31, 2026, against total equity of 3,231 (table in millions).",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Long-term debt | 1,149 | 1,165 | 1,155",
+     "Current portion of long-term debt | 10 | 11 | 10",
+     "Total equity | 3,231 | 2,964 | 2,653"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item (F1)",
+    "claim": "Operating lease liabilities represent a larger balance-sheet obligation than debt, with long-term operating lease liabilities of 2,321 and current portion of operating lease liabilities of 618 as of Oct. 31, 2026 (table in millions).",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Long-term operating lease liabilities | 2,321 | 2,334 | 2,309",
+     "Current portion of operating lease liabilities | 618 | 623 | 619"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item (F2)",
+    "claim": "Nine-month interest expense was (33) compared with operating income of 1,243 and investment income and other of 64 (table in millions).",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [
+     "Interest expense | (11) | (12) | (33) | (36)",
+     "Operating income | 452 | 198 | 1,243 | 668",
+     "Investment income and other | 25 | 19 | 64 | 52"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item (F3)",
+    "claim": "Total cash provided by operating activities was 1,563 for the nine months ended Oct. 31, 2026, up from 684 in the prior-year period (table in millions).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Total cash provided by operating activities | 1,563 | 684"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F3 and P1; relationship inferred from working capital line items",
+    "claim": "Operating cash flow benefited from accounts payable growth of 3,767, which offset the merchandise inventories cash outflow of (3,687) ahead of the holiday season (table in millions).",
+    "facts": [
+     "F3",
+     "P1"
+    ],
+    "quotes": [
+     "Accounts payable | 3,767 | 2,315",
+     "Merchandise inventories | (3,687) | (2,903)",
      "Our working capital needs typically increase in the months leading up to the holiday shopping season as we purchase inventory in advance of expected sales."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the balance sheet; the comparison of leases with financial debt is inferred",
-    "claim": "Funded debt is small relative to equity. Long-term debt was 1,149 (table in millions) with a current portion of 10, against total equity of 3,231. Operating lease liabilities add 2,321 long-term and 618 current.",
-    "facts": [
-     "F1"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the income statement; the ample-room reading is inferred",
-    "claim": "Interest burden is light against operating profit. Nine-month interest expense was 33 (table in millions) against operating income of 1,243.",
-    "facts": [
-     "F2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cash-flow statement",
-    "claim": "Operating cash flow was much higher than a year earlier. Total cash provided by operating activities for nine months was 1,563 (table in millions) against 684, while additions to property and equipment were 536 against 529.",
+    "basis": "stated in the cited item (F3)",
+    "claim": "Operating cash quality also reflected the absence of prior-year non-cash charges, with goodwill and intangible asset impairments at 0 versus 171 and restructuring charges at (22) versus 218 in the prior-year nine-month period (table in millions).",
     "facts": [
      "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cash-flow statement; the reading of working capital is inferred",
-    "claim": "Cash conversion benefited from working capital and non-cash charges. Operating cash flow of 1,563 (table in millions) exceeded net earnings of 944. Depreciation and amortization of 584 was added back, and the inventory outflow of (3,687) was nearly offset by a payables inflow of 3,767.",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 10-Q MD&A and the earnings release; the one-off reading is inferred",
-    "claim": "Reported margin includes a one-off tariff refund benefit. Refunds of IEEPA tariffs of 41 in the quarter and 75 for nine months were recorded as a reduction to cost of sales. The company says they represent substantially all the refunds it has requested.",
-    "facts": [
-     "P4",
-     "P5"
     ],
     "quotes": [
-     "Tariff refunds are recorded as a reduction to Cost of Sales on our Condensed Consolidated Statements of Earnings in the fiscal period received."
+     "Goodwill and intangible asset impairments | 0 | 171",
+     "Restructuring charges | (22) | 218"
     ],
-    "support": "number_not_found"
+    "support": "supported"
    },
    {
-    "basis": "stated in the cash-flow statement and the earnings release; the funding reading is inferred",
-    "claim": "Operating cash covered shareholder payouts. Nine-month dividends were 606 (table in millions) and repurchases 185, with total financing outflow of 788. Cash, cash equivalents and restricted cash ended the period at 2,265 against 1,194 a year earlier. A quarterly dividend of $0.96 per share was declared, and the company expects about $300 million of repurchases this fiscal year.",
+    "basis": "stated in the cited item (P4)",
+    "claim": "Nine-month earnings and cash generation included one-time IEEPA tariff refunds of $41 million in Q3 FY27 and $75 million in the first nine months of FY27, recorded as a reduction to cost of sales.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "In the third quarter and first nine months of fiscal 2027, $41 million and $75 million, respectively, of tariffs imposed under the International Emergency Economic Powers Act (\"IEEPA\") were refunded pursuant to the U.S. Supreme Court decision on February 20, 2026, that such tariffs were unauthorized.",
+     "These refunds, in aggregate, represent substantially all of the tariff refunds we have requested."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items (F3, P5)",
+    "claim": "Additions to property and equipment totaled (536) for the nine months ended Oct. 31, 2026, compared with (529) a year earlier, and management guides FY27 capital expenditures of approximately $750 million (table in millions).",
     "facts": [
      "F3",
      "P5"
     ],
     "quotes": [
+     "Additions to property and equipment | (536) | (529)",
+     "Capital expenditures of approximately $750 million, which is unchanged"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items (P5, F3)",
+    "claim": "Year-to-date shareholder returns totaled $791 million, consisting of $606 million in dividends and $185 million in share repurchases, with full-year FY27 share repurchases guided at approximately $300 million.",
+    "facts": [
+     "P5",
+     "F3"
+    ],
+    "quotes": [
+     "On a year-to-date basis, the company has returned a total of $791 million to shareholders through dividends of $606 million and share repurchases of $185 million.",
      "The company expects to spend approximately $300 million on share repurchases during FY27."
     ],
     "support": "supported"
    },
    {
-    "basis": "balance-sheet and cash-flow figures are stated; the capacity to repay is inferred; the revolver is stated in the 10-K",
-    "claim": "Near-term refinancing need is small. The current portion of long-term debt was 10 (table in millions), against 1,149 of long-term debt, and nine-month debt repayments were 10. Cash of 1,990 exceeds the current portion. The company states that a revolving credit facility is available for working capital.",
+    "basis": "stated in F1 and F3; coverage comparison inferred",
+    "claim": "Near-term debt due within one year is limited to the current portion of long-term debt of 10 as of Oct. 31, 2026, matching debt repayments of (10) in the nine months ended Oct. 31, 2026 (table in millions), well covered by cash and cash equivalents of $ 1,990 (table in millions).",
     "facts": [
      "F1",
-     "F3",
-     "P1"
+     "F3"
     ],
     "quotes": [
-     "In addition, our revolving credit facility is available for additional working capital needs, for general corporate purposes, investments and growth opportunities."
+     "Current portion of long-term debt | 10 | 11 | 10",
+     "Repayments of debt | (10) | (10)",
+     "Cash and cash equivalents | $ 1,990 | $ 1,738 | $ 923"
     ],
     "support": "supported"
    }
   ],
   "growth_thesis": [
    {
-    "basis": "Stated in the 10-Q MD&A and the earnings release.",
-    "claim": "Top-line growth is broad-based and led by computing, mobile phones and newer categories such as AI glasses and trading cards. Third-quarter revenue rose 5.8% and comparable sales rose 6.1%, against 4.1% for the nine months.",
+    "basis": "stated in P3, P4 and P5",
+    "claim": "Computing and mobile phones are a primary comparable sales growth driver, posting 5.7% Domestic comparable sales growth in fiscal 2026 and 7.1% in Q3 FY27, as well as 5.5% International growth in fiscal 2026 and 5.8% in Q3 FY27.",
     "facts": [
+     "P3",
      "P4",
      "P5"
     ],
     "quotes": [
+     "In fiscal 2026, we generated $41.7 billion in revenue, compared to $41.5 billion in fiscal 2025, and our comparable sales grew 0.5%, primarily driven by comparable sales growth in computing and mobile phones, partially offset by comparable sales declines in home theater and appliances.",
      "Comparable sales increased in the third quarter of fiscal 2027, primarily driven by computing, mobile phones and emerging categories such as AI glasses and trading cards."
     ],
     "support": "supported"
    },
    {
-    "basis": "Cycle and share drivers are stated in the 10-Q; the condition itself is inferred from that attribution.",
-    "claim": "For the growth to continue, the favorable product cycles and market share gains that management credits must persist.",
+    "basis": "stated in P4 and P5; risk factor stated in P2",
+    "claim": "Emerging product categories such as AI glasses and trading cards, grouped within Entertainment, contributed to comparable sales growth in the third quarter and first nine months of fiscal 2027, with Q3 FY27 Entertainment comparable sales up 27.5% Domestic and 16.5% International.",
     "facts": [
      "P4",
+     "P5"
+    ],
+    "quotes": [
+     "From a category perspective, the company generated comparable sales growth across most of its categories, with the largest drivers on a weighted basis being computing, mobile phones, and a collection of emerging categories such as AI glasses and trading cards.",
+     "Comparable sales increased in the first nine months of fiscal 2027, primarily driven by computing, emerging categories such as AI glasses and trading cards, mobile phones and home theater."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3 and P5; risks stated in P2",
+    "claim": "Best Buy Marketplace, launched in the Domestic segment during fiscal 2026, is a growth driver intended to broaden assortment and generate commission and advertising revenue without requiring inventory investment.",
+    "facts": [
+     "P3",
+     "P5"
+    ],
+    "quotes": [
+     "During fiscal 2026, we launched Best Buy Marketplace within our Domestic segment, which we believe will complement our existing product assortment with access to a broader range of products offered by marketplace sellers.",
+     "We believe this will unlock potential new commission and advertising revenue, without requiring inventory investment.",
+     "We also continued to scale Marketplace and Best Buy Ads, which are contributing to topline growth and supporting gross profit rate expansion."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3 and P5; competitive risk stated in P2",
+    "claim": "Best Buy Ads, the company's retail media network, is scaling to contribute to topline growth and gross profit rate expansion by targeting advertising agencies and demand-side platforms beyond existing merchandise vendors.",
+    "facts": [
+     "P3",
+     "P5"
+    ],
+    "quotes": [
+     "In fiscal 2027, we anticipate continuing to grow Best Buy Ads through existing advertisers as well as other areas of opportunity, including advertising agencies and demand-side platforms.",
+     "The higher gross profit rate was primarily driven by IEEPA tariff refunds of $41 million and growth in Marketplace and Best Buy Ads."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3 and P5; risks stated in P2",
+    "claim": "Digital and online channels are expanding, with Domestic online revenue of $3.1 billion in Q3 FY27 up 10.8% on a comparable basis and reaching 33.2% of total Domestic revenue.",
+    "facts": [
+     "P3",
+     "P5"
+    ],
+    "quotes": [
+     "Domestic online revenue of $3.1 billion increased 10.8% on a comparable basis, and as a percentage of total Domestic revenue, online revenue was 33.2% versus 31.8% last year.",
+     "We are also partnering with various platform providers to create a more seamless agentic shopping journey, making it easier for customers to both find and purchase directly from our product catalog."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P4 and P5; risks stated in P2",
+    "claim": "Services revenue grew 8.7% on a comparable basis in the Domestic segment in Q3 FY27 (9% of Domestic revenue mix), reflecting offerings that include advertising, credit card revenue, digital content, marketplace commissions, memberships, and support services.",
+    "facts": [
+     "P4",
+     "P5"
+    ],
+    "quotes": [
+     "The reclassification primarily relates to credit card revenue and digital content revenue (including digital gaming, software and subscriptions) that were previously included in various product revenue categories and, following the reclassification, are now included within services revenue."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P4 and P5",
+    "claim": "Broad-based topline momentum and market share gains led management to raise FY27 revenue guidance to $43.0 billion to $43.3 billion and comparable sales guidance to 3.4% to 4.0%.",
+    "facts": [
+     "P4",
+     "P5"
+    ],
+    "quotes": [
+     "Revenue growth was broad-based across nearly all product categories, our services offerings and both our digital and store channels, supported by favorable product cycles and market share gains.",
+     "Revenue of $43.0 billion to $43.3 billion, compared to prior guidance of $42.3 billion to $42.8 billion",
+     "Comparable sales % change1 of 3.4% to 4.0%, compared to prior guidance of 1.9% to 3.0%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3 and P5",
+    "claim": "International (Canada) operations grew revenue 3.7% in fiscal 2026 to $3,413 (table in millions) and 3.3% in Q3 FY27 to $820 million, supported by comparable sales growth and Best Buy Express expansion.",
+    "facts": [
+     "P3",
+     "P5"
+    ],
+    "quotes": [
+     "International segment revenue increased in fiscal 2026, primarily driven by revenue from Best Buy Express locations excluded from comparable sales and comparable sales growth primarily driven by computing and mobile phones, partially offset by the negative impact of foreign exchange rates.",
+     "International revenue of $820 million increased 3.3% versus last year."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3 and P5",
+    "claim": "For current growth initiatives to continue without eroding profitability, Best Buy must sustain operational efficiencies and cost reductions to fund investments in Marketplace, Best Buy Ads, and technology.",
+    "facts": [
+     "P3",
+     "P5"
+    ],
+    "quotes": [
+     "In fiscal 2027, we will continue to prioritize our longstanding commitment to operational efficiency by identifying cost reductions and other savings to help fund investment capacity for new and existing initiatives and offset financial pressures facing our business.",
+     "The higher adjusted SG&A rate was primarily driven by increased incentive compensation and investments in the company's Marketplace and Best Buy Ads initiatives, partially offset by leverage from higher sales volume."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1 and P2",
+    "claim": "For growth to continue, Best Buy must maintain supply continuity and acceptable terms with key vendors, as 20 largest suppliers accounted for approximately 80% of fiscal 2026 merchandise purchased and five suppliers (Apple, Samsung, HP, LG and Sony) represented approximately 55%, generally without long-term written contracts.",
+    "facts": [
+     "P1",
      "P2"
     ],
     "quotes": [
-     "Revenue growth was broad-based across nearly all product categories, our services offerings and both our digital and store channels, supported by favorable product cycles and market share gains."
+     "In fiscal 2026, our 20 largest suppliers accounted for approximately 80% of the merchandise we purchased, with five suppliers \u2013 Apple, Samsung, HP, LG and Sony \u2013 representing approximately 55% of total merchandise purchased.",
+     "We generally do not have long-term written contracts with our vendors that would require them to continue supplying us with merchandise or that secure any of the key terms of our arrangements."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the earnings release; the continuation condition is inferred from the 10-K risk factor.",
-    "claim": "Digital is a growth driver. Domestic comparable online sales rose 10.8% in the third quarter, and online share of Domestic revenue was 33.2% versus 31.8% a year earlier.",
+    "basis": "stated in P2 and P4",
+    "claim": "Macroeconomic and trade-policy conditions must remain manageable for consumer demand and margins to hold, as IEEPA tariff refunds of $41 million in Q3 FY27 and $75 million in the first nine months of fiscal 2027 represent substantially all requested refunds and will not recur as an ongoing margin boost.",
     "facts": [
-     "P5"
+     "P2",
+     "P4"
     ],
     "quotes": [
-     "Domestic online revenue of $3.1 billion increased 10.8% on a comparable basis, and as a percentage of total Domestic revenue, online revenue was 33.2% versus 31.8% last year."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the earnings release and 10-K MD&A.",
-    "claim": "Marketplace and Best Buy Ads are cited as contributing to revenue growth and gross profit rate expansion. Continued growth requires adding third-party sellers and advertisers while funding the supporting investment.",
-    "facts": [
-     "P5",
-     "P3"
-    ],
-    "quotes": [
-     "We also continued to scale Marketplace and Best Buy Ads, which are contributing to topline growth and supporting gross profit rate expansion.",
-     "In fiscal 2027, we plan to continue to expand our third-party seller count, while investing in technology, advertising and our marketplace team to support future growth."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-Q and earnings release; the non-repeatable reading is inferred from the quoted sentence.",
-    "claim": "Profit growth is partly from gross margin. The gross profit rate was 23.9% versus 23.2%, but the Domestic rate included $41 million of tariff refunds that are not a repeatable source, since substantially all requested refunds have been received.",
-    "facts": [
-     "P4",
-     "P5"
-    ],
-    "quotes": [
+     "In the third quarter and first nine months of fiscal 2027, $41 million and $75 million, respectively, of tariffs imposed under the International Emergency Economic Powers Act (\"IEEPA\") were refunded pursuant to the U.S. Supreme Court decision on February 20, 2026, that such tariffs were unauthorized.",
      "These refunds, in aggregate, represent substantially all of the tariff refunds we have requested."
     ],
     "support": "supported"
    },
    {
-    "basis": "Figures are stated in the cited items; the interpretation is inferred from the reconciliation.",
-    "claim": "Earnings growth is not only operations. Third-quarter GAAP diluted EPS was $1.66 versus $0.66, helped by the absence of last year's goodwill and intangible impairments, while adjusted diluted EPS rose 16% to $1.62.",
+    "basis": "stated in P1, P4 and P5; inventory figure from F1",
+    "claim": "Execution during the seasonal fiscal fourth quarter is essential to realizing full-year growth targets, because a large proportion of revenue and earnings is generated during the holiday shopping season.",
     "facts": [
-     "P5",
+     "P1",
      "P4",
-     "F2"
+     "P5"
     ],
     "quotes": [
-     "Adjusted Diluted EPS Increased 16% to $1.62"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Guidance is stated in the earnings release; seasonality is stated in the 10-K.",
-    "claim": "Management expects growth to continue but at a slower pace. It raised full-year comparable sales guidance to 3.4% to 4.0% and guides the fourth quarter to 2.0% to 4.0%, which requires the holiday season to deliver.",
-    "facts": [
-     "P5",
-     "P1"
-    ],
-    "quotes": [
+     "A large proportion of our revenue and earnings is generated in the fiscal fourth quarter, which includes the majority of the holiday shopping season.",
      "The company expects Q4 FY27 comparable sales to be in the range of 2.0% to 4.0% and adjusted operating income rate to be in the range of 4.9% to 5.1%."
     ],
     "support": "supported"
    },
    {
-    "basis": "Figures are stated in the statements; the condition is inferred from the 10-K working-capital description.",
-    "claim": "Growth relies on inventory built ahead of holiday demand and funded largely by suppliers. Inventories were 8,904 and accounts payable 8,557 at quarter end, and nine-month operating cash flow was 1,563 (balance sheet and cash flow in millions).",
+    "basis": "stated in P6",
+    "claim": "For the retail media, marketplace, and digital strategy to continue accelerating under CEO Jason Bonfig (who assumed the role on November 1, 2026), Best Buy is adding technology and digital commerce leadership expertise, including nominating Starbucks CTO Anand Varadarajan to the Board.",
     "facts": [
-     "F1",
-     "F3",
-     "P1"
+     "P6"
     ],
     "quotes": [
-     "Our working capital needs typically increase in the months leading up to the holiday shopping season as we purchase inventory in advance of expected sales."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-K risk factors and business section; the link to growth is inferred.",
-    "claim": "Supply continuity is a condition for growth. Five suppliers account for about 55% of merchandise purchased, there are generally no long-term supply contracts, and memory-component supply constraints may raise costs.",
-    "facts": [
-     "P2",
-     "P1"
-    ],
-    "quotes": [
-     "Globally, the cost and availability of memory components have been, and may continue to be, affected by industry-wide supply constraints."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the earnings release.",
-    "claim": "International is a weaker contributor. Comparable sales rose 4.9% in the third quarter, but gross profit rate fell to 21.6% from 22.8% and adjusted operating income was 24 versus 28 (in millions).",
-    "facts": [
-     "P5"
-    ],
-    "quotes": [
-     "The lower gross profit rate was primarily due to lower product margin rates."
+     "His nomination comes as Best Buy accelerates its strategy under CEO Jason Bonfig, who took on the role on November 1, 2026.",
+     "Varadarajan brings deep technology expertise with big consumer brands that is directly relevant to the company's four priorities to:"
     ],
     "support": "supported"
    }
   ],
   "material_events": [
    {
-    "basis": "stated in the cited items",
-    "claim": "Best Buy recorded goodwill and intangible asset impairments of $171 (table in millions) related to Best Buy Health in fiscal 2026. The 10-Q income statement shows the same amount in the quarter ended Nov. 01, 2025, and none in the periods ended Oct. 31, 2026.",
+    "basis": "stated in the cited item",
+    "claim": "Best Buy recorded $171 (table in millions) in goodwill and intangible asset impairments related to Best Buy Health in fiscal 2026.",
     "facts": [
      "P3",
      "F2"
@@ -1424,7 +1978,7 @@
    },
    {
     "basis": "stated in the cited item",
-    "claim": "Best Buy ran a labor and store optimization restructuring initiative that began in the second quarter of fiscal 2026. It also ran a Best Buy Health restructuring that began in the first quarter of fiscal 2026. Fiscal 2026 restructuring charges were $190 (table in millions).",
+    "claim": "Best Buy recorded $190 (table in millions) in restructuring charges in fiscal 2026 from a labor and store optimization initiative and a Best Buy Health optimization initiative.",
     "facts": [
      "P3"
     ],
@@ -1434,141 +1988,266 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items",
-    "claim": "Best Buy received refunds of IEEPA tariffs of $41 million in the third quarter and $75 million in the first nine months of fiscal 2027. These followed the Supreme Court ruling of February 20, 2026 that the tariffs were unauthorized. The company says these refunds represent substantially all it has requested.",
+    "basis": "stated in the cited item",
+    "claim": "Best Buy exited a component of its Best Buy Health business in fiscal 2026, recording impairment charges and a loss on disposal.",
     "facts": [
-     "P4",
+     "P2",
      "P5"
     ],
     "quotes": [
-     "These refunds, in aggregate, represent substantially all of the tariff refunds we have requested."
+     "For example, we recorded impairment charges related to our decision to exit a component of our Best Buy Health business in fiscal 2026."
     ],
     "support": "supported"
    },
    {
     "basis": "stated in the cited item",
-    "claim": "Best Buy published raised FY27 guidance with its Q3 release. Comparable sales are guided to 3.4% to 4.0% and adjusted diluted EPS to $6.90 to $7.05.",
+    "claim": "Best Buy recorded a reduction to restructuring charges of (7) in the third quarter and (22) in the first nine months of fiscal 2027 (table in millions).",
+    "facts": [
+     "F2",
+     "P4"
+    ],
+    "quotes": [
+     "We recorded a reduction to restructuring charges in the third quarter and first nine months of fiscal 2027, primarily related to subsequent adjustments for termination benefits associated with previously planned organizational changes."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "On February 20, 2026, the U.S. Supreme Court ruled that tariffs imposed under the IEEPA were unauthorized.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "On February 20, 2026, the U.S. Supreme Court ruled that tariffs imposed under the IEEPA were unauthorized."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Best Buy received $41 million in the third quarter and $75 million in the first nine months of fiscal 2027 in IEEPA tariff refunds, recorded as a reduction to cost of sales.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "In the third quarter and first nine months of fiscal 2027, $41 million and $75 million, respectively, of tariffs imposed under the International Emergency Economic Powers Act (\"IEEPA\") were refunded pursuant to the U.S. Supreme Court decision on February 20, 2026, that such tariffs were unauthorized."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Best Buy launched Best Buy Marketplace within its Domestic segment during fiscal 2026.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "During fiscal 2026, we launched Best Buy Marketplace within our Domestic segment, which we believe will complement our existing product assortment with access to a broader range of products offered by marketplace sellers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Best Buy reclassified credit card revenue and digital content revenue into services revenue beginning in the first quarter of fiscal 2027, without affecting total revenue, total comparable sales, net earnings or cash flows.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Beginning in the first quarter of fiscal 2027, we reclassified certain amounts within our revenue categories to better align with management's current view of the business."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Best Buy recorded a gain on disposal of subsidiaries of 7 (table in millions) in the third quarter and first nine months of fiscal 2027, primarily from the disposal of a foreign subsidiary.",
+    "facts": [
+     "F2",
+     "P5"
+    ],
+    "quotes": [
+     "Primarily represents the gain on disposal of a foreign subsidiary in FY27 and the loss on disposal of a component of our Best Buy Health business in FY26."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Jason Bonfig took on the role of CEO of Best Buy on November 1, 2026.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "His nomination comes as Best Buy accelerates its strategy under CEO Jason Bonfig, who took on the role on November 1, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Best Buy raised its FY27 financial guidance to revenue of $43.0 billion to $43.3 billion, comparable sales change of 3.4% to 4.0%, and adjusted diluted EPS of $6.90 to $7.05.",
     "facts": [
      "P5"
     ],
     "quotes": [
+     "Raises FY27 Comparable Sales Guidance to 3.4% to 4.0%",
      "Raises FY27 Adjusted Diluted EPS Guidance to $6.90 to $7.05"
     ],
     "support": "supported"
    },
    {
     "basis": "stated in the cited item",
-    "claim": "The board authorized a regular quarterly cash dividend of $0.96 per share, payable January 5, 2027 to shareholders of record on December 15, 2026.",
+    "claim": "Best Buy announced its board authorized a regular quarterly cash dividend of $0.96 per common share, payable on January 5, 2027, to shareholders of record on December 15, 2026.",
     "facts": [
      "P5"
     ],
     "quotes": [
-     "Today, the company announced its board of directors has authorized the payment of a regular quarterly cash dividend of $0.96 per common share."
+     "Today, the company announced its board of directors has authorized the payment of a regular quarterly cash dividend of $0.96 per common share.",
+     "The regular quarterly dividend is payable on January 5, 2027, to shareholders of record as of the close of business on December 15, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "The Board approved and designated Anand Varadarajan as a nominee for election as a director at the 2027 regular meeting of shareholders.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "On December 10, 2026, the Board of Directors (the \u201cBoard\u201d) of Best Buy Co., Inc. (\"Best Buy\" or the \"registrant\") approved and designated Anand Varadarajan as a nominee for election as a director on the Board at the Company\u2019s 2027 regular meeting of shareholders."
     ],
     "support": "supported"
    }
   ],
   "risks": [
    {
-    "basis": "Guidance and seasonality are stated in the cited items. The link to a miss is inferred.",
-    "claim": "FY27 guidance was raised to adjusted diluted EPS of $6.90 to $7.05 and Q4 comparable sales of 2.0% to 4.0%. A large share of revenue and earnings falls in fiscal Q4, so a weak holiday season could lead to a guidance miss or cut.",
+    "basis": "stated in the cited items (10-K Item 1A, 10-K Item 7, and 10-Q Item 2)",
+    "claim": "Best Buy faces tariff and trade policy uncertainty because its supply chain relies heavily on vendor imports from China, Mexico and Southeast Asia, although it directly imports only approximately 1% to 3% of its overall assortment and received $41 million and $75 million in IEEPA tariff refunds in the third quarter and first nine months of fiscal 2027, respectively.",
     "facts": [
-     "P5",
-     "P1"
-    ],
-    "quotes": [
-     "Raises FY27 Adjusted Diluted EPS Guidance to $6.90 to $7.05",
-     "A large proportion of our revenue and earnings is generated in the fiscal fourth quarter, which includes the majority of the holiday shopping season."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "The product-cycle attribution and macro sensitivity are stated. The inference that growth could fade is the analyst's.",
-    "claim": "Q3 comparable sales growth of 6.1% was attributed partly to favorable product cycles, and Q4 comparable sales are guided to 2.0% to 4.0%. If the product cycle fades or consumer demand weakens, growth could normalize further than guided.",
-    "facts": [
-     "P4",
-     "P5",
-     "P2"
-    ],
-    "quotes": [
-     "supported by favorable product cycles and market share gains",
-     "Any decrease in consumer demand due to macroeconomic conditions may negatively impact our financial results."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Refund size and treatment are stated. Non-recurrence is inferred from the statement that these were substantially all requested refunds.",
-    "claim": "Domestic Q3 gross profit rate of 24.1%, up from 23.3%, was primarily driven by IEEPA tariff refunds of $41 million and by Marketplace and Ads growth. The refunds are described as substantially all of those requested, so that boost looks non-recurring.",
-    "facts": [
-     "P5",
+     "P2",
+     "P3",
      "P4"
     ],
     "quotes": [
-     "The higher gross profit rate was primarily driven by IEEPA tariff refunds of $41 million and growth in Marketplace and Best Buy Ads.",
-     "These refunds, in aggregate, represent substantially all of the tariff refunds we have requested."
+     "While we directly import approximately 1% to 3% of our overall assortment, our global supply chain for consumer electronics is heavily reliant on vendor imports from foreign countries (including products sourced from China, Mexico and Southeast Asia).",
+     "In the third quarter and first nine months of fiscal 2027, $41 million and $75 million, respectively, of tariffs imposed under the International Emergency Economic Powers Act (\"IEEPA\") were refunded pursuant to the U.S. Supreme Court decision on February 20, 2026, that such tariffs were unauthorized."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K and 10-Q. No quantified exposure is given.",
-    "claim": "Further U.S. trade actions could bring new tariffs. The company directly imports only about 1% to 3% of its assortment, but its supply chain is highly dependent on vendor imports from China, Mexico and Southeast Asia.",
+    "basis": "stated in the cited items (10-K Item 1 and Item 1A)",
+    "claim": "Supplier concentration is high, with 20 suppliers accounting for approximately 80% of merchandise purchased and five suppliers representing approximately 55% in fiscal 2026, without long-term contracts requiring continued supply.",
+    "facts": [
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "In fiscal 2026, our 20 largest suppliers accounted for approximately 80% of the merchandise we purchased, with five suppliers \u2013 Apple, Samsung, HP, LG and Sony \u2013 representing approximately 55% of total merchandise purchased.",
+     "Our contracts with vendors generally do not require them to continue supplying us with merchandise."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "risk stated in 10-K Item 1A; counterargument stated in 10-Q Item 2 and 8-K EX-99",
+    "claim": "Macroeconomic pressures on discretionary consumer electronics purchases could reduce demand, upgrade frequency, and service attachment while limiting Best Buy's ability to pass higher costs through to customers.",
+    "facts": [
+     "P2",
+     "P4",
+     "P5"
+    ],
+    "quotes": [
+     "Any decrease in consumer demand due to macroeconomic conditions may negatively impact our financial results.",
+     "Our ability to increase prices to offset these pressures might be limited, requiring us to absorb these increases within our margins."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "risk stated in 10-K Item 1 and Item 1A; counterargument stated in 8-K EX-99",
+    "claim": "Competition from lower-cost multi-channel and online retailers, direct-to-consumer vendors, mobile carriers, AI-driven shopping tools, and third-party sellers on Best Buy Marketplace creates ongoing revenue and margin pressure.",
+    "facts": [
+     "P1",
+     "P2",
+     "P5"
+    ],
+    "quotes": [
+     "Because our strategy is based on offering superior levels of customer service and a full range of complementary services, our cost structure may be higher than some of our competitors, creating additional margin pressure.",
+     "Inability to quickly adapt to changes in customer behavior (e.g., AI-driven search, AI shopping bots) could have an adverse impact our financial results."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items (10-K Item 7 and 8-K EX-99)",
+    "claim": "International gross profit rate declined to 21.6% from 22.8% last year due to lower product margin rates, which also partially offset Domestic gross profit rate gains.",
     "facts": [
      "P3",
-     "P2"
+     "P5"
     ],
     "quotes": [
-     "While we directly import approximately 1% to 3% of our overall assortment, our supply chain is highly dependent on vendor imports, including product sourced from China, Mexico and Southeast Asia.",
-     "the U.S. government has initiated further actions under existing trade authorities to evaluate foreign trade practices, which could result in the imposition of additional tariffs or other trade measures"
+     "The lower gross profit rate was primarily due to lower product margin rates.",
+     "The previous items were partially offset by lower product margin rates."
     ],
     "support": "supported"
    },
    {
-    "basis": "Concentration and the absence of long-term contracts are stated in the 10-K. Likelihood is not stated.",
-    "claim": "Supplier concentration is high. In fiscal 2026 the 20 largest suppliers were about 80% of merchandise purchased and five suppliers about 55%, with no long-term written supply commitments.",
+    "basis": "risk stated in 10-K Item 1A; counterargument stated in 8-K EX-99",
+    "claim": "Industry-wide supply constraints affecting the cost and availability of memory components may pressure Best Buy's margins and financial performance.",
     "facts": [
-     "P1",
-     "P2"
+     "P2",
+     "P5"
     ],
     "quotes": [
-     "We generally do not have long-term written contracts with our vendors that would require them to continue supplying us with merchandise or that secure any of the key terms of our arrangements."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Balance-sheet figures and the seasonal description are stated. The markdown risk comes from the 10-K risk factor, and its probability is inferred.",
-    "claim": "Inventory is seasonally elevated. Merchandise inventories were 8,904 (table in millions) at Oct. 31, 2026, versus 5,230 at Jan. 31, 2026 and 7,993 a year earlier. If holiday sales fall short, excess inventory could force discounting or liquidation.",
-    "facts": [
-     "F1",
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "Our working capital needs typically increase in the months leading up to the holiday shopping season as we purchase inventory in advance of expected sales.",
-     "excess inventory, which may require heavy discounting, liquidation or storage"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Lower product margin rates and SG&A rates are stated for Q3. The forward margin effect and memory-cost impact are inferred from the risk-factor wording.",
-    "claim": "Underlying product margin and expense pressure exists. Domestic Q3 product margin rates were lower and adjusted SG&A rate rose to 19.6% from 19.2%, while memory-component supply constraints may raise costs that vendor and pricing actions might not fully offset.",
-    "facts": [
-     "P5",
-     "P2"
-    ],
-    "quotes": [
-     "The previous items were partially offset by lower product margin rates.",
+     "Globally, the cost and availability of memory components have been, and may continue to be, affected by industry-wide supply constraints.",
      "While we work with vendors to adjust product and pricing strategies, these actions may not fully offset higher costs and inventory constraints, which may impact our margins and financial performance."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the earnings release. The significance for consolidated results is inferred.",
-    "claim": "International segment profitability weakened in Q3. Gross profit rate fell to 21.6% from 22.8% on lower product margin rates, and adjusted operating income was $24 (table in millions) versus $28, a 2.9% rate versus 3.5%.",
+    "basis": "risk stated in 10-K Item 1, Item 7, and 10-Q Item 2; counterargument stated in 8-K EX-99",
+    "claim": "Revenue, earnings, and working capital needs are heavily concentrated in the fiscal fourth quarter holiday shopping season, creating execution risk if holiday demand or inventory planning falls short.",
     "facts": [
+     "P1",
+     "P3",
+     "P4",
      "P5"
     ],
     "quotes": [
-     "The lower gross profit rate was primarily due to lower product margin rates."
+     "A large proportion of our revenue and earnings is generated in the fiscal fourth quarter, which includes the majority of the holiday shopping season.",
+     "Our working capital needs typically increase in the months leading up to the holiday shopping season as we purchase inventory in advance of expected sales."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in 10-K Item 1A, 10-K Item 7, 10-Q income statement, and 8-K EX-99",
+    "claim": "Unsuccessful strategic initiatives or business exits can result in material asset impairments, as occurred with Best Buy Health's $171 (table in millions) goodwill and intangible asset impairment in fiscal 2026.",
+    "facts": [
+     "F2",
+     "P2",
+     "P3",
+     "P5"
+    ],
+    "quotes": [
+     "Additionally, liquidity and profitability could be materially adversely affected, and we may be required to recognize material impairments to goodwill and other assets acquired or elect to discontinue certain areas of the business.",
+     "For example, we recorded impairment charges related to our decision to exit a component of our Best Buy Health business in fiscal 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "risk stated in 10-K Item 1A; counterargument inferred from absence of cited disruption and Q3 FY27 revenue growth in 10-Q Item 2",
+    "claim": "Geopolitical conflicts and trade-route disruptions, including potential tensions involving Taiwan and China or restrictions on rare earth elements, could disrupt manufacturing, component supply, and shipping costs.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "China maintains significant control over the majority of rare earth elements, which are essential elements in many electronic devices.",
+     "Additionally, conflict in the Middle East, and the resulting disruption of transit through the Persian Gulf and the Strait of Hormuz, continues to disrupt global supply chain flows and impact fuel prices."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "facts stated in 8-K Item 5.02/EX-99.1 and 10-K Item 1A; transition risk connection inferred",
+    "claim": "Executive transition risk exists as Best Buy accelerates its strategy under CEO Jason Bonfig, who took on the role on November 1, 2026.",
+    "facts": [
+     "P2",
+     "P6"
+    ],
+    "quotes": [
+     "His nomination comes as Best Buy accelerates its strategy under CEO Jason Bonfig, who took on the role on November 1, 2026.",
+     "In addition, significant turnover of our executive team or other employees in key positions with specific knowledge relating to our operations and industry may negatively impact our operations and financial results and potentially have cascading effects on our employees."
     ],
     "support": "supported"
    }
@@ -1576,117 +2255,172 @@
   "thesis_change": [],
   "unresolved_questions": [
    {
-    "basis": "inferred from the Q4 guidance range against the Q3 result, both stated in P5",
-    "claim": "Q3 comparable sales rose 6.1%, but management guides Q4 comparable sales to a lower range; it is unclear how much of the Q3 strength came from a product cycle that may not repeat.",
+    "basis": "stated in P3 and P4",
+    "claim": "Will U.S. trade investigations result in additional tariffs or trade measures replacing the unauthorized IEEPA tariffs, and will any remaining unreceived refund requests be collected?",
     "facts": [
-     "P5",
+     "P3",
      "P4"
     ],
     "quotes": [
-     "The company expects Q4 FY27 comparable sales to be in the range of 2.0% to 4.0% and adjusted operating income rate to be in the range of 4.9% to 5.1%."
+     "As tariff and trade policy discussions are ongoing and related matters continue to evolve, we cannot predict with certainty their ultimate impact on our business in future periods, including our results of operations and cash flows.",
+     "In addition, subsequent to the U.S. Supreme Court\u2019s ruling, the U.S. government has initiated further actions under existing trade authorities to evaluate foreign trade practices, which could result in the imposition of additional tariffs or other trade measures."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated amounts in P4 and P5; the unquantified split is inferred",
-    "claim": "Tariff refunds were recorded as a reduction to cost of sales ($41 million in Q3, $75 million in nine months). The evidence does not show how much of the Q3 gross profit rate gain is non-recurring versus structural.",
+    "basis": "stated in P4 and P5",
+    "claim": "Will Best Buy achieve Q4 FY27 comparable sales of 2.0% to 4.0% and an adjusted operating income rate of 4.9% to 5.1% to meet its raised FY27 guidance?",
     "facts": [
      "P4",
      "P5"
     ],
     "quotes": [
-     "These refunds, in aggregate, represent substantially all of the tariff refunds we have requested."
+     "The company expects Q4 FY27 comparable sales to be in the range of 2.0% to 4.0% and adjusted operating income rate to be in the range of 4.9% to 5.1%.",
+     "A large proportion of our revenue and earnings is generated in the fiscal fourth quarter, which includes the majority of the holiday shopping season."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated balance sheet and cash flow figures in F1 and F3; the outcome is not stated",
-    "claim": "Merchandise inventory is well above a year ago ahead of the holiday season. It is unresolved whether it clears without heavy discounting, and whether the large payables-driven working-capital cash inflow reverses by year-end.",
+    "basis": "stated in P5",
+    "claim": "How much of the Domestic gross profit rate of 24.1% depended on $41 million in IEEPA tariff refunds versus recurring Marketplace and Best Buy Ads growth, and can that rate hold without future refunds?",
     "facts": [
-     "F1",
-     "F3",
-     "P3"
-    ],
-    "quotes": [
-     "Our working capital needs typically increase in the months leading up to the holiday shopping season as we purchase inventory in advance of expected sales."
-    ],
-    "support": "quote_not_found"
-   },
-   {
-    "basis": "stated in P5; the persistence is not addressed",
-    "claim": "International gross profit rate and adjusted operating income fell in Q3 despite higher comparable sales. It is unclear whether the margin decline is temporary or reflects lasting product margin pressure.",
-    "facts": [
+     "P4",
      "P5"
     ],
     "quotes": [
-     "The lower gross profit rate was primarily due to lower product margin rates."
+     "The higher gross profit rate was primarily driven by IEEPA tariff refunds of $41 million and growth in Marketplace and Best Buy Ads.",
+     "The previous items were partially offset by lower product margin rates."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated drivers in P5; the quantification gap is inferred",
-    "claim": "Domestic adjusted SG&A rose as a share of revenue. The filings do not separate recurring Marketplace and Best Buy Ads investment from incentive compensation tied to a strong year, so the return on that investment is unclear.",
+    "basis": "inferred from absence of standalone line items in F2, P3, P4, and P5",
+    "claim": "What are the standalone revenues, operating margins, and investment costs for Best Buy Ads and Best Buy Marketplace?",
     "facts": [
-     "P5",
-     "P3"
+     "P3",
+     "P5"
     ],
     "quotes": [
+     "In fiscal 2027, we plan to continue to expand our third-party seller count, while investing in technology, advertising and our marketplace team to support future growth.",
      "The higher adjusted SG&A rate was primarily driven by increased incentive compensation and investments in the company's Marketplace and Best Buy Ads initiatives, partially offset by leverage from higher sales volume."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated impairment history in P3 and F1; the remaining Health exposure is not given",
-    "claim": "Best Buy Health took impairments and restructuring in fiscal 2026. It is unclear how much Health-related goodwill and assets remain on the balance sheet, and whether further charges or exits could follow.",
+    "basis": "stated in F2, P3, and P4",
+    "claim": "What remaining costs, store closures, and completion timelines apply to the restructuring initiatives after the fiscal 2027 reductions of (22) (table in millions) in the first nine months?",
     "facts": [
-     "P3",
-     "F1",
-     "P5"
-    ],
-    "quotes": [
-     "Goodwill and intangible asset impairments in fiscal 2026 were related to Best Buy Health."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3 and P4; the effect is unquantified",
-    "claim": "Further tariff or trade measures may follow the Supreme Court ruling on IEEPA tariffs. The evidence cannot show their effect on costs and margins in later periods.",
-    "facts": [
+     "F2",
      "P3",
      "P4"
     ],
     "quotes": [
-     "the U.S. government has initiated further actions under existing trade authorities to evaluate foreign trade practices, which could result in the imposition of additional tariffs or other trade measures"
+     "We recorded a reduction to restructuring charges in the third quarter and first nine months of fiscal 2027, primarily related to subsequent adjustments for termination benefits associated with previously planned organizational changes.",
+     "In fiscal 2026, we closed select non-traditional Domestic and International store locations in conjunction with our restructuring initiative that commenced in the second quarter of fiscal 2026, with additional closures expected in fiscal 2027."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated risk language in P2; actual impact is not stated",
-    "claim": "Memory component costs and supply constraints could pressure margins. The evidence does not show whether this has affected results yet or will affect fiscal 2027-2028.",
+    "basis": "stated in F1",
+    "claim": "What legal proceedings, regulatory matters, or contingent liabilities are disclosed in Contingencies (Note 10)?",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Contingencies (Note 10)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P6",
+    "claim": "What initial Board committee assignments will Anand Varadarajan receive, and will shareholders elect him at the 2027 regular meeting of shareholders?",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Mr. Varadarajan\u2019s initial committee assignment(s), once determined, will be disclosed by the registrant in an amendment to this Current Report on Form 8-K.",
+     "On December 10, 2026, the Board of Directors (the \u201cBoard\u201d) of Best Buy Co., Inc. (\"Best Buy\" or the \"registrant\") approved and designated Anand Varadarajan as a nominee for election as a director on the Board at the Company\u2019s 2027 regular meeting of shareholders."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2 and packet header noting quarterly_risk_factors not found",
+    "claim": "Have there been any material updates to risk factors such as memory component supply constraints and costs since the annual Form 10-K?",
     "facts": [
      "P2"
     ],
     "quotes": [
-     "Globally, the cost and availability of memory components have been, and may continue to be, affected by industry-wide supply constraints."
+     "Globally, the cost and availability of memory components have been, and may continue to be, affected by industry-wide supply constraints.",
+     "While we work with vendors to adjust product and pricing strategies, these actions may not fully offset higher costs and inventory constraints, which may impact our margins and financial performance."
     ],
-    "support": "number_not_listed"
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F1 and P1",
+    "claim": "What are the capacity, covenants, and undrawn availability of the revolving credit facility, and when does the long-term debt of 1,149 (table in millions) mature?",
+    "facts": [
+     "F1",
+     "P1"
+    ],
+    "quotes": [
+     "In addition, our revolving credit facility is available for additional working capital needs, for general corporate purposes, investments and growth opportunities.",
+     "Long-term debt | 1,149 | 1,165 | 1,155"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1 and P2",
+    "claim": "Have key vendor terms, allocations, or supplier concentration changed from the 20 largest suppliers representing approximately 80% of merchandise purchased in fiscal 2026?",
+    "facts": [
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "In fiscal 2026, our 20 largest suppliers accounted for approximately 80% of the merchandise we purchased, with five suppliers \u2013 Apple, Samsung, HP, LG and Sony \u2013 representing approximately 55% of total merchandise purchased.",
+     "We generally do not have long-term written contracts with our vendors that would require them to continue supplying us with merchandise or that secure any of the key terms of our arrangements."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F1 and P3",
+    "claim": "How much of the 790 (table in millions) in goodwill remains exposed to Best Buy Health or future impairment under Medicaid and Medicare Advantage pressures?",
+    "facts": [
+     "F1",
+     "P3"
+    ],
+    "quotes": [
+     "Goodwill and intangible asset impairments in fiscal 2026 were related to Best Buy Health.",
+     "The impairments reflect downward revisions of our revenue growth rates and margin rates compared to previous projections, in part due to pressures in the Medicaid and Medicare Advantage markets."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P5",
+    "claim": "Will Best Buy execute its expected approximately $300 million in FY27 share repurchases, and how much remains under its board repurchase authorization?",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "The company expects to spend approximately $300 million on share repurchases during FY27."
+    ],
+    "support": "supported"
    }
   ]
  },
  "ticker": "BBY",
  "under_review": null,
- "upside": -0.018724620679323123,
+ "upside": -0.06547479483590479,
  "valuation": null,
- "value_base": 94.1239288012908,
- "value_bear": 78.2355885470634,
- "value_bull": 111.96494531895993,
+ "value_base": 89.63965236218529,
+ "value_bear": 68.16614757733687,
+ "value_bull": 115.88690079172687,
  "value_per_filed_share": {
-  "base": 94.1239288012908,
-  "bear": 78.2355885470634,
-  "bull": 111.96494531895993
+  "base": 89.63965236218529,
+  "bear": 68.16614757733687,
+  "bull": 115.88690079172687
  },
  "valued": true,
  "verdict": "AVOID",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return -0.5 points a year against the required return over 3 years"
+ "verdict_depends_on_rate": true,
+ "verdict_reason": "expected return -2.0 points a year against the required return over 3 years"
 }
