@@ -1,44 +1,44 @@
 {
- "alpha_pts": 19.354941596938975,
+ "alpha_pts": -44.191814923801736,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-10-29T16:57:32.000Z",
   "accepted_utc": "2026-10-29T20:57:32Z",
   "accession": "0000099780-26-000136",
-  "decision_time": "2026-12-20T09:12:38Z",
+  "decision_time": "2026-12-20T13:20:49Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
  "claims": 102,
  "claims_supported": 99,
- "date": "2026-12-20T09:12:38Z",
+ "date": "2026-12-20T13:20:49Z",
  "decided": {
   "flags": [
    "run 1000: base_year_not_representative",
    "run 1000: working_capital_unclassified_balance_sheet",
-   "run 1000: quotes_verified: 19 of 19",
+   "run 1000: quotes_verified: 20 of 20",
    "run 1000: short_non_operating_history",
-   "run 1000: operating_income_above_gross_less_sga: 290,800,000 in the base year, material in 5 of 5 years",
-   "run 1000: non_operating_material_zeroed: 281,983,532",
+   "run 1000: operating_income_above_gross_less_sga: 290,800,000 in the base year, material in 5 of 5 years; likely recurring costs below operating income",
+   "run 1000: non_operating_outside_history: -57,300,000 against [0, 281,983,532]",
    "run 1000: share_count_change_unexplained: shares 82,900,000 to 78,186,082 (-4,713,918); issuing and buying back at 27.33 (half to double) explains -3,073,546 to -768,386",
    "run 1000: acquisitions_paid_not_filed_taken_as_0",
    "run 1000: shares_issued_proceeds_not_filed_taken_as_0",
    "run 1000: special_distributions_not_filed_taken_as_0",
-   "run 1000: disposals_received_not_filed_taken_as_0",
    "run 1000: shares_from_latest_interim",
+   "run 1000: non_operating_tiebreak_code_figure: the runs' non-operating amounts moved the value 148.6% apart (run 1000: itemized -57,300,000; run 3000: fallback 281,983,532); both valued at code's 281,983,532 (the base year: the history is too short to test)",
    "run 3000: base_year_not_representative",
    "run 3000: working_capital_unclassified_balance_sheet",
-   "run 3000: quotes_verified: 18 of 18",
+   "run 3000: quotes_verified: 17 of 18",
    "run 3000: short_non_operating_history",
-   "run 3000: operating_income_above_gross_less_sga: 290,800,000 in the base year, material in 5 of 5 years",
-   "run 3000: non_operating_material_zeroed: 281,983,532",
+   "run 3000: operating_income_above_gross_less_sga: 290,800,000 in the base year, material in 5 of 5 years; likely recurring costs below operating income",
+   "run 3000: non_operating_fallback_after_refusal: held 281,983,532 (the base year: the history is too short to test); the read's answer was refused at the last attempt",
    "run 3000: share_count_change_unexplained: shares 82,900,000 to 78,186,082 (-4,713,918); issuing and buying back at 27.33 (half to double) explains -3,073,546 to -768,386",
-   "run 3000: acquisitions_paid_not_filed_taken_as_0",
    "run 3000: shares_issued_proceeds_not_filed_taken_as_0",
    "run 3000: special_distributions_not_filed_taken_as_0",
    "run 3000: disposals_received_not_filed_taken_as_0",
-   "run 3000: shares_from_latest_interim"
+   "run 3000: shares_from_latest_interim",
+   "run 3000: non_operating_tiebreak_code_figure: the runs' non-operating amounts moved the value 148.6% apart (run 1000: itemized -57,300,000; run 3000: fallback 281,983,532); both valued at code's 281,983,532 (the base year: the history is too short to test)"
   ],
   "method": "decided.v1",
   "old_defaults_inputs": "year 1 growth -0.0217 and margin 0.2622, margin 0.2350 (persist), growth 0.0375, terminal RONIC 0.0524 (equity return r 0.0983), F 10",
@@ -70,22 +70,22 @@
    "ke_high": 0.1183022609085515,
    "ke_low": 0.07837327762252558,
    "values_high": {
-    "base": 34.09940188268259,
-    "bear": 26.41401525037129,
-    "bull": 49.07828661596036
+    "base": 4.054517516153895,
+    "bear": 0.7196316558699531,
+    "bull": 9.38076932334771
    },
    "values_low": {
-    "base": 54.59808920946389,
-    "bear": 36.88354068780788,
-    "bull": 95.05446374936587
+    "base": 6.786076471967606,
+    "bear": -0.44367959902727505,
+    "bull": 20.718071217786722
    }
   },
-  "run_gap": 0.05954947403183509,
+  "run_gap": 0.7624224940708608,
   "runs": {
    "1000": {
     "adjustments": {
      "capital_events": {
-      "excess_cash_after": 159300000.0,
+      "excess_cash_after": 164000000.0,
       "excess_cash_before": 201300000.0,
       "figures": {
        "acquisitions_paid": {
@@ -104,8 +104,16 @@
         "tag": "us-gaap:PaymentsForRepurchaseOfCommonStock"
        },
        "disposals_received": {
-        "amount": 0.0,
-        "source": "none"
+        "amount": 4700000.0,
+        "printed": 4.7,
+        "quotes": [
+         {
+          "id": "F3",
+          "quote": "Proceeds from Sale of Equity Method Investments | 4.7"
+         }
+        ],
+        "scale": "millions",
+        "source": "read"
        },
        "shares_issued_proceeds": {
         "amount": 0.0,
@@ -119,10 +127,10 @@
       "flags": [
        "share_count_change_unexplained: shares 82,900,000 to 78,186,082 (-4,713,918); issuing and buying back at 27.33 (half to double) explains -3,073,546 to -768,386"
       ],
-      "gross_events": 42000000.0,
+      "gross_events": 46700000.0,
       "interim_end": "2026-09-30",
       "market_cap": 2136825518.0,
-      "net_effect_on_excess_cash": -42000000.0,
+      "net_effect_on_excess_cash": -37300000.0,
       "shares": {
        "after": 78186082.0,
        "before": 82900000.0,
@@ -140,15 +148,14 @@
        "acquisitions_paid_not_filed_taken_as_0",
        "shares_issued_proceeds_not_filed_taken_as_0",
        "special_distributions_not_filed_taken_as_0",
-       "disposals_received_not_filed_taken_as_0",
        "shares_from_latest_interim"
       ]
      },
      "cash_interest_returned": 0.0,
      "cash_not_free": null,
-     "excess_cash_after": 159300000.0,
+     "excess_cash_after": 164000000.0,
      "excess_cash_before": 201300000.0,
-     "k0_after": 31932091.388400674,
+     "k0_after": -25367908.611599326,
      "k0_before": 313915623.5570754,
      "k0_interest": 272800000.0,
      "non_operating": {
@@ -160,37 +167,57 @@
         "ke_high": 0.1183022609085515,
         "ke_low": 0.07837327762252558,
         "values_high": {
-         "base": 4.691849439645224,
-         "bear": 2.2664686754978955,
-         "bull": 11.945852582313591
+         "base": 2.583685556623864,
+         "bear": -0.9252897801084541,
+         "bull": 7.6053979632347986
         },
         "values_low": {
-         "base": 6.16261132500176,
-         "bear": 0.9905663246328098,
-         "bull": 25.26952466664193
+         "base": 4.047174698736832,
+         "bear": -3.263520527330735,
+         "bull": 16.419925207732756
         }
        },
        "rule": "the base year: the history is too short to test",
        "values": {
-        "base": 5.206931089307977,
-        "bear": 1.798013923105348,
-        "bull": 16.323929688602444
+        "base": 3.0990304444571577,
+        "bear": -1.7968145105472395,
+        "bull": 10.550376263503454
        },
        "values_alt": null
       },
       "explanation": {
        "id": "P3",
-       "quote": "Interest expense, net for the year ended December 31, 2025 totaled $274.2 million, compared to $273.5 million for the year ended December 31, 2024. Additionally, interest expense, net includes a loss on extinguishment of debt of $1.4 million for the year ended December 31, 2025, compared to $1.5 million for the year ended December 31, 2024."
+       "quote": "Includes a $194.2 million gain on the divestiture of Triumph for the year ended December 31, 2025."
       },
       "flags": [
        "short_non_operating_history",
-       "operating_income_above_gross_less_sga: 290,800,000 in the base year, material in 5 of 5 years",
-       "non_operating_material_zeroed: 281,983,532"
+       "operating_income_above_gross_less_sga: 290,800,000 in the base year, material in 5 of 5 years; likely recurring costs below operating income",
+       "non_operating_outside_history: -57,300,000 against [0, 281,983,532]"
       ],
-      "items": [],
+      "items": [
+       {
+        "amount": 57300000.0,
+        "category": "other_recurring",
+        "printed": 57.3,
+        "quotes": [
+         {
+          "id": "P3",
+          "quote": "Operating profit on lease portfolio sales | $91.4 | $57.3"
+         },
+         {
+          "id": "P6",
+          "quote": "Generates year-to-date operating cash flow of $243 million and net gains on lease portfolio sales of $39 million"
+         }
+        ],
+        "quotes_given": 2,
+        "scale": "millions",
+        "sign": "income",
+        "what": "Gains on lease portfolio sales (recurring fleet-recycling gains)"
+       }
+      ],
       "k_other0": 281983532.1686747,
-      "k_recur": 0.0,
-      "mode": "zero",
+      "k_recur": 281983532.1686747,
+      "mode": "tiebreak_code_figure",
       "profile": {
        "flagged": false,
        "flips": false,
@@ -207,7 +234,8 @@
         "excess0": 290800000.0,
         "gp_above_sga": true,
         "k_cost": false,
-        "leak": false,
+        "k_offsets": true,
+        "leak": true,
         "n_material": 5,
         "n_years": 5,
         "tripped": true,
@@ -263,66 +291,72 @@
        "value_basis": "record_neutral",
        "years": 1
       },
-      "rationale": "In 2025, non-operating items other than interest on debt consisted solely of a $1.4 million loss on debt extinguishment and $0.4 million of other non-operating income (a net $1.0 million cost). Setting this to zero avoids carrying forward the $282.0 million figure in the filed record as a permanent non-operating cost alongside debt interest.",
+      "rationale": "The base-year non-operating bucket is dominated by disposition gains: the $194.2 million Triumph divestiture gain is a non-cash one-off that will not recur (the partially-owned fleet is now zero), while gains on lease portfolio sales recur every year as the fleet is recycled. I hold the recurring stream at 2024's printed $57.3 million, consistent with the 2026 run rate ($38.7 million through nine months with management raising full-year expectations), and drop the one-offs.",
+      "read_k_recur": -57300000.0,
+      "read_mode": "itemized",
+      "read_values": {
+       "base": 43.71134993030765,
+       "bear": 35.46776959429731,
+       "bull": 55.169063608215254
+      },
       "value_affine": true,
-      "value_slope": -1.2461680665321494e-07
+      "value_slope": -1.197002378107041e-07
      },
-     "nonop_taken_out": 281983532.1686747,
+     "nonop_taken_out": 339283532.1686747,
      "stamps": [
       "non_operating_held_from_read",
       "ronic0_not_readjusted",
       "acquisitions_paid_not_filed_taken_as_0",
       "shares_issued_proceeds_not_filed_taken_as_0",
       "special_distributions_not_filed_taken_as_0",
-      "disposals_received_not_filed_taken_as_0",
       "shares_from_latest_interim"
      ],
      "w_after": 0.0,
      "w_before": 0.0,
-     "x0_after": 474849680.3409697,
+     "x0_after": 518274960.04262125,
      "x0_before": 261146124.39534378
     },
     "confidence": "medium",
     "diagnostics": {
      "da_rule": "pooled",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 2734804059.248454,
-     "seam_ratio": 1.0171178939963903,
-     "tv_share": 0.3256346255695357,
-     "wedge_rate_5": -0.0029696434529074573
+     "equity_value": 2970697703.349228,
+     "seam_ratio": 1.0075312643217056,
+     "tv_share": 0.47973588542587786,
+     "wedge_rate_5": -0.006260738627844655
     },
     "flags": [
      "base_year_not_representative",
      "working_capital_unclassified_balance_sheet",
-     "quotes_verified: 19 of 19",
+     "quotes_verified: 20 of 20",
      "short_non_operating_history",
-     "operating_income_above_gross_less_sga: 290,800,000 in the base year, material in 5 of 5 years",
-     "non_operating_material_zeroed: 281,983,532",
+     "operating_income_above_gross_less_sga: 290,800,000 in the base year, material in 5 of 5 years; likely recurring costs below operating income",
+     "non_operating_outside_history: -57,300,000 against [0, 281,983,532]",
      "share_count_change_unexplained: shares 82,900,000 to 78,186,082 (-4,713,918); issuing and buying back at 27.33 (half to double) explains -3,073,546 to -768,386",
      "acquisitions_paid_not_filed_taken_as_0",
      "shares_issued_proceeds_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
-     "disposals_received_not_filed_taken_as_0",
-     "shares_from_latest_interim"
+     "shares_from_latest_interim",
+     "non_operating_tiebreak_code_figure: the runs' non-operating amounts moved the value 148.6% apart (run 1000: itemized -57,300,000; run 3000: fallback 281,983,532); both valued at code's 281,983,532 (the base year: the history is too short to test)"
     ],
     "inputs": {
-     "capex_to_revenue": 0.175,
-     "fade_years": 10,
+     "capex_to_revenue": 0.18,
+     "fade_years": 5,
      "long_run_op_margin": 0.155,
      "op_margin": [
-      0.23,
+      0.14,
+      0.15,
       0.155,
-      0.165,
-      0.165,
+      0.16,
       0.16
      ],
-     "return_on_new_investment_long_run": 0.065,
+     "return_on_new_investment_long_run": 0.06,
      "rev_growth": [
-      -0.035,
-      0.07,
+      -0.03,
       0.08,
+      0.07,
       0.05,
-      0.035
+      0.04
      ],
      "terminal_growth": 0.025
     },
@@ -333,12 +367,12 @@
     },
     "ranges": {
      "long_run_op_margin": [
-      0.125,
-      0.185
+      0.12,
+      0.18
      ],
      "rev_growth_y3": [
-      0.0,
-      0.15
+      0.02,
+      0.12
      ],
      "terminal_growth": [
       0.015,
@@ -373,14 +407,519 @@
      "ke_high": 0.1183022609085515,
      "ke_low": 0.07837327762252558,
      "values_high": {
-      "base": 33.2171877398634,
-      "bear": 26.230173902342287,
-      "bull": 45.901161341284315
+      "base": 2.583685556623864,
+      "bear": -0.9252897801084541,
+      "bull": 7.6053979632347986
      },
      "values_low": {
-      "base": 52.75474438652889,
-      "bear": 36.45570013891378,
-      "bull": 87.53316256089687
+      "base": 4.047174698736832,
+      "bear": -3.263520527330735,
+      "bull": 16.419925207732756
+     }
+    },
+    "reasons": {
+     "capex_to_revenue": {
+      "quotes": [
+       {
+        "id": "F3",
+        "quote": "Capital expenditures \u2013 lease fleet | 409.5 | 530.3"
+       },
+       {
+        "id": "F3",
+        "quote": "Proceeds From Sale Of Property Subject To Or Available For Operating Lease | 168.7 | 142.9"
+       },
+       {
+        "id": "F3",
+        "quote": "Capital expenditures \u2013 operating and administrative | (34.7) | (26.8)"
+       },
+       {
+        "id": "P6",
+        "quote": "Net fleet investment in the third quarter was $115 million, with $169 million of fleet additions partially offset by proceeds of $54 million of leased railcar sales."
+       },
+       {
+        "id": "REC",
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0173"
+       }
+      ],
+      "quotes_given": 5,
+      "why": "The FILED RECORD's pooled 0.0173 capex ratio captures only the small operating-and-administrative P&E line; the dominant outlay is lease-fleet capex (9M-2026 $409.5M, ~27% of revenue), which is partly recycled through recurring lease-portfolio sales ($168.7M of proceeds in 9M-2026). I input ~18%: gross fleet plus operating capex (~29% of revenue) net of recurring portfolio-sale proceeds (~11%), matching how the company itself measures \"net fleet investment\" ($300-350 million guided for 2026)."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "P4",
+        "quote": "only a portion of our leased railcar portfolio is repriced each year"
+       }
+      ],
+      "quotes_given": 1,
+      "why": "Five fade years let the manufacturing recovery and the staggered lease-repricing cycle work through before settling on the long-run margin and terminal growth."
+     },
+     "long_run_op_margin": {
+      "quotes": [
+       {
+        "id": "P6",
+        "quote": "Lease rates have not risen as quickly as asset values, which we believe leaves considerable room for further improvement."
+       },
+       {
+        "id": "P6",
+        "quote": "Our Leasing and Services segment operating margin of 34.2% reflects a higher percentage of segment activity coming from lower-margin businesses, such as maintenance and services, as those areas continue to grow."
+       }
+      ],
+      "quotes_given": 2,
+      "why": "Mid-cycle ex-gain margins were 13.9% (2024, peak volume) and 16.6% (2025, leasing-heavy trough); with a more leasing/services-weighted mix after the partnership divestitures, lease rates still catching up to asset values, and the Longview U.S. footprint investment, about 15.5% is a fair mid-cycle landing point, with a wide band because the mix has shifted materially since 2021-2023 (when ex-gain margins ran 9-12%)."
+     },
+     "op_margin": {
+      "quotes": [
+       {
+        "id": "P6",
+        "quote": "Without the $13.4 million gain, segment margin would have been 5.1%, a significant step up from the second quarter. We continue to expect a full year segment margin between 5% and 6%."
+       },
+       {
+        "id": "P6",
+        "quote": "This business benefits from significant operating leverage, and we would expect to see the margin improve as volumes rise."
+       },
+       {
+        "id": "P3",
+        "quote": "Total operating profit margin, excluding lease portfolio sales and gain on divestiture of partially-owned leasing subsidiary | 35.0% | 35.6%"
+       },
+       {
+        "id": "F2",
+        "quote": "Gain on Divestiture of Partially-owned Leasing Subsidiary | 0.0 | 0.0 | 131.6 | 0.0"
+       }
+      ],
+      "quotes_given": 4,
+      "why": "Margins are on the filing's operating-income basis excluding the gains-on-dispositions line (that recurring gain stream is carried separately as non-operating income), which is exactly the base year's $649.2M less $290.8M = 16.6%; the Q3-2026 clean run-rate is 13.4%. Year 1 lands near 14% with Rail Products still at trough, then Rail Products recovers from a guided 5-6% toward high-single digits on operating leverage while Leasing holds roughly 33-35% ex-gains."
+     },
+     "return_on_new_investment_long_run": {
+      "quotes": [
+       {
+        "id": "P6",
+        "quote": "That insight allows us to adjust rates as conditions evolve and continue to expand our spread over our cost of capital."
+       },
+       {
+        "id": "P6",
+        "quote": "We are focused on maximizing the yield on our assets, and the environment remains favorable for continued lease rate increases."
+       },
+       {
+        "id": "P6",
+        "quote": "In October, we closed a new $350 million TRL-2026 term loan."
+       }
+      ],
+      "quotes_given": 3,
+      "why": "New fleet investments earn lease yields over asset-backed funding (new term loans price at SOFR plus 1.30-1.50% margins), and management explicitly targets expanding the spread over its cost of capital; ~6% after-tax sits between the gain-flattered filed return on tangible capital (7.55%) and the 5.24% return at which growth adds no value."
+     },
+     "rev_growth": {
+      "quotes": [
+       {
+        "id": "P4",
+        "quote": "Our revenues for the nine months ended September 30, 2026 were $1,512.2 million, representing a decrease of 2.2%, compared to the nine months ended September 30, 2025."
+       },
+       {
+        "id": "P6",
+        "quote": "we believe 2026 will mark the cyclical low point for industry deliveries"
+       },
+       {
+        "id": "P4",
+        "quote": "The Rail Products Group received orders for 5,410 railcars and delivered 5,570 railcars in the nine months ended September 30, 2026, in comparison to orders for 3,355 railcars and deliveries of 6,555 railcars in the nine months ended September 30, 2025."
+       }
+      ],
+      "quotes_given": 3,
+      "why": "Year 1 is essentially set: nine-month revenue fell 2.2% and Q3 grew 18% off a depressed base with divested partially-owned fleets gone, so FY2026 lands near $2.09 billion (-3%). From 2027 the manufacturing cycle turns - Q3 orders of 2,190 exceeded deliveries of 2,030, backlog is $1.6 billion, industry scrapping of ~40,000 railcars exceeds new production, and management calls 2026 the cyclical low - supporting 8% and 7% in years 2-3, then fading to 5% and 4% as the recovery matures against a smaller consolidated fleet (97,160 company-owned units)."
+     },
+     "terminal_growth": {
+      "quotes": [
+       {
+        "id": "P6",
+        "quote": "October also marked the seventeenth consecutive month of fleet contraction, a trend that continues across a wide variety of car types."
+       },
+       {
+        "id": "P6",
+        "quote": "the industry is on track to scrap approximately 40,000 railcars in 2026, well above expected new railcar production"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "Long-run volume growth is muted: the North American fleet has contracted seventeen consecutive months and scrapping exceeds new builds, so ~2.5% nominal (below the 3.75% anchor) reflects inflation-driven lease-rate growth and modest managed-fleet fee growth rather than fleet expansion."
+     }
+    },
+    "risks": [
+     {
+      "bear_value": -0.03,
+      "input_hit": "rev_growth",
+      "risk": "The Union Tank Car antidumping/countervailing duty petition or Section 232 tariff actions disrupt Mexico-built tank car production and sales, killing the Rail Products recovery."
+     },
+     {
+      "bear_value": 0.11,
+      "input_hit": "op_margin",
+      "risk": "Refinancing $5.3 billion of largely SOFR-linked debt at higher spreads compresses leasing spreads; 9M-2026 net interest of $195.5M already approximates clean operating profit of ~$209M."
+     },
+     {
+      "bear_value": 0.12,
+      "input_hit": "long_run_op_margin",
+      "risk": "Portfolio-sale gains and renewal rate gains fade (FLRD already flattened to +0.1%) while maintenance/compliance costs stay elevated, lowering the sustainable margin."
+     },
+     {
+      "bear_value": 0.24,
+      "input_hit": "capex_to_revenue",
+      "risk": "Secondary-market buyers retreat (a structurally limited buyer pool), so fleet recycling proceeds dry up while fleet additions continue, raising net capital intensity."
+     }
+    ],
+    "scenarios": {
+     "bear": {
+      "long_run_op_margin": 0.12,
+      "rev_growth": [
+       -0.08,
+       0.03,
+       0.020000000000000004,
+       0.0,
+       -0.010000000000000002
+      ],
+      "terminal_growth": 0.015
+     },
+     "bull": {
+      "long_run_op_margin": 0.18,
+      "rev_growth": [
+       0.01999999999999999,
+       0.13,
+       0.12,
+       0.09999999999999999,
+       0.09
+      ],
+      "terminal_growth": 0.035
+     }
+    },
+    "situation": {
+     "base_year_representative": "no",
+     "cyclical": "yes",
+     "debt_level_representative": {
+      "answer": "yes",
+      "why": "The ~$5.3 billion of debt is structural leasing funding - \"our loan-to-value on our wholly-owned fleet is 71.8%\" with $4,726.1 million of it non-recourse and asset-backed - so the company will keep this level relative to its size, though trough interest coverage is thin."
+     },
+     "margin_position": "The filed base-year margin of 30.10% is inflated by $290.8 million of gains on dispositions sitting inside operating profit, including a $194.2 million one-off divestiture gain; excluding the gains line the base-year margin is about 16.6% and the current run-rate is about 13.4-13.8% (Q3-26: $95.6M operating profit less $23.9M gains on $535.1M revenue). Rail Products is at a cyclical trough (guided 5-6% segment margin) while the Leasing Group earns ~35% ex-gains, so recovery volume plus lease-rate catch-up should lift ex-gain margins toward 15-16% by mid-cycle.",
+     "tax_rate_representative": {
+      "answer": "yes",
+      "why": "The filed 24.2% continuing-operations rate (\"primarily due to state and foreign income taxes, partially offset by the benefit of tax credits purchased at a discount\") is a steady, payable level even though Q3-2026 spiked to 29.0% on foreign operations."
+     },
+     "why": "2025 revenue fell 30.0% \"primarily due to lower external deliveries in the Rail Products Group\" while operating profit rose 32.1% only because of gains, and Q3-2026 operating profit still included a booked \"Gain on Divestiture of Partially-owned Leasing Subsidiary | 0.0 | 0.0 | 131.6 | 0.0\". Management itself says \"we believe 2026 will mark the cyclical low point for industry deliveries\", with orders and backlog only now turning up after backlog fell 22.6% in 2025. So the base year overstates durable margin, and year 1 starts from a trough with divested partially-owned fleets permanently removed from consolidated revenue."
+    },
+    "value_at_old_defaults": 32.57841764649675,
+    "values": {
+     "base": 3.0990304444571577,
+     "bear": -1.7968145105472395,
+     "bull": 10.550376263503454
+    }
+   },
+   "3000": {
+    "adjustments": {
+     "capital_events": {
+      "excess_cash_after": 121700000.0,
+      "excess_cash_before": 201300000.0,
+      "figures": {
+       "acquisitions_paid": {
+        "amount": 37600000.0,
+        "printed": 37.6,
+        "quotes": [
+         {
+          "id": "F3",
+          "quote": "Payments to Acquire Equity Method Investments | (37.6)"
+         }
+        ],
+        "scale": "millions",
+        "source": "read"
+       },
+       "buybacks_paid": {
+        "accn": "0000099780-26-000136",
+        "amount": 42000000.0,
+        "end": "2026-09-30",
+        "filed": "2026-10-29",
+        "form": "10-Q",
+        "read_amount": 42000000.0,
+        "source": "xbrl",
+        "start": "2026-01-01",
+        "tag": "us-gaap:PaymentsForRepurchaseOfCommonStock"
+       },
+       "disposals_received": {
+        "amount": 0.0,
+        "source": "none"
+       },
+       "shares_issued_proceeds": {
+        "amount": 0.0,
+        "source": "none"
+       },
+       "special_distributions": {
+        "amount": 0.0,
+        "source": "none"
+       }
+      },
+      "flags": [
+       "share_count_change_unexplained: shares 82,900,000 to 78,186,082 (-4,713,918); issuing and buying back at 27.33 (half to double) explains -3,073,546 to -768,386"
+      ],
+      "gross_events": 79600000.0,
+      "interim_end": "2026-09-30",
+      "market_cap": 2136825518.0,
+      "net_effect_on_excess_cash": -79600000.0,
+      "shares": {
+       "after": 78186082.0,
+       "before": 82900000.0,
+       "change": -4713918.0,
+       "explained_range": [
+        -3073545.554335895,
+        -768386.3885839737
+       ],
+       "interim": 78186082.0,
+       "price_used": 27.33,
+       "replaced": true,
+       "source": "xbrl"
+      },
+      "stamps": [
+       "shares_issued_proceeds_not_filed_taken_as_0",
+       "special_distributions_not_filed_taken_as_0",
+       "disposals_received_not_filed_taken_as_0",
+       "shares_from_latest_interim"
+      ]
+     },
+     "cash_interest_returned": 0.0,
+     "cash_not_free": null,
+     "excess_cash_after": 121700000.0,
+     "excess_cash_before": 201300000.0,
+     "k0_after": 313915623.5570754,
+     "k0_before": 313915623.5570754,
+     "k0_interest": 272800000.0,
+     "non_operating": {
+      "anchor": null,
+      "at_code_figure": {
+       "k_recur": 281983532.1686747,
+       "rate_band": {
+        "half_width": 0.019964491643012963,
+        "ke_high": 0.1183022609085515,
+        "ke_low": 0.07837327762252558,
+        "values_high": {
+         "base": 5.525349475683926,
+         "bear": 2.3645530918483604,
+         "bull": 11.156140683460622
+        },
+        "values_low": {
+         "base": 9.52497824519838,
+         "bear": 2.3761613292761847,
+         "bull": 25.016217227840684
+        }
+       },
+       "rule": "the base year: the history is too short to test",
+       "values": {
+        "base": 6.917410318597891,
+        "bear": 2.3806898418756397,
+        "bull": 15.608419249437295
+       },
+       "values_alt": null
+      },
+      "explanation": null,
+      "flags": [
+       "short_non_operating_history",
+       "operating_income_above_gross_less_sga: 290,800,000 in the base year, material in 5 of 5 years; likely recurring costs below operating income",
+       "non_operating_fallback_after_refusal: held 281,983,532 (the base year: the history is too short to test); the read's answer was refused at the last attempt"
+      ],
+      "items": [],
+      "k_other0": 281983532.1686747,
+      "k_recur": 281983532.1686747,
+      "mode": "tiebreak_code_figure",
+      "profile": {
+       "flagged": false,
+       "flips": false,
+       "high": 281983532.1686747,
+       "impact_median_prior": null,
+       "impact_zero": 0.9817132076080297,
+       "k_other0": 281983532.1686747,
+       "low": 281983532.1686747,
+       "mad_prior": null,
+       "median": 281983532.1686747,
+       "median_prior": null,
+       "op": {
+        "base_only": false,
+        "excess0": 290800000.0,
+        "gp_above_sga": true,
+        "k_cost": false,
+        "k_offsets": true,
+        "leak": true,
+        "n_material": 5,
+        "n_years": 5,
+        "tripped": true,
+        "years": {
+         "2021-12-31": {
+          "excess": 81900000.0,
+          "gp": 354500000.0,
+          "material": true,
+          "oi": 256800000.0,
+          "revenue": 1516000000.0,
+          "sga": 179600000.0
+         },
+         "2022-12-31": {
+          "excess": 151700000.0,
+          "gp": 367700000.0,
+          "material": true,
+          "oi": 334000000.0,
+          "revenue": 1977300000.0,
+          "sga": 185400000.0
+         },
+         "2023-12-31": {
+          "excess": 91800000.0,
+          "gp": 527100000.0,
+          "material": true,
+          "oi": 417000000.0,
+          "revenue": 2983300000.0,
+          "sga": 201900000.0
+         },
+         "2024-12-31": {
+          "excess": 59000000.0,
+          "gp": 668200000.0,
+          "material": true,
+          "oi": 491500000.0,
+          "revenue": 3079200000.0,
+          "sga": 235700000.0
+         },
+         "2025-12-31": {
+          "excess": 290800000.0,
+          "gp": 572700000.0,
+          "material": true,
+          "oi": 649200000.0,
+          "revenue": 2156900000.0,
+          "sga": 214300000.0
+         }
+        }
+       },
+       "price": 27.33,
+       "same_sign": true,
+       "short": true,
+       "sign_changes": 0,
+       "spike": false,
+       "trend": false,
+       "value_basis": "record_neutral",
+       "years": 1
+      },
+      "rationale": "",
+      "read_k_recur": 281983532.1686747,
+      "read_mode": "fallback",
+      "read_values": {
+       "base": 6.917410318597891,
+       "bear": 2.3806898418756397,
+       "bull": 15.608419249437295
+      },
+      "refused": [
+       "non_operating_recurring.items[0] reads as a one-off ('extinguishment'): list only items that recur every year",
+       "non_operating_recurring.items[0] equals the base year's gains and losses on extinguishing debt as tagged, a one-off line: leave it out"
+      ],
+      "value_affine": true,
+      "value_slope": -1.274650703072073e-07
+     },
+     "nonop_taken_out": 0.0,
+     "stamps": [
+      "shares_issued_proceeds_not_filed_taken_as_0",
+      "special_distributions_not_filed_taken_as_0",
+      "disposals_received_not_filed_taken_as_0",
+      "shares_from_latest_interim"
+     ],
+     "w_after": 0.0,
+     "w_before": 0.0,
+     "x0_after": 261146124.39534378,
+     "x0_before": 261146124.39534378
+    },
+    "confidence": "medium",
+    "diagnostics": {
+     "da_rule": "pooled",
+     "depreciation_kept_rate": 0.0,
+     "equity_value": 382698048.2939664,
+     "seam_ratio": 1.0853965734890063,
+     "tv_share": 0.5667074776034619,
+     "wedge_rate_5": 0.01330993410705668
+    },
+    "flags": [
+     "base_year_not_representative",
+     "working_capital_unclassified_balance_sheet",
+     "quotes_verified: 17 of 18",
+     "short_non_operating_history",
+     "operating_income_above_gross_less_sga: 290,800,000 in the base year, material in 5 of 5 years; likely recurring costs below operating income",
+     "non_operating_fallback_after_refusal: held 281,983,532 (the base year: the history is too short to test); the read's answer was refused at the last attempt",
+     "share_count_change_unexplained: shares 82,900,000 to 78,186,082 (-4,713,918); issuing and buying back at 27.33 (half to double) explains -3,073,546 to -768,386",
+     "shares_issued_proceeds_not_filed_taken_as_0",
+     "special_distributions_not_filed_taken_as_0",
+     "disposals_received_not_filed_taken_as_0",
+     "shares_from_latest_interim",
+     "non_operating_tiebreak_code_figure: the runs' non-operating amounts moved the value 148.6% apart (run 1000: itemized -57,300,000; run 3000: fallback 281,983,532); both valued at code's 281,983,532 (the base year: the history is too short to test)"
+    ],
+    "inputs": {
+     "capex_to_revenue": 0.19,
+     "fade_years": 8,
+     "long_run_op_margin": 0.17,
+     "op_margin": [
+      0.17,
+      0.17,
+      0.175,
+      0.175,
+      0.175
+     ],
+     "return_on_new_investment_long_run": 0.07,
+     "rev_growth": [
+      -0.045,
+      0.045,
+      0.05,
+      0.04,
+      0.035
+     ],
+     "terminal_growth": 0.03
+    },
+    "old_defaults_inputs": "year 1 growth -0.0217 and margin 0.2622, margin 0.2350 (persist), growth 0.0375, terminal RONIC 0.0524 (equity return r 0.0983), F 10",
+    "prior_read_claims": {
+     "dropped_unsupported": 3,
+     "kept": 99
+    },
+    "ranges": {
+     "long_run_op_margin": [
+      0.145,
+      0.195
+     ],
+     "rev_growth_y3": [
+      0.0,
+      0.09
+     ],
+     "terminal_growth": [
+      0.02,
+      0.04
+     ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.8478438926416366,
+      "beta_se": 0.046581201922580716,
+      "beta_used": 0.849168591220887,
+      "beta_used_unclamped": 0.849168591220887,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.91022,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "TRN",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9787627244573051,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.09833776926553854,
+     "loading_adjusted": 0.91022,
+     "rf": 0.0499,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.1183022609085515,
+     "ke_low": 0.07837327762252558,
+     "values_high": {
+      "base": 5.525349475683926,
+      "bear": 2.3645530918483604,
+      "bull": 11.156140683460622
+     },
+     "values_low": {
+      "base": 9.52497824519838,
+      "bear": 2.3761613292761847,
+      "bull": 25.016217227840684
      }
     },
     "reasons": {
@@ -399,489 +938,6 @@
         "quote": "Proceeds From Sale Of Property Subject To Or Available For Operating Lease | 168.7 | 142.9"
        },
        {
-        "id": "F3",
-        "quote": "Capital expenditures \u2013 operating and administrative | (34.7) | (26.8)"
-       },
-       {
-        "id": "P6",
-        "quote": "Net fleet investment of $300 million to $350 million"
-       },
-       {
-        "id": "P6",
-        "quote": "Operating and administrative capital expenditures of $55 million to $65 million"
-       }
-      ],
-      "quotes_given": 6,
-      "why": "The filed record's 1.73% capital expenditure ratio counts only operating and administrative capex and omits the lease fleet capital spending that generates Trinity's largest revenue and depreciation stream (14.2% of revenue in 9M 2026). Adding 9M 2026 net fleet investment ($409.5 million lease fleet capex less $168.7 million proceeds from leased property sales = $240.8 million) to operating/administrative capex ($34.7 million) totals $275.5 million (18.2% of 9M revenue), aligning closely with 2026 guidance ($325 million + $60 million midpoints) and supporting 17.5% through the forecast."
-     },
-     "fade_years": {
-      "quotes": [
-       {
-        "id": "P6",
-        "quote": "Railcars are long-lived assets that maintain their economic utility throughout the railcar life."
-       }
-      ],
-      "quotes_given": 1,
-      "why": "Trinity's 100,000-car fleet consists of long-lived, low-obsolescence assets that reprice gradually over multi-year leases, warranting a 10-year fade to steady state."
-     },
-     "long_run_op_margin": {
-      "quotes": [
-       {
-        "id": "REC",
-        "quote": "2025-12-31 | $2,156.9 million | -0.2995 | 0.3010"
-       },
-       {
-        "id": "P4",
-        "quote": "Further, the cost and volume of lease fleet maintenance and compliance events remain elevated, which we expect to continue in the near term."
-       }
-      ],
-      "quotes_given": 2,
-      "why": "Excluding the 2009 and 2020 downturns and the 2025 Triumph divestiture gain, Trinity's GAAP operating margin has consistently clustered around 14%\u201317%. A 15.5% long-run margin balances high-utilization leasing cash flows against elevated maintenance and compliance costs and cross-border trade risks."
-     },
-     "op_margin": {
-      "quotes": [
-       {
-        "id": "F2",
-        "quote": "Gain on Divestiture of Partially-owned Leasing Subsidiary | 0.0 | 0.0 | 131.6 | 0.0"
-       },
-       {
-        "id": "F2",
-        "quote": "Total operating profit | 95.6 | 118.6 | 396.5 | 313.8"
-       },
-       {
-        "id": "P3",
-        "quote": "Includes a $194.2 million gain on the divestiture of Triumph for the year ended December 31, 2025, as well as gains on lease portfolio sales of $91.4 million and $57.3 million for the years ended December 31, 2025 and 2024, respectively."
-       }
-      ],
-      "quotes_given": 3,
-      "why": "Year 1 (2026) is elevated at 23% because 9M 2026 already includes a $131.6 million gain on divestiture of a partially-owned leasing subsidiary and a $13.4 million facility sale gain inside operating profit. Years 2\u20135 exclude large divestiture gains and revert to the 15.5%\u201316.5% band typical of Trinity's recurring operations plus ordinary-course lease portfolio sales."
-     },
-     "return_on_new_investment_long_run": {
-      "quotes": [
-       {
-        "id": "REC",
-        "quote": "Base year: return on tangible capital 0.0755; tax rate 0.2421; total debt $5,442.5 million; cash counted as excess $201.3 million; net debt (debt less that cash) $5,241.2 million."
-       },
-       {
-        "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0524."
-       }
-      ],
-      "quotes_given": 2,
-      "why": "The base-year return on tangible capital is 7.55% (boosted by divestiture and portfolio gains), versus a 5.24% break-even return after leverage. A 6.5% long-run return assumes Trinity earns modestly above its leveraged cost of capital through high utilization and integrated manufacturing, tempered by higher refinancing rates."
-     },
-     "rev_growth": {
-      "quotes": [
-       {
-        "id": "F2",
-        "quote": "Revenues | $ 535.1 | $ 454.1 | $ 1,512.2 | $ 1,545.7"
-       },
-       {
-        "id": "P6",
-        "quote": "and we believe 2026 will mark the cyclical low point for industry deliveries."
-       },
-       {
-        "id": "P6",
-        "quote": "the industry is on track to scrap approximately 40,000 railcars in 2026, well above expected new railcar production."
-       }
-      ],
-      "quotes_given": 3,
-      "why": "Year 1 (2026) reflects a modest decline after 9M 2026 revenue fell 2.2% year over year due to leasing partnership deconsolidations, partially offset by Q3 deliveries rebounding. Years 2\u20133 rebound on tightening railcar supply (elevated scrapping exceeding new builds and lower storage) and ongoing lease repricing before fading toward normal industrial growth."
-     },
-     "terminal_growth": {
-      "quotes": [
-       {
-        "id": "P4",
-        "quote": "Demand for many of our railcar products and services is correlated to changes in North American industrial production and international trade."
-       },
-       {
-        "id": "P6",
-        "quote": "Fleet utilization was 97%, renewal success improved to 89%, and renewal rates were 4.1% above expiring rates."
-       }
-      ],
-      "quotes_given": 2,
-      "why": "Railcar demand tracks mature North American industrial production and inflation, with multi-year lease repricing providing gradual nominal growth. A 2.5% terminal rate reflects modest real growth and inflation without overstating long-term fleet expansion."
-     }
-    },
-    "risks": [
-     {
-      "bear_value": 0.11,
-      "input_hit": "long_run_op_margin",
-      "risk": "U.S. Section 232 tariffs and the antidumping/countervailing duty petition targeting Mexican-built tank cars could raise manufacturing costs and disrupt Trinity's integrated U.S.-Mexico supply chain."
-     },
-     {
-      "bear_value": -0.1,
-      "input_hit": "rev_growth",
-      "risk": "A prolonged industrial downturn keeps North American railcar orders depressed well beyond 2026, reducing deliveries and overhead absorption."
-     },
-     {
-      "bear_value": 0.045,
-      "input_hit": "return_on_new_investment_long_run",
-      "risk": "Higher refinancing interest rates and elevated maintenance/compliance costs compress returns on new lease fleet investments as lower-coupon legacy notes mature."
-     }
-    ],
-    "scenarios": {
-     "bear": {
-      "long_run_op_margin": 0.125,
-      "rev_growth": [
-       -0.115,
-       -0.009999999999999995,
-       0.0,
-       -0.03,
-       -0.045
-      ],
-      "terminal_growth": 0.015
-     },
-     "bull": {
-      "long_run_op_margin": 0.185,
-      "rev_growth": [
-       0.03499999999999999,
-       0.14,
-       0.15,
-       0.12,
-       0.105
-      ],
-      "terminal_growth": 0.035
-     }
-    },
-    "situation": {
-     "base_year_representative": "no",
-     "cyclical": "yes",
-     "debt_level_representative": {
-      "answer": "yes",
-      "why": "Consolidated debt of $5,325.0 million at September 30, 2026 is predominantly non-recourse asset-backed fleet debt ($4,726.1 million), and the wholly-owned fleet loan-to-value ratio of 71.8% (versus 70.2% at year-end 2025) reflects Trinity's ongoing financing model."
-     },
-     "margin_position": "Headline operating margin is sharply above its historical norm solely because of non-cash partnership divestiture gains and secondary-market lease portfolio sales, while core railcar manufacturing is near a cyclical trough.",
-     "tax_rate_representative": {
-      "answer": "yes",
-      "why": "The 24.21% effective tax rate in 2025 is broadly consistent with 2024 (22.7%) and nine-month 2026 ($49.1 million / $199.4 million, or 24.6%), reflecting a stable U.S. statutory base plus state and foreign taxes."
-     },
-     "why": "Trinity operates a cyclical North American railcar manufacturing and leasing platform whose revenue fell 29.95% in 2025 to $2,156.9 million, while GAAP operating profit of $649.2 million (30.10% margin) was lifted by a $194.2 million non-cash gain on the Triumph divestiture and $91.4 million of lease portfolio sales gains. Nine-month 2026 results show the same distortion with a $131.6 million subsidiary divestiture gain inside $396.5 million of operating profit, even as management describes 2026 as the cyclical low point for industry deliveries. Normalizing out divestiture gains returns Trinity to mid-teens GAAP operating margins typical of its multi-year history."
-    },
-    "value_at_old_defaults": 32.57841764649675,
-    "values": {
-     "base": 40.34681839694793,
-     "bear": 30.18769311455129,
-     "bull": 60.00224639556301
-    }
-   },
-   "3000": {
-    "adjustments": {
-     "capital_events": {
-      "excess_cash_after": 159300000.0,
-      "excess_cash_before": 201300000.0,
-      "figures": {
-       "acquisitions_paid": {
-        "amount": 0.0,
-        "source": "none"
-       },
-       "buybacks_paid": {
-        "accn": "0000099780-26-000136",
-        "amount": 42000000.0,
-        "end": "2026-09-30",
-        "filed": "2026-10-29",
-        "form": "10-Q",
-        "read_amount": 42000000.0,
-        "source": "xbrl",
-        "start": "2026-01-01",
-        "tag": "us-gaap:PaymentsForRepurchaseOfCommonStock"
-       },
-       "disposals_received": {
-        "amount": 0.0,
-        "source": "none"
-       },
-       "shares_issued_proceeds": {
-        "amount": 0.0,
-        "source": "none"
-       },
-       "special_distributions": {
-        "amount": 0.0,
-        "source": "none"
-       }
-      },
-      "flags": [
-       "share_count_change_unexplained: shares 82,900,000 to 78,186,082 (-4,713,918); issuing and buying back at 27.33 (half to double) explains -3,073,546 to -768,386"
-      ],
-      "gross_events": 42000000.0,
-      "interim_end": "2026-09-30",
-      "market_cap": 2136825518.0,
-      "net_effect_on_excess_cash": -42000000.0,
-      "shares": {
-       "after": 78186082.0,
-       "before": 82900000.0,
-       "change": -4713918.0,
-       "explained_range": [
-        -3073545.554335895,
-        -768386.3885839737
-       ],
-       "interim": 78186082.0,
-       "price_used": 27.33,
-       "replaced": true,
-       "source": "xbrl"
-      },
-      "stamps": [
-       "acquisitions_paid_not_filed_taken_as_0",
-       "shares_issued_proceeds_not_filed_taken_as_0",
-       "special_distributions_not_filed_taken_as_0",
-       "disposals_received_not_filed_taken_as_0",
-       "shares_from_latest_interim"
-      ]
-     },
-     "cash_interest_returned": 0.0,
-     "cash_not_free": null,
-     "excess_cash_after": 159300000.0,
-     "excess_cash_before": 201300000.0,
-     "k0_after": 31932091.388400674,
-     "k0_before": 313915623.5570754,
-     "k0_interest": 272800000.0,
-     "non_operating": {
-      "anchor": null,
-      "at_code_figure": {
-       "k_recur": 281983532.1686747,
-       "rate_band": {
-        "half_width": 0.019964491643012963,
-        "ke_high": 0.1183022609085515,
-        "ke_low": 0.07837327762252558,
-        "values_high": {
-         "base": 6.526593955499385,
-         "bear": 2.4848776006257216,
-         "bull": 18.007532397450777
-        },
-        "values_low": {
-         "base": 10.057595203468443,
-         "bear": 1.608821939796556,
-         "bull": 39.64586986142527
-        }
-       },
-       "rule": "the base year: the history is too short to test",
-       "values": {
-        "base": 7.799908313000759,
-        "bear": 2.181941349077915,
-        "bull": 25.187886610138612
-       },
-       "values_alt": null
-      },
-      "explanation": {
-       "id": "P3",
-       "quote": "Additionally, interest expense, net includes a loss on extinguishment of debt of $1.4 million for the year ended December 31, 2025, compared to $1.5 million for the year ended December 31, 2024."
-      },
-      "flags": [
-       "short_non_operating_history",
-       "operating_income_above_gross_less_sga: 290,800,000 in the base year, material in 5 of 5 years",
-       "non_operating_material_zeroed: 281,983,532"
-      ],
-      "items": [],
-      "k_other0": 281983532.1686747,
-      "k_recur": 0.0,
-      "mode": "zero",
-      "profile": {
-       "flagged": false,
-       "flips": false,
-       "high": 281983532.1686747,
-       "impact_median_prior": null,
-       "impact_zero": 0.9817132076080297,
-       "k_other0": 281983532.1686747,
-       "low": 281983532.1686747,
-       "mad_prior": null,
-       "median": 281983532.1686747,
-       "median_prior": null,
-       "op": {
-        "base_only": false,
-        "excess0": 290800000.0,
-        "gp_above_sga": true,
-        "k_cost": false,
-        "leak": false,
-        "n_material": 5,
-        "n_years": 5,
-        "tripped": true,
-        "years": {
-         "2021-12-31": {
-          "excess": 81900000.0,
-          "gp": 354500000.0,
-          "material": true,
-          "oi": 256800000.0,
-          "revenue": 1516000000.0,
-          "sga": 179600000.0
-         },
-         "2022-12-31": {
-          "excess": 151700000.0,
-          "gp": 367700000.0,
-          "material": true,
-          "oi": 334000000.0,
-          "revenue": 1977300000.0,
-          "sga": 185400000.0
-         },
-         "2023-12-31": {
-          "excess": 91800000.0,
-          "gp": 527100000.0,
-          "material": true,
-          "oi": 417000000.0,
-          "revenue": 2983300000.0,
-          "sga": 201900000.0
-         },
-         "2024-12-31": {
-          "excess": 59000000.0,
-          "gp": 668200000.0,
-          "material": true,
-          "oi": 491500000.0,
-          "revenue": 3079200000.0,
-          "sga": 235700000.0
-         },
-         "2025-12-31": {
-          "excess": 290800000.0,
-          "gp": 572700000.0,
-          "material": true,
-          "oi": 649200000.0,
-          "revenue": 2156900000.0,
-          "sga": 214300000.0
-         }
-        }
-       },
-       "price": 27.33,
-       "same_sign": true,
-       "short": true,
-       "sign_changes": 0,
-       "spike": false,
-       "trend": false,
-       "value_basis": "record_neutral",
-       "years": 1
-      },
-      "rationale": "Excluding net interest expense, Trinity's non-operating items are negligible one-offs and swings around zero (other net income of $0.4 million and debt extinguishment loss of $1.4 million in 2025; other nonoperating expense of $1.6 million in 9M 2026), rather than a recurring $282.0 million annual cost.",
-      "value_affine": true,
-      "value_slope": -1.2420326372783563e-07
-     },
-     "nonop_taken_out": 281983532.1686747,
-     "stamps": [
-      "non_operating_held_from_read",
-      "ronic0_not_readjusted",
-      "acquisitions_paid_not_filed_taken_as_0",
-      "shares_issued_proceeds_not_filed_taken_as_0",
-      "special_distributions_not_filed_taken_as_0",
-      "disposals_received_not_filed_taken_as_0",
-      "shares_from_latest_interim"
-     ],
-     "w_after": 0.0,
-     "w_before": 0.0,
-     "x0_after": 474849680.3409697,
-     "x0_before": 261146124.39534378
-    },
-    "confidence": "medium",
-    "diagnostics": {
-     "da_rule": "pooled",
-     "depreciation_kept_rate": 0.0,
-     "equity_value": 2911585160.4999413,
-     "seam_ratio": 1.0172731265248611,
-     "tv_share": 0.3343216296013499,
-     "wedge_rate_5": -0.0035659305816954858
-    },
-    "flags": [
-     "base_year_not_representative",
-     "working_capital_unclassified_balance_sheet",
-     "quotes_verified: 18 of 18",
-     "short_non_operating_history",
-     "operating_income_above_gross_less_sga: 290,800,000 in the base year, material in 5 of 5 years",
-     "non_operating_material_zeroed: 281,983,532",
-     "share_count_change_unexplained: shares 82,900,000 to 78,186,082 (-4,713,918); issuing and buying back at 27.33 (half to double) explains -3,073,546 to -768,386",
-     "acquisitions_paid_not_filed_taken_as_0",
-     "shares_issued_proceeds_not_filed_taken_as_0",
-     "special_distributions_not_filed_taken_as_0",
-     "disposals_received_not_filed_taken_as_0",
-     "shares_from_latest_interim"
-    ],
-    "inputs": {
-     "capex_to_revenue": 0.185,
-     "fade_years": 10,
-     "long_run_op_margin": 0.165,
-     "op_margin": [
-      0.165,
-      0.175,
-      0.185,
-      0.185,
-      0.175
-     ],
-     "return_on_new_investment_long_run": 0.06,
-     "rev_growth": [
-      -0.03,
-      0.1,
-      0.12,
-      0.07,
-      0.04
-     ],
-     "terminal_growth": 0.025
-    },
-    "old_defaults_inputs": "year 1 growth -0.0217 and margin 0.2622, margin 0.2350 (persist), growth 0.0375, terminal RONIC 0.0524 (equity return r 0.0983), F 10",
-    "prior_read_claims": {
-     "dropped_unsupported": 3,
-     "kept": 99
-    },
-    "ranges": {
-     "long_run_op_margin": [
-      0.13,
-      0.2
-     ],
-     "rev_growth_y3": [
-      0.04,
-      0.2
-     ],
-     "terminal_growth": [
-      0.015,
-      0.035
-     ]
-    },
-    "rate": {
-     "beta": {
-      "beta_own": 0.8478438926416366,
-      "beta_se": 0.046581201922580716,
-      "beta_used": 0.849168591220887,
-      "beta_used_unclamped": 0.849168591220887,
-      "days": 1260,
-      "first_day": "2021-12-07",
-      "last_day": "2026-12-14",
-      "sector_loading": 0.91022,
-      "source": "own_vasicek",
-      "tau2": 0.1,
-      "ticker": "TRN",
-      "version": "m3q.beta.v3",
-      "weight_own": 0.9787627244573051,
-      "why": null
-     },
-     "closure_erp": 0.057041404694322756,
-     "ke": 0.09833776926553854,
-     "loading_adjusted": 0.91022,
-     "rf": 0.0499,
-     "version": "m3q.coe.v4"
-    },
-    "rate_band": {
-     "half_width": 0.019964491643012963,
-     "ke_high": 0.1183022609085515,
-     "ke_low": 0.07837327762252558,
-     "values_high": {
-      "base": 34.981616025501786,
-      "bear": 26.59785659840029,
-      "bull": 52.2554118906364
-     },
-     "values_low": {
-      "base": 56.4414340323989,
-      "bear": 37.31138123670199,
-      "bull": 102.57576493783486
-     }
-    },
-    "reasons": {
-     "capex_to_revenue": {
-      "quotes": [
-       {
-        "id": "F3",
-        "quote": "Capital expenditures \u2013 lease fleet | 409.5 | 530.3"
-       },
-       {
-        "id": "F3",
-        "quote": "Proceeds From Sale Of Property Subject To Or Available For Operating Lease | 168.7 | 142.9"
-       },
-       {
-        "id": "F3",
-        "quote": "Capital expenditures \u2013 operating and administrative | (34.7) | (26.8)"
-       },
-       {
         "id": "P6",
         "quote": "Net fleet investment of $300 million to $350 million"
        },
@@ -891,63 +947,59 @@
        }
       ],
       "quotes_given": 5,
-      "why": "The filed record's 1.73% ratio captures only operating and administrative capex, omitting the much larger lease fleet capital expenditures ($409.5 million gross in 9M 2026, partly offset by $168.7 million in proceeds from lease portfolio sales). Using FY2026 guidance for net fleet investment ($300\u2013$350 million) plus operating and administrative capex ($55\u2013$65 million) on ~$2.1 billion of revenue yields approximately 18.5% of revenue."
+      "why": "The FILED RECORD's capex ratio (1.73% pooled) captures only operating-and-administrative capex, so the dominant capitalized outlay, lease-fleet capex, must be added net of disposal proceeds per the company's own net-fleet-investment framework: 2026 guidance of $300-350 million net fleet investment plus $55-65 million op/admin capex is ~19% of ~$2.06 billion revenue, and 9M 2026 actual (409.5 - 168.7 + 34.7)/1,512.2 is ~18.2%."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P1",
-        "quote": "The terms of our railcar leases generally provide for fixed monthly rentals that vary from one year to ten years."
+        "id": "P6",
+        "quote": "the industry is on track to scrap approximately 40,000 railcars in 2026, well above expected new railcar production"
        }
       ],
       "quotes_given": 1,
-      "why": "A 10-year fade reflects the long-lived nature of Trinity's leased railcar fleet and staggered multi-year full-service lease contracts of one to ten years, which mean earnings and margins adjust gradually over a full railcar cycle."
+      "why": "Eight years lets the recovery from the 2026 cyclical low fade gradually into the long-run anchor, consistent with a long railcar cycle in which scrapping ahead of production tightens supply over several years."
      },
      "long_run_op_margin": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "2024-12-31 | $3,079.2 million | 0.0321 | 0.1596"
+        "id": "P3",
+        "quote": "Total operating profit margin, excluding lease portfolio sales and gain on divestiture of partially-owned leasing subsidiary | 35.0% | 35.6%"
        },
        {
-        "id": "P4",
-        "quote": "The Leasing Group's lease fleet of 97,160 company-owned railcars was 97.0% utilized as of September 30, 2026"
+        "id": "P6",
+        "quote": "renewal rates were 4.1% above expiring rates."
        }
       ],
       "quotes_given": 2,
-      "why": "Excluding 2025's one-off Triumph divestiture gain, Trinity's historical GAAP operating margins averaged roughly 15%\u201317% in normal years (2021\u20132024 range 13.98% to 16.94%), and the mix shift toward the higher-margin Leasing Group supports a long-run GAAP operating margin of 16.5% including normal secondary-market lease portfolio sales gains."
+      "why": "The Leasing Group's margin excluding portfolio-sale gains has been stable at ~35% (35.0% in 2025, 35.6% in 2024) and renewal rates run above expiring rates, while manufacturing recovers to high single digits at mid-cycle against corporate costs of ~5% of revenue; core ~14% plus ~3% recurring portfolio-sale gains gives ~17%."
      },
      "op_margin": {
       "quotes": [
        {
-        "id": "P3",
-        "quote": "Includes a $194.2 million gain on the divestiture of Triumph for the year ended December 31, 2025."
+        "id": "P6",
+        "quote": "Without the $13.4 million gain, segment margin would have been 5.1%"
        },
        {
         "id": "P6",
-        "quote": "Without the $13.4 million gain, segment margin would have been 5.1%, a significant step up from the second quarter. We continue to expect a full year segment margin between 5% and 6%."
+        "quote": "We continue to expect a full year segment margin between 5% and 6%."
        }
       ],
-      "quotes_given": 2,
-      "why": "Margins exclude non-recurring subsidiary divestiture gains ($194.2 million Triumph in 2025; $131.6 million TRIP Holdings in 9M 2026) and the $13.4 million Longview facility sale gain, while keeping recurring lease portfolio sales gains inside GAAP operating profit. Year 1 sits at 16.5% (consistent with normalized 9M 2026) with Rail Products troughing at 5%\u20136% segment margin, then expands to 17.5%\u201318.5% on manufacturing operating leverage and gradual lease repricing before easing slightly to 17.5% in year 5."
+      "quotes_given": 3,
+      "why": "9M 2026 filed operating profit of $396.5 million includes a $131.6 million divestiture gain; excluding divestiture windfalls the filed-basis margin is about 17.5-18.5% including elevated secondary-market gains, with Rail Products at a guided 5-6% trough margin that recovers with volume. I hold 17.0-17.5%, treating part of the raised secondary-market gain expectations as non-recurring and offsetting the disposal proceeds netted inside capex."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Base year: return on tangible capital 0.0755; tax rate 0.2421; total debt $5,442.5 million; cash counted as excess $201.3 million; net debt (debt less that cash) $5,241.2 million."
+        "id": "P6",
+        "quote": "our fleet of 100,000 railcars with an average age of 15 years has similar utility as a fleet of new railcars"
        },
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0524."
-       },
-       {
-        "id": "P2",
-        "quote": "We face aggressive competition in the end markets we serve."
+        "quote": "Base year: return on tangible capital 0.0755"
        }
       ],
-      "quotes_given": 3,
-      "why": "The base-year return on tangible capital of 7.55% was boosted by the Triumph divestiture gain. Given intense competition among major railcar lessors and manufacturers and the capital intensity of the lease fleet, long-run after-tax return on new tangible investment is estimated at 6.0%, modestly above the 5.24% break-even return."
+      "quotes_given": 2,
+      "why": "Incremental fleet investment is financed at ~71.8% loan-to-value and railcars are low-obsolescence assets that retain utility at 15 years of age, so new capital earns a mid-to-high single-digit after-tax return; the FILED RECORD's base-year return on tangible capital is 7.55% and growth adds no value below 5.24%, so 7% sits between the trough reality and the hurdle."
      },
      "rev_growth": {
       "quotes": [
@@ -957,75 +1009,80 @@
        },
        {
         "id": "P6",
-        "quote": "and we believe 2026 will mark the cyclical low point for industry deliveries."
+        "quote": "Received orders for 2,190 railcars and delivered 2,030 railcars in the quarter; backlog of $1.6 billion at quarter-end"
        },
        {
         "id": "P6",
-        "quote": "Scrap rates are also elevated, and the industry is on track to scrap approximately 40,000 railcars in 2026, well above expected new railcar production."
+        "quote": "we believe 2026 will mark the cyclical low point for industry deliveries."
        }
       ],
       "quotes_given": 3,
-      "why": "Year 1 (2026) reflects a modest revenue decline in line with 9M 2026 (-2.2%) as industry deliveries hit a cyclical trough below 25,000 railcars and the consolidated fleet is smaller post-divestitures. Years 2\u20133 rebound strongly (+10%, +12%) as rising carload volume, elevated scrapping, and low storage tighten the market and push orders above deliveries, before moderating to +7% and +4% in years 4\u20135."
+      "why": "2026 revenue falls about 4.5% (9M down 2.2% on divested partially-owned fleets and a tough Q4-2025 comparison), then recovers as orders exceed deliveries against a $1.6 billion backlog, industry scrapping (~40,000 units) runs well ahead of production (below 25,000), and management calls 2026 the cyclical low; growth then fades toward the long-run nominal anchor."
      },
      "terminal_growth": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Cost of equity r 0.0983; long-run nominal growth anchor g_anchor 0.0375."
+        "id": "P3",
+        "quote": "Demand for many of our railcar products and services is correlated to changes in North American industrial production and international trade."
        },
        {
-        "id": "P6",
-        "quote": "We have seen year over year carload volume increase by 3%, and this is across a variety of categories."
+        "id": "P3",
+        "quote": "Average selling price in ending backlog | $142,504 | $134,052 | 6.3%"
        }
       ],
       "quotes_given": 2,
-      "why": "North American railcar leasing and manufacturing is a mature, cyclical industrial business tied to industrial production and inflation. Nominal terminal growth of 2.5% is set below the 3.75% anchor, reflecting inflation-linked repricing of long-lived railcar assets without assuming perpetual real market-share expansion."
+      "why": "Railcar demand tracks industrial production and trade, so volumes are cyclical-flat long run; nominal growth of ~3% reflects inflation pass-through in lease rates and railcar prices (backlog ASP up 6.3%), below the 3.75% anchor because North American fleet and delivery volumes are mature."
      }
     },
     "risks": [
      {
-      "bear_value": 0.12,
-      "input_hit": "long_run_op_margin",
-      "risk": "Section 232 tariffs or antidumping/countervailing duties on Mexico-built tank cars (following the Union Tank Car petition) raise cross-border manufacturing costs and disrupt Trinity's integrated U.S.-Mexico supply chain."
+      "bear_value": -0.02,
+      "input_hit": "rev_growth",
+      "risk": "The Union Tank Car antidumping/countervailing duty petition and Section 232 tariff actions disrupt Mexico-built tank car production and new-railcar demand, so the recovery never arrives."
      },
      {
-      "bear_value": 0.115,
-      "input_hit": "long_run_op_margin",
-      "risk": "Prolonged downturn in North American industrial production lowers railcar deliveries, fleet utilization, and lease renewal rates, compressing both manufacturing margins and recurring leasing returns."
+      "bear_value": 0.145,
+      "input_hit": "op_margin",
+      "risk": "Secondary-market gains fade and lease-rate spreads stall (FLRD flattened to +0.1% from +8.7%) while maintenance and compliance costs stay elevated, compressing margins."
      },
      {
-      "bear_value": 0.045,
+      "bear_value": 0.145,
+      "input_hit": "long_run_op_margin",
+      "risk": "Manufacturing is structurally impaired by trade barriers and the long-run margin settles near the trough core level plus minimal gains."
+     },
+     {
+      "bear_value": 0.05,
       "input_hit": "return_on_new_investment_long_run",
-      "risk": "Higher interest rates on refinanced non-recourse and recourse debt ($5,325.0 million total debt) and weaker secondary-market demand for railcar sales reduce returns on new lease-fleet investment and increase net capital requirements."
+      "risk": "Fleet investment continues at $300-350 million a year without earning above the ~5.24% hurdle as lease rates flatten, so growth destroys value."
      },
      {
-      "bear_value": 0.25,
+      "bear_value": 0.23,
       "input_hit": "capex_to_revenue",
-      "risk": "Higher net fleet investment and elevated maintenance/compliance capital requirements absorb more cash than expected relative to revenue."
+      "risk": "Fleet investment stays heavy (secondary-market buying, Longview expansion) without matching revenue growth."
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.13,
+      "long_run_op_margin": 0.145,
       "rev_growth": [
-       -0.10999999999999999,
-       0.020000000000000018,
-       0.04000000000000001,
-       -0.009999999999999981,
-       -0.03999999999999999
+       -0.095,
+       -0.0050000000000000044,
+       0.0,
+       -0.010000000000000002,
+       -0.015
       ],
-      "terminal_growth": 0.015
+      "terminal_growth": 0.02
      },
      "bull": {
-      "long_run_op_margin": 0.2,
+      "long_run_op_margin": 0.195,
       "rev_growth": [
-       0.05000000000000002,
-       0.18000000000000002,
-       0.2,
-       0.15000000000000002,
-       0.12000000000000002
+       -0.0050000000000000044,
+       0.08499999999999999,
+       0.09,
+       0.07999999999999999,
+       0.075
       ],
-      "terminal_growth": 0.035
+      "terminal_growth": 0.04
      }
     },
     "situation": {
@@ -1033,31 +1090,31 @@
      "cyclical": "yes",
      "debt_level_representative": {
       "answer": "yes",
-      "why": "Total debt of $5,442.5 million at year-end 2025 is broadly representative of Trinity's lease-fleet financing model, with September 30, 2026 debt at $5,325.0 million and wholly-owned loan-to-value at 71.8%."
+      "why": "The leasing model permanently runs the fleet on roughly 70%+ loan-to-value non-recourse debt that is continually refinanced (total debt $5,325.0 million at Sep-30-2026 vs $5,442.5 million at the base year), so the base-year debt level is representative."
      },
-     "margin_position": "Base-year 2025 GAAP operating margin of 30.10% is heavily inflated by a non-cash $194.2 million gain on the divestiture of Triumph; excluding that divestiture gain, the margin is 21.1% (and 16.6% excluding all disposition gains), broadly in line with normalized 9M 2026 performance.",
+     "margin_position": "The 2025 filed operating margin of 30.10% is inflated by $290.8 million of disposal gains (including the one-off $194.2 million Triumph divestiture gain); core margin ex-gains was 16.6% in 2025 and 13.8% in the first nine months of 2026, a manufacturing trough. Mid-cycle core margin is roughly 14-15% (Leasing Group runs ~35% ex-gains, Rail Products recovers from a guided 5-6% trough toward high single digits), plus roughly 2.5-3% of revenue from recurring lease-portfolio-sale gains that the filed income statement reports inside operating profit.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The 2025 effective tax rate of 24.21% closely matches the 9M 2026 effective rate of 24.6% ($49.1 million / $199.4 million), reflecting U.S. statutory taxes plus ongoing state and foreign taxes."
+      "why": "The effective tax rate has run 24.2% in 2025 and about 24.6% for 9M 2026 (29.0% in Q3 on foreign income), close to the 24.21% the FILED RECORD uses, driven by state and foreign taxes partly offset by purchased tax credits."
      },
-     "why": "Base-year 2025 revenue fell 29.95% to $2,156.9 million amid a severe downturn in North American railcar deliveries, while GAAP operating profit of $649.2 million included a $194.2 million non-cash pre-tax gain on the Triumph divestiture and $91.4 million of lease portfolio sales gains. In addition, the Triumph and TRIP Holdings partnership restructurings reduced the consolidated company-owned lease fleet from 112,850 railcars at September 30, 2025 to 97,160 at September 30, 2026."
+     "why": "The base year is not representative: 2025 operating profit of $649.2 million included $290.8 million of disposal gains, dominated by the one-off $194.2 million Triumph divestiture, and fell in a year when revenue dropped 30.0% on the manufacturing downcycle. Core margin ex-gains was 16.6% in 2025 and 13.8% in 9M 2026, which management calls the cyclical low for industry deliveries. Recurring lease-portfolio-sale gains (2.1% of revenue in 2024, 4.5% ex-Triumph in 2025, 3.7% ex-divestiture in 9M 2026) stay inside operating margin on the filed basis; divestiture windfalls are excluded from my forecast margins."
     },
     "value_at_old_defaults": 32.57841764649675,
     "values": {
-     "base": 42.82318332585788,
-     "bear": 30.75648693695747,
-     "bull": 69.28622570954754
+     "base": 6.917410318597891,
+     "bear": 2.3806898418756397,
+     "bull": 15.608419249437295
     }
    }
   },
   "situation_unclear": false,
   "value_at_old_defaults": 32.57841764649675,
   "value_at_old_defaults_quoted": 32.57841764649675,
-  "version": "decided.v3.8.3 2026-12-20 G2"
+  "version": "decided.v3.8.4 2026-12-20 G2"
  },
- "equity_value": 3251368287.319718,
+ "equity_value": 391573129.4241823,
  "family": "operating",
- "far_from_price": false,
+ "far_from_price": true,
  "filed_shares": 78186082.0,
  "flags": [
   "TILC completed a Sale and Exchange Agreement with Napier Park Railcar Lease Fund LLC, exchanging a 42.36% membership interest in Triumph Rail Holdings LLC for Napier Park's 69.45% membership interest in RIV 2013 and recognizing a non-cash pre-tax gain of $194.2 million.",
@@ -1067,7 +1124,7 @@
  "in_code_book": false,
  "ke": 0.09833776926553854,
  "market_cap_at_publish": 2141516624,
- "model": "gemini-helium-medium",
+ "model": "glm-5.3-flash",
  "news": [
   {
    "day": "2026-12-16",
@@ -1135,8 +1192,8 @@
  "price_at_publish": 27.39,
  "qwen_book": null,
  "rate_band_verdicts": {
-  "high": "BUY",
-  "low": "BUY"
+  "high": "AVOID",
+  "low": "AVOID"
  },
  "reading": {
   "date": "2026-12-15T13:19:49Z",
@@ -1149,10 +1206,10 @@
  ],
  "screener_commit": "ac08cc60ee0f634fcaa9e9d77ea3446989d68b1e",
  "seed_base": {
-  "1000": 40.34681839694793,
-  "3000": 42.82318332585788
+  "1000": 3.0990304444571577,
+  "3000": 6.917410318597891
  },
- "seeds_agree": true,
+ "seeds_agree": false,
  "share_unit_note": null,
  "source": "on request (method_changed)",
  "tasks": {
@@ -2588,18 +2645,18 @@
  },
  "ticker": "TRN",
  "under_review": null,
- "upside": 0.5182549838192234,
+ "upside": -0.8171514873917773,
  "valuation": null,
- "value_base": 41.585000861402904,
- "value_bear": 30.47209002575438,
- "value_bull": 64.64423605255527,
+ "value_base": 5.008220381527524,
+ "value_bear": 0.2919376656642001,
+ "value_bull": 13.079397756470375,
  "value_per_filed_share": {
-  "base": 41.585000861402904,
-  "bear": 30.47209002575438,
-  "bull": 64.64423605255527
+  "base": 5.008220381527524,
+  "bear": 0.2919376656642001,
+  "bull": 13.079397756470375
  },
  "valued": true,
- "verdict": "BUY",
+ "verdict": "AVOID",
  "verdict_depends_on_rate": false,
- "verdict_reason": "expected return +19.4 points a year against the required return over 3 years"
+ "verdict_reason": "expected return -44.2 points a year against the required return over 3 years"
 }
