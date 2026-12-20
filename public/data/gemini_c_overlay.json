@@ -1,11 +1,11 @@
 {
  "count": 296,
- "effort": "medium",
+ "effort": "high",
  "fill_complete": true,
- "generated_at": "2026-12-20T15:58:45Z",
+ "generated_at": "2026-12-20T16:17:26Z",
  "list_covered": 161,
  "list_names": 161,
- "model": "gemini-helium-medium",
+ "model": "glm-5.3-flash",
  "note": "Gemini reading of SEC filings in the place of the local model; values per share from code using Gemini's choices, where both seeds agree. Paper only, not investment advice.",
  "schema": "gemini_c_site_v1",
  "tickers": {
@@ -1663,64 +1663,97 @@
    "verdict_reason": "expected return -14.0 points a year against the required return over 3 years"
   },
   "ASX": {
-   "alpha_pts": -30.142960935130947,
+   "alpha_pts": -52.05605168951464,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-04-01T10:05:49.000Z",
     "accepted_utc": "2026-04-01T14:05:49Z",
     "accession": "0001193125-26-135585",
-    "decision_time": "2026-11-20T02:52:43Z",
+    "decision_time": "2026-12-20T14:00:17Z",
     "form": "20-F",
     "period": "2025-12-31"
    },
-   "claims": 117,
-   "claims_supported": 97,
-   "date": "2026-11-17T02:25:48Z",
+   "claims": 115,
+   "claims_supported": 96,
+   "date": "2026-12-20T14:00:17Z",
    "decided": {
     "method": "decided.v1",
-    "version": "decided.v3.1 2026-11-20 WO_NC10a"
+    "version": "decided.v3.8.4 2026-12-20 G2"
    },
-   "equity_value": 26190097726.127155,
+   "equity_value": 11508577740.44976,
    "family": "operating",
    "far_from_price": true,
    "filed_shares": 4429553000.0,
    "flags": [
-    "The company obtained control over EugenLight Technologies in January 2026.",
-    "In 2024 the company completed the acquisition of 100% shareholdings of ASEPCAYMAN and CHE.",
-    "GAPT's acquisition of a 16.48% shareholding of Hong Kong United Ascend Holdings Limited was completed in September 2024."
+    "ASEH recognized a goodwill impairment loss of NT$132.8 million (US$4.2 million) in the first half of 2025; goodwill stood at NT$52,541.9 million (US$1,674.9 million) as of December 31, 2025.",
+    "ASEH obtained control over EugenLight Technologies in January 2026.",
+    "In 2024, ASEH completed the acquisition of 100% shareholdings of ASEPCAYMAN and CHE."
    ],
    "in_code_book": false,
-   "ke": 0.11134375453902048,
+   "ke": 0.1639828093886455,
    "market_cap_at_publish": 73865410587,
-   "model": "claude-opus-5-5",
+   "model": "glm-5.3-flash",
    "news_count": 4,
    "no_value_reason": null,
    "pending_offer": null,
    "price_at_publish": 33.46,
    "qwen_book": null,
-   "rate_band_verdicts": null,
-   "screener_commit": "138266a300336bd8e26990fb97ef2bed9518a2e5",
+   "rate": {
+    "beta": {
+     "beta_own": 2.092355207157293,
+     "beta_se": 0.06113623599885755,
+     "beta_used": 2.0,
+     "beta_used_unclamped": 2.062895309112437,
+     "days": 1260,
+     "first_day": "2021-12-07",
+     "last_day": "2026-12-14",
+     "sector_loading": 1.2747,
+     "source": "own_vasicek",
+     "tau2": 0.1,
+     "ticker": "ASX",
+     "version": "m3q.beta.v3",
+     "weight_own": 0.9639702679234713,
+     "why": null
+    },
+    "closure_erp": 0.057041404694322756,
+    "ke": 0.1639828093886455,
+    "loading_adjusted": 1.2747,
+    "rf": 0.0499,
+    "version": "m3q.coe.v4"
+   },
+   "rate_band_verdicts": {
+    "high": "AVOID",
+    "low": "AVOID"
+   },
+   "reading": {
+    "date": "2026-12-20T14:00:17Z",
+    "model": "glm-5.3-flash via the Z.ai API",
+    "reused": false,
+    "run_dir": "cache/m3m_glm/runs/ASX_20261220T140017Z_2f606e63fab5_1"
+   },
+   "release_truncated": [],
+   "screener_commit": "ac08cc60ee0f634fcaa9e9d77ea3446989d68b1e",
    "seed_base": {
-    "1000": 5.799096870350468,
-    "3000": 6.026068208892136
+    "1000": 2.484095311060728,
+    "3000": 2.7121751660956623
    },
    "seeds_agree": true,
    "share_unit_note": "filed shares 4,429,553,000 against 2,207,573,538 quoted (x0.498); values are per quoted share",
-   "source": "valuation inputs decided by claude-sonnet-5-5 (decided.v3.1: balance sheet moved to the newest interim; re-valued 2026-11-20)",
+   "source": "on request (method_changed)",
    "under_review": null,
-   "upside": -0.6454348859906494,
-   "value_base": 11.863748714752875,
-   "value_bear": 7.00199148767703,
-   "value_bull": 21.07383661219549,
+   "upside": -0.8441953053669856,
+   "value_base": 5.21322508242066,
+   "value_bear": 4.381130210656425,
+   "value_bull": 7.798982668712607,
    "value_per_filed_share": {
-    "base": 5.912582539621302,
-    "bear": 3.4896097016227605,
-    "bull": 10.502649827803154
+    "base": 2.598135238578195,
+    "bear": 2.1834408845091726,
+    "bull": 3.8868092929596267
    },
    "valued": true,
    "verdict": "AVOID",
-   "verdict_depends_on_rate": null,
-   "verdict_reason": "expected return -30.1 points a year against the required return over 3 years"
+   "verdict_depends_on_rate": false,
+   "verdict_reason": "expected return -52.1 points a year against the required return over 3 years"
   },
   "ATEN": {
    "alpha_pts": -28.498658101182862,
