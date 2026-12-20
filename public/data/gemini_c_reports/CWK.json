@@ -1,63 +1,83 @@
 {
- "alpha_pts": 35.015051573497544,
+ "alpha_pts": 10.059572963502601,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-11-04T21:27:42.000Z",
   "accepted_utc": "2026-11-05T02:27:42Z",
   "accession": "0001628369-26-000136",
-  "decision_time": "2026-11-21T04:03:56Z",
+  "decision_time": "2026-12-20T15:22:35Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
  "claims": 68,
  "claims_supported": 60,
- "date": "2026-11-21T04:03:56Z",
+ "date": "2026-12-20T15:22:35Z",
  "decided": {
   "flags": [
-   "run 1000: margin_outside_filed_record: op_margin.y5 0.0530 (filed -0.0247 to 0.0530)",
-   "run 1000: quotes_verified: 7 of 7",
+   "run 1000: debt_level_representative_no: Management has actively deleveraged with $800 million in debt paydowns since 2024, including a $300.0 million term loan prepayment in 2025 and full retirement of the remaining $150.0 million 2028 Notes on October 21, 2026.",
+   "run 1000: quotes_verified: 16 of 16",
    "run 1000: ffo_not_reported_or_not_found",
    "run 1000: property_business_unclear",
-   "run 1000: buybacks_paid_not_filed_taken_as_0",
+   "run 1000: non_operating_material_zeroed: 153,980,407",
    "run 1000: shares_issued_proceeds_not_filed_taken_as_0",
    "run 1000: special_distributions_not_filed_taken_as_0",
    "run 1000: disposals_received_not_filed_taken_as_0",
-   "run 3000: margin_outside_filed_record: op_margin.y4 0.0530 (filed -0.0247 to 0.0530)",
-   "run 3000: margin_outside_filed_record: op_margin.y5 0.0540 (filed -0.0247 to 0.0530)",
-   "run 3000: base_year_not_representative",
-   "run 3000: quotes_verified: 12 of 12",
+   "run 3000: debt_level_representative_no: Total debt was $2,749.8 million at year-end 2025, but the company reduced balance-sheet debt to $2,609.3 million by September 30, 2026, redeemed the remaining $150.0 million of 2028 Notes on October 21, 2026, and explicitly targets continuing to reduce leverage.",
+   "run 3000: quotes_verified: 20 of 20",
    "run 3000: ffo_not_reported_or_not_found",
    "run 3000: property_business_unclear",
-   "run 3000: buybacks_paid_not_filed_taken_as_0",
+   "run 3000: non_operating_material_zeroed: 153,980,407",
    "run 3000: shares_issued_proceeds_not_filed_taken_as_0",
    "run 3000: special_distributions_not_filed_taken_as_0",
    "run 3000: disposals_received_not_filed_taken_as_0"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "year 1 growth 0.0992 and margin 0.0398, margin 0.0440 (persist), growth 0.0375, terminal RONIC 0.0728 (equity return r 0.0881), F 10",
-  "run_gap": 0.04404720526816302,
+  "old_defaults_inputs": "year 1 growth 0.0992 and margin 0.0398, margin 0.0440 (persist), growth 0.0375, terminal RONIC 0.0888 (equity return r 0.1201), F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 1.243431439431678,
+    "beta_se": 0.051790960346360077,
+    "beta_used": 1.231226776407973,
+    "beta_used_unclamped": 1.231226776407973,
+    "days": 1260,
+    "first_day": "2021-12-07",
+    "last_day": "2026-12-14",
+    "sector_loading": 0.7762200000000001,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "CWK",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9738776451224074,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.12013090482357362,
+   "loading_adjusted": 0.7762200000000001,
+   "rf": 0.0499,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.14009539646658659,
+   "ke_low": 0.10016641318056066,
+   "values_high": {
+    "base": 14.60272865460833,
+    "bear": 10.727010767908293,
+    "bull": 19.72179561768704
+   },
+   "values_low": {
+    "base": 19.792883366802698,
+    "bear": 12.66851826757875,
+    "bull": 30.102123646761385
+   }
+  },
+  "run_gap": 0.06257824858130503,
   "runs": {
    "1000": {
     "adjustments": {
-     "base_year_one_offs": [
-      {
-       "amount": 177000000.0,
-       "printed": 177.0,
-       "quotes": [
-        {
-         "id": "P3",
-         "quote": "Recognized a one-time other-than-temporary impairment loss of $177.0 million on our investment in the Greystone JV."
-        }
-       ],
-       "quotes_given": 1,
-       "scale": "millions",
-       "sign": "charge",
-       "what": "One-time other-than-temporary impairment of the Greystone JV equity investment, recorded in equity method earnings (below operating income)"
-      }
-     ],
      "capital_events": {
-      "excess_cash_after": 784200000.0,
+      "excess_cash_after": 758100000.0,
       "excess_cash_before": 784200000.0,
       "figures": {
        "acquisitions_paid": {
@@ -71,8 +91,16 @@
         "tag": "us-gaap:PaymentsToAcquireBusinessesNetOfCashAcquired"
        },
        "buybacks_paid": {
-        "amount": 0.0,
-        "source": "none"
+        "amount": 26100000.0,
+        "printed": 26.1,
+        "quotes": [
+         {
+          "id": "F3",
+          "quote": "Shares repurchased for payment of employee taxes on stock awards | (26.1) | (10.9)"
+         }
+        ],
+        "scale": "millions",
+        "source": "read"
        },
        "disposals_received": {
         "amount": 0.0,
@@ -88,10 +116,10 @@
        }
       },
       "flags": [],
-      "gross_events": 0.0,
+      "gross_events": 26100000.0,
       "interim_end": "2026-09-30",
-      "market_cap": 3025998648.0,
-      "net_effect_on_excess_cash": 0.0,
+      "market_cap": 3112857938.0,
+      "net_effect_on_excess_cash": -26100000.0,
       "shares": {
        "after": 234700000.0,
        "before": 234700000.0,
@@ -100,7 +128,6 @@
        "source": "xbrl"
       },
       "stamps": [
-       "buybacks_paid_not_filed_taken_as_0",
        "shares_issued_proceeds_not_filed_taken_as_0",
        "special_distributions_not_filed_taken_as_0",
        "disposals_received_not_filed_taken_as_0"
@@ -108,53 +135,538 @@
      },
      "cash_interest_returned": 0.0,
      "cash_not_free": null,
-     "excess_cash_after": 784200000.0,
+     "excess_cash_after": 758100000.0,
      "excess_cash_before": 784200000.0,
-     "k0_after": 193180406.98795176,
+     "k0_after": 216199999.99999994,
      "k0_before": 370180406.98795176,
      "k0_interest": 216200000.0,
-     "one_offs_charge": 177000000.0,
-     "one_offs_gain": 0,
+     "non_operating": {
+      "anchor": null,
+      "at_code_figure": {
+       "k_recur": 0.0,
+       "rate_band": {
+        "half_width": 0.019964491643012963,
+        "ke_high": 0.14009539646658659,
+        "ke_low": 0.10016641318056066,
+        "values_high": {
+         "base": 15.001513345910215,
+         "bear": 11.114210993544631,
+         "bull": 19.648162749143953
+        },
+        "values_low": {
+         "base": 20.5247641528873,
+         "bear": 13.269803157773914,
+         "bull": 30.076695210170243
+        }
+       },
+       "rule": "zero: the series swings around zero",
+       "values": {
+        "base": 17.15874284110158,
+        "bear": 12.014891248568725,
+        "bull": 23.55353610009972
+       },
+       "values_alt": null
+      },
+      "explanation": {
+       "id": "P3",
+       "quote": "Recognized a one-time other-than-temporary impairment loss of $177.0 million on our investment in the Greystone JV."
+      },
+      "flags": [
+       "non_operating_material_zeroed: 153,980,407"
+      ],
+      "items": [],
+      "k_other0": 153980406.98795182,
+      "k_recur": 0.0,
+      "mode": "zero",
+      "profile": {
+       "flagged": true,
+       "flips": true,
+       "high": 153980406.98795182,
+       "impact_median_prior": 0.42398732314449433,
+       "impact_zero": 0.3899610486449916,
+       "k_other0": 153980406.98795182,
+       "low": -27372672.679999955,
+       "mad_prior": 11250281.619999968,
+       "median": -4872109.44000002,
+       "median_prior": -13435648.544701206,
+       "op": null,
+       "price": 13.26,
+       "same_sign": false,
+       "short": false,
+       "sign_changes": 3,
+       "spike": true,
+       "trend": false,
+       "value_basis": "record_neutral",
+       "years": 5
+      },
+      "rationale": "The base year non-operating net cost of $154.0 million was dominated by a one-time $177.0 million other-than-temporary impairment on the Greystone JV, while the remaining equity-method, FX, debt-extinguishment and unrealized investment items swung repeatedly around zero (-$27.4 million to +$18.6 million in 2021-2024). Modeling recurring non-operating items as zero avoids capitalizing a one-off impairment or volatile mark-to-market noise.",
+      "value_affine": true,
+      "value_slope": -3.5998652653734806e-08
+     },
+     "nonop_taken_out": 153980406.98795182,
      "stamps": [
-      "base_year_one_offs_taken_out_of_k0",
+      "non_operating_held_from_read",
       "ronic0_not_readjusted",
-      "buybacks_paid_not_filed_taken_as_0",
       "shares_issued_proceeds_not_filed_taken_as_0",
       "special_distributions_not_filed_taken_as_0",
       "disposals_received_not_filed_taken_as_0"
      ],
-     "x0_after": 230864344.1651721,
+     "w_after": -0.039657082871639354,
+     "w_before": -0.039657082871639354,
+     "x0_after": 213085639.2294221,
      "x0_before": 94162067.45764145
     },
     "confidence": "medium",
     "diagnostics": {
      "da_rule": "pooled",
-     "depreciation_kept_rate": 0.0029354757936736,
-     "equity_value": 5635081591.182498,
-     "seam_ratio": 1.0141662455386555,
-     "tv_share": 0.46751572543038095,
-     "wedge_rate_5": -0.0037582877461266356
+     "depreciation_kept_rate": 0.0014354757936735985,
+     "equity_value": 2928454755.3778696,
+     "seam_ratio": 1.009087644207037,
+     "tv_share": 0.2505072783917608,
+     "wedge_rate_5": -0.003133816299918149
     },
     "flags": [
-     "margin_outside_filed_record: op_margin.y5 0.0530 (filed -0.0247 to 0.0530)",
-     "quotes_verified: 7 of 7",
+     "debt_level_representative_no: Management has actively deleveraged with $800 million in debt paydowns since 2024, including a $300.0 million term loan prepayment in 2025 and full retirement of the remaining $150.0 million 2028 Notes on October 21, 2026.",
+     "quotes_verified: 16 of 16",
      "ffo_not_reported_or_not_found",
      "property_business_unclear",
-     "buybacks_paid_not_filed_taken_as_0",
+     "non_operating_material_zeroed: 153,980,407",
      "shares_issued_proceeds_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
      "disposals_received_not_filed_taken_as_0"
     ],
     "inputs": {
-     "capex_to_revenue": 0.0055,
-     "fade_years": 8,
-     "long_run_op_margin": 0.052,
+     "capex_to_revenue": 0.007,
+     "fade_years": 10,
+     "long_run_op_margin": 0.046,
      "op_margin": [
-      0.0465,
+      0.047,
       0.049,
-      0.051,
-      0.052,
-      0.053
+      0.05,
+      0.05,
+      0.049
+     ],
+     "return_on_new_investment_long_run": 0.16,
+     "rev_growth": [
+      0.085,
+      0.055,
+      0.045,
+      0.04,
+      0.038
+     ],
+     "terminal_growth": 0.032
+    },
+    "old_defaults_inputs": "year 1 growth 0.0992 and margin 0.0398, margin 0.0440 (persist), growth 0.0375, terminal RONIC 0.0888 (equity return r 0.1201), F 10",
+    "prior_read_claims": {
+     "dropped_unsupported": 8,
+     "kept": 60
+    },
+    "ranges": {
+     "long_run_op_margin": [
+      0.032,
+      0.056
+     ],
+     "rev_growth_y3": [
+      0.01,
+      0.075
+     ],
+     "terminal_growth": [
+      0.02,
+      0.04
+     ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 1.243431439431678,
+      "beta_se": 0.051790960346360077,
+      "beta_used": 1.231226776407973,
+      "beta_used_unclamped": 1.231226776407973,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.7762200000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "CWK",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9738776451224074,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.12013090482357362,
+     "loading_adjusted": 0.7762200000000001,
+     "rf": 0.0499,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.14009539646658659,
+     "ke_low": 0.10016641318056066,
+     "values_high": {
+      "base": 15.001513345910215,
+      "bear": 11.114210993544631,
+      "bull": 19.648162749143953
+     },
+     "values_low": {
+      "base": 20.5247641528873,
+      "bear": 13.269803157773914,
+      "bull": 30.076695210170243
+     }
+    },
+    "real_estate": {
+     "ffo": {
+      "status": "not_reported_or_not_found"
+     },
+     "property_business": "unclear",
+     "version": "decided.real_estate.v7.1 2026-12-20"
+    },
+    "reasons": {
+     "capex_to_revenue": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0050; depreciation (without amortization of acquired intangibles) / revenue 0.0084."
+       },
+       {
+        "id": "F3",
+        "quote": "Payment for property and equipment | (58.5) | (24.4)"
+       },
+       {
+        "id": "F3",
+        "quote": "Lease amortization | 66.7 | 64.6"
+       },
+       {
+        "id": "F3",
+        "quote": "Payment of finance lease liabilities | (17.1) | (19.9)"
+       }
+      ],
+      "quotes_given": 4,
+      "why": "The pooled 2021-2025 capital expenditure to revenue ratio is 0.50%, but 9M 2026 payments for property and equipment rose to $58.5 million (0.72% of revenue) versus $24.4 million in 9M 2025. Setting capex_to_revenue at 0.70% reflects this higher ongoing PP&E and technology/AI investment run rate; no property upkeep reserve applies because CWK is a services firm, not a property owner. Operating lease amortization ($66.7 million in 9M 2026) and finance lease principal payments ($17.1 million) are noted, though no right-of-use addition schedule is included in this packet."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "P1",
+        "quote": "Today, Cushman & Wakefield is one of the top three real estate services providers as measured by revenue and workforce."
+       },
+       {
+        "id": "P1",
+        "quote": "Each of the service lines in which we operate is highly competitive on a global, national, regional and local level."
+       }
+      ],
+      "quotes_given": 2,
+      "why": "A 10-year fade period reflects CWK's durable top-three global scale and multi-year switching costs in Services, while acknowledging active competition from CBRE, JLL, Colliers, Newmark, and local specialists."
+     },
+     "long_run_op_margin": {
+      "quotes": [
+       {
+        "id": "P1",
+        "quote": "In 2025, our Services business, which is recurring and contractual in nature, generated 66% of our total revenue."
+       },
+       {
+        "id": "REC",
+        "quote": "2025-12-31 | $10,288.2 million | 0.0891 | 0.0440"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "A 4.60% long-run operating margin sits slightly above the 2025 base year and 5-year median (4.40%) but well below the 2021-2022 peak (5.30%). This balances recurring scale in Services (66% of revenue) and operating discipline against low-margin gross contract pass-through costs and recurring brokerage cyclicality."
+     },
+     "op_margin": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "2025-12-31 | $10,288.2 million | 0.0891 | 0.0440"
+       },
+       {
+        "id": "F2",
+        "quote": "Operating income | 129.9 | 107.5 | 322.7 | 275.6"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "Base-year 2025 operating margin was 4.40%, and 9M 2026 operating income rose to $322.7 million on $8,106.2 million revenue (3.98% vs 3.74% in 9M 2025, Q3 2026 4.63% vs 4.13%) as overhead grew more slowly than revenue. With Q4 seasonally the strongest margin quarter, FY2026 should reach ~4.7% and expand modestly to 4.9%-5.0% in years 2-5 on operating leverage."
+     },
+     "return_on_new_investment_long_run": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Base year: return on tangible capital 0.1984; tax rate 0.2277; total debt $2,749.8 million; cash counted as excess $784.2 million; net debt (debt less that cash) $1,965.6 million."
+       },
+       {
+        "id": "REC",
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0888."
+       }
+      ],
+      "quotes_given": 2,
+      "why": "CWK is asset-light with a 2025 return on tangible capital of 19.84% against an 8.88% breakeven. A 16.0% long-run RONIC preserves substantial value-creating spread while fading modestly from the base year for advisor-talent compensation pressure and competitive intensity."
+     },
+     "rev_growth": {
+      "quotes": [
+       {
+        "id": "P6",
+        "quote": "Revenue | $2,807.8 | $2,605.9 | 8% | 8% | $8,106.2 | $7,374.4 | 10% | 9%"
+       },
+       {
+        "id": "P6",
+        "quote": "Leasing revenue increased 15% (15% in local currency), principally driven by 19% growth in the Americas spread across all deal sizes, with continued strength in office and industrial leasing, including data centers."
+       }
+      ],
+      "quotes_given": 2,
+      "why": "9M 2026 revenue grew 10% YoY (9% local currency) and Q3 2026 grew 8%, led by Leasing (+15% Q3), Capital markets (+18% Q3) and Services (+5% Q3), supporting an 8.5% full-year 2026 estimate before moderating toward mid-single-digit secular growth in years 2-5. As CWK is a services firm rather than a property owner, no revenue from new property developments or unannounced acquisitions is included; growth reflects organic service-line mandates and existing-platform transaction activity."
+     },
+     "terminal_growth": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Cost of equity r 0.1201; long-run nominal growth anchor g_anchor 0.0375."
+       },
+       {
+        "id": "P2",
+        "quote": "The adoption of AI Technologies within the real estate industry has introduced, and will likely continue to introduce, increased risk of disintermediation, as AI Technologies can provide direct access to information or capabilities that previously required professionals."
+       }
+      ],
+      "quotes_given": 2,
+      "why": "A 3.2% terminal nominal growth rate is set modestly below the 3.75% anchor to reflect mature global commercial real estate services growth, outsourcing tailwinds, and data center exposure, tempered by cyclicality and potential AI disintermediation risks."
+     }
+    },
+    "risks": [
+     {
+      "bear_value": 0.025,
+      "input_hit": "long_run_op_margin",
+      "risk": "A macroeconomic downturn or credit tightening stalls Leasing and Capital markets transaction volume, pulling operating margins back toward 2023 trough levels."
+     },
+     {
+      "bear_value": 0.01,
+      "input_hit": "rev_growth",
+      "risk": "Weak Q4 year-end deal closings or prolonged CRE stagnation push medium-term revenue growth below inflation."
+     },
+     {
+      "bear_value": 0.1,
+      "input_hit": "return_on_new_investment_long_run",
+      "risk": "AI disintermediation or intensified advisor compensation competition erodes brokerage pricing power and incremental returns on investment."
+     },
+     {
+      "bear_value": 0.011,
+      "input_hit": "capex_to_revenue",
+      "risk": "Higher sustained technology, AI and lease-related capital outlays lift reinvestment requirements above recent historical norms."
+     }
+    ],
+    "scenarios": {
+     "bear": {
+      "long_run_op_margin": 0.032,
+      "rev_growth": [
+       0.05000000000000001,
+       0.020000000000000004,
+       0.010000000000000002,
+       0.0050000000000000044,
+       0.0030000000000000027
+      ],
+      "terminal_growth": 0.02
+     },
+     "bull": {
+      "long_run_op_margin": 0.056,
+      "rev_growth": [
+       0.115,
+       0.08499999999999999,
+       0.075,
+       0.07,
+       0.068
+      ],
+      "terminal_growth": 0.04
+     }
+    },
+    "situation": {
+     "base_year_representative": "yes",
+     "cyclical": "yes",
+     "debt_level_representative": {
+      "answer": "no",
+      "why": "Management has actively deleveraged with $800 million in debt paydowns since 2024, including a $300.0 million term loan prepayment in 2025 and full retirement of the remaining $150.0 million 2028 Notes on October 21, 2026."
+     },
+     "margin_position": "Base year 2025 operating margin of 4.40% sits at the 2021-2025 median (4.40%), recovering from 2.17% in 2023 and 3.59% in 2024 but still below the 2021-2022 peak of 5.29%-5.30%. In 9M 2026 operating margin expanded to 3.98% from 3.74% in 9M 2025 (Q3 2026: 4.63% vs 4.13%) on operating leverage in overhead.",
+     "property_business": "unclear",
+     "tax_rate_representative": {
+      "answer": "unclear",
+      "why": "The 2025 effective tax rate of 22.77% was depressed/volatile alongside the Greystone JV impairment and discrete items, compared with 25.3% in 2024 and 39.1% in 9M 2026 ($59.2 million provision on $151.4 million pretax income)."
+     },
+     "why": "Cushman & Wakefield is an asset-light global commercial real estate services firm (Services 66%, Leasing 21%, Capital markets 8%, Valuation and other 5% of 2025 revenue), not a property owner or lender. Its 2025 operating margin (4.40%) matches its 5-year median and reflects a normalized recovery rather than a peak or trough, though net income was distorted below operating income by a one-time $177.0 million Greystone JV impairment. Revenue fell 10.4% in 2020 and 6.1% in 2023, confirming cyclical exposure in Leasing and Capital markets partially buffered by recurring Services contracts."
+    },
+    "value_at_old_defaults": 9.048319305510082,
+    "values": {
+     "base": 17.15874284110158,
+     "bear": 12.014891248568725,
+     "bull": 23.55353610009972
+    }
+   },
+   "3000": {
+    "adjustments": {
+     "capital_events": {
+      "excess_cash_after": 758100000.0,
+      "excess_cash_before": 784200000.0,
+      "figures": {
+       "acquisitions_paid": {
+        "accn": "0001628369-26-000136",
+        "amount": 0.0,
+        "end": "2026-09-30",
+        "filed": "2026-11-04",
+        "form": "10-Q",
+        "source": "xbrl",
+        "start": "2026-01-01",
+        "tag": "us-gaap:PaymentsToAcquireBusinessesNetOfCashAcquired"
+       },
+       "buybacks_paid": {
+        "amount": 26100000.0,
+        "printed": 26.1,
+        "quotes": [
+         {
+          "id": "F3",
+          "quote": "Shares repurchased for payment of employee taxes on stock awards | (26.1) | (10.9)"
+         }
+        ],
+        "scale": "millions",
+        "source": "read"
+       },
+       "disposals_received": {
+        "amount": 0.0,
+        "source": "none"
+       },
+       "shares_issued_proceeds": {
+        "amount": 0.0,
+        "source": "none"
+       },
+       "special_distributions": {
+        "amount": 0.0,
+        "source": "none"
+       }
+      },
+      "flags": [],
+      "gross_events": 26100000.0,
+      "interim_end": "2026-09-30",
+      "market_cap": 3112857938.0,
+      "net_effect_on_excess_cash": -26100000.0,
+      "shares": {
+       "after": 234700000.0,
+       "before": 234700000.0,
+       "interim": 234755504.0,
+       "replaced": false,
+       "source": "xbrl"
+      },
+      "stamps": [
+       "shares_issued_proceeds_not_filed_taken_as_0",
+       "special_distributions_not_filed_taken_as_0",
+       "disposals_received_not_filed_taken_as_0"
+      ]
+     },
+     "cash_interest_returned": 0.0,
+     "cash_not_free": null,
+     "excess_cash_after": 758100000.0,
+     "excess_cash_before": 784200000.0,
+     "k0_after": 216199999.99999994,
+     "k0_before": 370180406.98795176,
+     "k0_interest": 216200000.0,
+     "non_operating": {
+      "anchor": null,
+      "at_code_figure": {
+       "k_recur": 0.0,
+       "rate_band": {
+        "half_width": 0.019964491643012963,
+        "ke_high": 0.14009539646658659,
+        "ke_low": 0.10016641318056066,
+        "values_high": {
+         "base": 14.203943963306443,
+         "bear": 10.339810542271955,
+         "bull": 19.795428486230126
+        },
+        "values_low": {
+         "base": 19.061002580718096,
+         "bear": 12.067233377383586,
+         "bull": 30.127552083352526
+        }
+       },
+       "rule": "zero: the series swings around zero",
+       "values": {
+        "base": 16.117556572806834,
+        "bear": 11.070475618317978,
+        "bull": 23.698069675008316
+       },
+       "values_alt": null
+      },
+      "explanation": {
+       "id": "P3",
+       "quote": "Recognized a one-time other-than-temporary impairment loss of $177.0 million on our investment in the Greystone JV."
+      },
+      "flags": [
+       "non_operating_material_zeroed: 153,980,407"
+      ],
+      "items": [],
+      "k_other0": 153980406.98795182,
+      "k_recur": 0.0,
+      "mode": "zero",
+      "profile": {
+       "flagged": true,
+       "flips": true,
+       "high": 153980406.98795182,
+       "impact_median_prior": 0.42398732314449433,
+       "impact_zero": 0.3899610486449916,
+       "k_other0": 153980406.98795182,
+       "low": -27372672.679999955,
+       "mad_prior": 11250281.619999968,
+       "median": -4872109.44000002,
+       "median_prior": -13435648.544701206,
+       "op": null,
+       "price": 13.26,
+       "same_sign": false,
+       "short": false,
+       "sign_changes": 3,
+       "spike": true,
+       "trend": false,
+       "value_basis": "record_neutral",
+       "years": 5
+      },
+      "rationale": "Non-operating items other than interest swung repeatedly around zero over 2021-2025 (-$22.0M, +$18.6M, -$4.9M, -$27.4M, +$154.0M; three sign changes) and the FY2025 spike of $154.0 million was driven by the one-time $177.0 million Greystone JV impairment. Because the series is dominated by one-offs and volatile mark-to-market/FX/credit-loss swings rather than a steady recurring stream, holding zero going forward is appropriate.",
+      "value_affine": true,
+      "value_slope": -3.574348236700331e-08
+     },
+     "nonop_taken_out": 153980406.98795182,
+     "stamps": [
+      "non_operating_held_from_read",
+      "ronic0_not_readjusted",
+      "shares_issued_proceeds_not_filed_taken_as_0",
+      "special_distributions_not_filed_taken_as_0",
+      "disposals_received_not_filed_taken_as_0"
+     ],
+     "w_after": -0.039657082871639354,
+     "w_before": -0.039657082871639354,
+     "x0_after": 213085639.2294221,
+     "x0_before": 94162067.45764145
+    },
+    "confidence": "medium",
+    "diagnostics": {
+     "da_rule": "pooled",
+     "depreciation_kept_rate": 0.00043547579367359955,
+     "equity_value": 2709548811.402364,
+     "seam_ratio": 1.0052330626088288,
+     "tv_share": 0.23426769142858322,
+     "wedge_rate_5": -0.0031842610141320196
+    },
+    "flags": [
+     "debt_level_representative_no: Total debt was $2,749.8 million at year-end 2025, but the company reduced balance-sheet debt to $2,609.3 million by September 30, 2026, redeemed the remaining $150.0 million of 2028 Notes on October 21, 2026, and explicitly targets continuing to reduce leverage.",
+     "quotes_verified: 20 of 20",
+     "ffo_not_reported_or_not_found",
+     "property_business_unclear",
+     "non_operating_material_zeroed: 153,980,407",
+     "shares_issued_proceeds_not_filed_taken_as_0",
+     "special_distributions_not_filed_taken_as_0",
+     "disposals_received_not_filed_taken_as_0"
+    ],
+    "inputs": {
+     "capex_to_revenue": 0.008,
+     "fade_years": 10,
+     "long_run_op_margin": 0.044,
+     "op_margin": [
+      0.047,
+      0.049,
+      0.05,
+      0.049,
+      0.048
      ],
      "return_on_new_investment_long_run": 0.15,
      "rev_growth": [
@@ -166,361 +678,128 @@
      ],
      "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "year 1 growth 0.0992 and margin 0.0398, margin 0.0440 (persist), growth 0.0375, terminal RONIC 0.0728 (equity return r 0.0881), F 10",
+    "old_defaults_inputs": "year 1 growth 0.0992 and margin 0.0398, margin 0.0440 (persist), growth 0.0375, terminal RONIC 0.0888 (equity return r 0.1201), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 8,
      "kept": 60
     },
     "ranges": {
      "long_run_op_margin": [
-      0.042,
-      0.062
-     ],
-     "rev_growth_y3": [
-      0.02,
-      0.08
-     ],
-     "terminal_growth": [
-      0.025,
-      0.035
-     ]
-    },
-    "real_estate": {
-     "ffo": {
-      "status": "not_reported_or_not_found"
-     },
-     "property_business": "unclear",
-     "version": "decided.real_estate.v3 2026-11-20"
-    },
-    "reasons": {
-     "capex_to_revenue": {
-      "quotes": [
-       {
-        "id": "F3",
-        "quote": "Payment for property and equipment | (58.5) | (24.4)"
-       }
-      ],
-      "quotes_given": 1,
-      "why": "Capital spending is technology and office upkeep, not property acquisition (the company mainly manages property it does not own). Nine-month 2026 capex of $58.5 million is about 0.7% of revenue, against a pooled 0.5%. The filings state no upkeep policy figure, so my best estimate is about 0.55%."
-     },
-     "fade_years": {
-      "quotes": [
-       {
-        "id": "P3",
-        "quote": "Our diversified operating model helps to partially mitigate the negative effect of difficult market conditions on our margins"
-       }
-      ],
-      "quotes_given": 1,
-      "why": "A cyclical business with variable compensation costs and multi-year Services contracts should move to its long-run margin and growth over about eight years."
-     },
-     "long_run_op_margin": {
-      "quotes": [
-       {
-        "id": "REC",
-        "quote": "2022-12-31 | $10,105.7 million | 0.0764 | 0.0530"
-       }
-      ],
-      "quotes_given": 1,
-      "why": "The best recent GAAP margins were about 5.3% in 2021-22 at the cycle top, and Services mix and pass-through revenue limit structural expansion. I fade to 5.2%, slightly below that peak, because brokerage revenue is cyclical and the margin may sit between trough and peak on average."
-     },
-     "op_margin": {
-      "quotes": [
-       {
-        "id": "F2",
-        "quote": "Operating income | 129.9 | 107.5 | 322.7 | 275.6"
-       }
-      ],
-      "quotes_given": 1,
-      "why": "Nine-month operating income rose to $322.7 million from $275.6 million on revenue growth of 10%, and Q4 is seasonally strongest, so 2026 should reach about 4.65%. Overhead is growing slower than revenue, which supports a gradual climb to about 5.3% by year 5, while commission-heavy costs of services limit the gain."
-     },
-     "return_on_new_investment_long_run": {
-      "quotes": [
-       {
-        "id": "REC",
-        "quote": "return on tangible capital 0.1984"
-       }
-      ],
-      "quotes_given": 1,
-      "why": "This is an asset-light services firm whose base-year return on tangible capital is 19.8%. New investment is mostly technology, hiring and working capital. I assume competition and AI-driven spending pull the long-run return down to 15%, still above the 7.3% value-neutral level."
-     },
-     "rev_growth": {
-      "quotes": [
-       {
-        "id": "P6",
-        "quote": "Revenue of $8.1 billion increased $731.8 million or 10%"
-       }
-      ],
-      "quotes_given": 1,
-      "why": "Nine-month 2026 revenue is up 10%, led by Leasing (+20%) and Services (+7%). I expect about 9% for 2026, then a fade toward 4% as brokerage comparisons toughen and the recovery matures."
-     },
-     "terminal_growth": {
-      "quotes": [
-       {
-        "id": "REC",
-        "quote": "long-run nominal growth anchor g_anchor 0.0375"
-       }
-      ],
-      "quotes_given": 1,
-      "why": "Long-run growth in a mature, fragmented services industry should track nominal GDP. I use 3.0%, below the 3.75% anchor, because AI disintermediation and hybrid-work risks could weigh on demand."
-     }
-    },
-    "risks": [
-     {
-      "bear_value": 0.04,
-      "input_hit": "long_run_op_margin",
-      "risk": "Credit or macro shock cuts Leasing and Capital markets closings, which are concentrated in Q4, and the margin reverts toward the 2023 trough"
-     },
-     {
-      "bear_value": 0.02,
-      "input_hit": "rev_growth",
-      "risk": "Transaction recovery stalls and growth slows sharply"
-     },
-     {
-      "bear_value": 0.02,
-      "input_hit": "terminal_growth",
-      "risk": "AI disintermediation erodes advisory fees and forces higher technology spend"
-     }
-    ],
-    "scenarios": {
-     "bear": {
-      "long_run_op_margin": 0.042,
-      "rev_growth": [
-       0.06,
-       0.029999999999999995,
-       0.02,
-       0.014999999999999996,
-       0.009999999999999998
-      ],
-      "terminal_growth": 0.025
-     },
-     "bull": {
-      "long_run_op_margin": 0.062,
-      "rev_growth": [
-       0.12,
-       0.09,
-       0.08,
-       0.075,
-       0.07
-      ],
-      "terminal_growth": 0.035
-     }
-    },
-    "situation": {
-     "base_year_representative": "yes",
-     "cyclical": "yes",
-     "debt_level_representative": {
-      "answer": "yes",
-      "why": "Debt of about $2.75 billion at year-end 2025 is already falling through paydowns ($800 million since 2024), with no maturities before 2030, and is roughly in line with a business of this size."
-     },
-     "margin_position": "The 2025 operating margin of 4.4% is above the 2023-24 trough (2.2% and 3.6%) but below the 2021-22 peak of about 5.3%. Brokerage cycle recovery and overhead leverage are lifting it, while recurring Services (66% of revenue, much of it low-margin pass-through) caps it.",
-     "property_business": "unclear",
-     "tax_rate_representative": {
-      "answer": "unclear",
-      "why": "The base-year rate of 22.8% is low, and the 2026 nine-month provision of $59.2 million on $151.4 million of pretax earnings (about 39%) includes discrete items and a Bermuda treaty-risk overhang."
-     },
-     "why": "2025 was a recovery year, with revenue up 9% and operating income up 34%. The Greystone JV impairment sits below operating income, so the operating margin is not distorted by it. Nine-month 2026 operating margin is 4.0% against 3.7% a year earlier, and the seasonally strong fourth quarter lifts the full-year figure. The margin is still short of the prior peak, so the base year looks like mid-recovery rather than a cycle top."
-    },
-    "value_at_old_defaults": 10.880335877706711,
-    "values": {
-     "base": 29.225734969351933,
-     "bear": 20.72037233764218,
-     "bull": 42.02199036801975
-    }
-   },
-   "3000": {
-    "adjustments": {
-     "base_year_one_offs": [
-      {
-       "amount": 177000000.0,
-       "printed": 177.0,
-       "quotes": [
-        {
-         "id": "P3",
-         "quote": "Recognized a one-time other-than-temporary impairment loss of $177.0 million on our investment in the Greystone JV"
-        }
-       ],
-       "quotes_given": 1,
-       "scale": "millions",
-       "sign": "charge",
-       "what": "One-time other-than-temporary impairment of the Greystone JV equity investment, recorded in (loss) earnings from equity method investments in 2025"
-      }
-     ],
-     "capital_events": {
-      "excess_cash_after": 784200000.0,
-      "excess_cash_before": 784200000.0,
-      "figures": {
-       "acquisitions_paid": {
-        "accn": "0001628369-26-000136",
-        "amount": 0.0,
-        "end": "2026-09-30",
-        "filed": "2026-11-04",
-        "form": "10-Q",
-        "source": "xbrl",
-        "start": "2026-01-01",
-        "tag": "us-gaap:PaymentsToAcquireBusinessesNetOfCashAcquired"
-       },
-       "buybacks_paid": {
-        "amount": 0.0,
-        "source": "none"
-       },
-       "disposals_received": {
-        "amount": 0.0,
-        "source": "none"
-       },
-       "shares_issued_proceeds": {
-        "amount": 0.0,
-        "source": "none"
-       },
-       "special_distributions": {
-        "amount": 0.0,
-        "source": "none"
-       }
-      },
-      "flags": [],
-      "gross_events": 0.0,
-      "interim_end": "2026-09-30",
-      "market_cap": 3025998648.0,
-      "net_effect_on_excess_cash": 0.0,
-      "shares": {
-       "after": 234700000.0,
-       "before": 234700000.0,
-       "interim": 234755504.0,
-       "replaced": false,
-       "source": "xbrl"
-      },
-      "stamps": [
-       "buybacks_paid_not_filed_taken_as_0",
-       "shares_issued_proceeds_not_filed_taken_as_0",
-       "special_distributions_not_filed_taken_as_0",
-       "disposals_received_not_filed_taken_as_0"
-      ]
-     },
-     "cash_interest_returned": 0.0,
-     "cash_not_free": null,
-     "excess_cash_after": 784200000.0,
-     "excess_cash_before": 784200000.0,
-     "k0_after": 193180406.98795176,
-     "k0_before": 370180406.98795176,
-     "k0_interest": 216200000.0,
-     "one_offs_charge": 177000000.0,
-     "one_offs_gain": 0,
-     "stamps": [
-      "base_year_one_offs_taken_out_of_k0",
-      "ronic0_not_readjusted",
-      "buybacks_paid_not_filed_taken_as_0",
-      "shares_issued_proceeds_not_filed_taken_as_0",
-      "special_distributions_not_filed_taken_as_0",
-      "disposals_received_not_filed_taken_as_0"
-     ],
-     "x0_after": 230864344.1651721,
-     "x0_before": 94162067.45764145
-    },
-    "confidence": "medium",
-    "diagnostics": {
-     "da_rule": "pooled",
-     "depreciation_kept_rate": 0.002435475793673599,
-     "equity_value": 5921642353.210867,
-     "seam_ratio": 1.0150646172783737,
-     "tv_share": 0.43789203412415645,
-     "wedge_rate_5": -0.003905197945113767
-    },
-    "flags": [
-     "margin_outside_filed_record: op_margin.y4 0.0530 (filed -0.0247 to 0.0530)",
-     "margin_outside_filed_record: op_margin.y5 0.0540 (filed -0.0247 to 0.0530)",
-     "base_year_not_representative",
-     "quotes_verified: 12 of 12",
-     "ffo_not_reported_or_not_found",
-     "property_business_unclear",
-     "buybacks_paid_not_filed_taken_as_0",
-     "shares_issued_proceeds_not_filed_taken_as_0",
-     "special_distributions_not_filed_taken_as_0",
-     "disposals_received_not_filed_taken_as_0"
-    ],
-    "inputs": {
-     "capex_to_revenue": 0.006,
-     "fade_years": 10,
-     "long_run_op_margin": 0.052,
-     "op_margin": [
-      0.047,
-      0.05,
-      0.052,
-      0.053,
-      0.054
-     ],
-     "return_on_new_investment_long_run": 0.15,
-     "rev_growth": [
-      0.095,
-      0.06,
-      0.05,
-      0.045,
-      0.04
-     ],
-     "terminal_growth": 0.035
-    },
-    "old_defaults_inputs": "year 1 growth 0.0992 and margin 0.0398, margin 0.0440 (persist), growth 0.0375, terminal RONIC 0.0728 (equity return r 0.0881), F 10",
-    "prior_read_claims": {
-     "dropped_unsupported": 8,
-     "kept": 60
-    },
-    "ranges": {
-     "long_run_op_margin": [
-      0.045,
-      0.058
-     ],
-     "rev_growth_y3": [
-      0.02,
-      0.07
-     ],
-     "terminal_growth": [
       0.03,
-      0.04
+      0.055
+     ],
+     "rev_growth_y3": [
+      0.01,
+      0.09
+     ],
+     "terminal_growth": [
+      0.02,
+      0.0375
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 1.243431439431678,
+      "beta_se": 0.051790960346360077,
+      "beta_used": 1.231226776407973,
+      "beta_used_unclamped": 1.231226776407973,
+      "days": 1260,
+      "first_day": "2021-12-07",
+      "last_day": "2026-12-14",
+      "sector_loading": 0.7762200000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "CWK",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9738776451224074,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.12013090482357362,
+     "loading_adjusted": 0.7762200000000001,
+     "rf": 0.0499,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.14009539646658659,
+     "ke_low": 0.10016641318056066,
+     "values_high": {
+      "base": 14.203943963306443,
+      "bear": 10.339810542271955,
+      "bull": 19.795428486230126
+     },
+     "values_low": {
+      "base": 19.061002580718096,
+      "bear": 12.067233377383586,
+      "bull": 30.127552083352526
+     }
     },
     "real_estate": {
      "ffo": {
       "status": "not_reported_or_not_found"
      },
      "property_business": "unclear",
-     "version": "decided.real_estate.v3 2026-11-20"
+     "version": "decided.real_estate.v7.1 2026-12-20"
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
+        "id": "REC",
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0050; depreciation (without amortization of acquired intangibles) / revenue 0.0084."
+       },
+       {
         "id": "F3",
         "quote": "Payment for property and equipment | (58.5) | (24.4)"
        },
        {
-        "id": "REC",
-        "quote": "Pooled over those years: capital expenditure / revenue 0.0050"
-       }
-      ],
-      "quotes_given": 2,
-      "why": "Spending is upkeep and technology (property and equipment, systems and AI) in an asset-light services business, not property acquisitions. The filings give no stated upkeep policy. Pooled history is 0.5% of revenue and 2026 spending has stepped up to about 0.7%, so I use 0.6%."
-     },
-     "fade_years": {
-      "quotes": [
+        "id": "F3",
+        "quote": "Lease amortization | 66.7 | 64.6"
+       },
        {
-        "id": "REC",
-        "quote": "2023-12-31 | $9,493.7 million | -0.0606 | 0.0217"
-       }
-      ],
-      "quotes_given": 1,
-      "why": "A 10-year fade lets the recovery-era growth and margin converge gradually to mid-cycle levels. The business is cyclical, as shown by the 2020 and 2023 revenue declines, but the Services line gives some stability."
-     },
-     "long_run_op_margin": {
-      "quotes": [
-       {
-        "id": "REC",
-        "quote": "2022-12-31 | $10,105.7 million | 0.0764 | 0.0530"
+        "id": "F3",
+        "quote": "Payment of finance lease liabilities | (17.1) | (19.9)"
        },
        {
         "id": "P2",
-        "quote": "The adoption of AI Technologies within the real estate industry has introduced, and will likely continue to introduce, increased risk of disintermediation"
+        "quote": "as AI Technologies continue to improve in the future, we may be required to make significant capital expenditures in order to remain competitive, which may increase our overall expenses."
+       }
+      ],
+      "quotes_given": 5,
+      "why": "The 5-year pooled property-and-equipment capex/revenue is 0.0050 and pooled depreciation excluding acquired-intangible amortization is 0.0084. However, 9M 2026 PP&E spending rose to $58.5 million (0.0072 of 9M 2026 revenue of $8,106.2 million) versus $24.4 million a year earlier, and the 10-K warns of rising technology/AI investment needs. Separate non-cash right-of-use lease additions are not itemized in the cash flow statement (9M 2026 lease amortization was $66.7 million and finance lease payments were $17.1 million); setting capex_to_revenue at 0.008 aligns upkeep and technology spending with the 9M 2026 step-up and ex-intangibles depreciation."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "P1",
+        "quote": "Today, Cushman & Wakefield is one of the top three real estate services providers as measured by revenue and workforce."
+       },
+       {
+        "id": "P1",
+        "quote": "Our largest service line based on revenue includes property management, facilities management, facilities services and project management services. Revenues in this service line are generally recurring in nature, many through multi-year contracts with relatively high switching costs."
        }
       ],
       "quotes_given": 2,
-      "why": "The best past year (2022) was about 5.3%, and the company is more efficient now, but the margin is cyclical with a large pass-through revenue component. I fade to 5.2%, near the prior peak, with a wide range for AI disintermediation and talent-cost risk."
+      "why": "A 10-year fade period reflects CWK's global top-three scale, multi-year contractual Services base with high switching costs, and established brand, balanced against high advisor turnover and cyclicality in transaction-driven brokerage lines."
+     },
+     "long_run_op_margin": {
+      "quotes": [
+       {
+        "id": "P1",
+        "quote": "We operate the following service lines within each of our segments: (i) Services, (ii) Leasing, (iii) Capital markets and (iv) Valuation and other, representing 66%, 21%, 8% and 5% of our 2025 revenue, respectively, and 51%, 30%, 12% and 7% of our 2025 service line fee revenue, respectively."
+       },
+       {
+        "id": "P3",
+        "quote": "Gross contract reimbursables reflects revenue from clients which have substantially no margin."
+       },
+       {
+        "id": "REC",
+        "quote": "2025-12-31 | $10,288.2 million | 0.0891 | 0.0440"
+       }
+      ],
+      "quotes_given": 3,
+      "why": "In the long run, CWK's margin is structurally anchored by its Services business (66% of 2025 revenue), which carries substantial pass-through gross contract reimbursables earned at substantially no margin, while cyclical Leasing and Capital markets revert toward mid-cycle profitability. Setting long_run_op_margin at 0.044 matches the 2021-2025 median operating margin of 0.0440."
      },
      "op_margin": {
       "quotes": [
@@ -534,119 +813,131 @@
        }
       ],
       "quotes_given": 2,
-      "why": "Nine-month 2026 operating margin is 4.0% (322.7/8,106.2) versus 3.7% a year earlier. The fourth quarter of 2025 was about 6.1%, so full-year 2026 should be roughly 4.7%. Operating leverage (overhead up 3% against revenue up 8% in Q3) then lifts the margin gradually toward 5.4%."
+      "why": "GAAP operating margin improved from 3.74% in 9M 2025 ($275.6M / $7,374.4M) to 3.98% in 9M 2026 ($322.7M / $8,106.2M) and reached 4.63% in Q3 2026 ($129.9M / $2,807.8M) versus 4.13% a year earlier, reflecting operating leverage on higher brokerage revenue and disciplined overhead. Ahead of the seasonally strong fourth quarter, margins are projected at 0.047 in 2026, nudging up to 0.050 in 2028 on cyclical strength before easing to 0.048 by 2030."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Base year: return on tangible capital 0.1984"
+        "quote": "Base year: return on tangible capital 0.1984; tax rate 0.2277; total debt $2,749.8 million; cash counted as excess $784.2 million; net debt (debt less that cash) $1,965.6 million."
        },
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0728"
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0888."
        }
       ],
       "quotes_given": 2,
-      "why": "The business is capital-light and its return on tangible capital is high (19.8%), partly because goodwill is excluded. I assume new investment earns less over time as competition and technology spending rise, and it stays well above the 7.3% level at which growth adds no value."
+      "why": "CWK is an asset-light services platform earning a 0.1984 base-year return on tangible capital versus a 0.0888 break-even return after leverage. Intense competition for brokerage talent and ongoing IT/AI investment needs should moderate incremental returns over time, so 0.15 balances strong capital efficiency against competitive pressure."
      },
      "rev_growth": {
       "quotes": [
        {
-        "id": "P6",
-        "quote": "Leasing revenue increased 15% (15% in local currency)"
+        "id": "F2",
+        "quote": "Revenue | $ 2,807.8 | $ 2,605.9 | $ 8,106.2 | $ 7,374.4"
        },
        {
         "id": "P6",
-        "quote": "Revenue of $8.1 billion increased $731.8 million or 10%"
+        "quote": "Leasing revenue increased 15% (15% in local currency), principally driven by 19% growth in the Americas spread across all deal sizes, with continued strength in office and industrial leasing, including data centers."
+       },
+       {
+        "id": "P6",
+        "quote": "Capital markets revenue increased 18% (18% in local currency), primarily due to 24% revenue growth in the Americas, which experienced growth in all major asset classes."
+       },
+       {
+        "id": "P6",
+        "quote": "Services revenue increased 5% (5% in local currency), reflecting growth across all segments, led by higher global facilities management revenue and project management revenue, especially in EMEA and APAC."
        }
       ],
-      "quotes_given": 2,
-      "why": "Nine-month 2026 revenue is up 10% (Leasing +20%, Services +7%), and Q4 is the seasonally biggest quarter, so year 1 (2026) should be about 9-10%. Growth then fades toward mid-single digits as the transaction recovery matures and comparisons toughen. Services is steady but only grows about 5%."
+      "quotes_given": 4,
+      "why": "Nine-month 2026 revenue reached $8,106.2 million versus $7,374.4 million a year earlier (+9.9%), with Q3 2026 up 8% on broad-based Leasing (+15%), Capital markets (+18%), and Services (+5%) growth. That supports ~9% growth in Year 1 (2026), moderating to 6.0%, 5.0%, 4.5%, and 4.0% as the post-trough brokerage rebound normalizes toward mid-single-digit Services expansion; no post-base-year M&A is included in these organic growth rates."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "long-run nominal growth anchor g_anchor 0.0375"
+        "quote": "Cost of equity r 0.1201; long-run nominal growth anchor g_anchor 0.0375."
+       },
+       {
+        "id": "P1",
+        "quote": "By revenue, our largest country was the United States, representing 69%, 71% and 72% of revenue in the years ended December 31, 2025, 2024 and 2023, respectively, followed by Australia, representing 5% of revenue in each of the years ended December 31, 2025, 2024 and 2023, respectively."
        }
       ],
-      "quotes_given": 1,
-      "why": "Long-run nominal growth for a global real estate services firm with recurring Services contracts should sit slightly below the code's anchor, given the maturity of the business and the fragmented, competitive industry."
+      "quotes_given": 2,
+      "why": "A 0.030 terminal growth rate sits below the 0.0375 long-run nominal growth anchor, reflecting a mature global commercial real estate services franchise (69% U.S. revenue) competing with large global peers alongside emerging AI disintermediation risk."
      }
     },
     "risks": [
      {
-      "bear_value": 0.0,
-      "input_hit": "rev_growth",
-      "risk": "Commercial real estate transactions stall (credit, rates or macro shock) and Leasing and Capital markets revenue falls in the key Q4 season, so growth in years 2-3 stalls"
-     },
-     {
-      "bear_value": 0.042,
+      "bear_value": 0.022,
       "input_hit": "long_run_op_margin",
-      "risk": "Margin recovery stalls from commission and talent cost inflation, cost inflation or AI disintermediation of advisory fees"
+      "risk": "Commercial real estate downturn or higher-for-longer interest rates stall Leasing and Capital markets transaction volume, pulling margins back toward 2023 trough levels."
      },
      {
-      "bear_value": 0.03,
-      "input_hit": "terminal_growth",
-      "risk": "Growth stays structurally lower after the recovery fades"
+      "bear_value": -0.04,
+      "input_hit": "rev_growth",
+      "risk": "Macroeconomic or credit-market contraction causes negative organic revenue growth in the brokerage-driven mid-forecast years."
+     },
+     {
+      "bear_value": 0.015,
+      "input_hit": "capex_to_revenue",
+      "risk": "AI disintermediation and competitive technology spending erode advisory pricing and require structurally higher capital expenditures."
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.045,
+      "long_run_op_margin": 0.03,
       "rev_growth": [
-       0.065,
-       0.029999999999999995,
-       0.02,
-       0.014999999999999996,
-       0.009999999999999998
+       0.049999999999999996,
+       0.019999999999999997,
+       0.010000000000000002,
+       0.0049999999999999975,
+       0.0
       ],
-      "terminal_growth": 0.03
+      "terminal_growth": 0.02
      },
      "bull": {
-      "long_run_op_margin": 0.058,
+      "long_run_op_margin": 0.055,
       "rev_growth": [
-       0.115,
-       0.08,
-       0.07,
-       0.065,
-       0.060000000000000005
+       0.13,
+       0.09999999999999999,
+       0.09,
+       0.08499999999999999,
+       0.07999999999999999
       ],
-      "terminal_growth": 0.04
+      "terminal_growth": 0.0375
      }
     },
     "situation": {
-     "base_year_representative": "no",
+     "base_year_representative": "yes",
      "cyclical": "yes",
      "debt_level_representative": {
-      "answer": "yes",
-      "why": "Debt has fallen by about $800 million since 2024 and no maturity falls before 2030, so the balance-sheet debt of about $2.6-2.7 billion is a reasonable ongoing level relative to size, though it may keep drifting lower."
+      "answer": "no",
+      "why": "Total debt was $2,749.8 million at year-end 2025, but the company reduced balance-sheet debt to $2,609.3 million by September 30, 2026, redeemed the remaining $150.0 million of 2028 Notes on October 21, 2026, and explicitly targets continuing to reduce leverage."
      },
-     "margin_position": "The 2025 GAAP operating margin of 4.4% is above the 2023-24 trough (2.2% and 3.6%) and a little below the 2021-22 peak (about 5.3%). Margins have been recovering as brokerage volumes return and overhead grows more slowly than revenue. In 2025 they were also held down by D&A and restructuring charges. The business is a mix of a recurring Services line (66% of revenue, much of it low-margin pass-through) and cyclical, commission-driven Leasing and Capital markets lines.",
+     "margin_position": "At 0.0440 in FY2025, GAAP operating margin sits right at the 5-year median (2021-2025: 0.0440), below the 2021-2022 peak of 0.0529-0.0530 and well above the 2023 trough of 0.0217. The margin reflects a low-margin recurring Services base with large pass-through gross contract costs (66% of 2025 revenue) blended with recovering, higher-margin Leasing (21%) and Capital markets (8%) transaction lines.",
      "property_business": "unclear",
      "tax_rate_representative": {
       "answer": "unclear",
-      "why": "The 2025 tax rate was 22.8% (26.0/114.2), but the nine-month 2026 provision was $59.2 million on $151.4 million of pretax income (about 39%), with discrete items and a jurisdictional mix shift, so the sustainable rate is uncertain."
+      "why": "The FY2025 effective tax rate of 0.2277 was affected by the $177.0 million Greystone JV impairment depressing pretax income and a non-recurring U.K. valuation allowance release, while 9M 2026 swung to $59.2 million of tax on $151.4 million of pretax income (39.1%) due to jurisdictional mix and discrete accruals."
      },
-     "why": "Fiscal 2025 is a recovering year. It includes a $177.0 million Greystone impairment below operating income, and operating income and revenue are still rising. Nine-month 2026 revenue is up 10% and operating income is up 17%, with the seasonally strongest fourth quarter still to come. Year 1 (2026) should show growth and margin above the base year."
+     "why": "FY2025 revenue of $10,288.2 million and operating income margin of 0.0440 are broadly representative of mid-cycle operating performance following the 2023 commercial real estate slowdown, sitting at the 5-year median operating margin. While FY2025 net income was depressed by a one-time $177.0 million other-than-temporary impairment loss on the Greystone JV, that charge sits below operating income in equity-method earnings. Nine-month 2026 trends confirm ongoing operating recovery rather than a one-year anomaly."
     },
-    "value_at_old_defaults": 10.880335877706711,
+    "value_at_old_defaults": 9.048319305510082,
     "values": {
-     "base": 30.542036621186497,
-     "bear": 22.274367134775318,
-     "bull": 39.6880754581286
+     "base": 16.117556572806834,
+     "bear": 11.070475618317978,
+     "bull": 23.698069675008316
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": 10.880335877706711,
-  "value_at_old_defaults_quoted": 10.880335877706711,
-  "version": "decided.v3.1 2026-11-20 WO_NC10a"
+  "value_at_old_defaults": 9.048319305510082,
+  "value_at_old_defaults_quoted": 9.048319305510082,
+  "version": "decided.v3.8.4 2026-12-20 G2"
  },
- "equity_value": 7013747996.149685,
+ "equity_value": 3904973736.2221527,
  "family": "real_estate",
- "far_from_price": true,
+ "far_from_price": false,
  "filed_shares": 234700000.0,
  "flags": [
   "The company redeemed the remaining $150.0 million of its 2028 Notes in full. This retired the notes and removed its nearest debt maturity.",
@@ -654,9 +945,9 @@
   "The company refinanced a portion of the borrowings under its credit agreement, which carried $4.5 million of new transaction costs in interest expense."
  ],
  "in_code_book": false,
- "ke": 0.08810416995838788,
+ "ke": 0.12013090482357362,
  "market_cap_at_publish": 3103467839,
- "model": "claude-sonnet-5-5",
+ "model": "gemini-helium-medium",
  "news": [
   {
    "day": "2026-12-18",
@@ -1340,16 +1631,25 @@
  "pending_offer": null,
  "price_at_publish": 13.22,
  "qwen_book": null,
- "rate_band_verdicts": null,
+ "rate_band_verdicts": {
+  "high": "WATCH",
+  "low": "BUY"
+ },
+ "reading": {
+  "date": "2026-11-21T04:03:56Z",
+  "model": "gemini-4-hydrogen-high via agy",
+  "reused": true,
+  "run_dir": "cache/m3m/runs/CWK_20261121T040356Z_fb57099ddbb9_1"
+ },
  "release_truncated": [],
- "screener_commit": "1c6396ca5d60cb0d335576b3f6eb8abbb9c871dd",
+ "screener_commit": "ac08cc60ee0f634fcaa9e9d77ea3446989d68b1e",
  "seed_base": {
-  "1000": 29.225734969351933,
-  "3000": 30.542036621186497
+  "1000": 17.15874284110158,
+  "3000": 16.117556572806834
  },
  "seeds_agree": true,
  "share_unit_note": null,
- "source": "on request (operator)",
+ "source": "on request (method_changed)",
  "tasks": {
   "business_model": [
    {
@@ -2149,18 +2449,18 @@
  },
  "ticker": "CWK",
  "under_review": null,
- "upside": 1.259971219295656,
+ "upside": 0.2582613833305951,
  "valuation": null,
- "value_base": 29.883885795269215,
- "value_bear": 21.497369736208746,
- "value_bull": 40.855032913074176,
+ "value_base": 16.63814970695421,
+ "value_bear": 11.54268343344335,
+ "value_bull": 23.625802887554016,
  "value_per_filed_share": {
-  "base": 29.883885795269215,
-  "bear": 21.497369736208746,
-  "bull": 40.855032913074176
+  "base": 16.63814970695421,
+  "bear": 11.54268343344335,
+  "bull": 23.625802887554016
  },
  "valued": true,
  "verdict": "BUY",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return +35.0 points a year against the required return over 3 years"
+ "verdict_depends_on_rate": true,
+ "verdict_reason": "expected return +10.1 points a year against the required return over 3 years"
 }
