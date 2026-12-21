@@ -2,10 +2,10 @@
  "count": 296,
  "effort": "high",
  "fill_complete": true,
- "generated_at": "2026-12-21T05:30:56Z",
+ "generated_at": "2026-12-21T05:32:41Z",
  "list_covered": 161,
  "list_names": 161,
- "model": "glm-5.3-flash",
+ "model": "claude-haiku-5-5",
  "note": "Gemini reading of SEC filings in the place of the local model; values per share from code using Gemini's choices, where both seeds agree. Paper only, not investment advice.",
  "schema": "gemini_c_site_v1",
  "tickers": {
@@ -12515,84 +12515,97 @@
    "verdict_reason": "the cloud read's valuation inputs did not pass the code's checks, even after one repair, so no value is given"
   },
   "MATX": {
-   "alpha_pts": -1.2111259881990022,
+   "alpha_pts": -3.8820827610159814,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-11-05T11:15:49.000Z",
     "accepted_utc": "2026-11-05T16:15:49Z",
     "accession": "0001104659-26-122987",
-    "decision_time": "2026-11-30T08:52:52Z",
+    "decision_time": "2026-12-21T05:15:44Z",
     "form": "10-Q",
     "period": "2026-09-30"
    },
-   "claims": 74,
-   "claims_supported": 68,
-   "date": "2026-11-30T08:52:52Z",
+   "claims": 118,
+   "claims_supported": 100,
+   "date": "2026-12-21T05:15:44Z",
    "decided": {
     "method": "decided.v1",
-    "version": "decided.v3.1 2026-11-20 WO_NC10a"
+    "version": "decided.v3.8.5 2026-12-21 G2"
    },
-   "equity_value": 4988183570.965196,
+   "equity_value": 5114433653.787134,
    "family": "commodity",
    "far_from_price": false,
    "filed_shares": 29636274.0,
    "flags": [
-    "With its third quarter results, the company announced a raised full-year outlook. It expects fourth quarter Ocean Transportation operating income to be about 50 percent above the $136.0 million of the year-earlier quarter.",
-    "The lawsuit challenging the Jones Act, which the company had intervened in, was dismissed.",
-    "The Board declared a cash dividend of $0.38 per share. It had not yet been paid as of the release."
+    "Matson's share of an SSAT impairment charge of $18.4 million, for the write-down of a terminal operating lease asset, was recorded in the fourth quarter of 2024.",
+    "The February 2025 lawsuit challenging the Jones Act, in which Matson had intervened, was dismissed on January 20, 2026.",
+    "On November 4, 2026, Matson announced its third quarter 2026 results and raised its full-year outlook."
    ],
    "in_code_book": false,
-   "ke": 0.09192594437424717,
+   "ke": 0.09671986069122052,
    "market_cap_at_publish": 5730174133,
-   "model": "claude-sonnet-5-5",
+   "model": "claude-haiku-5-5",
    "news_count": 0,
-   "news_read": {
-    "evidence_file": "MATX_20261130T085252Z.json",
-    "in_value": {
-     "inputs": [
-      "rev_growth"
-     ],
-     "runs": 2,
-     "runs_citing": 2,
-     "value_before": 171.49361078806186
-    },
-    "rows": 1,
-    "rows_left_out": 0,
-    "text_from": [
-     "article"
-    ],
-    "warnings": [
-     "404949538bcd"
-    ]
-   },
    "no_value_reason": null,
    "pending_offer": null,
    "price_at_publish": 193.35,
    "qwen_book": null,
-   "rate_band_verdicts": null,
+   "rate": {
+    "beta": {
+     "beta_own": 0.8186383607626619,
+     "beta_se": 0.04922333497368474,
+     "beta_used": 0.8208048336488536,
+     "beta_used_unclamped": 0.8208048336488536,
+     "days": 1260,
+     "first_day": "2021-12-13",
+     "last_day": "2026-12-18",
+     "sector_loading": 0.91022,
+     "source": "own_vasicek",
+     "tau2": 0.1,
+     "ticker": "MATX",
+     "version": "m3q.beta.v3",
+     "weight_own": 0.9763438075117089,
+     "why": null
+    },
+    "closure_erp": 0.057041404694322756,
+    "ke": 0.09671986069122052,
+    "loading_adjusted": 0.91022,
+    "rf": 0.0499,
+    "version": "m3q.coe.v4"
+   },
+   "rate_band_verdicts": {
+    "high": "AVOID",
+    "low": "BUY"
+   },
+   "reading": {
+    "date": "2026-12-21T05:15:44Z",
+    "model": "claude-haiku-5-5 via the Claude Code command line",
+    "reused": false,
+    "run_dir": "cache/m3m_haiku/runs/MATX_20261221T051544Z_1840d22fb180_1"
+   },
    "release_truncated": [],
-   "screener_commit": "3ebbc76b4d9fe42482cdca2ea6cf41b29e6517dc",
+   "screener_commit": "ac08cc60ee0f634fcaa9e9d77ea3446989d68b1e",
    "seed_base": {
-    "1000": 172.46222666597885,
-    "3000": 164.16467663267443
+    "1000": 166.4867996931556,
+    "3000": 178.66007361400403
    },
    "seeds_agree": true,
    "share_unit_note": null,
-   "source": "news warning (news:2026-11-25:404949538bcd)",
+   "source": "on request (method_changed)",
    "under_review": null,
-   "upside": -0.12948830957190116,
-   "value_base": 168.31345164932662,
-   "value_bear": 108.13097852714827,
-   "value_bull": 303.1916594902446,
+   "upside": -0.10745580586579806,
+   "value_base": 172.57343665357982,
+   "value_bear": 127.93010037998852,
+   "value_bull": 221.0672332113195,
    "value_per_filed_share": {
-    "base": 168.31345164932662,
-    "bear": 108.13097852714827,
-    "bull": 303.1916594902446
+    "base": 172.57343665357982,
+    "bear": 127.93010037998852,
+    "bull": 221.0672332113195
    },
    "valued": true,
    "verdict": "AVOID",
-   "verdict_depends_on_rate": null,
-   "verdict_reason": "expected return -1.2 points a year against the required return over 3 years"
+   "verdict_depends_on_rate": true,
+   "verdict_reason": "expected return -3.9 points a year against the required return over 3 years"
   },
   "MEOH": {
    "alpha_pts": null,
