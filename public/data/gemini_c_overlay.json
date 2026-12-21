@@ -1,11 +1,11 @@
 {
  "count": 296,
- "effort": "medium",
+ "effort": "high",
  "fill_complete": true,
- "generated_at": "2026-12-21T05:51:21Z",
+ "generated_at": "2026-12-21T05:52:10Z",
  "list_covered": 161,
  "list_names": 161,
- "model": "gemini-helium-medium",
+ "model": "claude-haiku-5-5",
  "note": "Gemini reading of SEC filings in the place of the local model; values per share from code using Gemini's choices, where both seeds agree. Paper only, not investment advice.",
  "schema": "gemini_c_site_v1",
  "tickers": {
@@ -13789,97 +13789,99 @@
    "verdict_reason": "the cloud read's valuation inputs did not pass the code's checks, even after one repair, so no value is given"
   },
   "NEM": {
-   "alpha_pts": -7.869411885326233,
+   "alpha_pts": -4.630851363029653,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-10-22T20:46:01.000Z",
     "accepted_utc": "2026-10-23T00:46:01Z",
     "accession": "0001164727-26-000043",
-    "decision_time": "2026-12-06T22:34:38Z",
+    "decision_time": "2026-12-21T05:36:34Z",
     "form": "10-Q",
     "period": "2026-09-30"
    },
-   "claims": 104,
-   "claims_supported": 93,
-   "date": "2026-12-06T22:34:38Z",
+   "claims": 120,
+   "claims_supported": 116,
+   "date": "2026-12-21T05:36:34Z",
    "decided": {
     "method": "decided.v1",
-    "version": "decided.v3.1 2026-11-20 WO_NC10a"
+    "version": "decided.v3.8.5 2026-12-21 G2"
    },
-   "equity_value": 80218128834.63092,
+   "equity_value": 95600562608.5617,
    "family": "commodity",
    "far_from_price": false,
    "filed_shares": 1039193185.0,
    "flags": [
-    "Newmont completed its acquisition of all ordinary shares of Newcrest Mining Limited in an all-stock transaction for total non-cash consideration of $13,549 (section in millions).",
-    "At the beginning of the third quarter of 2025, management committed to a strategic plan to reduce operating costs by streamlining the Company's organizational structure and reducing its workforce and office space in certain markets.",
-    "Newmont declared commercial production at its Ahafo North project in Ghana in October 2025, resulting in its classification as a reportable segment."
+    "Cadia operations were temporarily suspended after seismic activity was recorded near the mine on April 14, 2026.",
+    "Newmont and Barrick amended the Nevada Gold Mines joint venture agreement, resolving all outstanding disputes between them relating to NGM.",
+    "Under the amended NGM agreement, Newmont agreed to contribute $1.95 billion in cash after the Fourmile development property is contributed."
    ],
    "in_code_book": false,
-   "ke": 0.09317109210763624,
+   "ke": 0.10496599859739075,
    "market_cap_at_publish": 110279191334,
-   "model": "gemini-4-hydrogen-high",
+   "model": "claude-haiku-5-5",
    "news_count": 8,
-   "news_read": {
-    "evidence_file": "NEM_20261206T223438Z.json",
-    "in_value": {
-     "inputs": [
-      "capex_to_revenue",
-      "long_run_op_margin",
-      "op_margin",
-      "rev_growth"
-     ],
-     "runs": 2,
-     "runs_citing": 2,
-     "value_before": 98.59346244234195
-    },
-    "rows": 5,
-    "rows_left_out": 0,
-    "text_from": [
-     "headline_and_snippet",
-     "headline_and_snippet",
-     "headline_and_snippet",
-     "article",
-     "headline_and_snippet"
-    ],
-    "warnings": [
-     "42670b7c9f0a",
-     "7ffb8ca13328",
-     "e03e09ca8600",
-     "03f13820947f",
-     "a9bb25af2720"
-    ]
-   },
    "no_value_reason": null,
    "pending_offer": null,
    "price_at_publish": 106.12,
    "qwen_book": null,
-   "rate_band_verdicts": null,
+   "rate": {
+    "beta": {
+     "beta_own": 0.9681238657604357,
+     "beta_se": 0.060239650455192535,
+     "beta_used": 0.9653689086459574,
+     "beta_used_unclamped": 0.9653689086459574,
+     "days": 1260,
+     "first_day": "2021-12-13",
+     "last_day": "2026-12-18",
+     "sector_loading": 0.8894500000000001,
+     "source": "own_vasicek",
+     "tau2": 0.1,
+     "ticker": "NEM",
+     "version": "m3q.beta.v3",
+     "weight_own": 0.9649825632965932,
+     "why": null
+    },
+    "closure_erp": 0.057041404694322756,
+    "ke": 0.10496599859739075,
+    "loading_adjusted": 0.8894500000000001,
+    "rf": 0.0499,
+    "version": "m3q.coe.v4"
+   },
+   "rate_band_verdicts": {
+    "high": "AVOID",
+    "low": "WATCH"
+   },
+   "reading": {
+    "date": "2026-12-21T05:36:34Z",
+    "model": "claude-haiku-5-5 via the Claude Code command line",
+    "reused": false,
+    "run_dir": "cache/m3m_haiku/runs/NEM_20261221T053634Z_1fb1b46df37b_1"
+   },
    "release_truncated": [
     "0001164727-26-000041"
    ],
-   "screener_commit": "8023b1dbd138b7ffac80a322966b7460820cb8a8",
+   "screener_commit": "ac08cc60ee0f634fcaa9e9d77ea3446989d68b1e",
    "seed_base": {
-    "1000": 83.45213917366179,
-    "3000": 70.93326287192788
+    "1000": 94.53946296318016,
+    "3000": 89.4505092354187
    },
    "seeds_agree": true,
    "share_unit_note": null,
-   "source": "news warning (news:2026-12-04:42670b7c9f0a)",
+   "source": "on request (method_changed)",
    "under_review": null,
-   "upside": -0.2725905235224644,
-   "value_base": 77.19270102279484,
-   "value_bear": 43.21239873106281,
-   "value_bull": 141.65184124938767,
+   "upside": -0.13310424702863,
+   "value_base": 91.99498609929944,
+   "value_bear": 61.76635140120824,
+   "value_bull": 127.55993689888795,
    "value_per_filed_share": {
-    "base": 77.19270102279484,
-    "bear": 43.21239873106281,
-    "bull": 141.65184124938767
+    "base": 91.99498609929944,
+    "bear": 61.76635140120824,
+    "bull": 127.55993689888795
    },
    "valued": true,
    "verdict": "AVOID",
-   "verdict_depends_on_rate": null,
-   "verdict_reason": "expected return -7.9 points a year against the required return over 3 years"
+   "verdict_depends_on_rate": true,
+   "verdict_reason": "expected return -4.6 points a year against the required return over 3 years"
   },
   "NGVT": {
    "alpha_pts": -15.65249345706175,
