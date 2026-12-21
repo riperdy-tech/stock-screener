@@ -1,11 +1,11 @@
 {
  "count": 296,
- "effort": "high",
+ "effort": "medium",
  "fill_complete": true,
- "generated_at": "2026-12-21T05:32:41Z",
+ "generated_at": "2026-12-21T05:35:28Z",
  "list_covered": 161,
  "list_names": 161,
- "model": "claude-haiku-5-5",
+ "model": "gemini-helium-medium",
  "note": "Gemini reading of SEC filings in the place of the local model; values per share from code using Gemini's choices, where both seeds agree. Paper only, not investment advice.",
  "schema": "gemini_c_site_v1",
  "tickers": {
@@ -13073,84 +13073,97 @@
    "verdict_reason": "expected return -4.0 points a year against the required return over 3 years"
   },
   "MPC": {
-   "alpha_pts": 8.54079642518943,
+   "alpha_pts": 10.4273120150704,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-11-03T18:03:45.000Z",
     "accepted_utc": "2026-11-03T23:03:45Z",
     "accession": "0001510295-26-000071",
-    "decision_time": "2026-12-03T00:43:30Z",
+    "decision_time": "2026-12-21T05:29:37Z",
     "form": "10-Q",
     "period": "2026-09-30"
    },
-   "claims": 97,
-   "claims_supported": 91,
-   "date": "2026-12-03T00:43:30Z",
+   "claims": 103,
+   "claims_supported": 97,
+   "date": "2026-12-21T05:29:37Z",
    "decided": {
     "method": "decided.v1",
-    "version": "decided.v3.1 2026-11-20 WO_NC10a"
+    "version": "decided.v3.8.5 2026-12-21 G2"
    },
-   "equity_value": 100450641173.80325,
+   "equity_value": 99522999572.4257,
    "family": "commodity",
    "far_from_price": false,
    "filed_shares": 272282280.0,
    "flags": [
-    "MPC entered into a definitive agreement to divest its St. Paul Park and Mandan refineries and related midstream assets for $4.2 billion in cash, with MPC receiving $3.45 billion and MPLX receiving $750 million of the proceeds.",
-    "MPC's board of directors approved an additional $5.0 billion share repurchase authorization with no expiration date, adding to the $3.12 billion remaining under the prior authorization.",
-    "MPC announced a $5.0 billion share repurchase authorization."
+    "MPC entered into a definitive agreement to divest its St. Paul Park and Mandan refineries and related midstream assets for $4.2 billion in cash, with MPC to receive $3.45 billion and MPLX to receive $750 million.",
+    "MPC's board of directors approved an additional $5.0 billion share repurchase authorization with no expiration date.",
+    "MPC announced a $5.0 billion share repurchase authorization, with $3.12 billion remaining at quarter end."
    ],
    "in_code_book": false,
-   "ke": 0.08331759560713617,
+   "ke": 0.0826867566150643,
    "market_cap_at_publish": 97969880423,
-   "model": "gemini-4-hydrogen-high",
+   "model": "gemini-helium-medium",
    "news_count": 6,
-   "news_read": {
-    "evidence_file": "MPC_20261203T004330Z.json",
-    "in_value": {
-     "inputs": [
-      "op_margin"
-     ],
-     "runs": 2,
-     "runs_citing": 2,
-     "value_before": 373.7624315883892
-    },
-    "rows": 1,
-    "rows_left_out": 0,
-    "text_from": [
-     "headline_and_snippet"
-    ],
-    "warnings": [
-     "f53cb41900b9"
-    ]
-   },
    "no_value_reason": null,
    "pending_offer": null,
    "price_at_publish": 359.81,
    "qwen_book": null,
-   "rate_band_verdicts": null,
+   "rate": {
+    "beta": {
+     "beta_own": 0.5719435576056203,
+     "beta_se": 0.050940984934598144,
+     "beta_used": 0.5747887309361355,
+     "beta_used_unclamped": 0.5747887309361355,
+     "days": 1260,
+     "first_day": "2021-12-13",
+     "last_day": "2026-12-18",
+     "sector_loading": 0.6844300000000001,
+     "source": "own_vasicek",
+     "tau2": 0.1,
+     "ticker": "MPC",
+     "version": "m3q.beta.v3",
+     "weight_own": 0.9747065222265633,
+     "why": null
+    },
+    "closure_erp": 0.057041404694322756,
+    "ke": 0.0826867566150643,
+    "loading_adjusted": 0.6844300000000001,
+    "rf": 0.0499,
+    "version": "m3q.coe.v4"
+   },
+   "rate_band_verdicts": {
+    "high": "WATCH",
+    "low": "BUY"
+   },
+   "reading": {
+    "date": "2026-12-21T05:29:37Z",
+    "model": "gemini-helium-medium via agy",
+    "reused": false,
+    "run_dir": "cache/m3m_helium/runs/MPC_20261221T052937Z_f1253a58cb65_1"
+   },
    "release_truncated": [],
-   "screener_commit": "be2e35ca89d5749a86c46e95e6c75bbd8b125184",
+   "screener_commit": "ac08cc60ee0f634fcaa9e9d77ea3446989d68b1e",
    "seed_base": {
-    "1000": 371.17808279800164,
-    "3000": 366.6638448794311
+    "1000": 346.52285154092976,
+    "3000": 384.5052533539294
    },
    "seeds_agree": true,
    "share_unit_note": null,
-   "source": "news warning (news:2026-12-02:f53cb41900b9)",
+   "source": "on request (method_changed)",
    "under_review": null,
-   "upside": 0.02532166764001542,
-   "value_base": 368.9209638387164,
-   "value_bear": 200.21630514714963,
-   "value_bull": 869.1302719037185,
+   "upside": 0.015853026896836875,
+   "value_base": 365.51405244742955,
+   "value_bear": 180.29902355106054,
+   "value_bull": 985.0856051900794,
    "value_per_filed_share": {
-    "base": 368.9209638387164,
-    "bear": 200.21630514714963,
-    "bull": 869.1302719037185
+    "base": 365.51405244742955,
+    "bear": 180.29902355106054,
+    "bull": 985.0856051900794
    },
    "valued": true,
    "verdict": "WATCH",
-   "verdict_depends_on_rate": null,
-   "verdict_reason": "expected return +8.5 points a year against the required return over 3 years; the two runs do not both reach BUY"
+   "verdict_depends_on_rate": true,
+   "verdict_reason": "expected return +10.4 points a year against the required return over 3 years; the two runs do not both reach BUY"
   },
   "MRP": {
    "alpha_pts": null,
