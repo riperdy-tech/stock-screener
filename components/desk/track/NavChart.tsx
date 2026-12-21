@@ -16,6 +16,7 @@ import {
 } from '@/lib/desk/nav';
 import { fmtDateShort, fmtIndex, fmtSignedPct } from '@/lib/desk/format';
 import { fill } from '@/lib/desk/text';
+import { ANALYST_RELEASES, releaseIdx } from '@/lib/desk/releases';
 import { useLanguage } from '@/components/LanguageContext';
 
 const W = 640;
@@ -117,6 +118,11 @@ export function NavChart({ curve, visible, onToggle, commission, costBps, onCost
         return i >= r0 && i <= r1 && r1 > r0 ? i : null;
     })();
 
+    // Analyst method releases (lib/desk/releases.ts), each a vertical rule with its version.
+    const releases = ANALYST_RELEASES
+        .map((rel) => ({ ...rel, idx: releaseIdx(curve.dates, rel.date, r0, r1) }))
+        .filter((rel): rel is typeof rel & { idx: number } => rel.idx !== null);
+
     const hoverFrac = hoverIdx === null || r1 === r0 ? 0 : (hoverIdx - r0) / (r1 - r0);
     const tipShift = hoverFrac < 0.15 ? '0%' : hoverFrac > 0.8 ? '-100%' : '-50%';
 
@@ -209,6 +215,27 @@ export function NavChart({ curve, visible, onToggle, commission, costBps, onCost
                         </span>
                     </span>
                 )}
+
+                {releases.map((rel) => {
+                    const frac = (rel.idx - r0) / (r1 - r0);
+                    return (
+                        <span
+                            key={rel.version}
+                            className="pointer-events-none absolute bottom-6 top-0 border-l border-dashed border-pos"
+                            style={{ left: `${frac * 100}%` }}
+                            title={`${rel.version} · ${rel.date}`}
+                        >
+                            <span
+                                className={clsx('absolute top-0 whitespace-nowrap font-mono text-[11px] font-semibold text-pos',
+                                    frac > 0.8 ? 'right-1 text-right' : 'left-1')}
+                                style={{ background: 'var(--surface)' }}
+                            >
+                                {fill(t('trkReleaseLabel'), { version: rel.version })}
+                                <span className="block font-normal text-ink-3">{fmtDateShort(rel.date)}</span>
+                            </span>
+                        </span>
+                    );
+                })}
 
                 {hoverIdx !== null && (
                     <>
