@@ -1,11 +1,11 @@
 {
  "count": 296,
- "effort": "medium",
+ "effort": "high",
  "fill_complete": true,
- "generated_at": "2026-12-21T06:16:49Z",
+ "generated_at": "2026-12-21T07:06:45Z",
  "list_covered": 161,
  "list_names": 161,
- "model": "gemini-helium-medium",
+ "model": "glm-5.3-flash",
  "note": "Gemini reading of SEC filings in the place of the local model; values per share from code using Gemini's choices, where both seeds agree. Paper only, not investment advice.",
  "schema": "gemini_c_site_v1",
  "tickers": {
@@ -13205,67 +13205,99 @@
    "verdict_reason": "too little filed history (fewer than 3 fiscal years, or no revenue in SEC's company facts)"
   },
   "MRX": {
-   "alpha_pts": 26.645224665812773,
+   "alpha_pts": 52.638027025557086,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-11-05T12:35:05.000Z",
     "accepted_utc": "2026-11-05T17:35:05Z",
     "accession": "0001997464-26-000075",
-    "decision_time": "2026-11-27T01:21:35Z",
+    "decision_time": "2026-12-21T05:31:05Z",
     "form": "6-K",
     "period": "2026-09-30"
    },
-   "claims": 116,
-   "claims_supported": 113,
-   "date": "2026-11-27T01:21:35Z",
+   "claims": 106,
+   "claims_supported": 97,
+   "date": "2026-12-21T05:31:05Z",
    "decided": {
     "method": "decided.v1",
-    "version": "decided.v3.1 2026-11-20 WO_NC10a"
+    "version": "decided.v3.8.5 2026-12-21 G2"
    },
-   "equity_value": 8215735893.937424,
+   "equity_value": 14267361285.531868,
    "family": "operating",
-   "far_from_price": false,
-   "filed_shares": 76126884.0,
+   "far_from_price": true,
+   "filed_shares": 74083452.8937793,
    "flags": [
-    "Robert Pickering gave notice that he is stepping down from the Board as Chair, and the Board appointed existing director John Pietrowicz as the new Chair.",
-    "Marex announced that Kory Sorenson will join the Group Board.",
-    "Marex agreed to acquire Bright Point to strengthen its Clearing business in Asia."
+    "Marex completed the acquisition of Winterflood Securities in December 2025.",
+    "Marex announced the acquisition of Webb Traders, a European equity derivatives market maker, on February 05, 2026 and completed the acquisition in August 2026.",
+    "Marex completed the acquisition of Levmet in June 2026, contributing within the Market Making segment."
    ],
    "in_code_book": false,
-   "ke": 0.09115143990563293,
+   "ke": 0.1100011037187017,
    "market_cap_at_publish": 4645798444,
-   "model": "gemini-4-hydrogen-high",
+   "model": "glm-5.3-flash",
    "news_count": 3,
    "no_value_reason": null,
    "pending_offer": null,
    "price_at_publish": 64.11,
    "qwen_book": null,
-   "rate_band_verdicts": null,
+   "rate": {
+    "beta": {
+     "beta_own": 1.059771528639627,
+     "beta_se": 0.059094640381347825,
+     "beta_used": 1.0536399662802038,
+     "beta_used_unclamped": 1.0536399662802038,
+     "days": 665,
+     "first_day": "2024-04-26",
+     "last_day": "2026-12-18",
+     "sector_loading": 0.8780600000000001,
+     "source": "own_vasicek",
+     "tau2": 0.1,
+     "ticker": "MRX",
+     "version": "m3q.beta.v3",
+     "weight_own": 0.9662566134062782,
+     "why": null
+    },
+    "closure_erp": 0.057041404694322756,
+    "ke": 0.1100011037187017,
+    "loading_adjusted": 0.8780600000000001,
+    "rf": 0.0499,
+    "version": "m3q.coe.v4"
+   },
+   "rate_band_verdicts": {
+    "high": "BUY",
+    "low": "BUY"
+   },
+   "reading": {
+    "date": "2026-12-21T05:31:05Z",
+    "model": "glm-5.3-flash via the Z.ai API",
+    "reused": false,
+    "run_dir": "cache/m3m_glm/runs/MRX_20261221T053105Z_353cc62a2583_1"
+   },
    "release_truncated": [
     "0001997464-26-000075"
    ],
-   "screener_commit": "6e1ae39647d91b93fdd83ac4d160ef14b62b0d6c",
+   "screener_commit": "ac08cc60ee0f634fcaa9e9d77ea3446989d68b1e",
    "seed_base": {
-    "1000": 117.79003193996424,
-    "3000": 98.0531882800417
+    "1000": 170.17286804222047,
+    "3000": 214.99711872900582
    },
-   "seeds_agree": true,
+   "seeds_agree": false,
    "share_unit_note": null,
    "source": "on request (method_changed)",
    "under_review": null,
-   "upside": 0.7684228002934481,
-   "value_base": 107.92161011000297,
-   "value_bear": 53.72082339570772,
-   "value_bull": 224.3480996503028,
+   "upside": 2.0710245951281023,
+   "value_base": 192.58499338561313,
+   "value_bear": 116.89874481341879,
+   "value_bull": 319.5477051642257,
    "value_per_filed_share": {
-    "base": 107.92161011000297,
-    "bear": 53.72082339570772,
-    "bull": 224.3480996503028
+    "base": 192.58499338561313,
+    "bear": 116.89874481341879,
+    "bull": 319.5477051642257
    },
    "valued": true,
    "verdict": "BUY",
-   "verdict_depends_on_rate": null,
-   "verdict_reason": "expected return +26.6 points a year against the required return over 3 years"
+   "verdict_depends_on_rate": false,
+   "verdict_reason": "expected return +52.6 points a year against the required return over 3 years"
   },
   "MSFT": {
    "alpha_pts": -10.953696670753278,
