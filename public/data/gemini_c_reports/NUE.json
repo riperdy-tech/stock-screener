@@ -1,40 +1,74 @@
 {
- "alpha_pts": -10.074521704775913,
+ "alpha_pts": -18.097806579364562,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-11-10T14:12:00.000Z",
   "accepted_utc": "2026-11-10T19:12:00Z",
   "accession": "0001193125-26-454565",
-  "decision_time": "2026-11-21T13:19:59Z",
+  "decision_time": "2026-12-21T05:43:17Z",
   "form": "10-Q",
   "period": "2026-10-03"
  },
  "claims": 70,
  "claims_supported": 70,
- "date": "2026-11-21T13:19:59Z",
+ "date": "2026-12-21T05:43:17Z",
  "decided": {
   "flags": [
    "run 1000: base_year_not_representative",
-   "run 1000: confidence_low",
-   "run 1000: quotes_verified: 11 of 11",
+   "run 1000: quotes_verified: 16 of 17",
    "run 1000: acquisitions_paid_not_filed_taken_as_0",
    "run 1000: special_distributions_not_filed_taken_as_0",
    "run 1000: shares_from_latest_interim",
-   "run 3000: base_year_not_representative",
-   "run 3000: confidence_low",
-   "run 3000: quotes_verified: 12 of 12",
+   "run 3000: quotes_verified: 17 of 18",
    "run 3000: acquisitions_paid_not_filed_taken_as_0",
    "run 3000: special_distributions_not_filed_taken_as_0",
    "run 3000: shares_from_latest_interim"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "year 1 growth 0.2554 and margin 0.1360, margin 0.1360 (persist), growth 0.0375, terminal RONIC 0.0802 (equity return r 0.0930), F 10",
-  "run_gap": 0.11002542980447598,
+  "old_defaults_inputs": "year 1 growth 0.2554 and margin 0.1360, margin 0.1360 (persist), growth 0.0375, terminal RONIC 0.0946 (equity return r 0.1104), F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 1.0640366750550494,
+    "beta_se": 0.04707855344609712,
+    "beta_used": 1.0602510571716628,
+    "beta_used_unclamped": 1.0602510571716628,
+    "days": 1260,
+    "first_day": "2021-12-13",
+    "last_day": "2026-12-18",
+    "sector_loading": 0.8894500000000001,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "NUE",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9783166849234458,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.11037820962971234,
+   "loading_adjusted": 0.8894500000000001,
+   "rf": 0.0499,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.1303427012727253,
+   "ke_low": 0.09041371798669938,
+   "values_high": {
+    "base": 114.49727624945203,
+    "bear": 82.21336584103872,
+    "bull": 191.12733951987812
+   },
+   "values_low": {
+    "base": 178.94964904949504,
+    "bear": 104.58755068552843,
+    "bull": 380.36245395734636
+   }
+  },
+  "run_gap": 0.0937988421934062,
   "runs": {
    "1000": {
     "adjustments": {
-     "base_year_one_offs": [],
      "capital_events": {
       "excess_cash_after": 1746000000.0,
       "excess_cash_before": 2699000000.0,
@@ -86,18 +120,18 @@
       "flags": [],
       "gross_events": 999000000.0,
       "interim_end": "2026-10-03",
-      "market_cap": 55657933593.0,
+      "market_cap": 57075085446.0,
       "net_effect_on_excess_cash": -953000000.0,
       "shares": {
        "after": 224944177.0,
        "before": 231000000.0,
        "change": -6055823.0,
        "explained_range": [
-        -7735521.157499091,
-        -1933880.2893747727
+        -7543451.700626651,
+        -1885862.9251566627
        ],
        "interim": 224944177.0,
-       "price_used": 247.43,
+       "price_used": 253.73,
        "replaced": true,
        "source": "xbrl"
       },
@@ -114,135 +148,216 @@
      "k0_after": 650180874.5431182,
      "k0_before": 650180874.5431182,
      "k0_interest": 170000000.0,
-     "one_offs_charge": 0,
-     "one_offs_gain": 0,
+     "non_operating": {
+      "flags": [],
+      "items": [],
+      "k_other0": 109723563.45381522,
+      "k_recur": 109723563.45381522,
+      "mode": "base_year_default",
+      "profile": {
+       "flagged": false,
+       "flips": false,
+       "high": 361553743.99999976,
+       "impact_median_prior": 0.0063276589759070564,
+       "impact_zero": 0.016409187262600818,
+       "k_other0": 109723563.45381522,
+       "low": 1178559.836653388,
+       "mad_prior": 102265697.88167344,
+       "median": 109723563.45381522,
+       "median_prior": 152034817.5120483,
+       "op": null,
+       "price": 253.73,
+       "same_sign": true,
+       "short": false,
+       "sign_changes": 0,
+       "spike": false,
+       "trend": false,
+       "value_basis": "record_neutral",
+       "years": 5
+      },
+      "unused_answer": null,
+      "value_affine": true,
+      "value_slope": -3.9273539304579376e-08
+     },
+     "nonop_taken_out": 0.0,
      "stamps": [
       "acquisitions_paid_not_filed_taken_as_0",
       "special_distributions_not_filed_taken_as_0",
       "shares_from_latest_interim"
      ],
+     "w_after": 0.16156828953037483,
+     "w_before": 0.16156828953037483,
      "x0_after": 1858499757.6639893,
      "x0_before": 1858499757.6639893
     },
-    "confidence": "low",
+    "confidence": "medium",
     "diagnostics": {
-     "da_rule": "pooled",
+     "da_rule": "vintages",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 35860102238.293335,
-     "seam_ratio": 1.0177436967759586,
-     "tv_share": 0.39099964507719154,
-     "wedge_rate_5": 0.009713179752433198
+     "equity_value": 25262797512.545918,
+     "seam_ratio": 1.0358403826533171,
+     "tv_share": 0.3302594933414201,
+     "wedge_rate_5": 0.014696549005110984
     },
     "flags": [
      "base_year_not_representative",
-     "confidence_low",
-     "quotes_verified: 11 of 11",
+     "quotes_verified: 16 of 17",
      "acquisitions_paid_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
      "shares_from_latest_interim"
     ],
     "inputs": {
-     "capex_to_revenue": 0.055,
+     "capex_to_revenue": 0.065,
      "fade_years": 10,
      "long_run_op_margin": 0.1,
      "op_margin": [
-      0.15,
-      0.14,
-      0.125,
+      0.158,
+      0.13,
       0.115,
-      0.108
+      0.105,
+      0.1
      ],
-     "return_on_new_investment_long_run": 0.1,
+     "return_on_new_investment_long_run": 0.115,
      "rev_growth": [
-      0.29,
+      0.28,
       0.04,
       0.02,
-      0.03,
-      0.035
+      0.025,
+      0.03
      ],
      "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "year 1 growth 0.2554 and margin 0.1360, margin 0.1360 (persist), growth 0.0375, terminal RONIC 0.0802 (equity return r 0.0930), F 10",
+    "old_defaults_inputs": "year 1 growth 0.2554 and margin 0.1360, margin 0.1360 (persist), growth 0.0375, terminal RONIC 0.0946 (equity return r 0.1104), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 0,
      "kept": 70
     },
     "ranges": {
      "long_run_op_margin": [
-      0.08,
-      0.125
+      0.075,
+      0.135
      ],
      "rev_growth_y3": [
-      -0.04,
-      0.06
+      -0.08,
+      0.12
      ],
      "terminal_growth": [
-      0.02,
+      0.015,
       0.04
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 1.0640366750550494,
+      "beta_se": 0.04707855344609712,
+      "beta_used": 1.0602510571716628,
+      "beta_used_unclamped": 1.0602510571716628,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.8894500000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "NUE",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9783166849234458,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.11037820962971234,
+     "loading_adjusted": 0.8894500000000001,
+     "rf": 0.0499,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.1303427012727253,
+     "ke_low": 0.09041371798669938,
+     "values_high": {
+      "base": 109.35008799970896,
+      "bear": 77.34741708177854,
+      "bull": 206.11869202180867
+     },
+     "values_low": {
+      "base": 170.24353305418964,
+      "bear": 95.62215592491047,
+      "bull": 424.5619712025611
+     }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
+        "id": "REC",
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0704; depreciation (without amortization of acquired intangibles) / revenue 0.0274."
+       },
+       {
         "id": "F3",
         "quote": "Capital expenditures | (1,861) | (2,620)"
        },
        {
-        "id": "REC",
-        "quote": "capital expenditure / revenue 0.0704"
+        "id": "P6",
+        "quote": "CONSTRUCTION NEARLY COMPLETE"
        }
       ],
-      "quotes_given": 2,
-      "why": "Capex fell to $1,861M over nine months from $2,620M as the big projects wind down, which is about 6% of the much larger 2026 revenue. I use 5.5%, below the 7.0% five-year pooled level, with some growth spending continuing (towers and structures, West Virginia ramp)."
+      "quotes_given": 4,
+      "why": "Capex surged to 10.3%-10.5% of revenue during peak 2024-2025 construction, pushing the 5-year pooled ratio to 7.04%, but fell to 6.0% ($1,861M on $31,142M sales) in 9M 2026 as the West Virginia sheet mill nears completion. A 6.5% run rate captures ongoing maintenance plus targeted expansions such as the $165M Towers & Structures investment."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P2",
-        "quote": "Global steel production overcapacity continues to be an ongoing risk to Nucor and the entire steel industry."
+        "id": "P6",
+        "quote": "building to 50% utilization run rate by YE 2027"
        }
       ],
       "quotes_given": 1,
-      "why": "Overcapacity and import pressure mean the above-median margin should converge to the long-run level gradually, over about ten years, consistent with the 5-10 year retention of the gap seen in cyclical companies."
+      "why": "A 10-year fade reflects the multi-year ramp of major growth investments (West Virginia sheet mill ramping through 2028 and Towers & Structures expansions) and the length of a full industrial steel cycle."
      },
      "long_run_op_margin": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "2023-12-31 | $34,714.0 million | -0.1638 | 0.1878"
+        "quote": "2025-12-31 | $32,494.0 million | 0.0573 | 0.0843"
        },
        {
         "id": "P2",
-        "quote": "Our industry is cyclical and both recessions and prolonged periods of slow economic growth may negatively affect our business"
+        "quote": "As a result, the OECD projects that excess global steel capacity could increase nearly 20% to an estimated 795 million net tons by 2027."
        }
       ],
       "quotes_given": 2,
-      "why": "Nucor is cyclical, and its own history runs from about 5% to 25%. Over 2023-2025 the margin fell from 18.8% to 8.4%. I use about 10%, above the pre-2021 norm because of the higher-value product mix and EAF flexibility, but well below the recent peak."
+      "why": "A 10.0% long-run operating margin sits near Nucor's 10-year median (~9.9%) and modestly above its 17-year median (8.43%). Structural mix upgrades from higher-value Expand Beyond businesses, vertical integration, and new EAF/galvanizing assets support a modest uplift versus pre-2016 history, while global steel overcapacity prevents holding 2021-2022 or 2026 peak margins indefinitely."
      },
      "op_margin": {
       "quotes": [
        {
         "id": "P4",
-        "quote": "a reduction to cost of products sold of $130 million in the second quarter"
+        "quote": "Steel mills segment earnings in the first nine months of 2026 also included a reduction to cost of products sold of $130 million in the second quarter related to cash refunds associated with prior periods\u2019 raw materials procurement costs."
+       },
+       {
+        "id": "P4",
+        "quote": "The average utilization rates of all operating facilities in the steel mills, steel products and raw materials segments were approximately 89%, 66% and 76%, respectively, in the first nine months of 2026, compared to approximately 83%, 62% and 72%, respectively, in the first nine months of 2025."
        },
        {
         "id": "P6",
-        "quote": "Earnings before income taxes and noncontrolling interests | 1,867 | 1,625 | 883 | 4,588 | 2,067"
+        "quote": "Backlogs extend into mid-2027 for many products"
        }
       ],
-      "quotes_given": 2,
-      "why": "The 2026 margin is about 15%, helped by one-offs and high pricing. I fade it as imports, start-up costs on the West Virginia mill and scrap costs weigh on pricing. The tariff-supported metal margin is unlikely to hold at record levels."
+      "quotes_given": 3,
+      "why": "Year 1 reflects 9M 2026 actuals (~14.7% pre-tax plus net interest before grossing up interest, or ~14.1% excluding $191M in Q2 one-offs) and strong Q4 guidance (~15.8% full-year GAAP operating margin). Margins then fade over years 2-5 from elevated 2026 spreads toward a 10.0% mid-cycle level as import share creeps up and steel pricing normalizes."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0802."
+        "quote": "Base year: return on tangible capital 0.1272; tax rate 0.2064; total debt $7,097.0 million; cash counted as excess $2,699.0 million; net debt (debt less that cash) $4,398.0 million."
+       },
+       {
+        "id": "REC",
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0946."
        }
       ],
-      "quotes_given": 1,
-      "why": "The current return on tangible capital is 12.7% at a mid-to-high point in the cycle. I assume new investment earns about 10%, above the 8.0% breakeven but below the current return, since capacity additions in a cyclical industry earn less over time."
+      "quotes_given": 2,
+      "why": "In the relatively subdued 2025 base year Nucor still earned a 12.72% return on tangible capital versus a 9.46% no-value-added hurdle. A long-run return of 11.5% credits Nucor's low-cost EAF model, vertical integration, and disciplined capital allocation while recognizing industry cyclicality and capital intensity."
      },
      "rev_growth": {
       "quotes": [
@@ -253,59 +368,67 @@
        {
         "id": "P6",
         "quote": "We expect earnings in the fourth quarter of 2026 to be generally in-line with or modestly higher than the third quarter."
+       },
+       {
+        "id": "P6",
+        "quote": "building to 50% utilization run rate by YE 2027"
        }
       ],
-      "quotes_given": 2,
-      "why": "Nine-month 2026 sales are up 26% on higher price and tonnage, so FY2026 growth is about 29% once Q4 is added; management guides Q4 flat to modestly higher. 2027 gets carry-over from the Q4 price level plus West Virginia volume, then growth slows as pricing normalizes and the cycle matures."
+      "quotes_given": 3,
+      "why": "Year 1 (2026) is largely locked in at ~28% growth: 9M 2026 sales rose 26% YoY to $31,142M with Q3 sales up 32% to $11,249M and Q4 guided flat to modestly higher earnings. Years 2-3 reflect volume expansion from the West Virginia sheet mill ramp and Towers & Structures expansions offset by cyclical price normalization, settling toward 2.5-3.0% nominal growth in years 4-5."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "long-run nominal growth anchor g_anchor 0.0375"
+        "quote": "Cost of equity r 0.1104; long-run nominal growth anchor g_anchor 0.0375."
+       },
+       {
+        "id": "P2",
+        "quote": "Global steel production overcapacity continues to be an ongoing risk to Nucor and the entire steel industry."
        }
       ],
-      "quotes_given": 1,
-      "why": "Steel is a mature, cyclical industry, so I set long-run growth below the 3.75% nominal anchor at about 3%."
+      "quotes_given": 2,
+      "why": "Long-run nominal growth of 3.0% is set modestly below the 3.75% anchor because steel is a mature, cyclical, North America-focused basic materials industry facing global overcapacity and substitution risks, partially balanced by secular demand from infrastructure, data centers, and grid transmission."
      }
     },
     "risks": [
      {
-      "bear_value": 0.07,
+      "bear_value": 0.065,
       "input_hit": "long_run_op_margin",
-      "risk": "Section 232 tariffs and trade enforcement are relaxed or imports surge on global overcapacity, compressing metal margins back to mid-cycle or lower."
+      "risk": "Relaxation, circumvention, or repeal of Section 232 steel tariffs amid 704M-795M net tons of global excess capacity, driving higher imports and lower U.S. realized steel prices and metal margins."
      },
      {
-      "bear_value": 0.08,
-      "input_hit": "op_margin",
-      "risk": "Steel price momentum fades while scrap and other input costs stay high, so the margin falls faster than I assume in years 2-3."
-     },
-     {
-      "bear_value": -0.06,
+      "bear_value": -0.15,
       "input_hit": "rev_growth",
-      "risk": "A downturn in nonresidential construction or manufacturing demand cuts prices and volume in year 3."
+      "risk": "Cyclical downturn in nonresidential construction, industrial demand, or automotive markets causing sharp contraction in shipments and selling prices."
+     },
+     {
+      "bear_value": 0.095,
+      "input_hit": "capex_to_revenue",
+      "risk": "Delays or higher-than-expected pre-operating and start-up costs during the commissioning and ramp-up of the West Virginia sheet mill and other greenfield projects."
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.08,
+      "long_run_op_margin": 0.075,
       "rev_growth": [
-       0.22999999999999998,
-       -0.019999999999999997,
-       -0.039999999999999994,
-       -0.03,
-       -0.024999999999999994
+       0.18000000000000002,
+       -0.060000000000000005,
+       -0.08,
+       -0.07500000000000001,
+       -0.07
       ],
-      "terminal_growth": 0.02
+      "terminal_growth": 0.015
      },
      "bull": {
-      "long_run_op_margin": 0.125,
+      "long_run_op_margin": 0.135,
       "rev_growth": [
-       0.32999999999999996,
-       0.07999999999999999,
-       0.06,
-       0.06999999999999999,
-       0.075
+       0.38,
+       0.13999999999999999,
+       0.12,
+       0.125,
+       0.13
       ],
       "terminal_growth": 0.04
      }
@@ -315,25 +438,24 @@
      "cyclical": "yes",
      "debt_level_representative": {
       "answer": "yes",
-      "why": "Total debt of about $7.1B is stable at 23% of book capitalization and 1.1x EBITDA, with little change in 2026."
+      "why": "Total debt was $7,097M at year-end 2025 and essentially unchanged at $7,093M (~23% of book capitalization, 1.1x LTM EBITDA) as of October 3, 2026, consistent with management's commitment to strong investment-grade ratings (A-/A-/A3)."
      },
-     "margin_position": "The 2025 operating margin of 8.43% is mid-cycle. It is far below the 2021-2022 peak of about 25%. The 2026 margin is running at about 15%, well above Nucor's own long-run median, on higher steel prices, record shipments and fewer imports under tariffs and trade cases. The 9M 2026 figures also include a $130M cost refund and a $61M Helion gain, neither of which recurs.",
+     "margin_position": "Operating margin fell to a cyclical trough-to-mid level of 8.43% in base year 2025, then surged sharply in 2026 (9M pre-tax margin ~14.7% before gross interest, or ~14.1% excluding $191M of Q2 one-offs) on higher steel prices, record mill shipments, and Section 232 import restrictions.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The 2025 effective rate was 20.64% and the 9M 2026 rate is about 21% (965 on 4,588 pretax), both ordinary U.S. rates."
+      "why": "Nucor's effective tax rate has been stable near 20-21% (20.09% in 2024, 20.64% in 2025, and 21.0% in 9M 2026), and the enactment of the OBBBA had an immaterial impact."
      },
-     "why": "2025 earnings were depressed by steel products margin compression and $496M of start-up costs, and they sit well below the 2026 run-rate. Revenue is on track for roughly $42B in FY2026 against $32.5B in 2025, so the base year understates the current level. The 2026 level is cyclically high and depends on tariff support, so I fade margins from about 15% toward about 10%, well above the pre-2021 history because of mix and capacity changes."
+     "why": "Base year 2025 ($32,494M revenue, 8.43% operating margin) substantially understates Nucor's current 2026 run-rate earnings power and reflects pre-operating start-up drag ($496M) from major growth projects plus weaker steel products margins. Through the first nine months of 2026, revenue rose 26% YoY to $31,142M and Q4 earnings are guided generally in line with or modestly above Q3 ($1,867M pre-tax), putting FY 2026 well above 2025."
     },
-    "value_at_old_defaults": 207.58817991901765,
+    "value_at_old_defaults": 174.74741894648503,
     "values": {
-     "base": 180.31053037489318,
-     "bear": 113.11088034058274,
-     "bull": 280.0566450634228
+     "base": 132.10793091721007,
+     "bear": 84.86538256752239,
+     "bull": 281.9958330153398
     }
    },
    "3000": {
     "adjustments": {
-     "base_year_one_offs": [],
      "capital_events": {
       "excess_cash_after": 1746000000.0,
       "excess_cash_before": 2699000000.0,
@@ -385,18 +507,18 @@
       "flags": [],
       "gross_events": 999000000.0,
       "interim_end": "2026-10-03",
-      "market_cap": 55657933593.0,
+      "market_cap": 57075085446.0,
       "net_effect_on_excess_cash": -953000000.0,
       "shares": {
        "after": 224944177.0,
        "before": 231000000.0,
        "change": -6055823.0,
        "explained_range": [
-        -7735521.157499091,
-        -1933880.2893747727
+        -7543451.700626651,
+        -1885862.9251566627
        ],
        "interim": 224944177.0,
-       "price_used": 247.43,
+       "price_used": 253.73,
        "replaced": true,
        "source": "xbrl"
       },
@@ -413,115 +535,183 @@
      "k0_after": 650180874.5431182,
      "k0_before": 650180874.5431182,
      "k0_interest": 170000000.0,
-     "one_offs_charge": 0,
-     "one_offs_gain": 0,
+     "non_operating": {
+      "flags": [],
+      "items": [],
+      "k_other0": 109723563.45381522,
+      "k_recur": 109723563.45381522,
+      "mode": "base_year_default",
+      "profile": {
+       "flagged": false,
+       "flips": false,
+       "high": 361553743.99999976,
+       "impact_median_prior": 0.0063276589759070564,
+       "impact_zero": 0.016409187262600818,
+       "k_other0": 109723563.45381522,
+       "low": 1178559.836653388,
+       "mad_prior": 102265697.88167344,
+       "median": 109723563.45381522,
+       "median_prior": 152034817.5120483,
+       "op": null,
+       "price": 253.73,
+       "same_sign": true,
+       "short": false,
+       "sign_changes": 0,
+       "spike": false,
+       "trend": false,
+       "value_basis": "record_neutral",
+       "years": 5
+      },
+      "unused_answer": null,
+      "value_affine": true,
+      "value_slope": -3.931581848751617e-08
+     },
+     "nonop_taken_out": 0.0,
      "stamps": [
       "acquisitions_paid_not_filed_taken_as_0",
       "special_distributions_not_filed_taken_as_0",
       "shares_from_latest_interim"
      ],
+     "w_after": 0.16156828953037483,
+     "w_before": 0.16156828953037483,
      "x0_after": 1858499757.6639893,
      "x0_before": 1858499757.6639893
     },
-    "confidence": "low",
+    "confidence": "medium",
     "diagnostics": {
-     "da_rule": "pooled",
+     "da_rule": "vintages",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 40223132963.66542,
-     "seam_ratio": 1.015470403604576,
-     "tv_share": 0.39495431817918186,
-     "wedge_rate_5": 0.012249305628293053
+     "equity_value": 27904216155.790085,
+     "seam_ratio": 1.0411933813623142,
+     "tv_share": 0.3847280610789634,
+     "wedge_rate_5": 0.012539868908330887
     },
     "flags": [
-     "base_year_not_representative",
-     "confidence_low",
-     "quotes_verified: 12 of 12",
+     "quotes_verified: 17 of 18",
      "acquisitions_paid_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
      "shares_from_latest_interim"
     ],
     "inputs": {
-     "capex_to_revenue": 0.058,
-     "fade_years": 10,
-     "long_run_op_margin": 0.11,
+     "capex_to_revenue": 0.065,
+     "fade_years": 8,
+     "long_run_op_margin": 0.105,
      "op_margin": [
-      0.153,
-      0.15,
+      0.155,
       0.135,
-      0.125,
-      0.118
+      0.12,
+      0.112,
+      0.108
      ],
-     "return_on_new_investment_long_run": 0.1,
+     "return_on_new_investment_long_run": 0.115,
      "rev_growth": [
-      0.3,
-      0.06,
+      0.28,
+      0.04,
       0.03,
-      0.03,
-      0.03
+      0.035,
+      0.035
      ],
      "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "year 1 growth 0.2554 and margin 0.1360, margin 0.1360 (persist), growth 0.0375, terminal RONIC 0.0802 (equity return r 0.0930), F 10",
+    "old_defaults_inputs": "year 1 growth 0.2554 and margin 0.1360, margin 0.1360 (persist), growth 0.0375, terminal RONIC 0.0946 (equity return r 0.1104), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 0,
      "kept": 70
     },
     "ranges": {
      "long_run_op_margin": [
-      0.085,
-      0.13
+      0.075,
+      0.135
      ],
      "rev_growth_y3": [
-      -0.04,
-      0.08
+      -0.03,
+      0.085
      ],
      "terminal_growth": [
-      0.025,
-      0.04
+      0.015,
+      0.042
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 1.0640366750550494,
+      "beta_se": 0.04707855344609712,
+      "beta_used": 1.0602510571716628,
+      "beta_used_unclamped": 1.0602510571716628,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.8894500000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "NUE",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9783166849234458,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.11037820962971234,
+     "loading_adjusted": 0.8894500000000001,
+     "rf": 0.0499,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.1303427012727253,
+     "ke_low": 0.09041371798669938,
+     "values_high": {
+      "base": 119.6444644991951,
+      "bear": 87.07931460029889,
+      "bull": 176.13598701794757
+     },
+     "values_low": {
+      "base": 187.65576504480043,
+      "bear": 113.55294544614638,
+      "bull": 336.1629367121316
+     }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
-        "id": "F3",
-        "quote": "Capital expenditures | (1,861) | (2,620)"
+        "id": "REC",
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0704; depreciation (without amortization of acquired intangibles) / revenue 0.0274."
        },
        {
-        "id": "REC",
-        "quote": "Pooled over those years: capital expenditure / revenue 0.0704"
+        "id": "F3",
+        "quote": "Capital expenditures | (1,861) | (2,620)"
        }
       ],
-      "quotes_given": 2,
-      "why": "Nine-month 2026 capex of $1,861M annualizes to about $2.5B, or about 6% of expected revenue. That is below the 10% of 2024-2025 as the West Virginia build ends, but above the older 4-5% because of ongoing growth and maintenance projects."
+      "quotes_given": 3,
+      "why": "No capitalized software, contract-cost, or right-of-use lease addition lines appear on the cash flow statement. Capital spending peaked above 10% of revenue in 2024-2025 during West Virginia construction and dropped to 5.98% in 9M 2026 ($1,861M on $31,142M); holding 6.5% reflects ongoing maintenance plus selective growth projects such as the $165M Indiana/Alabama towers expansion, just below the 5-year pooled rate of 7.04%."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P6",
-        "quote": "Intentional, multi-phased ramp to full run-rate; building to 50% utilization run rate by YE 2027"
-       },
-       {
-        "id": "P3",
-        "quote": "Our highly variable, low-cost structure, combined with our financial strength and liquidity, have allowed us to successfully navigate cyclical steel industry market conditions in the past."
+        "id": "P2",
+        "quote": "Our industry is cyclical and both recessions and prolonged periods of slow economic growth may negatively affect our business, results of operations, financial condition and cash flows."
        }
       ],
-      "quotes_given": 2,
-      "why": "Margins are above the company's median and the base rate says an above-median margin in a cyclical business closes only part of the gap over 5 to 10 years, so I use a 10-year fade. The new mills ramp slowly, with West Virginia at about 50% utilization by end-2027 and expanding through 2028, so the shift to the long-run margin is gradual rather than abrupt."
+      "quotes_given": 1,
+      "why": "An 8-year fade after Year 5 reflects the gradual competitive and cyclical convergence of a low-cost domestic EAF leader with strong customer relationships and newly commissioned assets toward long-run equilibrium margins and growth."
      },
      "long_run_op_margin": {
       "quotes": [
        {
-        "id": "P2",
-        "quote": "Our industry is cyclical and both recessions and prolonged periods of slow economic growth may negatively affect our business, results of operations, financial condition and cash flows."
+        "id": "REC",
+        "quote": "2025-12-31 | $32,494.0 million | 0.0573 | 0.0843"
        },
        {
         "id": "REC",
-        "quote": "2024-12-31 | $30,734.0 million | -0.1147 | 0.1018"
+        "quote": "2021-12-31 | $36,483.9 million | 0.8115 | 0.2567"
+       },
+       {
+        "id": "P2",
+        "quote": "The Organisation for Economic Co-operation and Development (the \u201cOECD\u201d) has estimated global steel production overcapacity to be approximately 704 million net tons in 2025."
        }
       ],
-      "quotes_given": 2,
-      "why": "Nucor's history is cyclical, with a median margin near 8.4% and 18-26% in 2021-2023. The base rate says an above-median margin keeps about half its gap, which implies roughly 12%. I take 11% because the 2026 peak leans on tariff support that the 10-K says may not last. Nucor's higher-value products and EAF flexibility support a margin above the old median."
+      "quotes_given": 3,
+      "why": "A 10.5% long-run margin sits above FY2025's 8.43% and the 2009-2025 median (8.43%) to reflect higher-value Expand Beyond mix, 100% EAF flexibility, and lower start-up cost drag once major projects mature, while staying well below the post-COVID 2021-2023 peak (18.8%-25.7%) given severe global steel overcapacity."
      },
      "op_margin": {
       "quotes": [
@@ -530,117 +720,142 @@
         "quote": "Earnings before income taxes and noncontrolling interests | 1,867 | 883 | 4,588 | 2,067"
        },
        {
-        "id": "REC",
-        "quote": "2025-12-31 | $32,494.0 million | 0.0573 | 0.0843"
+        "id": "P4",
+        "quote": "Steel mills segment earnings in the first nine months of 2026 also included a reduction to cost of products sold of $130 million in the second quarter related to cash refunds associated with prior periods\u2019 raw materials procurement costs."
+       },
+       {
+        "id": "P4",
+        "quote": "Included in the first nine months of 2026 earnings was a non-cash benefit of $61 million, recognized in the second quarter, related to the increase in the value of our investment in Helion, a fusion energy company"
        }
       ],
-      "quotes_given": 2,
-      "why": "Pre-tax earnings plus interest were about 14.9% of nine-month sales and 16.7% in Q3, which gives roughly 15.3% for 2026 including a seasonally softer Q4. I fade the margin toward the long-run level over years 2 to 5 as price momentum, tariff support and the one-off refund benefit normalize, with West Virginia start-up costs a partial drag."
+      "quotes_given": 3,
+      "why": "Year 1 reflects 9M 2026 pretax income of $4,588M plus net interest of $38M on $31,142M revenue (14.85%) and a stronger Q4 run rate (~16.7% in Q3), yielding ~15.5% for FY2026 even after stripping out Q2 one-offs. Margins then step down toward 10.8% by Year 5 as metal margins normalize against rising imports and global overcapacity, partially offset by West Virginia ramping past start-up costs."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0802."
+        "quote": "Base year: return on tangible capital 0.1272; tax rate 0.2064; total debt $7,097.0 million; cash counted as excess $2,699.0 million; net debt (debt less that cash) $4,398.0 million."
+       },
+       {
+        "id": "REC",
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0946."
+       },
+       {
+        "id": "P3",
+        "quote": "Pre-operating and start-up costs of new facilities decreased to approximately $496 million in 2025 as compared to approximately $594 million in 2024."
        }
       ],
-      "quotes_given": 1,
-      "why": "The base-year return on tangible capital of 12.7% reflects a weak year, and the 2026 return is higher. Steel is capital intensive and subject to import competition, so I assume new investment earns a return above the 8.0% no-value-added threshold but well below peak returns."
+      "quotes_given": 3,
+      "why": "Nucor generated a 12.72% return on tangible capital even in a softer FY2025 burdened by $496M of pre-operating and start-up costs. Long-run return on new investment of 11.5% assumes disciplined incremental returns about 200 bps above the 9.46% zero-value hurdle, tempered by cyclicality and global excess capacity."
      },
      "rev_growth": {
       "quotes": [
        {
-        "id": "P4",
-        "quote": "Net sales for the first nine months of 2026 increased 26% from the first nine months of 2025."
+        "id": "F2",
+        "quote": "Net sales | $ 11,249 | $ 8,521 | $ 31,142 | $ 24,807"
        },
        {
         "id": "P6",
         "quote": "We expect earnings in the fourth quarter of 2026 to be generally in-line with or modestly higher than the third quarter."
+       },
+       {
+        "id": "P6",
+        "quote": "Intentional, multi-phased ramp to full run-rate; building to 50% utilization run rate by YE 2027"
        }
       ],
-      "quotes_given": 2,
-      "why": "Year 1 is fiscal 2026. Nine-month sales are up 26% and Q3 ran at a $45B annualized rate, so full-year growth is about 30%. In 2027 I expect only the carry-over of higher pricing, about 6%. Growth then slows to about 3% because the steel mills segment is already running at 89% utilization, imports are taking share, and the West Virginia mill adds capacity only slowly."
+      "quotes_given": 3,
+      "why": "Year 1 (FY2026) is largely visible at +28% given 9M 2026 net sales of $31,142M (up 25.5% YoY) and Q4 guidance for earnings in line with or modestly above Q3. Years 2-5 moderate to 3%-4% as the 3-million-ton West Virginia sheet mill and towers expansions ramp volumes while steel pricing normalizes from elevated 2026 levels."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Cost of equity r 0.0930; long-run nominal growth anchor g_anchor 0.0375."
+        "quote": "Cost of equity r 0.1104; long-run nominal growth anchor g_anchor 0.0375."
+       },
+       {
+        "id": "P2",
+        "quote": "As a result, the OECD projects that excess global steel capacity could increase nearly 20% to an estimated 795 million net tons by 2027."
        }
       ],
-      "quotes_given": 1,
-      "why": "A mature, cyclical US steel producer should grow roughly with nominal GDP or a little less. I set growth slightly below the 3.75% anchor."
+      "quotes_given": 2,
+      "why": "Steel is a mature, cyclical North American industrial business, so terminal growth of 3.0% is set modestly below the 3.75% nominal growth anchor, balancing reshoring, utility, and data-center steel demand against global overcapacity and material substitution risks."
      }
     },
     "risks": [
      {
-      "bear_value": 0.08,
+      "bear_value": 0.065,
       "input_hit": "long_run_op_margin",
-      "risk": "Section 232 tariffs and trade enforcement weaken, and imports plus global overcapacity push US steel prices and metal margins back toward the historical median."
+      "risk": "Section 232 tariffs are relaxed, repealed, or circumvented, allowing surging imports from global excess capacity (704M-795M net tons) to depress U.S. realized steel prices and metal margins (import share already rose from ~14% in Q4 2025 to ~17% in Q3 2026)."
      },
      {
-      "bear_value": -0.05,
+      "bear_value": -0.08,
       "input_hit": "rev_growth",
-      "risk": "Nonresidential construction slows and steel price momentum reverses, so revenue falls in the middle years."
+      "risk": "A U.S. recession or slowdown in nonresidential construction and industrial capex reverses volume and pricing gains simultaneously."
      },
      {
       "bear_value": 0.08,
-      "input_hit": "return_on_new_investment_long_run",
-      "risk": "The West Virginia sheet mill ramps late or under-earns, and start-up costs persist, so new investment returns stay near the break-even level."
+      "input_hit": "op_margin",
+      "risk": "Scrap, electricity, and natural gas cost inflation outpaces lagged contract price resets in sheet steel and fixed-price bids in steel products."
+     },
+     {
+      "bear_value": 0.095,
+      "input_hit": "capex_to_revenue",
+      "risk": "Slower ramp or higher ongoing costs at the West Virginia sheet mill and other greenfield expansions extend pre-operating losses and keep capital intensity elevated."
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.085,
+      "long_run_op_margin": 0.075,
       "rev_growth": [
-       0.22999999999999998,
-       -0.010000000000000009,
-       -0.04000000000000001,
-       -0.04000000000000001,
-       -0.04000000000000001
+       0.22000000000000003,
+       -0.019999999999999997,
+       -0.03,
+       -0.024999999999999994,
+       -0.024999999999999994
       ],
-      "terminal_growth": 0.025
+      "terminal_growth": 0.015
      },
      "bull": {
-      "long_run_op_margin": 0.13,
+      "long_run_op_margin": 0.135,
       "rev_growth": [
-       0.35,
-       0.11,
-       0.08,
-       0.08,
-       0.08
+       0.335,
+       0.095,
+       0.085,
+       0.09000000000000001,
+       0.09000000000000001
       ],
-      "terminal_growth": 0.04
+      "terminal_growth": 0.042
      }
     },
     "situation": {
-     "base_year_representative": "no",
+     "base_year_representative": "unclear",
      "cyclical": "yes",
      "debt_level_representative": {
       "answer": "yes",
-      "why": "Total debt of $7,097M at year-end 2025 is almost unchanged at $7,093M in October 2026, which is about 1.1x EBITDA and 23% of book capitalization."
+      "why": "Total debt has held nearly flat at about $7.1 billion (1.1x LTM EBITDA and 23% of book capitalization as of October 3, 2026), aligned with management's commitment to strong investment-grade ratings (A-/A-/A3)."
      },
-     "margin_position": "The 2025 operating margin of 0.0843 equals Nucor's own 2009-2025 median, but 2026 is running far higher. Third-quarter pre-tax earnings were $1,867M on $11,249M of sales, after a 19% rise in price per ton and record shipments. Margins are therefore above the long-run median and likely near a cyclical high supported by tariffs.",
+     "margin_position": "FY2025 base-year operating margin of 8.43% sits near Nucor's long-run historical median and was depressed by softer steel products pricing and $496M of pre-operating and start-up costs, whereas 9M 2026 operating margin jumped sharply to ~15% on stronger steel mill utilization (89%), higher realized prices (+19% YoY in Q3), and reinstated Section 232 tariffs.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The 2025 rate of 0.2064 is close to the 2026 nine-month rate of about 21% (965 of 4,588), and the OBBBA had an immaterial effect."
+      "why": "Nucor's effective tax rate has remained steady around 20% to 21% across 2024 (20.09%), 2025 (20.64%), and 9M 2026 (21.03%), and the OBBBA impact was immaterial."
      },
-     "why": "Year 1 is fiscal 2026, so the base year 2025 is a weak steel-products year (net earnings $1.74B versus $2.03B in 2024) and understates current earnings power. Nine-month 2026 sales are up 26%, pre-tax earnings are $4,588M versus $2,067M, and management guides Q4 earnings to be in line with or modestly above Q3. Part of 2026 is one-off: the $130M raw-material refund and the $61M Helion gain, both in Q2."
+     "why": "FY2025 operating margin of 8.43% matches the 2009-2025 median but excludes the sharp 2026 upcycle driven by Section 232 trade protection, higher utilization (89% in 9M 2026 vs 83% in 2025), and surging data-center and infrastructure demand. Conversely, 2026 profitability is boosted by strong metal margins plus $191M of non-recurring items ($130M raw-material cash refunds and a $61M Helion valuation gain), while global overcapacity of 704 million net tons remains an overhang."
     },
-    "value_at_old_defaults": 207.58817991901765,
+    "value_at_old_defaults": 174.74741894648503,
     "values": {
-     "base": 201.30419231682953,
-     "bear": 118.0233062642469,
-     "bull": 321.65175170080977
+     "base": 145.10925652637022,
+     "bear": 97.76556070605936,
+     "bull": 231.89842608585906
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": 207.58817991901765,
-  "value_at_old_defaults_quoted": 207.58817991901765,
-  "version": "decided.v3.1 2026-11-20 WO_NC10a"
+  "value_at_old_defaults": 174.74741894648503,
+  "value_at_old_defaults_quoted": 174.74741894648503,
+  "version": "decided.v3.8.5 2026-12-21 G2"
  },
- "equity_value": 42921004863.4864,
+ "equity_value": 31179196039.875454,
  "family": "commodity",
  "far_from_price": false,
  "filed_shares": 224944177.0,
@@ -650,9 +865,9 @@
   "The carbon capture and storage facility with ExxonMobil, tied to the Louisiana DRI plant, began operating in the third quarter."
  ],
  "in_code_book": false,
- "ke": 0.09296288342883824,
+ "ke": 0.11037820962971234,
  "market_cap_at_publish": 59983614776,
- "model": "claude-sonnet-5-5",
+ "model": "gemini-helium-medium",
  "news": [
   {
    "day": "2026-12-17",
@@ -880,16 +1095,25 @@
  "pending_offer": null,
  "price_at_publish": 266.66,
  "qwen_book": null,
- "rate_band_verdicts": null,
+ "rate_band_verdicts": {
+  "high": "AVOID",
+  "low": "AVOID"
+ },
+ "reading": {
+  "date": "2026-11-21T13:19:59Z",
+  "model": "gemini-4-hydrogen-high via agy",
+  "reused": true,
+  "run_dir": "cache/m3m/runs/NUE_20261121T131959Z_42981e5e2581_1"
+ },
  "release_truncated": [],
- "screener_commit": "1c6396ca5d60cb0d335576b3f6eb8abbb9c871dd",
+ "screener_commit": "ac08cc60ee0f634fcaa9e9d77ea3446989d68b1e",
  "seed_base": {
-  "1000": 180.31053037489318,
-  "3000": 201.30419231682953
+  "1000": 132.10793091721007,
+  "3000": 145.10925652637022
  },
  "seeds_agree": true,
  "share_unit_note": null,
- "source": "on request (operator)",
+ "source": "on request (method_changed)",
  "tasks": {
   "business_model": [
    {
@@ -1743,18 +1967,18 @@
  },
  "ticker": "NUE",
  "under_review": null,
- "upside": -0.2844545127237066,
+ "upside": -0.4802047833177513,
  "valuation": null,
- "value_base": 190.80736134586135,
- "value_bear": 115.56709330241482,
- "value_bull": 300.8541983821163,
+ "value_base": 138.60859372179016,
+ "value_bear": 91.31547163679087,
+ "value_bull": 256.94712955059947,
  "value_per_filed_share": {
-  "base": 190.80736134586135,
-  "bear": 115.56709330241482,
-  "bull": 300.8541983821163
+  "base": 138.60859372179016,
+  "bear": 91.31547163679087,
+  "bull": 256.94712955059947
  },
  "valued": true,
  "verdict": "AVOID",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return -10.1 points a year against the required return over 3 years"
+ "verdict_depends_on_rate": false,
+ "verdict_reason": "expected return -18.1 points a year against the required return over 3 years"
 }
