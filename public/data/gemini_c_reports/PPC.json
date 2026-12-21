@@ -1,42 +1,79 @@
 {
- "alpha_pts": 28.941409055698454,
+ "alpha_pts": 29.86718139058461,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-10-29T01:16:53.000Z",
   "accepted_utc": "2026-10-29T05:16:53Z",
   "accession": "0000802481-26-000081",
-  "decision_time": "2026-12-08T00:43:43Z",
+  "decision_time": "2026-12-21T05:58:38Z",
   "form": "10-Q",
   "period": "2026-09-27"
  },
  "claims": 58,
  "claims_supported": 55,
- "date": "2026-12-08T00:43:43Z",
+ "date": "2026-12-21T05:58:38Z",
  "decided": {
   "flags": [
+   "run 1000: growth_outside_filed_record: rev_growth.y1 -0.0120 (filed -0.0061 to 0.2221)",
    "run 1000: base_year_not_representative",
-   "run 1000: confidence_low",
-   "run 1000: quotes_verified: 13 of 14",
+   "run 1000: quotes_verified: 15 of 15",
    "run 1000: buybacks_paid_not_filed_taken_as_0",
    "run 1000: shares_issued_proceeds_not_filed_taken_as_0",
    "run 1000: special_distributions_not_filed_taken_as_0",
    "run 1000: disposals_received_not_filed_taken_as_0",
+   "run 3000: growth_outside_filed_record: rev_growth.y1 -0.0150 (filed -0.0061 to 0.2221)",
    "run 3000: base_year_not_representative",
-   "run 3000: confidence_low",
-   "run 3000: quotes_verified: 11 of 11",
+   "run 3000: quotes_verified: 16 of 16",
    "run 3000: buybacks_paid_not_filed_taken_as_0",
    "run 3000: shares_issued_proceeds_not_filed_taken_as_0",
    "run 3000: special_distributions_not_filed_taken_as_0",
    "run 3000: disposals_received_not_filed_taken_as_0"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "year 1 growth -0.0120 and margin 0.0304, margin 0.0773 (persist), growth 0.0375, terminal RONIC 0.0607 (equity return r 0.0765), F 10",
-  "run_gap": 0.042594102747197486,
+  "old_defaults_inputs": "year 1 growth -0.0120 and margin 0.0304, margin 0.0773 (persist), growth 0.0375, terminal RONIC 0.0618 (equity return r 0.0784), F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 0.041735968670508584,
+    "beta_se": 0.04982613763394731,
+    "beta_used": 0.5,
+    "beta_used_unclamped": 0.05414024502658659,
+    "days": 1260,
+    "first_day": "2021-12-13",
+    "last_day": "2026-12-18",
+    "sector_loading": 0.55378,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "PPC",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.975774981061939,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.07842070234716138,
+   "loading_adjusted": 0.55378,
+   "rf": 0.0499,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.09838519399017434,
+   "ke_low": 0.058456210704148415,
+   "values_high": {
+    "base": 41.827888447586275,
+    "bear": 27.11949931792051,
+    "bull": 64.55149180904998
+   },
+   "values_low": {
+    "base": 95.23600741540241,
+    "bear": 47.16593034401059,
+    "bull": 203.66842854096814
+   }
+  },
+  "run_gap": 0.047183874461325936,
   "runs": {
    "1000": {
     "adjustments": {
-     "base_year_one_offs": [],
      "capital_events": {
       "excess_cash_after": 637162000.0,
       "excess_cash_before": 640235000.0,
@@ -72,7 +109,7 @@
       "flags": [],
       "gross_events": 3073000.0,
       "interim_end": "2026-09-27",
-      "market_cap": 7200507243.0,
+      "market_cap": 6740951028.0,
       "net_effect_on_excess_cash": -3073000.0,
       "shares": {
        "after": 238449000.0,
@@ -95,8 +132,90 @@
      "k0_after": 138841895.972229,
      "k0_before": 138841895.972229,
      "k0_interest": 161388000.0,
-     "one_offs_charge": 0,
-     "one_offs_gain": 0,
+     "non_operating": {
+      "flags": [],
+      "items": [],
+      "k_other0": -23911880.669354856,
+      "k_recur": -23911880.669354856,
+      "mode": "base_year_default",
+      "profile": {
+       "flagged": false,
+       "flips": false,
+       "high": 34177064.423387215,
+       "impact_median_prior": 0.01676631334807855,
+       "impact_zero": 0.017200625880091396,
+       "k_other0": -23911880.669354856,
+       "low": -26812744.824,
+       "mad_prior": 16866881.5418,
+       "median": -8128559.13760002,
+       "median_prior": -603770.4390000096,
+       "op": {
+        "base_only": false,
+        "excess0": -31354000.0,
+        "gp_above_sga": true,
+        "k_cost": false,
+        "k_offsets": false,
+        "leak": false,
+        "n_material": 0,
+        "n_years": 5,
+        "tripped": false,
+        "years": {
+         "2021-12-26": {
+          "excess": -5802000.0,
+          "gp": 1365827000.0,
+          "material": false,
+          "oi": 211164000.0,
+          "revenue": 14777458000.0,
+          "sga": 1148861000.0
+         },
+         "2022-12-25": {
+          "excess": -30466000.0,
+          "gp": 1811803000.0,
+          "material": false,
+          "oi": 1176595000.0,
+          "revenue": 17468377000.0,
+          "sga": 604742000.0
+         },
+         "2023-12-31": {
+          "excess": -44345000.0,
+          "gp": 1118401000.0,
+          "material": false,
+          "oi": 522286000.0,
+          "revenue": 17362217000.0,
+          "sga": 551770000.0
+         },
+         "2024-12-29": {
+          "excess": -93388000.0,
+          "gp": 2312767000.0,
+          "material": false,
+          "oi": 1506069000.0,
+          "revenue": 17878291000.0,
+          "sga": 713310000.0
+         },
+         "2025-12-28": {
+          "excess": -31354000.0,
+          "gp": 2358143000.0,
+          "material": false,
+          "oi": 1613539000.0,
+          "revenue": 18497553000.0,
+          "sga": 713250000.0
+         }
+        }
+       },
+       "price": 28.31,
+       "same_sign": false,
+       "short": false,
+       "sign_changes": 4,
+       "spike": false,
+       "trend": false,
+       "value_basis": "record_neutral",
+       "years": 5
+      },
+      "unused_answer": null,
+      "value_affine": true,
+      "value_slope": -5.525493091222488e-08
+     },
+     "nonop_taken_out": 0.0,
      "stamps": [
       "buybacks_paid_not_filed_taken_as_0",
       "shares_issued_proceeds_not_filed_taken_as_0",
@@ -108,19 +227,19 @@
      "x0_after": 1087441220.0702343,
      "x0_before": 1087441220.0702343
     },
-    "confidence": "low",
+    "confidence": "medium",
     "diagnostics": {
      "da_rule": "pooled",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 12343610837.28617,
-     "seam_ratio": 1.0307024138781826,
-     "tv_share": 0.599330426354386,
-     "wedge_rate_5": 0.007869535712234692
+     "equity_value": 12506421342.428612,
+     "seam_ratio": 1.033550757269016,
+     "tv_share": 0.6163961212115818,
+     "wedge_rate_5": 0.007552640628662222
     },
     "flags": [
+     "growth_outside_filed_record: rev_growth.y1 -0.0120 (filed -0.0061 to 0.2221)",
      "base_year_not_representative",
-     "confidence_low",
-     "quotes_verified: 13 of 14",
+     "quotes_verified: 15 of 15",
      "buybacks_paid_not_filed_taken_as_0",
      "shares_issued_proceeds_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
@@ -128,82 +247,124 @@
     ],
     "inputs": {
      "capex_to_revenue": 0.038,
-     "fade_years": 8,
-     "long_run_op_margin": 0.06,
+     "fade_years": 7,
+     "long_run_op_margin": 0.062,
      "op_margin": [
-      0.034,
-      0.05,
-      0.06,
-      0.063,
-      0.062
+      0.032,
+      0.052,
+      0.062,
+      0.064,
+      0.064
      ],
-     "return_on_new_investment_long_run": 0.15,
+     "return_on_new_investment_long_run": 0.14,
      "rev_growth": [
-      -0.005,
+      -0.012,
+      0.045,
       0.04,
-      0.035,
-      0.03,
-      0.03
+      0.038,
+      0.036
      ],
      "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "year 1 growth -0.0120 and margin 0.0304, margin 0.0773 (persist), growth 0.0375, terminal RONIC 0.0607 (equity return r 0.0765), F 10",
+    "old_defaults_inputs": "year 1 growth -0.0120 and margin 0.0304, margin 0.0773 (persist), growth 0.0375, terminal RONIC 0.0618 (equity return r 0.0784), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 3,
      "kept": 55
     },
     "ranges": {
      "long_run_op_margin": [
-      0.05,
-      0.07
+      0.042,
+      0.082
      ],
      "rev_growth_y3": [
       0.015,
-      0.05
+      0.065
      ],
      "terminal_growth": [
-      0.02,
-      0.0375
+      0.018,
+      0.04
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.041735968670508584,
+      "beta_se": 0.04982613763394731,
+      "beta_used": 0.5,
+      "beta_used_unclamped": 0.05414024502658659,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.55378,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "PPC",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.975774981061939,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.07842070234716138,
+     "loading_adjusted": 0.55378,
+     "rf": 0.0499,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.09838519399017434,
+     "ke_low": 0.058456210704148415,
+     "values_high": {
+      "base": 42.39293183376533,
+      "bear": 27.336163750771036,
+      "bull": 65.75361746419898
+     },
+     "values_low": {
+      "base": 99.56015195878751,
+      "bear": 48.388731697601926,
+      "bull": 217.27380474397327
+     }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
+        "id": "REC",
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0303; depreciation (without amortization of acquired intangibles) / revenue 0.0225."
+       },
+       {
         "id": "F3",
         "quote": "Acquisitions of property, plant and equipment | (682,072) | (441,146)"
        },
-       {
-        "id": "REC",
-        "quote": "capital expenditure / revenue 0.0303"
-       }
-      ],
-      "quotes_given": 2,
-      "why": "Capex is running well above the 3.0% pooled history (9M 2026 capex of 682M is about 4.9% of sales) because of the new prepared foods plant and the Ellijay and Mexico expansions. I assume it stays elevated through the build and then eases."
-     },
-     "fade_years": {
-      "quotes": [
        {
         "id": "P6",
         "quote": "Construction of the new prepared foods facility in Walker County, Ga., remains on track with commission expected in the second half of 2027."
        }
       ],
+      "quotes_given": 3,
+      "why": "Historical 2021-2025 pooled capex/revenue was 3.03%, rising to 3.88% in 2025 and 4.94% in 9M 2026 ($682.1M / $13,812.1M) due to the Walker County prepared foods facility and Ellijay/Merida expansions. Averaging elevated 2026-2027 spending with post-build normalization supports 3.8% over years 1-5."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "P2",
+        "quote": "Both the chicken and pork industries are highly competitive. In the U.S., Mexico, the U.K., the Republic of Ireland, and continental Europe, we primarily compete with other vertically integrated chicken and pork companies."
+       }
+      ],
       "quotes_given": 1,
-      "why": "Eight years allows the post-peak growth and margin to settle at mid-cycle levels gradually."
+      "why": "Seven years reflects a mature, competitive commodity protein market where excess margins normalize fairly quickly, though vertical integration and branded prepared foods provide moderate durability."
      },
      "long_run_op_margin": {
       "quotes": [
        {
-        "id": "P2",
-        "quote": "Industry cyclicality can affect our earnings, especially due to fluctuations in commodity prices of feed ingredients, chicken and pork."
-       },
-       {
         "id": "REC",
         "quote": "2025-12-28 | $18,497.6 million | 0.0346 | 0.0872"
+       },
+       {
+        "id": "P2",
+        "quote": "Profitability in the chicken and pork industries is materially affected by the commodity prices of feed ingredients and the market prices of chicken and pork, which are determined by supply and demand factors. As a result, the chicken and pork industries are subject to cyclical earnings fluctuations."
        }
       ],
       "quotes_given": 2,
-      "why": "This is a commodity-cyclical business whose margin history has a median of about 6% (2.0% to 14.0% across the last 17 years). A mix shift toward prepared foods and branded products supports the mid-cycle level, but the 2025 peak will not be sustained."
+      "why": "A 6.2% GAAP long-run operating margin sits between PPC's 17-year median (6.05%) and 10-year median (6.40%), well below peak FY2025 (8.72%). It reflects ongoing poultry commodity cyclicality and periodic antitrust/litigation costs, partially offset by gradual mix expansion into branded prepared foods."
      },
      "op_margin": {
       "quotes": [
@@ -221,86 +382,95 @@
        }
       ],
       "quotes_given": 3,
-      "why": "2026 will land near 3.4% after a 3.0% nine-month margin that includes litigation charges. Margin then recovers toward the median as supply and demand rebalance, in line with the cyclical base rate for margins below the median. Recovery is gradual because the 10-Q says rebalancing runs into 2027."
+      "why": "Year 1 (3.2%) anchors on 9M 2026 GAAP operating margin of 3.0% (Q3: 4.1%), weighed down by oversupply, higher grain costs, and $158.9M of litigation settlement accruals plus $25.6M of asset impairment. Margins recover in years 2-3 toward the historical median as industry supply rebalances and prepared foods mix rises, stabilizing at 6.4% in years 4-5."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "return on tangible capital 0.3583"
+        "quote": "Base year: return on tangible capital 0.3583; tax rate 0.2788; total debt $3,094.0 million; cash counted as excess $640.2 million; net debt (debt less that cash) $2,453.8 million."
        },
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value"
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0618."
        }
       ],
       "quotes_given": 2,
-      "why": "The base-year return on tangible capital of 0.3583 reflects a peak year and cannot persist on new plants. Competition and commodity pricing erode returns, so I assume a long-run return above the 0.0607 break-even but far below the base-year return."
+      "why": "Base-year return on tangible capital of 35.83% reflects peak-cycle 2025 profitability rather than steady-state incremental economics. At normalized ~6.2% margins and a heavier capex base, long-run return on new investment settles near 14.0%, comfortably above the 6.18% zero-value threshold due to vertical integration and prepared foods scale."
      },
      "rev_growth": {
       "quotes": [
        {
-        "id": "P6",
-        "quote": "U.S. Prepared Foods accelerated its marketplace momentum as volumes rose over 15% compared to last year."
+        "id": "F2",
+        "quote": "Net sales | $ 4,653,206 | $ 4,759,342 | $ 13,812,069 | $ 13,979,716"
        },
        {
         "id": "P4",
-        "quote": "The transaction is currently expected to close early in 2027"
+        "quote": "The transaction is currently expected to close early in 2027, and therefore had no impact on the Company\u2019s results of operations, financial position, or cash flows for the period presented."
+       },
+       {
+        "id": "P6",
+        "quote": "U.S. Prepared Foods accelerated its marketplace momentum as volumes rose over 15% compared to last year."
        }
       ],
       "quotes_given": 3,
-      "why": "2026 sales are slightly down because lower U.S. prices outweigh volume gains (9M net sales 13,812M against 13,980M). Growth returns to about 3-4% as prepared foods capacity, branded growth and the Walkers pork acquisition add to a flat commodity base. Price recovery is only partial, and pork and Mexico stay weak."
+      "why": "Year 1 (-1.2%) reflects actual 9M 2026 net sales down 1.2% YoY with Q3 down 2.2% amid oversupply. Years 2-3 step up to 4.5% and 4.0% on the expected early-2027 close of Walkers Deli & Sausage, commissioning of the Walker County prepared foods plant in 2H 2027, and strong Just Bare / prepared foods volume momentum, before moderating toward 3.6% in year 5."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Cost of equity r 0.0765; long-run nominal growth anchor g_anchor 0.0375"
+        "quote": "Cost of equity r 0.0784; long-run nominal growth anchor g_anchor 0.0375."
        }
       ],
       "quotes_given": 1,
-      "why": "A mature protein producer growing with population, price inflation and modest mix gains should grow somewhat below the 3.75% anchor."
+      "why": "At 3.0%, perpetual nominal growth sits modestly below the 3.75% anchor, appropriate for a mature $18.5B global protein producer operating primarily in the U.S., U.K./Europe, and Mexico."
      }
     },
     "risks": [
      {
-      "bear_value": 0.045,
+      "bear_value": 0.03,
+      "input_hit": "op_margin",
+      "risk": "Prolonged chicken industry oversupply combined with elevated corn and soybean meal prices keeps spreads compressed past 2027."
+     },
+     {
+      "bear_value": 0.042,
       "input_hit": "long_run_op_margin",
-      "risk": "Chicken oversupply persists and feed costs stay high, so margins do not return to the mid-cycle level"
+      "risk": "Recurring antitrust litigation settlements, DOJ/FTC scrutiny, or adverse rulings permanently depress GAAP margins and cash flow."
      },
      {
-      "bear_value": 0.08,
-      "input_hit": "return_on_new_investment_long_run",
-      "risk": "Heavy plant investment earns poor returns in a commodity market"
+      "bear_value": -0.05,
+      "input_hit": "rev_growth",
+      "risk": "Avian influenza (HPAI) or African swine fever outbreaks trigger flock culls, export bans, and demand shocks."
      },
      {
-      "bear_value": 0.045,
+      "bear_value": 0.05,
       "input_hit": "capex_to_revenue",
-      "risk": "Capex stays elevated with the prepared foods plant and expansions"
+      "risk": "Sustained high capital intensity for environmental compliance, plant upgrades, and expansion keeps capex above normalized levels without proportional returns."
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.05,
+      "long_run_op_margin": 0.042,
       "rev_growth": [
-       -0.025000000000000005,
+       -0.037000000000000005,
        0.019999999999999997,
        0.015,
-       0.009999999999999995,
-       0.009999999999999995
+       0.012999999999999998,
+       0.010999999999999996
       ],
-      "terminal_growth": 0.02
+      "terminal_growth": 0.018
      },
      "bull": {
-      "long_run_op_margin": 0.07,
+      "long_run_op_margin": 0.082,
       "rev_growth": [
-       0.009999999999999998,
-       0.055,
-       0.05,
-       0.045,
-       0.045
+       0.013000000000000001,
+       0.07,
+       0.065,
+       0.063,
+       0.061
       ],
-      "terminal_growth": 0.0375
+      "terminal_growth": 0.04
      }
     },
     "situation": {
@@ -308,40 +478,24 @@
      "cyclical": "yes",
      "debt_level_representative": {
       "answer": "yes",
-      "why": "Debt of about $3.1B in the base year (about $3.4B now) is modest against about $1.4B LTM Adjusted EBITDA, and net leverage of 1.76x is below the 2x to 3x target."
+      "why": "Although gross long-term debt rose from $3,093.1 million to $3,404.7 million in 9M 2026, cash rose similarly so net debt stayed near $2.47 billion, and Q3 2026 net leverage of 1.76x Adjusted EBITDA remains below management's 2x-3x target."
      },
-     "margin_position": "The margin is far below the company's own median. The 2026 nine-month GAAP operating margin is about 3.0%, against 8.7% in 2025 and a median of roughly 6%. Industry chicken supply is outrunning demand and pushing cutout prices down, while feed costs rose. Litigation settlement charges of about $159M in the U.S. also depressed the nine-month margin.",
+     "margin_position": "Base-year 2025 GAAP operating margin (8.72%) was near peak-cycle levels versus the 2009-2025 median of 6.05% and 2021-2025 median of 6.74%, driven by favorable protein spreads and lower feed costs. By 9M 2026, margins compressed sharply to 3.0% (4.1% in Q3 2026) as industry chicken supply grew 2.2% YoY, pressuring commodity prices while feed costs rose and litigation/impairment charges weighed on U.S. GAAP earnings.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "A 27.9% rate is a normal blended U.S. federal, state and foreign rate, and the 2026 nine-month rate (82.9M on 313.9M pretax, about 26%) is similar."
+      "why": "The base-year effective tax rate of 27.88% is broadly consistent with 9M 2026's 26.4% (Q3 2026: 27.4%) effective rate across its U.S., Europe, and Mexico jurisdictions."
      },
-     "why": "FY2025 operating margin of 8.7% was near the top of the company's history, and the 10-Q shows earnings falling sharply in 2026. Nine-month operating income was 420.0M against 1,409.4M a year earlier. The base year is therefore a peak-ish year. Because the current margin is below the median, the base rates say it should be back to the median within about two years, though management says the timing of rebalancing is uncertain and runs into 2027."
+     "why": "FY2025 benefited from elevated chicken margins (8.72% operating margin) and benign grain costs that proved unsustainable as industry supply expanded in 2026. Nine-month 2026 net sales fell 1.2% YoY and GAAP operating income dropped 70.2% YoY to $420.0 million, demonstrating classic poultry-cycle mean reversion. In addition, the company is executing elevated growth capex (Walker County prepared foods plant), pending a U.K. acquisition (Walkers Deli & Sausage), and facing an unsolicited take-private proposal from 82.1% owner JBS."
     },
-    "value_at_old_defaults": 66.98550977849821,
+    "value_at_old_defaults": 65.44083532241449,
     "values": {
-     "base": 58.17484119198551,
-     "bear": 40.38184969506348,
-     "bull": 81.53232582824009
+     "base": 59.15240458651793,
+     "bear": 34.45872512777936,
+     "bull": 101.8690014382939
     }
    },
    "3000": {
     "adjustments": {
-     "base_year_one_offs": [
-      {
-       "amount": 600000.0,
-       "printed": 0.6,
-       "quotes": [
-        {
-         "id": "P3",
-         "quote": "loss on early extinguishment of debt recognized as a component of interest expense of $0.6 million"
-        }
-       ],
-       "quotes_given": 1,
-       "scale": "millions",
-       "sign": "charge",
-       "what": "Loss on early extinguishment of debt in FY2025, recognized in interest expense"
-      }
-     ],
      "capital_events": {
       "excess_cash_after": 637162000.0,
       "excess_cash_before": 640235000.0,
@@ -377,7 +531,7 @@
       "flags": [],
       "gross_events": 3073000.0,
       "interim_end": "2026-09-27",
-      "market_cap": 7200507243.0,
+      "market_cap": 6740951028.0,
       "net_effect_on_excess_cash": -3073000.0,
       "shares": {
        "after": 238449000.0,
@@ -397,14 +551,94 @@
      "cash_not_free": null,
      "excess_cash_after": 637162000.0,
      "excess_cash_before": 640235000.0,
-     "k0_after": 138241895.972229,
+     "k0_after": 138841895.972229,
      "k0_before": 138841895.972229,
      "k0_interest": 161388000.0,
-     "one_offs_charge": 600000.0,
-     "one_offs_gain": 0,
+     "non_operating": {
+      "flags": [],
+      "items": [],
+      "k_other0": -23911880.669354856,
+      "k_recur": -23911880.669354856,
+      "mode": "base_year_default",
+      "profile": {
+       "flagged": false,
+       "flips": false,
+       "high": 34177064.423387215,
+       "impact_median_prior": 0.01676631334807855,
+       "impact_zero": 0.017200625880091396,
+       "k_other0": -23911880.669354856,
+       "low": -26812744.824,
+       "mad_prior": 16866881.5418,
+       "median": -8128559.13760002,
+       "median_prior": -603770.4390000096,
+       "op": {
+        "base_only": false,
+        "excess0": -31354000.0,
+        "gp_above_sga": true,
+        "k_cost": false,
+        "k_offsets": false,
+        "leak": false,
+        "n_material": 0,
+        "n_years": 5,
+        "tripped": false,
+        "years": {
+         "2021-12-26": {
+          "excess": -5802000.0,
+          "gp": 1365827000.0,
+          "material": false,
+          "oi": 211164000.0,
+          "revenue": 14777458000.0,
+          "sga": 1148861000.0
+         },
+         "2022-12-25": {
+          "excess": -30466000.0,
+          "gp": 1811803000.0,
+          "material": false,
+          "oi": 1176595000.0,
+          "revenue": 17468377000.0,
+          "sga": 604742000.0
+         },
+         "2023-12-31": {
+          "excess": -44345000.0,
+          "gp": 1118401000.0,
+          "material": false,
+          "oi": 522286000.0,
+          "revenue": 17362217000.0,
+          "sga": 551770000.0
+         },
+         "2024-12-29": {
+          "excess": -93388000.0,
+          "gp": 2312767000.0,
+          "material": false,
+          "oi": 1506069000.0,
+          "revenue": 17878291000.0,
+          "sga": 713310000.0
+         },
+         "2025-12-28": {
+          "excess": -31354000.0,
+          "gp": 2358143000.0,
+          "material": false,
+          "oi": 1613539000.0,
+          "revenue": 18497553000.0,
+          "sga": 713250000.0
+         }
+        }
+       },
+       "price": 28.31,
+       "same_sign": false,
+       "short": false,
+       "sign_changes": 4,
+       "spike": false,
+       "trend": false,
+       "value_basis": "record_neutral",
+       "years": 5
+      },
+      "unused_answer": null,
+      "value_affine": true,
+      "value_slope": -5.2984385513641746e-08
+     },
+     "nonop_taken_out": 0.0,
      "stamps": [
-      "base_year_one_offs_taken_out_of_k0",
-      "ronic0_not_readjusted",
       "buybacks_paid_not_filed_taken_as_0",
       "shares_issued_proceeds_not_filed_taken_as_0",
       "special_distributions_not_filed_taken_as_0",
@@ -412,91 +646,129 @@
      ],
      "w_after": 0.03826419635072812,
      "w_before": 0.03826419635072812,
-     "x0_after": 1087873940.8988132,
+     "x0_after": 1087441220.0702343,
      "x0_before": 1087441220.0702343
     },
-    "confidence": "low",
+    "confidence": "medium",
     "diagnostics": {
      "da_rule": "pooled",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 12906679881.423775,
-     "seam_ratio": 1.027886042641146,
-     "tv_share": 0.6231783332942755,
-     "wedge_rate_5": 0.007154475549381993
+     "equity_value": 11902646169.11534,
+     "seam_ratio": 1.0274822709406128,
+     "tv_share": 0.6208685757791338,
+     "wedge_rate_5": 0.006552805319059053
     },
     "flags": [
+     "growth_outside_filed_record: rev_growth.y1 -0.0150 (filed -0.0061 to 0.2221)",
      "base_year_not_representative",
-     "confidence_low",
-     "quotes_verified: 11 of 11",
+     "quotes_verified: 16 of 16",
      "buybacks_paid_not_filed_taken_as_0",
      "shares_issued_proceeds_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
      "disposals_received_not_filed_taken_as_0"
     ],
     "inputs": {
-     "capex_to_revenue": 0.037,
-     "fade_years": 7,
-     "long_run_op_margin": 0.065,
+     "capex_to_revenue": 0.036,
+     "fade_years": 6,
+     "long_run_op_margin": 0.062,
      "op_margin": [
-      0.033,
-      0.05,
-      0.06,
+      0.032,
+      0.052,
+      0.062,
       0.064,
-      0.065
+      0.064
      ],
-     "return_on_new_investment_long_run": 0.12,
+     "return_on_new_investment_long_run": 0.14,
      "rev_growth": [
-      -0.003,
+      -0.015,
       0.035,
-      0.03,
-      0.03,
-      0.03
+      0.04,
+      0.035,
+      0.032
      ],
-     "terminal_growth": 0.03
+     "terminal_growth": 0.027
     },
-    "old_defaults_inputs": "year 1 growth -0.0120 and margin 0.0304, margin 0.0773 (persist), growth 0.0375, terminal RONIC 0.0607 (equity return r 0.0765), F 10",
+    "old_defaults_inputs": "year 1 growth -0.0120 and margin 0.0304, margin 0.0773 (persist), growth 0.0375, terminal RONIC 0.0618 (equity return r 0.0784), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 3,
      "kept": 55
     },
     "ranges": {
      "long_run_op_margin": [
-      0.05,
-      0.078
+      0.042,
+      0.082
      ],
      "rev_growth_y3": [
       0.015,
-      0.045
+      0.065
      ],
      "terminal_growth": [
-      0.022,
-      0.037
+      0.015,
+      0.0375
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.041735968670508584,
+      "beta_se": 0.04982613763394731,
+      "beta_used": 0.5,
+      "beta_used_unclamped": 0.05414024502658659,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.55378,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "PPC",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.975774981061939,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.07842070234716138,
+     "loading_adjusted": 0.55378,
+     "rf": 0.0499,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.09838519399017434,
+     "ke_low": 0.058456210704148415,
+     "values_high": {
+      "base": 41.262845061407226,
+      "bear": 26.902834885069986,
+      "bull": 63.34936615390098
+     },
+     "values_low": {
+      "base": 90.91186287201731,
+      "bear": 45.94312899041926,
+      "bull": 190.06305233796303
+     }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
-        "id": "F3",
-        "quote": "Acquisitions of property, plant and equipment | (682,072) | (441,146)"
+        "id": "REC",
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0303; depreciation (without amortization of acquired intangibles) / revenue 0.0225."
        },
        {
-        "id": "REC",
-        "quote": "Pooled over those years: capital expenditure / revenue 0.0303"
+        "id": "F3",
+        "quote": "Acquisitions of property, plant and equipment | (682,072) | (441,146)"
        }
       ],
       "quotes_given": 2,
-      "why": "Capex is running well above the five-year pooled 3.0% (9M 2026 capex of $682M is about 4.9% of sales) because of the Walker County and Ellijay projects. I assume it eases from this peak to about 3.7% on average over years 1 to 5."
+      "why": "Pooled 2021-2025 capex was 3.03% of revenue, but 9M 2026 PP&E additions jumped to $682.1 million (4.94% of $13,812.1M revenue) due to growth projects including Walker County, GA and Ellijay, GA. Blending elevated near-term expansion spending with a return toward ~3.0% maintenance/growth levels over Years 3-5 yields 3.6% of revenue; no separate capitalized software or contract-cost line appears on the cash flow statement, and operating lease ROU additions are not separately disclosed."
      },
      "fade_years": {
       "quotes": [
        {
         "id": "P2",
-        "quote": "Profitability in the chicken and pork industries is materially affected by the commodity prices of feed ingredients and the market prices of chicken and pork"
+        "quote": "Profitability in the chicken and pork industries is materially affected by the commodity prices of feed ingredients and the market prices of chicken and pork, which are determined by supply and demand factors."
        }
       ],
       "quotes_given": 1,
-      "why": "The company is cyclical and is investing in new capacity, so I allow a moderately long fade of 7 years for margin and growth to settle at long-run values."
+      "why": "A 6-year fade reflects the relatively fast mean-reversion of competitive, capital-intensive protein processing markets while allowing time for the Walker County prepared foods facility and Walkers integration to mature."
      },
      "long_run_op_margin": {
       "quotes": [
@@ -505,12 +777,16 @@
         "quote": "2025-12-28 | $18,497.6 million | 0.0346 | 0.0872"
        },
        {
-        "id": "P2",
-        "quote": "the chicken and pork industries are subject to cyclical earnings fluctuations"
+        "id": "REC",
+        "quote": "2019-12-29 | $11,409.2 million | 0.0431 | 0.0605"
+       },
+       {
+        "id": "P6",
+        "quote": "U.S. Prepared Foods accelerated its marketplace momentum as volumes rose over 15% compared to last year. Just Bare\u00ae continues to lead growth in the fully cooked chicken category as retail sales grew by over 25% versus prior year."
        }
       ],
-      "quotes_given": 2,
-      "why": "The five-year median margin is about 6.7% and the 17-year median about 6.1%. A mix shift to prepared and branded products argues against the weakest outcomes, but commodity cyclicality caps the upside. I set 6.5%, between the peak-cycle 8.7% and the trough."
+      "quotes_given": 3,
+      "why": "Across 2009-2025, PPC's median GAAP operating margin was 6.05% (and 6.4% over 2016-2025). Setting the long-run margin at 6.2% sits slightly above the 17-year median to reflect incremental mix shift toward branded prepared foods (such as Just Bare), while remaining well below FY2025's 8.72% peak due to enduring protein and feed commodity cyclicality."
      },
      "op_margin": {
       "quotes": [
@@ -520,121 +796,137 @@
        },
        {
         "id": "P4",
-        "quote": "the timing and pace of supply and demand rebalancing are expected to be the primary factors influencing market conditions through year end and into 2027"
+        "quote": "Market prices for most chicken products during the three months ended September 27, 2026, were below both prior-year levels and the five-year historical average."
+       },
+       {
+        "id": "P4",
+        "quote": "Looking ahead, the timing and pace of supply and demand rebalancing are expected to be the primary factors influencing market conditions through year end and into 2027."
        }
       ],
-      "quotes_given": 2,
-      "why": "Year 1 reflects 9M GAAP operating income of $420M plus an assumed Q4 near $190M, which gives about 3.3%. I assume a partial recovery as supply growth moderates, but only a gradual one because management says rebalancing timing is uncertain and grain prices are higher."
+      "quotes_given": 3,
+      "why": "FY2026 GAAP operating margin is anchored near 3.2%: 9M 2026 delivered 3.04% ($420.0M / $13,812.1M) including $158.9M of litigation settlements, and Q3 2026 standalone was 4.12% ($191.5M / $4,653.2M) without those charges. Consistent with cyclical base rates for below-median margins, profitability recovers toward the 6.0%-6.4% historical mid-cycle range by Years 2-5 as industry supply rebalances and higher-margin prepared foods mix expands."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0607."
+        "quote": "Base year: return on tangible capital 0.3583; tax rate 0.2788; total debt $3,094.0 million; cash counted as excess $640.2 million; net debt (debt less that cash) $2,453.8 million."
+       },
+       {
+        "id": "REC",
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0618."
        }
       ],
-      "quotes_given": 1,
-      "why": "The base-year return on tangible capital of 35.8% is a peak-cycle figure and not a reasonable return on new plants. I use 12%, well above the 6.07% breakeven return but far below the peak, because new prepared-foods capacity should earn a premium to commodity capacity."
+      "quotes_given": 2,
+      "why": "FY2025's 35.83% return on tangible capital was boosted by near-peak 8.72% margins and is not sustainable as a long-run incremental rate while capex rises in 2026-2027. A 14.0% long-run return on new investment remains well above the 6.18% break-even return, crediting PPC's vertical integration and growing branded prepared foods portfolio while recognizing competitive commodity dynamics."
      },
      "rev_growth": {
       "quotes": [
        {
-        "id": "P4",
-        "quote": "Net sales generated in the three months ended September 27, 2026 decreased $106.1 million, or 2.2%"
+        "id": "F2",
+        "quote": "Net sales | $ 4,653,206 | $ 4,759,342 | $ 13,812,069 | $ 13,979,716"
+       },
+       {
+        "id": "P6",
+        "quote": "Construction of the new prepared foods facility in Walker County, Ga., remains on track with commission expected in the second half of 2027."
        },
        {
         "id": "P4",
-        "quote": "The transaction is currently expected to close early in 2027"
+        "quote": "On August 14, 2026, Pilgrim\u2019s Europe agreed to acquire Walkers Deli & Sausage Company (Walkers) from Samworth Brothers, subject to approval by the Competition and Markets Authority (\u201cCMA\u201d) and employee consultation requirements in the U.K.."
        }
       ],
-      "quotes_given": 2,
-      "why": "FY2026 revenue is roughly flat to slightly down because prices are weak (Q3 net sales -2.2%). Growth should return in 2027 on prepared-foods volume, the new Walker County plant, and the Walkers pork acquisition (closing expected early 2027). After that I assume mid-single-digit nominal growth fades to about 3%."
+      "quotes_given": 3,
+      "why": "Nine-month 2026 net sales declined 1.2% YoY ($13,812.1M vs. $13,979.7M) on weaker U.S. chicken pricing, so FY2026 (Year 1) is forecast at -1.5%. Growth rebounds to 3.5% in 2027 and 4.0% in 2028 as the Walker County, GA prepared foods plant commissions in H2 2027, the pending Walkers Deli & Sausage U.K. acquisition closes in early 2027, and branded prepared foods continue growing, before moderating toward 3.2% by Year 5."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Cost of equity r 0.0765; long-run nominal growth anchor g_anchor 0.0375."
+        "quote": "Cost of equity r 0.0784; long-run nominal growth anchor g_anchor 0.0375."
+       },
+       {
+        "id": "P2",
+        "quote": "Profitability in the chicken and pork industries is materially affected by the commodity prices of feed ingredients and the market prices of chicken and pork, which are determined by supply and demand factors."
        }
       ],
-      "quotes_given": 1,
-      "why": "A mature, commodity-linked protein producer should grow around inflation plus modest volume, below the 3.75% anchor. I use 3.0%."
+      "quotes_given": 2,
+      "why": "As a mature global protein producer operating mainly in the U.S., U.K./Europe, and Mexico, long-run organic nominal growth should track population growth, modest per-capita poultry consumption gains, and inflation. At 2.7%, terminal growth sits below the 3.75% nominal growth anchor to reflect mature domestic markets and limited pricing power in commodity fresh meat."
      }
     },
     "risks": [
      {
-      "bear_value": 0.05,
-      "input_hit": "long_run_op_margin",
-      "risk": "Chicken oversupply and high grain prices persist into 2027-28, keeping the margin near trough levels"
-     },
-     {
-      "bear_value": 0.04,
-      "input_hit": "op_margin",
-      "risk": "Slower recovery in the next two years (the Q3 U.S. margin of 3.9% stays depressed)"
-     },
-     {
       "bear_value": 0.035,
-      "input_hit": "op_margin",
-      "risk": "Further antitrust settlements and cash payments, plus the government food-sector antitrust push, reduce earnings and cash"
+      "input_hit": "long_run_op_margin",
+      "risk": "Prolonged U.S. chicken oversupply combined with elevated corn and soybean meal prices compresses margins below mid-cycle levels for longer than expected."
      },
      {
       "bear_value": 0.015,
-      "input_hit": "rev_growth",
-      "risk": "Walkers is blocked by the CMA or the JBS take-private changes the capital structure, removing the expected growth in Europe pork"
+      "input_hit": "op_margin",
+      "risk": "Additional antitrust litigation settlements, DOJ/FTC scrutiny, or avian influenza outbreaks disrupt operations and export demand, depressing near-term earnings."
+     },
+     {
+      "bear_value": 0.048,
+      "input_hit": "capex_to_revenue",
+      "risk": "Cost overruns or sustained high growth capital spending (following 9M 2026's 4.94% capex/sales) keeps capital intensity elevated without proportionate margin expansion."
+     },
+     {
+      "bear_value": 0.09,
+      "input_hit": "return_on_new_investment_long_run",
+      "risk": "Uncertainty over JBS's unsolicited take-private proposal distracts management, adds transaction/litigation costs, or results in unfavorable minority terms."
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.05,
+      "long_run_op_margin": 0.042,
       "rev_growth": [
-       -0.018,
-       0.020000000000000004,
+       -0.04,
+       0.010000000000000002,
        0.015,
-       0.015,
-       0.015
+       0.010000000000000002,
+       0.006999999999999999
       ],
-      "terminal_growth": 0.022
+      "terminal_growth": 0.015
      },
      "bull": {
-      "long_run_op_margin": 0.078,
+      "long_run_op_margin": 0.082,
       "rev_growth": [
-       0.012,
-       0.05,
-       0.045,
-       0.045,
-       0.045
+       0.010000000000000002,
+       0.060000000000000005,
+       0.065,
+       0.060000000000000005,
+       0.057
       ],
-      "terminal_growth": 0.037
+      "terminal_growth": 0.0375
      }
     },
     "situation": {
      "base_year_representative": "no",
      "cyclical": "yes",
      "debt_level_representative": {
-      "answer": "unclear",
-      "why": "Debt of $3.09B at year-end 2025 had already risen to $3.40B by Sep 2026 to fund capex, and the pending Walkers purchase may add more, so the base-year level may understate the debt the company will keep."
+      "answer": "yes",
+      "why": "Net debt of $2,469.8 million at Sep. 27, 2026 is essentially flat with FY2025's $2,453.8 million, and net leverage of 1.76x Adjusted EBITDA sits below management's 2x to 3x target."
      },
-     "margin_position": "The margin is far below its own norm. 2025 operating margin was 8.7%, but the nine months of 2026 ran at 3.0% GAAP. Industry chicken supply grew about 2.2% faster than demand and pushed commodity prices below prior-year and five-year-average levels, while cost of sales rose. The U.S. margin collapsed from 14.2% to 3.9% in Q3. Nine-month GAAP margin also carries $158.9M of litigation settlements and $25.6M of impairment. The company ties recovery to supply and demand rebalancing 'through year end and into 2027'.",
+     "margin_position": "FY2025 GAAP operating margin of 8.72% sat near the top of PPC's 17-year range, but 9M 2026 operating margin fell sharply to 3.04% amid U.S. chicken oversupply, weaker market pricing, elevated Q3 grain costs, and litigation/impairment charges.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The base-year rate of 27.9% is close to the 26.4% implied by 9M 2026 tax of $82.9M on pretax income of $313.9M, so it looks sustainable."
+      "why": "FY2025's 27.88% effective tax rate aligns closely with 9M 2026's 26.42% ($82,919k / $313,906k) and Q3 2026's 27.43% effective rate."
      },
-     "why": "FY2025 was a near-peak year (8.7% margin, $1.6B operating income), and FY2026 is a cyclical trough with one-off litigation and plant-closure charges. Neither is a steady state. The base-rate pattern says a margin below the long-run median is mostly back at the median by about year 2, but ongoing oversupply and higher grain prices make me assume a slower recovery."
+     "why": "Pilgrim's Pride is a vertically integrated, commodity-exposed chicken and pork producer whose margins swing widely with industry supply, protein pricing, and grain feed costs. FY2025 operating margin of 8.72% was well above both the 17-year median (6.05%) and 9M 2026's 3.04% ($420.0 million on $13,812.1 million of sales), which absorbed $158.9 million of litigation settlements, $25.6 million of asset impairments, and $11.5 million of restructuring. Year 1 (FY2026) reflects a cyclical downturn, followed by gradual rebalancing and modest structural support from growing U.S. Prepared Foods."
     },
-    "value_at_old_defaults": 66.98550977849821,
+    "value_at_old_defaults": 65.44083532241449,
     "values": {
-     "base": 60.70666677451904,
-     "bear": 42.05988662177088,
-     "bull": 85.42645629485254
+     "base": 56.42569335465047,
+     "bear": 33.493908698836776,
+     "bull": 95.5878124785031
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": 66.98550977849821,
-  "value_at_old_defaults_quoted": 66.98550977849821,
-  "version": "decided.v3.1 2026-11-20 WO_NC10a"
+  "value_at_old_defaults": 65.44083532241449,
+  "value_at_old_defaults_quoted": 65.44083532241449,
+  "version": "decided.v3.8.5 2026-12-21 G2"
  },
- "equity_value": 14173588346.552523,
+ "equity_value": 13779740937.986834,
  "family": "operating",
  "far_from_price": false,
  "filed_shares": 238449000.0,
@@ -644,9 +936,9 @@
   "An asset impairment of 25,558 (table in thousands) was recorded in the nine months ended September 27, 2026, primarily due to the announced closure of the Chattanooga, TN harvest plant. The LTM reconciliation places it in the quarter-column ended June 28, 2026."
  ],
  "in_code_book": false,
- "ke": 0.0765204472276709,
+ "ke": 0.07842070234716138,
  "market_cap_at_publish": 7098119041,
- "model": "claude-sonnet-5-5",
+ "model": "gemini-helium-medium",
  "news": [
   {
    "day": "2026-12-17",
@@ -664,22 +956,28 @@
   }
  ],
  "no_value_reason": null,
- "pending_offer": {
-  "claim": "JBS, the majority stockholder, submitted an unsolicited proposal to the Board to acquire all shares it does not already own, at a fixed exchange ratio of 2.086 JBS Class A common shares per PPC share. A special committee of independent directors is reviewing it. No agreement has been reached.",
-  "date": "August 18, 2026"
- },
+ "pending_offer": null,
  "price_at_publish": 29.81,
  "qwen_book": null,
- "rate_band_verdicts": null,
+ "rate_band_verdicts": {
+  "high": "BUY",
+  "low": "BUY"
+ },
+ "reading": {
+  "date": "2026-12-08T00:43:43Z",
+  "model": "gemini-4-hydrogen-high via agy",
+  "reused": true,
+  "run_dir": "cache/m3m/runs/PPC_20261208T004343Z_c49d251cb62c_1"
+ },
  "release_truncated": [],
- "screener_commit": "aa13c447fc81aae5a0a01eb1eb360c7e188a8ed9",
+ "screener_commit": "ac08cc60ee0f634fcaa9e9d77ea3446989d68b1e",
  "seed_base": {
-  "1000": 58.17484119198551,
-  "3000": 60.70666677451904
+  "1000": 59.15240458651793,
+  "3000": 56.42569335465047
  },
  "seeds_agree": true,
  "share_unit_note": null,
- "source": "screener list refresh",
+ "source": "on request (method_changed)",
  "tasks": {
   "business_model": [
    {
@@ -1378,18 +1676,18 @@
  },
  "ticker": "PPC",
  "under_review": null,
- "upside": 0.9968090510575198,
+ "upside": 0.9413228854563576,
  "valuation": null,
- "value_base": 59.44075398325228,
- "value_bear": 41.220868158417176,
- "value_bull": 83.47939106154632,
+ "value_base": 57.789048970584204,
+ "value_bear": 33.97631691330807,
+ "value_bull": 98.7284069583985,
  "value_per_filed_share": {
-  "base": 59.44075398325228,
-  "bear": 41.220868158417176,
-  "bull": 83.47939106154632
+  "base": 57.789048970584204,
+  "bear": 33.97631691330807,
+  "bull": 98.7284069583985
  },
  "valued": true,
- "verdict": "NO_CALL",
- "verdict_depends_on_rate": null,
- "verdict_reason": "an offer to acquire the company is announced and pending: the price follows the offer's terms, not the company's standalone value (on the value alone: BUY, expected return +28.9 points a year against the required return over 3 years)"
+ "verdict": "BUY",
+ "verdict_depends_on_rate": false,
+ "verdict_reason": "expected return +29.9 points a year against the required return over 3 years"
 }
