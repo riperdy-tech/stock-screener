@@ -1,11 +1,11 @@
 {
  "count": 296,
- "effort": "medium",
+ "effort": "high",
  "fill_complete": true,
- "generated_at": "2026-12-21T08:12:32Z",
+ "generated_at": "2026-12-21T08:28:04Z",
  "list_covered": 161,
  "list_names": 161,
- "model": "gemini-helium-medium",
+ "model": "glm-5.3-flash",
  "note": "Gemini reading of SEC filings in the place of the local model; values per share from code using Gemini's choices, where both seeds agree. Paper only, not investment advice.",
  "schema": "gemini_c_site_v1",
  "tickers": {
@@ -17181,81 +17181,97 @@
    "verdict_reason": "an offer to acquire the company is announced and pending: the price follows the offer's terms, not the company's standalone value (on the value alone: WATCH, expected return +4.1 points a year against the required return over 3 years; the two runs do not both reach BUY)"
   },
   "RUSHB": {
-   "alpha_pts": -13.292155007918954,
+   "alpha_pts": -8.15210859634894,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-11-06T21:39:28.000Z",
     "accepted_utc": "2026-11-07T02:39:28Z",
     "accession": "0001437749-26-035599",
-    "decision_time": "2026-12-04T00:47:43Z",
+    "decision_time": "2026-12-21T07:10:13Z",
     "form": "10-Q",
     "period": "2026-09-30"
    },
-   "claims": 104,
-   "claims_supported": 91,
-   "date": "2026-12-04T00:47:43Z",
+   "claims": 96,
+   "claims_supported": 85,
+   "date": "2026-12-21T07:10:13Z",
    "decided": {
     "method": "decided.v1",
-    "version": "decided.v3.1 2026-11-20 WO_NC10a"
+    "version": "decided.v3.8.5 2026-12-21 G2"
    },
-   "equity_value": 2751782652.7742,
+   "equity_value": 3218271237.315165,
    "family": "operating",
-   "far_from_price": true,
+   "far_from_price": false,
    "filed_shares": 80726000.0,
    "flags": [
-    "The Board of Directors declared a cash dividend of $0.14 per share of Class A and Class B common stock, to be paid on December 10, 2026, to shareholders of record as of November 11, 2026.",
-    "Rush Enterprises announced that its Board of Directors approved a new stock repurchase program of up to $150 million expiring December 31, 2027, and terminated its prior program effective December 1, 2026, after utilizing $43.5 million through November 30, 2026."
+    "A 25% tariff on certain medium- and heavy-duty commercial vehicles and parts (the Commercial Vehicle Tariffs) has been enacted and applies to commercial vehicles and parts the Company sells.",
+    "On February 17, 2026, the Board declared a cash dividend of $0.19 per share of Class A and Class B common stock, to be paid on March 18, 2026, with estimated total disbursement of approximately $14.6 million.",
+    "The Board declared a three-for-two stock split of Class A and Class B common stock on July 28, 2026, and the Company distributed one additional share for every two shares held on August 31, 2026, effected as a stock dividend."
    ],
    "in_code_book": false,
-   "ke": 0.10499411924235985,
+   "ke": 0.09886939426490927,
    "market_cap_at_publish": 6010054603,
-   "model": "gemini-4-hydrogen-high",
+   "model": "glm-5.3-flash",
    "news_count": 0,
-   "news_read": {
-    "evidence_file": "RUSHB_20261204T004743Z.json",
-    "in_value": {
-     "inputs": [],
-     "runs": 2,
-     "runs_citing": 0,
-     "value_before": 39.72107445957816
-    },
-    "rows": 1,
-    "rows_left_out": 0,
-    "text_from": [
-     "article"
-    ],
-    "warnings": [
-     "f80e7e484562"
-    ]
-   },
    "no_value_reason": null,
    "pending_offer": null,
    "price_at_publish": 51.73,
    "qwen_book": null,
-   "rate_band_verdicts": null,
+   "rate": {
+    "beta": {
+     "beta_own": 0.8520548706090624,
+     "beta_se": 0.048560525239714346,
+     "beta_used": 0.8584885755764553,
+     "beta_used_unclamped": 0.8584885755764553,
+     "days": 1260,
+     "first_day": "2021-12-13",
+     "last_day": "2026-12-18",
+     "sector_loading": 1.13132,
+     "source": "own_vasicek",
+     "tau2": 0.1,
+     "ticker": "RUSHB",
+     "version": "m3q.beta.v3",
+     "weight_own": 0.9769620182031873,
+     "why": null
+    },
+    "closure_erp": 0.057041404694322756,
+    "ke": 0.09886939426490927,
+    "loading_adjusted": 1.13132,
+    "rf": 0.0499,
+    "version": "m3q.coe.v4"
+   },
+   "rate_band_verdicts": {
+    "high": "AVOID",
+    "low": "WATCH"
+   },
+   "reading": {
+    "date": "2026-12-21T07:10:13Z",
+    "model": "glm-5.3-flash via the Z.ai API",
+    "reused": false,
+    "run_dir": "cache/m3m_glm/runs/RUSHB_20261221T071013Z_c3c9e4195afa_1"
+   },
    "release_truncated": [],
-   "screener_commit": "4e9e19870e72f5b82a3135d7ad09e6b546fbe735",
+   "screener_commit": "ac08cc60ee0f634fcaa9e9d77ea3446989d68b1e",
    "seed_base": {
-    "1000": 33.06735626095261,
-    "3000": 35.10851403546242
+    "1000": 39.62171982700198,
+    "3000": 40.111482296605395
    },
    "seeds_agree": true,
    "share_unit_note": null,
-   "source": "news warning (news:2026-12-01:f80e7e484562:8-K:0001437749-26-038580)",
+   "source": "on request (method_changed)",
    "under_review": null,
-   "upside": -0.5421368299381821,
-   "value_base": 34.087935148207514,
-   "value_bear": 24.795429587316868,
-   "value_bull": 47.89873869030919,
+   "upside": -0.46451880225701747,
+   "value_base": 39.86660106180369,
+   "value_bear": 27.504560069384418,
+   "value_bull": 56.96227032178986,
    "value_per_filed_share": {
-    "base": 34.087935148207514,
-    "bear": 24.795429587316868,
-    "bull": 47.89873869030919
+    "base": 39.86660106180369,
+    "bear": 27.504560069384418,
+    "bull": 56.96227032178986
    },
    "valued": true,
    "verdict": "AVOID",
-   "verdict_depends_on_rate": null,
-   "verdict_reason": "expected return -13.3 points a year against the required return over 3 years"
+   "verdict_depends_on_rate": true,
+   "verdict_reason": "expected return -8.2 points a year against the required return over 3 years"
   },
   "SAFT": {
    "alpha_pts": -14.097586202176748,
