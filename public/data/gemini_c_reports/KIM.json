@@ -1,52 +1,86 @@
 {
- "alpha_pts": -5.155753331682755,
+ "alpha_pts": -5.841805257375089,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-10-29T16:10:11.000Z",
   "accepted_utc": "2026-10-29T20:10:11Z",
   "accession": "0001193125-26-437341",
-  "decision_time": "2026-11-21T10:47:54Z",
+  "decision_time": "2026-12-21T05:11:37Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
  "claims": 100,
  "claims_supported": 99,
- "date": "2026-11-21T10:47:54Z",
+ "date": "2026-12-21T05:11:37Z",
  "decided": {
   "flags": [
-   "run 1000: return_above_base_year: long-run 0.0650 against the base year's 0.0488",
+   "run 1000: return_above_base_year: long-run 0.0650 against the base year's 0.0469",
    "run 1000: base_year_not_representative",
    "run 1000: working_capital_unclassified_balance_sheet",
    "run 1000: shares_unreconciled_no_eps",
-   "run 1000: quotes_verified: 21 of 21",
+   "run 1000: quotes_verified: 22 of 23",
    "run 1000: ffo_derived_vs_reported: +0.8%",
    "run 1000: ffo_derived_gains_taken_as_0",
-   "run 1000: capital_event_read_differs_from_xbrl: buybacks_paid xbrl 105,177,000, read 255,175,000",
    "run 1000: capital_event_interim_date_differs: xbrl 2026-06-30, read 2026-09-30",
+   "run 1000: buybacks_paid_read_figure_failed_its_check_dropped",
    "run 1000: special_distributions_not_filed_taken_as_0",
-   "run 3000: return_above_base_year: long-run 0.0620 against the base year's 0.0488",
-   "run 3000: base_year_not_representative",
+   "run 3000: return_above_base_year: long-run 0.0650 against the base year's 0.0469",
    "run 3000: working_capital_unclassified_balance_sheet",
    "run 3000: shares_unreconciled_no_eps",
-   "run 3000: quotes_verified: 20 of 20",
+   "run 3000: quotes_verified: 21 of 21",
    "run 3000: ffo_derived_vs_reported: +0.8%",
    "run 3000: ffo_derived_gains_taken_as_0",
-   "run 3000: capital_event_read_differs_from_xbrl: buybacks_paid xbrl 105,177,000, read 255,175,000",
    "run 3000: capital_event_interim_date_differs: xbrl 2026-06-30, read 2026-09-30",
-   "run 3000: acquisitions_paid_not_filed_taken_as_0",
-   "run 3000: special_distributions_not_filed_taken_as_0",
-   "run 3000: disposals_received_not_filed_taken_as_0"
+   "run 3000: buybacks_paid_read_figure_failed_its_check_dropped",
+   "run 3000: special_distributions_not_filed_taken_as_0"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "year 1 growth 0.0443 and margin 0.3643, margin 0.3437 (persist), growth 0.0375, terminal RONIC 0.0688 (equity return r 0.0881), F 10",
-  "run_gap": 0.016993334711024117,
+  "old_defaults_inputs": "year 1 growth 0.0443 and margin 0.3643, margin 0.3437 (persist), growth 0.0375, terminal RONIC 0.0632 (equity return r 0.0784), F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 0.42528503027939557,
+    "beta_se": 0.0364839648070718,
+    "beta_used": 0.5,
+    "beta_used_unclamped": 0.4298948934275766,
+    "days": 1260,
+    "first_day": "2021-12-13",
+    "last_day": "2026-12-18",
+    "sector_loading": 0.7762200000000001,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "KIM",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9868640530413622,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.07842070234716138,
+   "loading_adjusted": 0.7762200000000001,
+   "rf": 0.0499,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.09838519399017434,
+   "ke_low": 0.058456210704148415,
+   "values_high": {
+    "base": 15.762514335900995,
+    "bear": 13.897811843188613,
+    "bull": 17.956730274502455
+   },
+   "values_low": {
+    "base": 31.1337268776724,
+    "bear": 24.930685998572482,
+    "bull": 40.35875348629306
+   }
+  },
+  "run_gap": 0.015576985527826388,
   "runs": {
    "1000": {
     "adjustments": {
-     "base_year_one_offs": [],
      "capital_events": {
-      "excess_cash_after": 11118000.0,
+      "excess_cash_after": 161116000.0,
       "excess_cash_before": 211648000.0,
       "figures": {
        "acquisitions_paid": {
@@ -62,19 +96,14 @@
         "source": "read"
        },
        "buybacks_paid": {
-        "amount": 255175000.0,
-        "printed": 255175,
-        "quotes": [
-         {
-          "id": "F3",
-          "quote": "Repurchase of common stock/units | (255,175) | (58,844)"
-         }
-        ],
-        "read_above_xbrl": true,
-        "scale": "thousands",
-        "source": "read",
-        "xbrl_amount": 105177000.0,
-        "xbrl_tag": "us-gaap:PaymentsForRepurchaseOfCommonStock"
+        "accn": "0001193125-26-331817",
+        "amount": 105177000.0,
+        "end": "2026-06-30",
+        "filed": "2026-08-04",
+        "form": "10-Q",
+        "source": "xbrl",
+        "start": "2026-01-01",
+        "tag": "us-gaap:PaymentsForRepurchaseOfCommonStock"
        },
        "disposals_received": {
         "amount": 156365000.0,
@@ -106,13 +135,12 @@
        }
       },
       "flags": [
-       "capital_event_read_differs_from_xbrl: buybacks_paid xbrl 105,177,000, read 255,175,000",
        "capital_event_interim_date_differs: xbrl 2026-06-30, read 2026-09-30"
       ],
-      "gross_events": 540810000.0,
+      "gross_events": 390812000.0,
       "interim_end": "2026-06-30",
-      "market_cap": 16838141457.0,
-      "net_effect_on_excess_cash": -200530000.0,
+      "market_cap": 16293261781.0,
+      "net_effect_on_excess_cash": -50532000.0,
       "shares": {
        "after": 675279000.0,
        "before": 675279000.0,
@@ -121,84 +149,156 @@
        "source": "xbrl"
       },
       "stamps": [
+       "buybacks_paid_read_figure_failed_its_check_dropped",
        "special_distributions_not_filed_taken_as_0"
       ]
      },
      "cash_interest_returned": 0.0,
      "cash_not_free": null,
-     "excess_cash_after": 11118000.0,
+     "excess_cash_after": 161116000.0,
      "excess_cash_before": 211648000.0,
-     "k0_after": 285792213.6931727,
-     "k0_before": 285792213.6931727,
+     "k0_after": 316167578.3176365,
+     "k0_before": 316167578.3176365,
      "k0_interest": 330196000.0,
-     "one_offs_charge": 0,
-     "one_offs_gain": 0,
+     "non_operating": {
+      "flags": [],
+      "items": [],
+      "k_other0": -44403786.30682731,
+      "k_recur": -44403786.30682731,
+      "mode": "base_year_default",
+      "profile": {
+       "flagged": false,
+       "flips": false,
+       "high": 297312817.8674699,
+       "impact_median_prior": 0.05727569959246789,
+       "impact_zero": 0.04147094877426706,
+       "k_other0": -44403786.30682731,
+       "low": -524826401.18326694,
+       "mad_prior": 256535843.35453498,
+       "median": -44403786.30682731,
+       "median_prior": -105730039.9964,
+       "op": null,
+       "price": 24.52,
+       "same_sign": false,
+       "short": false,
+       "sign_changes": 4,
+       "spike": false,
+       "trend": false,
+       "value_basis": "record_neutral",
+       "years": 5
+      },
+      "unused_answer": null,
+      "value_affine": true,
+      "value_slope": -2.149661612759947e-08
+     },
+     "nonop_taken_out": 0.0,
      "stamps": [
+      "buybacks_paid_read_figure_failed_its_check_dropped",
       "special_distributions_not_filed_taken_as_0"
      ],
-     "x0_after": 484003018.4166312,
-     "x0_before": 484003018.4166312
+     "w_after": 0.0,
+     "w_before": 0.0,
+     "x0_after": 453692018.4166312,
+     "x0_before": 453692018.4166312
     },
     "confidence": "medium",
     "diagnostics": {
      "da_rule": "pooled",
-     "depreciation_kept_rate": 0.1800138758528091,
-     "equity_value": 13388503128.877281,
-     "seam_ratio": 1.012046874180765,
-     "tv_share": 0.39515453236870335,
-     "wedge_rate_5": -0.12484941001697213
+     "depreciation_kept_rate": 0.16001387585280907,
+     "equity_value": 12934618371.117144,
+     "seam_ratio": 0.9936818558047051,
+     "tv_share": 0.559855295850243,
+     "wedge_rate_5": -0.09622845317354067
     },
     "flags": [
-     "return_above_base_year: long-run 0.0650 against the base year's 0.0488",
+     "return_above_base_year: long-run 0.0650 against the base year's 0.0469",
      "base_year_not_representative",
      "working_capital_unclassified_balance_sheet",
      "shares_unreconciled_no_eps",
-     "quotes_verified: 21 of 21",
+     "quotes_verified: 22 of 23",
      "ffo_derived_vs_reported: +0.8%",
      "ffo_derived_gains_taken_as_0",
-     "capital_event_read_differs_from_xbrl: buybacks_paid xbrl 105,177,000, read 255,175,000",
      "capital_event_interim_date_differs: xbrl 2026-06-30, read 2026-09-30",
+     "buybacks_paid_read_figure_failed_its_check_dropped",
      "special_distributions_not_filed_taken_as_0"
     ],
     "inputs": {
-     "capex_to_revenue": 0.11,
-     "fade_years": 10,
-     "long_run_op_margin": 0.335,
+     "capex_to_revenue": 0.13,
+     "fade_years": 5,
+     "long_run_op_margin": 0.34,
      "op_margin": [
-      0.348,
-      0.355,
-      0.355,
-      0.352,
-      0.348
+      0.35,
+      0.35,
+      0.35,
+      0.345,
+      0.345
      ],
      "return_on_new_investment_long_run": 0.065,
      "rev_growth": [
-      0.036,
-      0.042,
-      0.038,
-      0.035,
-      0.032
+      0.033,
+      0.03,
+      0.028,
+      0.026,
+      0.025
      ],
-     "terminal_growth": 0.03
+     "terminal_growth": 0.024
     },
-    "old_defaults_inputs": "year 1 growth 0.0443 and margin 0.3643, margin 0.3437 (persist), growth 0.0375, terminal RONIC 0.0688 (equity return r 0.0881), F 10",
+    "old_defaults_inputs": "year 1 growth 0.0443 and margin 0.3643, margin 0.3437 (persist), growth 0.0375, terminal RONIC 0.0632 (equity return r 0.0784), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 1,
      "kept": 99
     },
     "ranges": {
      "long_run_op_margin": [
-      0.305,
-      0.365
+      0.31,
+      0.375
      ],
      "rev_growth_y3": [
-      0.022,
-      0.052
+      0.015,
+      0.04
      ],
      "terminal_growth": [
-      0.02,
-      0.038
+      0.018,
+      0.031
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.42528503027939557,
+      "beta_se": 0.0364839648070718,
+      "beta_used": 0.5,
+      "beta_used_unclamped": 0.4298948934275766,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.7762200000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "KIM",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9868640530413622,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.07842070234716138,
+     "loading_adjusted": 0.7762200000000001,
+     "rf": 0.0499,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.09838519399017434,
+     "ke_low": 0.058456210704148415,
+     "values_high": {
+      "base": 15.844564348200835,
+      "bear": 13.88545727194775,
+      "bull": 18.14838173280357
+     },
+     "values_low": {
+      "base": 31.595944363506757,
+      "bear": 25.27242316925274,
+      "bull": 41.34218689587607
+     }
     },
     "real_estate": {
      "ffo": {
@@ -216,25 +316,21 @@
        "quotes": [
         {
          "id": "P3",
-         "quote": "Funds From Operations (\"FFO\"), a supplemental non-GAAP financial measure of REIT performance, available to the Company\u2019s common shareholders was $1.19 billion, or $1.76 per diluted share, for the year ended December 31, 2025, as compared to $1.11 billion, or $1.65 per diluted share, for the corresponding period in 2024 (see additional disclosure on FFO beginning on page 44)."
+         "quote": "Funds From Operations (\"FFO\"), a supplemental non-GAAP financial measure of REIT performance, available to the Company\u2019s common shareholders was $1.19 billion, or $1.76 per diluted share, for the year ended December 31, 2025"
         }
        ],
        "scale": "billions",
        "value": 1190000000.0,
-       "what": "Funds From Operations (\"FFO\"), available to the Company's common shareholders (after preferred dividends)"
+       "what": "FFO available to the Company's common shareholders for the year ended December 31, 2025 (company-reported, after preferred dividends)"
       },
       "status": "compared"
      },
      "property_business": "owns_or_operates",
-     "version": "decided.real_estate.v3 2026-11-20"
+     "version": "decided.real_estate.v7.1 2026-12-20"
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
-       {
-        "id": "F3",
-        "quote": "Improvements to operating real estate | (273,947) | (231,966)"
-       },
        {
         "id": "P6",
         "quote": "Leasing and maintenance capex(3) | $194 | Unchanged | $275 to $300"
@@ -246,24 +342,28 @@
        {
         "id": "P6",
         "quote": "Redevelopment capex(2) | $129 | $140 to $150 | $125 to $150"
+       },
+       {
+        "id": "REC",
+        "quote": "Pooled over those years: capital expenditure / revenue 0.1359; depreciation (without amortization of acquired intangibles) / revenue 0.2900."
        }
       ],
       "quotes_given": 4,
-      "why": "Nine-month 2026 consolidated Improvements to operating real estate ($273.9 million, or 16.6% of revenue) combines growth redevelopment with recurring upkeep, separate from $115.5 million of property acquisitions. Management's pro-rata outlook splits out $194 million YTD ($275-$300 million full-year) for Leasing and maintenance capex (tenant improvements, leasing commissions, and building improvements) versus $129 million YTD ($140-$150 million full-year) for Redevelopment capex; scaling the ~66% maintenance/leasing share to consolidated cash improvements puts recurring upkeep capex at ~11.0% of consolidated revenue."
+      "why": "Upkeep only: the filings state 2026 leasing and maintenance capex of $275-300M (tenant improvements and allowances, capitalized leasing commissions, building improvements), about 13% of ~$2.2bn revenue; I exclude redevelopment capex ($140-150M, which includes The Chester mixed-use development) and acquisitions from capex and from forecast growth alike. The REC's pooled 0.1359 is not an upkeep rate because acquisition-heavy years (2021: 0.2621) are pooled in."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P1",
-        "quote": "The Company is a self-administered REIT and has owned and operated open-air shopping centers for over 65 years."
+        "id": "P6",
+        "quote": "representing $76 million in future rents from signed leases that have not yet commenced."
        },
        {
         "id": "P6",
-        "quote": "Grew same property net operating income* (\"NOI\") 4.9% year-over-year."
+        "quote": "This positive momentum allowed us to again raise our full year guidance, which would mark the third consecutive year of FFO per share growth above 5%."
        }
       ],
       "quotes_given": 2,
-      "why": "Open-air retail real estate turns over across multi-year anchor and small-shop lease cycles (typically 5 to 10 years), and Kimco's 65-year platform in supply-constrained first-ring suburbs cushions rapid competitive erosion. A 10-year fade period captures a full commercial lease-reset cycle as occupancy and rent spreads normalize to steady-state economics."
+      "why": "Five years to glide from leasing-cycle growth down to the escalator-level terminal rate: the $76M signed-not-commenced backlog converts within a couple of years, and management's 5%+ FFO-per-share streak is cycle- and buyback-driven, not a permanent revenue growth rate."
      },
      "long_run_op_margin": {
       "quotes": [
@@ -272,52 +372,56 @@
         "quote": "Reached record portfolio occupancy of 96.6%, while small-shop occupancy matched its all-time high of 92.9%."
        },
        {
-        "id": "REC",
-        "quote": "2025-12-31 | $2,140.1 million | 0.0506 | 0.3602"
-       },
-       {
-        "id": "P3",
-        "quote": "Gain on sale of properties | 62,663 | 1,274 | 61,389"
+        "id": "P2",
+        "quote": "Many of our tenants face strong competition from e-commerce and other sources that could cause them to reduce their size, limit the number of locations and/or suffer a general downturn in their businesses and ability to pay rent."
        }
       ],
       "quotes_given": 3,
-      "why": "Over the long run, property occupancy should mean-revert modestly below its all-time high of 96.6% and ongoing property taxes, maintenance, and redevelopment depreciation will track revenue, pulling operating margin slightly below the 2026-2028 peak of 35.5%. Anchoring at 33.5% sits squarely between the 2025 ex-gain operating margin (33.09%) and the 9M 2026 ex-gain run rate (34.89%), reflecting Kimco's post-RPT scale and grocery-anchored pricing power."
+      "why": "Open-air grocery-anchored centers earn structurally high, recovery-supported margins, but occupancy is already at a record 96.6% so little headroom remains; mixed-use densification and re-leasing spreads offset recurring impairments (14,650 in 9M-2026) and e-commerce pressure on weaker tenants, settling at ~0.34 for ever."
      },
      "op_margin": {
       "quotes": [
        {
-        "id": "F2",
-        "quote": "Operating income | 279,984 | 187,229 | 683,900 | 573,525"
+        "id": "P3",
+        "quote": "Gain on sale of properties | 62,663 | 1,274 | 61,389"
        },
        {
         "id": "F2",
         "quote": "Gain on sale of properties | 89,382 | 3,705 | 106,451 | 43,514"
        },
        {
-        "id": "P3",
-        "quote": "Gain on sale of properties | 62,663 | 1,274 | 61,389"
+        "id": "P6",
+        "quote": "Reached record portfolio occupancy of 96.6%, while small-shop occupancy matched its all-time high of 92.9%."
+       },
+       {
+        "id": "P6",
+        "quote": "Credit loss, as a percentage of total pro-rata rental revenues, was 45 basis points during the quarter."
        }
       ],
-      "quotes_given": 3,
-      "why": "Excluding $62.7M of property sale gains from 2025 operating income yields a 33.09% property operating margin, while 9M 2026 ex-gain operating margin reached 34.89% ($577.4M on $1,655.0M revenue) on record 96.6% occupancy and moderating D&A. Year 1 is set near the 9M 2026 ex-gain run rate at 34.8%, peaking around 35.5% in Years 2-3 as signed-not-yet-commenced leases flow through fixed property and G&A costs before easing to 34.8% in Year 5."
+      "quotes_given": 4,
+      "why": "Set on what the properties earn, excluding gains on sale: the REC's 0.3602 for FY2025 includes a $62.7M gain (gain-free ~0.331), and 9M-2026 runs at ~0.349 gain-free (revenues 1,654,964 less expenses 1,077,515, removing the 106,451 gain). Record occupancy, 12% blended cash rent spreads and improving credit loss (45bps in Q3 vs 50-60bps full-year guide) lift the margin to ~0.35 in years 1-3, with recurring impairments and D&A capping the fade to 0.345."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Base year: return on tangible capital 0.0488; tax rate 0.0021; total debt $7,718.7 million; cash counted as excess $211.6 million; net debt (debt less that cash) $7,507.1 million."
-       },
-       {
-        "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0688."
+        "id": "P6",
+        "quote": "Net neutral; transaction volume of $400 to $500 ~6.0% ~5.0%"
        },
        {
         "id": "P6",
-        "quote": "Property acquisitions, net of dispositions Acquisitions, weighted average cap rate Dispositions, weighted average cap rate | ($274) $118; 5.8% ($391);5.1% | Net neutral; transaction volume of $400 to $500 ~6.0% ~5.0% | Net neutral; transaction volume of $300 to $500 6.0% to 7.0% 5.0% to 6.0%"
+        "quote": "Structured investments, net of repayments, total approximately $6.5 million with a weighted average yield of 10.2% through October 28, 2026."
+       },
+       {
+        "id": "P6",
+        "quote": "we sold a multifamily property at approximately a 5% cap rate and redeployed the capital toward the repurchase of $150 million of our common stock at an implied cap rate in the mid-7% range"
+       },
+       {
+        "id": "REC",
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0632."
        }
       ],
-      "quotes_given": 3,
-      "why": "Kimco's base-year return on tangible capital is 4.88% against a 6.88% value-neutral hurdle, while current grocery-anchored acquisitions are priced at ~5.8%-6.0% initial cash cap rates (recycled from ~5.0%-5.1% dispositions) and structured investments yield ~10.0%. Blending stabilized acquisitions (net of depreciation/overhead) with higher-yielding redevelopments on owned land and structured financing yields an estimated 6.5% long-run after-tax return on new tangible capital."
+      "quotes_given": 4,
+      "why": "Guidance prices acquisitions at ~6.0% cap rates against ~5.0% dispositions, structured investments yield ~10.2%, and the CEO says buybacks of stock sold at ~5% cap rates earn an implied mid-7% cap rate, so after-tax returns on new capital cluster around ~6.5% (REIT tax is ~0.2%), just above the code's 0.0632 no-value threshold."
      },
      "rev_growth": {
       "quotes": [
@@ -327,79 +431,74 @@
        },
        {
         "id": "P6",
-        "quote": "The spread between the company's pro-rata leased versus economic occupancy rates was 390 basis points, a 10 basis point sequential compression, representing $76 million in future rents from signed leases that have not yet commenced."
+        "quote": "Generated 4.9% growth in same property NOI year-over-year, driven by a 3.2% increase in minimum rents."
+       },
+       {
+        "id": "P6",
+        "quote": "representing $76 million in future rents from signed leases that have not yet commenced."
+       },
+       {
+        "id": "P6",
+        "quote": "Net neutral; transaction volume of $400 to $500 ~6.0% ~5.0%"
+       }
+      ],
+      "quotes_given": 4,
+      "why": "Year 1 ~3.3% is anchored in actuals and guidance: 9M-2026 total revenues of $1,654,964K grew 3.6% y/y, same-property NOI accelerated to +4.9% in Q3 with a 3.2% minimum-rent increase, and $76M of signed-not-yet-commenced annual base rent converts over the coming quarters; growth then fades to escalator-driven ~2.5% by year 5. I left out growth from acquisitions and redevelopment started after the base year (guidance assumes net-neutral transaction volume of $400-500M and The Chester development is excluded from both capex and growth); dispositions of base-year assets are assumed offset by the guided net-neutral recycling."
+     },
+     "terminal_growth": {
+      "quotes": [
+       {
+        "id": "P3",
+        "quote": "Same property net operating income (\u201cSame property NOI\u201d) was $1.57 billion and $1.52 billion for the years ended December 31, 2025 and 2024, respectively, an increase of 3.0%"
        },
        {
         "id": "P6",
         "quote": "Same property NOI growth | +3.3% | +3.5% to +3.8% | +3.0% to +3.5%"
        }
       ],
-      "quotes_given": 3,
-      "why": "Nine-month 2026 revenue grew 3.59% YoY ($1,655.0M vs $1,597.7M) with 2026 same-property NOI guided to +3.5% to +3.8% and full-year acquisitions/dispositions guided net neutral, supporting ~3.6% Year 1 growth. Year 2 accelerates to 4.2% as $76 million of signed-not-yet-commenced annual base rent converts into economic occupancy alongside 12% blended cash rent spreads, before moderating toward 3.2% by Year 5 as occupancy remains near its 96.6% ceiling."
-     },
-     "terminal_growth": {
-      "quotes": [
-       {
-        "id": "P1",
-        "quote": "As of December 31, 2025, the Company derived 82% of its proportionate share of annualized base rental revenues from these top major metro markets."
-       },
-       {
-        "id": "P1",
-        "quote": "In order to add density to existing properties, the Company has obtained multi-family entitlements for 14,196 units, of which 3,505 units have been constructed as of December 31, 2025."
-       },
-       {
-        "id": "REC",
-        "quote": "Cost of equity r 0.0881; long-run nominal growth anchor g_anchor 0.0375."
-       }
-      ],
-      "quotes_given": 3,
-      "why": "Kimco's necessity-based, grocery-anchored centers are concentrated in high-barrier first-ring suburbs across top Sun Belt and coastal metro markets (82% of proportionate base rent) and hold 14,196 multi-family entitlements for densification. Given physical occupancy ceilings and REIT dividend payout rules that limit retained capital, perpetual nominal revenue growth is set at 3.0%, modestly below the 3.75% macro anchor."
+      "quotes_given": 2,
+      "why": "Set near contractual escalators and inflation at 2.4%: same-property NOI grew 3.0% in 2025 and is guided +3.5% to +3.8% for 2026, but that reflects a strong leasing cycle (31.5% spreads on new leases) that should not be extrapolated forever."
      }
     },
     "risks": [
      {
-      "bear_value": 0.285,
-      "input_hit": "long_run_op_margin",
-      "risk": "Tenant bankruptcies, store closures, and co-tenancy rent reductions amid inflation, tariffs, and e-commerce pressure reduce occupancy while property taxes and operating costs remain fixed."
+      "bear_value": 0.3,
+      "input_hit": "op_margin",
+      "risk": "Consumer recession and tenant bankruptcies push credit loss far above the guided 50-60bps and drag occupancy off the 96.6% record, compressing property margins"
      },
      {
-      "bear_value": 0.155,
-      "input_hit": "capex_to_revenue",
-      "risk": "Higher tenant improvement allowances, leasing commissions, and tariff-driven construction cost inflation increase capital required to retain and re-let retail space."
-     },
-     {
-      "bear_value": 0.018,
+      "bear_value": 0.015,
       "input_hit": "terminal_growth",
-      "risk": "Structural shift to online retail and smaller store prototypes caps long-term rent escalations and physical space demand."
+      "risk": "Structural e-commerce erosion and shrinking store footprints cap escalator-driven rent growth in open-air retail over the long run"
      },
      {
-      "bear_value": 0.05,
-      "input_hit": "return_on_new_investment_long_run",
-      "risk": "Intense institutional competition for grocery-anchored centers compresses acquisition cap rates while elevated interest rates and mixed-use development or loan defaults erode new investment returns."
+      "bear_value": 0.01,
+      "input_hit": "rev_growth",
+      "risk": "Higher-for-longer interest rates raise refinancing costs on maturing low-coupon notes (3.45% and 2.80% repaid in 2026) and stall the leasing/transaction cycle, cutting revenue growth"
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.305,
+      "long_run_op_margin": 0.31,
       "rev_growth": [
-       0.019999999999999997,
-       0.026000000000000002,
-       0.022,
-       0.019000000000000003,
-       0.016
+       0.02,
+       0.016999999999999998,
+       0.015,
+       0.012999999999999998,
+       0.012
       ],
-      "terminal_growth": 0.02
+      "terminal_growth": 0.018
      },
      "bull": {
-      "long_run_op_margin": 0.365,
+      "long_run_op_margin": 0.375,
       "rev_growth": [
-       0.049999999999999996,
-       0.056,
-       0.052,
-       0.049,
-       0.046
+       0.045,
+       0.041999999999999996,
+       0.04,
+       0.038,
+       0.037000000000000005
       ],
-      "terminal_growth": 0.038
+      "terminal_growth": 0.031
      }
     },
     "situation": {
@@ -407,56 +506,66 @@
      "cyclical": "no",
      "debt_level_representative": {
       "answer": "yes",
-      "why": "Base-year notes payable of $7,718.7 million (plus $467.2 million of mortgages payable, and $8,043.1 million notes payable at September 30, 2026 prior to a $500 million post-quarter note repayment) reflects Kimco's ongoing capital structure anchored by its stated commitment to strong debt metrics and A-/A-/A3 investment-grade ratings."
+      "why": "A-/A-/A3 ratings, a 7.9-year weighted average maturity and a stated emphasis on reduced leverage make the $7,718.7M base-year debt the steady level; the rise to ~$8,472M at 9/30/26 reflects the $600M exchangeable notes, partly offset by the $500M 2.80% note repaid after quarter end."
      },
-     "margin_position": "Base-year 2025 GAAP operating margin of 36.02% sits above the 2021-2024 range (30.88%-35.82%) primarily due to $62.7 million of property sale gains; excluding those gains, 2025 operating margin was 33.09% and expanded to 34.89% in the first nine months of 2026 on record 96.6% occupancy and 4.9% Q3 same-property NOI growth.",
+     "margin_position": "Gain-free landlord margins run around 0.33-0.35 of revenue: grocery-anchored centers earn recovery-supported rents with low structural costs, but GAAP operating income absorbs heavy real-estate D&A (~29% of revenue), recurring impairments and ~6% G&A; the FILED RECORD's higher prints (0.3602 in 2025) are flattered by gains on property sales booked inside operating income, which I strip out.",
      "property_business": "owns_or_operates",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "As a qualified REIT that avoids U.S. federal income tax by distributing at least 100% of REIT taxable income and pays tax mainly on its Taxable REIT Subsidiaries ($1.0 million net provision in 2025; $86 thousand net benefit in 9M 2026), the 0.21% base-year effective tax rate is representative."
+      "why": "As a REIT distributing at least 90% of taxable income it pays essentially no federal income tax, matching the REC's 0.0021 base-year rate; only TRS and state taxes recur."
      },
-     "why": "Kimco's 2025 GAAP operating income ($770.8 million, or a 36.02% margin on $2,140.1 million revenue) includes $62,663 thousand of gains on property sales (2.93% of revenue), overstating recurring property earning power. Stripping out property sale gains yields a 33.09% underlying operating margin in 2025, while strong leasing momentum has since lifted the nine-month 2026 ex-gain operating margin to 34.89% as portfolio occupancy reached an all-time high of 96.6%. In addition, 2025 capital expenditure in the filed record (0.86% of revenue) omits Kimco's main property improvement outlays ($273.9 million in 9M 2026), making the base-year margin and capex unrepresentative without adjustment."
+     "why": "Kimco is the largest owner and operator of open-air, grocery-anchored shopping centers (561 centers, 99.1M sq ft, 29 states at 9/30/26) with a necessity-based, diversified tenant mix - the largest tenant is only 3.8% of base rent - so cash flows are defensive, though 2020 shows recession sensitivity (revenue -8.71%). The base year is representative of the post-RPT portfolio, record occupancy and the A-/A-/A3 balance sheet, but its 0.3602 operating margin includes $62.7M of gains on sale; the gain-free margin is ~0.331 and 9M-2026 runs at ~0.349, so my margin inputs use gain-free property earnings. Company-reported FFO is the better REIT earnings yardstick: $1.76 per diluted share in 2025, with 2026 guidance raised to $1.84-$1.86."
     },
-    "value_at_old_defaults": 13.254071529848657,
+    "value_at_old_defaults": 14.064524242512771,
     "values": {
-     "base": 21.39119111921648,
-     "bear": 17.641576805396966,
-     "bull": 25.601319032015308
+     "base": 20.852497432388343,
+     "bear": 17.718182317766022,
+     "bull": 24.886743154170357
     }
    },
    "3000": {
     "adjustments": {
-     "base_year_one_offs": [],
      "capital_events": {
-      "excess_cash_after": -29752000.0,
+      "excess_cash_after": 161116000.0,
       "excess_cash_before": 211648000.0,
       "figures": {
        "acquisitions_paid": {
-        "amount": 0.0,
-        "source": "none"
-       },
-       "buybacks_paid": {
-        "amount": 255175000.0,
-        "printed": 255175,
+        "amount": 115495000.0,
+        "printed": "115495",
         "quotes": [
          {
           "id": "F3",
-          "quote": "Repurchase of common stock/units | (255,175) | (58,844)"
+          "quote": "Acquisition of operating real estate and other related net assets | (115,495) | (144,420)"
          }
         ],
-        "read_above_xbrl": true,
         "scale": "thousands",
-        "source": "read",
-        "xbrl_amount": 105177000.0,
-        "xbrl_tag": "us-gaap:PaymentsForRepurchaseOfCommonStock"
+        "source": "read"
+       },
+       "buybacks_paid": {
+        "accn": "0001193125-26-331817",
+        "amount": 105177000.0,
+        "end": "2026-06-30",
+        "filed": "2026-08-04",
+        "form": "10-Q",
+        "source": "xbrl",
+        "start": "2026-01-01",
+        "tag": "us-gaap:PaymentsForRepurchaseOfCommonStock"
        },
        "disposals_received": {
-        "amount": 0.0,
-        "source": "none"
+        "amount": 156365000.0,
+        "printed": "156365",
+        "quotes": [
+         {
+          "id": "F3",
+          "quote": "Proceeds from sale of properties | 156,365 | 58,178"
+         }
+        ],
+        "scale": "thousands",
+        "source": "read"
        },
        "shares_issued_proceeds": {
         "amount": 13775000.0,
-        "printed": 13775,
+        "printed": "13775",
         "quotes": [
          {
           "id": "F3",
@@ -472,13 +581,12 @@
        }
       },
       "flags": [
-       "capital_event_read_differs_from_xbrl: buybacks_paid xbrl 105,177,000, read 255,175,000",
        "capital_event_interim_date_differs: xbrl 2026-06-30, read 2026-09-30"
       ],
-      "gross_events": 268950000.0,
+      "gross_events": 390812000.0,
       "interim_end": "2026-06-30",
-      "market_cap": 16838141457.0,
-      "net_effect_on_excess_cash": -241400000.0,
+      "market_cap": 16293261781.0,
+      "net_effect_on_excess_cash": -50532000.0,
       "shares": {
        "after": 675279000.0,
        "before": 675279000.0,
@@ -487,90 +595,155 @@
        "source": "xbrl"
       },
       "stamps": [
-       "acquisitions_paid_not_filed_taken_as_0",
-       "special_distributions_not_filed_taken_as_0",
-       "disposals_received_not_filed_taken_as_0"
+       "buybacks_paid_read_figure_failed_its_check_dropped",
+       "special_distributions_not_filed_taken_as_0"
       ]
      },
      "cash_interest_returned": 0.0,
      "cash_not_free": null,
-     "excess_cash_after": -29752000.0,
+     "excess_cash_after": 161116000.0,
      "excess_cash_before": 211648000.0,
-     "k0_after": 285792213.6931727,
-     "k0_before": 285792213.6931727,
+     "k0_after": 316167578.3176365,
+     "k0_before": 316167578.3176365,
      "k0_interest": 330196000.0,
-     "one_offs_charge": 0,
-     "one_offs_gain": 0,
+     "non_operating": {
+      "flags": [],
+      "items": [],
+      "k_other0": -44403786.30682731,
+      "k_recur": -44403786.30682731,
+      "mode": "base_year_default",
+      "profile": {
+       "flagged": false,
+       "flips": false,
+       "high": 297312817.8674699,
+       "impact_median_prior": 0.05727569959246789,
+       "impact_zero": 0.04147094877426706,
+       "k_other0": -44403786.30682731,
+       "low": -524826401.18326694,
+       "mad_prior": 256535843.35453498,
+       "median": -44403786.30682731,
+       "median_prior": -105730039.9964,
+       "op": null,
+       "price": 24.52,
+       "same_sign": false,
+       "short": false,
+       "sign_changes": 4,
+       "spike": false,
+       "trend": false,
+       "value_basis": "record_neutral",
+       "years": 5
+      },
+      "unused_answer": null,
+      "value_affine": true,
+      "value_slope": -2.2157468982057402e-08
+     },
+     "nonop_taken_out": 0.0,
      "stamps": [
-      "acquisitions_paid_not_filed_taken_as_0",
-      "special_distributions_not_filed_taken_as_0",
-      "disposals_received_not_filed_taken_as_0"
+      "buybacks_paid_read_figure_failed_its_check_dropped",
+      "special_distributions_not_filed_taken_as_0"
      ],
-     "x0_after": 484003018.4166312,
-     "x0_before": 484003018.4166312
+     "w_after": 0.0,
+     "w_before": 0.0,
+     "x0_after": 453692018.4166312,
+     "x0_before": 453692018.4166312
     },
     "confidence": "medium",
     "diagnostics": {
      "da_rule": "pooled",
-     "depreciation_kept_rate": 0.1750138758528091,
-     "equity_value": 13200640795.492908,
-     "seam_ratio": 1.0141948462598624,
-     "tv_share": 0.39432630483143705,
-     "wedge_rate_5": -0.1341232738159336
+     "depreciation_kept_rate": 0.1500138758528091,
+     "equity_value": 12732379127.324299,
+     "seam_ratio": 1.0114932229683362,
+     "tv_share": 0.4216973646167107,
+     "wedge_rate_5": -0.09602364177059258
     },
     "flags": [
-     "return_above_base_year: long-run 0.0620 against the base year's 0.0488",
-     "base_year_not_representative",
+     "return_above_base_year: long-run 0.0650 against the base year's 0.0469",
      "working_capital_unclassified_balance_sheet",
      "shares_unreconciled_no_eps",
-     "quotes_verified: 20 of 20",
+     "quotes_verified: 21 of 21",
      "ffo_derived_vs_reported: +0.8%",
      "ffo_derived_gains_taken_as_0",
-     "capital_event_read_differs_from_xbrl: buybacks_paid xbrl 105,177,000, read 255,175,000",
      "capital_event_interim_date_differs: xbrl 2026-06-30, read 2026-09-30",
-     "acquisitions_paid_not_filed_taken_as_0",
-     "special_distributions_not_filed_taken_as_0",
-     "disposals_received_not_filed_taken_as_0"
+     "buybacks_paid_read_figure_failed_its_check_dropped",
+     "special_distributions_not_filed_taken_as_0"
     ],
     "inputs": {
-     "capex_to_revenue": 0.115,
+     "capex_to_revenue": 0.14,
      "fade_years": 10,
-     "long_run_op_margin": 0.335,
+     "long_run_op_margin": 0.345,
      "op_margin": [
-      0.348,
-      0.352,
-      0.354,
-      0.35,
-      0.346
+      0.342,
+      0.344,
+      0.345,
+      0.345,
+      0.345
      ],
-     "return_on_new_investment_long_run": 0.062,
+     "return_on_new_investment_long_run": 0.065,
      "rev_growth": [
-      0.036,
-      0.042,
-      0.038,
-      0.036,
-      0.035
+      0.034,
+      0.031,
+      0.029,
+      0.027,
+      0.025
      ],
-     "terminal_growth": 0.03
+     "terminal_growth": 0.0225
     },
-    "old_defaults_inputs": "year 1 growth 0.0443 and margin 0.3643, margin 0.3437 (persist), growth 0.0375, terminal RONIC 0.0688 (equity return r 0.0881), F 10",
+    "old_defaults_inputs": "year 1 growth 0.0443 and margin 0.3643, margin 0.3437 (persist), growth 0.0375, terminal RONIC 0.0632 (equity return r 0.0784), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 1,
      "kept": 99
     },
     "ranges": {
      "long_run_op_margin": [
-      0.3,
-      0.365
+      0.31,
+      0.358
      ],
      "rev_growth_y3": [
       0.02,
-      0.055
+      0.042
      ],
      "terminal_growth": [
-      0.02,
-      0.038
+      0.015,
+      0.03
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.42528503027939557,
+      "beta_se": 0.0364839648070718,
+      "beta_used": 0.5,
+      "beta_used_unclamped": 0.4298948934275766,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.7762200000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "KIM",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9868640530413622,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.07842070234716138,
+     "loading_adjusted": 0.7762200000000001,
+     "rf": 0.0499,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.09838519399017434,
+     "ke_low": 0.058456210704148415,
+     "values_high": {
+      "base": 15.680464323601157,
+      "bear": 13.910166414429478,
+      "bull": 17.765078816201342
+     },
+     "values_low": {
+      "base": 30.671509391838047,
+      "bear": 24.588948827892224,
+      "bull": 39.375320076710054
+     }
     },
     "real_estate": {
      "ffo": {
@@ -588,17 +761,17 @@
        "quotes": [
         {
          "id": "P3",
-         "quote": "Funds From Operations (\"FFO\"), a supplemental non-GAAP financial measure of REIT performance, available to the Company\u2019s common shareholders was $1.19 billion, or $1.76 per diluted share, for the year ended December 31, 2025, as compared to $1.11 billion, or $1.65 per diluted share, for the corresponding period in 2024 (see additional disclosure on FFO beginning on page 44)."
+         "quote": "Funds From Operations (\u201cFFO\u201d), a supplemental non-GAAP financial measure of REIT performance, available to the Company\u2019s common shareholders was $1.19 billion, or $1.76 per diluted share, for the year ended December 31, 2025"
         }
        ],
        "scale": "billions",
        "value": 1190000000.0,
-       "what": "Funds From Operations (\"FFO\") available to the Company's common shareholders (after preferred dividends)"
+       "what": "Funds From Operations (FFO) available to the Company's common shareholders for the year ended December 31, 2025 (the company's Nareit-based non-GAAP REIT earnings measure, after preferred dividends)"
       },
       "status": "compared"
      },
      "property_business": "owns_or_operates",
-     "version": "decided.real_estate.v3 2026-11-20"
+     "version": "decided.real_estate.v7.1 2026-12-20"
     },
     "reasons": {
      "capex_to_revenue": {
@@ -616,189 +789,193 @@
         "quote": "Redevelopment capex(2) | $129 | $140 to $150 | $125 to $150"
        },
        {
+        "id": "P6",
+        "quote": "Includes costs associated with a mixed-use development project, The Chester at Westlake Shopping Center."
+       },
+       {
         "id": "F3",
-        "quote": "Improvements to operating real estate | (273,947) | (231,966)"
+        "quote": "Acquisition of operating real estate and other related net assets | (115,495) | (144,420)"
        }
       ],
-      "quotes_given": 4,
-      "why": "Consolidated cash flows combine upkeep and redevelopment into $273.9M of 9M 2026 improvements to operating real estate (16.55% of revenue) separate from $115.5M of property acquisitions, while 2026 pro-rata guidance breaks out $275M-$300M of recurring leasing and maintenance capex (~12.4%-13.5% of consolidated revenue; $194M YTD or 11.7% of 9M revenue) from $140M-$150M of redevelopment capex. Scaling pro-rata upkeep for consolidated ownership implies ~11.5% of revenue for recurring tenant improvements, leasing commissions, and building upkeep."
+      "quotes_given": 5,
+      "why": "Upkeep-only spending: FY2026 guidance for leasing and maintenance capex of $275-300 million (tenant improvements and allowances, capitalized external leasing commissions, capitalized building improvements) is about 13-14% of ~$2.2 billion revenue, so I use 0.14. I exclude acquisitions ($115.5 million paid in 9M 2026) and redevelopment/new-development capex ($140-150 million, including The Chester mixed-use project), because the revenue from those starts is excluded from rev_growth."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P1",
-        "quote": "Furthermore, at December 31, 2025, the Company\u2019s single largest tenant represented only 3.8%, and the Company\u2019s five largest tenants aggregated to only 10.9%, of the Company\u2019s annualized base rental revenues, including the proportionate share of base rental revenues from properties in which the Company has less than a 100% economic interest."
-       },
-       {
-        "id": "P1",
-        "quote": "In order to add density to existing properties, the Company has obtained multi-family entitlements for 14,196 units, of which 3,505 units have been constructed as of December 31, 2025."
+        "id": "P6",
+        "quote": "This positive momentum allowed us to again raise our full year guidance, which would mark the third consecutive year of FFO per share growth above 5%."
        }
       ],
-      "quotes_given": 2,
-      "why": "A 10-year fade from Year 5 margins and growth reflects the durability of Kimco's first-ring suburban grocery-anchored moat, diversified tenant base (largest tenant 3.8% of annualized base rent), staggered multi-year lease structures, and multi-year buildout runway across 14,196 entitled residential units (3,505 constructed)."
+      "quotes_given": 1,
+      "why": "Backlog commencement, spread normalization and escalators fade gradually rather than step-wise; ten years takes growth linearly from ~2.5% in year 5 to ~2.25% with no forced cliff, consistent with guidance that already embeds a third consecutive year of above-5% FFO-per-share growth before normalizing."
      },
      "long_run_op_margin": {
       "quotes": [
        {
         "id": "P6",
-        "quote": "Executed 444 leases totaling 2.7 million square feet, generating blended pro-rata cash rent spreads of 12% on comparable spaces, including 31.5% on new leases, 7.3% on renewals and 7.7% on options."
+        "quote": "Record 96.6% pro-rata leased occupancy reflecting increases of 20 basis points sequentially and 90 basis points year-over-year."
        },
        {
-        "id": "P2",
-        "quote": "Costs associated with our business, such as common area expenses, utilities, insurance, real estate taxes, mortgage payments, and corporate expenses are relatively inflexible and generally do not decrease in the event that a property is not fully occupied, rental rates decrease, a tenant fails to pay rent or other circumstances cause our revenues to decrease."
+        "id": "P6",
+        "quote": "Credit loss, as a percentage of total pro-rata rental revenues, was 45 basis points during the quarter."
        }
       ],
       "quotes_given": 2,
-      "why": "Long-run property operating margin (ex-property sale gains) fades to 33.5%, modestly above the 2021-2025 GAAP median (~32.7%) due to greater post-RPT scale and grocery-anchored pricing power, but below the 2026-2028 cycle peak (~35%) as occupancy normalizes slightly from record 96.6% and relatively inflexible property taxes and operating costs rise with inflation."
+      "why": "Occupancy is at its practical peak (record 96.6% leased; small shop 92.9%) and new-lease spreads of 31.5% should compress toward renewal spreads, so the margin holds near the current normalized ~34-35% level; the low end allows recession-level credit loss and tax/insurance inflation, the high end continued spread capture and backlog conversion."
      },
      "op_margin": {
       "quotes": [
        {
-        "id": "F2",
-        "quote": "Gain on sale of properties | 89,382 | 3,705 | 106,451 | 43,514"
-       },
-       {
-        "id": "F2",
-        "quote": "Operating income | 279,984 | 187,229 | 683,900 | 573,525"
+        "id": "REC",
+        "quote": "2025-12-31 | $2,140.1 million | 0.0506 | 0.3602"
        },
        {
         "id": "P3",
         "quote": "During 2025, the Company disposed of four operating properties and six parcels, in separate transactions, for an aggregate sales price of $109.3 million, which resulted in aggregate gains of $62.7 million."
+       },
+       {
+        "id": "P4",
+        "quote": "General and administrative (3) | (29,959) | (29,646) | (313) | (97,095) | (96,485) | (610)"
+       },
+       {
+        "id": "P6",
+        "quote": "Achieved pro-rata cash rent spreads of 31.5% on comparable new leases."
        }
       ],
-      "quotes_given": 3,
-      "why": "Stripping property sale gains out of GAAP operating income ($62.7M in 2025; $106.5M in 9M 2026) yields underlying property operating margins of 33.09% in 2025 and 34.89% in 9M 2026. Year 1 starts at 34.8% and improves to 35.4% by Year 3 as $76 million of signed-not-yet-commenced rents scale over relatively flat G&A, before rising property taxes, maintenance inflation, and redevelopment D&A ease margins back to 34.6% by Year 5."
+      "quotes_given": 4,
+      "why": "The 2025 GAAP margin of 0.3602 embeds $62.7 million of sale gains; ex-gains it is about 33.1%, and 9M 2026 runs about 34.9% ex-gains as revenues rose $55.6 million (+3.5%) against total operating expenses up only 0.9% with G&A flat. I set 34.2% rising to about 34.5% as spreads and the signed backlog lift high-margin rent, keeping impairments (~0.5-0.7% of revenue) and guided credit loss of 50-60bps as recurring costs."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Base year: return on tangible capital 0.0488; tax rate 0.0021; total debt $7,718.7 million; cash counted as excess $211.6 million; net debt (debt less that cash) $7,507.1 million."
-       },
-       {
-        "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0688."
+        "id": "P6",
+        "quote": "we sold a multifamily property at approximately a 5% cap rate and redeployed the capital toward the repurchase of $150 million of our common stock at an implied cap rate in the mid-7% range"
        },
        {
         "id": "P6",
-        "quote": "Property acquisitions, net of dispositions Acquisitions, weighted average cap rate Dispositions, weighted average cap rate | ($274) $118; 5.8% ($391);5.1% | Net neutral; transaction volume of $400 to $500 ~6.0% ~5.0% | Net neutral; transaction volume of $300 to $500 6.0% to 7.0% 5.0% to 6.0%"
+        "quote": "Structured investments, net of repayments(4) Weighted average yield | ($42) 10.2% | Unchanged ~10.0%"
        },
        {
         "id": "P6",
-        "quote": "Structured investments, net of repayments(4) Weighted average yield | ($42) 10.2% | Unchanged ~10.0% | $75 to $125 8.0% to 10.0%"
+        "quote": "Net neutral; transaction volume of $400 to $500 ~6.0% ~5.0%"
+       },
+       {
+        "id": "REC",
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0632."
        }
       ],
       "quotes_given": 4,
-      "why": "On the filed GAAP tangible-capital basis (4.88% in 2025, or ~4.5% ex-property sale gains, against a 6.88% break-even threshold), stabilized acquisitions at ~6.0% cash cap rates earn ~4%-4.5% after GAAP depreciation. Blending higher-return redevelopment projects, lease-up capital, and ~10.0% structured investment yields raises long-run marginal return on new investment to 6.2%."
+      "why": "Incremental capital earns a blend just above the 0.0632 no-value threshold after leverage: guided acquisition cap rates of ~6.0% (YTD 5.8%) versus ~5% disposition cap rates, structured investments yielding ~10.2%, and common-stock buybacks at a mid-7% implied cap rate funded by selling a multifamily asset at ~5%."
      },
      "rev_growth": {
       "quotes": [
        {
-        "id": "F2",
-        "quote": "Total revenues | 546,147 | 535,861 | 1,654,964 | 1,597,660"
+        "id": "P6",
+        "quote": "Grew same property net operating income* (\u201cNOI\u201d) 4.9% year-over-year."
        },
        {
         "id": "P6",
-        "quote": "The spread between the company's pro-rata leased versus economic occupancy rates was 390 basis points, a 10 basis point sequential compression, representing $76 million in future rents from signed leases that have not yet commenced."
+        "quote": "The spread between the company\u2019s pro-rata leased versus economic occupancy rates was 390 basis points, a 10 basis point sequential compression, representing $76 million in future rents from signed leases that have not yet commenced."
        },
        {
-        "id": "P6",
-        "quote": "Same property NOI growth | +3.3% | +3.5% to +3.8% | +3.0% to +3.5%"
+        "id": "F3",
+        "quote": "Acquisition of operating real estate and other related net assets | (115,495) | (144,420)"
        }
       ],
       "quotes_given": 3,
-      "why": "Nine-month 2026 total revenues grew 3.59% ($1,655.0M vs. $1,597.7M) with 2026 same-property NOI growth guided to +3.5% to +3.8% and full-year acquisitions/dispositions guided net neutral, supporting ~3.6% Year 1 growth. Growth edges up to 4.2% in Year 2 as the $76 million signed-not-yet-commenced rent pipeline (~3.5% of base revenue) converts to cash rent alongside 12% blended cash rent spreads, then moderates toward 3.5% by Year 5 as occupancy saturates near 96.6%."
+      "why": "Growth is that of the retained base-year portfolio: same-property NOI is accelerating (4.9% in Q3 2026; full-year guide +3.5% to +3.8%) on record 96.6% leased occupancy and 12% blended / 31.5% new-lease cash spreads, and $76 million of signed-not-yet-commenced base rent (about 3.6% of base revenue) phases in over the next few years before growth fades to escalator-driven levels. I exclude revenue from post-base-year acquisitions (e.g., the two 1031-funded Florida centers and the BJ's leasehold) and from redevelopment/development starts, whose costs are likewise excluded from capex_to_revenue."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Cost of equity r 0.0881; long-run nominal growth anchor g_anchor 0.0375."
+        "quote": "Cost of equity r 0.0784; long-run nominal growth anchor g_anchor 0.0375."
        },
        {
         "id": "P1",
-        "quote": "To qualify as a REIT, the Company must meet several organizational and operational requirements and is required to distribute annually at least 90% of its REIT taxable income, determined without regard to the dividends paid deduction and excluding any net capital gain."
+        "quote": "As of December 31, 2025, the Company derived 82% of its proportionate share of annualized base rental revenues from these top major metro markets."
        }
       ],
       "quotes_given": 2,
-      "why": "Terminal revenue growth of 3.0% sits modestly below the 3.75% nominal GDP anchor because Kimco's high-barrier coastal and Sun Belt grocery-anchored centers support durable 2%-3% contractual rent escalations and infill densification, while physical retail capacity constraints, e-commerce competition, and REIT 90% taxable-income payout requirements limit unbounded real expansion."
+      "why": "A mature grocery-anchored strip portfolio grows in the long run at roughly inflation plus modest market growth: contractual escalators and periodic market-rent resets support ~2-2.5%, below the code's 3.75% nominal anchor because downtime, credit loss and lease churn claw back part of the escalator even in 19 top Sun Belt/coastal metro markets."
      }
     },
     "risks": [
      {
-      "bear_value": 0.275,
-      "input_hit": "long_run_op_margin",
-      "risk": "Tenant bankruptcies, store closures, or co-tenancy rent reductions during an economic downturn compress occupancy against inflexible property taxes and operating expenses."
-     },
-     {
-      "bear_value": 0.155,
-      "input_hit": "capex_to_revenue",
-      "risk": "Tariff-driven construction inflation, supply-chain delays, and higher tenant improvement concessions required to re-lease vacated big-box and small-shop spaces."
-     },
-     {
       "bear_value": 0.015,
-      "input_hit": "terminal_growth",
-      "risk": "Accelerated e-commerce penetration and smaller retail store prototypes structurally cap long-term market rent growth."
+      "input_hit": "rev_growth",
+      "risk": "Consumer downturn and tenant bankruptcies push credit loss well above the guided 50-60bps and reopen vacancy, slowing rent growth of the retained portfolio"
      },
      {
-      "bear_value": 0.042,
-      "input_hit": "return_on_new_investment_long_run",
-      "risk": "Elevated interest rates, stiff acquisition competition compressing cap rates, or borrower defaults and CECL credit losses in the structured investment portfolio."
+      "bear_value": 0.315,
+      "input_hit": "long_run_op_margin",
+      "risk": "Secular e-commerce pressure and store downsizing erode demand, occupancy and renewal spreads at open-air centers over the long run"
+     },
+     {
+      "bear_value": 0.012,
+      "input_hit": "terminal_growth",
+      "risk": "Higher-for-longer interest rates and softening retail cap rates depress long-run nominal rent growth and exit values"
+     },
+     {
+      "bear_value": 0.33,
+      "input_hit": "op_margin",
+      "risk": "Construction-material tariffs, insurance and property-tax reassessment inflation outpace rent growth and squeeze property margins"
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.3,
+      "long_run_op_margin": 0.31,
       "rev_growth": [
-       0.018,
-       0.024000000000000004,
+       0.025,
+       0.022,
        0.02,
        0.018,
-       0.017000000000000005
+       0.016
       ],
-      "terminal_growth": 0.02
+      "terminal_growth": 0.015
      },
      "bull": {
-      "long_run_op_margin": 0.365,
+      "long_run_op_margin": 0.358,
       "rev_growth": [
-       0.053,
-       0.059000000000000004,
-       0.055,
-       0.053,
-       0.052000000000000005
+       0.047,
+       0.044,
+       0.042,
+       0.04,
+       0.038000000000000006
       ],
-      "terminal_growth": 0.038
+      "terminal_growth": 0.03
      }
     },
     "situation": {
-     "base_year_representative": "no",
+     "base_year_representative": "yes",
      "cyclical": "no",
      "debt_level_representative": {
       "answer": "yes",
-      "why": "Total notes payable of $7,718.7 million at year-end 2025 (plus $467.2 million mortgages payable) aligns with Kimco's Q3 2026 balance sheet ($8,043.1 million notes payable less a subsequent $500 million note repayment, plus $428.9 million mortgages payable) and its ongoing target to preserve A-/A-/A3 unsecured debt ratings and a ~7.9-year maturity profile."
+      "why": "Base-year total debt of $7,718.7 million against $10.3 billion of equity matches the stated strategy of maintaining A-/A-/A3 ratings and reduced leverage, and debt at 9/30/26 ($8,043.1 million notes plus $428.9 million mortgages) is at a similar level after refinancing."
      },
-     "margin_position": "The 2025 GAAP operating margin of 36.02% in the filed record is elevated above underlying property earnings because Kimco's GAAP operating income includes $62.7 million of gains on property sales (~293 bps of revenue); excluding those gains, 2025 operating margin was 33.09% and 9M 2026 operating margin was 34.89% as portfolio occupancy reached a record 96.6% with strong re-leasing spreads.",
+     "margin_position": "Rents reset upward against largely fixed property taxes, maintenance and insurance: occupancy is at an all-time high (96.6% pro-rata leased), new-lease cash spreads run 31.5% and $76 million of signed-not-commenced rent is still to commence, while G&A is flat and credit loss is guided at only 50-60bps. Reported GAAP margins are flattered by gains on property sales ($62.7 million in 2025), so the underlying property margin is about 33% and still climbing.",
      "property_business": "owns_or_operates",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The base-year tax rate of 0.0021 reflects Kimco's REIT status under which federal income tax is generally avoided by distributing at least 100% of REIT taxable income, leaving only modest taxes primarily from taxable REIT subsidiaries."
+      "why": "The base-year effective rate of 0.0021 is structurally correct for a REIT that distributes at least 90% of taxable income and generally pays no U.S. federal income tax, with small taxes only in its taxable REIT subsidiaries."
      },
-     "why": "Base year 2025 GAAP operating margin (0.3602) includes $62.7 million of property sale gains that sit above the operating income line, overstating recurring property-level profitability of ~33.1%. In addition, operational performance has strengthened into 2026 with record 96.6% pro-rata leased occupancy, 4.9% Q3 same-property NOI growth, and $76 million in annual base rent from signed leases not yet commenced, prompting management to raise 2026 FFO and net income guidance."
+     "why": "Kimco is a self-administered equity REIT and the largest owner-operator of open-air, grocery-anchored shopping centers (561 centers, 99.1 million sq ft at 9/30/26), earning recurring rent from necessity-based tenants, so the earnings base is not commodity-cyclical. The FY2025 filed operating margin of 0.3602 includes $62.7 million of gains on property sales; on property earnings alone it is about 33.1%, and about 34.9% ex-gains through 9M 2026 as revenue grew ~3.5% against ~0.9% expense growth. FY2025 is a clean, full year of the post-RPT portfolio with no merger charges (2024 carried $25.2 million of them), and my margin inputs are set on property earnings excluding sale gains."
     },
-    "value_at_old_defaults": 13.254071529848657,
+    "value_at_old_defaults": 14.064524242512771,
     "values": {
-     "base": 21.030746030677392,
-     "bear": 17.064862477036787,
-     "bull": 25.60052232946584
+     "base": 20.530188681042596,
+     "bear": 17.598124276416463,
+     "bull": 24.160005815143062
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": 13.254071529848657,
-  "value_at_old_defaults_quoted": 13.254071529848657,
-  "version": "decided.v3.1 2026-11-20 WO_NC10a"
+  "value_at_old_defaults": 14.064524242512771,
+  "value_at_old_defaults_quoted": 14.064524242512771,
+  "version": "decided.v3.8.5 2026-12-21 G2"
  },
- "equity_value": 14323321648.321592,
+ "equity_value": 13972429447.995764,
  "family": "real_estate",
  "far_from_price": false,
  "filed_shares": 675279000.0,
@@ -808,9 +985,9 @@
   "The Company completed its efforts to exit its investments and international operations in Mexico and Canada."
  ],
  "in_code_book": false,
- "ke": 0.08810416995838788,
+ "ke": 0.07842070234716138,
  "market_cap_at_publish": 16406225251,
- "model": "gemini-4-hydrogen-high",
+ "model": "glm-5.3-flash",
  "news": [
   {
    "day": "2026-12-12",
@@ -840,16 +1017,25 @@
  "pending_offer": null,
  "price_at_publish": 24.69,
  "qwen_book": null,
- "rate_band_verdicts": null,
+ "rate_band_verdicts": {
+  "high": "AVOID",
+  "low": "BUY"
+ },
+ "reading": {
+  "date": "2026-11-21T10:47:54Z",
+  "model": "gemini-4-hydrogen-high via agy",
+  "reused": true,
+  "run_dir": "cache/m3m/runs/KIM_20261121T104754Z_6e698fff1bdf_1"
+ },
  "release_truncated": [],
- "screener_commit": "1c6396ca5d60cb0d335576b3f6eb8abbb9c871dd",
+ "screener_commit": "ac08cc60ee0f634fcaa9e9d77ea3446989d68b1e",
  "seed_base": {
-  "1000": 21.39119111921648,
-  "3000": 21.030746030677392
+  "1000": 20.852497432388343,
+  "3000": 20.530188681042596
  },
  "seeds_agree": true,
  "share_unit_note": null,
- "source": "on request (operator)",
+ "source": "on request (method_changed)",
  "tasks": {
   "business_model": [
    {
@@ -2225,18 +2411,18 @@
  },
  "ticker": "KIM",
  "under_review": null,
- "upside": -0.12695812539520324,
+ "upside": -0.14834587272632327,
  "valuation": null,
- "value_base": 21.210968574946936,
- "value_bear": 17.353219641216874,
- "value_bull": 25.600920680740572,
+ "value_base": 20.691343056715468,
+ "value_bear": 17.658153297091243,
+ "value_bull": 24.52337448465671,
  "value_per_filed_share": {
-  "base": 21.210968574946936,
-  "bear": 17.353219641216874,
-  "bull": 25.600920680740572
+  "base": 20.691343056715468,
+  "bear": 17.658153297091243,
+  "bull": 24.52337448465671
  },
  "valued": true,
  "verdict": "AVOID",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return -5.2 points a year against the required return over 3 years"
+ "verdict_depends_on_rate": true,
+ "verdict_reason": "expected return -5.8 points a year against the required return over 3 years"
 }
