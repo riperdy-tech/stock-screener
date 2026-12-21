@@ -1,236 +1,61 @@
 {
- "alpha_pts": -5.399243531762078,
+ "alpha_pts": -8.806574124916256,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-11-06T21:10:38.000Z",
   "accepted_utc": "2026-11-07T02:10:38Z",
   "accession": "0001628280-26-071681",
-  "decision_time": "2026-12-12T00:26:58Z",
+  "decision_time": "2026-12-21T07:29:35Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
  "claims": 73,
  "claims_supported": 68,
- "date": "2026-12-12T00:26:58Z",
+ "date": "2026-12-21T07:29:35Z",
  "decided": {
   "flags": [
    "run 1000: base_year_not_representative",
    "run 1000: confidence_low",
-   "run 1000: quotes_verified: 9 of 9",
+   "run 1000: quotes_verified: 19 of 19",
    "run 3000: base_year_not_representative",
    "run 3000: confidence_low",
-   "run 3000: quotes_verified: 9 of 9"
+   "run 3000: quotes_verified: 13 of 13"
   ],
   "method": "decided.v1",
   "old_defaults_inputs": "record_neutral_unavailable: no growth anchor or a median ROE <= 0",
   "route": "financial",
-  "run_gap": 0.26474366324200527,
+  "run_gap": 0.035107455375100946,
   "runs": {
    "1000": {
     "confidence": "low",
     "diagnostics": {
-     "equity_value": 337692428.9534143,
-     "implied_pb": 1.2790125607879193,
-     "seam_ratio": 1.0687499999999996,
-     "tv_share": 0.5681216324868876
+     "equity_value": 301759962.1273129,
+     "implied_pb": 1.171645800440752,
+     "seam_ratio": 1.0425000000000009,
+     "tv_share": 0.4440767128453747
     },
     "flags": [
      "base_year_not_representative",
      "confidence_low",
-     "quotes_verified: 9 of 9"
+     "quotes_verified: 19 of 19"
     ],
     "inputs": {
      "book_growth": [
-      -0.07,
-      0.06,
+      -0.09,
       0.07,
       0.06,
+      0.055,
       0.05
      ],
-     "fade_years": 8,
-     "long_run_roe": 0.11,
+     "fade_years": 7,
+     "long_run_roe": 0.13,
      "roe": [
-      -0.12,
-      0.12,
-      0.13,
-      0.13,
-      0.12
-     ],
-     "terminal_growth": 0.03
-    },
-    "old_defaults_inputs": "record_neutral_unavailable: no growth anchor or a median ROE <= 0",
-    "prior_read_claims": {
-     "dropped_unsupported": 5,
-     "kept": 68
-    },
-    "ranges": {
-     "book_growth_y3": [
-      0.02,
-      0.1
-     ],
-     "long_run_roe": [
-      0.07,
-      0.16
-     ],
-     "terminal_growth": [
-      0.02,
-      0.04
-     ]
-    },
-    "reasons": {
-     "book_growth": {
-      "quotes": [
-       {
-        "id": "F1",
-        "quote": "Total shareholders' equity | 253,159 | 286,797"
-       },
-       {
-        "id": "P6",
-        "quote": "intend to repurchase shares during the the fourth quarter for the first time since 1Q22"
-       }
-      ],
-      "quotes_given": 2,
-      "why": "Equity fell from $286.8M to $253.2M in nine months and Q4 earnings will not restore it, so year 1 growth is negative. After that, retained earnings plus non-cash stock compensation are partly offset by buybacks and net-share settlement, giving mid-single-digit growth."
-     },
-     "fade_years": {
-      "quotes": [
-       {
-        "id": "P4",
-        "quote": "a 36% increase in revenue earned per consumer, representing $73.9 million of the increase, offset by a 15% decrease in volume"
-       }
-      ],
-      "quotes_given": 1,
-      "why": "The business is cyclical and concentrated. Its above-cost-of-equity returns should erode gradually rather than hold, so I use a moderate fade of about 8 years."
-     },
-     "long_run_roe": {
-      "quotes": [
-       {
-        "id": "P6",
-        "quote": "Variable marketing margin % of revenue (2) | 28% | 30% | 28%"
-       },
-       {
-        "id": "P1",
-        "quote": "Progressive Casualty Insurance, accounted for 27% of total consolidated revenue"
-       }
-      ],
-      "quotes_given": 2,
-      "why": "A performance-marketing intermediary with non-exclusive partners and a heavy dependence on online traffic should earn above the 9.1% cost of equity only modestly. Margin on revenue is being squeezed, and partner disintermediation and AI-driven search changes put the margin at risk. I fade to 11%."
-     },
-     "roe": {
-      "quotes": [
-       {
-        "id": "F2",
-        "quote": "Goodwill impairment | 98,823 | 0 | 98,823 | 0"
-       },
-       {
-        "id": "P3",
-        "quote": "the $149.5 million tax benefit to reduce the valuation allowance against our net deferred tax assets"
-       },
-       {
-        "id": "P6",
-        "quote": "Adjusted EBITDA of $151 - $153 million"
-       }
-      ],
-      "quotes_given": 3,
-      "why": "Year 1 is negative because of the $98.8M goodwill impairment, with roughly $9M of Q4 income not enough to offset it. Later years assume adjusted EBITDA of about $150M, after stock compensation, D&A and interest, yields net income of about $30-38M on roughly $265-285M of equity. I haircut this for rate-hike risk, thinner marketing margins and the 2025 tax release, which is not recurring."
-     },
-     "terminal_growth": {
-      "quotes": [
-       {
-        "id": "F3",
-        "quote": "Net cash provided by operating activities | 76,448 | 56,575"
-       }
-      ],
-      "quotes_given": 1,
-      "why": "A mature marketplace whose growth tracks nominal consumer-finance and insurance advertising demand, and with buybacks beginning, should grow book equity a bit below the 3.75% nominal anchor."
-     }
-    },
-    "risks": [
-     {
-      "bear_value": 0.05,
-      "input_hit": "roe",
-      "risk": "Insurance carrier budgets or pricing normalise, or Progressive cuts spend, while volume is already falling"
-     },
-     {
-      "bear_value": 0.07,
-      "input_hit": "long_run_roe",
-      "risk": "Further Fed rate increases depress mortgage and consumer-loan demand and more goodwill is impaired"
-     },
-     {
-      "bear_value": 0.02,
-      "input_hit": "book_growth",
-      "risk": "Marketing cost keeps outgrowing revenue, so margin and returns stay compressed"
-     }
-    ],
-    "route": "financial",
-    "scenarios": {
-     "bear": {
-      "book_growth": [
-       -0.12000000000000001,
-       0.009999999999999995,
-       0.020000000000000004,
-       0.009999999999999995,
-       0.0
-      ],
-      "long_run_roe": 0.07,
-      "terminal_growth": 0.02
-     },
-     "bull": {
-      "book_growth": [
-       -0.04000000000000001,
-       0.09,
-       0.1,
-       0.09,
-       0.08
-      ],
-      "long_run_roe": 0.16,
-      "terminal_growth": 0.04
-     }
-    },
-    "situation": {
-     "base_year_representative": "no",
-     "capital_constrained": "no",
-     "institution": "other",
-     "roe_position": "LendingTree is an online lead-generation marketplace, not a bank or insurer. The 2025 return of 1.39 is not usable: it comes from a one-off tax benefit of about $149.5M on pre-tax income of only $21.0M. For 2026 the Q3 goodwill write-down of $98.8M turns the nine-month result into a loss. Underlying quarterly earnings are positive, with Q2 net income of $9.6M and Q3 pre-tax income of about $20M before the impairment. Equity is small relative to revenue, and debt of about $330M and interest cost weigh on the return.",
-     "why": "The base year's net income is mostly a deferred-tax valuation allowance release, so it says little about earning power. Year 1 (2026) carries the non-cash impairment and should be negative, then returns normalize to low-to-mid teens as interest falls and adjusted EBITDA holds near $150M. No regulatory capital applies. Book equity growth is limited by earnings, stock compensation and the planned buybacks, and debt paydown is funded from operating cash."
-    },
-    "value_at_old_defaults": null,
-    "values": {
-     "base": 26.08568947491771,
-     "bear": 17.96801311832308,
-     "bull": 47.193150904410466
-    }
-   },
-   "3000": {
-    "confidence": "low",
-    "diagnostics": {
-     "equity_value": 440734185.7203119,
-     "implied_pb": 1.669283973146698,
-     "seam_ratio": 1.0929285714285712,
-     "tv_share": 0.5607973159246943
-    },
-    "flags": [
-     "base_year_not_representative",
-     "confidence_low",
-     "quotes_verified: 9 of 9"
-    ],
-    "inputs": {
-     "book_growth": [
-      -0.08,
-      0.1,
-      0.1,
-      0.08,
-      0.07
-     ],
-     "fade_years": 10,
-     "long_run_roe": 0.12,
-     "roe": [
-      -0.12,
-      0.15,
+      -0.11,
+      0.17,
       0.16,
-      0.15,
-      0.14
+      0.155,
+      0.15
      ],
      "terminal_growth": 0.035
     },
@@ -241,16 +66,236 @@
     },
     "ranges": {
      "book_growth_y3": [
-      0.03,
-      0.15
+      -0.05,
+      0.14
      ],
      "long_run_roe": [
-      0.08,
-      0.16
+      0.06,
+      0.21
      ],
      "terminal_growth": [
-      0.025,
-      0.045
+      0.015,
+      0.05
+     ]
+    },
+    "reasons": {
+     "book_growth": {
+      "quotes": [
+       {
+        "id": "F1",
+        "quote": "Total shareholders' equity | 253,159 | 286,797"
+       },
+       {
+        "id": "F3",
+        "quote": "Net cash provided by operating activities | 76,448 | 56,575"
+       },
+       {
+        "id": "F3",
+        "quote": "Capital expenditures | (8,877) | (9,423)"
+       },
+       {
+        "id": "P6",
+        "quote": "Given the strength of our balance sheet and what we view as attractive valuation of our equity, we intend to repurchase shares during the the fourth quarter for the first time since 1Q22."
+       },
+       {
+        "id": "P6",
+        "quote": "as we used excess cash to voluntarily repay $60 million of long-term debt during the quarter to improve free cashflow generation for shareholders going forward."
+       }
+      ],
+      "quotes_given": 5,
+      "why": "In Year 1, common equity already fell from $286.8 million to $253.2 million by September 30, 2026 due to the goodwill impairment, and management plans to resume share repurchases in Q4 2026, offsetting Q4 earnings and SBC for roughly -9% full-year book growth. In Years 2\u20135, strong operating cash flow minus low capex allows both continued deleveraging (retaining earnings in equity) and share buybacks (reducing equity), producing modest net book equity growth of 5%\u20137% per year."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "P2",
+        "quote": "Search engines and other online sources revise their algorithms, and introduce new advertising products, from time to time in an attempt to optimize their search results."
+       },
+       {
+        "id": "P2",
+        "quote": "In addition, because our businesses do not have exclusive relationships with Network Partners, consumers may obtain loans, insurance and other financial products from these third-party service providers without having to use our marketplaces."
+       }
+      ],
+      "quotes_given": 2,
+      "why": "A 7-year fade from Year 5's 15% ROE and 5% book growth toward the 13% long-run ROE and 3.5% terminal growth reflects gradual erosion of excess returns from paid-search algorithm changes, AI-driven disintermediation, and carrier bargaining power rather than an abrupt cliff."
+     },
+     "long_run_roe": {
+      "quotes": [
+       {
+        "id": "P1",
+        "quote": "For the year ended December 31, 2025, one Network Partner, Progressive Casualty Insurance, accounted for 27% of total consolidated revenue, all of which was recorded within our Insurance segment."
+       },
+       {
+        "id": "P2",
+        "quote": "In addition, because our businesses do not have exclusive relationships with Network Partners, consumers may obtain loans, insurance and other financial products from these third-party service providers without having to use our marketplaces."
+       },
+       {
+        "id": "F1",
+        "quote": "Goodwill | 282,716 | 381,539"
+       },
+       {
+        "id": "REC",
+        "quote": "Return on opening common equity over the years above: min -0.5887, p25 -0.4195, median -0.3360, p75 0.1895, max 1.3904, last 1.3904."
+       },
+       {
+        "id": "REC",
+        "quote": "Cost of equity r 0.1169; long-run nominal growth anchor g_anchor 0.0375."
+       }
+      ],
+      "quotes_given": 5,
+      "why": "As an online marketplace with minimal tangible capital requirements, LendingTree can earn somewhat above its 11.69% cost of equity over the cycle if brand recognition holds, but intense competition, non-exclusive Network Partners, 27% customer concentration in Progressive, and search/AI disintermediation risk limit durable excess returns. A wide 6%\u201321% range reflects the company's extreme historical volatility (-58.87% to +139.04% ROE) and remaining goodwill exceeding shareholders' equity."
+     },
+     "roe": {
+      "quotes": [
+       {
+        "id": "F2",
+        "quote": "Net (loss) income and comprehensive (loss) income | $ (72,364) | $ 10,165 | $ (45,524) | $ 6,652"
+       },
+       {
+        "id": "F2",
+        "quote": "Goodwill impairment | 98,823 | 0 | 98,823 | 0"
+       },
+       {
+        "id": "P6",
+        "quote": "Adjusted EBITDA of $151 - $153 million"
+       },
+       {
+        "id": "P3",
+        "quote": "For 2025, the effective tax rate varied from the federal statutory rate of 21% primarily due to the $149.5 million tax benefit to reduce the valuation allowance against our net deferred tax assets."
+       },
+       {
+        "id": "REC",
+        "quote": "Base year (the last filed fiscal year): ended 2025-12-31; common equity at its end, which opens year 1, $286.8 million; income to common $151.3 million; return on opening common equity 1.3904."
+       }
+      ],
+      "quotes_given": 5,
+      "why": "Year 1 (FY2026) reflects the 9M 2026 GAAP net loss of $(45.5) million (driven by the $98.8 million Q3 goodwill impairment) partially offset by Q4 2026 Adjusted EBITDA guidance of $34\u2013$36 million, implying roughly -$33 million full-year net loss on $286.8 million opening equity (about -11%). Years 2\u20135 normalize off the FY2026 Adjusted EBITDA base of $151\u2013$153 million less depreciation, intangible amortization, stock-based compensation, lower post-repayment interest expense, and taxes, yielding roughly $44\u2013$47 million of net income against a modestly expanding equity base."
+     },
+     "terminal_growth": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Cost of equity r 0.1169; long-run nominal growth anchor g_anchor 0.0375."
+       },
+       {
+        "id": "P1",
+        "quote": "Through multiple branded marketplaces, LendingTree empowers consumers to shop for financial services the same way they would shop for airline tickets or hotel stays, comparing multiple offers from a nationwide network of approximately 770 partners (which we refer to as \u201cNetwork Partners\u201d) in one simple search, and choose the option that best fits their financial needs."
+       }
+      ],
+      "quotes_given": 2,
+      "why": "Long-run common equity growth is set at 3.5%, slightly below the 3.75% nominal anchor, reflecting a mature online financial marketplace growing roughly with nominal GDP after balancing ongoing capital returns against moderate organic expansion."
+     }
+    },
+    "risks": [
+     {
+      "bear_value": 0.04,
+      "input_hit": "long_run_roe",
+      "risk": "Progressive Casualty Insurance (27% of FY2025 consolidated revenue) or other large carriers cut lead-buying budgets, or Insurance pricing reverses after Q3 2026 saw +36% revenue per consumer offset a -15% volume decline."
+     },
+     {
+      "bear_value": -0.25,
+      "input_hit": "book_growth",
+      "risk": "Further impairment of the remaining $282.7 million goodwill balance (which exceeds $253.2 million of total shareholders' equity), wiping out a substantial share of book equity."
+     },
+     {
+      "bear_value": 0.05,
+      "input_hit": "roe",
+      "risk": "Paid-search algorithm changes, rising online media costs, or AI-driven disintermediation compress variable marketing margin (already down from 30% to 28% YoY in Q3 2026) and Consumer segment profit (down 16% YoY)."
+     },
+     {
+      "bear_value": 0.01,
+      "input_hit": "terminal_growth",
+      "risk": "Higher interest rates (the Fed raised 25 bps in September 2026) further suppress Home and Consumer borrowing demand and keep debt-service costs elevated on $330.6 million of gross debt."
+     }
+    ],
+    "route": "financial",
+    "scenarios": {
+     "bear": {
+      "book_growth": [
+       -0.2,
+       -0.039999999999999994,
+       -0.05,
+       -0.055,
+       -0.06
+      ],
+      "long_run_roe": 0.06,
+      "terminal_growth": 0.015
+     },
+     "bull": {
+      "book_growth": [
+       -0.009999999999999981,
+       0.15000000000000002,
+       0.14,
+       0.135,
+       0.13
+      ],
+      "long_run_roe": 0.21,
+      "terminal_growth": 0.05
+     }
+    },
+    "situation": {
+     "base_year_representative": "no",
+     "capital_constrained": "no",
+     "institution": "other",
+     "roe_position": "LendingTree is an asset-light online financial marketplace and lead generator (not a bank or insurer with regulatory capital, loan loss reserves, or underwriting liabilities). Its reported FY2025 return on opening common equity of 139.04% was distorted by a $149.5 million deferred tax asset valuation allowance release on only $21.0 million of pre-tax income, measured against a base depleted by three consecutive loss years (2022\u20132024). In 9M 2026, a $98.8 million non-cash goodwill impairment swung GAAP net income to $(45.5) million even as operating cash flow reached $76.4 million.",
+     "why": "The screener classifies LendingTree under Insurance Brokers, but its 10-K describes an online consumer comparison marketplace earning match, click, call, and closed-loan fees from approximately 770 Network Partners rather than taking balance-sheet credit or insurance underwriting risk. It has no bank/insurer regulatory capital constraints, and its debt ($330.6 million gross at September 30, 2026) matures in August 2030 after $62.7 million of 9M 2026 term-loan repayments. Its FY2025 ROE is unrepresentative because a one-off $149.5 million tax benefit inflated net income to $151.3 million on an equity base depressed to $108.8 million."
+    },
+    "value_at_old_defaults": null,
+    "values": {
+     "base": 23.895925233182073,
+     "bear": 17.77137693171238,
+     "bull": 54.404869377122864
+    }
+   },
+   "3000": {
+    "confidence": "low",
+    "diagnostics": {
+     "equity_value": 312543273.8492261,
+     "implied_pb": 1.2135142504655858,
+     "seam_ratio": 1.0261363636363658,
+     "tv_share": 0.3989844172240085
+    },
+    "flags": [
+     "base_year_not_representative",
+     "confidence_low",
+     "quotes_verified: 13 of 13"
+    ],
+    "inputs": {
+     "book_growth": [
+      -0.09,
+      0.1,
+      0.08,
+      0.06,
+      0.05
+     ],
+     "fade_years": 8,
+     "long_run_roe": 0.125,
+     "roe": [
+      -0.12,
+      0.19,
+      0.18,
+      0.17,
+      0.16
+     ],
+     "terminal_growth": 0.035
+    },
+    "old_defaults_inputs": "record_neutral_unavailable: no growth anchor or a median ROE <= 0",
+    "prior_read_claims": {
+     "dropped_unsupported": 5,
+     "kept": 68
+    },
+    "ranges": {
+     "book_growth_y3": [
+      -0.08,
+      0.18
+     ],
+     "long_run_roe": [
+      0.06,
+      0.2
+     ],
+     "terminal_growth": [
+      0.015,
+      0.05
      ]
     },
     "reasons": {
@@ -262,127 +307,143 @@
        },
        {
         "id": "P6",
-        "quote": "we intend to repurchase shares during the the fourth quarter for the first time since 1Q22"
+        "quote": "Given the strength of our balance sheet and what we view as attractive valuation of our equity, we intend to repurchase shares during the the fourth quarter for the first time since 1Q22."
        }
       ],
       "quotes_given": 2,
-      "why": "Year 1 equity shrinks because of the impairment: it was $253.2 million at Q3 against $286.8 million at year end. Afterwards, retained earnings grow equity, partly offset by debt repayment and the first buybacks since 1Q22. That leaves growth below the return on equity, so some earnings are paid out."
+      "why": "Common equity already declined 11.7% through September 30, 2026 (from $286.8 million to $253.2 million) due to the goodwill impairment; Q4 earnings and non-cash stock compensation should lift closing 2026 equity modestly to roughly -9% full-year growth. In years 2-5, positive net income and stock-based compensation expand book equity, but resumed share repurchases and debt-service prioritization hold book growth well below ROE."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P2",
-        "quote": "concentration of customers with large insurance carriers creates exposure to significant budget reductions from these customers that could negatively impact our business;"
+        "id": "REC",
+        "quote": "Return on opening common equity over the years above: min -0.5887, p25 -0.4195, median -0.3360, p75 0.1895, max 1.3904, last 1.3904."
+       },
+       {
+        "id": "P3",
+        "quote": "For 2025, the effective tax rate varied from the federal statutory rate of 21% primarily due to the $149.5 million tax benefit to reduce the valuation allowance against our net deferred tax assets."
        }
       ],
-      "quotes_given": 1,
-      "why": "The high returns come from marketing efficiency and carrier pricing, which competition and cycles should wear down over about ten years."
+      "quotes_given": 2,
+      "why": "An 8-year fade period reflects moderate brand and network durability in financial marketplaces while accounting for structural competition, search-engine and AI disintermediation risks, and the historical volatility of LendingTree's ROE (-58.9% to +139.0%)."
      },
      "long_run_roe": {
       "quotes": [
        {
-        "id": "P6",
-        "quote": "Variable marketing margin % of revenue (2) | 28% | 30% | 28%"
+        "id": "REC",
+        "quote": "Cost of equity r 0.1169; long-run nominal growth anchor g_anchor 0.0375."
+       },
+       {
+        "id": "P1",
+        "quote": "For the year ended December 31, 2025, one Network Partner, Progressive Casualty Insurance, accounted for 27% of total consolidated revenue, all of which was recorded within our Insurance segment."
        },
        {
         "id": "P2",
-        "quote": "because our businesses do not have exclusive relationships with Network Partners"
+        "quote": "because our businesses do not have exclusive relationships with Network Partners, consumers may obtain loans, insurance and other financial products from these third-party service providers without having to use our marketplaces."
        }
       ],
-      "quotes_given": 2,
-      "why": "The model is asset-light and carries a small equity base, so returns above the 9.1% cost of equity are plausible. They should erode, though, because partners are non-exclusive, traffic costs are rising and variable marketing margin is falling. I fade to 12%, with a wide range."
+      "quotes_given": 3,
+      "why": "Long-run ROE fades to 12.5%, modestly above the 11.69% cost of equity. As a fee-based marketplace with brand recognition, LendingTree can earn slightly above its cost of capital in normal conditions, but non-exclusive partner relationships, customer concentration, rising online traffic costs, and potential goodwill impairments prevent sustaining high teens or higher returns indefinitely."
      },
      "roe": {
       "quotes": [
        {
-        "id": "P3",
-        "quote": "the $149.5 million tax benefit to reduce the valuation allowance against our net deferred tax assets"
+        "id": "F2",
+        "quote": "Goodwill impairment | 98,823 | 0 | 98,823 | 0"
+       },
+       {
+        "id": "F2",
+        "quote": "Net (loss) income and comprehensive (loss) income | $ (72,364) | $ 10,165 | $ (45,524) | $ 6,652"
        },
        {
         "id": "P6",
-        "quote": "GAAP net loss of $(72.4) million or $(5.15) per diluted share due to $98.8 million non-cash goodwill charge"
+        "quote": "\u25aaAdjusted EBITDA: $34 - $36 million"
        },
        {
         "id": "P6",
-        "quote": "Adjusted EBITDA of $151 - $153 million"
+        "quote": "we used excess cash to voluntarily repay $60 million of long-term debt during the quarter"
        }
       ],
-      "quotes_given": 3,
-      "why": "The 2025 base return is inflated by a tax benefit and is not a guide. In 2026 the $98.8 million impairment turns the year into a loss of about -12% on opening equity, after a modest positive Q4. Underlying earnings are about 20 million pre-tax per quarter, which supports mid-teens returns from 2027. I haircut that for rising rates, margin compression and carrier concentration."
+      "quotes_given": 4,
+      "why": "Year 1 (FY2026) already reflects a 9M2026 net loss of $(45.5) million due to the $98.8 million goodwill impairment, partially offset by Q4 guidance ($34-$36 million Adjusted EBITDA), pointing to roughly -12% ROE on $286.8 million opening equity. Excluding the impairment, run-rate pre-tax earnings and lower interest cost after the $60 million Q3 debt repayment support normalized ROEs near 16%-19% in years 2-5 on a small, goodwill-heavy equity base, tempered by Insurance volume declines and margin compression."
      },
      "terminal_growth": {
       "quotes": [
        {
+        "id": "REC",
+        "quote": "Cost of equity r 0.1169; long-run nominal growth anchor g_anchor 0.0375."
+       },
+       {
         "id": "P4",
-        "quote": "increased the federal funds rate by 25 basis points and signaled the potential for additional increases"
+        "quote": "In September 2026 we saw a shift in the Federal Reserve stance on interest rates as they increased the federal funds rate by 25 basis points and signaled the potential for additional increases"
        }
       ],
-      "quotes_given": 1,
-      "why": "A mature, cyclical online-marketing business tied to lending and insurance volumes, with a rate-hiking backdrop. I set growth near the nominal anchor of 3.75%, slightly below it."
+      "quotes_given": 2,
+      "why": "Terminal book growth of 3.5% sits just below the 3.75% nominal anchor, reflecting mature online financial comparison-shopping growth offset by cyclical interest-rate sensitivity, paid-search dependence, and disintermediation risk from AI and direct carrier marketing."
      }
     },
     "risks": [
      {
-      "bear_value": 0.07,
-      "input_hit": "long_run_roe",
-      "risk": "A large insurance carrier, such as Progressive (27% of 2025 revenue), cuts its advertising budget, or per-consumer pricing reverses while volume keeps falling. This would cut returns across the forecast."
-     },
-     {
-      "bear_value": 0.03,
-      "input_hit": "book_growth",
-      "risk": "Further goodwill impairment, or rate-driven weakness in Home and Consumer demand, depresses near-term returns and equity."
-     },
-     {
-      "bear_value": 0.06,
+      "bear_value": 0.04,
       "input_hit": "roe",
-      "risk": "Marketing costs outgrow revenue and AI or search changes disintermediate the platform, so profit stays near the 2025 pre-tax level of about 5% on equity."
+      "risk": "Progressive Casualty Insurance (27% of 2025 consolidated revenue) cuts lead budgets or Insurance pricing reverses after Q3 2026 saw +36% revenue per consumer offset a 15% volume drop."
+     },
+     {
+      "bear_value": -0.2,
+      "input_hit": "book_growth",
+      "risk": "Additional impairment of the remaining $282.7 million goodwill balance (which exceeds $253.2 million total shareholders' equity) wipes out book equity growth and depresses GAAP ROE."
+     },
+     {
+      "bear_value": 0.05,
+      "input_hit": "long_run_roe",
+      "risk": "Rising online media acquisition costs, AI/search disintermediation, or higher interest rates compress variable marketing margin (already down from 30% to 28% YoY in Q3 2026) and structurally erode returns."
      }
     ],
     "route": "financial",
     "scenarios": {
      "bear": {
       "book_growth": [
-       -0.15000000000000002,
-       0.03,
-       0.03,
-       0.009999999999999995,
-       0.0
+       -0.25,
+       -0.06,
+       -0.08,
+       -0.1,
+       -0.11
       ],
-      "long_run_roe": 0.08,
-      "terminal_growth": 0.025
+      "long_run_roe": 0.06,
+      "terminal_growth": 0.015
      },
      "bull": {
       "book_growth": [
-       -0.030000000000000013,
-       0.15,
-       0.15,
-       0.13,
-       0.12
+       0.009999999999999995,
+       0.2,
+       0.18,
+       0.15999999999999998,
+       0.15
       ],
-      "long_run_roe": 0.16,
-      "terminal_growth": 0.045
+      "long_run_roe": 0.2,
+      "terminal_growth": 0.05
      }
     },
     "situation": {
      "base_year_representative": "no",
      "capital_constrained": "no",
      "institution": "other",
-     "roe_position": "Not a bank or insurer: an asset-light online lead-generation marketplace, so book equity is small and returns on it can be high. The 2025 return of 1.39 is not repeatable because it comes from a one-off tax gain. Year 1 (2026) is depressed by a non-cash goodwill write-down. Before the write-down, operations earn roughly mid-teens to high-teens on equity.",
-     "why": "2025 income to common of $151.3 million was driven by a $149.5 million valuation-allowance release, while pre-tax income was only $21.0 million. 2026 includes a $98.8 million non-cash goodwill impairment, so the nine-month net result is a loss. There is no regulatory capital limit; growth in book equity is set by earnings less buybacks and debt repayment, and management is repaying debt and starting buybacks."
+     "roe_position": "LendingTree is a capital-light online financial marketplace, not a bank or insurer. Its FY2025 headline ROE of 139.04% was inflated by a one-off $149.5 million deferred tax valuation allowance release on just $21.0 million of pre-tax income, while 9M2026 dropped into a net loss of $(45.5) million solely because of a $98.8 million non-cash goodwill impairment in Q3 2026. Underlying operating profitability is positive, though pressured by higher mortgage rates, rising variable marketing costs, and heavy Insurance carrier concentration.",
+     "why": "Although classified under Insurance Brokers in Financial Services, LendingTree earns match, click, and call fees with no underwriting reserves or bank regulatory capital requirements. Its base year (FY2025) ROE of 1.3904 is completely unrepresentative because a $149.5 million valuation allowance release boosted net income to $151.3 million on $108.8 million of opening equity. Book equity is dominated by goodwill ($282.7 million) and deferred tax assets ($120.9 million) against $253.2 million of total equity, leaving negative tangible book equity and making GAAP ROE volatile whenever impairments or tax adjustments occur. Excess cash generation is not trapped by regulatory capital, allowing voluntary debt repayment ($60 million in Q3 2026) and planned Q4 2026 share repurchases."
     },
     "value_at_old_defaults": null,
     "values": {
-     "base": 34.04534459156262,
-     "bear": 21.911846286501298,
-     "bull": 66.03272278069606
+     "base": 24.749839744757402,
+     "bear": 19.246286118025154,
+     "bull": 60.091494872363604
     }
    }
   },
   "situation_unclear": false,
   "value_at_old_defaults": null,
-  "version": "decided.fin.v1 2026-11-18 WO_NC9b"
+  "version": "decided.fin.v2 2026-12-18 FB1"
  },
- "equity_value": 422781300.52142316,
+ "equity_value": 342028373.5598925,
  "family": "financial",
  "far_from_price": false,
  "filed_shares": 14062000.0,
@@ -392,9 +453,9 @@
   "Management said in the earnings release that it intends to repurchase shares in the fourth quarter of 2026, the first repurchases since 1Q22."
  ],
  "in_code_book": false,
- "ke": 0.09119161380463127,
+ "ke": 0.11692775623691999,
  "market_cap_at_publish": 558818253,
- "model": "claude-sonnet-5-5",
+ "model": "gemini-helium-medium",
  "news": [
   {
    "day": "2026-12-14",
@@ -425,15 +486,21 @@
  "price_at_publish": 39.79,
  "qwen_book": null,
  "rate_band_verdicts": null,
+ "reading": {
+  "date": "2026-12-12T00:26:58Z",
+  "model": "gemini-4-hydrogen-high via agy",
+  "reused": true,
+  "run_dir": "cache/m3m/runs/TREE_20261212T002658Z_e45439090215_1"
+ },
  "release_truncated": [],
- "screener_commit": "afb691b1ebe42158b57548370643e333316e51c1",
+ "screener_commit": "ac08cc60ee0f634fcaa9e9d77ea3446989d68b1e",
  "seed_base": {
-  "1000": 26.08568947491771,
-  "3000": 34.04534459156262
+  "1000": 23.895925233182073,
+  "3000": 24.749839744757402
  },
  "seeds_agree": true,
  "share_unit_note": null,
- "source": "screener list refresh",
+ "source": "on request (method_changed)",
  "tasks": {
   "business_model": [
    {
@@ -1307,18 +1374,18 @@
  },
  "ticker": "TREE",
  "under_review": null,
- "upside": -0.24343684507130237,
+ "upside": -0.3879434472232737,
  "valuation": null,
- "value_base": 30.065517033240162,
- "value_bear": 19.939929702412186,
- "value_bull": 56.61293684255327,
+ "value_base": 24.32288248896974,
+ "value_bear": 18.508831524868768,
+ "value_bull": 57.24818212474324,
  "value_per_filed_share": {
-  "base": 30.065517033240162,
-  "bear": 19.939929702412186,
-  "bull": 56.61293684255327
+  "base": 24.32288248896974,
+  "bear": 18.508831524868768,
+  "bull": 57.24818212474324
  },
  "valued": true,
  "verdict": "AVOID",
  "verdict_depends_on_rate": null,
- "verdict_reason": "expected return -5.4 points a year against the required return over 3 years"
+ "verdict_reason": "expected return -8.8 points a year against the required return over 3 years"
 }
