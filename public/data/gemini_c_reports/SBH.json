@@ -1,383 +1,741 @@
 {
- "alpha_pts": 12.499941835545627,
+ "alpha_pts": 24.48809784565043,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-11-10T21:02:38.000Z",
   "accepted_utc": "2026-11-11T02:02:38Z",
   "accession": "0001368458-26-000020",
-  "decision_time": "2026-12-12T00:42:56Z",
+  "decision_time": "2026-12-21T07:10:16Z",
   "form": "10-K",
   "period": "2026-09-30"
  },
  "claims": 73,
  "claims_supported": 68,
- "date": "2026-12-12T00:42:56Z",
+ "date": "2026-12-21T07:10:16Z",
  "decided": {
   "flags": [
-   "run 1000: quotes_verified: 13 of 13",
-   "run 3000: quotes_verified: 12 of 12"
+   "situation_unclear",
+   "run 1000: quotes_verified: 16 of 16",
+   "run 3000: quotes_verified: 20 of 20",
+   "run 3000: non_operating_material_zeroed: 62,182,647"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "margin 0.0874 (persist), growth 0.0375, terminal RONIC 0.0812 (equity return r 0.1035), F 10",
-  "run_gap": 0.014201144834542786,
+  "old_defaults_inputs": "margin 0.0874 (persist), growth 0.0375, terminal RONIC 0.0786 (equity return r 0.0989), F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 0.8491141700862664,
+    "beta_se": 0.05927712737239853,
+    "beta_used": 0.8586936541830236,
+    "beta_used_unclamped": 0.8586936541830236,
+    "days": 1260,
+    "first_day": "2021-12-13",
+    "last_day": "2026-12-18",
+    "sector_loading": 1.13132,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "SBH",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9660549744855184,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.09888109223670069,
+   "loading_adjusted": 1.13132,
+   "rf": 0.0499,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.11884558387971365,
+   "ke_low": 0.07891660059368773,
+   "values_high": {
+    "base": 25.436909511388755,
+    "bear": 21.569107669010652,
+    "bull": 30.416823873387585
+   },
+   "values_low": {
+    "base": 39.740920168710176,
+    "bear": 30.5331721254538,
+    "bull": 54.17137068863171
+   }
+  },
+  "run_gap": 0.008465521498477806,
   "runs": {
    "1000": {
     "adjustments": {
-     "base_year_one_offs": [
-      {
-       "amount": 551000.0,
-       "printed": 551,
-       "quotes": [
-        {
-         "id": "F3",
-         "quote": "Loss on extinguishment of debt | 551 | 1,120 | 3,734"
-        }
-       ],
-       "quotes_given": 1,
-       "scale": "thousands",
-       "sign": "charge",
-       "what": "Loss on extinguishment of debt, which sits within interest expense below operating income and will not recur"
-      }
-     ],
      "capital_events": null,
      "cash_interest_returned": 0.0,
      "cash_not_free": null,
      "excess_cash_after": 158163000.0,
      "excess_cash_before": 158163000.0,
-     "k0_after": 61631647.362399995,
+     "k0_after": 5862800.676706798,
      "k0_before": 62182647.362399995,
      "k0_interest": 55701000.0,
-     "one_offs_charge": 551000.0,
-     "one_offs_gain": 0,
+     "non_operating": {
+      "anchor": "median_5y",
+      "at_code_figure": {
+       "k_recur": 5732318.93015341,
+       "rate_band": {
+        "half_width": 0.019964491643012963,
+        "ke_high": 0.11884558387971365,
+        "ke_low": 0.07891660059368773,
+        "values_high": {
+         "base": 25.52875777628671,
+         "bear": 21.17830386698496,
+         "bull": 31.025265827325473
+        },
+        "values_low": {
+         "base": 39.96786021407751,
+         "bear": 29.793140495744442,
+         "bull": 55.69409205495653
+        }
+       },
+       "rule": "the earlier years' median",
+       "values": {
+        "base": 31.03979696136621,
+        "bear": 24.655355571366663,
+        "bull": 39.753632057649696
+       },
+       "values_alt": null
+      },
+      "explanation": {
+       "id": "F2",
+       "quote": "Operating earnings | 326,453 | 327,810 | 282,733"
+      },
+      "flags": [],
+      "items": [],
+      "k_other0": 62182647.36240001,
+      "k_recur": 5862800.676706815,
+      "mode": "historical_anchor",
+      "profile": {
+       "flagged": true,
+       "flips": false,
+       "high": 62182647.36240001,
+       "impact_median_prior": 0.179747799843536,
+       "impact_zero": 0.1980005141201801,
+       "k_other0": 62182647.36240001,
+       "low": 736315.0647999999,
+       "mad_prior": 356433.59815983893,
+       "median": 5862800.676706815,
+       "median_prior": 5732318.93015341,
+       "op": {
+        "base_only": false,
+        "excess0": 0.0,
+        "gp_above_sga": true,
+        "k_cost": true,
+        "k_offsets": false,
+        "leak": false,
+        "n_material": 0,
+        "n_years": 5,
+        "tripped": false,
+        "years": {
+         "2022-09-30": {
+          "excess": -27577000.0,
+          "gp": 1919165000.0,
+          "material": false,
+          "oi": 337640000.0,
+          "revenue": 3815565000.0,
+          "sga": 1553948000.0
+         },
+         "2023-09-30": {
+          "excess": -17205000.0,
+          "gp": 1898180000.0,
+          "material": false,
+          "oi": 325029000.0,
+          "revenue": 3728131000.0,
+          "sga": 1555946000.0
+         },
+         "2024-09-30": {
+          "excess": 0.0,
+          "gp": 1890332000.0,
+          "material": false,
+          "oi": 282733000.0,
+          "revenue": 3717031000.0,
+          "sga": 1607599000.0
+         },
+         "2025-09-30": {
+          "excess": 0.0,
+          "gp": 1910748000.0,
+          "material": false,
+          "oi": 327810000.0,
+          "revenue": 3701424000.0,
+          "sga": 1582938000.0
+         },
+         "2026-09-30": {
+          "excess": 0.0,
+          "gp": 1943726000.0,
+          "material": false,
+          "oi": 326453000.0,
+          "revenue": 3734567000.0,
+          "sga": 1617273000.0
+         }
+        }
+       },
+       "price": 16.99,
+       "same_sign": true,
+       "short": false,
+       "sign_changes": 0,
+       "spike": true,
+       "trend": false,
+       "value_basis": "record_neutral",
+       "years": 5
+      },
+      "rationale": "The FY2026 income statement shows no non-operating line between operating earnings ($326.5 million), interest expense ($56.4 million), and pretax earnings ($270.1 million), so the $62.2 million non-operating residual computed in REC for FY2026 is a spike well above the $5.7 million prior-year median. Using the 5-year median ($5.9 million) aligns with the steady 2023-2025 level ($5.6-$6.3 million) rather than locking in the base-year spike forever.",
+      "value_affine": true,
+      "value_slope": -8.787008002656194e-08
+     },
+     "nonop_taken_out": 56319846.6856932,
      "stamps": [
-      "base_year_one_offs_taken_out_of_k0",
+      "non_operating_held_from_read",
       "ronic0_not_readjusted"
      ],
      "w_after": 0.16051044204053644,
      "w_before": 0.16051044204053644,
-     "x0_after": 198093044.42792043,
+     "x0_after": 239403958.89021462,
      "x0_before": 197684889.78206572
     },
     "confidence": "medium",
     "diagnostics": {
-     "da_rule": "vintages",
+     "da_rule": "net_rollforward",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 2110358121.6069472,
-     "seam_ratio": 1.030220448359905,
-     "tv_share": 0.38314636544465863,
-     "wedge_rate_5": 0.008467959631837082
+     "equity_value": 2722461007.716936,
+     "seam_ratio": 1.0123065744664115,
+     "tv_share": 0.2989150459909822,
+     "wedge_rate_5": 0.0003548046319421055
     },
     "flags": [
-     "quotes_verified: 13 of 13"
+     "quotes_verified: 16 of 16"
     ],
     "inputs": {
      "capex_to_revenue": 0.032,
-     "fade_years": 8,
+     "fade_years": 10,
      "long_run_op_margin": 0.088,
      "op_margin": [
-      0.0885,
+      0.088,
       0.089,
-      0.089,
-      0.0888,
-      0.0885
+      0.09,
+      0.09,
+      0.09
      ],
-     "return_on_new_investment_long_run": 0.15,
+     "return_on_new_investment_long_run": 0.12,
      "rev_growth": [
-      0.014,
+      0.012,
       0.015,
       0.015,
-      0.015,
-      0.015
+      0.018,
+      0.02
      ],
-     "terminal_growth": 0.025
+     "terminal_growth": 0.015
     },
-    "old_defaults_inputs": "margin 0.0874 (persist), growth 0.0375, terminal RONIC 0.0812 (equity return r 0.1035), F 10",
+    "old_defaults_inputs": "margin 0.0874 (persist), growth 0.0375, terminal RONIC 0.0786 (equity return r 0.0989), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 5,
      "kept": 68
     },
     "ranges": {
      "long_run_op_margin": [
-      0.08,
-      0.095
+      0.07,
+      0.105
      ],
      "rev_growth_y3": [
-      0.005,
-      0.022
+      -0.01,
+      0.035
      ],
      "terminal_growth": [
-      0.015,
-      0.032
+      0.0,
+      0.03
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.8491141700862664,
+      "beta_se": 0.05927712737239853,
+      "beta_used": 0.8586936541830236,
+      "beta_used_unclamped": 0.8586936541830236,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 1.13132,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "SBH",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9660549744855184,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.09888109223670069,
+     "loading_adjusted": 1.13132,
+     "rf": 0.0499,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.11884558387971365,
+     "ke_low": 0.07891660059368773,
+     "values_high": {
+      "base": 25.519392948817494,
+      "bear": 21.169578199326853,
+      "bull": 31.015220374537435
+     },
+     "values_low": {
+      "base": 39.95300114591294,
+      "bear": 29.780145887971305,
+      "bull": 55.676658879857314
+     }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
-        "id": "P4",
-        "quote": "Capital Expenditures Approximately $140"
+        "id": "REC",
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0270; depreciation (without amortization of acquired intangibles) / revenue 0.0265."
        },
        {
-        "id": "REC",
-        "quote": "capital expenditure / revenue 0.0270"
+        "id": "F3",
+        "quote": "Payments for property and equipment | (112,442) | (102,145) | (101,165)"
+       },
+       {
+        "id": "P3",
+        "quote": "Cash used in investing activities increased in fiscal 2026 primarily due to higher capital expenditures, including the build out of our new corporate headquarters and investments in stores through our Sally Ignited initiative, as well as the absence of proceeds from the sale of our former corporate headquarters received in fiscal 2025."
        }
       ],
-      "quotes_given": 2,
-      "why": "Capex was 3.0% of revenue in fiscal 2026 against a pooled 2.7%. Fiscal 2027 is guided to about $140 million (about 3.7%) for Ignited and the new headquarters. I use 3.2% as a blend, assuming some normalization."
+      "quotes_given": 3,
+      "why": "The cash flow statement reports only property and equipment additions ($112.4 million, or 3.01% of FY2026 sales), with a 5-year pooled ratio of 2.70% and no separate capitalized software line. FY2027 guidance calls for approximately $140 million in capex (~3.7% of guided sales) for Sally Ignited remodels and IT investments, so 3.2% blends the elevated near-term refresh spend with normalization toward the historical ~2.7%-3.0% run rate."
      },
      "fade_years": {
       "quotes": [
        {
         "id": "P1",
-        "quote": "Although the FFG program is largely complete, we remain focused on sustaining these efficiencies"
+        "quote": "At the end of the fiscal year, 80 stores in various markets throughout the U.S. have been refreshed or opened, and we plan to expand Sally Ignited to 100 additional stores during fiscal year 2027."
        }
       ],
       "quotes_given": 1,
-      "why": "Growth and margins are already near steady state, with cost savings largely complete, so a moderate fade of 8 years is enough."
+      "why": "As a mature specialty retailer with an established 4,390-store footprint, owned-brand mix, and ongoing store refresh cycle, a 10-year fade period reasonably captures the gradual convergence from year 5 to long-run steady state."
      },
      "long_run_op_margin": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "2025-09-30 | $3,701.4 million | -0.0042 | 0.0886"
+        "id": "P3",
+        "quote": "Operating margin was 8.7% compared to 8.9% in fiscal 2025, which included a $26.6 million gain on the sale of our former corporate headquarters;"
        },
        {
-        "id": "P2",
-        "quote": "Competitive conditions may limit our ability to maintain prices or may require us to reduce prices to retain business or channel share"
+        "id": "P1",
+        "quote": "Our Fuel for Growth (\u201cFFG\u201d) program has contributed to improved profitability and operating efficiencies, achieving its targeted annualized run-rate savings in fiscal 2026."
        }
       ],
       "quotes_given": 2,
-      "why": "The 5-year median margin is about 8.7%, so there is no gap to mean-revert. I allow slight improvement from owned-brand mix and the Ignited refresh, offset by competition and supplier leverage, and settle at 8.8%."
+      "why": "SBH's FY2022-FY2026 median GAAP operating margin is 8.74% (noting FY2025 included a $26.6 million HQ sale gain). Given competitive pressure across retail and online channels plus persistent store rent and labor costs, 8.8% reflects the sustainable post-Fuel-for-Growth margin profile."
      },
      "op_margin": {
       "quotes": [
        {
         "id": "P4",
-        "quote": "Adjusted Operating Earnings $334 million to $347 million"
+        "quote": "GAAP operating earnings of $326 million and GAAP operating margin of 8.7%, a decrease of 20 basis points compared to the prior year;"
        },
        {
-        "id": "P3",
-        "quote": "Operating margin was 8.7% compared to 8.9% in fiscal 2025"
+        "id": "P4",
+        "quote": "Adjusted Operating Earnings of $334 million and Adjusted Operating Margin of 9.0%, an increase of 10 basis points compared to the prior year;"
+       },
+       {
+        "id": "P1",
+        "quote": "Although the FFG program is largely complete, we remain focused on sustaining these efficiencies and identifying additional opportunities for improvement."
        }
       ],
-      "quotes_given": 2,
-      "why": "Adjusted operating earnings guidance of $334-347 million on about $3.79 billion of sales implies roughly 8.8-9.2% adjusted, with GAAP a little below because of charges. I hold GAAP margin near 8.9%. The Fuel for Growth savings are done, and tariffs and rent limit further expansion."
+      "quotes_given": 3,
+      "why": "FY2026 GAAP operating margin was 8.7% (Adjusted 9.0%), and FY2027 Adjusted operating earnings guidance of $334-$347 million implies roughly 9.0% at the midpoint. With Fuel for Growth largely complete and HQ relocation expenses fading, GAAP operating margin should move gradually from 8.8% in year 1 to 9.0% by year 3-5 rather than reverting to pre-2020 double-digit levels."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Base year: return on tangible capital 0.2605"
+        "quote": "Base year: return on tangible capital 0.2605; tax rate 0.2592; total debt $788.0 million; cash counted as excess $158.2 million; net debt (debt less that cash) $629.9 million."
        },
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0812."
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0786."
+       },
+       {
+        "id": "P2",
+        "quote": "Furthermore, there are few significant barriers to entry into the marketplace for most of the products we sell, making it easy for new market entrants to compete with us."
        }
       ],
-      "quotes_given": 2,
-      "why": "The base-year return on tangible capital is high at 0.26 because of the low-asset retail model. New remodel and growth capital faces competition and has no quantified payback, so I take 15%, well above the 8.1% value-neutral level but far below the current return."
+      "quotes_given": 3,
+      "why": "While base-year return on tangible capital is 26.05%, low barriers to entry in beauty retail and short-notice supplier contracts limit durable excess returns on incremental store and digital investments. I fade incremental returns to 12.0%, modestly above the 7.86% break-even return."
      },
      "rev_growth": {
       "quotes": [
        {
-        "id": "P4",
-        "quote": "Consolidated Net Sales $3.77 billion to $3.81 billion Comparable Sales Growth of 1% to 2%"
+        "id": "P3",
+        "quote": "Consolidated net sales increased $33.1 million, or 0.9%, to $3,734.6 million and included a favorable impact from changes in foreign currency exchange rates of $27.0 million, or 0.7% of consolidated net sales;"
        },
        {
-        "id": "P3",
-        "quote": "Consolidated comparable sales increased 0.5% compared to the prior fiscal year"
+        "id": "P4",
+        "quote": "Consolidated Net Sales $3.77 billion to $3.81 billion Comparable Sales Growth of 1% to 2% Adjusted Operating Earnings $334 million to $347 million"
        }
       ],
       "quotes_given": 2,
-      "why": "Fiscal 2026 growth was 0.9%, helped by 0.7% from currency, and comparable sales were only 0.5%. Guidance implies 1-2% growth, but BSG is shrinking and Sally's store count is falling. I haircut the guide slightly, at 1.4-1.5% a year, for a sustained modest recovery."
+      "why": "FY2027 guidance calls for $3.77-$3.81 billion in net sales (+1.5% at midpoint) and 1%-2% comparable sales, following FY2026's 0.9% total growth (0.7% FX, 0.5% comp). Because 10-year revenue has drifted slightly negative (FY2016 $3,952.6 million to FY2026 $3,734.6 million) and store count is shrinking modestly, I start slightly below the FY2027 guidance midpoint at 1.2% and edge gradually to 2.0% by year 5 as Sally Ignited remodels and digital sales offset mature physical traffic."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "long-run nominal growth anchor g_anchor 0.0375"
+        "quote": "Cost of equity r 0.0989; long-run nominal growth anchor g_anchor 0.0375."
        },
        {
-        "id": "P2",
-        "quote": "there are few significant barriers to entry into the marketplace for most of the products we sell"
+        "id": "P3",
+        "quote": "Consolidated comparable sales increased 0.5% compared to the prior fiscal year;"
        }
       ],
       "quotes_given": 2,
-      "why": "This is a mature specialty retailer and distributor with flat revenue for a decade, low barriers to entry and a shrinking store base. I use 2.5%, below the 3.75% anchor."
+      "why": "Although the macro nominal growth anchor is 3.75%, Sally Beauty's store footprint declined from 4,422 to 4,390 in FY2026 and consolidated revenue has been flat to slightly lower over the past decade. A 1.5% perpetual growth rate reflects modest price/mix and digital gains without assuming structural unit expansion."
      }
     },
     "risks": [
      {
-      "bear_value": 0.005,
-      "input_hit": "rev_growth",
-      "risk": "BSG's comparable sales decline is structural (stylist spending, loss of exclusive distribution rights, supplier direct selling), and Sally's gains do not offset it, so growth stalls near zero"
+      "bear_value": 0.065,
+      "input_hit": "long_run_op_margin",
+      "risk": "BSG exclusive distribution rights loss or short-notice supplier termination erodes vendor access and compresses operating margin."
+     },
+     {
+      "bear_value": 0.038,
+      "input_hit": "capex_to_revenue",
+      "risk": "Sally Ignited store refreshes fail to generate sustained comparable sales lift while elevated capital spending continues."
+     },
+     {
+      "bear_value": -0.005,
+      "input_hit": "terminal_growth",
+      "risk": "Structural channel shift to mass merchandisers and online marketplaces leaves Sally Beauty's revenue shrinking over the long run."
      },
      {
       "bear_value": 0.08,
-      "input_hit": "long_run_op_margin",
-      "risk": "Tariffs, supplier cost pass-through, price competition and rent/labor inflation compress margins as the Fuel for Growth savings are exhausted"
-     },
-     {
-      "bear_value": 0.09,
       "input_hit": "return_on_new_investment_long_run",
-      "risk": "Ignited and Happy Beauty Co. spending fails to lift sales, so returns on new capital fall toward the cost of capital"
+      "risk": "Increased competition and price-sensitive consumers force promotional discounting that depresses incremental returns on invested capital toward cost of capital."
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.08,
+      "long_run_op_margin": 0.07,
       "rev_growth": [
-       0.004000000000000002,
-       0.005000000000000001,
-       0.005000000000000001,
-       0.005000000000000001,
-       0.005000000000000001
+       -0.013000000000000001,
+       -0.010000000000000002,
+       -0.010000000000000002,
+       -0.007000000000000003,
+       -0.005000000000000001
       ],
-      "terminal_growth": 0.015
+      "terminal_growth": 0.0
      },
      "bull": {
-      "long_run_op_margin": 0.095,
+      "long_run_op_margin": 0.105,
       "rev_growth": [
-       0.020999999999999998,
-       0.022,
-       0.022,
-       0.022,
-       0.022
+       0.032,
+       0.035,
+       0.035,
+       0.038000000000000006,
+       0.04000000000000001
       ],
-      "terminal_growth": 0.032
+      "terminal_growth": 0.03
      }
     },
     "situation": {
      "base_year_representative": "yes",
-     "cyclical": "no",
+     "cyclical": "yes",
      "debt_level_representative": {
-      "answer": "yes",
-      "why": "Debt of about $788 million is about 1.4x net leverage, with $80 million repaid in the year and the remainder in 2032 notes and a term loan that is being paid down."
+      "answer": "unclear",
+      "why": "Management repaid $80.0 million of Term Loan B debt in FY2026, reducing debt principal to $795.0 million (1.4x net leverage), and has not stated whether remaining free cash flow will be used to further pay down the $195.0 million Term Loan B or held near current leverage."
      },
-     "margin_position": "The 8.74% operating margin sits at the company's own 5-year median of about 0.0874. It is well below the 11-13% margins of 2016-2019. The gap reflects years of flat sales, inflation in labor and rent, and a price-sensitive consumer. The Fuel for Growth savings are now largely realized, so the cost tailwind is fading.",
+     "margin_position": "FY2026 GAAP operating margin of 8.74% sits right at the 2022-2026 average (8.7%-8.9% ex-FY2024 trough of 7.61%), aided by Fuel for Growth gross margin expansion to 52.0% but well below FY2016-FY2019 margins of 10.85%-12.61%.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The effective rate was 25.9% against 25.6% a year earlier, a stable level consistent with a US-centered business."
+      "why": "The FY2026 effective tax rate of 25.9% closely matches FY2025 (25.6%) and FY2024 (25.6%), with only normal jurisdictional and tax-credit fluctuations."
      },
-     "why": "Fiscal 2026 GAAP operating margin of 8.7% is in line with the last five years (8.9% in 2025, 8.7% in 2023, 8.85% in 2022), apart from a 7.6% trough in 2024. The prior year included a $26.6 million headquarters gain, so 2026 is the cleaner base. Sales growth is only 0.9%, with comparable sales at 0.5%, and management guides to a modest 1-2% pickup."
+     "why": "FY2026 had no large one-time asset sale gain (unlike FY2025's $26.6 million gain on the sale of the former corporate headquarters), and Fuel for Growth plus corporate HQ relocation adjustments totaled only $7.9 million (~21 bps of revenue). Revenue grew 0.9% (+0.5% comparable sales, +0.7% FX), consistent with a mature specialty retailer serving price-sensitive consumers. Although core hair color and care (>70% of sales) moderate volatility, Sally Beauty operates in Consumer Cyclical specialty retail with store-closure sensitivity and discretionary basket pressure."
     },
-    "value_at_old_defaults": 24.655215599065105,
+    "value_at_old_defaults": 28.27017301459758,
     "values": {
-     "base": 23.382198897443196,
-     "bear": 20.32928957444766,
-     "bull": 26.324929937369205
+     "base": 31.02833151985455,
+     "bear": 24.644924816049915,
+     "bull": 39.74094379420401
     }
    },
    "3000": {
     "adjustments": {
-     "base_year_one_offs": [],
      "capital_events": null,
      "cash_interest_returned": 0.0,
      "cash_not_free": null,
      "excess_cash_after": 158163000.0,
      "excess_cash_before": 158163000.0,
-     "k0_after": 62182647.362399995,
+     "k0_after": -1.4901161193847656e-08,
      "k0_before": 62182647.362399995,
      "k0_interest": 55701000.0,
-     "one_offs_charge": 0,
-     "one_offs_gain": 0,
-     "stamps": [],
+     "non_operating": {
+      "anchor": null,
+      "at_code_figure": {
+       "k_recur": 5732318.93015341,
+       "rate_band": {
+        "half_width": 0.019964491643012963,
+        "ke_high": 0.11884558387971365,
+        "ke_low": 0.07891660059368773,
+        "values_high": {
+         "base": 24.947599824191986,
+         "bear": 21.583597379509833,
+         "bull": 29.384416506195272
+        },
+        "values_low": {
+         "base": 38.88470399708618,
+         "bear": 30.711846392599934,
+         "bull": 51.91433369728679
+        }
+       },
+       "rule": "the earlier years' median",
+       "values": {
+        "base": 30.269207627919794,
+        "bear": 25.252126516246637,
+        "bull": 37.37680296489572
+       },
+       "values_alt": null
+      },
+      "explanation": {
+       "id": "F2",
+       "quote": "Operating earnings | 326,453 | 327,810 | 282,733"
+      },
+      "flags": [
+       "non_operating_material_zeroed: 62,182,647"
+      ],
+      "items": [],
+      "k_other0": 62182647.36240001,
+      "k_recur": 0.0,
+      "mode": "zero",
+      "profile": {
+       "flagged": true,
+       "flips": false,
+       "high": 62182647.36240001,
+       "impact_median_prior": 0.179747799843536,
+       "impact_zero": 0.1980005141201801,
+       "k_other0": 62182647.36240001,
+       "low": 736315.0647999999,
+       "mad_prior": 356433.59815983893,
+       "median": 5862800.676706815,
+       "median_prior": 5732318.93015341,
+       "op": {
+        "base_only": false,
+        "excess0": 0.0,
+        "gp_above_sga": true,
+        "k_cost": true,
+        "k_offsets": false,
+        "leak": false,
+        "n_material": 0,
+        "n_years": 5,
+        "tripped": false,
+        "years": {
+         "2022-09-30": {
+          "excess": -27577000.0,
+          "gp": 1919165000.0,
+          "material": false,
+          "oi": 337640000.0,
+          "revenue": 3815565000.0,
+          "sga": 1553948000.0
+         },
+         "2023-09-30": {
+          "excess": -17205000.0,
+          "gp": 1898180000.0,
+          "material": false,
+          "oi": 325029000.0,
+          "revenue": 3728131000.0,
+          "sga": 1555946000.0
+         },
+         "2024-09-30": {
+          "excess": 0.0,
+          "gp": 1890332000.0,
+          "material": false,
+          "oi": 282733000.0,
+          "revenue": 3717031000.0,
+          "sga": 1607599000.0
+         },
+         "2025-09-30": {
+          "excess": 0.0,
+          "gp": 1910748000.0,
+          "material": false,
+          "oi": 327810000.0,
+          "revenue": 3701424000.0,
+          "sga": 1582938000.0
+         },
+         "2026-09-30": {
+          "excess": 0.0,
+          "gp": 1943726000.0,
+          "material": false,
+          "oi": 326453000.0,
+          "revenue": 3734567000.0,
+          "sga": 1617273000.0
+         }
+        }
+       },
+       "price": 16.99,
+       "same_sign": true,
+       "short": false,
+       "sign_changes": 0,
+       "spike": true,
+       "trend": false,
+       "value_basis": "record_neutral",
+       "years": 5
+      },
+      "rationale": "On the FY26 GAAP income statement, operating earnings ($326,453 thousand) less interest expense ($56,352 thousand) equals earnings before provision for income taxes ($270,101 thousand) exactly, leaving no separate recurring non-operating expense other than interest. The small $551 thousand loss on extinguishment of debt is a one-off financing item, and the $62.2 million figure in REC reflects debt interest rather than an additional ongoing non-operating cost.",
+      "value_affine": true,
+      "value_slope": -8.679908214068276e-08
+     },
+     "nonop_taken_out": 62182647.36240001,
+     "stamps": [
+      "non_operating_held_from_read",
+      "ronic0_not_readjusted"
+     ],
      "w_after": 0.16051044204053644,
      "w_before": 0.16051044204053644,
-     "x0_after": 197684889.78206572,
+     "x0_after": 243746843.3437862,
      "x0_before": 197684889.78206572
     },
     "confidence": "medium",
     "diagnostics": {
-     "da_rule": "vintages",
+     "da_rule": "net_rollforward",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 2142759994.5890818,
-     "seam_ratio": 1.0311432717149223,
-     "tv_share": 0.319316267032585,
-     "wedge_rate_5": 0.008433826862726602
+     "equity_value": 2698205754.916952,
+     "seam_ratio": 1.006814765255745,
+     "tv_share": 0.34673414777744915,
+     "wedge_rate_5": 0.0005718059522164004
     },
     "flags": [
-     "quotes_verified: 12 of 12"
+     "quotes_verified: 20 of 20",
+     "non_operating_material_zeroed: 62,182,647"
     ],
     "inputs": {
      "capex_to_revenue": 0.032,
-     "fade_years": 10,
-     "long_run_op_margin": 0.092,
+     "fade_years": 8,
+     "long_run_op_margin": 0.087,
      "op_margin": [
-      0.0885,
-      0.0895,
-      0.09,
-      0.091,
-      0.0915
+      0.088,
+      0.089,
+      0.089,
+      0.089,
+      0.088
      ],
      "return_on_new_investment_long_run": 0.14,
      "rev_growth": [
       0.015,
       0.015,
       0.015,
-      0.015,
-      0.0175
+      0.013,
+      0.012
      ],
-     "terminal_growth": 0.02
+     "terminal_growth": 0.015
     },
-    "old_defaults_inputs": "margin 0.0874 (persist), growth 0.0375, terminal RONIC 0.0812 (equity return r 0.1035), F 10",
+    "old_defaults_inputs": "margin 0.0874 (persist), growth 0.0375, terminal RONIC 0.0786 (equity return r 0.0989), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 5,
      "kept": 68
     },
     "ranges": {
      "long_run_op_margin": [
-      0.08,
-      0.105
+      0.073,
+      0.1
      ],
      "rev_growth_y3": [
       0.0,
       0.03
      ],
      "terminal_growth": [
-      0.01,
+      0.0,
       0.03
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.8491141700862664,
+      "beta_se": 0.05927712737239853,
+      "beta_used": 0.8586936541830236,
+      "beta_used_unclamped": 0.8586936541830236,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 1.13132,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "SBH",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9660549744855184,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.09888109223670069,
+     "loading_adjusted": 1.13132,
+     "rf": 0.0499,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.11884558387971365,
+     "ke_low": 0.07891660059368773,
+     "values_high": {
+      "base": 25.354426073960017,
+      "bear": 21.96863713869445,
+      "bull": 29.818427372237732
+     },
+     "values_low": {
+      "base": 39.5288391915074,
+      "bear": 31.286198362936293,
+      "bull": 52.66608249740611
+     }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
-        "id": "P4",
-        "quote": "Capital Expenditures Approximately $140"
+        "id": "REC",
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0270; depreciation (without amortization of acquired intangibles) / revenue 0.0265."
        },
        {
-        "id": "REC",
-        "quote": "capital expenditure / revenue 0.0270"
+        "id": "F3",
+        "quote": "Payments for property and equipment | (112,442) | (102,145) | (101,165)"
+       },
+       {
+        "id": "P4",
+        "quote": "Capital Expenditures Approximately $140"
        }
       ],
-      "quotes_given": 2,
-      "why": "Capex rose to 3.0% of revenue in fiscal 2026 and guidance is about $140 million (roughly 3.7%) for the Sally Ignited rollout and the new headquarters. That is above the 2.7% pooled average, so I hold 3.2% over the five years as the spending eases."
+      "quotes_given": 3,
+      "why": "Five-year pooled capex/revenue is 2.70%, with no separate capitalized software or customer-acquisition lines on the cash flow statement. FY27 capital expenditures are guided to approximately $140 million (~3.7% of midpoint guided sales) to fund 100 additional Sally Ignited refreshes and IT projects, so 3.2% captures an elevated near-term wave moderating toward historical maintenance levels."
      },
      "fade_years": {
       "quotes": [
        {
+        "id": "P2",
+        "quote": "Furthermore, there are few significant barriers to entry into the marketplace for most of the products we sell, making it easy for new market entrants to compete with us."
+       },
+       {
         "id": "P1",
-        "quote": "we plan to expand Sally Ignited to 100 additional stores during fiscal year 2027"
+        "quote": "At the end of the fiscal year, 80 stores in various markets throughout the U.S. have been refreshed or opened, and we plan to expand Sally Ignited to 100 additional stores during fiscal year 2027."
        }
       ],
-      "quotes_given": 1,
-      "why": "The margin and growth fade is modest, so a ten-year fade is a middle choice. Evidence on whether Sally Ignited and BSG can change the trajectory is limited."
+      "quotes_given": 2,
+      "why": "Because Year 5 margin (8.8%) and growth (1.2%) are already close to long-run levels and competitive barriers to entry are low, an 8-year fade appropriately bridges remaining store-refresh and digital initiatives into mature steady state."
      },
      "long_run_op_margin": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "2019-09-30 | $3,876.4 million | -0.0143 | 0.1183"
+        "quote": "2026-09-30 | $3,734.6 million | 0.0090 | 0.0874"
        },
        {
         "id": "REC",
-        "quote": "2024-09-30 | $3,717.0 million | -0.0030 | 0.0761"
+        "quote": "2016-09-30 | $3,952.6 million | n/a | 0.1261"
+       },
+       {
+        "id": "P2",
+        "quote": "Furthermore, there are few significant barriers to entry into the marketplace for most of the products we sell, making it easy for new market entrants to compete with us."
        }
       ],
-      "quotes_given": 2,
-      "why": "Margins were 11-12% before 2020 but have been 7.6-8.9% for the last four years amid competitive pressure and low barriers to entry. I fade only partway above today's level, to about 9.2%, because the cost program is done and growth is thin."
+      "quotes_given": 3,
+      "why": "The five-year median GAAP operating margin (FY22\u2013FY26) is 8.74%, and the structural step-down from pre-FY20 margins (10.85%\u201312.61%) reflects lasting competitive and e-commerce pressures. Holding the long-run margin at 8.7% assumes owned-brand penetration and sustained FFG efficiencies balance low barriers to entry, rent/wage inflation, and supplier power."
      },
      "op_margin": {
       "quotes": [
@@ -386,26 +744,34 @@
         "quote": "Adjusted Operating Earnings $334 million to $347 million"
        },
        {
-        "id": "P3",
-        "quote": "Operating margin was 8.7% compared to 8.9% in fiscal 2025"
+        "id": "P1",
+        "quote": "Although the FFG program is largely complete, we remain focused on sustaining these efficiencies and identifying additional opportunities for improvement."
+       },
+       {
+        "id": "REC",
+        "quote": "2026-09-30 | $3,734.6 million | 0.0090 | 0.0874"
        }
       ],
-      "quotes_given": 2,
-      "why": "Guided adjusted operating earnings of $334-347 million on $3.77-3.81 billion of sales imply about 8.9-9.1% adjusted and roughly 8.85% GAAP in year 1. I assume slow gains from Sally Ignited and owned-brand mix, partly offset by wage, rent and tariff pressure and the fading Fuel for Growth savings."
+      "quotes_given": 3,
+      "why": "FY27 adjusted operating earnings guidance of $334 million to $347 million implies roughly an 8.8%\u20139.2% adjusted operating margin. With Fuel for Growth largely complete and HQ relocation duplicate rent winding down, GAAP operating margin should move slightly above FY26's 8.74% toward 8.9% before stabilizing near 8.8% under ongoing store labor, rent, and e-commerce fulfillment cost pressure."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "return on tangible capital 0.2605"
+        "quote": "Base year: return on tangible capital 0.2605; tax rate 0.2592; total debt $788.0 million; cash counted as excess $158.2 million; net debt (debt less that cash) $629.9 million."
        },
        {
-        "id": "P2",
-        "quote": "there are few significant barriers to entry into the marketplace for most of the products we sell"
+        "id": "REC",
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0786."
+       },
+       {
+        "id": "P1",
+        "quote": "During the fiscal years 2026, 2025, and 2024, our Sally owned brand sales have been approximately 36%, 35%, and 34%, respectively, of total Sally sales."
        }
       ],
-      "quotes_given": 2,
-      "why": "The base-year return on tangible capital of 26% is high because the asset base is lean (leased stores). New investment in a competitive, low-barrier industry should earn much less, but still above the 8.1% break-even, so I use about 14%."
+      "quotes_given": 3,
+      "why": "Base-year return on tangible capital is high at 26.05%, well above the 7.86% value-neutral return, supported by leased stores and owned brands. Incremental capital spent on store refreshes, digital platforms, and distribution in a highly competitive retail market is unlikely to sustain 26%, so fading incremental returns to 14% balances current capital efficiency against competitive pressure."
      },
      "rev_growth": {
       "quotes": [
@@ -414,119 +780,151 @@
         "quote": "Consolidated Net Sales $3.77 billion to $3.81 billion"
        },
        {
+        "id": "P4",
+        "quote": "Comparable Sales Growth of 1% to 2%"
+       },
+       {
         "id": "P3",
-        "quote": "Consolidated comparable sales increased 0.5% compared to the prior fiscal year;"
+        "quote": "Consolidated net sales increased $33.1 million, or 0.9%, to $3,734.6 million and included a favorable impact from changes in foreign currency exchange rates of $27.0 million, or 0.7% of consolidated net sales;"
        }
       ],
-      "quotes_given": 2,
-      "why": "Fiscal 2026 growth was 0.9% with comparable sales up only 0.5%, and BSG is shrinking while Sally's store count falls. Guidance of 1-2% comparable sales is a modest pickup, so I use about 1.5% a year, a little above the recent flat history but far below the nominal anchor."
+      "quotes_given": 3,
+      "why": "FY27 guidance calls for $3.77 billion to $3.81 billion in net sales (midpoint +1.5%) and 1%\u20132% comparable sales growth, anchoring Year 1. Years 2\u20135 assume modest positive growth from Sally Ignited refreshes, digital marketplaces, and owned brands, tempered by a decade-long flat-to-slightly-declining revenue record, shrinking Sally store count, and BSG's -0.8% comp decline."
      },
      "terminal_growth": {
       "quotes": [
        {
-        "id": "P3",
-        "quote": "Consolidated net sales increased $33.1 million, or 0.9%, to $3,734.6 million"
+        "id": "REC",
+        "quote": "2016-09-30 | $3,952.6 million | n/a | 0.1261"
+       },
+       {
+        "id": "REC",
+        "quote": "Base year (the last filed fiscal year): ended 2026-09-30; base-year revenue $3,734.6 million."
+       },
+       {
+        "id": "P1",
+        "quote": "During the past three fiscal years, our hair color and care products accounted for more than 70% of our total consolidated sales."
        }
       ],
-      "quotes_given": 1,
-      "why": "Revenue has been flat to declining for a decade, with a shrinking store base in a competitive, consolidating industry. I set long-run growth near 2%, well below the 3.75% nominal anchor."
+      "quotes_given": 3,
+      "why": "Consolidated revenue declined from $3,952.6 million in FY16 to $3,734.6 million in FY26 while store count contracted, making growth at the 3.75% nominal anchor unrealistic without sustained share gains. A 1.5% nominal terminal rate reflects core hair color/care resilience with modest pricing keeping revenue slightly ahead of flat."
      }
     },
     "risks": [
      {
-      "bear_value": 0.0,
+      "bear_value": [
+       -0.015,
+       -0.015,
+       -0.01,
+       -0.005,
+       0.0
+      ],
       "input_hit": "rev_growth",
-      "risk": "BSG stylist demand and hair-care softness persist and comparable sales stay near zero, so guidance is missed"
+      "risk": "Loss of exclusive distribution rights or termination of short-notice supplier contracts at BSG, or deeper weakness in salon/stylist spending, driving sustained negative consolidated revenue growth."
      },
      {
-      "bear_value": 0.08,
+      "bear_value": 0.068,
       "input_hit": "long_run_op_margin",
-      "risk": "Tariffs, supplier price increases and wage and rent inflation compress margins, with no more Fuel for Growth savings to offset them"
+      "risk": "Tariff, inflation, and competitive price pressures plus e-commerce delivery mix dilute gross and operating margins without further Fuel for Growth savings to offset them."
      },
      {
-      "bear_value": 0.1,
-      "input_hit": "return_on_new_investment_long_run",
-      "risk": "Sally Ignited refreshes do not pay back and the capex burden stays high"
+      "bear_value": 0.042,
+      "input_hit": "capex_to_revenue",
+      "risk": "Sally Ignited store remodels and new concept rollouts fail to generate sufficient sales lift, resulting in permanently higher maintenance and refresh capex."
+     },
+     {
+      "bear_value": -0.005,
+      "input_hit": "terminal_growth",
+      "risk": "Continued physical retail traffic erosion and online/mass-retail share losses push long-run nominal sales into mild secular decline."
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.08,
+      "long_run_op_margin": 0.073,
       "rev_growth": [
        0.0,
        0.0,
        0.0,
-       0.0,
-       0.0025000000000000022
+       -0.002,
+       -0.002999999999999999
       ],
-      "terminal_growth": 0.01
+      "terminal_growth": 0.0
      },
      "bull": {
-      "long_run_op_margin": 0.105,
+      "long_run_op_margin": 0.1,
       "rev_growth": [
        0.03,
        0.03,
        0.03,
-       0.03,
-       0.0325
+       0.027999999999999997,
+       0.027
       ],
       "terminal_growth": 0.03
      }
     },
     "situation": {
      "base_year_representative": "yes",
-     "cyclical": "no",
+     "cyclical": "unclear",
      "debt_level_representative": {
-      "answer": "yes",
-      "why": "Debt of about $795 million is 1.4x net leverage, with the term loan being paid down and buybacks funded from cash flow, so it is a manageable and stable level."
+      "answer": "unclear",
+      "why": "Management repaid $80.0 million of Term Loan B in FY26 and $115.0 million in FY25 while guiding 50% of FY27 free cash flow to buybacks, leaving it uncertain whether the remaining $195.0 million term loan will be steadily paid down or partially refinanced."
      },
-     "margin_position": "The 8.7% GAAP operating margin sits below the 2016-2019 level of roughly 11-12% and near the last five-year range of 7.6-8.9%. Competition, a price-sensitive consumer and fixed lease and labor costs squeezed it, and the Fuel for Growth cost program has now delivered its targeted savings. The fiscal 2025 base was flattered by a $26.6 million headquarters sale gain, so the 8.7% for fiscal 2026 is a fair run-rate. Adjusted margin was 9.0%.",
+     "margin_position": "At 8.74% in FY26, GAAP operating margin sits right at the five-year median of 8.74% and well below the pre-FY20 range of 10.85%\u201312.61%; Fuel for Growth run-rate savings supported gross margin expansion to 52.0%, offset by flat top-line volume, store and corporate cost inflation, and the absence of FY25's $26.6 million headquarters sale gain.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The effective rate of 25.9% (25.6% prior year) is a normal blended U.S. and foreign rate with no unusual items cited."
+      "why": "The FY26 effective tax rate of 25.9% is close to the 25.6% reported in FY25 and reflects a stable ongoing rate absent material discrete distortions."
      },
-     "why": "Fiscal 2026 has no large one-offs. Adjusted and GAAP operating earnings differ by only about $8 million, and revenue is flat to slightly up. Growth is thin at 0.5% comparable sales, and the cost-savings tailwind is largely used up. The guidance for fiscal 2027 points to small gains in sales and margin."
+     "why": "FY26 revenue of $3,734.6 million (+0.9%) and GAAP operating margin of 8.74% match the company's recent five-year operating band (7.61%\u20138.86%, median 8.74%). On a non-GAAP basis, FY26 adjusted operating margin was 9.0% with only modest Fuel for Growth ($5.9 million) and headquarters relocation ($2.0 million) adjustments. The $62.2 million non-operating item shown in REC for FY26 appears to be a reconciliation artifact reflecting interest expense rather than a separate operating or recurring non-operating drag, as GAAP operating earnings less interest expense equals pretax earnings exactly."
     },
-    "value_at_old_defaults": 24.655215599065105,
+    "value_at_old_defaults": 28.27017301459758,
     "values": {
-     "base": 23.716627525225853,
-     "bear": 19.866034594039675,
-     "bull": 29.140722133402832
+     "base": 30.76676764959478,
+     "bear": 25.712747008298322,
+     "bull": 37.92441250781523
     }
    }
   },
-  "situation_unclear": false,
-  "value_at_old_defaults": 24.655215599065105,
-  "value_at_old_defaults_quoted": 24.655215599065105,
-  "version": "decided.v3.1 2026-11-20 WO_NC10a"
+  "situation_unclear": true,
+  "value_at_old_defaults": 28.27017301459758,
+  "value_at_old_defaults_quoted": 28.27017301459758,
+  "version": "decided.v3.8.5 2026-12-21 G2"
  },
- "equity_value": 2327011717.06481,
+ "equity_value": 2926523204.016366,
  "family": "operating",
  "far_from_price": false,
- "filed_shares": 98814000.0,
+ "filed_shares": 94717000.0,
  "flags": [
   "With its fourth-quarter and full-year results, the company published fiscal 2027 guidance that includes consolidated net sales of $3.77 billion to $3.81 billion.",
   "The company strategically exited the majority of its full-service operations across Europe. The 10-K MD&A cites this exit as a partial offset to Sally's comparable sales growth in fiscal 2026."
  ],
  "in_code_book": false,
- "ke": 0.10346625836155851,
+ "ke": 0.09888109223670069,
  "market_cap_at_publish": 1575641030,
- "model": "claude-sonnet-5-5",
+ "model": "gemini-helium-medium",
  "news": [],
  "no_value_reason": null,
  "pending_offer": null,
  "price_at_publish": 17.2,
  "qwen_book": null,
- "rate_band_verdicts": null,
- "release_truncated": [],
- "screener_commit": "afb691b1ebe42158b57548370643e333316e51c1",
- "seed_base": {
-  "1000": 23.382198897443196,
-  "3000": 23.716627525225853
+ "rate_band_verdicts": {
+  "high": "BUY",
+  "low": "BUY"
  },
- "seeds_agree": true,
+ "reading": {
+  "date": "2026-12-12T00:42:56Z",
+  "model": "gemini-4-hydrogen-high via agy",
+  "reused": true,
+  "run_dir": "cache/m3m/runs/SBH_20261212T004256Z_cc8d7776597e_1"
+ },
+ "release_truncated": [],
+ "screener_commit": "ac08cc60ee0f634fcaa9e9d77ea3446989d68b1e",
+ "seed_base": {
+  "1000": 31.02833151985455,
+  "3000": 30.76676764959478
+ },
+ "seeds_agree": false,
  "share_unit_note": null,
- "source": "screener list refresh",
+ "source": "on request (method_changed)",
  "tasks": {
   "business_model": [
    {
@@ -1399,18 +1797,18 @@
  },
  "ticker": "SBH",
  "under_review": null,
- "upside": 0.4768666674444304,
+ "upside": 0.8573540218207989,
  "valuation": null,
- "value_base": 23.549413211334524,
- "value_bear": 20.097662084243666,
- "value_bull": 27.73282603538602,
+ "value_base": 30.897549584724665,
+ "value_bear": 25.17883591217412,
+ "value_bull": 38.83267815100962,
  "value_per_filed_share": {
-  "base": 23.549413211334524,
-  "bear": 20.097662084243666,
-  "bull": 27.73282603538602
+  "base": 30.897549584724665,
+  "bear": 25.17883591217412,
+  "bull": 38.83267815100962
  },
  "valued": true,
  "verdict": "BUY",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return +12.5 points a year against the required return over 3 years"
+ "verdict_depends_on_rate": false,
+ "verdict_reason": "expected return +24.5 points a year against the required return over 3 years"
 }
