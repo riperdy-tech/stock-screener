@@ -1,24 +1,26 @@
 {
- "alpha_pts": -64.08526155052155,
+ "alpha_pts": -57.299677356540066,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-11-06T12:36:04.000Z",
   "accepted_utc": "2026-11-06T17:36:04Z",
   "accession": "0001628280-26-071322",
-  "decision_time": "2026-11-22T03:19:01Z",
+  "decision_time": "2026-12-21T05:35:42Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
  "claims": 98,
  "claims_supported": 98,
- "date": "2026-11-22T03:19:01Z",
+ "date": "2026-12-21T05:35:42Z",
  "decided": {
   "flags": [
+   "situation_unclear",
    "run 1000: base_year_not_representative",
-   "run 1000: tax_rate_representative_no: The 46.82% base-year effective tax rate is distorted by low pre-tax income near breakeven and non-operating/discrete items (just as Q1 FY2027 showed a 6.6% effective tax benefit on a pre-tax loss) and is not a rate the company can expect to pay on normalized standalone earnings.",
+   "run 1000: tax_rate_representative_no: FY2026's 46.82% effective tax rate is distorted by low pre-tax earnings relative to permanent and discrete items, and Q1 FY2027 recorded only a $2,209 thousand income tax benefit on a $33,346 thousand pre-tax loss.",
    "run 1000: confidence_low",
-   "run 1000: quotes_verified: 23 of 23",
+   "run 1000: quotes_verified: 17 of 17",
+   "run 1000: shares_outstanding_read_figure_failed_its_check_dropped",
    "run 1000: acquisitions_paid_not_filed_taken_as_0",
    "run 1000: buybacks_paid_not_filed_taken_as_0",
    "run 1000: shares_issued_proceeds_not_filed_taken_as_0",
@@ -26,10 +28,10 @@
    "run 1000: disposals_received_not_filed_taken_as_0",
    "run 1000: shares_outstanding_at_interim_not_found_base_count_kept",
    "run 3000: base_year_not_representative",
-   "run 3000: tax_rate_representative_no: The 46.82% base-year effective tax rate in the filed record is unusually high relative to standard U.S. statutory rates and diverged sharply in Q1 FY2027 (income tax benefit of $2,209 thousand on a $33,346 thousand pre-tax loss, or 6.6%), while the packet lacks the tax footnote needed to establish a steady-state rate.",
-   "run 3000: debt_level_representative_no: Total debt already increased from $258.5 million at June 30, 2026 to $298.5 million at September 30, 2026 after $40.0 million of revolver borrowings to fund seasonal working capital outflows, and the Rangers spin-off shrinks the asset and revenue base without disclosing post-Distribution debt allocation in the packet.",
+   "run 3000: tax_rate_representative_no: The base-year effective tax rate of 0.4682 is distorted by low pre-tax income relative to permanent items, non-recurring adjustments, and the pre-spin combined structure.",
    "run 3000: confidence_low",
-   "run 3000: quotes_verified: 24 of 24",
+   "run 3000: quotes_verified: 15 of 15",
+   "run 3000: shares_outstanding_read_figure_failed_its_check_dropped",
    "run 3000: acquisitions_paid_not_filed_taken_as_0",
    "run 3000: buybacks_paid_not_filed_taken_as_0",
    "run 3000: shares_issued_proceeds_not_filed_taken_as_0",
@@ -38,12 +40,49 @@
    "run 3000: shares_outstanding_at_interim_not_found_base_count_kept"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "year 1 growth 0.1530 and margin -0.5596, margin 0.0605 (persist), growth 0.0375, terminal RONIC 0.0550 (equity return r 0.0976), F 10",
-  "run_gap": 0.02114307523565431,
+  "old_defaults_inputs": "year 1 growth 0.1530 and margin -0.5596, margin 0.0605 (persist), growth 0.0375, terminal RONIC 0.0514 (equity return r 0.0832), F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 0.5775295912826424,
+    "beta_se": 0.0377447340506399,
+    "beta_used": 0.5832567901060614,
+    "beta_used_unclamped": 0.5832567901060614,
+    "days": 1260,
+    "first_day": "2021-12-13",
+    "last_day": "2026-12-18",
+    "sector_loading": 0.98526,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "MSGK",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9859534665529713,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.08316978660515151,
+   "loading_adjusted": 0.98526,
+   "rf": 0.0499,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.10313427824816447,
+   "ke_low": 0.06320529496213854,
+   "values_high": {
+    "base": 18.939189446263526,
+    "bear": 7.877745945694817,
+    "bull": 48.14260202864106
+   },
+   "values_low": {
+    "base": 38.00435937335443,
+    "bear": 7.564321622288385,
+    "bull": 188.1018606644286
+   }
+  },
+  "run_gap": 0.055783891312946435,
   "runs": {
    "1000": {
     "adjustments": {
-     "base_year_one_offs": [],
      "capital_events": {
       "excess_cash_after": 164511000.0,
       "excess_cash_before": 164511000.0,
@@ -72,7 +111,7 @@
       "flags": [],
       "gross_events": 0.0,
       "interim_end": "2026-09-30",
-      "market_cap": 7444093722.0,
+      "market_cap": 7800090564.0,
       "net_effect_on_excess_cash": 0.0,
       "shares": {
        "after": 24252000.0,
@@ -82,6 +121,7 @@
        "source": null
       },
       "stamps": [
+       "shares_outstanding_read_figure_failed_its_check_dropped",
        "acquisitions_paid_not_filed_taken_as_0",
        "buybacks_paid_not_filed_taken_as_0",
        "shares_issued_proceeds_not_filed_taken_as_0",
@@ -97,9 +137,40 @@
      "k0_after": 17076206.974000014,
      "k0_before": 17076206.974000014,
      "k0_interest": 21085000.0,
-     "one_offs_charge": 0,
-     "one_offs_gain": 0,
+     "non_operating": {
+      "flags": [],
+      "items": [],
+      "k_other0": -4008793.0259999856,
+      "k_recur": -4008793.0259999856,
+      "mode": "base_year_default",
+      "profile": {
+       "flagged": false,
+       "flips": false,
+       "high": 17472667.99036145,
+       "impact_median_prior": 0.012490113959817788,
+       "impact_zero": 0.003903412097311013,
+       "k_other0": -4008793.0259999856,
+       "low": -25973184.3832,
+       "mad_prior": 8360085.425180724,
+       "median": 752497.1399999999,
+       "median_prior": 8818518.179638565,
+       "op": null,
+       "price": 323.4,
+       "same_sign": false,
+       "short": false,
+       "sign_changes": 3,
+       "spike": false,
+       "trend": false,
+       "value_basis": "record_neutral",
+       "years": 5
+      },
+      "unused_answer": null,
+      "value_affine": true,
+      "value_slope": -4.0482168657208105e-07
+     },
+     "nonop_taken_out": 0.0,
      "stamps": [
+      "shares_outstanding_read_figure_failed_its_check_dropped",
       "acquisitions_paid_not_filed_taken_as_0",
       "buybacks_paid_not_filed_taken_as_0",
       "shares_issued_proceeds_not_filed_taken_as_0",
@@ -107,6 +178,8 @@
       "disposals_received_not_filed_taken_as_0",
       "shares_outstanding_at_interim_not_found_base_count_kept"
      ],
+     "w_after": -0.4048770087587167,
+     "w_before": -0.4048770087587167,
      "x0_after": 6270926.197501512,
      "x0_before": 6270926.197501512
     },
@@ -114,16 +187,17 @@
     "diagnostics": {
      "da_rule": "vintages",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 314121929.72373295,
-     "seam_ratio": 1.0331207041713972,
-     "tv_share": 0.5101561841547111,
-     "wedge_rate_5": -0.0043773616090726965
+     "equity_value": 430767516.7506922,
+     "seam_ratio": 1.0146969880289705,
+     "tv_share": 0.5421467936678381,
+     "wedge_rate_5": -0.0041510867357381015
     },
     "flags": [
      "base_year_not_representative",
-     "tax_rate_representative_no: The 46.82% base-year effective tax rate is distorted by low pre-tax income near breakeven and non-operating/discrete items (just as Q1 FY2027 showed a 6.6% effective tax benefit on a pre-tax loss) and is not a rate the company can expect to pay on normalized standalone earnings.",
+     "tax_rate_representative_no: FY2026's 46.82% effective tax rate is distorted by low pre-tax earnings relative to permanent and discrete items, and Q1 FY2027 recorded only a $2,209 thousand income tax benefit on a $33,346 thousand pre-tax loss.",
      "confidence_low",
-     "quotes_verified: 23 of 23",
+     "quotes_verified: 17 of 17",
+     "shares_outstanding_read_figure_failed_its_check_dropped",
      "acquisitions_paid_not_filed_taken_as_0",
      "buybacks_paid_not_filed_taken_as_0",
      "shares_issued_proceeds_not_filed_taken_as_0",
@@ -132,44 +206,82 @@
      "shares_outstanding_at_interim_not_found_base_count_kept"
     ],
     "inputs": {
-     "capex_to_revenue": 0.002,
+     "capex_to_revenue": 0.003,
      "fade_years": 10,
-     "long_run_op_margin": 0.075,
+     "long_run_op_margin": 0.07,
      "op_margin": [
       0.02,
-      0.035,
-      0.05,
-      0.06,
-      0.07
-     ],
-     "return_on_new_investment_long_run": 0.45,
-     "rev_growth": [
-      -0.37,
       0.045,
-      0.04,
-      0.035,
+      0.06,
+      0.07,
+      0.075
+     ],
+     "return_on_new_investment_long_run": 0.15,
+     "rev_growth": [
+      -0.35,
+      0.055,
+      0.05,
+      0.045,
       0.04
      ],
      "terminal_growth": 0.035
     },
-    "old_defaults_inputs": "year 1 growth 0.1530 and margin -0.5596, margin 0.0605 (persist), growth 0.0375, terminal RONIC 0.0550 (equity return r 0.0976), F 10",
+    "old_defaults_inputs": "year 1 growth 0.1530 and margin -0.5596, margin 0.0605 (persist), growth 0.0375, terminal RONIC 0.0514 (equity return r 0.0832), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 0,
      "kept": 98
     },
     "ranges": {
      "long_run_op_margin": [
-      0.025,
-      0.125
+      -0.02,
+      0.14
      ],
      "rev_growth_y3": [
-      -0.01,
-      0.09
+      -0.03,
+      0.12
      ],
      "terminal_growth": [
-      0.02,
-      0.045
+      0.015,
+      0.05
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.5775295912826424,
+      "beta_se": 0.0377447340506399,
+      "beta_used": 0.5832567901060614,
+      "beta_used_unclamped": 0.5832567901060614,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.98526,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "MSGK",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9859534665529713,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.08316978660515151,
+     "loading_adjusted": 0.98526,
+     "rf": 0.0499,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.10313427824816447,
+     "ke_low": 0.06320529496213854,
+     "values_high": {
+      "base": 19.444846243246104,
+      "bear": 6.4289795982325515,
+      "bull": 58.21881488723434
+     },
+     "values_low": {
+      "base": 39.08306070282102,
+      "bear": 4.6935484788472,
+      "bull": 251.92690664806696
+     }
     },
     "reasons": {
      "capex_to_revenue": {
@@ -179,70 +291,58 @@
         "quote": "Pooled over those years: capital expenditure / revenue 0.0017; depreciation (without amortization of acquired intangibles) / revenue 0.0037."
        },
        {
-        "id": "P2",
-        "quote": "We do not own The Garden."
+        "id": "F3",
+        "quote": "Capital expenditures | (666) | (371)"
        }
       ],
       "quotes_given": 2,
-      "why": "Because MSG Entertainment owns Madison Square Garden Arena and the Greenburgh Training Center departed with the Rangers spin-off, MSGK's capital expenditures have averaged just 0.17% of revenue over the last five fiscal years (0.12% in FY2026). Holding capex at 0.20% of revenue aligns with that asset-light history while accommodating minor IT and team operations spending over a smaller standalone revenue base."
+      "why": "The company is capital-light because it leases The Garden under operating leases whose existing liabilities are already on the balance sheet. Pooled 5-year capex to revenue is 0.17%, and setting 0.3% allows modest recurring technology and facility spending on the smaller standalone Knicks revenue base."
      },
      "fade_years": {
       "quotes": [
        {
         "id": "P1",
-        "quote": "The NBA\u2019s agreements with The Walt Disney Company, NBCUniversal and Amazon, which took effect starting with the 2025-26 season, will expire following the 2035-36 season."
+        "quote": "The Arena License Agreements have a term of 35 years and expire in June 2055."
        },
        {
-        "id": "P3",
-        "quote": "The new NBA CBA expires after the 2029-30 season, but each of the NBA and the NBPA has the right to terminate the CBA effective following the 2028-29 season."
+        "id": "P1",
+        "quote": "The NBA\u2019s agreements with The Walt Disney Company, NBCUniversal and Amazon, which took effect starting with the 2025-26 season, will expire following the 2035-36 season."
        }
       ],
       "quotes_given": 2,
-      "why": "A 10-year fade period matches the remaining duration of the NBA's 2025-26 through 2035-36 national media rights agreements and allows two to three NBA CBA/roster payroll cycles for the Knicks' post-spin cost structure and local media transition to reach steady state."
+      "why": "A 10-year fade period reflects long-duration contractual visibility from NBA national media rights expiring after the 2035-36 season and Arena License Agreements extending through June 2055."
      },
      "long_run_op_margin": {
       "quotes": [
-       {
-        "id": "REC",
-        "quote": "2024-06-30 | $1,027.1 million | 0.1574 | 0.1422"
-       },
-       {
-        "id": "REC",
-        "quote": "2026-06-30 | $1,153.8 million | 0.1103 | 0.0250"
-       },
        {
         "id": "P2",
         "quote": "As part of MSG Networks\u2019 debt restructuring process, the local telecast rights agreements between subsidiaries of MSG Networks, on the one hand, and the Knicks and the Rangers, on the other hand, were amended to effect fee reductions of 28% for the Knicks and 18% for the Rangers, both effective as of January 1, 2025, with no annual rights fee escalators."
        },
        {
         "id": "P3",
-        "quote": "Our net provisions for revenue sharing, net of escrow, for fiscal year 2026 were approximately $66,065."
+        "quote": "and then for each subsequent year, the license fees are 103% of the license fees for the immediately preceding contract year."
        }
       ],
-      "quotes_given": 4,
-      "why": "A 7.5% long-run operating margin sits between the FY2025-FY2026 luxury-tax and media-reset trough (1.42%-2.50%) and the FY2022-FY2024 non-taxpayer peak (9.60%-14.22%), reflecting the Knicks' durable New York market pricing power, CBA-anchored player revenue shares, and multi-year national media contracts, offset by structural 28% lower local media fees, 3% annual Garden rent escalators, and periodic luxury tax cycles. Because standalone Knicks margins are not reported separately and remain sensitive to payroll tax status, playoff depth, and MSG Networks' post-2028-29 solvency/renewal, the interquartile range is wide (2.5% to 12.5%)."
+      "quotes_given": 2,
+      "why": "A 7.0% long-run operating margin sits between the depressed FY2026 base (2.50%) and the 5-year median (9.60%), reflecting the franchise's durable New York pricing power and high-margin media distributions offset by escalating 3% arena license fees, recurring NBA revenue sharing, and structurally lower local RSN economics."
      },
      "op_margin": {
       "quotes": [
        {
+        "id": "P5",
+        "quote": "This increase was primarily driven by (i) expenses related to the spin-off transaction in the current year period of $3.6 million and (ii) higher other general and administrative expenses, partially offset by (iii) lower employee compensation and related benefits of $1.2 million."
+       },
+       {
         "id": "P2",
-        "quote": "Based on the current roster, the Knicks would also be a luxury tax payer for the 2026-27 season."
+        "quote": "For fiscal year 2026, the Knicks and the Rangers recorded approximately $109.6 million in estimated revenue sharing expenses, net of escrow, and $44.4 million in luxury tax expense."
        },
        {
         "id": "P3",
-        "quote": "For the 2025-26 and 2024-25 seasons, the Knicks were a luxury tax payer and we recorded luxury tax expense of $44,437 and $38,035, respectively, for fiscal years 2026 and 2025. For the 2023-24 season, the Knicks were not a luxury tax payer and we recorded $11,968 of luxury tax proceeds from tax-paying teams for fiscal year 2024."
-       },
-       {
-        "id": "P2",
-        "quote": "We may not enjoy all the benefits of scale that we achieved prior to the Rangers Distribution, if consummated."
-       },
-       {
-        "id": "P5",
-        "quote": "This increase was primarily driven by (i) expenses related to the spin-off transaction in the current year period of $3.6 million and (ii) higher other general and administrative expenses, partially offset by (iii) lower employee compensation and related benefits of $1.2 million."
+        "quote": "Beginning with the 2025-26 season, luxury tax rates for teams with aggregate player salaries above such threshold start at $1.00 for each $1.00 of team salary exceeding the threshold by 0% - 100% of the luxury tax bracket and scale up to $4.75 for each $1.00 of team salary exceeding the threshold by 300% - 400% of the luxury tax bracket."
        }
       ],
-      "quotes_given": 4,
-      "why": "Near-term margins stay depressed (2.0% in Year 1, recovering toward 7.0% by Year 5) because the Knicks remain an NBA luxury tax payer for 2026-27 under stiffer repeater rates, Q1 FY2027 already included $3.6 million of spin-off expenses, and standalone Knicks SG&A absorbs corporate overhead dis-synergies without the Rangers. Over Years 2-5, margins expand as spin-off costs roll off, high-margin NBA national media distributions scale, and salary-cap growth or roster cycling moderates luxury tax drag, though 3% annual Garden lease escalations, NBA revenue sharing ($66.1 million in FY2026), and the permanent 28% MSG Networks fee cut keep margins below FY2022-FY2024 levels."
+      "quotes_given": 3,
+      "why": "FY2027 margins remain depressed near 2% by $3.6 million of Q1 spin-off costs, standalone loss of scale, and ongoing Knicks NBA luxury tax exposure under steeper repeater rates effective 2025-26. Margins gradually recover toward 7.5% by year 5 as national media distributions grow and one-time spin-off expenses roll off, remaining below FY2024's 14.22% peak because of the permanent local media rights reset."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
@@ -252,19 +352,11 @@
        },
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0550."
-       },
-       {
-        "id": "F1",
-        "quote": "Property and equipment, net of accumulated depreciation and amortization of $56,653 and $55,873 as of September 30, 2026 and June 30, 2026, respectively | 27,129 | 27,163"
-       },
-       {
-        "id": "F1",
-        "quote": "Deferred revenue | 366,415 | 165,416"
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0514."
        }
       ],
-      "quotes_given": 4,
-      "why": "MSGK leases The Garden rather than owning the arena, keeps net PP&E at just $27.1 million, and collects advance ticket, suite, and sponsorship cash via $366.4 million of current deferred revenue, driving a 1.0000 capped base-year return on tangible capital versus a 0.0550 zero-value hurdle. Setting long-run incremental return on new investment at 45% preserves this asset-light, negative-working-capital advantage while allowing a prudent buffer for periodic facility, technology, and working-capital timing needs rather than relying on the 100% cap."
+      "quotes_given": 2,
+      "why": "The base-year return on tangible capital is capped at 100% because the Knicks lease The Garden and carry very little net PP&E, so extrapolating it directly would overstate incremental reinvestment returns. Setting 15% captures durable economic returns well above the 5.14% break-even return while recognizing that roster spending is expensed and league revenue sharing/luxury tax limits excess capture."
      },
      "rev_growth": {
       "quotes": [
@@ -273,87 +365,451 @@
         "quote": "On October 26, 2026 (the \u201cDistribution Date\u201d) the Company distributed 100% of the outstanding common stock of MSG Rangers Corp. to its stockholders in the Rangers Distribution."
        },
        {
-        "id": "P4",
-        "quote": "Beginning with the Company\u2019s Quarterly Report on Form 10-Q for the quarterly period ending December 31, 2026, the historical financial results of the Rangers business through the Distribution Date will be presented as discontinued operations under U.S. generally accepted accounting principles (\u201cGAAP\u201d) for all periods presented."
+        "id": "P1",
+        "quote": "The NBA\u2019s agreements with The Walt Disney Company, NBCUniversal and Amazon, which took effect starting with the 2025-26 season, will expire following the 2035-36 season."
        },
        {
+        "id": "P2",
+        "quote": "In addition, the term of the local telecast rights agreements was reduced to end after the 2028-29 seasons."
+       }
+      ],
+      "quotes_given": 3,
+      "why": "Year 1 reflects an estimated 35% step-down from the combined FY2026 revenue base ($1,153.8 million) to remove the spun-off Rangers business, whose standalone financials are not disclosed in the packet, partially cushioned by Knicks championship momentum. Years 2-5 assume mid-single-digit standalone Knicks growth driven by the new NBA national media rights deals through 2035-36 and New York pricing power, tempered by flat amended local media fees expiring after the 2028-29 season."
+     },
+     "terminal_growth": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Cost of equity r 0.0832; long-run nominal growth anchor g_anchor 0.0375."
+       },
+       {
+        "id": "P2",
+        "quote": "in March 2026, the NBA Board of Governors authorized the league to formally explore potential expansion franchises in Las Vegas and Seattle."
+       },
+       {
+        "id": "P1",
+        "quote": "The Knicks have made nine trips to the NBA Finals and won three NBA Championships, including the 2026 NBA Championship."
+       }
+      ],
+      "quotes_given": 3,
+      "why": "At 3.5%, terminal growth sits slightly below the 3.75% nominal anchor: the Knicks are a scarce, iconic franchise in the nation's largest media market with long-term NBA national media rights, but local RSN erosion and potential NBA expansion dilute long-term per-team media upside."
+     }
+    },
+    "risks": [
+     {
+      "bear_value": -0.45,
+      "input_hit": "rev_growth",
+      "risk": "Standalone Knicks revenue is smaller than assumed after removing the Rangers business, or Knicks miss the playoffs in future seasons."
+     },
+     {
+      "bear_value": -0.02,
+      "input_hit": "long_run_op_margin",
+      "risk": "MSG Networks defaults, files for bankruptcy, or fails to renew local telecast rights after the 2028-29 season, eliminating a major recurring revenue stream."
+     },
+     {
+      "bear_value": -0.05,
+      "input_hit": "op_margin",
+      "risk": "Escalating player payroll and repeater NBA luxury tax penalties persist while player injuries impair competitiveness."
+     },
+     {
+      "bear_value": 0.015,
+      "input_hit": "terminal_growth",
+      "risk": "NBA expands into Las Vegas and Seattle, diluting the Knicks' equal share of national media rights fees."
+     }
+    ],
+    "scenarios": {
+     "bear": {
+      "long_run_op_margin": -0.02,
+      "rev_growth": [
+       -0.43,
+       -0.025,
+       -0.03,
+       -0.035,
+       -0.04
+      ],
+      "terminal_growth": 0.015
+     },
+     "bull": {
+      "long_run_op_margin": 0.14,
+      "rev_growth": [
+       -0.27999999999999997,
+       0.125,
+       0.12,
+       0.11499999999999999,
+       0.10999999999999999
+      ],
+      "terminal_growth": 0.05
+     }
+    },
+    "situation": {
+     "base_year_representative": "no",
+     "cyclical": "unclear",
+     "debt_level_representative": {
+      "answer": "unclear",
+      "why": "Debt rose from $258.5 million at June 30, 2026 to $298.5 million at September 30, 2026 after $40.0 million of revolving credit draws, and the filings do not state how debt is allocated post-Rangers Distribution."
+     },
+     "margin_position": "Depressed well below the 5-year median of 9.60% at 2.50% in FY2026, weighed down by NBA luxury tax, league revenue sharing, and reduced local media rights fees from MSG Networks.",
+     "tax_rate_representative": {
+      "answer": "no",
+      "why": "FY2026's 46.82% effective tax rate is distorted by low pre-tax earnings relative to permanent and discrete items, and Q1 FY2027 recorded only a $2,209 thousand income tax benefit on a $33,346 thousand pre-tax loss."
+     },
+     "why": "FY2026 (base year ended June 30, 2026) reflects combined Knicks and Rangers operations prior to the October 26, 2026 spin-off of MSG Rangers Corp., and the evidence packet does not provide standalone Knicks financial statements. Operating margin fell sharply to 2.50% in FY2026 (from 14.22% in FY2024) due to $44.4 million in NBA luxury tax, $109.6 million in net revenue sharing expenses, and the 28% Knicks / 18% Rangers local media rights fee cuts effective January 1, 2025."
+    },
+    "value_at_old_defaults": 12.780900130589572,
+    "values": {
+     "base": 25.235068264134455,
+     "bear": 5.9177076674776306,
+     "bull": 96.2071066794896
+    }
+   },
+   "3000": {
+    "adjustments": {
+     "capital_events": {
+      "excess_cash_after": 164511000.0,
+      "excess_cash_before": 164511000.0,
+      "figures": {
+       "acquisitions_paid": {
+        "amount": 0.0,
+        "source": "none"
+       },
+       "buybacks_paid": {
+        "amount": 0.0,
+        "source": "none"
+       },
+       "disposals_received": {
+        "amount": 0.0,
+        "source": "none"
+       },
+       "shares_issued_proceeds": {
+        "amount": 0.0,
+        "source": "none"
+       },
+       "special_distributions": {
+        "amount": 0.0,
+        "source": "none"
+       }
+      },
+      "flags": [],
+      "gross_events": 0.0,
+      "interim_end": "2026-09-30",
+      "market_cap": 7800090564.0,
+      "net_effect_on_excess_cash": 0.0,
+      "shares": {
+       "after": 24252000.0,
+       "before": 24252000.0,
+       "interim": null,
+       "replaced": false,
+       "source": null
+      },
+      "stamps": [
+       "shares_outstanding_read_figure_failed_its_check_dropped",
+       "acquisitions_paid_not_filed_taken_as_0",
+       "buybacks_paid_not_filed_taken_as_0",
+       "shares_issued_proceeds_not_filed_taken_as_0",
+       "special_distributions_not_filed_taken_as_0",
+       "disposals_received_not_filed_taken_as_0",
+       "shares_outstanding_at_interim_not_found_base_count_kept"
+      ]
+     },
+     "cash_interest_returned": 0.0,
+     "cash_not_free": null,
+     "excess_cash_after": 164511000.0,
+     "excess_cash_before": 164511000.0,
+     "k0_after": 17076206.974000014,
+     "k0_before": 17076206.974000014,
+     "k0_interest": 21085000.0,
+     "non_operating": {
+      "flags": [],
+      "items": [],
+      "k_other0": -4008793.0259999856,
+      "k_recur": -4008793.0259999856,
+      "mode": "base_year_default",
+      "profile": {
+       "flagged": false,
+       "flips": false,
+       "high": 17472667.99036145,
+       "impact_median_prior": 0.012490113959817788,
+       "impact_zero": 0.003903412097311013,
+       "k_other0": -4008793.0259999856,
+       "low": -25973184.3832,
+       "mad_prior": 8360085.425180724,
+       "median": 752497.1399999999,
+       "median_prior": 8818518.179638565,
+       "op": null,
+       "price": 323.4,
+       "same_sign": false,
+       "short": false,
+       "sign_changes": 3,
+       "spike": false,
+       "trend": false,
+       "value_basis": "record_neutral",
+       "years": 5
+      },
+      "unused_answer": null,
+      "value_affine": true,
+      "value_slope": -4.138906912469942e-07
+     },
+     "nonop_taken_out": 0.0,
+     "stamps": [
+      "shares_outstanding_read_figure_failed_its_check_dropped",
+      "acquisitions_paid_not_filed_taken_as_0",
+      "buybacks_paid_not_filed_taken_as_0",
+      "shares_issued_proceeds_not_filed_taken_as_0",
+      "special_distributions_not_filed_taken_as_0",
+      "disposals_received_not_filed_taken_as_0",
+      "shares_outstanding_at_interim_not_found_base_count_kept"
+     ],
+     "w_after": -0.4048770087587167,
+     "w_before": -0.4048770087587167,
+     "x0_after": 6270926.197501512,
+     "x0_before": 6270926.197501512
+    },
+    "confidence": "low",
+    "diagnostics": {
+     "da_rule": "vintages",
+     "depreciation_kept_rate": 0.0,
+     "equity_value": 398795272.70805204,
+     "seam_ratio": 1.023032030434828,
+     "tv_share": 0.5551021070884314,
+     "wedge_rate_5": -0.004093982784042279
+    },
+    "flags": [
+     "base_year_not_representative",
+     "tax_rate_representative_no: The base-year effective tax rate of 0.4682 is distorted by low pre-tax income relative to permanent items, non-recurring adjustments, and the pre-spin combined structure.",
+     "confidence_low",
+     "quotes_verified: 15 of 15",
+     "shares_outstanding_read_figure_failed_its_check_dropped",
+     "acquisitions_paid_not_filed_taken_as_0",
+     "buybacks_paid_not_filed_taken_as_0",
+     "shares_issued_proceeds_not_filed_taken_as_0",
+     "special_distributions_not_filed_taken_as_0",
+     "disposals_received_not_filed_taken_as_0",
+     "shares_outstanding_at_interim_not_found_base_count_kept"
+    ],
+    "inputs": {
+     "capex_to_revenue": 0.003,
+     "fade_years": 10,
+     "long_run_op_margin": 0.065,
+     "op_margin": [
+      0.03,
+      0.045,
+      0.055,
+      0.06,
+      0.065
+     ],
+     "return_on_new_investment_long_run": 0.25,
+     "rev_growth": [
+      -0.35,
+      0.06,
+      0.05,
+      0.045,
+      0.04
+     ],
+     "terminal_growth": 0.035
+    },
+    "old_defaults_inputs": "year 1 growth 0.1530 and margin -0.5596, margin 0.0605 (persist), growth 0.0375, terminal RONIC 0.0514 (equity return r 0.0832), F 10",
+    "prior_read_claims": {
+     "dropped_unsupported": 0,
+     "kept": 98
+    },
+    "ranges": {
+     "long_run_op_margin": [
+      0.015,
+      0.115
+     ],
+     "rev_growth_y3": [
+      0.01,
+      0.09
+     ],
+     "terminal_growth": [
+      0.02,
+      0.045
+     ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.5775295912826424,
+      "beta_se": 0.0377447340506399,
+      "beta_used": 0.5832567901060614,
+      "beta_used_unclamped": 0.5832567901060614,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.98526,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "MSGK",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9859534665529713,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.08316978660515151,
+     "loading_adjusted": 0.98526,
+     "rf": 0.0499,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.10313427824816447,
+     "ke_low": 0.06320529496213854,
+     "values_high": {
+      "base": 18.433532649280952,
+      "bear": 9.326512293157082,
+      "bull": 38.06638917004778
+     },
+     "values_low": {
+      "base": 36.925658043887836,
+      "bear": 10.43509476572957,
+      "bull": 124.27681468079027
+     }
+    },
+    "reasons": {
+     "capex_to_revenue": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0017; depreciation (without amortization of acquired intangibles) / revenue 0.0037."
+       }
+      ],
+      "quotes_given": 1,
+      "why": "Historical five-year pooled capex/revenue is 0.17% and D&A (excluding acquired intangible amortization) is 0.37% under US GAAP, where arena leases are operating leases expensed outside D&A. A 0.30% ratio reflects modest recurring IT, equipment, and standalone facility spending after the Rangers spin-off."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "P1",
+        "quote": "The NBA\u2019s agreements with The Walt Disney Company, NBCUniversal and Amazon, which took effect starting with the 2025-26 season, will expire following the 2035-36 season."
+       },
+       {
+        "id": "P1",
+        "quote": "The Knicks\u2019 and the Rangers\u2019 local telecast rights agreements with MSG Networks, which expire at the end of the 2028-29 seasons"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "A 10-year fade period reflects the long-dated visibility of the NBA national media rights agreements through the 2035-36 season and the Garden Arena License Agreements through 2055, giving time for local media rights renewal after 2028-29 and standalone cost normalization."
+     },
+     "long_run_op_margin": {
+      "quotes": [
+       {
+        "id": "P2",
+        "quote": "For example, during the 2025-26 season, our revenues under the local telecast rights agreements with MSG Networks were reduced by $13.2 million as a result of the decrease in the number of games exclusively available to MSG Networks, compared to a reduction of $5.2 million in the 2024-25 season."
+       },
+       {
+        "id": "P3",
+        "quote": "Our net provisions for revenue sharing, net of escrow, for fiscal year 2026 were approximately $66,065."
+       }
+      ],
+      "quotes_given": 2,
+      "why": "A 6.5% long-run operating margin sits between the depressed FY2026 base year (2.50%) and the pre-cut FY2022-FY2024 median (~10.5%), reflecting structural recovery from peak luxury tax and spin-off costs while recognizing permanent local RSN fee resets, escalating 3% arena license fees, and smaller standalone scale."
+     },
+     "op_margin": {
+      "quotes": [
+       {
+        "id": "P3",
+        "quote": "For the 2025-26 and 2024-25 seasons, the Knicks were a luxury tax payer and we recorded luxury tax expense of $44,437 and $38,035, respectively, for fiscal years 2026 and 2025. For the 2023-24 season, the Knicks were not a luxury tax payer and we recorded $11,968 of luxury tax proceeds from tax-paying teams for fiscal year 2024."
+       },
+       {
+        "id": "P2",
+        "quote": "Based on the current roster, the Knicks would also be a luxury tax payer for the 2026-27 season."
+       },
+       {
+        "id": "P2",
+        "quote": "As part of MSG Networks\u2019 debt restructuring process, the local telecast rights agreements between subsidiaries of MSG Networks, on the one hand, and the Knicks and the Rangers, on the other hand, were amended to effect fee reductions of 28% for the Knicks and 18% for the Rangers, both effective as of January 1, 2025, with no annual rights fee escalators."
+       }
+      ],
+      "quotes_given": 3,
+      "why": "Operating margin starts near 3.0% in year 1 as the Knicks remain a luxury tax payer and bear standalone/spin-off expenses, then gradually recovers to 6.5% by year 5 as transaction costs roll off, national media rights scale, and payroll/luxury tax normalizes. Margins remain below the FY2022-FY2024 highs because the 28% Knicks local media rights cut, reduced exclusive local games, and steeper repeater luxury tax rates weigh on profitability."
+     },
+     "return_on_new_investment_long_run": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Base year: return on tangible capital 1.0000; tax rate 0.4682; total debt $258.5 million; cash counted as excess $164.5 million; net debt (debt less that cash) $94.0 million."
+       },
+       {
+        "id": "REC",
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0514."
+       }
+      ],
+      "quotes_given": 2,
+      "why": "Because MSGK leases rather than owns The Garden, its tangible capital base is minimal and its base-year return on tangible capital is 100.00%. Over the long run, 25% conservatively exceeds the 5.14% break-even return while allowing for incremental franchise, digital, or facility investments."
+     },
+     "rev_growth": {
+      "quotes": [
+       {
         "id": "P4",
-        "quote": "The Company operates and reports financial information in one segment."
+        "quote": "On October 26, 2026 (the \u201cDistribution Date\u201d) the Company distributed 100% of the outstanding common stock of MSG Rangers Corp. to its stockholders in the Rangers Distribution."
        },
        {
         "id": "P3",
         "quote": "The contracted license fee for the first full contract year ended June 30, 2021 was approximately $22,500 for the Knicks and approximately $16,700 for the Rangers, and then for each subsequent year, the license fees are 103% of the license fees for the immediately preceding contract year."
        },
        {
-        "id": "P1",
-        "quote": "The NBA\u2019s agreements with The Walt Disney Company, NBCUniversal and Amazon, which took effect starting with the 2025-26 season, will expire following the 2035-36 season."
+        "id": "P5",
+        "quote": "For the fiscal 2027 first quarter, revenues of $45.5 million increased $6.0 million, or 15%, as compared to the prior year period."
        }
       ],
-      "quotes_given": 5,
-      "why": "The October 26, 2026 spin-off removes the Rangers business (and moves its historical results to discontinued operations starting Q2 FY2027), which based on Arena License fee splits ($22.5M Knicks vs. $16.7M Rangers), shared hospitality/sponsorship percentages, revenue sharing, and the Knicks' 2025-26 NBA Championship playoff run indicates roughly 35%-40% of FY2026 revenue leaves with the Rangers. Off that standalone Knicks base, Q1 FY2027 momentum (+15% consolidated), the 2025-26 through 2035-36 NBA national media deals, and suite/ticket pricing support ~3.5%-4.5% annual growth in Years 2-5, tempered by normalizing from a full 4-round championship run and the 2028-29 expiration of the MSG Networks local rights deal; the wide Year 3 range reflects the undisclosed exact Knicks/Rangers revenue split and playoff/media volatility."
+      "quotes_given": 3,
+      "why": "Year 1 reflects an estimated 35% revenue step-down as the NHL Rangers leave continuing operations following the October 26, 2026 spin-off (weighted by the Knicks' larger arena license fee share, revenue-sharing share, and 2025-26 championship run), partially offset by post-championship demand and higher league distributions. Years 2-5 reflect organic standalone Knicks growth of 4.0%-6.0% driven by multi-year NBA national media rights through 2035-36, ticket pricing, and suite escalators, tempered by flat local MSG Networks fees expiring after 2028-29."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Cost of equity r 0.0976; long-run nominal growth anchor g_anchor 0.0375."
+        "quote": "Cost of equity r 0.0832; long-run nominal growth anchor g_anchor 0.0375."
        },
        {
-        "id": "P2",
-        "quote": "in March 2026, the NBA Board of Governors authorized the league to formally explore potential expansion franchises in Las Vegas and Seattle."
+        "id": "P3",
+        "quote": "The Arena License Agreements provide for fixed payments to be made from inception through June 30, 2055 in 12 equal installments during each year of the contractual term."
        }
       ],
       "quotes_given": 2,
-      "why": "Terminal growth of 3.50% sits just below the 3.75% nominal growth anchor: contracted NBA national media rights, dynamic ticket pricing in New York, and suite escalators support inflation-plus growth for premier live sports IP, while fixed arena capacity at The Garden, regional sports network decline, and potential NBA expansion into Las Vegas and Seattle cap perpetual per-team revenue growth."
+      "why": "As an iconic NBA franchise in the New York metropolitan market with a league-protected monopoly and arena access secured through June 2055, long-run nominal pricing power supports 3.50% terminal growth\u2014slightly below the 3.75% anchor to account for potential NBA expansion dilution and local media headwinds."
      }
     },
     "risks": [
      {
+      "bear_value": 0.0,
+      "input_hit": "long_run_op_margin",
+      "risk": "MSG Networks default, bankruptcy rejection, or unfavorable local telecast renewal after the 2028-29 season eliminates a material high-margin recurring revenue stream."
+     },
+     {
+      "bear_value": -0.45,
+      "input_hit": "rev_growth",
+      "risk": "Standalone Knicks revenue is smaller than estimated after the Rangers spin-off, because no standalone pro forma statements are provided in this packet."
+     },
+     {
+      "bear_value": -0.02,
+      "input_hit": "op_margin",
+      "risk": "Sustained repeater NBA luxury tax payments under the stricter 2025-26 tax rates combined with declining on-court competitiveness or player injuries."
+     },
+     {
       "bear_value": 0.02,
-      "input_hit": "long_run_op_margin",
-      "risk": "MSG Networks defaults on or rejects its local telecast agreement in bankruptcy, or fails to renew on comparable terms after the 2028-29 season, eliminating a high-margin recurring revenue stream."
-     },
-     {
-      "bear_value": 0.01,
-      "input_hit": "long_run_op_margin",
-      "risk": "Sustained NBA repeater luxury tax penalties (amplified by higher 2025-26 CBA tax rates), major guaranteed-contract player injuries, or missed NBA playoffs depress earnings while fixed Garden rent escalates 3% annually."
-     },
-     {
-      "bear_value": 0.015,
       "input_hit": "terminal_growth",
-      "risk": "NBA franchise expansion into Las Vegas and Seattle dilutes equal-share national media proceeds, while fixed seating capacity at The Garden and regional sports network cord-cutting constrain long-term revenue growth."
-     },
-     {
-      "bear_value": 0.15,
-      "input_hit": "return_on_new_investment_long_run",
-      "risk": "Loss of the NYC real estate tax exemption for The Garden, disruption under MSG Entertainment's Arena License Agreements, or a need to fund dedicated practice/venue infrastructure reduces capital efficiency."
-     },
-     {
-      "bear_value": 0.01,
-      "input_hit": "terminal_growth",
-      "risk": "A taxable determination on the Rangers Distribution triggering Spinco tax indemnities, post-spin financing constraints (with cash down to $40.0M and debt at $298.5M), or governance conflicts across Dolan-controlled entities impairs long-term reinvestment."
+      "risk": "NBA franchise expansion into Las Vegas or Seattle dilutes equal-share national media rights distributions."
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.025,
+      "long_run_op_margin": 0.015,
       "rev_growth": [
-       -0.42,
-       -0.0050000000000000044,
-       -0.010000000000000002,
-       -0.015,
-       -0.010000000000000002
+       -0.38999999999999996,
+       0.019999999999999997,
+       0.010000000000000002,
+       0.0049999999999999975,
+       0.0
       ],
       "terminal_growth": 0.02
      },
      "bull": {
-      "long_run_op_margin": 0.125,
+      "long_run_op_margin": 0.115,
       "rev_growth": [
-       -0.32,
-       0.095,
+       -0.31,
+       0.09999999999999999,
        0.09,
        0.08499999999999999,
-       0.09
+       0.07999999999999999
       ],
       "terminal_growth": 0.045
      }
@@ -363,367 +819,29 @@
      "cyclical": "no",
      "debt_level_representative": {
       "answer": "unclear",
-      "why": "The filings do not disclose how the $258.5 million base-year debt (which already rose to $298.5 million at September 30, 2026 on revolver draws while cash fell to $40.0 million) is allocated after the October 26, 2026 Rangers spin-off, and management warns additional financing may be required under NBA debt restrictions."
+      "why": "Total debt rose from $258.5 million at June 30, 2026 to $298.5 million at September 30, 2026 after a $40.0 million revolver draw, and post-spin debt allocation between MSGK and MSG Rangers is not disclosed in this packet."
      },
-     "margin_position": "FY2026 consolidated operating margin was 2.50% (and 1.42% in FY2025), compressed from 9.60%-14.22% in FY2022-FY2024 by the Knicks shifting from a $12.0 million NBA luxury tax recipient in FY2024 to a $44.4 million luxury tax payer in FY2026, a 28% Knicks and 18% Rangers local media fee cut at MSG Networks effective January 1, 2025, and $109.6 million of net NBA/NHL revenue sharing.",
+     "margin_position": "Depressed relative to the FY2022-FY2024 period due to permanent local media rights fee cuts (28% for Knicks, 18% for Rangers), expanded national broadcast preemptions, and Knicks NBA repeater luxury tax expenses.",
      "tax_rate_representative": {
       "answer": "no",
-      "why": "The 46.82% base-year effective tax rate is distorted by low pre-tax income near breakeven and non-operating/discrete items (just as Q1 FY2027 showed a 6.6% effective tax benefit on a pre-tax loss) and is not a rate the company can expect to pay on normalized standalone earnings."
+      "why": "The base-year effective tax rate of 0.4682 is distorted by low pre-tax income relative to permanent items, non-recurring adjustments, and the pre-spin combined structure."
      },
-     "why": "FY2026 consolidated results ($1,153.8 million revenue and 2.50% operating margin) include both the NBA New York Knicks and the NHL New York Rangers, whereas on October 26, 2026 the company spun off 100% of MSG Rangers Corp. and will reclassify the Rangers to discontinued operations starting in Q2 FY2027. Because MSGK reports in a single segment, standalone Knicks historical financials are not disclosed in these filings, and FY2026 also reflects an unusual mix of a Knicks NBA Championship playoff run alongside the Rangers missing the playoffs, heavy repeater-era NBA luxury tax expense, and full-year local media fee reductions."
+     "why": "The FY2026 base year ($1,153.8 million revenue, 2.50% operating margin) includes both the New York Knicks and the New York Rangers, whereas the Rangers were spun off on October 26, 2026 into MSG Rangers Corp. with no standalone Knicks financial statements yet filed. Furthermore, FY2026 margins were compressed by full-year MSG Networks fee reductions, $44.4 million of Knicks NBA luxury tax expense, and ongoing post-championship revenue momentum entering FY2027. Because the Rangers leave continuing operations and no pro forma standalone statements are provided in this packet, uncertainty is high."
     },
-    "value_at_old_defaults": 9.402487797671355,
+    "value_at_old_defaults": 12.780900130589572,
     "values": {
-     "base": 20.224109462430146,
-     "bear": 9.379796963712394,
-     "bull": 46.55490330621755
-    }
-   },
-   "3000": {
-    "adjustments": {
-     "base_year_one_offs": [],
-     "capital_events": {
-      "excess_cash_after": 164511000.0,
-      "excess_cash_before": 164511000.0,
-      "figures": {
-       "acquisitions_paid": {
-        "amount": 0.0,
-        "source": "none"
-       },
-       "buybacks_paid": {
-        "amount": 0.0,
-        "source": "none"
-       },
-       "disposals_received": {
-        "amount": 0.0,
-        "source": "none"
-       },
-       "shares_issued_proceeds": {
-        "amount": 0.0,
-        "source": "none"
-       },
-       "special_distributions": {
-        "amount": 0.0,
-        "source": "none"
-       }
-      },
-      "flags": [],
-      "gross_events": 0.0,
-      "interim_end": "2026-09-30",
-      "market_cap": 7444093722.0,
-      "net_effect_on_excess_cash": 0.0,
-      "shares": {
-       "after": 24252000.0,
-       "before": 24252000.0,
-       "interim": null,
-       "replaced": false,
-       "source": null
-      },
-      "stamps": [
-       "acquisitions_paid_not_filed_taken_as_0",
-       "buybacks_paid_not_filed_taken_as_0",
-       "shares_issued_proceeds_not_filed_taken_as_0",
-       "special_distributions_not_filed_taken_as_0",
-       "disposals_received_not_filed_taken_as_0",
-       "shares_outstanding_at_interim_not_found_base_count_kept"
-      ]
-     },
-     "cash_interest_returned": 0.0,
-     "cash_not_free": null,
-     "excess_cash_after": 164511000.0,
-     "excess_cash_before": 164511000.0,
-     "k0_after": 17076206.974000014,
-     "k0_before": 17076206.974000014,
-     "k0_interest": 21085000.0,
-     "one_offs_charge": 0,
-     "one_offs_gain": 0,
-     "stamps": [
-      "acquisitions_paid_not_filed_taken_as_0",
-      "buybacks_paid_not_filed_taken_as_0",
-      "shares_issued_proceeds_not_filed_taken_as_0",
-      "special_distributions_not_filed_taken_as_0",
-      "disposals_received_not_filed_taken_as_0",
-      "shares_outstanding_at_interim_not_found_base_count_kept"
-     ],
-     "x0_after": 6270926.197501512,
-     "x0_before": 6270926.197501512
-    },
-    "confidence": "low",
-    "diagnostics": {
-     "da_rule": "vintages",
-     "depreciation_kept_rate": 0.0,
-     "equity_value": 304233062.6059241,
-     "seam_ratio": 1.0362019081859888,
-     "tv_share": 0.5238685452135153,
-     "wedge_rate_5": -0.0047389070820095395
-    },
-    "flags": [
-     "base_year_not_representative",
-     "tax_rate_representative_no: The 46.82% base-year effective tax rate in the filed record is unusually high relative to standard U.S. statutory rates and diverged sharply in Q1 FY2027 (income tax benefit of $2,209 thousand on a $33,346 thousand pre-tax loss, or 6.6%), while the packet lacks the tax footnote needed to establish a steady-state rate.",
-     "debt_level_representative_no: Total debt already increased from $258.5 million at June 30, 2026 to $298.5 million at September 30, 2026 after $40.0 million of revolver borrowings to fund seasonal working capital outflows, and the Rangers spin-off shrinks the asset and revenue base without disclosing post-Distribution debt allocation in the packet.",
-     "confidence_low",
-     "quotes_verified: 24 of 24",
-     "acquisitions_paid_not_filed_taken_as_0",
-     "buybacks_paid_not_filed_taken_as_0",
-     "shares_issued_proceeds_not_filed_taken_as_0",
-     "special_distributions_not_filed_taken_as_0",
-     "disposals_received_not_filed_taken_as_0",
-     "shares_outstanding_at_interim_not_found_base_count_kept"
-    ],
-    "inputs": {
-     "capex_to_revenue": 0.0025,
-     "fade_years": 10,
-     "long_run_op_margin": 0.07,
-     "op_margin": [
-      0.02,
-      0.035,
-      0.05,
-      0.06,
-      0.065
-     ],
-     "return_on_new_investment_long_run": 0.45,
-     "rev_growth": [
-      -0.38,
-      0.05,
-      0.045,
-      0.04,
-      0.045
-     ],
-     "terminal_growth": 0.0375
-    },
-    "old_defaults_inputs": "year 1 growth 0.1530 and margin -0.5596, margin 0.0605 (persist), growth 0.0375, terminal RONIC 0.0550 (equity return r 0.0976), F 10",
-    "prior_read_claims": {
-     "dropped_unsupported": 0,
-     "kept": 98
-    },
-    "ranges": {
-     "long_run_op_margin": [
-      0.025,
-      0.11
-     ],
-     "rev_growth_y3": [
-      0.015,
-      0.075
-     ],
-     "terminal_growth": [
-      0.025,
-      0.05
-     ]
-    },
-    "reasons": {
-     "capex_to_revenue": {
-      "quotes": [
-       {
-        "id": "REC",
-        "quote": "Pooled over those years: capital expenditure / revenue 0.0017; depreciation (without amortization of acquired intangibles) / revenue 0.0037."
-       },
-       {
-        "id": "P4",
-        "quote": "Prior to the Rangers Distribution, the Company also operated a professional sports team performance center \u2014 the Madison Square Garden Training Center in Greenburgh, NY."
-       }
-      ],
-      "quotes_given": 2,
-      "why": "Pooled 5-year capital expenditure was 0.17% of revenue (between 0.11% and 0.35% annually) because MSG Entertainment owns and maintains The Garden under the Arena License Agreements. Setting capex to 0.25% of revenue modestly exceeds the 0.17% historical average to allow for smaller standalone Knicks revenue scale and minor practice-facility or IT outlays following the transfer of the Greenburgh Training Center in the Rangers Distribution."
-     },
-     "fade_years": {
-      "quotes": [
-       {
-        "id": "P1",
-        "quote": "The NBA\u2019s agreements with The Walt Disney Company, NBCUniversal and Amazon, which took effect starting with the 2025-26 season, will expire following the 2035-36 season."
-       },
-       {
-        "id": "P1",
-        "quote": "The Arena License Agreements have a term of 35 years and expire in June 2055."
-       },
-       {
-        "id": "P3",
-        "quote": "The new NBA CBA expires after the 2029-30 season, but each of the NBA and the NBPA has the right to terminate the CBA effective following the 2028-29 season."
-       }
-      ],
-      "quotes_given": 3,
-      "why": "A 10-year fade aligns with the remaining horizon of the NBA's 11-year national media rights agreements (expiring after the 2035-36 season) and reflects the Knicks' protected franchise position under a 35-year Arena License Agreement running through June 2055, tempered by CBA and local broadcast resets."
-     },
-     "long_run_op_margin": {
-      "quotes": [
-       {
-        "id": "REC",
-        "quote": "2023-06-30 | $887.4 million | 0.0805 | 0.0960"
-       },
-       {
-        "id": "P3",
-        "quote": "For the 2025-26 and 2024-25 seasons, the Knicks were a luxury tax payer and we recorded luxury tax expense of $44,437 and $38,035, respectively, for fiscal years 2026 and 2025. For the 2023-24 season, the Knicks were not a luxury tax payer and we recorded $11,968 of luxury tax proceeds from tax-paying teams for fiscal year 2024."
-       },
-       {
-        "id": "P2",
-        "quote": "As a result of the amendments and other terms of the local telecast rights agreements, media rights fees for the Knicks and the Rangers were approximately $17.9 million lower for fiscal year 2025, compared to the prior fiscal year, and approximately $31.6 million lower for fiscal year 2026, compared to fiscal year 2025."
-       }
-      ],
-      "quotes_given": 3,
-      "why": "Long-run operating margin fades to 7.0%, roughly midway between the depressed 2.50% base year and the 9.60% 5-year median, reflecting partial normalization from peak championship-roster luxury tax ($44.4 million in FY2026 versus $12.0 million of proceeds in FY2024) as NBA national media growth lifts revenue. It stays below the 9.60% historical median because local media rights carry zero annual escalators after the MSG Networks restructuring and standalone governance adds fixed public-company dis-synergies relative to the pre-spin consolidated entity."
-     },
-     "op_margin": {
-      "quotes": [
-       {
-        "id": "REC",
-        "quote": "2026-06-30 | $1,153.8 million | 0.1103 | 0.0250"
-       },
-       {
-        "id": "P2",
-        "quote": "The Knicks were a luxury tax payer for the 2025-26 season and therefore did not receive receipts that were distributed to non-tax paying teams. Based on the current roster, the Knicks would also be a luxury tax payer for the 2026-27 season."
-       },
-       {
-        "id": "P5",
-        "quote": "This increase was primarily driven by (i) expenses related to the spin-off transaction in the current year period of $3.6 million and (ii) higher other general and administrative expenses, partially offset by (iii) lower employee compensation and related benefits of $1.2 million."
-       },
-       {
-        "id": "P2",
-        "quote": "As part of MSG Networks\u2019 debt restructuring process, the local telecast rights agreements between subsidiaries of MSG Networks, on the one hand, and the Knicks and the Rangers, on the other hand, were amended to effect fee reductions of 28% for the Knicks and 18% for the Rangers, both effective as of January 1, 2025, with no annual rights fee escalators."
-       }
-      ],
-      "quotes_given": 4,
-      "why": "Year 1 (FY2027) operating margin remains depressed at 2.0% because the Knicks remain an NBA luxury tax payer under the steeper repeater-tax rules effective in 2025-26, Q1 FY2027 already incurred $3.6 million of spin-off transaction expenses, and standalone corporate overhead spreads over a smaller post-spin revenue base. Over Years 2-5, margin recovers toward 6.5% as spin-off expenses fall away and rising NBA national media distributions expand the cap and luxury tax threshold, though remaining below the FY2022-FY2024 peak (9.60%-14.22%) due to the permanent 28% Knicks local media fee reduction and loss of scale."
-     },
-     "return_on_new_investment_long_run": {
-      "quotes": [
-       {
-        "id": "REC",
-        "quote": "Base year: return on tangible capital 1.0000; tax rate 0.4682; total debt $258.5 million; cash counted as excess $164.5 million; net debt (debt less that cash) $94.0 million."
-       },
-       {
-        "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0550."
-       },
-       {
-        "id": "F1",
-        "quote": "Property and equipment, net of accumulated depreciation and amortization of $56,653 and $55,873 as of September 30, 2026 and June 30, 2026, respectively | 27,129 | 27,163"
-       },
-       {
-        "id": "F1",
-        "quote": "Deferred revenue | 366,415 | 165,416"
-       }
-      ],
-      "quotes_given": 4,
-      "why": "The company does not own Madison Square Garden Arena, holds only $27.1 million of net PP&E, and collects $165.4 million to $366.4 million of customer cash in advance as deferred revenue, producing a 100.0% base-year return on tangible capital against a 5.50% value-neutral hurdle. Long-run return on new investment is set conservatively below the 100% cap at 45.0% to reflect persistent capital-light economics alongside incremental digital, venue-support, and standalone practice-facility needs after the Greenburgh Training Center spin-off."
-     },
-     "rev_growth": {
-      "quotes": [
-       {
-        "id": "REC",
-        "quote": "Base year (the last filed fiscal year): ended 2026-06-30; base-year revenue $1,153.8 million."
-       },
-       {
-        "id": "P4",
-        "quote": "MSG Rangers owns the New York Rangers business previously owned and operated by the Company."
-       },
-       {
-        "id": "P3",
-        "quote": "The contracted license fee for the first full contract year ended June 30, 2021 was approximately $22,500 for the Knicks and approximately $16,700 for the Rangers, and then for each subsequent year, the license fees are 103% of the license fees for the immediately preceding contract year."
-       },
-       {
-        "id": "P3",
-        "quote": "Our net provisions for revenue sharing, net of escrow, for fiscal year 2026 were approximately $66,065."
-       },
-       {
-        "id": "P3",
-        "quote": "Our net provisions for revenue sharing, net of escrow, for fiscal years 2026 and 2025 were approximately $43,530 and $43,828, respectively."
-       }
-      ],
-      "quotes_given": 5,
-      "why": "Because the October 26, 2026 Rangers Distribution removes the Rangers business from continuing operations while the filed base year ($1,153.8 million) is consolidated, Year 1 revenue must step down by roughly 38% to isolate the standalone Knicks (estimated at ~60%-65% of FY2026 consolidated revenue based on the 57.4% Knicks Arena License fee split, 60.3% Knicks share of net revenue sharing, and Knicks championship playoffs versus Rangers missing the playoffs), with slight underlying Knicks normalization from a 4-round championship run offset by championship merchandise and ticket demand. For Years 2-5, contracted NBA national media rights escalators through 2035-36 and multi-year suite escalators support ~4.0%-5.0% annual growth, tempered in Year 3-4 by the expiration of MSG Networks local telecast agreements and the NBA CBA opt-out after the 2028-29 season."
-     },
-     "terminal_growth": {
-      "quotes": [
-       {
-        "id": "REC",
-        "quote": "Cost of equity r 0.0976; long-run nominal growth anchor g_anchor 0.0375."
-       },
-       {
-        "id": "P1",
-        "quote": "These suites and clubs \u2014 which provide exclusive private spaces, first-class amenities and some of the best seats in The Garden \u2014 are primarily licensed to corporate customers, with the majority being multi-year agreements, most of which have annual escalators."
-       },
-       {
-        "id": "P2",
-        "quote": "in March 2026, the NBA Board of Governors authorized the league to formally explore potential expansion franchises in Las Vegas and Seattle."
-       }
-      ],
-      "quotes_given": 3,
-      "why": "Terminal nominal growth is set at the 3.75% macro anchor, balancing the scarcity value and NYC pricing power of an original NBA franchise with multi-year suite escalators against structural regional sports network headwinds and potential NBA expansion diluting equal-split national media proceeds."
-     }
-    },
-    "risks": [
-     {
-      "bear_value": 0.015,
-      "input_hit": "long_run_op_margin",
-      "risk": "MSG Networks defaults, rejects its local telecast agreement in bankruptcy, or fails to renew after the 2028-29 season while NBA national broadcasts preempt more local games, erasing high-margin local media revenue."
-     },
-     {
-      "bear_value": 0.02,
-      "input_hit": "long_run_op_margin",
-      "risk": "Persistent NBA repeater luxury tax penalties (doubled incremental surcharge starting 2025-26) combined with player injuries or missed playoffs compress operating margins while guaranteed payroll and 3%-escalating Garden lease fees continue."
-     },
-     {
-      "bear_value": 0.02,
-      "input_hit": "terminal_growth",
-      "risk": "NBA franchise expansion into Las Vegas and Seattle dilutes per-team national media distributions and an NBA CBA opt-out after the 2028-29 season triggers a work stoppage or higher player revenue share."
-     },
-     {
-      "bear_value": 0.01,
-      "input_hit": "capex_to_revenue",
-      "risk": "Standalone Knicks scale turns out smaller than 62% of FY2026 consolidated revenue, or standalone corporate overhead and potential separation tax liabilities impair cash flow."
-     }
-    ],
-    "scenarios": {
-     "bear": {
-      "long_run_op_margin": 0.025,
-      "rev_growth": [
-       -0.41000000000000003,
-       0.020000000000000004,
-       0.015,
-       0.010000000000000002,
-       0.015
-      ],
-      "terminal_growth": 0.025
-     },
-     "bull": {
-      "long_run_op_margin": 0.11,
-      "rev_growth": [
-       -0.35,
-       0.08,
-       0.075,
-       0.07,
-       0.075
-      ],
-      "terminal_growth": 0.05
-     }
-    },
-    "situation": {
-     "base_year_representative": "no",
-     "cyclical": "no",
-     "debt_level_representative": {
-      "answer": "no",
-      "why": "Total debt already increased from $258.5 million at June 30, 2026 to $298.5 million at September 30, 2026 after $40.0 million of revolver borrowings to fund seasonal working capital outflows, and the Rangers spin-off shrinks the asset and revenue base without disclosing post-Distribution debt allocation in the packet."
-     },
-     "margin_position": "FY2026 GAAP operating margin of 2.50% sits far below the FY2022-FY2026 median of 9.60% because $44.4 million of NBA luxury tax expense, $109.6 million of net NBA and NHL revenue sharing, and a $31.6 million year-over-year local media rights cut from MSG Networks compressed profitability despite the Knicks winning the 2025-26 NBA Championship.",
-     "tax_rate_representative": {
-      "answer": "no",
-      "why": "The 46.82% base-year effective tax rate in the filed record is unusually high relative to standard U.S. statutory rates and diverged sharply in Q1 FY2027 (income tax benefit of $2,209 thousand on a $33,346 thousand pre-tax loss, or 6.6%), while the packet lacks the tax footnote needed to establish a steady-state rate."
-     },
-     "why": "The base year ended June 30, 2026 includes the New York Rangers, Hartford Wolf Pack, and Madison Square Garden Training Center, all of which were separated in the October 26, 2026 Rangers Distribution, leaving MSG Knickerbockers Corp. as a standalone NBA and NBA G League franchise. In addition, FY2026 reflects an unrepresentative pairing of a full NBA Championship playoff run with peak NBA luxury tax expense ($44.4 million) and a reset in local media rights fees ($31.6 million lower than FY2025). Standalone Knicks historical revenue and operating margin are not disclosed in the packet, making the consolidated base year non-comparable."
-    },
-    "value_at_old_defaults": 9.402487797671355,
-    "values": {
-     "base": 19.80098269503055,
-     "bear": 10.255237460749472,
-     "bull": 38.91829716037593
+     "base": 23.865556311764585,
+     "bear": 9.799438273992875,
+     "bull": 58.32285255325262
     }
    }
   },
-  "situation_unclear": false,
-  "value_at_old_defaults": 9.402487797671355,
-  "value_at_old_defaults_quoted": 9.402487797671355,
-  "version": "decided.v3.1 2026-11-20 WO_NC10a"
+  "situation_unclear": true,
+  "value_at_old_defaults": 12.780900130589572,
+  "value_at_old_defaults_quoted": 12.780900130589572,
+  "version": "decided.v3.8.5 2026-12-21 G2"
  },
- "equity_value": 485344267.5013684,
+ "equity_value": 595394173.6073518,
  "family": "operating",
  "far_from_price": true,
  "filed_shares": 24252000.0,
@@ -733,9 +851,9 @@
   "Five directors who tendered resignations on September 30, 2026 departed the Company's Board to join MSGS Spinco upon the October 26, 2026 Distribution, and the Board decreased its size from 15 to 12 directors effective as of the Distribution date."
  ],
  "in_code_book": false,
- "ke": 0.09762980557808662,
+ "ke": 0.08316978660515151,
  "market_cap_at_publish": 7745822573,
- "model": "gemini-4-hydrogen-high",
+ "model": "gemini-helium-medium",
  "news": [
   {
    "day": "2026-12-10",
@@ -761,14 +879,23 @@
  "pending_offer": null,
  "price_at_publish": 321.15,
  "qwen_book": null,
- "rate_band_verdicts": null,
- "release_truncated": [],
- "screener_commit": "1c6396ca5d60cb0d335576b3f6eb8abbb9c871dd",
- "seed_base": {
-  "1000": 20.224109462430146,
-  "3000": 19.80098269503055
+ "rate_band_verdicts": {
+  "high": "AVOID",
+  "low": "AVOID"
  },
- "seeds_agree": true,
+ "reading": {
+  "date": "2026-11-22T03:19:01Z",
+  "model": "gemini-4-hydrogen-high via agy",
+  "reused": true,
+  "run_dir": "cache/m3m/runs/MSGK_20261122T031901Z_e4b01465077d_1"
+ },
+ "release_truncated": [],
+ "screener_commit": "ac08cc60ee0f634fcaa9e9d77ea3446989d68b1e",
+ "seed_base": {
+  "1000": 25.235068264134455,
+  "3000": 23.865556311764585
+ },
+ "seeds_agree": false,
  "share_unit_note": null,
  "source": "on request (method_changed)",
  "tasks": {
@@ -2119,18 +2246,18 @@
  },
  "ticker": "MSGK",
  "under_review": null,
- "upside": -0.9373411586791108,
+ "upside": -0.9231335125487192,
  "valuation": null,
- "value_base": 20.01254607873035,
- "value_bear": 9.817517212230932,
- "value_bull": 42.73660023329674,
+ "value_base": 24.55031228794952,
+ "value_bear": 7.858572970735253,
+ "value_bull": 77.26497961637111,
  "value_per_filed_share": {
-  "base": 20.01254607873035,
-  "bear": 9.817517212230932,
-  "bull": 42.73660023329674
+  "base": 24.55031228794952,
+  "bear": 7.858572970735253,
+  "bull": 77.26497961637111
  },
  "valued": true,
  "verdict": "AVOID",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return -64.1 points a year against the required return over 3 years"
+ "verdict_depends_on_rate": false,
+ "verdict_reason": "expected return -57.3 points a year against the required return over 3 years"
 }
