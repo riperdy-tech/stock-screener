@@ -117,6 +117,10 @@ PLAN3_DD_QUARTER = -0.20       # quarter gross
 PLAN3_DD_KILL = -0.25          # liquidate + halt
 PLAN3_TIER_HYSTERESIS = 0.02   # recover a tier only this far above its trigger
 
+# Operator 2026-12-22, "Pause the book for now. I want to restart" it: while True the AI book is not advanced at all (no trade, no
+# row; its history stays as it is). The restart sets it back to False.
+AI_BOOK_PAUSED = True
+
 # ── source-health gates ──────────────────────────────────────────────────────
 # A name absent from a target set means one of two things, and they demand
 # opposite responses: it was EVALUATED and demoted (sell), or it was NOT
@@ -1563,11 +1567,14 @@ def main():
         read_tk = (read_raw.get("tickers") or {}) if isinstance(read_raw, dict) else {}
         ai_targets = ai_book_targets(read_raw, held=frozenset(ledgers["ai_book"]["state"]["holdings"]))
         unknown_ai = {t for t in ledgers["ai_book"]["state"]["holdings"] if t not in read_tk}
-        nav_ai, stale_ai = run_or_hold("ai_book", ai_targets, "verdict", unknown=unknown_ai,
-                                       source_ok=bool(read_tk), why="gemini_c_overlay.json missing or empty")
-        finalize_ledger(ledgers["ai_book"], nav_ai, stale_ai, benches, as_of, book["inception"])
-        backfill_benches(ledgers["ai_book"])
-        if read_tk:
+        if AI_BOOK_PAUSED:
+            print("  · ai_book: paused by the operator, not advanced", file=sys.stderr)
+        else:
+            nav_ai, stale_ai = run_or_hold("ai_book", ai_targets, "verdict", unknown=unknown_ai,
+                                           source_ok=bool(read_tk), why="gemini_c_overlay.json missing or empty")
+            finalize_ledger(ledgers["ai_book"], nav_ai, stale_ai, benches, as_of, book["inception"])
+            backfill_benches(ledgers["ai_book"])
+        if read_tk and not AI_BOOK_PAUSED:
             waiting = sorted(t for t, r in read_tk.items() if isinstance(r, dict) and r.get("analysis") != "not run"
                              and r.get("verdict") == "BUY" and t not in ai_targets)
             print(f"  · ai_book: {len(ai_targets)} BUY name(s) of {len(read_tk)} read"

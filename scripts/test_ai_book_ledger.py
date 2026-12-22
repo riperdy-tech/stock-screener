@@ -43,7 +43,8 @@ def test_targets_are_the_buy_names_with_no_screener_gate():
     assert tp.ai_book_targets({}) == {} and tp.ai_book_targets(None) == {} and tp.ai_book_targets({"tickers": {}}) == {}
 
 
-def _run(tmp_path, monkeypatch, session, overlay, seed=None):
+def _run(tmp_path, monkeypatch, session, overlay, seed=None, paused=False):
+    monkeypatch.setattr(tp, "AI_BOOK_PAUSED", paused)
     d = tmp_path / "data"
     d.mkdir(parents=True, exist_ok=True)
     sp = d / "stocks.json"
@@ -99,6 +100,14 @@ def test_a_name_that_stops_being_buy_leaves_after_the_exit_grace_and_a_new_buy_e
     assert set(_ai(book)["state"]["holdings"]) == {"TESTA", "TESTB", "TESTE"}      # the entry is at once, the exit waits one more run
     book = _run(tmp_path, monkeypatch, "2026-12-01", read(TESTA="AVOID", TESTB="BUY"))
     assert set(_ai(book)["state"]["holdings"]) == {"TESTB", "TESTE"}
+
+
+def test_a_paused_book_is_not_advanced_while_the_others_are(tmp_path, monkeypatch):
+    before = _run(tmp_path, monkeypatch, "2026-11-27", read())
+    for session in ("2026-11-30", "2026-12-01"):
+        book = _run(tmp_path, monkeypatch, session, read(TESTA="AVOID", TESTB="BUY"), paused=True)
+    assert _ai(book) == _ai(before)                                       # no trade, no row, no exit clock
+    assert book["ledgers"]["equal"]["nav_series"][-1]["date"] == "2026-12-01"
 
 
 def test_the_monthly_books_are_no_longer_seeded_or_advanced(tmp_path, monkeypatch):
