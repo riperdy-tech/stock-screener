@@ -1,35 +1,37 @@
 {
- "alpha_pts": 14.214282068833628,
+ "alpha_pts": 14.268939236205968,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-10-28T10:45:14.000Z",
   "accepted_utc": "2026-10-28T14:45:14Z",
   "accession": "0001140625-26-000027",
-  "decision_time": "2026-12-22T10:14:26Z",
+  "decision_time": "2026-12-22T16:11:28Z",
   "form": "6-K",
   "period": "2026-09-30"
  },
  "claims": 108,
  "claims_supported": 106,
- "date": "2026-12-22T10:14:26Z",
+ "date": "2026-12-22T16:11:28Z",
  "decided": {
   "flags": [
    "run 1000: base_year_not_representative",
    "run 1000: confidence_low",
-   "run 1000: quotes_verified: 19 of 19",
+   "run 1000: quotes_verified: 12 of 13",
+   "run 1000: share_count_change_unexplained: shares 2,601,000,000 to 2,382,000,000 (-219,000,000); issuing and buying back at 37.72 (half to double) explains -185,100,742 to -46,275,186",
    "run 1000: acquisitions_paid_not_filed_taken_as_0",
    "run 1000: shares_issued_proceeds_not_filed_taken_as_0",
    "run 1000: special_distributions_not_filed_taken_as_0",
-   "run 1000: shares_outstanding_at_interim_not_found_base_count_kept",
+   "run 1000: share_count_from_read_unexplained_base_count_kept",
    "run 1000: interim_cash_flow_statement_not_in_evidence: the interim for 2026-09-30 holds no cash-flow statement; capital events taken as 0 may be missing",
    "run 3000: base_year_not_representative",
    "run 3000: confidence_low",
-   "run 3000: quotes_verified: 17 of 17",
+   "run 3000: quotes_verified: 10 of 10",
+   "run 3000: share_count_change_unexplained: shares 2,601,000,000 to 2,382,000,000 (-219,000,000); issuing and buying back at 37.72 (half to double) explains -185,100,742 to -46,275,186",
    "run 3000: acquisitions_paid_not_filed_taken_as_0",
    "run 3000: shares_issued_proceeds_not_filed_taken_as_0",
    "run 3000: special_distributions_not_filed_taken_as_0",
-   "run 3000: shares_outstanding_at_interim_not_found_base_count_kept",
+   "run 3000: share_count_from_read_unexplained_base_count_kept",
    "run 3000: interim_cash_flow_statement_not_in_evidence: the interim for 2026-09-30 holds no cash-flow statement; capital events taken as 0 may be missing"
   ],
   "method": "decided.v1",
@@ -62,17 +64,17 @@
    "ke_high": 0.09828519399017434,
    "ke_low": 0.05835621070414841,
    "values_high": {
-    "base": 40.65381092304935,
-    "bear": 27.843378724870178,
-    "bull": 56.945803293940784
+    "base": 34.22584572447175,
+    "bear": 21.798445854842306,
+    "bull": 70.43604321276493
    },
    "values_low": {
-    "base": 79.38095948503734,
-    "bear": 45.056656873713365,
-    "bull": 138.13054365619968
+    "base": 68.76380237168183,
+    "bear": 33.26656813624845,
+    "bull": 202.7720349332868
    }
   },
-  "run_gap": 0.044118894196463275,
+  "run_gap": 0.249009046082787,
   "runs": {
    "1000": {
     "adjustments": {
@@ -90,7 +92,7 @@
         "quotes": [
          {
           "id": "P1",
-          "quote": "In the first nine months of 2026, Equinor acquired and settled shares in the market under the 2025 and 2026 share buy-back programmes for USD 3,491 million"
+          "quote": "Equinor acquired and settled shares in the market under the 2025 and 2026 share buy-back programmes for USD 3,491 million"
          }
         ],
         "scale": "millions",
@@ -102,7 +104,7 @@
         "quotes": [
          {
           "id": "P1",
-          "quote": "comprising USD 722 million in cash including interim period adjustments"
+          "quote": "USD 722 million in cash including interim period adjustments"
          }
         ],
         "scale": "millions",
@@ -117,7 +119,9 @@
         "source": "none"
        }
       },
-      "flags": [],
+      "flags": [
+       "share_count_change_unexplained: shares 2,601,000,000 to 2,382,000,000 (-219,000,000); issuing and buying back at 37.72 (half to double) explains -185,100,742 to -46,275,186"
+      ],
       "gross_events": 4213000000.0,
       "interim_end": "2026-09-30",
       "market_cap": 89100697965.0,
@@ -125,15 +129,23 @@
       "shares": {
        "after": 2601000000.0,
        "before": 2601000000.0,
-       "interim": null,
+       "change": -219000000.0,
+       "dilution": 8000000.0,
+       "dilution_source": "from_base_year",
+       "explained_range": [
+        -185100742.31177095,
+        -46275185.57794274
+       ],
+       "interim": 2374000000.0,
+       "price_used": 37.72,
        "replaced": false,
-       "source": null
+       "source": "read"
       },
       "stamps": [
        "acquisitions_paid_not_filed_taken_as_0",
        "shares_issued_proceeds_not_filed_taken_as_0",
        "special_distributions_not_filed_taken_as_0",
-       "shares_outstanding_at_interim_not_found_base_count_kept"
+       "share_count_from_read_unexplained_base_count_kept"
       ]
      },
      "cash_interest_returned": 0.0,
@@ -224,14 +236,14 @@
       },
       "unused_answer": null,
       "value_affine": true,
-      "value_slope": -1.7091113134268225e-09
+      "value_slope": -1.803365494800255e-09
      },
      "nonop_taken_out": 0.0,
      "stamps": [
       "acquisitions_paid_not_filed_taken_as_0",
       "shares_issued_proceeds_not_filed_taken_as_0",
       "special_distributions_not_filed_taken_as_0",
-      "shares_outstanding_at_interim_not_found_base_count_kept"
+      "share_count_from_read_unexplained_base_count_kept"
      ],
      "w_after": 0.08247074073378295,
      "w_before": 0.08247074073378295,
@@ -242,41 +254,42 @@
     "diagnostics": {
      "da_rule": "pooled",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 129657338303.31905,
-     "seam_ratio": 1.0252228946782889,
-     "tv_share": 0.42861680553839715,
-     "wedge_rate_5": 0.0077829947491930476
+     "equity_value": 93154700649.63628,
+     "seam_ratio": 1.0228335984161134,
+     "tv_share": 0.42477649268493584,
+     "wedge_rate_5": 0.009344663801792578
     },
     "flags": [
      "base_year_not_representative",
      "confidence_low",
-     "quotes_verified: 19 of 19",
+     "quotes_verified: 12 of 13",
+     "share_count_change_unexplained: shares 2,601,000,000 to 2,382,000,000 (-219,000,000); issuing and buying back at 37.72 (half to double) explains -185,100,742 to -46,275,186",
      "acquisitions_paid_not_filed_taken_as_0",
      "shares_issued_proceeds_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
-     "shares_outstanding_at_interim_not_found_base_count_kept",
+     "share_count_from_read_unexplained_base_count_kept",
      "interim_cash_flow_statement_not_in_evidence: the interim for 2026-09-30 holds no cash-flow statement; capital events taken as 0 may be missing"
     ],
     "inputs": {
      "capex_to_revenue": 0.11,
      "fade_years": 10,
-     "long_run_op_margin": 0.28,
+     "long_run_op_margin": 0.2,
      "op_margin": [
       0.34,
-      0.31,
-      0.3,
-      0.29,
-      0.28
+      0.28,
+      0.25,
+      0.23,
+      0.22
      ],
-     "return_on_new_investment_long_run": 0.08,
+     "return_on_new_investment_long_run": 0.1,
      "rev_growth": [
-      0.18,
-      -0.07,
-      0.01,
-      0.02,
+      0.2,
+      -0.12,
+      -0.05,
+      0.0,
       0.02
      ],
-     "terminal_growth": 0.02
+     "terminal_growth": 0.025
     },
     "old_defaults_inputs": "margin 0.2859 (persist), growth 0.0375, terminal RONIC 0.0511 (equity return r 0.0783), F 10",
     "prior_read_claims": {
@@ -285,16 +298,16 @@
     },
     "ranges": {
      "long_run_op_margin": [
-      0.22,
-      0.33
+      0.12,
+      0.28
      ],
      "rev_growth_y3": [
-      -0.04,
-      0.05
+      -0.12,
+      0.03
      ],
      "terminal_growth": [
-      0.01,
-      0.03
+      0.015,
+      0.035
      ]
     },
     "rate": {
@@ -325,70 +338,58 @@
      "ke_high": 0.09828519399017434,
      "ke_low": 0.05835621070414841,
      "values_high": {
-      "base": 41.77964284705991,
-      "bear": 27.90938598271567,
-      "bull": 60.29326778405184
+      "base": 30.299684341617255,
+      "bear": 17.52887316833996,
+      "bull": 63.33550566658321
      },
      "values_low": {
-      "base": 80.5764304816136,
-      "bear": 44.24363954672048,
-      "bull": 145.5273018074695
+      "base": 59.414259176070715,
+      "bear": 25.1003577291768,
+      "bull": 181.27303332757768
      }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
-        "id": "F3",
-        "quote": "Capital expenditures and investments | [2] | (13,994) | (12,177) | (10,575)"
-       },
-       {
-        "id": "REC",
-        "quote": "Pooled over those years: capital expenditure / revenue 0.0958; depreciation (without amortization of acquired intangibles) / revenue 0.0862."
-       },
-       {
         "id": "P1",
         "quote": "Capital expenditures and Investments | 2,872 | 2,872 | 3,420 | (16%) | 8,860 | 9,848 | (10%)"
-       },
-       {
-        "id": "F3",
-        "quote": "Capitalised interest is included in Capital expenditures and investments in cash flows used in investing activities."
        },
        {
         "id": "F3",
         "quote": "Repayment of lease liabilities | (1,459) | (1,491) | (1,422)"
        }
       ],
-      "quotes_given": 5,
-      "why": "Base-year capital spending was 13,994, or 0.1314 of revenue, and the 2021-2025 pooled ratio is 0.0958. Nine-month 2026 spending is about 0.09 of revenue, so 0.11 sits between these and covers the spending that growth needs. Capitalised interest is inside this line, and the packet gives no right-of-use additions for leases taken on in years 1 to 5."
+      "quotes_given": 2,
+      "why": "Nine-month 2026 capex is 8,860 (about 11.8B annualised), 2025 was 13,994, and the five-year pooled ratio is 9.6%. Adding lease additions, with lease repayments of 1,459 as a proxy, and a lower revenue base after 2026 gives about 11%."
      },
      "fade_years": {
       "quotes": [
        {
+        "id": "P1",
+        "quote": "Average Brent oil price (USD/bbl) | 97.0 | 104.5 | 69.1 | 40% | 94.0 | 70.9 | 33%"
+       },
+       {
         "id": "REC",
-        "quote": "Cost of equity r 0.0783; long-run nominal growth anchor g_anchor 0.0375."
+        "quote": "2022-12-31 | $150,806.0 million | 0.6586 | 0.5226"
        }
       ],
-      "quotes_given": 1,
-      "why": "The margin path already reaches the long-run level of 0.28 in year 5, so the fade mainly smooths growth from 2% to 2%. A ten-year fade keeps the transition gradual without changing the terminal result."
+      "quotes_given": 2,
+      "why": "Brent was 97.0 in Q3 2026 against 69.1 a year earlier, and the margin history swings from 0.5226 in 2022 to 0.2381 in 2025. A fall from a price-driven peak to a mid-cycle margin in a commodity business takes several years, and ten spreads the convergence."
      },
      "long_run_op_margin": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "2021-12-31 | $90,924.0 million | 0.9845 | 0.3702"
-       },
-       {
-        "id": "REC",
-        "quote": "2023-12-31 | $107,174.0 million | -0.2893 | 0.3338"
+        "quote": "2022-12-31 | $150,806.0 million | 0.6586 | 0.5226"
        },
        {
         "id": "P1",
-        "quote": "Net operating income/(loss) | 11,955 | 12,993 | 5,270 | >100% | 33,731 | 19,866 | 70%"
+        "quote": "Adjusted operating income*"
        }
       ],
-      "quotes_given": 3,
-      "why": "This is a commodity company whose current margin sits above its long-run median, so the long-run figure keeps roughly half the gap. That gives 0.28, between the 2016-2025 median of about 0.25 and the 2021-2025 median of 0.3338."
+      "quotes_given": 2,
+      "why": "The margin history spans -7% to 52% with an 11-year median near 24%. A cyclical margin above its median keeps only part of the gap, and the 70%+ tax take and mixed Power and MMP segments argue against holding peak levels, so I take 20%."
      },
      "op_margin": {
       "quotes": [
@@ -402,25 +403,17 @@
        }
       ],
       "quotes_given": 2,
-      "why": "Nine-month 2026 operating margin is about 0.35 (33,731 on 96,210), up from the 2025 filed margin of 0.2381. The path eases from 0.34 to 0.28 as prices normalise, which is still above the 2025 filed figure."
+      "why": "Nine-month 2026 net operating income of 33,731 on revenue of 96,210 is a margin of about 35%. It is a price-driven peak, so I fade it toward the long-run level as Brent and European gas normalise."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Base year: return on tangible capital 0.1253; tax rate 0.7151; total debt $30,146.0 million"
-       },
-       {
-        "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0511."
-       },
-       {
-        "id": "P1",
-        "quote": "Adjusted operating income/(loss)* | (5) | (30) | (72) | (93%) | (36) | (198) | (82%)"
+        "quote": "Base year: return on tangible capital 0.1253"
        }
       ],
-      "quotes_given": 3,
-      "why": "Base-year return on tangible capital was 0.1253 at 2025 prices, and growth adds value only above 0.0511. Power, which is still loss-making on an adjusted basis, pulls the long-run return on new investment toward 0.08."
+      "quotes_given": 2,
+      "why": "The base-year return on tangible capital is 12.5%, against 5.1% where growth adds no value. New investment in a mature, heavily taxed portfolio with a growing Power segment, which is loss-making, should earn somewhat less, so I take 10%."
      },
      "rev_growth": {
       "quotes": [
@@ -431,74 +424,61 @@
        {
         "id": "P1",
         "quote": "Average Brent oil price (USD/bbl) | 97.0 | 104.5 | 69.1 | 40% | 94.0 | 70.9 | 33%"
-       },
-       {
-        "id": "P1",
-        "quote": "Based on safe and efficient operations we are increasing our 2026 guiding for oil and gas production growth from 3 to around 4 per cent."
        }
       ],
-      "quotes_given": 3,
-      "why": "Nine-month 2026 revenue and other income is up about 18.6% on the same period of 2025, and Q3 2026 is priced above the 2025 average, so year 1 carries a large price effect. Year 2 assumes some price normalisation, and years 3 to 5 assume low single-digit volume growth from the raised production guidance."
+      "quotes_given": 2,
+      "why": "Year 1 is 2026, where nine-month revenue is up 19% and production guidance is raised to about 4%, so the full year is about +20%. After that, revenue falls as prices normalise from the elevated Q3 levels, then recovers slowly on volume growth."
      },
      "terminal_growth": {
       "quotes": [
        {
-        "id": "P1",
-        "quote": "New fields, such as Halten East and Verdande, and contribution from new wells offset natural decline and unplanned losses from Johan Castberg and Troll."
-       },
-       {
         "id": "REC",
-        "quote": "Cost of equity r 0.0783; long-run nominal growth anchor g_anchor 0.0375."
+        "quote": "long-run nominal growth anchor g_anchor 0.0375"
        }
       ],
-      "quotes_given": 2,
-      "why": "Growth for ever is set at 0.02, below the 0.0375 long-run anchor, because management says new fields and wells have to offset natural decline and unplanned losses just to keep output flat. The packet does not show growth from reserves beyond the forecast."
+      "quotes_given": 1,
+      "why": "A mature integrated oil and gas company with decline offset by new fields should grow below the nominal anchor, so I take 2.5%."
      }
     },
     "risks": [
      {
       "bear_value": 0.22,
-      "input_hit": "long_run_op_margin",
-      "risk": "Oil and gas prices fall back toward 2025 levels, pulling the margin toward the long-run median"
-     },
-     {
-      "bear_value": 0.0,
-      "input_hit": "terminal_growth",
-      "risk": "Production guidance is missed through deferrals, gas off-take limits, new-capacity timing or operational interruptions, so growth stalls"
+      "input_hit": "op_margin",
+      "risk": "Oil and gas prices fall back to 2025 levels faster than assumed"
      },
      {
       "bear_value": 0.13,
-      "input_hit": "capex_to_revenue",
-      "risk": "Capital spending and lease commitments rise above the current run-rate"
+      "input_hit": "long_run_op_margin",
+      "risk": "Higher Norwegian taxes or a lower mid-cycle price structurally compress the long-run margin"
      },
      {
-      "bear_value": 0.0511,
-      "input_hit": "return_on_new_investment_long_run",
-      "risk": "Returns on new investment, including Power, stay near the growth-neutral return"
+      "bear_value": -0.12,
+      "input_hit": "rev_growth",
+      "risk": "Production guidance is missed through deferrals, outages at Johan Castberg or Troll, or gas off-take limits, and revenue declines more after the 2026 peak"
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.22,
+      "long_run_op_margin": 0.12,
       "rev_growth": [
        0.13,
-       -0.12000000000000001,
-       -0.04,
-       -0.030000000000000002,
-       -0.030000000000000002
+       -0.19,
+       -0.12,
+       -0.06999999999999999,
+       -0.04999999999999999
       ],
-      "terminal_growth": 0.01
+      "terminal_growth": 0.015
      },
      "bull": {
-      "long_run_op_margin": 0.33,
+      "long_run_op_margin": 0.28,
       "rev_growth": [
-       0.22,
-       -0.030000000000000006,
-       0.05,
-       0.06,
-       0.06
+       0.28,
+       -0.039999999999999994,
+       0.03,
+       0.08,
+       0.1
       ],
-      "terminal_growth": 0.03
+      "terminal_growth": 0.035
      }
     },
     "situation": {
@@ -506,20 +486,20 @@
      "cyclical": "yes",
      "debt_level_representative": {
       "answer": "unclear",
-      "why": "Finance debt fell from 27,810 at 31 December 2025 to 25,376 at 30 September 2026, and adjusted net debt to capital employed is 3.8%, but the company took on 5,915 of new finance debt in 2025 and the packet does not state a target level."
+      "why": "Net debt to capital employed adjusted fell from 17.8% to 3.8% in nine months on high prices, so year-end 2025 debt may overstate the level the company will keep."
      },
-     "margin_position": "Operating margin tracks realised oil and gas prices and the impairments booked against them. It was 0.3702 in 2021 and 0.5226 in 2022, fell to 0.2381 in 2025, and is about 0.35 on nine-month 2026 figures, when Brent averaged 94.0 against 70.9. Net impairments of (612) in the first nine months and a loss-making Power segment hold 2026 below what price alone would give.",
+     "margin_position": "The FY2025 margin of 0.2381 sits at the 11-year median and below the 5-year median of about 0.33. The 2026 margin is far higher, at about 35% over nine months, because Brent averaged 94 against 70.9 and European gas was very strong. That is a price-driven peak above the long-run level, and about half the gap should be given back.",
      "tax_rate_representative": {
-      "answer": "unclear",
-      "why": "The base-year tax rate of 0.7151 and the 70.8% effective rate on adjusted operating income for the first nine months of 2026 both sit near 70%, but the packet does not say whether that level will persist."
+      "answer": "yes",
+      "why": "The 71.5% rate reflects the Norwegian petroleum tax regime on the dominant E&P Norway segment, and the 2026 effective rate on adjusted operating income of about 71% is similar."
      },
-     "why": "The 2025 margin of 0.2381 came in a year when the first nine months averaged Brent of 70.9, against 94.0 in the same period of 2026, so the base year understates the current price level. The 2026 margin of about 0.35 is itself price-driven, so neither year is a steady state to extend for ever."
+     "why": "FY2025 had average prices of about 66-71 USD/bbl and a 23.8% margin. Nine months of 2026 show total revenues and other income of 96,210 and net operating income of 33,731, driven by Brent near 97. Base-year revenue understates the 2026 level, and 2026 margins overstate what mid-cycle prices would give. I therefore start year 1 at 2026 run-rate levels and fade them down."
     },
     "value_at_old_defaults": 59.02452573793463,
     "values": {
-     "base": 54.52498303520154,
-     "bear": 33.76181654522714,
-     "bull": 85.12205086767445
+     "base": 39.419856947209404,
+     "bear": 20.21448220689987,
+     "bull": 94.67405510433204
     }
    },
    "3000": {
@@ -538,7 +518,7 @@
         "quotes": [
          {
           "id": "P1",
-          "quote": "In the first nine months of 2026, Equinor acquired and settled shares in the market under the 2025 and 2026 share buy-back programmes for USD 3,491 million"
+          "quote": "Equinor acquired and settled shares in the market under the 2025 and 2026 share buy-back programmes for USD 3,491 million"
          }
         ],
         "scale": "millions",
@@ -550,7 +530,7 @@
         "quotes": [
          {
           "id": "P1",
-          "quote": "comprising USD 722 million in cash including interim period adjustments"
+          "quote": "USD 722 million in cash including interim period adjustments"
          }
         ],
         "scale": "millions",
@@ -565,7 +545,9 @@
         "source": "none"
        }
       },
-      "flags": [],
+      "flags": [
+       "share_count_change_unexplained: shares 2,601,000,000 to 2,382,000,000 (-219,000,000); issuing and buying back at 37.72 (half to double) explains -185,100,742 to -46,275,186"
+      ],
       "gross_events": 4213000000.0,
       "interim_end": "2026-09-30",
       "market_cap": 89100697965.0,
@@ -573,15 +555,23 @@
       "shares": {
        "after": 2601000000.0,
        "before": 2601000000.0,
-       "interim": null,
+       "change": -219000000.0,
+       "dilution": 8000000.0,
+       "dilution_source": "from_base_year",
+       "explained_range": [
+        -185100742.31177095,
+        -46275185.57794274
+       ],
+       "interim": 2374000000.0,
+       "price_used": 37.72,
        "replaced": false,
-       "source": null
+       "source": "read"
       },
       "stamps": [
        "acquisitions_paid_not_filed_taken_as_0",
        "shares_issued_proceeds_not_filed_taken_as_0",
        "special_distributions_not_filed_taken_as_0",
-       "shares_outstanding_at_interim_not_found_base_count_kept"
+       "share_count_from_read_unexplained_base_count_kept"
       ]
      },
      "cash_interest_returned": 0.0,
@@ -672,14 +662,14 @@
       },
       "unused_answer": null,
       "value_affine": true,
-      "value_slope": -1.7295164078958105e-09
+      "value_slope": -1.803365494800255e-09
      },
      "nonop_taken_out": 0.0,
      "stamps": [
       "acquisitions_paid_not_filed_taken_as_0",
       "shares_issued_proceeds_not_filed_taken_as_0",
       "special_distributions_not_filed_taken_as_0",
-      "shares_outstanding_at_interim_not_found_base_count_kept"
+      "share_count_from_read_unexplained_base_count_kept"
      ],
      "w_after": 0.08247074073378295,
      "w_before": 0.08247074073378295,
@@ -690,41 +680,42 @@
     "diagnostics": {
      "da_rule": "pooled",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 123969543848.491,
-     "seam_ratio": 1.041281646333108,
-     "tv_share": 0.45143361275561905,
-     "wedge_rate_5": 0.01423938506834717
+     "equity_value": 120248889544.89767,
+     "seam_ratio": 1.0312354071042695,
+     "tv_share": 0.4544087611852958,
+     "wedge_rate_5": 0.008318015624053808
     },
     "flags": [
      "base_year_not_representative",
      "confidence_low",
-     "quotes_verified: 17 of 17",
+     "quotes_verified: 10 of 10",
+     "share_count_change_unexplained: shares 2,601,000,000 to 2,382,000,000 (-219,000,000); issuing and buying back at 37.72 (half to double) explains -185,100,742 to -46,275,186",
      "acquisitions_paid_not_filed_taken_as_0",
      "shares_issued_proceeds_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
-     "shares_outstanding_at_interim_not_found_base_count_kept",
+     "share_count_from_read_unexplained_base_count_kept",
      "interim_cash_flow_statement_not_in_evidence: the interim for 2026-09-30 holds no cash-flow statement; capital events taken as 0 may be missing"
     ],
     "inputs": {
-     "capex_to_revenue": 0.12,
+     "capex_to_revenue": 0.11,
      "fade_years": 10,
-     "long_run_op_margin": 0.27,
+     "long_run_op_margin": 0.26,
      "op_margin": [
       0.34,
       0.3,
-      0.29,
-      0.28,
-      0.27
+      0.27,
+      0.26,
+      0.255
      ],
-     "return_on_new_investment_long_run": 0.09,
+     "return_on_new_investment_long_run": 0.1,
      "rev_growth": [
-      0.17,
-      -0.05,
-      0.02,
-      0.02,
+      0.2,
+      -0.08,
+      -0.04,
+      0.0,
       0.02
      ],
-     "terminal_growth": 0.02
+     "terminal_growth": 0.025
     },
     "old_defaults_inputs": "margin 0.2859 (persist), growth 0.0375, terminal RONIC 0.0511 (equity return r 0.0783), F 10",
     "prior_read_claims": {
@@ -733,16 +724,16 @@
     },
     "ranges": {
      "long_run_op_margin": [
-      0.22,
-      0.31
+      0.2,
+      0.33
      ],
      "rev_growth_y3": [
-      -0.02,
-      0.05
+      -0.08,
+      0.04
      ],
      "terminal_growth": [
       0.01,
-      0.03
+      0.035
      ]
     },
     "rate": {
@@ -773,80 +764,60 @@
      "ke_high": 0.09828519399017434,
      "ke_low": 0.05835621070414841,
      "values_high": {
-      "base": 39.527978999038794,
-      "bear": 27.777371467024683,
-      "bull": 53.59833880382972
+      "base": 38.15200710732625,
+      "bear": 26.068018541344657,
+      "bull": 77.53658075894666
      },
      "values_low": {
-      "base": 78.18548848846108,
-      "bear": 45.86967420070624,
-      "bull": 130.73378550492984
+      "base": 78.11334556729297,
+      "bear": 41.43277854332011,
+      "bull": 224.2710365389959
      }
     },
     "reasons": {
      "capex_to_revenue": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Pooled over those years: capital expenditure / revenue 0.0958"
-       },
-       {
         "id": "F3",
         "quote": "Capital expenditures and investments | [2] | (13,994) | (12,177) | (10,575)"
        },
        {
         "id": "P1",
-        "quote": "Additions to PP&E, intangibles and equity accounted investments | 5,463 | 1,907 | 974 | 1,400 | 1,791 | 136 | \u2014 | 11,671"
+        "quote": "Capital expenditures and Investments | 2,872 | 2,872 | 3,420 | (16%) | 8,860 | 9,848 | (10%)"
        }
       ],
-      "quotes_given": 3,
-      "why": "Capital spending ran at 0.13 of revenue in 2025 and about 0.12 in the first nine months of 2026, above the pooled five-year level of 0.0958. Leases taken on in years 1 to 5 are not separately quantified in the evidence, so the 0.12 figure does not include them."
+      "quotes_given": 2,
+      "why": "FY2025 capital expenditures and investments were 13,994, or 13% of revenue. 9M 2026 spending of 8,860 is lower, about 9% of the higher revenue. I use 0.11 to cover capex on a lower revenue base in 2027-2030, plus lease additions under IFRS 16."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "2022-12-31 | $150,806.0 million | 0.6586 | 0.5226"
-       },
-       {
-        "id": "REC",
-        "quote": "2023-12-31 | $107,174.0 million | -0.2893 | 0.3338"
+        "id": "P1",
+        "quote": "timing of new capacity coming on stream and operational regularity"
        }
       ],
-      "quotes_given": 2,
-      "why": "Cyclical margins take years to normalize, so I fade margin over ten years. The margin history swings sharply between years, so a faster fade is not supported."
+      "quotes_given": 1,
+      "why": "The cycle and the production profile take time to settle. New capacity is lumpy, so I use a 10-year fade from year-5 growth and margin to the long-run values."
      },
      "long_run_op_margin": {
       "quotes": [
        {
         "id": "REC",
         "quote": "2022-12-31 | $150,806.0 million | 0.6586 | 0.5226"
-       },
-       {
-        "id": "REC",
-        "quote": "2025-12-31 | $106,462.0 million | 0.0259 | 0.2381"
-       },
-       {
-        "id": "P1",
-        "quote": "Average Brent oil price (USD/bbl) | 97.0 | 104.5 | 69.1 | 40% | 94.0 | 70.9 | 33%"
        }
       ],
-      "quotes_given": 3,
-      "why": "The base-year margin equals the eleven-year median, while the 2026 margin is above it. For a cyclical company, a margin above its long-run median keeps only part of the gap, so I set the long run between the median and the 2026 level."
+      "quotes_given": 1,
+      "why": "Margins ranged from -0.07 to 0.52 over the filed history and are dominated by commodity prices. The 5-year median of 0.33 is lifted by the 2021-2023 price spike. I set a mid-cycle margin of 0.26 because Norwegian taxes and rising depreciation weigh on it."
      },
      "op_margin": {
       "quotes": [
        {
         "id": "P1",
         "quote": "Net operating income/(loss) | 11,955 | 12,993 | 5,270 | >100% | 33,731 | 19,866 | 70%"
-       },
-       {
-        "id": "REC",
-        "quote": "2025-12-31 | $106,462.0 million | 0.0259 | 0.2381"
        }
       ],
-      "quotes_given": 2,
-      "why": "Nine-month 2026 net operating income of 33,731 on revenue of 96,210 gives a margin of about 0.35, well above the base year's 0.2381. I assume the margin falls toward the long-run level as prices normalize."
+      "quotes_given": 1,
+      "why": "9M 2026 net operating income of 33,731 on 96,210 of revenue is a margin of about 0.35. I assume 0.34 for the full year. After that, margins fall toward the mid-cycle level as prices normalize, which is consistent with the base rate that a margin above the long-run median gives back part of the gap."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
@@ -860,7 +831,7 @@
        }
       ],
       "quotes_given": 2,
-      "why": "The base-year return on tangible capital is above the break-even return, but it was earned at 2025 prices. I set long-run returns on new investment at 0.09, between the 0.0511 break-even and the base-year return."
+      "why": "The base-year return on tangible capital is 0.1253. Petroleum taxation shares costs with the state, which supports decent after-tax returns on upstream capital. Power and renewables returns are weaker, so I use 0.10, comfortably above the 0.0511 value-neutral level."
      },
      "rev_growth": {
       "quotes": [
@@ -871,74 +842,61 @@
        {
         "id": "P1",
         "quote": "Average Brent oil price (USD/bbl) | 97.0 | 104.5 | 69.1 | 40% | 94.0 | 70.9 | 33%"
-       },
-       {
-        "id": "P1",
-        "quote": "Increased 2026 production guiding to ~4%"
        }
       ],
-      "quotes_given": 3,
-      "why": "Nine-month 2026 revenue is up 19% on 2025, driven by higher prices and about 5% more production, and production guidance was raised. Year 2 is set negative because prices are assumed to fall back from the 2026 level, with modest growth after that."
+      "quotes_given": 2,
+      "why": "Year 1 (2026) revenue is already running about 19% above 2025 on much higher prices, and Q4 is assumed to hold near Q3. I then assume price normalization (a decline in 2027 and 2028), flat volumes from new fields offsetting decline, and a small recovery in 2030."
      },
      "terminal_growth": {
       "quotes": [
        {
-        "id": "P1",
-        "quote": "Total equity liquid and gas production (mboe/day) | 2,166 | 2,165 | 2,130 | 2% | 2,214 | 2,116 | 5%"
-       },
-       {
         "id": "REC",
-        "quote": "Cost of equity r 0.0783; long-run nominal growth anchor g_anchor 0.0375."
+        "quote": "long-run nominal growth anchor g_anchor 0.0375"
        }
       ],
-      "quotes_given": 2,
-      "why": "Equinor's oil output is mature, so growth after the fade is set below the code's nominal anchor of 0.0375. Gas and power provide the growth, and 2% is consistent with the 2026 production base."
+      "quotes_given": 1,
+      "why": "A mature oil and gas integrated company with a decline-and-replace production profile and an energy-transition headwind should grow below the 0.0375 nominal anchor."
      }
     },
     "risks": [
      {
-      "bear_value": 0.22,
+      "bear_value": 0.19,
       "input_hit": "long_run_op_margin",
-      "risk": "Prices fall back faster than assumed, so margins settle near the base-year level or lower"
+      "risk": "Oil and gas prices revert to or below 2025 levels, so mid-cycle margins are lower than assumed"
      },
      {
-      "bear_value": -0.02,
+      "bear_value": -0.08,
       "input_hit": "rev_growth",
-      "risk": "Production deferrals, gas off-take limits or unplanned losses cut output below guidance, so revenue shrinks"
+      "risk": "Faster NCS field decline or deferrals and unplanned outages (Johan Castberg, Troll) cause volumes to fall short of guidance"
      },
      {
-      "bear_value": 0.01,
-      "input_hit": "terminal_growth",
-      "risk": "Mature-field decline outpaces new projects, so long-run growth falls"
-     },
-     {
-      "bear_value": 0.0511,
+      "bear_value": 0.06,
       "input_hit": "return_on_new_investment_long_run",
-      "risk": "New projects earn returns near the break-even level, so growth adds little value"
+      "risk": "Higher Norwegian tax or regulatory change, or poor returns on Power and international investment, weaken returns on new capital"
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.22,
+      "long_run_op_margin": 0.2,
       "rev_growth": [
-       0.13,
-       -0.09,
-       -0.02,
-       -0.02,
+       0.16,
+       -0.12,
+       -0.08,
+       -0.04,
        -0.02
       ],
       "terminal_growth": 0.01
      },
      "bull": {
-      "long_run_op_margin": 0.31,
+      "long_run_op_margin": 0.33,
       "rev_growth": [
-       0.2,
-       -0.02,
-       0.05,
-       0.05,
-       0.05
+       0.28,
+       0.0,
+       0.04,
+       0.08,
+       0.1
       ],
-      "terminal_growth": 0.03
+      "terminal_growth": 0.035
      }
     },
     "situation": {
@@ -946,29 +904,29 @@
      "cyclical": "yes",
      "debt_level_representative": {
       "answer": "unclear",
-      "why": "Finance debt fell from 27,810 at year-end 2025 to 25,376 at 30 September 2026, but the company borrowed 5,915 new in 2025, and the evidence gives no stated long-run debt target."
+      "why": "Net debt to capital employed adjusted fell from 17.8% to 3.8% in nine months on windfall cash flow, so the base-year debt of $30,146 million may overstate the level the company keeps if prices stay high."
      },
-     "margin_position": "Operating margin follows oil and gas prices and production. The base year's 0.2381 sits at the median of the filed margin history, below the 2021-2025 median of about 0.33, while 2026 year-to-date margins are about 0.35 on Brent near 94 USD/bbl.",
+     "margin_position": "The FY2025 operating margin of 0.2381 sits below the 5-year median of 0.3338 because Brent was near $69 that year. The 2026 margin is back near 0.35 on much higher prices. Both the 2022 peak of 0.5226 and the 2025 level are price-driven, so the through-cycle margin is below the current one.",
      "tax_rate_representative": {
       "answer": "yes",
-      "why": "The effective tax rate on adjusted operating income is 70.8% for nine months of 2026, close to the base-year rate of 0.7151, and the rate has stayed in the 0.69 to 0.72 range for three years, consistent with Norway's petroleum tax regime."
+      "why": "Equinor pays Norwegian petroleum tax, and the effective rate on adjusted operating income has run at about 70-75% in each period shown."
      },
-     "why": "2025 was a low-price year (nine-month Brent 70.9 USD/bbl against 94.0 in 2026), so its margin understates the current price environment. The margin is also well below the 2022 peak of 0.5226, so it does not reflect normal conditions either. I expect 2026 margins to fall back as prices normalize, with a long-run margin between the historical median and the current level."
+     "why": "FY2025 was a lower-price year. Its operating margin is below the 5-year median, and 9M 2026 is already far above it (net operating income of 33,731 on revenue and other income of 96,210). Q3 2026 Brent of 97.0 is unusually high and tied to geopolitical tension. I therefore model a spike in year 1 (2026), then normalization over 2027-2030 toward a mid-cycle margin around 0.26."
     },
     "value_at_old_defaults": 59.02452573793463,
     "values": {
-     "base": 52.1713215486571,
-     "bear": 34.20495395265217,
-     "bull": 76.0204404140883
+     "base": 50.631680689856374,
+     "bear": 31.555304919559394,
+     "bull": 116.54972906781165
     }
    }
   },
   "situation_unclear": false,
   "value_at_old_defaults": 59.02452573793463,
   "value_at_old_defaults_quoted": 59.02452573793463,
-  "version": "decided.v3.8.6 2026-12-22 audit"
+  "version": "decided.v3.8.7 2026-12-23 audit"
  },
- "equity_value": 138758544111.30817,
+ "equity_value": 117112024697.00404,
  "family": "commodity",
  "far_from_price": false,
  "filed_shares": 2601000000.0,
@@ -980,7 +938,7 @@
  "in_code_book": false,
  "ke": 0.07832070234716138,
  "market_cap_at_publish": 90116434233,
- "model": "claude-haiku-5-5",
+ "model": "claude-sonnet-5-5",
  "news": [
   {
    "day": "2026-12-21",
@@ -1385,7 +1343,7 @@
  "qwen_book": null,
  "rate_band_verdicts": {
   "high": "WATCH",
-  "low": "BUY"
+  "low": "WATCH"
  },
  "reading": {
   "date": "2026-12-18T06:54:32Z",
@@ -1398,10 +1356,10 @@
  ],
  "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
  "seed_base": {
-  "1000": 54.52498303520154,
-  "3000": 52.1713215486571
+  "1000": 39.419856947209404,
+  "3000": 50.631680689856374
  },
- "seeds_agree": true,
+ "seeds_agree": false,
  "share_unit_note": null,
  "source": "on request (method_changed)",
  "tasks": {
@@ -2680,18 +2638,18 @@
  },
  "ticker": "EQNR",
  "under_review": null,
- "upside": 0.539769580235963,
+ "upside": 0.2995634558088014,
  "valuation": null,
- "value_base": 53.34815229192932,
- "value_bear": 33.983385248939655,
- "value_bull": 80.57124564088137,
+ "value_base": 45.02576881853289,
+ "value_bear": 25.88489356322963,
+ "value_bull": 105.61189208607185,
  "value_per_filed_share": {
-  "base": 53.34815229192932,
-  "bear": 33.983385248939655,
-  "bull": 80.57124564088137
+  "base": 45.02576881853289,
+  "bear": 25.88489356322963,
+  "bull": 105.61189208607185
  },
  "valued": true,
- "verdict": "BUY",
- "verdict_depends_on_rate": true,
- "verdict_reason": "expected return +14.2 points a year against the required return over 3 years"
+ "verdict": "WATCH",
+ "verdict_depends_on_rate": false,
+ "verdict_reason": "expected return +14.3 points a year against the required return over 3 years; the two runs do not both reach BUY"
 }
