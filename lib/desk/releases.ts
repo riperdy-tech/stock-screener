@@ -4,7 +4,7 @@
 export interface Release { date: string; version: string }
 
 export const ANALYST_RELEASES: Release[] = [
-    { date: '2026-12-21', version: 'v3.8.5' },   // the full re-review on decided.v3.8.5 (rs2-local), finished 2026-12-21
+    { date: '2026-12-22', version: 'v3.8.7' },   // decided.v3.8.7 (rs2-local) and the AI book's restart (operator 2026-12-22); replaces the v3.8.5 mark of the old book
 ];
 
 /** Index on `dates` (trading days, oldest first) where a release dated `date` is drawn inside the window [r0, r1], or null.

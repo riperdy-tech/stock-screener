@@ -1,28 +1,30 @@
 {
- "alpha_pts": 11.13851156920952,
+ "alpha_pts": 9.357639878364765,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-12-03T17:16:04.000Z",
   "accepted_utc": "2026-12-03T22:16:04Z",
   "accession": "0001571123-26-000157",
-  "decision_time": "2026-12-22T10:48:35Z",
+  "decision_time": "2026-12-22T14:33:55Z",
   "form": "10-Q",
   "period": "2026-10-30"
  },
  "claims": 96,
  "claims_supported": 85,
- "date": "2026-12-22T10:48:35Z",
+ "date": "2026-12-22T14:33:55Z",
  "decided": {
   "flags": [
-   "situation_unclear",
-   "run 1000: quotes_verified: 18 of 18",
+   "run 1000: base_year_not_representative",
+   "run 1000: quotes_verified: 10 of 11",
+   "run 1000: non_operating_material_zeroed: 40,304,632",
    "run 1000: capital_events_over_5pct_of_market_cap: events sum to 368,000,000, 5.8% of the market cap 6,397,606,123",
    "run 1000: special_distributions_not_filed_taken_as_0",
    "run 1000: disposals_received_not_filed_taken_as_0",
    "run 1000: shares_from_latest_interim",
    "run 3000: base_year_not_representative",
-   "run 3000: quotes_verified: 16 of 16",
+   "run 3000: quotes_verified: 11 of 11",
+   "run 3000: non_operating_material_zeroed: 40,304,632",
    "run 3000: capital_events_over_5pct_of_market_cap: events sum to 368,000,000, 5.8% of the market cap 6,397,606,123",
    "run 3000: special_distributions_not_filed_taken_as_0",
    "run 3000: disposals_received_not_filed_taken_as_0",
@@ -58,17 +60,17 @@
    "ke_high": 0.09828519399017434,
    "ke_low": 0.05835621070414841,
    "values_high": {
-    "base": 150.2419472961513,
-    "bear": 127.68484142972929,
-    "bull": 179.04230234586277
+    "base": 140.97102966230534,
+    "bear": 111.0894230584071,
+    "bull": 177.43367477178322
    },
    "values_low": {
-    "base": 303.8192859719451,
-    "bear": 231.43902033492694,
-    "bull": 410.96692709255115
+    "base": 304.21334642241106,
+    "bear": 201.27300015109728,
+    "bull": 452.85488376774924
    }
   },
-  "run_gap": 0.09880636226062668,
+  "run_gap": 0.03957017109832805,
   "runs": {
    "1000": {
     "adjustments": {
@@ -150,11 +152,11 @@
      "cash_not_free": null,
      "excess_cash_after": -156000000.0,
      "excess_cash_before": 182000000.0,
-     "k0_after": 109866878.71485944,
+     "k0_after": 101000000.0,
      "k0_before": 141304632.12851405,
      "k0_interest": 101000000.0,
      "non_operating": {
-      "anchor": "median_5y",
+      "anchor": null,
       "at_code_figure": {
        "k_recur": 5076292.146274341,
        "rate_band": {
@@ -162,30 +164,35 @@
         "ke_high": 0.09828519399017434,
         "ke_low": 0.05835621070414841,
         "values_high": {
-         "base": 144.16387811310022,
-         "bear": 122.6492541289798,
-         "bull": 171.07050071248088
+         "base": 142.62218646840415,
+         "bear": 113.71909794789582,
+         "bull": 176.07252613095264
         },
         "values_low": {
-         "base": 289.81043012465165,
-         "bear": 220.53225736861972,
-         "bull": 390.8465663314876
+         "base": 306.5069512351255,
+         "bear": 210.7381062143001,
+         "bull": 446.17699459706546
         }
        },
        "rule": "the earlier years' median",
        "values": {
-        "base": 190.23637441950007,
-        "bear": 155.49527350405657,
-        "bull": 235.8463913592442
+        "base": 191.40961983919428,
+        "bear": 144.8960150725517,
+        "bull": 249.34058088469018
        },
        "values_alt": null
       },
-      "explanation": null,
-      "flags": [],
+      "explanation": {
+       "id": "P3",
+       "quote": "Interest expense, net and loss on sale of receivables | 140 | 140 | 129"
+      },
+      "flags": [
+       "non_operating_material_zeroed: 40,304,632"
+      ],
       "items": [],
       "k_other0": 40304632.12851405,
-      "k_recur": 8866878.714859437,
-      "mode": "historical_anchor",
+      "k_recur": 0.0,
+      "mode": "zero",
       "profile": {
        "flagged": true,
        "flips": false,
@@ -259,11 +266,11 @@
        "value_basis": "record_neutral",
        "years": 5
       },
-      "rationale": "The base-year figure of 40.3 is a spike against the filed history, and nine-month FY2027 non-operating items annualize to roughly 9 to 10, close to the 8.9 five-year median. The anchor therefore uses the median rather than the base year.",
+      "rationale": "The fiscal 2026 non-operating figure of $40.3M is mostly loss on sale of receivables under the MARPA facility, which is not being used in fiscal 2027. Other non-operating expense is only about $1-2M a quarter, so holding it at zero is a fair simplification.",
       "value_affine": true,
-      "value_slope": -3.377223503967741e-07
+      "value_slope": -3.582731839941289e-07
      },
-     "nonop_taken_out": 31437753.413654614,
+     "nonop_taken_out": 40304632.12851405,
      "stamps": [
       "non_operating_held_from_read",
       "ronic0_not_readjusted",
@@ -273,45 +280,47 @@
      ],
      "w_after": 0.00468190581107133,
      "w_before": 0.00468190581107133,
-     "x0_after": 425851073.3219344,
+     "x0_after": 432973755.65610856,
      "x0_before": 400597414.388909
     },
     "confidence": "medium",
     "diagnostics": {
      "da_rule": "net_rollforward",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 7665458398.800144,
-     "seam_ratio": 0.9978223853098614,
-     "tv_share": 0.4116980323209281,
-     "wedge_rate_5": -0.00016127122407564944
+     "equity_value": 7835469444.305176,
+     "seam_ratio": 0.9972253870933826,
+     "tv_share": 0.431116553445575,
+     "wedge_rate_5": -0.0003241942955582197
     },
     "flags": [
-     "quotes_verified: 18 of 18",
+     "base_year_not_representative",
+     "quotes_verified: 10 of 11",
+     "non_operating_material_zeroed: 40,304,632",
      "capital_events_over_5pct_of_market_cap: events sum to 368,000,000, 5.8% of the market cap 6,397,606,123",
      "special_distributions_not_filed_taken_as_0",
      "disposals_received_not_filed_taken_as_0",
      "shares_from_latest_interim"
     ],
     "inputs": {
-     "capex_to_revenue": 0.006,
+     "capex_to_revenue": 0.0055,
      "fade_years": 10,
-     "long_run_op_margin": 0.08,
+     "long_run_op_margin": 0.075,
      "op_margin": [
+      0.08,
       0.081,
       0.082,
-      0.083,
-      0.084,
-      0.085
+      0.082,
+      0.082
      ],
-     "return_on_new_investment_long_run": 0.5,
+     "return_on_new_investment_long_run": 0.25,
      "rev_growth": [
       0.016,
       0.015,
       0.02,
-      0.02,
-      0.02
+      0.025,
+      0.025
      ],
-     "terminal_growth": 0.025
+     "terminal_growth": 0.03
     },
     "old_defaults_inputs": "year 1 growth 0.0374 and margin 0.0848, margin 0.0717 (persist), growth 0.0375, terminal RONIC 0.0518 (equity return r 0.0783), F 10",
     "prior_read_claims": {
@@ -320,16 +329,16 @@
     },
     "ranges": {
      "long_run_op_margin": [
-      0.07,
-      0.09
+      0.065,
+      0.085
      ],
      "rev_growth_y3": [
-      0.01,
-      0.03
+      0.0,
+      0.035
      ],
      "terminal_growth": [
-      0.02,
-      0.03
+      0.025,
+      0.035
      ]
     },
     "rate": {
@@ -360,14 +369,14 @@
      "ke_high": 0.09828519399017434,
      "ke_low": 0.05835621070414841,
      "values_high": {
-      "base": 143.20962560016133,
-      "bear": 121.7490413169943,
-      "bull": 170.0539857147366
+      "base": 143.94649438948417,
+      "bear": 114.93666662298102,
+      "bull": 177.50423626369744
      },
      "values_low": {
-      "base": 287.81594969613553,
-      "bear": 218.78634906656532,
-      "bull": 388.51487088056024
+      "base": 309.5113864435196,
+      "bear": 213.23651147032535,
+      "bull": 449.84825218301415
      }
     },
     "reasons": {
@@ -376,6 +385,50 @@
        {
         "id": "P6",
         "quote": "Expenditures for property, plant, and equipment | Approximately $45M | Approximately $35M"
+       }
+      ],
+      "quotes_given": 1,
+      "why": "Fiscal 2027 capex guidance of about $45M, roughly 0.6% of revenue, is above the 0.4% pooled history. No other capitalized software or similar outlays appear on the investing lines."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "P2",
+        "quote": "The U.S. government generally has the right not to exercise options to extend or expand our contracts"
+       }
+      ],
+      "quotes_given": 1,
+      "why": "Ten years reflects slow convergence of margin and growth, as multi-year contracts and option exercises by the government smooth the transition."
+     },
+     "long_run_op_margin": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "2022-01-28 | $7,394.0 million | 0.0479 | 0.0625"
+       },
+       {
+        "id": "P2",
+        "quote": "Cost-reimbursable and T&M contracts are generally less profitable than FFP contracts."
+       }
+      ],
+      "quotes_given": 2,
+      "why": "The long-run GAAP margin fades below the current level because of competitive pricing pressure, OTAs and set-asides, and the fact that 62% of revenue is cost-reimbursable and T&M, which is less profitable. It stays above the pre-2024 history of about 5.5-6.5% given recent portfolio improvements."
+     },
+     "op_margin": {
+      "quotes": [
+       {
+        "id": "P6",
+        "quote": "Operating income as a percentage of revenues | 8.0% | 6.9% | 8.5% | 7.0%"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "The nine-month GAAP operating margin is 8.5% and Q4 is implied lower, giving about 8.0% for fiscal 2027 against adjusted EBITDA guidance of about 10.5%. I allow modest improvement, with amortization of intangibles of about 1.6% of revenue still included."
+     },
+     "return_on_new_investment_long_run": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0518."
        },
        {
         "id": "F3",
@@ -383,75 +436,7 @@
        }
       ],
       "quotes_given": 2,
-      "why": "Guidance for capital spending is about $45 million on roughly $7.4 billion of revenue, or 0.6%, above the 0.42% pooled history. No capitalized software or finance-lease additions are filed, so the figure is the property-and-equipment line alone."
-     },
-     "fade_years": {
-      "quotes": [
-       {
-        "id": "F1",
-        "quote": "Intangible assets, net | 691 | 761"
-       }
-      ],
-      "quotes_given": 1,
-      "why": "Ten years lets margin and growth converge slowly, since the acquired intangibles and the government funding cycle both take years to play out."
-     },
-     "long_run_op_margin": {
-      "quotes": [
-       {
-        "id": "REC",
-        "quote": "2026-01-30 | $7,262.0 million | -0.0290 | 0.0717"
-       },
-       {
-        "id": "REC",
-        "quote": "2024-02-02 | $7,444.0 million | -0.0337 | 0.0995"
-       },
-       {
-        "id": "P3",
-        "quote": "(Gain) loss on divestitures, net of transaction costs | \u2014 | \u2014% | \u2014 | (100)% | (240)"
-       },
-       {
-        "id": "P6",
-        "quote": "Amortization of intangible assets | 31 | 29 | 95 | 87"
-       }
-      ],
-      "quotes_given": 4,
-      "why": "The base year equals the five-year median of 7.17%, and the nine-month run rate is higher. I set the long-run margin at 8% to allow for competitive pricing pressure and the run-off of intangibles amortization, not the full FY2027 level. The FY2024 peak was driven by a divestiture gain and should not anchor the forecast."
-     },
-     "op_margin": {
-      "quotes": [
-       {
-        "id": "F2",
-        "quote": "Operating income | 154 | 128 | 485 | 388"
-       },
-       {
-        "id": "P3",
-        "quote": "Operating income as a percentage of revenues decreased from fiscal 2025 to fiscal 2026 primarily due to executive transition costs, net of recoveries,"
-       },
-       {
-        "id": "P6",
-        "quote": "Adjusted EBITDA Margin %(1) | ~10.5% | 10.3% - 10.5%"
-       }
-      ],
-      "quotes_given": 3,
-      "why": "Year 1 is about 8.1% GAAP, from the nine-month 8.5% and an implied weaker Q4. The margin then rises slightly as the FY2026 one-offs drop out and portfolio profitability improves, though amortization of intangibles remains a drag."
-     },
-     "return_on_new_investment_long_run": {
-      "quotes": [
-       {
-        "id": "REC",
-        "quote": "Base year: return on tangible capital 1.0000"
-       },
-       {
-        "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0518."
-       },
-       {
-        "id": "F3",
-        "quote": "Receivables | (205) | (31)"
-       }
-      ],
-      "quotes_given": 3,
-      "why": "Organic growth needs little fixed capital, but receivables absorb working capital, and competition limits pricing. I set the long-run return at 0.5, well above the 0.0518 break-even and the 0.0783 cost of equity, and below the base-year figure of 1.0000 which reflects a tiny tangible base."
+      "why": "The business is a labor-based services firm with very little tangible capital, so returns on new tangible investment are far above the 5.2% break-even. I haircut the filed ratio sharply because growth also comes from acquisitions."
      },
      "rev_growth": {
       "quotes": [
@@ -461,91 +446,83 @@
        },
        {
         "id": "P6",
-        "quote": "Net bookings for the quarter were approximately $2.0 billion which reflects a book-to-bill ratio of 1.0 and a trailing twelve months book-to-bill ratio of 0.8."
-       },
-       {
-        "id": "P3",
-        "quote": "In July 2025, Congress passed a budget reconciliation package that will add approximately $150 billion in new non-border defense spending, and $175 billion in new border security and enforcement spending, among other provisions."
+        "quote": "Net bookings of $2.0 billion; quarterly book-to-bill ratio of 1.0; trailing twelve months book-to-bill ratio of 0.8"
        }
       ],
-      "quotes_given": 3,
-      "why": "Guidance implies about 1.6% growth in year 1, and the trailing book-to-bill of 0.8 argues against faster growth. Congressional defense and border funding supports years 2 to 5 at about 1.5% to 2%."
+      "quotes_given": 2,
+      "why": "Management guides fiscal 2027 to about $7.375B, roughly 1.6% above the base year, and Q3 organic growth was 3%. A trailing book-to-bill of 0.8 and heavy reliance on appropriations argue for low-single-digit growth, not acceleration."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "2012-01-31 | $4,733.0 million | n/a | 0.0632"
-       },
-       {
-        "id": "REC",
         "quote": "Cost of equity r 0.0783; long-run nominal growth anchor g_anchor 0.0375."
        }
       ],
-      "quotes_given": 2,
-      "why": "The filed revenue history since 2012 compounds at roughly 3%, so 2.5% sits slightly below that and well below the 3.75% nominal anchor. Growth is expected to slow as the government budget matures."
+      "quotes_given": 1,
+      "why": "Long-run growth for a government IT services provider is set somewhat below the nominal anchor, reflecting mature, competitively bid, budget-dependent markets."
      }
     },
     "risks": [
      {
       "bear_value": -0.01,
       "input_hit": "rev_growth",
-      "risk": "Funding lapse after the continuing resolution expires in December 2026 (shutdown or stop-work orders) cuts yearly revenue growth. The bear value is applied to the yearly growth inputs."
+      "risk": "Continuing resolutions, shutdowns or defense budget shortfalls, combined with a trailing book-to-bill of 0.8, lead to revenue decline"
      },
      {
-      "bear_value": 0.07,
+      "bear_value": 0.062,
       "input_hit": "long_run_op_margin",
-      "risk": "Lost recompetes and multi-award pricing pressure keep the margin near the FY2026 level rather than rising."
+      "risk": "Pricing pressure from multi-award contracts, OTAs, set-asides and FAR/OCI changes compresses margins back toward the historical 6%"
      },
      {
-      "bear_value": 0.1,
-      "input_hit": "return_on_new_investment_long_run",
-      "risk": "Price pressure, small-business set-asides and OCI restrictions lower the return earned on new contract work."
+      "bear_value": 0.02,
+      "input_hit": "terminal_growth",
+      "risk": "Lower long-run growth if the government reduces outsourcing or shifts work to non-traditional competitors"
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.07,
+      "long_run_op_margin": 0.065,
       "rev_growth": [
-       0.006,
-       0.004999999999999999,
-       0.01,
-       0.01,
-       0.01
+       -0.004,
+       -0.005000000000000001,
+       0.0,
+       0.005000000000000001,
+       0.005000000000000001
       ],
-      "terminal_growth": 0.02
+      "terminal_growth": 0.025
      },
      "bull": {
-      "long_run_op_margin": 0.09,
+      "long_run_op_margin": 0.085,
       "rev_growth": [
-       0.026,
-       0.024999999999999998,
-       0.03,
-       0.03,
-       0.03
+       0.031000000000000003,
+       0.030000000000000002,
+       0.035,
+       0.04000000000000001,
+       0.04000000000000001
       ],
-      "terminal_growth": 0.03
+      "terminal_growth": 0.035
      }
     },
     "situation": {
-     "base_year_representative": "unclear",
-     "cyclical": "unclear",
+     "base_year_representative": "no",
+     "cyclical": "no",
      "debt_level_representative": {
       "answer": "yes",
-      "why": "Gross debt has held near $2.5 billion, from $2,487 million in the base year to about $2,478 million at October 30, 2026, and the notes were refinanced rather than added to, so the level appears stable."
+      "why": "Debt of about $2.5B is roughly 3.2x adjusted EBITDA and was refinanced rather than expanded, with the 2028 notes replaced by 2034 notes."
      },
-     "margin_position": "GAAP operating margin fell from 9.95% in FY2024, a year that included a divestiture gain, to 7.17% in FY2026. The decline reflects executive transition costs, federal tax-audit costs and contract volume mix. About 1.6 points of the margin is amortization of acquired intangibles. The nine-month FY2027 GAAP margin is 8.48%.",
+     "margin_position": "GAAP operating margin was 7.2% in fiscal 2026 and 8.5% over the first nine months of fiscal 2027, above the 5.5-6.5% range of fiscal 2020-2023. The recent step-up reflects better contract-portfolio profitability and the absence of prior-year executive transition costs. It is not a commodity-style cycle, but the contracts carry government-budget risk.",
      "tax_rate_representative": {
-      "answer": "unclear",
-      "why": "The FY2026 effective rate of 7.5% was pulled down by a one-time $47 million IRS audit benefit, while nine-month FY2027 tax of $70 million on $384 million pretax implies about 18%, so the base rate is not a clean guide."
+      "answer": "yes",
+      "why": "The nine-month fiscal 2027 effective rate is about 18% (70 on 384 pretax), in line with the 19.7% in the record, while the reported 7.5% for fiscal 2026 was distorted by a one-off audit benefit."
      },
-     "why": "Revenue follows appropriations and contract timing, not a commodity price cycle, so I do not call it cyclical. The FY2026 margin of 7.17% equals the five-year median of the filed margins and includes one-off costs, but the FY2027 run rate is already higher, so the base year is not representative on its own. Year 1 uses the nine-month actuals plus a Q4 implied by guidance: about $152 million of adjusted EBITDA on roughly $1.66 billion of revenue, which gives about $113 million of GAAP operating income and a full-year GAAP margin near 8.1%."
+     "why": "Fiscal 2026 had revenue down 2.9%, executive transition costs, IRS-audit settlement costs, a $47M tax benefit, and non-operating costs inflated by loss on sale of receivables under the MARPA facility. The nine months of fiscal 2027 show higher margin (8.5% vs 7.0%) and organic growth turning positive. Guidance was raised to about $7.375B revenue."
     },
     "value_at_old_defaults": 150.26555436007612,
     "values": {
-     "base": 188.95620861417518,
-     "bear": 154.31638438789085,
-     "bull": 234.4434885300274
+     "base": 193.2283191893237,
+     "bear": 146.51598065523964,
+     "bull": 251.37724032158806
     }
    },
    "3000": {
@@ -628,11 +605,11 @@
      "cash_not_free": null,
      "excess_cash_after": -156000000.0,
      "excess_cash_before": 182000000.0,
-     "k0_after": 109866878.71485944,
+     "k0_after": 101000000.0,
      "k0_before": 141304632.12851405,
      "k0_interest": 101000000.0,
      "non_operating": {
-      "anchor": "median_5y",
+      "anchor": null,
       "at_code_figure": {
        "k_recur": 5076292.146274341,
        "rate_band": {
@@ -640,30 +617,35 @@
         "ke_high": 0.09828519399017434,
         "ke_low": 0.05835621070414841,
         "values_high": {
-         "base": 158.21281755312046,
-         "bear": 134.50832144326057,
-         "bull": 189.0298744168123
+         "base": 136.70083092826292,
+         "bear": 106.07038228619402,
+         "bull": 175.9646674241989
         },
         "values_low": {
-         "base": 321.7674718183662,
-         "bear": 245.80063991145602,
-         "bull": 435.6903070675173
+         "base": 296.00111521619596,
+         "bear": 187.0605923766247,
+         "bull": 452.3062770337223
         }
        },
        "rule": "the earlier years' median",
        "values": {
-        "base": 209.85093206465103,
-        "bear": 171.72278872659237,
-        "bull": 261.6557914680419
+        "base": 183.95888948492365,
+        "bear": 133.25722735730963,
+        "bull": 250.70270466214544
        },
        "values_alt": null
       },
-      "explanation": null,
-      "flags": [],
+      "explanation": {
+       "id": "P3",
+       "quote": "Interest expense, net and loss on sale of receivables | 140 | 140 | 129"
+      },
+      "flags": [
+       "non_operating_material_zeroed: 40,304,632"
+      ],
       "items": [],
       "k_other0": 40304632.12851405,
-      "k_recur": 8866878.714859437,
-      "mode": "historical_anchor",
+      "k_recur": 0.0,
+      "mode": "zero",
       "profile": {
        "flagged": true,
        "flips": false,
@@ -737,11 +719,11 @@
        "value_basis": "record_neutral",
        "years": 5
       },
-      "rationale": "Non-operating costs other than interest have been a cost in most filed years, but the base-year figure is a one-year spike, so the five-year median is the better anchor. The item is recurring in character, so the median is held rather than zeroed.",
+      "rationale": "The base-year non-operating charge of about $40M is mostly loss on sale of receivables bundled with interest, and the MARPA facility shows no recent usage. Current other (income) expense, net is only $2M over nine months, so I hold the non-operating items at zero.",
       "value_affine": true,
-      "value_slope": -3.309121026570949e-07
+      "value_slope": -3.4901367321822365e-07
      },
-     "nonop_taken_out": 31437753.413654614,
+     "nonop_taken_out": 40304632.12851405,
      "stamps": [
       "non_operating_held_from_read",
       "ronic0_not_readjusted",
@@ -751,46 +733,47 @@
      ],
      "w_after": 0.00468190581107133,
      "w_before": 0.00468190581107133,
-     "x0_after": 425851073.3219344,
+     "x0_after": 432973755.65610856,
      "x0_before": 400597414.388909
     },
     "confidence": "medium",
     "diagnostics": {
      "da_rule": "net_rollforward",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 8447058078.978473,
-     "seam_ratio": 1.0041965250302154,
-     "tv_share": 0.4216699873807324,
-     "wedge_rate_5": -0.0002888332108943415
+     "equity_value": 7537092885.230534,
+     "seam_ratio": 0.9949819901010643,
+     "tv_share": 0.4805472467610039,
+     "wedge_rate_5": -0.00014013698142717405
     },
     "flags": [
      "base_year_not_representative",
-     "quotes_verified: 16 of 16",
+     "quotes_verified: 11 of 11",
+     "non_operating_material_zeroed: 40,304,632",
      "capital_events_over_5pct_of_market_cap: events sum to 368,000,000, 5.8% of the market cap 6,397,606,123",
      "special_distributions_not_filed_taken_as_0",
      "disposals_received_not_filed_taken_as_0",
      "shares_from_latest_interim"
     ],
     "inputs": {
-     "capex_to_revenue": 0.006,
-     "fade_years": 10,
-     "long_run_op_margin": 0.09,
+     "capex_to_revenue": 0.0065,
+     "fade_years": 8,
+     "long_run_op_margin": 0.076,
      "op_margin": [
-      0.085,
-      0.087,
-      0.088,
-      0.089,
-      0.09
+      0.082,
+      0.08,
+      0.079,
+      0.078,
+      0.077
      ],
      "return_on_new_investment_long_run": 0.15,
      "rev_growth": [
-      0.0156,
-      0.018,
-      0.022,
+      0.016,
+      0.015,
+      0.02,
       0.025,
       0.025
      ],
-     "terminal_growth": 0.025
+     "terminal_growth": 0.03
     },
     "old_defaults_inputs": "year 1 growth 0.0374 and margin 0.0848, margin 0.0717 (persist), growth 0.0375, terminal RONIC 0.0518 (equity return r 0.0783), F 10",
     "prior_read_claims": {
@@ -799,16 +782,16 @@
     },
     "ranges": {
      "long_run_op_margin": [
-      0.08,
-      0.1
+      0.065,
+      0.088
      ],
      "rev_growth_y3": [
-      0.01,
-      0.035
+      0.0,
+      0.04
      ],
      "terminal_growth": [
       0.02,
-      0.03
+      0.035
      ]
     },
     "rate": {
@@ -839,14 +822,14 @@
      "ke_high": 0.09828519399017434,
      "ke_low": 0.05835621070414841,
      "values_high": {
-      "base": 157.27426899214123,
-      "bear": 133.62064154246428,
-      "bull": 188.03061897698893
+      "base": 137.99556493512648,
+      "bear": 107.24217949383318,
+      "bull": 177.36311327986897
      },
      "values_low": {
-      "base": 319.8226222477546,
-      "bear": 244.09169160328855,
-      "bull": 433.418983304542
+      "base": 298.91530640130253,
+      "bear": 189.3094888318692,
+      "bull": 455.8615153524844
      }
     },
     "reasons": {
@@ -854,75 +837,63 @@
       "quotes": [
        {
         "id": "P6",
-        "quote": "Expenditures for property, plant, and equipment | Approximately $45M | Approximately $35M"
+        "quote": "Approximately $45M"
        },
        {
         "id": "REC",
         "quote": "Pooled over those years: capital expenditure / revenue 0.0042"
-       },
-       {
-        "id": "F3",
-        "quote": "Expenditures for property, plant, and equipment | (33) | (24)"
        }
       ],
-      "quotes_given": 3,
-      "why": "Guided capital spending of about $45 million on about $7.4 billion of revenue is about 0.6%, above the pooled five-year history of 0.42%, so 0.6% is used."
+      "quotes_given": 2,
+      "why": "Fiscal 2027 guidance puts property and equipment spending at about $45M, or about 0.6% of revenue, above the 5-year pooled 0.42%. I add a small allowance for growth. The cash flow statement shows no capitalized software line to add."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P6",
-        "quote": "Adjusted operating income excludes amortization of intangible assets because we do not have a history of significant acquisition activity"
+        "id": "P3",
+        "quote": "Our scale, size, and prime contractor leadership position are expected to help differentiate us from our competitors"
        }
       ],
       "quotes_given": 1,
-      "why": "Margin and growth are assumed to normalize gradually over ten years, because amortization from past acquisitions rolls off slowly while acquisition-driven adjustments can persist."
+      "why": "SAIC is a scaled prime integrator with long-standing customer relationships, so margins and growth should converge to the long-run level over a moderate period of about 8 years."
      },
      "long_run_op_margin": {
       "quotes": [
        {
-        "id": "P6",
-        "quote": "Adjusted operating income as a percentage of revenues | 10.5% | 70bps | 9.8%"
+        "id": "P3",
+        "quote": "which has resulted in greater competition and increased pricing pressure"
        },
        {
-        "id": "P6",
-        "quote": "Amortization of intangible assets | 31 | 29 | 95 | 87"
-       },
-       {
-        "id": "F1",
-        "quote": "Intangible assets, net | 691 | 761"
+        "id": "P2",
+        "quote": "Cost-reimbursable and T&M contracts are generally less profitable than FFP contracts."
        }
       ],
-      "quotes_given": 3,
-      "why": "Adjusted margin is about 10.5% to 10.8%, and the GAAP figure is that less depreciation and the amortization of acquired intangibles. As the current intangibles amortize and new acquisitions add some back, a steady-state GAAP margin near 9% fits."
+      "quotes_given": 2,
+      "why": "The long-run margin sits between the 5-year median of about 7.2% and the recent 8%+ run rate. The competitive environment (multi-award contracts, small-business set-asides, OTAs) caps durable margin gains, and about 62% of revenue is cost-reimbursable."
      },
      "op_margin": {
       "quotes": [
        {
         "id": "P6",
-        "quote": "Operating income as a percentage of revenues | 8.0% | 6.9% | 8.5% | 7.0%"
+        "quote": "Operating income as a percentage of revenues | 8.0% | 110bps | 6.9%"
        },
        {
-        "id": "REC",
-        "quote": "2026-01-30 | $7,262.0 million | -0.0290 | 0.0717"
+        "id": "P6",
+        "quote": "Adjusted EBITDA Margin %(1) | ~10.5% | 10.3% - 10.5%"
        }
       ],
       "quotes_given": 2,
-      "why": "GAAP margin rose from 7.0% to 8.5% over the nine months as contract profitability improved, and the path assumes a slow climb as one-off costs fall away and amortization declines."
+      "why": "Nine-month GAAP margin is 8.5% and the guided adjusted EBITDA margin is about 10.5%. After about $157M of depreciation and amortization and some legal and acquisition costs, GAAP margin lands near 8.2% in year 1. I then fade it gently, because pricing pressure from multi-award contracts and the cost-reimbursable mix limit sustained expansion."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Base year: return on tangible capital 1.0000; tax rate 0.1967; total debt $2,487.0 million"
-       },
-       {
-        "id": "REC",
         "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0518."
        }
       ],
-      "quotes_given": 2,
-      "why": "The base-year return on tangible capital of 1.0 is inflated by a small tangible capital base. Growth is partly bought through acquisitions, so a long-run return of 15% is used, well above the 5.18% threshold where growth adds no value."
+      "quotes_given": 1,
+      "why": "This is a labor-based services business with very little tangible capital, so incremental returns are high. I assume competition erodes them to well below the filed 100% return on tangible capital, but still comfortably above the break-even level."
      },
      "rev_growth": {
       "quotes": [
@@ -932,75 +903,62 @@
        },
        {
         "id": "P6",
-        "quote": "Organic Growth(1) | ~1% | (2%) - (0%)"
-       },
-       {
-        "id": "P6",
-        "quote": "which reflects a book-to-bill ratio of 1.0 and a trailing twelve months book-to-bill ratio of 0.8"
+        "quote": "trailing twelve months book-to-bill ratio of 0.8"
        }
       ],
-      "quotes_given": 3,
-      "why": "FY27 guidance implies about 1.6% total growth and about 1% organic growth, and a trailing book-to-bill of 0.8 caps the early years. Growth is assumed to edge up toward 2.5% as the defense budget proposal and reconciliation funding come through."
+      "quotes_given": 2,
+      "why": "Management guides fiscal 2027 revenue to about $7.375B, roughly +1.6% on the $7,262M base, including acquisitions. The trailing book-to-bill ratio of 0.8 and the continuing resolution funding only through December 2026 argue against faster growth. The new defense and border funding supports a gradual move to about 2.5%."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Cost of equity r 0.0783; long-run nominal growth anchor g_anchor 0.0375."
-       },
-       {
-        "id": "P4",
-        "quote": "The President\u2019s budget proposal for GFY 2027 includes upwards of $350 billion of new investment for defense to be funded through the budget reconciliation process."
+        "quote": "long-run nominal growth anchor g_anchor 0.0375"
        }
       ],
-      "quotes_given": 2,
-      "why": "The filed long-run growth anchor of 3.75% is too high for a contractor whose revenue depends on appropriations. Nominal growth of about 2.5% reflects defense budget support with some budget-driven drag."
+      "quotes_given": 1,
+      "why": "Revenue is almost entirely U.S. government and tied to federal budgets, so I set long-run growth below the nominal growth anchor to reflect a mature services business."
      }
     },
     "risks": [
      {
       "bear_value": 0.0,
       "input_hit": "rev_growth",
-      "risk": "Continuing resolutions, shutdowns, or failure to pass GFY 2027 appropriations stall new starts and cut year-3 revenue growth"
+      "risk": "Extended continuing resolutions or shutdowns, a weak book-to-bill ratio and contract terminations stall revenue"
      },
      {
-      "bear_value": 0.075,
-      "input_hit": "op_margin",
-      "risk": "Cost overruns on fixed-price work, DCAA adjustments, or recompete losses push GAAP margin lower"
-     },
-     {
-      "bear_value": 0.08,
+      "bear_value": 0.065,
       "input_hit": "long_run_op_margin",
-      "risk": "Amortization from continued acquisitions keeps the GAAP margin structurally lower than adjusted"
+      "risk": "Pricing pressure, OCI rules, FAR overhaul or audit adjustments compress long-run margin back toward the lower historical range"
      },
      {
-      "bear_value": 0.01,
+      "bear_value": 0.02,
       "input_hit": "terminal_growth",
-      "risk": "Small-business set-asides and multi-award competition shrink the addressable market for good"
+      "risk": "Lower federal spending priorities and shrinking addressable market reduce long-run growth"
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.08,
+      "long_run_op_margin": 0.065,
       "rev_growth": [
-       0.0036000000000000008,
-       0.006,
-       0.01,
-       0.013000000000000003,
-       0.013000000000000003
+       -0.004,
+       -0.005000000000000001,
+       0.0,
+       0.005000000000000001,
+       0.005000000000000001
       ],
       "terminal_growth": 0.02
      },
      "bull": {
-      "long_run_op_margin": 0.1,
+      "long_run_op_margin": 0.088,
       "rev_growth": [
-       0.028600000000000004,
-       0.031000000000000003,
+       0.036000000000000004,
        0.035,
-       0.038000000000000006,
-       0.038000000000000006
+       0.04,
+       0.045,
+       0.045
       ],
-      "terminal_growth": 0.03
+      "terminal_growth": 0.035
      }
     },
     "situation": {
@@ -1008,29 +966,29 @@
      "cyclical": "no",
      "debt_level_representative": {
       "answer": "yes",
-      "why": "Total debt has stayed near $2.5 billion from fiscal 2026 through the October 2026 refinancing of the 4.875% notes, which the company replaced with similar-sized new notes."
+      "why": "Total debt of about $2.5B is roughly 3x adjusted EBITDA of about $770M, and the November 2026 refinancing replaced notes of similar size, leaving the level essentially unchanged."
      },
-     "margin_position": "GAAP operating margin was 7.17% in fiscal 2026 and 8.5% for the nine months to October 30, 2026. The gap to the roughly 10.8% adjusted margin is mostly intangible amortization from acquisitions, plus one-off executive transition, tax audit and legal costs. Contract mix and cost discipline have lifted margins steadily, while amortization still weighs on the GAAP figure.",
+     "margin_position": "GAAP operating margin was 7.2% in fiscal 2026 and is running about 8.5% for the first nine months of fiscal 2027. The lift comes from better contract profitability and from the absence of prior-year executive transition costs. It is above the 5-year median of about 7.2% but well below the 10.0% of fiscal 2024, which included a divestiture gain. Amortization of acquired intangibles (about $125M a year) sits inside GAAP operating income.",
      "tax_rate_representative": {
       "answer": "unclear",
-      "why": "The base-year tax rate of 0.1967 sits near the nine-month effective rate of about 18%, but fiscal 2026 was distorted by a one-off IRS settlement benefit and the tax law change lowers near-term cash taxes in ways that may not last."
+      "why": "The base-year rate was cut by a one-time IRS audit settlement benefit, and the nine-month fiscal 2027 rate of about 18% is still below the 21% federal statutory rate, so a somewhat higher long-run rate is likely."
      },
-     "why": "The base-year GAAP margin of 7.17% carries one-off costs and the full amortization charge, and the nine-month figure to October 2026 is already higher at 8.5%. Revenue growth is budget-driven and can stall with continuing resolutions or shutdowns, but margins are set by contract mix and execution rather than by an economic cycle, so the business is not cyclical in the commodity sense."
+     "why": "Fiscal 2026 revenue fell 3% and margin was depressed by executive transition costs, tax-audit settlement costs and a 43-day shutdown. Fiscal 2027 is recovering: nine-month operating income is $485M against $388M, and guidance was raised. Non-operating items in the base year (about $40M) look inflated by the cost of selling receivables, which has since faded. The base year is therefore a below-trend year for margin and a high-cost year for non-operating items."
     },
     "value_at_old_defaults": 150.26555436007612,
     "values": {
-     "base": 208.59658109293702,
-     "bear": 170.56406802173714,
-     "bull": 260.2822022184592
+     "base": 185.73058485322446,
+     "bear": 134.78451269597977,
+     "bull": 252.68429402256905
     }
    }
   },
-  "situation_unclear": true,
+  "situation_unclear": false,
   "value_at_old_defaults": 150.26555436007612,
   "value_at_old_defaults_quoted": 150.26555436007612,
   "version": "decided.v3.8.6 2026-12-22 audit"
  },
- "equity_value": 8461518545.536047,
+ "equity_value": 8065766050.627895,
  "family": "operating",
  "far_from_price": false,
  "filed_shares": 42568025.0,
@@ -1042,7 +1000,7 @@
  "in_code_book": false,
  "ke": 0.07832070234716138,
  "market_cap_at_publish": 6307374300,
- "model": "claude-haiku-5-5",
+ "model": "claude-sonnet-5-5",
  "news": [
   {
    "day": "2026-12-14",
@@ -1077,7 +1035,7 @@
  "price_at_publish": 150.29,
  "qwen_book": null,
  "rate_band_verdicts": {
-  "high": "WATCH",
+  "high": "AVOID",
   "low": "BUY"
  },
  "reading": {
@@ -1089,10 +1047,10 @@
  "release_truncated": [],
  "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
  "seed_base": {
-  "1000": 188.95620861417518,
-  "3000": 208.59658109293702
+  "1000": 193.2283191893237,
+  "3000": 185.73058485322446
  },
- "seeds_agree": false,
+ "seeds_agree": true,
  "share_unit_note": null,
  "source": "on request (method_changed)",
  "tasks": {
@@ -2303,18 +2261,18 @@
  },
  "ticker": "SAIC",
  "under_review": null,
- "upside": 0.3415278914929858,
+ "upside": 0.2787834789871113,
  "valuation": null,
- "value_base": 198.7763948535561,
- "value_bear": 162.440226204814,
- "value_bull": 247.3628453742433,
+ "value_base": 189.47945202127408,
+ "value_bear": 140.6502466756097,
+ "value_bull": 252.03076717207855,
  "value_per_filed_share": {
-  "base": 198.7763948535561,
-  "bear": 162.440226204814,
-  "bull": 247.3628453742433
+  "base": 189.47945202127408,
+  "bear": 140.6502466756097,
+  "bull": 252.03076717207855
  },
  "valued": true,
  "verdict": "BUY",
  "verdict_depends_on_rate": true,
- "verdict_reason": "expected return +11.1 points a year against the required return over 3 years"
+ "verdict_reason": "expected return +9.4 points a year against the required return over 3 years"
 }

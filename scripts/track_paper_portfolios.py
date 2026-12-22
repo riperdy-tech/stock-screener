@@ -117,9 +117,9 @@ PLAN3_DD_QUARTER = -0.20       # quarter gross
 PLAN3_DD_KILL = -0.25          # liquidate + halt
 PLAN3_TIER_HYSTERESIS = 0.02   # recover a tier only this far above its trigger
 
-# Operator 2026-12-22, "Pause the book for now. I want to restart" it: while True the AI book is not advanced at all (no trade, no
-# row; its history stays as it is). The restart sets it back to False.
-AI_BOOK_PAUSED = True
+# Operator 2026-12-22, "Pause the book ... I want to restart" it: a new AI book from this session on, from cash at START_NAV, buying every BUY
+# name at that session's close. The book before it keeps its whole record under AI_BOOK_OLD, never advanced again.
+AI_BOOK_START, AI_BOOK_OLD = "2026-12-22", "ai_book_to_2026-12-21"
 
 # ── source-health gates ──────────────────────────────────────────────────────
 # A name absent from a target set means one of two things, and they demand
@@ -526,6 +526,15 @@ def rewind_or_advance(ledger, as_of):
     else:
         ledger["prev_day_state"] = copy.deepcopy(ledger["state"])
         ledger["current_date"] = as_of
+
+
+def restart_ai_book(ledgers, as_of):
+    """From AI_BOOK_START's session on, the AI book that began before it is kept whole under AI_BOOK_OLD and a new, empty one takes its place. Once."""
+    rows = ledgers["ai_book"].get("nav_series") or []
+    if as_of >= AI_BOOK_START and rows and rows[0]["date"] < AI_BOOK_START and AI_BOOK_OLD not in ledgers:
+        ledgers[AI_BOOK_OLD] = ledgers["ai_book"]
+        ledgers["ai_book"] = empty_ledger()
+        print(f"  · ai_book: restarted at {as_of}; the old record is kept as {AI_BOOK_OLD}", file=sys.stderr)
 
 
 def run_target_ledger(ledger, targets, prices, as_of, reason_prefix, unknown=frozenset(), before_trades=None):
@@ -1563,18 +1572,20 @@ def main():
         # The AI analyst's own book: no code book under it and no screener gate. A stock enters when its verdict becomes BUY
         # and leaves when it stops being BUY (the usual two-run exit grace); a held name the file no longer lists is carried.
         # Held, never liquidated, when the file is missing or empty. On no real-money list (kis/ledger_policy.py allow-list).
+        restart_ai_book(ledgers, as_of)
         read_raw = load_json(GEMINI_C_OVERLAY_JSON, {}) or {}
         read_tk = (read_raw.get("tickers") or {}) if isinstance(read_raw, dict) else {}
         ai_targets = ai_book_targets(read_raw, held=frozenset(ledgers["ai_book"]["state"]["holdings"]))
         unknown_ai = {t for t in ledgers["ai_book"]["state"]["holdings"] if t not in read_tk}
-        if AI_BOOK_PAUSED:
-            print("  · ai_book: paused by the operator, not advanced", file=sys.stderr)
+        if as_of < AI_BOOK_START:
+            print(f"  · ai_book: not advanced before its restart on {AI_BOOK_START}", file=sys.stderr)
         else:
             nav_ai, stale_ai = run_or_hold("ai_book", ai_targets, "verdict", unknown=unknown_ai,
                                            source_ok=bool(read_tk), why="gemini_c_overlay.json missing or empty")
-            finalize_ledger(ledgers["ai_book"], nav_ai, stale_ai, benches, as_of, book["inception"])
+            rows = ledgers["ai_book"]["nav_series"]
+            finalize_ledger(ledgers["ai_book"], nav_ai, stale_ai, benches, as_of, rows[0]["date"] if rows else as_of)      # its own first day, not the other books'
             backfill_benches(ledgers["ai_book"])
-        if read_tk and not AI_BOOK_PAUSED:
+        if read_tk and as_of >= AI_BOOK_START:
             waiting = sorted(t for t, r in read_tk.items() if isinstance(r, dict) and r.get("analysis") != "not run"
                              and r.get("verdict") == "BUY" and t not in ai_targets)
             print(f"  · ai_book: {len(ai_targets)} BUY name(s) of {len(read_tk)} read"
