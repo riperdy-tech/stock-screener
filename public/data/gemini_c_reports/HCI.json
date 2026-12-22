@@ -1,69 +1,81 @@
 {
- "alpha_pts": 12.851006915915164,
+ "alpha_pts": 28.27389028023194,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
- "claims": 99,
- "claims_supported": 96,
- "date": "2026-11-16T15:49:41Z",
+ "based_on": {
+  "accepted": "2026-11-05T21:16:19.000Z",
+  "accepted_utc": "2026-11-06T02:16:19Z",
+  "accession": "0001193125-26-449880",
+  "decision_time": "2026-12-22T23:03:03Z",
+  "form": "10-Q",
+  "period": "2026-09-30"
+ },
+ "claims": 72,
+ "claims_supported": 68,
+ "date": "2026-12-22T23:03:03Z",
  "decided": {
   "flags": [
+   "situation_unclear",
    "run 1000: base_year_not_representative",
    "run 1000: confidence_low",
-   "run 1000: quotes_verified: 9 of 9",
+   "run 1000: quotes_verified: 10 of 11",
+   "run 1000: shares_at_the_interim: 12,878,000 to 12,845,682, 80,010,000 paid for it since the base year",
    "run 3000: base_year_not_representative",
    "run 3000: confidence_low",
-   "run 3000: quotes_verified: 12 of 12"
+   "run 3000: quotes_verified: 10 of 11",
+   "run 3000: shares_at_the_interim: 12,878,000 to 12,845,682, 80,010,000 paid for it since the base year"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "roe 0.3385, growth 0.0375, r 0.0936, F 10",
+  "old_defaults_inputs": "roe 0.3385, growth 0.0375, r 0.0783, F 10",
   "route": "financial",
-  "run_gap": 0.2831083824474566,
+  "run_gap": 0.17359183912329876,
   "runs": {
    "1000": {
     "confidence": "low",
     "diagnostics": {
-     "equity_value": 2292972715.416009,
-     "implied_pb": 2.382236238920552,
-     "seam_ratio": 1.1663000000000001,
-     "tv_share": 0.526541490621495
+     "equity_value": 3514870058.3605947,
+     "implied_pb": 3.537891595790473,
+     "seam_ratio": 1.0900625000000013,
+     "tv_share": 0.5988206394964579
     },
     "flags": [
      "base_year_not_representative",
      "confidence_low",
-     "quotes_verified: 9 of 9"
+     "quotes_verified: 10 of 11",
+     "shares_at_the_interim: 12,878,000 to 12,845,682, 80,010,000 paid for it since the base year"
     ],
     "inputs": {
      "book_growth": [
-      0.13,
-      0.13,
+      0.14,
+      0.17,
       0.12,
-      0.1,
-      0.09
+      0.09,
+      0.07
      ],
      "fade_years": 10,
-     "long_run_roe": 0.12,
+     "long_run_roe": 0.13,
      "roe": [
       0.29,
       0.23,
-      0.19,
-      0.16,
-      0.14
+      0.2,
+      0.17,
+      0.15
      ],
      "terminal_growth": 0.035
     },
-    "old_defaults_inputs": "roe 0.3385, growth 0.0375, r 0.0936, F 10",
+    "old_defaults_inputs": "roe 0.3385, growth 0.0375, r 0.0783, F 10",
     "prior_read_claims": {
-     "dropped_unsupported": 3,
-     "kept": 96
+     "dropped_unsupported": 4,
+     "kept": 68
     },
     "ranges": {
      "book_growth_y3": [
-      0.07,
+      0.06,
       0.17
      ],
      "long_run_roe": [
       0.09,
-      0.16
+      0.17
      ],
      "terminal_growth": [
       0.025,
@@ -79,80 +91,84 @@
        },
        {
         "id": "F1",
-        "quote": "Accumulated other comprehensive (loss) income | (38,586) | 1,459"
+        "quote": "Retained earnings | 826,963 | 611,509"
+       },
+       {
+        "id": "P6",
+        "quote": "Dividends per share | $0.40 | $0.40"
        }
       ],
-      "quotes_given": 2,
-      "why": "Retained earnings are large relative to the $0.40 quarterly dividend. Year 1 growth is held down by the $80 million buyback, about $40 million of unrealised bond losses and share-settlement outflows, so I take about 0.13. Later years assume earnings retained or partly returned through further buybacks, with growth slowing as returns fall."
+      "quotes_given": 3,
+      "why": "Year 1 is lower because $80 million of buybacks, an AOCI swing to a loss and dividends offset retained earnings. After that, equity compounds at a rate below ROE, with growth fading as the buyback programme is spent and premium growth slows. Book growth stays well below ROE, so large payouts remain possible."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P2",
-        "quote": "The insurance industry historically has been cyclical"
+        "id": "P6",
+        "quote": "The increase of 5% was driven by a higher volume of insurance policies in force while average premium per policy remained relatively consistent."
        }
       ],
       "quotes_given": 1,
-      "why": "Current returns are far above a sustainable level and rest on very low loss ratios, favourable reinsurance pricing and rapid equity build. A fade of about ten years gives these advantages time to erode toward the long-run return."
+      "why": "Moving from very high current returns to a through-cycle level takes several years, while competitive pressure builds gradually. Ten years is a middle estimate."
      },
      "long_run_roe": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Return on opening common equity over the years above: min -0.1809, p25 0.0092, median 0.3385, p75 0.4861, max 0.6596, last 0.6596."
-       },
-       {
-        "id": "P3",
-        "quote": "2025 did not have any losses from catastrophic events"
+        "id": "P2",
+        "quote": "We cannot guarantee that future policy assumptions and acquisitions will be available to the extent they have in the past."
        }
       ],
       "quotes_given": 2,
-      "why": "The record shows a 2022 loss year (-0.1809) and a median of 0.3385 on a small base. Over a full hurricane and pricing cycle, a Florida homeowners insurer should earn somewhat above the 9.4% cost of equity, but not the current 0.29. I settle at 0.12, with a wide range for catastrophe and soft-market risk."
+      "why": "A Florida-concentrated, catastrophe-exposed, Demotech-rated insurer should earn well above the 7.83% cost of equity in good years, but the cycle brings competition and rate pressure, and 2022 shows the downside. I use a through-cycle return of about 13%, with a wide range."
      },
      "roe": {
       "quotes": [
        {
-        "id": "F2",
-        "quote": "Net income after noncontrolling interests | $ 83,499 | $ 65,507 | $ 230,703 | $ 201,351"
+        "id": "REC",
+        "quote": "return on opening common equity 0.6596"
+       },
+       {
+        "id": "P3",
+        "quote": "2025 did not have any losses from catastrophic events"
        },
        {
         "id": "P4",
         "quote": "The consolidated pre-tax net loss, including loss adjustment expenses and expected reinsurance recoveries, due to Hurricane Isaias is estimated to be approximately $15.0 million."
        },
        {
-        "id": "REC",
-        "quote": "Return on opening common equity over the years above: min -0.1809, p25 0.0092, median 0.3385, p75 0.4861, max 0.6596, last 0.6596."
+        "id": "P6",
+        "quote": "Loss and loss adjustment expenses in the third quarter of 2026 included a small amount of favorable prior year development."
        }
       ],
-      "quotes_given": 3,
-      "why": "Year 1 is on track for about $300 million of income to common (nine months $230.7 million, plus a Q4 that absorbs a roughly $15 million hurricane loss) on opening equity of $1,041 million, about 0.29. After that I fade the return toward a normal Florida catastrophe year, as the equity base grows and loss ratios revert from today's very low levels."
+      "quotes_given": 4,
+      "why": "2025's 66% return came in a year with no catastrophe losses, and nine-month 2026 income to common of $230.7 million implies about 29% on opening equity. Isaias adds a modest Q4 loss. Returns then fade as catastrophe losses normalise, as reinsurance cost resets each June, and as more of Exzeo's profit goes to outside holders and the equity base grows."
      },
      "terminal_growth": {
       "quotes": [
        {
-        "id": "P2",
-        "quote": "The insurance industry historically has been cyclical"
+        "id": "REC",
+        "quote": "long-run nominal growth anchor g_anchor 0.0375"
        }
       ],
       "quotes_given": 1,
-      "why": "Long-run growth of the Florida-concentrated book should be near nominal GDP growth, constrained by industry cyclicality and the risk that Citizens policy takeouts dry up. I use 0.035, just below the 0.0375 anchor."
+      "why": "A mature homeowners writer concentrated in one state should grow around nominal GDP, close to the anchor, with limited extra growth from Citizens take-outs."
      }
     },
     "risks": [
      {
       "bear_value": 0.05,
       "input_hit": "roe",
-      "risk": "A major Florida hurricane or adverse reserve development hits earnings and capital"
+      "risk": "A major Florida hurricane or reserve deficiency produces large net losses and may force growth to stop while capital is rebuilt."
      },
      {
-      "bear_value": 0.08,
+      "bear_value": 0.09,
       "input_hit": "long_run_roe",
-      "risk": "Rate softening and higher reinsurance costs or new market entrants permanently cut underwriting margins"
+      "risk": "Reinsurance costs rise or coverage shrinks at a June renewal, or competition cuts rates, so the long-run return is only modestly above the cost of equity."
      },
      {
-      "bear_value": 0.05,
-      "input_hit": "book_growth",
-      "risk": "Large buybacks or special dividends, or a catastrophe loss, slow book equity growth"
+      "bear_value": 0.12,
+      "input_hit": "roe",
+      "risk": "Exzeo dilution, reciprocal exchange profit going to noncontrolling interests, and losing the Demotech rating reduce the share of earnings reaching HCI common holders."
      }
     ],
     "route": "financial",
@@ -160,23 +176,23 @@
      "bear": {
       "book_growth": [
        0.08000000000000002,
-       0.08000000000000002,
-       0.07,
-       0.05000000000000002,
-       0.04000000000000001
+       0.11000000000000001,
+       0.06,
+       0.03,
+       0.010000000000000009
       ],
       "long_run_roe": 0.09,
       "terminal_growth": 0.025
      },
      "bull": {
       "book_growth": [
-       0.18000000000000002,
-       0.18000000000000002,
+       0.19000000000000003,
+       0.22000000000000003,
        0.17,
-       0.15000000000000002,
-       0.14
+       0.14,
+       0.12000000000000002
       ],
-      "long_run_roe": 0.16,
+      "long_run_roe": 0.17,
       "terminal_growth": 0.045
      }
     },
@@ -184,64 +200,65 @@
      "base_year_representative": "no",
      "capital_constrained": "no",
      "institution": "insurer",
-     "roe_position": "The 2025 return of 0.66 is inflated. Opening common equity was only $453 million, and 2025 had no catastrophe losses, a 56.3% combined ratio and a $299 million profit. Equity has since risen to about $1.1 billion, partly from Exzeo IPO proceeds, so 2026 return on opening equity falls to roughly 0.29 even with similar profits. A Florida homeowners book is exposed to a major hurricane, so these earnings are well above a through-the-cycle level.",
-     "why": "Reported combined ratios are about 58% and the company holds about $743 million of cash plus $1.4 billion of investments against about $1.1 billion of stockholders' equity, so regulatory capital is not binding. Book growth is limited by management's choice to buy back shares and pay a small dividend, not by capital rules. The main restraint is a possible hurricane year and softening rates and reinsurance costs, which would pull returns down."
+     "roe_position": "The 2025 return of 66% is far above what this business earns through a catastrophe cycle. 2025 had no catastrophe losses, and the combined ratio was 56.3%. In 2022 the return was negative, and 2024 included three hurricanes. Reinsurance costs fell at the June 2026 renewal, which also flatters 2026. The equity base has grown about 2.3x since 2024, so the return on that larger base should fade toward the mid-to-high teens and then lower as the cycle turns.",
+     "why": "HCI is a Florida-concentrated homeowners insurer with a very low loss ratio recently, so 2025 and 2026 are benign years. Debt is small against equity and the company generates large operating cash flow. It bought back $80 million of stock and pays a $0.40 quarterly dividend, so payout choices, not regulatory capital, are the main limit on book growth. Regulatory capital is not quantified in the packet, though, and a large storm would test it."
     },
-    "value_at_old_defaults": 469.08868793836297,
+    "value_at_old_defaults": 635.3904118446586,
     "values": {
-     "base": 192.58358106124334,
-     "bear": 139.34035752124453,
-     "bull": 355.0949439978673
+     "base": 286.7280669777407,
+     "bear": 165.4975814180208,
+     "bull": 604.0724654226133
     }
    },
    "3000": {
     "confidence": "low",
     "diagnostics": {
-     "equity_value": 3049176298.4738216,
-     "implied_pb": 3.1678781994421166,
-     "seam_ratio": 1.2579999999999996,
-     "tv_share": 0.6017809884829979
+     "equity_value": 4165371666.9545355,
+     "implied_pb": 4.210412800949051,
+     "seam_ratio": 1.1036250000000014,
+     "tv_share": 0.6383467227578701
     },
     "flags": [
      "base_year_not_representative",
      "confidence_low",
-     "quotes_verified: 12 of 12"
+     "quotes_verified: 10 of 11",
+     "shares_at_the_interim: 12,878,000 to 12,845,682, 80,010,000 paid for it since the base year"
     ],
     "inputs": {
      "book_growth": [
       0.14,
-      0.18,
-      0.15,
-      0.13,
-      0.11
+      0.17,
+      0.14,
+      0.11,
+      0.09
      ],
      "fade_years": 10,
-     "long_run_roe": 0.14,
+     "long_run_roe": 0.13,
      "roe": [
       0.29,
-      0.225,
-      0.2,
-      0.175,
-      0.155
+      0.25,
+      0.21,
+      0.19,
+      0.17
      ],
-     "terminal_growth": 0.035
+     "terminal_growth": 0.04
     },
-    "old_defaults_inputs": "roe 0.3385, growth 0.0375, r 0.0936, F 10",
+    "old_defaults_inputs": "roe 0.3385, growth 0.0375, r 0.0783, F 10",
     "prior_read_claims": {
-     "dropped_unsupported": 3,
-     "kept": 96
+     "dropped_unsupported": 4,
+     "kept": 68
     },
     "ranges": {
      "book_growth_y3": [
-      0.08,
-      0.19
+      0.06,
+      0.18
      ],
      "long_run_roe": [
-      0.1,
+      0.09,
       0.18
      ],
      "terminal_growth": [
-      0.025,
+      0.03,
       0.045
      ]
     },
@@ -249,124 +266,111 @@
      "book_growth": {
       "quotes": [
        {
+        "id": "F1",
+        "quote": "Retained earnings | 826,963 | 611,509"
+       },
+       {
         "id": "P6",
         "quote": "The share repurchase program was completed on July 17, 2026, with a total of 504,330 shares repurchased for $80 million."
        },
        {
-        "id": "F1",
-        "quote": "Accumulated other comprehensive (loss) income | (38,586) | 1,459"
-       },
-       {
-        "id": "P6",
-        "quote": "The increase of 5% was driven by a higher volume of insurance policies in force while average premium per policy remained relatively consistent."
+        "id": "P3",
+        "quote": "On January 14, 2026, our Board declared a quarterly dividend of $0.40 per common share."
        }
       ],
       "quotes_given": 3,
-      "why": "Year-1 growth is limited by the $80 million buyback, dividends, net share settlements and a $40 million after-tax AOCI loss, so nine-month equity rose only about 8%. Later growth approaches the return on equity less modest payouts, then slows as returns fade. No regulatory constraint binds, but policy growth is modest (about 5-7%) and buybacks are not assured."
+      "why": "Year 1 is about 14%: equity was $1,121M at 30 Sep 2026 against $1,041M at year-end 2025, after the $80M buyback and a large AOCI loss. Later growth is earnings less a small dividend and some buybacks, so it steps down as ROE falls. Retention is high but the company has shown it will repurchase shares."
      },
      "fade_years": {
       "quotes": [
        {
         "id": "P2",
-        "quote": "The consummation of the Exzeo initial public offering in November 2025 also resulted in a dilution of our economic interest in Exzeo"
+        "quote": "Our insurance subsidiaries are required to have sufficient capital and surplus in order to comply with insurance regulatory requirements"
        }
       ],
       "quotes_given": 1,
-      "why": "A ten-year fade is a middle estimate for a franchise with abnormally high current returns that should compress as catastrophe losses and pricing competition normalise, with a modest competitive moat from the in-house Exzeo technology."
+      "why": "Ten years: the excess returns come from a Florida-specific market position and a lower reinsurance cost that competition and the reinsurance cycle should erode only gradually. Regulatory capital requirements slow how fast new capital can chase the market."
      },
      "long_run_roe": {
       "quotes": [
        {
-        "id": "P3",
-        "quote": "Losses and Loss Adjustment Expenses decreased as 2025 did not have any losses from catastrophic events"
+        "id": "P2",
+        "quote": "The insurance industry historically has been cyclical, characterized by periods of intense price competition due to excessive underwriting capacity"
        },
        {
-        "id": "P2",
-        "quote": "The property and casualty insurance industry is cyclical and highly competitive."
-       },
-       {
-        "id": "P2",
-        "quote": "Although we have begun providing insurance services in other states, our insurance business is primarily in Florida."
+        "id": "P6",
+        "quote": "Premiums ceded for reinsurance in the third quarter of 2026 were $97 million compared with $106 million in the third quarter of 2025."
        }
       ],
-      "quotes_given": 3,
-      "why": "A Florida-concentrated homeowners writer faces cyclical pricing, catastrophe volatility and reinsurance cost swings, so a mid-teens return on equity is more defensible than the recent 30-60%. This sits above the 9.36% cost of equity because of the low-cost tech-enabled operating model and large float, but below recent levels because a normal catastrophe load will return."
+      "quotes_given": 2,
+      "why": "A Florida homeowners insurer with cat exposure, a Demotech rather than an A.M. Best rating, and cyclical pricing should earn well above the 7.83% cost of equity through the cycle, but far below the current peak. Reinsurance pricing and competition will compress margins over time. My 0.13 has a wide range because the filed record shows a cat-driven spread from -0.18 to 0.66."
      },
      "roe": {
       "quotes": [
        {
-        "id": "F3",
-        "quote": "Net income after noncontrolling interests | $ 230,703 | $ 201,351"
-       },
-       {
         "id": "P4",
         "quote": "The consolidated pre-tax net loss, including loss adjustment expenses and expected reinsurance recoveries, due to Hurricane Isaias is estimated to be approximately $15.0 million."
+       },
+       {
+        "id": "P3",
+        "quote": "2025 did not have any losses from catastrophic events"
        },
        {
         "id": "REC",
         "quote": "Return on opening common equity over the years above: min -0.1809, p25 0.0092, median 0.3385, p75 0.4861, max 0.6596, last 0.6596."
        }
       ],
-      "quotes_given": 3,
-      "why": "Year 1 (2026) is nearly set: nine-month income to common is $230.7 million plus a Q4 that carries the Isaias loss, which implies roughly $300-310 million on $1,041 million opening equity. After that the return fades as equity grows faster than a normalised, higher catastrophe loss load allows income to grow. The record's own median return of 0.3385 shows how unstable the series is, and the base-year 0.6596 is not a run rate."
+      "quotes_given": 4,
+      "why": "Year 1 (FY2026) is roughly known: nine-month income to common was $230.7M, and a normal fourth quarter less the Isaias loss gives about $300M on $1,041M opening equity. After that I fade toward a normal-cat, normal-reinsurance-cost level because 2025 and 2026 were benign years and the filed record shows large swings."
      },
      "terminal_growth": {
       "quotes": [
        {
-        "id": "P3",
-        "quote": "We had approximately 313,400 policies in force as of December 31, 2025 compared to approximately 271,300 policies in force as of December 31, 2024."
-       },
-       {
-        "id": "REC",
-        "quote": "Cost of equity r 0.0936; long-run nominal growth anchor g_anchor 0.0375."
+        "id": "P2",
+        "quote": "We cannot guarantee that future policy assumptions and acquisitions will be available to the extent they have in the past."
        }
       ],
-      "quotes_given": 2,
-      "why": "Policies in force grew about 15% in 2025, but assumption opportunities from Citizens are not guaranteed, so long-run growth should converge toward the nominal growth anchor of 0.0375, slightly lower to reflect a mature, concentrated book."
+      "quotes_given": 1,
+      "why": "Premium growth has depended on policy assumptions and new reciprocal exchanges that may not recur, so I set long-run book growth slightly above the 3.75% nominal anchor to allow for continued retention. The range is narrow because the anchor is well defined."
      }
     },
     "risks": [
      {
       "bear_value": 0.05,
       "input_hit": "roe",
-      "risk": "A major Florida hurricane or a catastrophe-heavy season, with reinsurance not fully absorbing it, produces large underwriting losses."
+      "risk": "A major Florida hurricane season sharply raises net losses and reinsurance costs, cutting near-term returns."
      },
      {
       "bear_value": 0.09,
       "input_hit": "long_run_roe",
-      "risk": "Reinsurance becomes more expensive or unavailable, or a reinsurer fails to pay, compressing margins and long-run returns."
+      "risk": "Reinsurance cost reverses or competition erodes margins, so the through-cycle return is much lower."
      },
      {
-      "bear_value": 0.05,
-      "input_hit": "book_growth",
-      "risk": "Citizens assumptions dry up and pricing competition intensifies, slowing book growth to near zero as returns fall."
-     },
-     {
-      "bear_value": 0.025,
+      "bear_value": 0.03,
       "input_hit": "terminal_growth",
-      "risk": "Higher interest rates deepen unrealised losses on the new fixed-maturity portfolio and further reduce equity through AOCI."
+      "risk": "Policy assumptions dry up and unrealised losses or buybacks slow book growth."
      }
     ],
     "route": "financial",
     "scenarios": {
      "bear": {
       "book_growth": [
-       0.07000000000000002,
-       0.11,
-       0.08,
-       0.06000000000000001,
-       0.04000000000000001
+       0.06,
+       0.09,
+       0.06,
+       0.029999999999999985,
+       0.009999999999999981
       ],
-      "long_run_roe": 0.1,
-      "terminal_growth": 0.025
+      "long_run_roe": 0.09,
+      "terminal_growth": 0.03
      },
      "bull": {
       "book_growth": [
-       0.18000000000000002,
-       0.22,
-       0.19,
-       0.17,
-       0.15000000000000002
+       0.18,
+       0.21,
+       0.18,
+       0.14999999999999997,
+       0.12999999999999998
       ],
       "long_run_roe": 0.18,
       "terminal_growth": 0.045
@@ -374,37 +378,37 @@
     },
     "situation": {
      "base_year_representative": "no",
-     "capital_constrained": "no",
+     "capital_constrained": "unclear",
      "institution": "insurer",
-     "roe_position": "The 2025 return of 0.6596 is flattered by a year with no catastrophe losses (gross loss ratio 19.6% versus 34.6% in 2024) and by a low opening equity base of $453.3 million, so it overstates a normal year. The 2026 nine-month run (gross loss ratio 21.0%, combined ratio 58.8%) is again close to catastrophe-free, apart from an estimated $15.0 million loss from Hurricane Isaias in Q4. Equity has since roughly doubled after the Exzeo IPO proceeds and retained earnings, so the return on the larger base will fall even if margins hold. A concentrated Florida homeowners book also implies a catastrophe year will eventually arrive.",
-     "why": "HCI holds $743.5 million of cash and $1.42 billion of investments, funded an $80 million buyback in 2026, and pays only a $0.40 quarterly dividend. Its growth is limited by policy availability and reinsurance cost more than by regulatory capital, although insurer subsidiary capital and Demotech rating requirements remain a backstop. Book growth is therefore driven by retained earnings less modest payouts, with the AOCI swing on its new bond portfolio as a further source of noise."
+     "roe_position": "HCI is a Florida-concentrated homeowners insurer. Recent returns are very high because 2025 had no catastrophe losses and the 2026 nine months were also benign. The 2025 ratio of 0.6596 is also flattered by a small opening equity base of $453.3M. Reinsurance costs fell at the June 2026 renewal, which adds margin. A normal hurricane year would cut returns sharply, as 2022 (-0.18) and 2024 (0.34) show.",
+     "why": "2025 had no catastrophe losses and the gross loss ratio was 19.6%, against 34.6% in 2024, so 2025 is a best-case year. Equity is only partly deployed: cash and investments are large and dividends are small, so retained earnings can build book value. The filings do not give statutory capital at the insurance subsidiaries or what they can pay up to the parent, so a binding regulatory limit cannot be ruled in or out."
     },
-    "value_at_old_defaults": 469.08868793836297,
+    "value_at_old_defaults": 635.3904118446586,
     "values": {
-     "base": 256.0960655568101,
-     "bear": 156.2801738005037,
-     "bull": 460.7804901938454
+     "base": 341.2324801107201,
+     "bear": 175.52148523027736,
+     "bull": 693.5381456085254
     }
    }
   },
-  "situation_unclear": false,
-  "value_at_old_defaults": 469.08868793836297,
-  "value_at_old_defaults_quoted": 469.08868793836297,
-  "version": "decided.fin.v1 2026-11-18 WO_NC9b"
+  "situation_unclear": true,
+  "value_at_old_defaults": 635.3904118446586,
+  "value_at_old_defaults_quoted": 635.3904118446586,
+  "version": "decided.fin.v4 2026-12-23 audit"
  },
- "equity_value": 2889048244.573646,
+ "equity_value": 4033290748.2221966,
  "family": "financial",
  "far_from_price": false,
- "filed_shares": 12878000.0,
+ "filed_shares": 12845682.0,
  "flags": [
-  "Hurricane Isaias made landfall in Florida near Destin, resulting in an estimated consolidated pre-tax net loss of approximately $15.0 million.",
-  "HCI Group completed its share repurchase program, repurchasing 504,330 shares of common stock for $80 million.",
-  "HCI Group\u2019s new catastrophe reinsurance programs took effect, reducing ceded reinsurance costs."
+  "Hurricane Isaias made landfall in the Florida Panhandle. The 10-Q estimates the consolidated pre-tax net loss, including loss adjustment expenses and expected reinsurance recoveries, at approximately $15.0 million.",
+  "HCI refinanced its bank debt. It entered a new unsecured revolving credit facility of up to $300 million and repaid and terminated the prior $150 million facility, whose outstanding balance of about $36 million was repaid with borrowings under the new facility.",
+  "HCI completed its $80 million share repurchase program, buying back a total of 504,330 shares."
  ],
  "in_code_book": false,
- "ke": 0.09360305732783658,
+ "ke": 0.07832070234716138,
  "market_cap_at_publish": 2236652544,
- "model": "gemini-4-hydrogen-high",
+ "model": "claude-sonnet-5-5",
  "news": [
   {
    "day": "2026-12-13",
@@ -466,841 +470,650 @@
  "price_at_publish": 179.93,
  "qwen_book": null,
  "rate_band_verdicts": null,
- "screener_commit": "5e8517207b333bd8f05baee491e5c60da4d801cb",
- "seed_base": {
-  "1000": 192.58358106124334,
-  "3000": 256.0960655568101
+ "reading": {
+  "date": "2026-12-22T23:03:03Z",
+  "model": "claude-sonnet-5-5 via the Claude Code command line",
+  "reused": false,
+  "run_dir": "cache/m3m_sonnet/runs/HCI_20261222T230303Z_e1e3e90c253c_1"
  },
- "seeds_agree": true,
+ "release_truncated": [],
+ "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
+ "seed_base": {
+  "1000": 286.7280669777407,
+  "3000": 341.2324801107201
+ },
+ "seeds_agree": false,
  "share_unit_note": null,
- "source": "valuation inputs decided by claude-sonnet-5-5 (new valuation method, 2026-11-18)",
+ "source": "on request (method_changed)",
  "tasks": {
   "business_model": [
    {
-    "basis": "Stated directly in [P1] and [P4].",
-    "claim": "HCI Group, Inc. primarily operates in the property and casualty insurance business, selling homeowners' property and casualty insurance products for properties in Florida and in other states in the northeast and southeast U.S., with all revenue generated in the U.S. and predominantly in Florida.",
+    "basis": "stated in the cited item (10-K Item 1)",
+    "claim": "HCI is mainly a homeowners property and casualty insurer. Florida is its primary market, and it also writes in other northeast and southeast states.",
     "facts": [
-     "P1",
-     "P4"
+     "P1"
     ],
     "quotes": [
-     "We provide various homeowners\u2019 property and casualty insurance products for properties located in the State of Florida, which is our primary market, as well as in other states in the northeast and southeast regions of the United States (\u201cU.S.\u201d).",
-     "The entirety of our revenue is generated in the U.S. and predominately in the State of Florida."
+     "We provide various homeowners\u2019 property and casualty insurance products for properties located in the State of Florida, which is our primary market"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in [P1], [P2], [P3], and [P4].",
-    "claim": "HCI distributes insurance policies through independent agents and expands its policy base both organically and through policy assumptions from Citizens Property Insurance Corporation and other insurers.",
+    "basis": "stated in the 10-K MD&A. The 10-Q MD&A repeats the same five segments.",
+    "claim": "The company reports five segments: Insurance Operations, Exzeo, Reciprocal Exchange Operations, Real Estate, and Corporate and Other.",
     "facts": [
-     "P1",
-     "P2",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "Our insurance business has grown both organically and through strategic policy assumptions, which have been a key driver of our expansion.",
-     "We have participated in legislatively mandated take-out programs, designed to reduce the state\u2019s risk exposure by transitioning policies from Citizens Property Insurance Corporation (\u201cCitizens\u201d), a Florida state supported insurer, to private insurers.",
-     "Now and in the future, we may rely on independent agents to write our insurance policies, and if we are not able to contract with and retain independent agents, our revenues would be negatively affected."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in [P1] and [P4].",
-    "claim": "Through its publicly traded, majority-owned subsidiary Exzeo Group, Inc. (owned approximately 83.6% by HCI as of September 30, 2026), HCI provides turnkey insurance technology, operations solutions, and reinsurance placement services to property and casualty insurance carriers and agents.",
-    "facts": [
-     "P1",
-     "P4"
-    ],
-    "quotes": [
-     "Exzeo Group, Inc. (\u201cExzeo\u201d), a publicly traded majority-owned subsidiary, provides turn-key insurance technology and operations solutions based on a proprietary platform of purpose-built software and data analytics applications specifically designed for the property and casualty insurance ecosystem.",
-     "In addition, Exzeo provides expert reinsurance placement services to help insurance companies manage risk by acting as an intermediary between the insurance carrier and reinsurers.",
-     "As of September 30, 2026, HCI Group, Inc. owned approximately 83.6% of Exzeo\u2019s outstanding shares of common stock, inclusive of unvested restricted stock."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in [F2], [P1], [P3], and [P4].",
-    "claim": "HCI provides attorney-in-fact (AIF) management services for policyholder-owned reciprocal insurance exchanges (CORE and Tailrow), which HCI consolidates as primary beneficiary despite having no equity ownership in them.",
-    "facts": [
-     "F2",
-     "P1",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "We also provide attorney-in-fact (\u201cAIF\u201d) services for reciprocal insurance exchanges owned by their policyholders.",
-     "Although we do not have any equity interest in the reciprocal insurance exchanges, we are required to consolidate them as their primary beneficiary.",
-     "The Insurance Operations and the Reciprocal Exchange Operations record service fee expenses based on earned premiums or other appropriate measures, while Exzeo and the AIF operations recognize service fee revenue according to revenue recognition standards."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in [P1] and [P4].",
-    "claim": "HCI also operates a commercial real estate group that develops and leases commercial properties to unaffiliated tenants, as well as wholly-owned Bermuda and Cayman Islands captive reinsurance subsidiaries used to selectively retain internal risk.",
-    "facts": [
-     "P1",
-     "P4"
-    ],
-    "quotes": [
-     "Except for the undeveloped land, we generate income from our investment properties by leasing vacancies to unaffiliated tenants.",
-     "Additionally, we have a wholly-owned Bermuda domiciled captive reinsurance subsidiary which allows us to selectively retain risk and reduce the cost of third party reinsurance.",
-     "Fortex will allow us additional flexibility to selectively retain risk and reduce the cost of third-party reinsurance."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in [P1], [P3], and [P4].",
-    "claim": "HCI organizes its business into five reportable segments: Insurance Operations, Exzeo, Reciprocal Exchange Operations, Real Estate, and Corporate and Other.",
-    "facts": [
-     "P1",
      "P3",
      "P4"
     ],
     "quotes": [
      "We have five reportable segments: Insurance Operations, Exzeo, Reciprocal Exchange Operations, Real Estate, and Corporate and Other."
     ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "figures stated in the income statement. That premiums are the main driver is inferred from their size.",
+    "claim": "Revenue comes mostly from net premiums earned, with net investment income as the next largest line. In the nine months to Sep 30, 2026, total revenue was 734,444, of which net premiums earned were 660,306 and net investment income was 57,860 (table in thousands).",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in [F2] and [P4].",
-    "claim": "For the nine months ended September 30, 2026 (table in thousands), total revenue of 734,444 consisted of net premiums earned of 660,306, net investment income of 57,860, other revenue of 11,132, policy fee income of 4,981, net realized investment gains of 2,305, and net unrealized investment losses of (2,140).",
+    "basis": "stated in the earnings release",
+    "claim": "Premium growth comes from policy count, not price. Nine-month gross premiums earned were $963 million against $904 million a year earlier, up 7%. The company says more policies in force drove this while average premium per policy stayed relatively consistent.",
     "facts": [
-     "F2",
-     "P4"
+     "P6",
+     "F2"
     ],
     "quotes": [
-     "Net premiums earned | 219,143 | 194,991 | 660,306 | 595,845",
-     "Net investment income | 21,669 | 17,529 | 57,860 | 47,725",
-     "Total revenue | 244,909 | 216,350 | 734,444 | 654,703"
+     "The increase of 7% was driven by a higher volume of insurance policies in force while average premium per policy remained relatively consistent."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in [P2], [P3], and [P6].",
-    "claim": "Gross premiums earned are driven primarily by the volume of policies in force and premium pricing; in the nine months ended September 30, 2026, gross premiums earned increased 7% to $963 million from $904 million in the prior-year period due to higher policy volume while average premium per policy remained relatively consistent.",
+    "basis": "stated in the cited items",
+    "claim": "The policy base has grown in part through taking over policies from Citizens, the state-supported insurer, and from other insurers. This is a stated key driver of expansion, though the 10-K says these opportunities may not recur.",
     "facts": [
-     "P2",
      "P3",
+     "P2"
+    ],
+    "quotes": [
+     "Our insurance business has grown both organically and through strategic policy assumptions, which have been a key driver of our expansion.",
+     "We cannot guarantee that future policy assumptions and acquisitions will be available to the extent they have in the past."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the earnings release table",
+    "claim": "Premiums are written through several carriers. Third-quarter gross written premiums were 185,401 at Homeowners Choice and 107,355 at TypTap, plus 24,879 at CORE and 35,415 at Tailrow, the two reciprocal exchanges (table in thousands).",
+    "facts": [
      "P6"
     ],
-    "quotes": [
-     "Gross premiums earned for the nine months ended September 30, 2026 were $963 million compared with $904 million for the nine months ended September 30, 2025.",
-     "The increase of 7% was driven by a higher volume of insurance policies in force while average premium per policy remained relatively consistent.",
-     "Rate adequacy is necessary to generate sufficient premiums to pay losses, loss adjustment expenses, and underwriting expenses and to earn a profit."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in [P1], [P3], [P4], and [P6].",
-    "claim": "Net premiums earned equal gross premiums earned less premiums ceded for catastrophe excess-of-loss, facultative, and quota-share reinsurance, where reinsurance costs vary with policy exposures, annual treaty pricing, and retrospective contract adjustments.",
+    "basis": "stated in the earnings release. The annual timing is stated in the 10-K Item 1 seasonality section.",
+    "claim": "Reinsurance is a major cost. Premiums ceded fell to $97 million in the third quarter from $106 million, which the company attributes to lower costs under its new catastrophe reinsurance programs.",
     "facts": [
-     "P1",
-     "P3",
-     "P4",
-     "P6"
+     "P6",
+     "F2"
     ],
     "quotes": [
-     "Our premiums ceded represent costs of reinsurance (i) to cover losses from catastrophes that exceed the retention levels defined by our catastrophe excess of loss reinsurance contracts, (ii) to provide additional loss coverage on a high-value individual risk basis through facultative reinsurance, or (iii) to assume a proportional share of losses as defined in a quota share agreement.",
-     "The rates we pay for reinsurance are based primarily on policy exposures reflected in gross premiums earned.",
      "The decrease was a result of lower costs associated with the company\u2019s new 2026-2027 catastrophe reinsurance programs, which began on June 1, 2026."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in [F1], [P3], and [P6].",
-    "claim": "Net investment income is earned by investing collected premiums and excess cash across available-for-sale fixed-maturity securities, equity securities, money market accounts, certificates of deposit, limited partnerships, and real estate, driven by invested asset growth and interest rates.",
-    "facts": [
-     "F1",
-     "P3",
-     "P6"
-    ],
-    "quotes": [
-     "In the insurance industry, cash collected for premiums from policies written is invested, interest and dividends are earned thereon, and losses and loss adjustment expenses are paid out over a period of years.",
-     "Our excess cash is invested primarily in money market accounts, certificates of deposit, and available-for-sale fixed-maturity and equity securities.",
-     "The increase was primarily driven by growth in invested assets."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in [F2] and [P4].",
-    "claim": "For the nine months ended September 30, 2026 (table in thousands), total expenses were 391,794, consisting of losses and loss adjustment expenses of 202,035, policy acquisition and other underwriting expenses of 95,805, general and administrative personnel expenses of 69,972, other operating expenses of 20,515, and interest expense of 3,467.",
-    "facts": [
-     "F2",
-     "P4"
-    ],
-    "quotes": [
-     "Losses and loss adjustment expenses | 65,359 | 66,153 | 202,035 | 189,901",
-     "Policy acquisition and other underwriting expenses | 31,689 | 31,652 | 95,805 | 89,490",
-     "Total expenses | 128,616 | 125,751 | 391,794 | 369,373"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in [P1], [P2], [P3], [P4], and [P6].",
-    "claim": "Losses and loss adjustment expenses are driven by seasonal catastrophic weather events (Florida and southeast hurricanes and northeast winter storms), claim and litigation frequency, reinsurance recoveries, and prior-year reserve development.",
-    "facts": [
-     "P1",
-     "P2",
-     "P3",
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "Our insurance business is seasonal as hurricanes and tropical storms affecting Florida and other southeastern states typically occur during the period from June 1st through November 30th of each year.",
-     "In addition, while we have a higher volume of policies in force, we have experienced a reduction in claim and litigation frequency over the comparative periods during 2025.",
-     "Loss and loss adjustment expenses in the third quarter of 2026 included a small amount of favorable prior year development."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in [F1], [P3], and [P6].",
-    "claim": "Policy acquisition and underwriting expenses scale with premiums in force through agent commissions and premium taxes, general and administrative personnel expenses fluctuate with headcount, merit raises, and stock-based compensation, and interest expense depends on debt balances.",
-    "facts": [
-     "F1",
-     "P3",
-     "P6"
-    ],
-    "quotes": [
-     "Policy Acquisition and Other Underwriting Expenses primarily reflect the amortization of deferred acquisition costs such as commissions payable to agents for production and renewal of policies and premium taxes.",
-     "Factors such as merit increases, changes in headcount, and periodic restricted stock grants, among others, cause fluctuations in this expense.",
-     "Interest Expense decreased primarily as a result of the conversion of $172.5 million of 4.75% convertible senior notes during 2025, which also resulted in a $1.1 million debt conversion expense included in other operating expenses."
-    ],
-    "support": "supported"
-   }
-  ],
-  "competitive_position": [
-   {
-    "basis": "stated in P1 and P4",
-    "claim": "HCI is primarily a property and casualty insurer focused on Florida homeowners insurance, generating all of its revenue in the U.S. and predominantly in Florida.",
-    "facts": [
-     "P1",
-     "P4"
-    ],
-    "quotes": [
-     "HCI Group, Inc., together with its subsidiaries (collectively, \u201cwe,\u201d \u201cour,\u201d \u201cus,\u201d the \u201cCompany,\u201d or \u201cHCI\u201d), is primarily engaged in the property and casualty insurance business.",
-     "The entirety of our revenue is generated in the U.S. and predominately in the State of Florida."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1 and P4",
-    "claim": "HCI relies on proprietary software and data analytics from its majority-owned subsidiary Exzeo to identify profitable underwriting opportunities and streamline claims processing and operations.",
-    "facts": [
-     "P1",
-     "P4"
-    ],
-    "quotes": [
-     "Exzeo Group, Inc. (\u201cExzeo\u201d), a publicly traded majority-owned subsidiary, provides turn-key insurance technology and operations solutions based on a proprietary platform of purpose-built software and data analytics applications specifically designed for the property and casualty insurance ecosystem.",
-     "We utilize Exzeo's internally developed software technologies to identify profitable underwriting opportunities, drive efficiency in claim processing and settlements, and streamline operations across our insurance operations and other insurance-related businesses."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1 and P3",
-    "claim": "Organic growth and strategic policy assumptions expanded HCI's policies in force from approximately 271,300 at year-end 2024 to approximately 313,400 at year-end 2025.",
-    "facts": [
-     "P1",
-     "P3"
-    ],
-    "quotes": [
-     "Our insurance business has grown both organically and through strategic policy assumptions, which have been a key driver of our expansion.",
-     "We had approximately 313,400 policies in force as of December 31, 2025 compared to approximately 271,300 policies in force as of December 31, 2024."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3",
-    "claim": "From 2023 through 2025, HCI assumed 173,485 policies representing $756,579 (table in thousands) in annualized gross premiums from Citizens.",
+    "basis": "stated in the 10-K MD&A",
+    "claim": "Claims cost is the main swing factor and depends on catastrophes. The 10-K says the 2025 gross loss ratio fell to 19.6% from 34.6% because 2025 had no catastrophe losses, while 2024 included Hurricane Milton, Helene and Debby losses.",
     "facts": [
      "P3"
     ],
     "quotes": [
-     "We have participated in legislatively mandated take-out programs, designed to reduce the state\u2019s risk exposure by transitioning policies from Citizens, a Florida state supported insurer, to private insurers.",
-     "Total | 173,485 | $756,579"
+     "Losses and Loss Adjustment Expenses decreased as 2025 did not have any losses from catastrophic events while 2024 included net losses of $78.2 million from Hurricane Milton, $43.0 million from Hurricane Helene, and $6.5 million from Hurricane Debby."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P2",
-    "claim": "Operating insurers HCPCI and TTIC each hold a Demotech rating of A Exceptional accepted by major mortgage companies, although none of HCI's insurance subsidiaries hold an A.M. Best rating.",
+    "basis": "stated in the 10-Q MD&A",
+    "claim": "A storm after the quarter shows the exposure is live. Hurricane Isaias in October 2026 carries an estimated consolidated pre-tax net loss of about $15.0 million, after loss adjustment expenses and expected reinsurance recoveries.",
     "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "HCPCI and TTIC have each obtained a Demotech rating of \u201cA Exceptional,\u201d which is accepted by major mortgage companies operating in the state of Florida and many other states.",
-     "Mortgage companies may require homeowners to obtain property insurance from an insurance company with an acceptable A.M. Best rating, which none of our insurance subsidiaries currently have."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3",
-    "claim": "In 2025, gross premiums earned increased to $1,236,145 from $1,083,220 (table in thousands) in 2024, and the net combined ratio excluding interest expense improved to 56.3% from 83.1%.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Gross premiums earned | $1,236,145 | $1,083,220 | $765,512 | $152,925 | $317,708",
-     "Combined Ratio (excluding interest expense) | 56.3% | 83.1% | 85.0% | (26.8)% | (1.9)%",
-     "In addition, while we have a higher volume of policies in force, we have experienced a reduction in claim and litigation frequency over the comparative periods during 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F2, P4, and P6",
-    "claim": "For the nine months ended September 30, 2026, gross premiums earned rose to $963,102 from $904,090 (table in thousands) in the prior-year period, and the combined ratio on net premiums earned improved to 58.8% from 60.7%.",
-    "facts": [
-     "F2",
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "Gross premiums earned | $316,072 | $301,079 | $963,102 | $904,090 | $14,993 | $59,012",
-     "Combined Ratio | 58.0% | 63.9% | 58.8% | 60.7% | (5.9)% | (1.9)%",
-     "\"Earnings accelerated this quarter as greater operating leverage combined with modest premium growth to drive more profit to the bottom line,\" said HCI Group Chairman and Chief Executive Officer Paresh Patel."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1, P4, and P6",
-    "claim": "In the nine months ended September 30, 2026, premiums ceded fell to $303 million from $308 million due to lower costs on HCI's new 2026-2027 catastrophe reinsurance programs, alongside captive reinsurers in Bermuda and the Cayman Islands.",
-    "facts": [
-     "P1",
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "Premiums ceded for reinsurance for the nine months ended September 30, 2026 were $303 million compared with $308 million for the nine months ended September 30, 2025.",
-     "The decrease was a result of lower costs associated with the company\u2019s new 2026-2027 catastrophe reinsurance programs, which began on June 1, 2026.",
-     "Fortex will allow us additional flexibility to selectively retain risk and reduce the cost of third-party reinsurance.",
-     "Additionally, we have a wholly-owned Bermuda domiciled captive reinsurance subsidiary which allows us to selectively retain risk and reduce the cost of third party reinsurance."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F1 and P6",
-    "claim": "As of September 30, 2026, HCI held 743,527 in cash and cash equivalents, 1,424,447 in total investments, and 1,121,280 in total stockholders' equity (table in thousands), against 36,000 in revolving credit facility debt and 31,255 in long-term debt.",
-    "facts": [
-     "F1",
-     "P6"
-    ],
-    "quotes": [
-     "Cash and cash equivalents | 743,527 | 1,210,126",
-     "Total investments | 1,424,447 | 789,655",
-     "Total stockholders' equity | 1,121,280 | 1,041,077",
-     "Revolving credit facility | 36,000 | 36,000",
-     "Long-term debt | 31,255 | 31,877"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F3 and P6",
-    "claim": "Net cash provided by operating activities was 348,791 in the nine months ended September 30, 2026 compared with 333,679 in the prior-year period (table in thousands), while HCI completed an $80 million share repurchase program.",
-    "facts": [
-     "F3",
-     "P6"
-    ],
-    "quotes": [
-     "Net cash provided by operating activities | 348,791 | 333,679",
-     "The share repurchase program was completed on July 17, 2026, with a total of 504,330 shares repurchased for $80 million."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2 and P4",
-    "claim": "Geographic concentration in Florida exposes HCI disproportionately to hurricanes, tropical storms, and tornadoes, as well as Florida regulatory, legal, and economic changes.",
-    "facts": [
-     "P2",
      "P4"
     ],
     "quotes": [
-     "While we actively manage our exposure to catastrophic events through our underwriting process and the purchase of reinsurance, the fact that our business is concentrated in the state of Florida subjects it to increased exposure to certain catastrophic events and destructive weather patterns such as hurricanes, tropical storms, and tornadoes.",
      "The consolidated pre-tax net loss, including loss adjustment expenses and expected reinsurance recoveries, due to Hurricane Isaias is estimated to be approximately $15.0 million."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P1 and P2",
-    "claim": "HCI faces intense price and capacity competition in a cyclical market from large national insurers, regional and mutual carriers, residual market programs, and new entrants with greater financial resources, larger agency networks, and stronger name recognition.",
+    "basis": "stated in the income statement and the earnings release",
+    "claim": "Third-quarter claims cost was steady while premiums grew. Losses and loss adjustment expenses were 65,359 against 66,153 a year earlier, and the gross loss ratio was 20.7% against 22.0% (table in thousands).",
+    "facts": [
+     "F2",
+     "P6"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "Other main costs are acquisition costs (agent commissions and premium taxes) and personnel. Policy acquisition and other underwriting expenses were 31,689 in the third quarter. General and administrative personnel expenses rose to 23,671 from 20,806, on more staff, merit raises and stock compensation (table in thousands).",
+    "facts": [
+     "F2",
+     "P3",
+     "P6"
+    ],
+    "quotes": [
+     "The increase was driven by additional personnel, annual merit increases, and stock-based compensation.",
+     "Policy Acquisition and Other Underwriting Expenses primarily reflect the amortization of deferred acquisition costs such as commissions payable to agents for production and renewal of policies and premium taxes."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-Q MD&A results table",
+    "claim": "Underwriting profitability is tracked through the net combined ratio, which was 58.0% in the third quarter against 63.9% a year earlier.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Net combined ratio is defined as total expenses excluding interest expense in relation to net premiums earned."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items. Linking the cash move to the investment growth is inferred from the cash flow statement.",
+    "claim": "Investment income is a second earnings stream. Policyholder premiums are collected before claims are paid and are invested in the meantime. Net investment income rose to 21,669 from 17,529 in the third quarter on growth in invested assets (table in thousands). Total investments grew to 1,424,447 from 789,655 at year-end 2025.",
+    "facts": [
+     "P3",
+     "P6",
+     "F2",
+     "F1"
+    ],
+    "quotes": [
+     "In the insurance industry, cash collected for premiums from policies written is invested, interest and dividends are earned thereon, and losses and loss adjustment expenses are paid out over a period of years.",
+     "The increase was primarily driven by growth in invested assets."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "The Exzeo segment sells insurance technology and operations software to carriers. HCI uses it in its own insurance operations, and Exzeo is a publicly listed, majority-owned subsidiary (about 83.6% owned at Sep 30, 2026). Outside shareholders take a share of its profit.",
     "facts": [
      "P1",
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "Exzeo provides turnkey insurance technology and operations solutions to property and casualty insurance carriers and their agents",
+     "As the initial public offering diluted HCI's ownership of Exzeo, the amount of Exzeo's net income included in net income attributable to noncontrolling interests will increase in subsequent periods."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items. The fee income itself is not quantified.",
+    "claim": "HCI earns attorney-in-fact fees from reciprocal insurance exchanges and consolidates the exchanges even though it has no equity in them. The net income of CORE and Tailrow goes to noncontrolling interests, not to HCI shareholders.",
+    "facts": [
+     "P1",
+     "P3"
+    ],
+    "quotes": [
+     "Although we do not have any equity interest in the reciprocal insurance exchanges, we are required to consolidate them as their primary beneficiary.",
+     "Accordingly, all of the net income associated with CORE and Tailrow is included in net income attributable to noncontrolling interests."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "The Real Estate segment develops and operates commercial properties. HCI earns income from them by leasing space to unaffiliated tenants. Real estate investments were 102,683 at Sep 30, 2026 (table in thousands).",
+    "facts": [
+     "P1",
+     "F1"
+    ],
+    "quotes": [
+     "The Real Estate segment relates to our commercial real estate group that is primarily engaged in the business of developing and operating commercial properties for investment purposes or for our own use.",
+     "Except for the undeveloped land, we generate income from our investment properties by leasing vacancies to unaffiliated tenants."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "Results depend heavily on Florida and on hurricane season. The 10-K says the business is primarily in Florida, so a catastrophe or other condition there could hurt financial results.",
+    "facts": [
+     "P2",
+     "P1"
+    ],
+    "quotes": [
+     "Thus, any catastrophic event or other condition affecting losses in Florida could adversely affect our financial condition and results of operations.",
+     "Our insurance business is seasonal."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cash flow statement and the earnings release",
+    "claim": "The business generates cash and returns part of it to shareholders. Nine-month operating cash flow was 348,791 (table in thousands). Uses included repurchases of 80,010 and common dividends of 15,249, and the company reports a $0.40 quarterly dividend per share.",
+    "facts": [
+     "F3",
+     "P6"
+    ],
+    "quotes": [],
+    "support": "supported"
+   }
+  ],
+  "competitive_position": [
+   {
+    "basis": "stated in the cited item",
+    "claim": "HCI is mainly a Florida homeowners property and casualty insurer. It also owns a majority of the insurance-technology firm Exzeo, acts as attorney-in-fact for consolidated reciprocal exchanges, and runs a commercial real estate group.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "The entirety of our revenue is generated in the U.S. and predominately in the State of Florida."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "Premium volume is growing. Nine-month gross premiums earned were 963,102 (table in thousands) against 904,090 a year earlier. Management attributes the 7% increase to more policies in force at a roughly constant average premium.",
+    "facts": [
+     "F2",
+     "P6"
+    ],
+    "quotes": [
+     "The increase of 7% was driven by a higher volume of insurance policies in force while average premium per policy remained relatively consistent."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items for the ratios and net income; the counter is inferred from the absence of larger catastrophe items in the evidence",
+    "claim": "Underwriting profitability is strong and improved in the nine months. The combined ratio was 58.8% against 60.7%, and net income was 254,170 (table in thousands) against 212,397.",
+    "facts": [
+     "P4",
+     "F2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "The cost of reinsurance protection fell. Third-quarter premiums ceded were 96,929 (table in thousands) against 106,088, which management ties to the new 2026-2027 catastrophe programs.",
+    "facts": [
+     "F2",
+     "P6"
+    ],
+    "quotes": [
+     "The decrease was a result of lower costs associated with the company\u2019s new 2026-2027 catastrophe reinsurance programs, which began on June 1, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items for the figures; the claim about growth mix is inferred from the premium table",
+    "claim": "Growth is now coming from the reciprocal exchanges. Tailrow third-quarter gross premiums earned were 28,466 (table in thousands) against 9,063, while TypTap gross written premiums slipped to 107,355 from 109,963.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items; the competitive-advantage framing is management's",
+    "claim": "In-house technology via Exzeo is presented as a differentiator and a source of operating efficiency. HCI owned about 83.6% of Exzeo at September 30, 2026 after the November 2025 IPO.",
+    "facts": [
+     "P1",
+     "P4"
+    ],
+    "quotes": [
+     "We utilize Exzeo's internally developed software technologies to identify profitable underwriting opportunities, drive efficiency in claim processing and settlements, and streamline operations across our insurance operations and other insurance-related businesses."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "The balance sheet is liquid and has been used to buy back stock and extend credit capacity. Cash and cash equivalents were 743,527 (table in thousands) and total investments 1,424,447. The $80 million buyback was completed, and a new unsecured revolver of up to $300 million replaced the $150 million facility.",
+    "facts": [
+     "F1",
+     "P6",
+     "P8"
+    ],
+    "quotes": [
+     "The Credit Agreement contains customary financial covenants including a maximum consolidated debt-to-capital ratio of 35%."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated by management in the release; the expense comparison comes from the income statement",
+    "claim": "Operating leverage is a stated driver of recent earnings. Management credits it for the quarter, while general and administrative personnel expenses rose to 23,671 (table in thousands) from 20,806.",
+    "facts": [
+     "P6",
+     "F2"
+    ],
+    "quotes": [
+     "Earnings accelerated this quarter as greater operating leverage combined with modest premium growth to drive more profit to the bottom line"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "Florida concentration and catastrophe exposure are the main threat to the position. A Category 2 hurricane in October 2026 is estimated at about $15.0 million pre-tax net loss, and 2024 included $78.2 million from Hurricane Milton and $43.0 million from Hurricane Helene.",
+    "facts": [
+     "P2",
+     "P4",
+     "P3"
+    ],
+    "quotes": [
+     "Thus, any catastrophic event or other condition affecting losses in Florida could adversely affect our financial condition and results of operations."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Competition and ratings are named threats. Competitors are described as often larger, and none of the insurance subsidiaries has an A.M. Best rating, which limits expansion with some mortgage-driven business.",
+    "facts": [
      "P2"
     ],
     "quotes": [
      "Many of these competitors have greater financial resources, larger agency networks and greater name recognition than our company.",
-     "If competition limits our ability to write new business at adequate rates, our future results of operations would be adversely affected."
+     "Mortgage companies may require homeowners to obtain property insurance from an insurance company with an acceptable A.M. Best rating, which none of our insurance subsidiaries currently have."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P2",
-    "claim": "Future premium growth is threatened if policy assumption and acquisition opportunities from Citizens and other insurers are not available on acceptable terms.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "A substantial portion of our historical revenue has been generated from policies assumed from Citizens and other insurance companies, our acquisition of policies from several Florida insurance companies, and subsequent renewals of these policies.",
-     "We cannot provide assurance that such opportunities will arise in the future."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2",
-    "claim": "Reliance on independent agents exposes HCI to revenue loss if competitors offer broader product variety, lower premiums, or higher agent commissions.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Now and in the future, we may rely on independent agents to write our insurance policies, and if we are not able to contract with and retain independent agents, our revenues would be negatively affected.",
-     "Our competitors may offer a greater variety of insurance products, lower premiums for insurance coverage, or higher commissions to their agents."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2",
-    "claim": "HCI is exposed to fluctuations in third-party reinsurance availability and pricing outside its control, as well as counterparty credit risk if any reinsurer fails to pay obligations.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "We cannot be assured that reinsurance will remain continuously available to us in the amounts we consider sufficient and at prices acceptable to us.",
-     "Any failure on the part of any one reinsurance company to meet its obligations to us could have a material, adverse effect on our financial condition or results of operations."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2",
-    "claim": "Inaccurate risk pricing, actual claims exceeding loss reserves, or unexpected catastrophe losses could compress margins, reduce competitiveness and retention, or require capital to be diverted from growth.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "In addition, we could underprice risks, which would negatively affect our profit margins.",
-     "We could also overprice risks, which could reduce our retention, sales volume and competitiveness.",
-     "Due to these uncertainties, the ultimate losses may vary materially from current loss reserves which could have a material, adverse effect on our future financial condition, results of operations and cash flows."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2 and P3",
-    "claim": "HCI faces risk that its IT and data processing systems fail or become obsolete, alongside conflicts of interest and economic dilution following Exzeo's November 2025 initial public offering.",
+    "basis": "stated in the cited items; the link to margins is inferred",
+    "claim": "Reinsurance availability, cost and counterparty credit are named threats, and the recent margin gain relies on lower reinsurance costs.",
     "facts": [
      "P2",
-     "P3"
+     "P6"
     ],
     "quotes": [
-     "Additionally, our computer and data processing systems could become obsolete or could cease to provide a competitive advantage in policy underwriting, production and administration and claim processing which could negatively affect our future results of operations.",
-     "Our interests as Exzeo\u2019s controlling stockholder may differ from Exzeo\u2019s interests or those of its other stockholders.",
-     "The consummation of the Exzeo initial public offering in November 2025 also resulted in a dilution of our economic interest in Exzeo, and as a result we will only benefit from a portion of any profits and growth of that business, and from any dividends and other distributions from that business, if any."
+     "Reinsurance coverage may not be available to us in the future at commercially reasonable rates or at all and we risk non-collectability of reinsurance amounts due us from reinsurers with which we have contracted."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P1 and P2",
-    "claim": "State regulatory controls over licensure, rate and form approvals, and risk-based capital, as well as dependence on key senior executives, could constrain expansion and operations.",
+    "basis": "stated in the cited items",
+    "claim": "Growth through assumed Citizens policies has been uneven and is not guaranteed. Policies assumed were 60,820 in 2025 against 52,805 in 2024, and annualized gross premiums assumed fell to 216,728 (table in thousands) from 315,062.",
     "facts": [
-     "P1",
+     "P3",
      "P2"
     ],
     "quotes": [
-     "The regulatory authorities may prevent entry into a new market by not granting a license.",
-     "Failure to maintain adequate risk-based capital at the required levels could result in increasingly onerous reporting and examination requirements and could adversely affect our ability to maintain regulatory authority to conduct our business.",
-     "Our operations are highly dependent on the efforts of our senior executive officers, particularly our Chief Executive Officer, Paresh Patel, as well as our Chief Operating Officer, Karin Coleman, our Chief Financial Officer, Mark Harmsworth, and the president of our real estate division, Anthony Saravanos."
+     "We cannot guarantee that future policy assumptions and acquisitions will be available to the extent they have in the past."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "The company depends on a small group of senior executives, and the 10-K names the CEO as especially important.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "The loss of their leadership, industry knowledge and experience could negatively impact our operations."
     ],
     "support": "supported"
    }
   ],
   "financial_health": [
    {
-    "basis": "Stated in F1 Consolidated Balance Sheets and P3 Liquidity and Capital Resources.",
-    "claim": "As of Sep. 30, 2026, HCI held $ 743,527 in cash and cash equivalents and 1,424,447 in total investments, led by $ 1,241,444 in available-for-sale fixed-maturity securities (table in thousands), compared with $ 1,210,126 in cash and cash equivalents and 789,655 in total investments as of Dec. 31, 2025.",
-    "facts": [
-     "F1",
-     "P3"
-    ],
-    "quotes": [
-     "Cash and cash equivalents | [1] | $ 743,527 | $ 1,210,126",
-     "Total investments | 1,424,447 | 789,655",
-     "Fixed-maturity securities, available-for-sale, at fair value (amortized cost: $1,295,000 and $595,383, respectively, and allowance for credit losses: $0 and $0, respectively) | [1] | $ 1,241,444 | $ 597,329"
-    ],
-    "support": "quote_not_found"
-   },
-   {
-    "basis": "Stated in P3 Liquidity and Capital Resources.",
-    "claim": "As of December 31, 2025, HCI had available borrowing capacity of $114.0 million under its $150.0 million Revolving Credit Facility and $75.0 million of remaining availability under its at-the-market equity facility.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "The Revolving Credit Facility currently provides borrowing capacity of up to $150.0 million and expires on November 5, 2030.",
-     "As of December 31, 2025, we had an outstanding balance of $36.0 million and had an available borrowing capacity of $114.0 million under the Revolving Credit Facility.",
-     "As of December 31, 2025, the remaining availability under the ATM Facility was $75.0 million."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P3 Liquidity and Capital Resources, P2 Risk Factors, and P4 Recent Events.",
-    "claim": "Management states that, except for litigated claims, substantially all losses and loss adjustment expenses are settled and paid within approximately 100 days of claim receipt, and expects future liquidity needs to be met from operating cash flows.",
-    "facts": [
-     "P3",
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "With the exception of litigated claims, substantially all of our losses and loss adjustment expenses are fully settled and paid within approximately 100 days of the claim receipt date.",
-     "We expect our future liquidity requirements will be met by funds from operations, primarily the cash received by our insurance subsidiaries from premiums written and investment income.",
-     "We currently do not expect Exzeo to declare or pay any cash dividends, other than tax distributions and certain cash distributions related to the impact of taxes pursuant to our tax allocation agreement among us and our subsidiaries, including Exzeo."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in F1 Consolidated Balance Sheets.",
-    "claim": "As of Sep. 30, 2026, HCI carried 36,000 under its revolving credit facility and 31,255 in long-term debt alongside 1,487,777 in total liabilities, against 1,121,280 in total stockholders\u2019 equity and 1,217,623 in total equity (table in thousands).",
+    "basis": "Stated in the balance sheet line items; the reading of the shift is inferred.",
+    "claim": "Cash and cash equivalents fell to 743,527 (table in thousands) at the latest quarter-end from 1,210,126 at the prior year-end, while total investments rose to 1,424,447 from 789,655. Liquidity is still large, but it has moved from cash into securities.",
     "facts": [
      "F1"
     ],
-    "quotes": [
-     "Revolving credit facility | 36,000 | 36,000",
-     "Long-term debt | 31,255 | 31,877",
-     "Total liabilities | 1,487,777 | 1,414,284",
-     "Total stockholders\u2019 equity | 1,121,280 | 1,041,077",
-     "Total equity | 1,217,623 | 1,111,285"
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Stated in F2 Consolidated Statements of Income, F3 Consolidated Statements of Cash Flows, and P3 Results of Operations.",
-    "claim": "Conversion of $172.5 million of convertible senior notes during 2025 lowered interest expense from 8,147 in the nine months ended Sep. 30, 2025 to 3,467 in the nine months ended Sep. 30, 2026, compared with 342,650 in income before income taxes (table in thousands).",
-    "facts": [
-     "F2",
-     "F3",
-     "P3"
-    ],
-    "quotes": [
-     "Interest Expense decreased primarily as a result of the conversion of $172.5 million of 4.75% convertible senior notes during 2025, which also resulted in a $1.1 million debt conversion expense included in other operating expenses.",
-     "Interest expense | 1,460 | 1,019 | 3,467 | 8,147",
-     "Income before income taxes | 116,293 | [5] | 90,599 | [6] | 342,650 | [7] | 285,330 | [8]"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in F3 Consolidated Statements of Cash Flows and P3 Sources and Uses of Cash.",
-    "claim": "HCI generated 348,791 in net cash provided by operating activities in the nine months ended Sep. 30, 2026, up from 333,679 in the prior-year period, following annual operating cash inflows of $444,449 in 2025, $331,816 in 2024, and $230,658 in 2023 (table in thousands).",
-    "facts": [
-     "F3",
-     "P3"
-    ],
-    "quotes": [
-     "Net cash provided by operating activities | 348,791 | 333,679",
-     "Net cash provided by operating activities | $444,449 | $331,816 | $230,658 | $112,633 | $101,158"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in F3 Consolidated Statements of Cash Flows.",
-    "claim": "In the nine months ended Sep. 30, 2026, property and equipment purchases were (1,035) compared with (3,048) a year earlier, while cash outflows went primarily to (717,786) of fixed-maturity security purchases, (80,010) of common stock repurchases, (17,004) of noncontrolling interest repurchases, and (15,249) of common stock dividends (table in thousands).",
+    "basis": "Stated in the cash flow statement; the explanation is inferred.",
+    "claim": "The drop in cash came from investing. Purchases of available-for-sale fixed-maturity securities were 717,786 (table in thousands) against 284,013 a year earlier, and net cash used in investing was (691,685) against 122,820 provided. Net cash and restricted cash fell by (465,747).",
     "facts": [
      "F3"
     ],
-    "quotes": [
-     "Purchase of property and equipment | (1,035) | (3,048)",
-     "Purchase of available-for-sale fixed-maturity securities | (717,786) | (284,013)",
-     "Repurchase of common stock | (80,010) | 0",
-     "Repurchase of noncontrolling interests | (17,004) | 0",
-     "Common stock dividends | (15,249) | (14,107)"
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Stated in F3 Consolidated Statements of Cash Flows.",
-    "claim": "Operating cash flow of 348,791 exceeded net income of 254,170 in the nine months ended Sep. 30, 2026, supported by inflows of 53,909 from reinsurance recoverable, 52,985 from unearned premiums, 35,351 from accrued expenses and other liabilities, and 18,961 from advance premiums, partly offset by (26,888) in losses and loss adjustment expenses and (23,771) in premiums receivable (table in thousands).",
+    "basis": "Figures are stated; the liquidity implication is inferred.",
+    "claim": "Fixed-maturity securities carry an unrealized loss: fair value is 1,241,444 (table in thousands) against amortized cost of 1,295,000, and accumulated other comprehensive loss is (38,586), against income of 1,459 at the prior year-end. Selling these bonds before maturity could crystallise losses, which makes part of the liquidity less costless to use.",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the balance sheet; the contrast between debt and insurance liabilities is inferred.",
+    "claim": "Financial leverage is light against equity. Debt is a 36,000 revolving credit facility and 31,255 of long-term debt (table in thousands), against total equity of 1,217,623 and total liabilities of 1,487,777. Most liabilities are insurance obligations.",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated; the reading of the quality is inferred.",
+    "claim": "Nine-month operating cash flow was 348,791 (table in thousands), up from 333,679 a year earlier and above net income of 254,170. Cash generation is therefore strong relative to reported profit.",
     "facts": [
      "F3"
     ],
-    "quotes": [
-     "Net income | 254,170 | 212,397",
-     "Reinsurance recoverable | 53,909 | 228,855",
-     "Unearned premiums | 52,985 | 56,873",
-     "Accrued expenses and other liabilities | 35,351 | 39,594",
-     "Advance premiums | 18,961 | 24,151",
-     "Losses and loss adjustment expenses | (26,888) | (230,265)",
-     "Premiums receivable, net | (23,771) | (19,643)"
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Stated in F2 Consolidated Statements of Income, P3 MD&A, and P4 MD&A.",
-    "claim": "Earnings and operating cash quality benefited from the absence of catastrophe losses in 2025 compared with 2024 hurricane losses, while 23,467 of the 254,170 consolidated net income in the nine months ended Sep. 30, 2026 was attributable to noncontrolling interests (table in thousands).",
+    "basis": "Stated figures; the conclusion is inferred.",
+    "claim": "The working-capital pattern behind operating cash flow differed from the prior year. The reinsurance recoverable change was 53,909 (table in thousands) against 228,855, and the change in losses and loss adjustment expenses was (26,888) against (230,265). The very large offsetting prior-year items are much smaller now, so cash generation looks closer to underlying earnings.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the income statement and MD&A table; the coverage reading is inferred.",
+    "claim": "Earnings cover financing costs very comfortably. Third-quarter income before income taxes was 116,293 (table in thousands) and nine-month income before taxes was 342,650, against nine-month interest expense of 3,467. Management reports a third-quarter combined ratio of 58.0%.",
     "facts": [
      "F2",
-     "P3",
      "P4"
     ],
-    "quotes": [
-     "Losses and Loss Adjustment Expenses decreased as 2025 did not have any losses from catastrophic events while 2024 included net losses of $78.2 million from Hurricane Milton, $43.0 million from Hurricane Helene, and $6.5 million from Hurricane Debby.",
-     "Both CORE and Tailrow represent consolidated reciprocal insurance exchanges that are ultimately owned by their policyholders.",
-     "Accordingly, all of the net income associated with CORE and Tailrow is included in net income attributable to noncontrolling interests.",
-     "Net income | 86,227 | 67,888 | 254,170 | 212,397",
-     "Net income attributable to noncontrolling interests | (2,728) | (2,381) | (23,467) | (11,046)"
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Stated in P3 Liquidity and Capital Resources.",
-    "claim": "Under the 2025 Form 10-K, HCI's Revolving Credit Facility ($36.0 million drawn as of December 31, 2025) expires on November 5, 2030, and its three long-term promissory notes totaling $32,443 in principal (table in thousands) mature on 7/1/2033 (11,422), 8/1/2035 (16,896), and 8/1/2036 ($4,125) with monthly payments.",
+    "basis": "Stated in the cash flow statement and release.",
+    "claim": "Cash was returned to shareholders and noncontrolling holders. Nine-month net cash used in financing was (122,640) (table in thousands), including repurchase of common stock of (80,010), dividends of (15,249) and repurchase of noncontrolling interests of (17,004). The $80 million buyback program is complete, so that call on cash should not repeat from it.",
     "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "The Revolving Credit Facility currently provides borrowing capacity of up to $150.0 million and expires on November 5, 2030.",
-     "4.55% Promissory Note | 7/6/2018 | 8/1/2036 | 4.55% | Monthly | $4,125",
-     "5.50% Promissory Note | 6/26/2023 | 7/1/2033 | 5.50% | Monthly | 11,422",
-     "5.65% Promissory Note | 7/24/2025 | 8/1/2035 | 5.65% | Monthly | 16,896",
-     "Total principal amount | $32,443"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in F1, F3, and P3; debt-service capacity inferred by comparing consolidated cash, fixed-maturity holdings, operating cash flow, and facility capacity against debt balances and maturities.",
-    "claim": "Consolidated liquidity and cash generation\u2014including $ 743,527 in cash and cash equivalents and $ 1,241,444 in available-for-sale fixed-maturity securities as of Sep. 30, 2026, 348,791 in nine-month operating cash flow (table in thousands), and $114.0 million in revolver availability as of December 31, 2025\u2014exceed the 36,000 revolving credit facility balance and 31,255 long-term debt balance (table in thousands).",
-    "facts": [
-     "F1",
      "F3",
+     "P6"
+    ],
+    "quotes": [
+     "The share repurchase program was completed on July 17, 2026, with a total of 504,330 shares repurchased for $80 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 8-K; the prior facility's expiry in 2030 comes from the 10-K.",
+    "claim": "The existing credit facility has been refinanced. On November 18, 2026 the company entered a new unsecured revolving credit facility of up to $300 million expiring in 2031 and used it to repay the prior $150 million facility, which had about $36 million outstanding. The prior facility therefore no longer falls due in its old form.",
+    "facts": [
+     "P8",
      "P3"
     ],
     "quotes": [
-     "Cash and cash equivalents | [1] | $ 743,527 | $ 1,210,126",
-     "Revolving credit facility | 36,000 | 36,000",
-     "Long-term debt | 31,255 | 31,877",
-     "Net cash provided by operating activities | 348,791 | 333,679",
-     "As of December 31, 2025, we had an outstanding balance of $36.0 million and had an available borrowing capacity of $114.0 million under the Revolving Credit Facility."
+     "The outstanding balance of approximately $36 million under the Prior Credit Agreement was repaid with borrowings under the Credit Facility."
     ],
-    "support": "quote_not_found"
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 8-K; the headroom reading is inferred.",
+    "claim": "The new facility has a leverage covenant and a limited guarantor group. It carries a maximum consolidated debt-to-capital ratio of 35%, and its guarantors do not include the regulated insurance subsidiaries or Exzeo.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "The Credit Agreement contains customary financial covenants including a maximum consolidated debt-to-capital ratio of 35%."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K debt table and cash flow statement; the 'no near-term maturity' reading is inferred.",
+    "claim": "Long-term debt is three amortising promissory notes with total principal of $32,443 (table in thousands) at year-end, maturing from 7/1/2033 to 8/1/2036 and paid monthly. No debt maturity falls in the near term; the earlier convertible notes were converted in 2025.",
+    "facts": [
+     "P3",
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K.",
+    "claim": "Besides operating cash, the company has other stated funding sources: remaining at-the-market equity capacity of $75.0 million at year-end, the credit facility, and a stated willingness to consider more debt or equity. Exzeo is not expected to pay dividends beyond tax distributions.",
+    "facts": [
+     "P3",
+     "P2"
+    ],
+    "quotes": [
+     "We may consider raising additional capital through debt and/or equity offerings to support our growth and future investment opportunities."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Loss estimate stated; the comparison with balance-sheet cash is inferred.",
+    "claim": "The one disclosed stress item after quarter-end is Hurricane Isaias, with an estimated consolidated pre-tax net loss of about $15.0 million after expected reinsurance recoveries. That is small against the cash and investment balances shown at quarter-end.",
+    "facts": [
+     "P4",
+     "F1"
+    ],
+    "quotes": [
+     "The consolidated pre-tax net loss, including loss adjustment expenses and expected reinsurance recoveries, due to Hurricane Isaias is estimated to be approximately $15.0 million."
+    ],
+    "support": "supported"
    }
   ],
   "growth_thesis": [
    {
-    "basis": "Stated in P1, P2, and P6.",
-    "claim": "HCI's historical and recent revenue growth has been driven primarily by strategic policy assumptions from Citizens and other insurers and subsequent renewals, lifting gross premiums earned by 7% to $963 million in the nine months ended September 30, 2026.",
+    "basis": "Stated in the earnings release (P6); the income statement (F2) confirms the premium totals.",
+    "claim": "Policy volume is the main growth driver: gross premiums earned for the nine months were $963 million against $904 million, a 7% increase attributed to more policies in force at a steady average premium.",
     "facts": [
-     "P1",
-     "P2",
-     "P6"
+     "P6",
+     "F2"
     ],
     "quotes": [
-     "Our insurance business has grown both organically and through strategic policy assumptions, which have been a key driver of our expansion.",
-     "A substantial portion of our historical revenue has been generated from policies assumed from Citizens and other insurance companies, our acquisition of policies from several Florida insurance companies, and subsequent renewals of these policies.",
-     "Gross premiums earned for the nine months ended September 30, 2026 were $963 million compared with $904 million for the nine months ended September 30, 2025.",
      "The increase of 7% was driven by a higher volume of insurance policies in force while average premium per policy remained relatively consistent."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in P2.",
-    "claim": "For policy-assumption-driven growth to continue, future policy assumption and acquisition opportunities from Citizens or other carriers must remain available upon acceptable terms.",
+    "basis": "Stated in the 10-K MD&A and risk factors (P3, P2); the condition is inferred from those statements.",
+    "claim": "For volume growth to continue, Citizens and other policy assumptions must stay available. Management calls them a key driver of expansion (60,820 policies assumed in 2025) but does not guarantee future availability.",
     "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Our ability to grow our premium base may depend upon the availability of future policy assumptions and acquisitions upon acceptable terms.",
-     "We cannot provide assurance that such opportunities will arise in the future."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P1 and P2.",
-    "claim": "For underwriting and geographic or product expansion to continue, HCI must obtain state regulatory approvals for licenses, policy forms, and adequate premium rates, retain independent agents, and preserve its Demotech financial strength rating.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "For example, insurance regulators must approve our policy forms and premium rates as well as monitor our compliance with financial and regulatory requirements.",
-     "A downgrade or loss of our Demotech rating could result in a substantial loss of business in the event insureds move their business to insurers with a sufficient financial strength rating.",
-     "If our products, pricing and commissions do not remain competitive, we may find it more difficult to attract business from independent agents to sell our products."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P1, P3, and P6.",
-    "claim": "HCI expanded its premium base through consolidated reciprocal insurance exchanges CORE and Tailrow, with Reciprocal Exchange Operations gross premiums earned increasing from $51.2 million in 2024 to $95.6 million in 2025 and Tailrow gross written premiums increasing from 15,965 to 35,415 (table in thousands) in the third quarter of 2026.",
-    "facts": [
-     "P1",
      "P3",
+     "P2"
+    ],
+    "quotes": [
+     "Our insurance business has grown both organically and through strategic policy assumptions, which have been a key driver of our expansion.",
+     "We cannot guarantee that future policy assumptions and acquisitions will be available to the extent they have in the past."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Premium figures are stated in the release table (P6). The driver reading is inferred from comparing the lines.",
+    "claim": "The two consolidated reciprocal exchanges drove third-quarter written premium growth: CORE gross written premiums were 24,879 against 6,380 and Tailrow 35,415 against 15,965 (table in thousands), while TypTap fell to 107,355 from 109,963.",
+    "facts": [
      "P6"
     ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the release (P6); the renewal condition is inferred from the risk factor (P2).",
+    "claim": "Lower reinsurance cost lifted net premiums: third-quarter premiums ceded were $97 million against $106 million, which management attributes to the new catastrophe reinsurance programs. Continued benefit requires favorable terms at each annual renewal.",
+    "facts": [
+     "P6",
+     "P2"
+    ],
     "quotes": [
-     "February 2024 \u2013 Condo Owners Reciprocal Exchange (\u201cCORE\u201d), a consolidated reciprocal insurance exchange which provides commercial residential multiple peril insurance, commenced business operations.",
-     "February 2025 \u2013 Tailrow Insurance Exchange (\u201cTailrow\u201d), a consolidated reciprocal insurance exchange which specializes in fire and homeowners multiple peril insurance, commenced business operations.",
-     "During 2025, gross premiums earned were $1,145.8 million from Insurance Operations and $95.6 million from Reciprocal Exchange Operations.",
-     "During 2024, gross premiums earned were $1,036.1 million from Insurance Operations and $51.2 million from Reciprocal Exchange Operations."
+     "The decrease was a result of lower costs associated with the company\u2019s new 2026-2027 catastrophe reinsurance programs, which began on June 1, 2026."
     ],
     "support": "supported"
    },
    {
-    "basis": "Inferred from P1, P3, and F2.",
-    "claim": "For reciprocal exchange growth to benefit HCI stockholders economically rather than only consolidated revenue, HCI must earn service fees through its attorney-in-fact and Exzeo operations as the exchanges grow premiums and subscriber surplus.",
+    "basis": "Ratios and the Isaias estimate are stated (P6, P4); the condition is inferred.",
+    "claim": "Stable underwriting results require that losses stay contained: the gross loss ratio was 20.7% against 22.0% in the third quarter, but a Hurricane Isaias loss of about $15.0 million was estimated after quarter-end.",
     "facts": [
-     "F2",
-     "P1",
-     "P3"
-    ],
-    "quotes": [
-     "Accordingly, all of the net income associated with CORE and Tailrow is included in net income attributable to noncontrolling interests.",
-     "The Insurance Operations and the Reciprocal Exchange Operations record service fee expenses based on earned premiums or other appropriate measures, while Exzeo and the AIF operations recognize service fee revenue according to revenue recognition standards."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P1 and P4.",
-    "claim": "HCI is pursuing organic growth through geographic expansion in northeast and southeast U.S. states, potential product cross-selling, and a licensed surplus lines subsidiary, perRisk Insurance Company, that has not yet commenced operations.",
-    "facts": [
-     "P1",
+     "P6",
      "P4"
     ],
     "quotes": [
-     "We provide various homeowners\u2019 property and casualty insurance products for properties located in the State of Florida, which is our primary market, as well as in other states in the northeast and southeast regions of the U.S.",
-     "A third insurance subsidiary, perRisk Insurance Company, has not yet commenced its surplus lines insurance business.",
-     "We continue to pursue opportunities to further expand our business within the state of Florida and in other states to increase overall geographic diversification."
+     "The gross loss ratio was 21.0% for both the nine months ended September 30, 2026 and 2025.",
+     "The consolidated pre-tax net loss, including loss adjustment expenses and expected reinsurance recoveries, due to Hurricane Isaias is estimated to be approximately $15.0 million."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in P1, P3, and P4.",
-    "claim": "Exzeo provides proprietary insurance technology and analytics that support HCI's underwriting and claims efficiency, and completed an initial public offering in November 2025 to position Exzeo to grow by serving unaffiliated insurance carriers.",
+    "basis": "Stated in the release (P6); the income statement (F2) shows the line item.",
+    "claim": "Net investment income is growing, at $22 million in the third quarter against $18 million, because invested assets have grown.",
     "facts": [
-     "P1",
-     "P3",
-     "P4"
+     "P6",
+     "F2"
     ],
     "quotes": [
-     "We utilize Exzeo's internally developed software technologies to identify profitable underwriting opportunities, drive efficiency in claim processing and settlements, and streamline operations across our insurance operations and other insurance-related businesses.",
-     "The initial public offering was completed to position Exzeo for future growth and to provide technology-based services and solutions to unaffiliated insurance carriers."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P2.",
-    "claim": "For Exzeo to deliver its anticipated growth and strategic benefits, it must win unaffiliated carrier business without technology failures or operational disruptions and manage potential conflicts of interest with HCI.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "We may not be able to achieve all of the anticipated strategic and financial benefits expected as a result of Exzeo being a standalone public company, or such benefits may be delayed or not occur at all.",
-     "The failure of these systems to function as planned could slow our growth and adversely affect our future business volume and results of operations.",
-     "Various conflicts of interest between us and Exzeo could arise."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P4 and P6, with net premiums earned stated in F2.",
-    "claim": "Lower costs under HCI's new catastrophe reinsurance programs effective June 1, 2026 and the licensing of Cayman Islands captive reinsurer Fortex Reinsurance SPC, Ltd. reduced premiums ceded to $303 million in the nine months ended September 30, 2026, supporting net premiums earned growth to 660,306 (table in thousands).",
-    "facts": [
-     "F2",
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "The decrease was a result of lower costs associated with the company\u2019s new 2026-2027 catastrophe reinsurance programs, which began on June 1, 2026.",
-     "Fortex will allow us additional flexibility to selectively retain risk and reduce the cost of third-party reinsurance."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P2.",
-    "claim": "For reinsurance cost efficiency and underwriting capacity growth to continue, catastrophe reinsurance must remain available at acceptable prices and reinsurers must remain able and willing to pay recoverable claims.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "We cannot be assured that reinsurance will remain continuously available to us in the amounts we consider sufficient and at prices acceptable to us.",
-     "Any failure on the part of any one reinsurance company to meet its obligations to us could have a material, adverse effect on our financial condition or results of operations."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in F1 and P6.",
-    "claim": "Growth in invested assets, with total investments rising from 789,655 at December 31, 2025 to 1,424,447 (table in thousands) at September 30, 2026, drove net investment income up from $48 million to $58 million in the nine months ended September 30, 2026.",
-    "facts": [
-     "F1",
-     "P6"
-    ],
-    "quotes": [
-     "Net investment income for the nine months ended September 30, 2026 was $58 million compared with $48 million for the nine months ended September 30, 2025.",
      "The increase was primarily driven by growth in invested assets."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in P2, with post-quarter hurricane impact stated in P4.",
-    "claim": "For invested-asset and overall business expansion to continue, HCI must maintain required risk-based capital and avoid severe catastrophe losses that force capital redeployment to pay claims.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Unexpected catastrophic events in our market areas, such as hurricanes, may result in greater claims losses than anticipated, which could require us to limit or halt our growth while we redeploy our capital to pay these unanticipated claims unless we can raise additional capital.",
-     "Failure to maintain adequate risk-based capital at the required levels could result in increasingly onerous reporting and examination requirements and could adversely affect our ability to maintain regulatory authority to conduct our business."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P3, P4, and P6.",
-    "claim": "Greater operating leverage, reduced interest expense following convertible note conversions, and stable loss ratios accelerated earnings growth, with net income after noncontrolling interests reaching $231 million in the nine months ended September 30, 2026.",
-    "facts": [
-     "P3",
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "\"Earnings accelerated this quarter as greater operating leverage combined with modest premium growth to drive more profit to the bottom line,\" said HCI Group Chairman and Chief Executive Officer Paresh Patel.",
-     "Net income after noncontrolling interests was $231 million for the nine months ended September 30, 2026 compared with $201 million for the nine months ended September 30, 2025.",
-     "Interest Expense decreased primarily as a result of the conversion of $172.5 million of 4.75% convertible senior notes during 2025, which also resulted in a $1.1 million debt conversion expense included in other operating expenses."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P2.",
-    "claim": "For underwriting profit growth to continue, actual claims losses and emerging coverage or litigation trends must not materially exceed loss reserves, and premium pricing must remain adequate for the risks underwritten.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Due to these uncertainties, the ultimate losses may vary materially from current loss reserves which could have a material, adverse effect on our future financial condition, results of operations and cash flows.",
-     "Rate adequacy is necessary to generate sufficient premiums to pay losses, loss adjustment expenses, and underwriting expenses and to earn a profit."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in F1 and P6.",
-    "claim": "HCI reduced its common shares issued and outstanding from 12,992,147 at December 31, 2025 to 12,437,958 at September 30, 2026 by completing an $80 million share repurchase program on July 17, 2026, supporting diluted earnings per share growth to $17.48 in the nine months ended September 30, 2026.",
+    "basis": "Figures are stated in the statements; the dependency is inferred from the balance sheet and cash flow comparison.",
+    "claim": "Further investment income growth needs fresh cash: total investments were 1,424,447 against 789,655 and cash fell to 743,527 from 1,210,126 (table in thousands), with 717,786 spent on fixed-maturity purchases. A second round of this shift cannot come from cash alone, so operating cash flow of 348,791 must keep funding it.",
     "facts": [
      "F1",
-     "P6"
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the release (P6), including the CEO's comment; the cost condition is inferred.",
+    "claim": "Operating leverage lifted earnings: third-quarter pre-tax income was $116 million against $91 million, which the CEO attributes to operating leverage on modest premium growth. Continued gains need costs to grow slower than premiums.",
+    "facts": [
+     "P6",
+     "F2"
     ],
     "quotes": [
-     "The share repurchase program was completed on July 17, 2026, with a total of 504,330 shares repurchased for $80 million.",
-     "Diluted earnings per share were $17.48 for the nine months ended September 30, 2026 compared with $15.47 for the nine months ended September 30, 2025."
+     "Earnings accelerated this quarter as greater operating leverage combined with modest premium growth to drive more profit to the bottom line"
     ],
     "support": "supported"
    },
    {
-    "basis": "Inferred from P6 and P3.",
-    "claim": "For share repurchases to continue contributing to per-share earnings growth, the Board would need to authorize a new repurchase program and HCI would need surplus liquidity beyond claims, reinsurance, debt, and dividend obligations.",
+    "basis": "Facility terms are stated (P8); linking capacity to growth is inferred from the 10-K liquidity discussion (P3).",
+    "claim": "Capital capacity to fund growth increased: a new unsecured revolving facility of up to $300 million replaced a $150 million facility, subject to a debt-to-capital covenant.",
     "facts": [
-     "P3",
-     "P6"
+     "P8",
+     "P3"
     ],
     "quotes": [
-     "The share repurchase program was completed on July 17, 2026, with a total of 504,330 shares repurchased for $80 million.",
-     "In the future, we anticipate our primary use of funds will be to pay claims, reinsurance premiums, interest and principal on our debt, dividends, and to fund operating expenses and real estate acquisitions."
+     "The Credit Agreement contains customary financial covenants including a maximum consolidated debt-to-capital ratio of 35%."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The aim and dilution are stated (P1, P3); the figures are from F2. The size of the growth contribution is not shown.",
+    "claim": "Exzeo is presented as a growth vehicle serving outside carriers, but the packet shows no Exzeo revenue. HCI held 83.6% at September 30, 2026, and noncontrolling interest income rose to 23,467 from 11,046 for nine months (table in thousands), so less of Exzeo's growth accrues to HCI holders.",
+    "facts": [
+     "P1",
+     "P4",
+     "P3",
+     "F2"
+    ],
+    "quotes": [
+     "The initial public offering was completed to position Exzeo for future growth and to provide technology-based services and solutions to unaffiliated insurance carriers."
     ],
     "support": "supported"
    }
   ],
   "material_events": [
    {
-    "basis": "Stated directly under Recent Events in the Q3 2026 Form 10-Q MD&A.",
-    "claim": "Hurricane Isaias made landfall in Florida near Destin, resulting in an estimated consolidated pre-tax net loss of approximately $15.0 million.",
+    "basis": "stated in the cited item (10-Q MD&A, Recent Events)",
+    "claim": "Hurricane Isaias made landfall in the Florida Panhandle. The 10-Q estimates the consolidated pre-tax net loss, including loss adjustment expenses and expected reinsurance recoveries, at approximately $15.0 million.",
     "facts": [
      "P4"
     ],
@@ -1311,347 +1124,132 @@
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the Q3 2026 Form 8-K earnings release.",
-    "claim": "HCI Group completed its share repurchase program, repurchasing 504,330 shares of common stock for $80 million.",
+    "basis": "stated in the cited item (8-K Items 1.01, 1.02, 2.03)",
+    "claim": "HCI refinanced its bank debt. It entered a new unsecured revolving credit facility of up to $300 million and repaid and terminated the prior $150 million facility, whose outstanding balance of about $36 million was repaid with borrowings under the new facility.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "provides for an unsecured revolving credit facility in an aggregate principal amount of up to $300 million",
+     "The outstanding balance of approximately $36 million under the Prior Credit Agreement was repaid with borrowings under the Credit Facility."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item (8-K earnings release)",
+    "claim": "HCI completed its $80 million share repurchase program, buying back a total of 504,330 shares.",
     "facts": [
      "P6"
     ],
     "quotes": [
-     "On March 3, 2026, HCI Group announced a share repurchase program to repurchase up to $80 million of shares of HCI common stock through February 27, 2027.",
      "The share repurchase program was completed on July 17, 2026, with a total of 504,330 shares repurchased for $80 million."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the Q3 2026 Form 8-K earnings release.",
-    "claim": "HCI Group\u2019s new catastrophe reinsurance programs took effect, reducing ceded reinsurance costs.",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "The decrease was a result of lower costs associated with the company\u2019s new 2026-2027 catastrophe reinsurance programs, which began on June 1, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly under Recent Events in the Q3 2026 Form 10-Q MD&A.",
-    "claim": "Wholly-owned captive reinsurance subsidiary Fortex Reinsurance SPC, Ltd. received its license to operate as a Class B insurer in the Cayman Islands.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "In March 2026, Fortex Reinsurance SPC, Ltd. (\u201cFortex\u201d), our wholly-owned Cayman Islands domiciled captive reinsurance subsidiary, received its license to operate as a Class B insurer in the Cayman Islands."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly under Dividends in the 2025 Form 10-K MD&A.",
-    "claim": "HCI\u2019s Board declared a quarterly dividend of $0.40 per common share.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "On January 14, 2026, our Board declared a quarterly dividend of $0.40 per common share."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 10-K and Q3 2026 Form 10-Q.",
-    "claim": "Subsidiary Exzeo Group, Inc. closed its initial public offering of 8,000,000 shares of common stock at $21.00 per share for gross proceeds of $168.0 million.",
-    "facts": [
-     "P1",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "On November 6, 2025, Exzeo closed its initial public offering, issuing 8,000,000 shares of common stock at a price of $21.00 per share for gross proceeds of $168.0 million."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the Long-Term Debt table in the 2025 Form 10-K MD&A.",
-    "claim": "HCI issued a 5.65% Promissory Note with a year-end principal balance of $16,896 (principal in thousands).",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "5.65% Promissory Note | 7/24/2025 | 8/1/2035 | 5.65% | Monthly | $16,896"
-    ],
-    "support": "quote_not_found"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 10-K MD&A and Q3 2026 Form 10-Q cash flow statement.",
-    "claim": "HCI converted $172.5 million of convertible senior notes, resulting in a $1.1 million debt conversion expense.",
-    "facts": [
-     "P3",
-     "F3"
-    ],
-    "quotes": [
-     "Interest Expense decreased primarily as a result of the conversion of $172.5 million of 4.75% convertible senior notes during 2025, which also resulted in a $1.1 million debt conversion expense included in other operating expenses."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Item 1 Business of the 2025 Form 10-K.",
-    "claim": "Tailrow Insurance Exchange, a consolidated reciprocal insurance exchange specializing in fire and homeowners multiple peril insurance, commenced business operations.",
-    "facts": [
-     "P1",
-     "P3"
-    ],
-    "quotes": [
-     "February 2025 \u2013 Tailrow Insurance Exchange (\u201cTailrow\u201d), a consolidated reciprocal insurance exchange which specializes in fire and homeowners multiple peril insurance, commenced business operations."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly under Recent Events and Revenue in the 2025 Form 10-K MD&A.",
-    "claim": "HCI assumed a total of 173,485 policies with $756,579 (annualized gross premiums in thousands) from Citizens.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Gross Premiums Earned increased primarily due to a higher volume of policies in force as a result of the addition of policies assumed from Citizens during the fourth quarter of 2024, the first quarter of 2025, and the fourth quarter of 2025.",
-     "Total | 173,485 | $756,579"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly under Expenses in the 2025 Form 10-K MD&A.",
-    "claim": "HCI incurred net losses of $78.2 million from Hurricane Milton.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Losses and Loss Adjustment Expenses decreased as 2025 did not have any losses from catastrophic events while 2024 included net losses of $78.2 million from Hurricane Milton, $43.0 million from Hurricane Helene, and $6.5 million from Hurricane Debby."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly under Expenses in the 2025 Form 10-K MD&A.",
-    "claim": "HCI incurred net losses of $43.0 million from Hurricane Helene.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Losses and Loss Adjustment Expenses decreased as 2025 did not have any losses from catastrophic events while 2024 included net losses of $78.2 million from Hurricane Milton, $43.0 million from Hurricane Helene, and $6.5 million from Hurricane Debby."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly under Expenses in the 2025 Form 10-K MD&A.",
-    "claim": "HCI incurred net losses of $6.5 million from Hurricane Debby.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Losses and Loss Adjustment Expenses decreased as 2025 did not have any losses from catastrophic events while 2024 included net losses of $78.2 million from Hurricane Milton, $43.0 million from Hurricane Helene, and $6.5 million from Hurricane Debby."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Item 1 Business of the 2025 Form 10-K.",
-    "claim": "TypTap Insurance Company was transferred from Exzeo to HCI Group, Inc. to align all insurance operations under a single operating structure.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "July 2024 \u2013 TypTap Insurance Company (\u201cTTIC\u201d), a property and casualty insurance carrier subsidiary, was transferred from Exzeo to HCI Group, Inc."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Item 1 Business of the 2025 Form 10-K.",
-    "claim": "Condo Owners Reciprocal Exchange, a consolidated reciprocal insurance exchange providing commercial residential multiple peril insurance, commenced business operations.",
-    "facts": [
-     "P1",
-     "P3"
-    ],
-    "quotes": [
-     "February 2024 \u2013 Condo Owners Reciprocal Exchange (\u201cCORE\u201d), a consolidated reciprocal insurance exchange which provides commercial residential multiple peril insurance, commenced business operations."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly under Recent Events in the 2025 Form 10-K MD&A.",
-    "claim": "Exzeo entered into a Stock Redemption Agreement with Centerbridge and redeemed all Exzeo Series A Preferred Stock held by Centerbridge for $100.0 million plus approximately $2.9 million of accrued and unpaid dividends.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "On January 22, 2024, Exzeo entered into a Stock Redemption Agreement with Centerbridge which allowed Exzeo to redeem all of the Exzeo Series A Preferred Stock held by Centerbridge.",
-     "The redemption totaled $100.0 million plus accrued and unpaid dividends of approximately $2.9 million."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly under At-The-Market Facility in the 2025 Form 10-K MD&A.",
-    "claim": "HCI implemented an at-the-market equity facility providing the ability to raise up to $75.0 million through the issuance of new shares of common stock.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "On January 22, 2024, we implemented an \u201cat-the-market\u201d facility (the \u201cATM Facility\u201d) which gives us the ability to raise up to $75.0 million through the issuance of new shares of common stock through a sales agent (the \u201cSales Agent\u201d)."
     ],
     "support": "supported"
    }
   ],
   "risks": [
    {
-    "basis": "Stated directly in the 2025 10-K Item 1A Risk Factors and Q3 2026 10-Q MD&A, with balance-sheet liquidity in the Q3 2026 10-Q Balance Sheet.",
-    "claim": "HCI's insurance business is primarily in Florida, exposing its financial condition and results to catastrophic events such as Hurricane Isaias (estimated pre-tax net loss of approximately $15.0 million).",
+    "basis": "Risk and seasonality stated in the 10-K; Isaias estimate stated in the 10-Q MD&A. The assessment that it is limited is inferred.",
+    "claim": "Business is concentrated in Florida, so a hurricane or other catastrophe there could hit results disproportionately. A Category 2 storm, Hurricane Isaias, landed in October 2026, with a consolidated pre-tax net loss estimated at approximately $15.0 million.",
     "facts": [
      "P2",
      "P4",
-     "F1"
+     "P1"
     ],
     "quotes": [
-     "Although we have begun providing insurance services in other states, our insurance business is primarily in Florida.",
-     "Thus, any catastrophic event or other condition affecting losses in Florida could adversely affect our financial condition and results of operations.",
+     "Any catastrophic event, a destructive weather pattern, a general economic trend, regulatory developments or other conditions specifically affecting the state of Florida could have a disproportionately adverse impact on our business, financial condition, and results of operations.",
      "The consolidated pre-tax net loss, including loss adjustment expenses and expected reinsurance recoveries, due to Hurricane Isaias is estimated to be approximately $15.0 million."
     ],
-    "support": "supported"
+    "support": "number_not_listed"
    },
    {
-    "basis": "Stated in the 2025 10-K Item 1A Risk Factors and Item 7 MD&A, with recent premium growth stated in the Q3 2026 8-K earnings release.",
-    "claim": "HCI's historical revenue growth was derived primarily from policy assumptions and acquisitions that may not remain available in the future.",
+    "basis": "Risk factor stated in the 10-K; reserve balance from the 10-Q balance sheet; counter stated in the earnings release.",
+    "claim": "Reserves for losses and loss adjustment expenses (549,607 on the balance sheet, table in thousands) are estimates, and actual claims could exceed them.",
     "facts": [
      "P2",
-     "P3",
+     "F1",
      "P6"
     ],
     "quotes": [
-     "Our historical revenue growth was derived primarily through policy assumptions and acquisitions.",
-     "We cannot guarantee that future policy assumptions and acquisitions will be available to the extent they have in the past."
+     "If our actual losses from claims exceed our loss reserves, our financial results would be adversely affected.",
+     "Loss and loss adjustment expenses in the third quarter of 2026 included a small amount of favorable prior year development."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 2025 10-K Item 1A Risk Factors, with loss ratio and reserve development counter-evidence stated in the 2025 10-K Item 7 MD&A and Q3 2026 8-K earnings release.",
-    "claim": "Actual claim losses may materially exceed recorded loss reserves due to estimation uncertainties and unforeseen emerging claim or coverage issues.",
+    "basis": "Risk stated in the 10-K; recoverable balance from the 10-Q balance sheet; cost decrease stated in the earnings release.",
+    "claim": "Reinsurance may become costlier or unavailable, and reinsurers may fail to pay. Unpaid reinsurance recoverable is 211,187 (table in thousands). Premiums ceded are a large cost, though they fell to $97 million from $106 million in the third quarter.",
     "facts": [
      "P2",
-     "P3",
+     "F1",
      "P6"
     ],
     "quotes": [
-     "Due to these uncertainties, the ultimate losses may vary materially from current loss reserves which could have a material, adverse effect on our future financial condition, results of operations and cash flows.",
-     "As a result, the full extent of liability under our insurance contracts may not be known for many years after a contract is issued and renewed, and our financial position and results of operations may be adversely affected as a result of any such unforeseen changes."
+     "Reinsurance coverage may not be available to us in the future at commercially reasonable rates or at all and we risk non-collectability of reinsurance amounts due us from reinsurers with which we have contracted."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 2025 10-K Item 1A Risk Factors and Q3 2026 10-Q Balance Sheet and MD&A, with ceded premium declines stated in the Q3 2026 8-K earnings release.",
-    "claim": "Reinsurance coverage may become unavailable or unaffordable in the future, and reinsurers could fail to pay amounts recoverable under existing contracts.",
+    "basis": "Stated in the 10-K MD&A and the 10-Q income statement; the offsetting ownership change is from the 10-Q MD&A.",
+    "claim": "A growing share of earnings goes to minority holders because Exzeo's IPO diluted HCI's stake. Net income attributable to noncontrolling interests was 23,467 for nine months against 11,046 a year earlier (table in thousands).",
     "facts": [
-     "P2",
+     "P3",
      "P4",
-     "P6",
-     "F1"
+     "F2",
+     "P2"
     ],
     "quotes": [
-     "Reinsurance coverage may not be available to us in the future at commercially reasonable rates or at all and we risk non-collectability of reinsurance amounts due us from reinsurers with which we have contracted.",
-     "Any failure on the part of any one reinsurance company to meet its obligations to us could have a material, adverse effect on our financial condition or results of operations."
+     "As the initial public offering diluted HCI's ownership of Exzeo, the amount of Exzeo's net income included in net income attributable to noncontrolling interests will increase in subsequent periods."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 2025 10-K Item 1A Risk Factors, with current rating acceptance in Item 1A and gross written premiums in the Q3 2026 8-K earnings release.",
-    "claim": "Industry cyclicality, competitive pricing pressure, and the absence of an A.M. Best rating (or a Demotech downgrade) could restrict business growth.",
+    "basis": "Balance-sheet figures are stated; the link to interest rates is inferred from the 10-K's general discussion.",
+    "claim": "Rising rates or investment losses could reduce the value of the fixed-maturity portfolio. Available-for-sale securities carry fair value of 1,241,444 against amortized cost of 1,295,000 (table in thousands), and accumulated other comprehensive loss is (38,586).",
     "facts": [
-     "P2",
-     "P6"
+     "F1",
+     "P3",
+     "F3"
     ],
     "quotes": [
-     "Mortgage companies may require homeowners to obtain property insurance from an insurance company with an acceptable A.M. Best rating, which none of our insurance subsidiaries currently have.",
+     "While a rising interest rate environment enhances the returns available on new available-for-sale fixed-maturity investments, it reduces the market value of existing available-for-sale fixed-maturity investments and thus the availability of gains on disposition."
+    ],
+    "support": "quote_not_found"
+   },
+   {
+    "basis": "Figures and covenant are stated in the filings; the liquidity-strain mechanism is inferred.",
+    "claim": "Cash has been redeployed and leverage capacity widened. Cash and cash equivalents fell from 1,210,126 to 743,527 (table in thousands) as securities purchases of 717,786 and stock repurchases of 80,010 outweighed operating cash flow. A new $300 million revolver carries a maximum consolidated debt-to-capital covenant of 35%.",
+    "facts": [
+     "F1",
+     "F3",
+     "P8"
+    ],
+    "quotes": [
+     "The Credit Agreement contains customary financial covenants including a maximum consolidated debt-to-capital ratio of 35%."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K risk factors.",
+    "claim": "The insurers rely on a Demotech rating, not an A.M. Best rating, to be accepted by mortgage companies. A downgrade or loss of that rating could cause policyholders to move.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
      "A downgrade or loss of our Demotech rating could result in a substantial loss of business in the event insureds move their business to insurers with a sufficient financial strength rating."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 2025 10-K Item 1 Business and Item 1A Risk Factors, with equity and earnings counter-evidence in the Q3 2026 10-Q financial statements.",
-    "claim": "Failure to maintain required risk-based capital, adverse regulatory rate or form rulings, or legal invalidation of policy exclusions could impair regulatory authority and increase losses.",
+    "basis": "Risk stated in the 10-K; recent growth rate stated in the earnings release. The slowdown is inferred.",
+    "claim": "Premium growth may slow or depend on opportunities outside the company's control. Gross premiums earned rose 5% in the third quarter of 2026, and the 10-K says historical revenue growth came primarily from policy assumptions and acquisitions.",
     "facts": [
-     "P1",
      "P2",
-     "F1",
+     "P6",
      "F2"
     ],
     "quotes": [
-     "Failure to maintain our risk-based capital at the required levels could adversely affect our ability to maintain regulatory authority to conduct our business.",
-     "Our failure to comply with certain provisions of applicable insurance laws and regulations could have a material, adverse effect on our business, results of operations or financial condition.",
-     "While our insurance product exclusions and limitations reduce the loss exposure to us and help eliminate known exposures to certain risks, it is possible that a court or regulatory authority could nullify or void an exclusion or legislation could be enacted modifying or barring the use of such endorsements and limitations in a way that would adversely affect our loss experience, which changes could have a material, adverse effect on our financial condition or results of operations."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 2025 10-K Item 1A Risk Factors, with combined ratio and pricing commentary in the Q3 2026 10-Q MD&A and 8-K earnings release.",
-    "claim": "Inaccurate risk pricing or limitations in underwriting risk-mitigation strategies could compress margins or reduce retention and sales volume.",
-    "facts": [
-     "P2",
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "In addition, we could underprice risks, which would negatively affect our profit margins.",
-     "We could also overprice risks, which could reduce our retention, sales volume and competitiveness."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 2025 10-K Item 1A Risk Factors and Item 7 MD&A, with current ownership and net income in the Q3 2026 10-Q MD&A and Income Statement.",
-    "claim": "HCI faces potential conflicts of interest with 83.6%-owned Exzeo, diluted economic participation in Exzeo's earnings, and uncertainty over achieving Exzeo's standalone public-company benefits.",
-    "facts": [
-     "P2",
-     "P3",
-     "P4",
-     "F2"
-    ],
-    "quotes": [
-     "Our interests may conflict with the interests of Exzeo and the interests of Exzeo\u2019s other stockholders.",
-     "We may not be able to achieve all of the anticipated strategic and financial benefits expected as a result of Exzeo being a standalone public company, or such benefits may be delayed or not occur at all.",
-     "We currently do not expect Exzeo to declare or pay any cash dividends, other than tax distributions and certain cash distributions related to the impact of taxes pursuant to our tax allocation agreement among us and our subsidiaries, including Exzeo."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 2025 10-K Item 7 MD&A and observed in the Q3 2026 10-Q financial statements and 8-K earnings release.",
-    "claim": "Rising interest rates reduce the fair value of HCI's expanded available-for-sale fixed-maturity portfolio ($1,241,444 fair value vs. $1,295,000 amortized cost, table in thousands).",
-    "facts": [
-     "P3",
-     "F1",
-     "F2",
-     "F3",
-     "P6"
-    ],
-    "quotes": [
-     "While a rising interest rate environment enhances the returns available on new investments, it reduces the market value of existing available-for-sale fixed-maturity investments and thus the availability of gains on disposition."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 10-K Item 1A Risk Factors.",
-    "claim": "HCI depends heavily on key senior executives and uninterrupted IT systems housed primarily in Tampa, Florida offices exposed to tropical storms.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Our operations are highly dependent on the efforts of our senior executive officers, particularly our Chief Executive Officer, Paresh Patel, as well as our Chief Operating Officer, Karin Coleman, our Chief Financial Officer, Mark Harmsworth, and the president of our real estate division, Anthony Saravanos.",
-     "The failure or disruption of these systems could interrupt our operations and result in a material, adverse effect on our business.",
-     "We conduct our business primarily from offices located in Tampa, Florida where tropical storms could damage our facilities or interrupt our power supply."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 2025 10-K Item 1A Risk Factors and Q3 2026 10-Q MD&A, with cash flow currency impact in the Q3 2026 10-Q Cash Flow Statement.",
-    "claim": "Foreign operations in India, Bermuda, and the Cayman Islands expose HCI to foreign tax, currency exchange, labor, and anti-corruption compliance risks.",
-    "facts": [
-     "P2",
-     "P4",
-     "F3"
-    ],
-    "quotes": [
-     "Our foreign operations, in countries such as India and Bermuda, expose us to additional risks including income tax risks, currency exchange rate fluctuations and risks related to other challenges caused by distance, language, and compliance with foreign labor laws and other complex foreign and U.S. laws and regulations that apply to our foreign operations.",
-     "In March 2026, Fortex Reinsurance SPC, Ltd. (\u201cFortex\u201d), our wholly-owned Cayman Islands domiciled captive reinsurance subsidiary, received its license to operate as a Class B insurer in the Cayman Islands."
+     "Our historical revenue growth was derived primarily through policy assumptions and acquisitions."
     ],
     "support": "supported"
    }
@@ -1659,167 +1257,86 @@
   "thesis_change": [],
   "unresolved_questions": [
    {
-    "basis": "Stated in [F1] footnotes [1] and [2] and [P4] Overview.",
-    "claim": "What portion of HCI's consolidated balance sheet assets and liabilities belongs to consolidated variable interest entities rather than HCI's stockholders?",
+    "basis": "inferred from the income statement and the 10-K MD&A; the split itself is not stated in the packet",
+    "claim": "How much of the rise in net income attributable to noncontrolling interests, to 23,467 for nine months from 11,046 (table in thousands), comes from Exzeo's dilution after its IPO rather than from the reciprocal exchanges?",
     "facts": [
-     "F1",
+     "F2",
+     "P3",
      "P4"
     ],
     "quotes": [
-     "See Note 12 for details of balances associated with consolidated variable interest entities.",
-     "Although we do not have any equity interest in the reciprocal insurance exchanges, we are required to consolidate them as their primary beneficiary."
+     "the amount of Exzeo's net income included in net income attributable to noncontrolling interests will increase in subsequent periods"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in [P4] Recent Events.",
-    "claim": "What will the final gross and net losses, claim counts, and reinsurance recoveries be for Hurricane Isaias relative to the preliminary $15.0 million consolidated pre-tax net loss estimate?",
+    "basis": "stated in the 10-Q for the estimate; its effect on Q4 is inferred as unknown",
+    "claim": "What is the full fourth-quarter 2026 loss picture from Hurricane Isaias (estimated at $15.0 million) and any other late-season events? The packet gives no reinsurance retention or Q4 result to compare it against.",
     "facts": [
      "P4"
     ],
     "quotes": [
-     "On October 9, 2026, Hurricane Isaias made landfall in Florida near Destin in the Florida Panhandle as a Category 2 storm.",
      "The consolidated pre-tax net loss, including loss adjustment expenses and expected reinsurance recoveries, due to Hurricane Isaias is estimated to be approximately $15.0 million."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in [F2] footnotes [5]-[8] and [P4] Overview.",
-    "claim": "What were the standalone revenues and pre-tax results of each reportable segment, and how large was the intercompany service fee recognition mismatch for the third quarter and nine months ended September 30, 2026?",
-    "facts": [
-     "F2",
-     "P4"
-    ],
-    "quotes": [
-     "Although both service fee expenses and revenue are fully eliminated on consolidation, they do not completely offset each other in this presentation due to the different methods of recognition.",
-     "Refer to Note 13 \u201cSegment Information\u201d to our unaudited consolidated financial statements under Item 1 of this Quarterly Report on Form 10-Q."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [P3] Recent Events, [P4] Overview, and [F3] Consolidated Statements of Cash Flows.",
-    "claim": "What transactions increased HCI's ownership of Exzeo from 82.5% to 83.6% and accounted for the (17,004) cash outflow (table in thousands) to repurchase noncontrolling interests?",
-    "facts": [
-     "F3",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "As of December 31, 2025, we owned approximately 82.5% of Exzeo's outstanding shares of common stock, inclusive of unvested restricted stock.",
-     "As of September 30, 2026, HCI Group, Inc. owned approximately 83.6% of Exzeo\u2019s outstanding shares of common stock, inclusive of unvested restricted stock.",
-     "Repurchase of noncontrolling interests | (17,004) | 0"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [F1] Consolidated Balance Sheets and [P3] Recent Events.",
-    "claim": "What entity or equity instrument caused redeemable noncontrolling interest on the balance sheet to rise from 3,359 to 8,362 (table in thousands) between December 31, 2025 and September 30, 2026?",
+    "basis": "inferred from the balance sheet and cash flow statement; the cause is not stated",
+    "claim": "What is behind the fixed-maturity portfolio's fair value of 1,241,444 against amortized cost of 1,295,000 (table in thousands), and the accumulated other comprehensive loss of (38,586)? Its duration, credit quality and any intent to sell are not given.",
     "facts": [
      "F1",
-     "P3"
+     "F3"
     ],
-    "quotes": [
-     "Redeemable noncontrolling interest (Note 16) | 8,362 | 3,359",
-     "Subsequent to the redemption, there are no other transactions impacting net income attributable to redeemable noncontrolling interests."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Stated in [P6] Consolidated Balance Sheets, [F1] Consolidated Balance Sheets, and [F3] Consolidated Statements of Cash Flows.",
-    "claim": "What are the credit ratings, maturity distribution, and unrealized loss details of the available-for-sale fixed-maturity portfolio after amortized cost expanded from $595,383 to $1,295,000 against a fair value of $1,241,444 (table in thousands)?",
-    "facts": [
-     "F1",
-     "F3",
-     "P6"
-    ],
-    "quotes": [
-     "Fixed-maturity securities, available-for-sale, at fair value (amortized cost: $1,295,000 and $595,383, respectively and allowance for credit losses: $0 and $0, respectively) | $1,241,444 | $597,329",
-     "Unrealized (loss) gain on investments in available-for-sale fixed-maturity securities, net of income taxes | (41,604) | 2,785"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [P4] Recent Events and [P6] Third Quarter 2026 Results.",
-    "claim": "What are the coverage limits, attachment points, and amount of risk retained through Fortex Reinsurance SPC, Ltd. under the new catastrophe reinsurance programs that began on June 1, 2026?",
-    "facts": [
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "The decrease was a result of lower costs associated with the company\u2019s new 2026-2027 catastrophe reinsurance programs, which began on June 1, 2026.",
-     "Fortex will allow us additional flexibility to selectively retain risk and reduce the cost of third-party reinsurance."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [F3] Consolidated Statements of Cash Flows.",
-    "claim": "What contracts gave rise to the (11,330) financing cash outflow (table in thousands) for deposit accounting assets during the nine months ended September 30, 2026?",
+    "basis": "stated as line items only; their nature is not explained in the packet",
+    "claim": "What are the 'deposit accounting assets' (payment of 11,330) and the repurchase of noncontrolling interests (17,004) in the nine-month financing cash flows, and are they recurring uses of cash?",
     "facts": [
      "F3"
     ],
     "quotes": [
-     "Payment for deposit accounting assets | (11,330) | 0"
+     "Payment for deposit accounting assets"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in [F1] Consolidated Balance Sheets.",
-    "claim": "What legal proceedings, regulatory matters, or off-balance-sheet commitments are disclosed under Commitments and contingencies as of September 30, 2026?",
+    "basis": "terms stated in the 8-K; purpose and intended use of the extra capacity are not stated",
+    "claim": "Why was a $300 million unsecured revolving credit facility replacing a $150 million secured one, with about $36 million repaid on closing, and does HCI plan to draw more? The packet does not say what the extra capacity is for.",
     "facts": [
+     "P8",
+     "P3",
      "F1"
     ],
     "quotes": [
-     "Commitments and contingencies (Note 19)"
+     "Proceeds of the Credit Facility may be used to refinance existing indebtedness and for general corporate purposes, subject to certain customary restrictions."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in [P6] Third Quarter 2026 Results and [F1] Consolidated Balance Sheets.",
-    "claim": "What was the exact dollar amount of favorable prior-year reserve development in the third quarter of 2026, and how much of the 549,607 liability for losses and loss adjustment expenses (table in thousands) relates to prior-year catastrophes?",
-    "facts": [
-     "F1",
-     "P6"
-    ],
-    "quotes": [
-     "Loss and loss adjustment expenses in the third quarter of 2026 included a small amount of favorable prior year development.",
-     "Losses and loss adjustment expenses | [2] | 549,607 | 576,495"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [F2] Consolidated Statements of Income and [P4] Results of Operations.",
-    "claim": "What underlying revenue items drove the increase in Other revenue from 3,440 to 11,132 (table in thousands) for the nine months ended September 30, 2026?",
+    "basis": "stated in the release for the cost reduction; the cause behind it is inferred as unknown",
+    "claim": "Did the lower reinsurance cost under the 2026-2027 program come from pricing, from a higher retention or lower coverage, or from both? The coverage terms are not in the packet.",
     "facts": [
      "F2",
-     "P4"
+     "P6",
+     "P2"
     ],
     "quotes": [
-     "Other | 2,979 | 429 | 11,132 | 3,440"
+     "lower costs associated with the company\u2019s new 2026-2027 catastrophe reinsurance programs"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in [F1] Consolidated Balance Sheets and [F2] Consolidated Statements of Income.",
-    "claim": "Why did quarterly interest expense increase from 1,019 to 1,460 (table in thousands) in the third quarter of 2026 when the revolving credit facility balance remained at 36,000 (table in thousands)?",
+    "basis": "balance sheet figures are stated; the reserve adequacy conclusion is not in the packet",
+    "claim": "How much of the loss reserve balance reflects prior-year development, and is reserve adequacy holding as the book grows? The loss liability fell to 549,607 from 576,495 (table in thousands) while unearned premiums rose.",
     "facts": [
      "F1",
-     "F2"
+     "P6",
+     "P2"
     ],
     "quotes": [
-     "Interest expense | 1,460 | 1,019 | 3,467 | 8,147",
-     "Revolving credit facility | 36,000 | 36,000"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in [P3] At-The-Market Facility; the Liquidity and Capital Resources section of [P4] is omitted.",
-    "claim": "What remaining availability exists under the $75.0 million at-the-market equity facility as of September 30, 2026?",
-    "facts": [
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "As of December 31, 2025, the remaining availability under the ATM Facility was $75.0 million."
+     "Loss and loss adjustment expenses in the third quarter of 2026 included a small amount of favorable prior year development."
     ],
     "support": "supported"
    }
@@ -1827,18 +1344,18 @@
  },
  "ticker": "HCI",
  "under_review": null,
- "upside": 0.2916839731426992,
+ "upside": 0.8032710351197923,
  "valuation": null,
- "value_base": 224.3398233090267,
- "value_bear": 147.8102656608741,
- "value_bull": 407.9377170958563,
+ "value_base": 313.9802735442304,
+ "value_bear": 170.50953332414906,
+ "value_bull": 648.8053055155693,
  "value_per_filed_share": {
-  "base": 224.3398233090267,
-  "bear": 147.8102656608741,
-  "bull": 407.9377170958563
+  "base": 313.9802735442304,
+  "bear": 170.50953332414906,
+  "bull": 648.8053055155693
  },
  "valued": true,
- "verdict": "WATCH",
+ "verdict": "BUY",
  "verdict_depends_on_rate": null,
- "verdict_reason": "expected return +12.9 points a year against the required return over 3 years; the two runs do not both reach BUY"
+ "verdict_reason": "expected return +28.3 points a year against the required return over 3 years"
 }
