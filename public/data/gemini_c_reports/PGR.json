@@ -1,233 +1,61 @@
 {
- "alpha_pts": -4.17241780642692,
+ "alpha_pts": 5.448545021925899,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
- "claims": 69,
- "claims_supported": 64,
- "date": "2026-11-17T19:26:43Z",
+ "based_on": {
+  "accepted": "2026-11-02T15:20:04.000Z",
+  "accepted_utc": "2026-11-02T20:20:04Z",
+  "accession": "0000080661-26-000379",
+  "decision_time": "2026-12-22T22:47:55Z",
+  "form": "10-Q",
+  "period": "2026-09-30"
+ },
+ "claims": 87,
+ "claims_supported": 73,
+ "date": "2026-12-22T22:47:55Z",
  "decided": {
   "flags": [
    "run 1000: base_year_not_representative",
-   "run 1000: confidence_low",
-   "run 1000: quotes_verified: 10 of 10",
+   "run 1000: quotes_verified: 11 of 11",
    "run 1000: preferred_balance_not_filed_taken_as_0:2025-12-31",
+   "run 1000: shares_at_the_interim: 588,100,000 to 580,662,175, 1,681,543,476 paid for it since the base year",
    "run 3000: base_year_not_representative",
    "run 3000: confidence_low",
-   "run 3000: quotes_verified: 10 of 10",
-   "run 3000: preferred_balance_not_filed_taken_as_0:2025-12-31"
+   "run 3000: quotes_verified: 13 of 13",
+   "run 3000: preferred_balance_not_filed_taken_as_0:2025-12-31",
+   "run 3000: shares_at_the_interim: 588,100,000 to 580,662,175, 1,681,543,476 paid for it since the base year"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "roe 0.2510, growth 0.0375, r 0.0936, F 10",
+  "old_defaults_inputs": "roe 0.2510, growth 0.0375, r 0.0783, F 10",
   "route": "financial",
-  "run_gap": 0.022128904775200426,
+  "run_gap": 0.02764027406919733,
   "runs": {
    "1000": {
-    "confidence": "low",
+    "confidence": "medium",
     "diagnostics": {
-     "equity_value": 101269426745.23766,
-     "implied_pb": 3.613112152624762,
-     "seam_ratio": 1.0393888888888894,
-     "tv_share": 0.39097832806519733
+     "equity_value": 141869628791.63556,
+     "implied_pb": 4.715587885500291,
+     "seam_ratio": 1.0435945945945948,
+     "tv_share": 0.5073111909375319
     },
     "flags": [
      "base_year_not_representative",
-     "confidence_low",
-     "quotes_verified: 10 of 10",
-     "preferred_balance_not_filed_taken_as_0:2025-12-31"
+     "quotes_verified: 11 of 11",
+     "preferred_balance_not_filed_taken_as_0:2025-12-31",
+     "shares_at_the_interim: 588,100,000 to 580,662,175, 1,681,543,476 paid for it since the base year"
     ],
     "inputs": {
      "book_growth": [
       -0.01,
-      0.08,
       0.07,
       0.06,
-      0.06
-     ],
-     "fade_years": 10,
-     "long_run_roe": 0.18,
-     "roe": [
-      0.37,
-      0.31,
-      0.28,
-      0.26,
-      0.24
-     ],
-     "terminal_growth": 0.035
-    },
-    "old_defaults_inputs": "roe 0.2510, growth 0.0375, r 0.0936, F 10",
-    "prior_read_claims": {
-     "dropped_unsupported": 5,
-     "kept": 64
-    },
-    "ranges": {
-     "book_growth_y3": [
-      0.03,
-      0.1
-     ],
-     "long_run_roe": [
-      0.14,
-      0.23
-     ],
-     "terminal_growth": [
-      0.03,
-      0.04
-     ]
-    },
-    "reasons": {
-     "book_growth": {
-      "quotes": [
-       {
-        "id": "F1",
-        "quote": "Dividends payable on common shares | 58 | 7,972 | 59"
-       },
-       {
-        "id": "F1",
-        "quote": "Total accumulated other comprehensive income (loss) | (2,744) | 103 | 189"
-       },
-       {
-        "id": "P3",
-        "quote": "These increases were partially offset by the repurchase of 7.7 million of our common shares at a total cost of $1.6 billion."
-       }
-      ],
-      "quotes_given": 3,
-      "why": "Year 1 is about flat. Accumulated other comprehensive income swung from +103 to -2,744, and the variable dividend (7,972 accrued at the end of 2025) plus buybacks absorb most earnings. Later years grow about 6-8%, which is roughly 25% retention of a 25-30% ROE with some AOCI recovery. This is well below the 18-29% growth of 2023-2025."
-     },
-     "fade_years": {
-      "quotes": [
-       {
-        "id": "P4",
-        "quote": "Debt-to-total capital ratio | 19.6%"
-       }
-      ],
-      "quotes_given": 1,
-      "why": "Competitive advantages from pricing models, scale and brand should erode gradually rather than abruptly. A 10-year fade is a middle choice given the 2022 cyclical trough and the current peak margins. Capital is ample (debt-to-capital of 19.6%), so nothing forces a faster move."
-     },
-     "long_run_roe": {
-      "quotes": [
-       {
-        "id": "REC",
-        "quote": "Return on opening common equity over the years above: min 0.0392, p25 0.2009, median 0.2510, p75 0.4278, max 0.4419, last 0.4419."
-       },
-       {
-        "id": "P3",
-        "quote": "aggregate rate decreases taken over the last 12 months in response to increased"
-       }
-      ],
-      "quotes_given": 2,
-      "why": "Auto insurance is mature and competitive. Pricing power is eroding and personal auto retention is falling, so excess margins should compete away. Strong scale and pricing sophistication keep ROE above the 0.0936 cost of equity, and the filed median of 0.2510 is a mid-cycle reference. I use 0.18 with a wide range because the evidence cannot pin the long-run margin."
-     },
-     "roe": {
-      "quotes": [
-       {
-        "id": "P3",
-        "quote": "producing a companywide underwriting profit margin of 11.3%"
-       },
-       {
-        "id": "P3",
-        "quote": "The increase in the loss and LAE ratio was primarily due to higher severity."
-       },
-       {
-        "id": "P4",
-        "quote": "Net income | 34.4%"
-       }
-      ],
-      "quotes_given": 3,
-      "why": "2026 income should be about 11 billion on opening equity of 30.3 billion, which gives about 0.37. Trailing ROE is already 34.4%. Management says rates are being cut for competition, severity is rising and retention is weakening, so I let margins and ROE fade toward 0.24 by year 5. Equity is not rebuilt quickly because of heavy payouts, which keeps ROE above the filed median of 0.2510."
-     },
-     "terminal_growth": {
-      "quotes": [
-       {
-        "id": "P3",
-        "quote": "both the trailing 3-month and 12-month total personal auto policy life expectancy decreased 9% year over year"
-       }
-      ],
-      "quotes_given": 1,
-      "why": "Policies in force are growing 6% but premium per policy is falling. Over the long run, growth of a mature, large-share insurer should sit near nominal GDP, so I stay close to the 0.0375 anchor, slightly below it."
-     }
-    },
-    "risks": [
-     {
-      "bear_value": 0.2,
-      "input_hit": "roe",
-      "risk": "Severity inflation and price competition compress auto margins faster than assumed, so ROE falls toward the 2022 level."
-     },
-     {
-      "bear_value": 0.13,
-      "input_hit": "long_run_roe",
-      "risk": "Long-run competitive erosion leaves ROE only modestly above the cost of equity."
-     },
-     {
-      "bear_value": 0.02,
-      "input_hit": "book_growth",
-      "risk": "Larger variable dividends and buybacks, or further unrealized bond losses, keep equity growth near zero."
-     }
-    ],
-    "route": "financial",
-    "scenarios": {
-     "bear": {
-      "book_growth": [
-       -0.05000000000000001,
-       0.039999999999999994,
-       0.03,
-       0.01999999999999999,
-       0.01999999999999999
-      ],
-      "long_run_roe": 0.14,
-      "terminal_growth": 0.03
-     },
-     "bull": {
-      "book_growth": [
-       0.019999999999999997,
-       0.11,
-       0.1,
-       0.09,
-       0.09
-      ],
-      "long_run_roe": 0.23,
-      "terminal_growth": 0.04
-     }
-    },
-    "situation": {
-     "base_year_representative": "no",
-     "capital_constrained": "no",
-     "institution": "insurer",
-     "roe_position": "Return on equity is far above its history because auto underwriting margins are very high (YTD combined ratio 87.5 against a 96 goal), and the large annual variable dividend keeps common equity low. The 2022 trough of 0.0392 shows how cyclical it is. Rate cuts, higher severity and falling retention point to margins coming down from here. Fixed-maturity mark-to-market losses (AOCI of -2,744) depress equity but not net income.",
-     "unclear_note": "",
-     "why": "Progressive paid 8,088 of dividends in nine months and bought back 1.5 billion of shares while still reporting underwriting profit well above goal and a 19.6% debt-to-capital ratio. Payout policy, not regulatory capital, sets how fast book equity grows. Year 1 is FY2026: the 7,972 dividend was already accrued at the end of 2025, and the 2026 variable dividend plus the AOCI loss should hold equity roughly flat. Base-year ROE of 0.4419 is a peak-margin year, so I fade it toward a mid-cycle level."
-    },
-    "value_at_old_defaults": 212.30044861076667,
-    "values": {
-     "base": 186.2955276382259,
-     "bear": 139.0612567078526,
-     "bull": 267.198071589408
-    }
-   },
-   "3000": {
-    "confidence": "low",
-    "diagnostics": {
-     "equity_value": 103535480894.56512,
-     "implied_pb": 3.6939609146705665,
-     "seam_ratio": 1.0361842105263168,
-     "tv_share": 0.3896825043979499
-    },
-    "flags": [
-     "base_year_not_representative",
-     "confidence_low",
-     "quotes_verified: 10 of 10",
-     "preferred_balance_not_filed_taken_as_0:2025-12-31"
-    ],
-    "inputs": {
-     "book_growth": [
-      -0.03,
-      0.05,
       0.06,
-      0.06,
-      0.05
+      0.055
      ],
      "fade_years": 10,
      "long_run_roe": 0.2,
      "roe": [
-      0.37,
+      0.36,
       0.33,
       0.29,
       0.26,
@@ -235,14 +63,14 @@
      ],
      "terminal_growth": 0.035
     },
-    "old_defaults_inputs": "roe 0.2510, growth 0.0375, r 0.0936, F 10",
+    "old_defaults_inputs": "roe 0.2510, growth 0.0375, r 0.0783, F 10",
     "prior_read_claims": {
-     "dropped_unsupported": 5,
-     "kept": 64
+     "dropped_unsupported": 14,
+     "kept": 73
     },
     "ranges": {
      "book_growth_y3": [
-      0.02,
+      0.03,
       0.1
      ],
      "long_run_roe": [
@@ -251,7 +79,7 @@
      ],
      "terminal_growth": [
       0.03,
-      0.045
+      0.04
      ]
     },
     "reasons": {
@@ -271,17 +99,17 @@
        }
       ],
       "quotes_given": 3,
-      "why": "Year 1 is probably slightly negative because the 2026 annual variable dividend will be accrued in Q4, as 7,972 was at the end of 2025, and September equity of 34,485 is already well above the year-end 2025 level of 30,323. After that, high payouts and buybacks keep growth well below the return on equity. Growth is set by payout, not by capital limits."
+      "why": "The annual variable dividend is accrued at year-end (payable was 7,972 at Dec 2025 versus 58 now). Year-end 2026 equity should therefore fall back to about $30bn despite $34.5bn at September, so year 1 is about flat. Afterwards, retention of roughly 25-30% of earnings plus buybacks gives mid-single-digit growth, in line with premium growth of about 4-5%."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P4",
-        "quote": "Debt-to-total capital ratio | 19.6%"
+        "id": "P3",
+        "quote": "due to aggregate rate decreases taken over the last 12 months in response to increased"
        }
       ],
       "quotes_given": 1,
-      "why": "Margin normalisation through rate competition and shorter customer lives should take about a decade, not an instant reset."
+      "why": "Competitive pressure on margins appears to be gradual: rates are already falling and advertising is rising. A ten-year fade lets ROE move from the mid-20s to about 20%."
      },
      "long_run_roe": {
       "quotes": [
@@ -291,66 +119,264 @@
        },
        {
         "id": "P3",
+        "quote": "both the trailing 3-month and 12-month total personal auto policy life expectancy decreased 9% year over year"
+       },
+       {
+        "id": "P3",
         "quote": "producing a companywide underwriting profit margin of 11.3%"
        }
       ],
-      "quotes_given": 2,
-      "why": "Progressive's record shows a very strong average but a deep trough in 2022. The industry is mature and competitive, and margins above the 4% goal are being competed away. I fade to a through-the-cycle return of about 20%, well above the 9.36% cost of equity, which reflects its pricing and cost edge."
+      "quotes_given": 3,
+      "why": "The company has a durable cost and brand edge, with 6% policy growth and a number-two auto share. It also operates in a mature, competitive industry with falling retention, so the underwriting margin should drift toward its 4% target plus a premium. That implies a long-run ROE of about 20%, still far above the cost of equity of 7.8%."
      },
      "roe": {
       "quotes": [
        {
-        "id": "F2",
-        "quote": "Net income | 2,542.0 | 2,615.0 | 8,671.0 | 8,357.0"
+        "id": "REC",
+        "quote": "Return on opening common equity over the years above: min 0.0392, p25 0.2009, median 0.2510, p75 0.4278, max 0.4419, last 0.4419."
+       },
+       {
+        "id": "P6",
+        "quote": "Combined ratio | 90.8 | 87.1 | 3.7 | pts."
        },
        {
         "id": "P3",
-        "quote": "aggregate rate decreases taken over the last 12 months in response to increased"
-       },
-       {
-        "id": "REC",
-        "quote": "Return on opening common equity over the years above: min 0.0392, p25 0.2009, median 0.2510, p75 0.4278, max 0.4419, last 0.4419."
+        "quote": "The increase in the loss and LAE ratio was primarily due to higher severity."
        }
       ],
       "quotes_given": 3,
-      "why": "Nine-month net income of 8,671 implies roughly 11,000-11,500 for 2026 on opening equity of 30,323, about 37%. The loss ratio is rising on severity and rates are being cut under competition, so I fade the return from the 2025 peak toward the mid-20s by year 5."
+      "why": "2025 ROE of 0.4419 is the peak of a series that was 0.0392 in 2022. Year-to-date 2026 net income is on pace for about $11bn on a $30.3bn opening base, so about 36%. After that, rate cuts, higher severity and the higher November combined ratio point to a fade toward the mid-20s."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "P3",
-        "quote": "both the trailing 3-month and 12-month total personal auto policy life expectancy decreased 9% year over year."
+        "quote": "Policies in force increased 6%, or by 2.4 million policies"
        }
       ],
       "quotes_given": 1,
-      "why": "Long-run growth of equity should be near nominal economic growth. Policies in force are growing 6%, but retention is weakening and competition is rising, so growth should settle around the anchor."
+      "why": "Long-run growth is anchored near nominal GDP, a little below the 3.75% anchor. Policy growth is about 6% now but should slow in a mature market."
      }
     },
     "risks": [
      {
-      "bear_value": 0.14,
+      "bear_value": 0.13,
       "input_hit": "long_run_roe",
-      "risk": "The auto underwriting cycle turns: severity keeps rising while rates are cut, as in 2022, and the long-run return falls toward the low teens."
+      "risk": "Soft-market price war plus continued severity inflation pushes the combined ratio to the mid-90s and ROE well below plan"
      },
      {
-      "bear_value": 0.18,
-      "input_hit": "roe",
-      "risk": "Catastrophe losses as property exposure restrictions are lifted, or a reserve shortfall, cut returns in years 2-5."
-     },
-     {
-      "bear_value": 0.01,
+      "bear_value": 0.02,
       "input_hit": "book_growth",
-      "risk": "Mark-to-market losses on the 3.6-year-duration bond portfolio, or larger buybacks and dividends, keep common equity flat or falling."
+      "risk": "A severe catastrophe season or adverse reserve development hits earnings, and the Fetch deal and buybacks further reduce retained capital"
+     },
+     {
+      "bear_value": 0.025,
+      "input_hit": "terminal_growth",
+      "risk": "Fixed-income valuation losses and weak growth reduce long-run equity growth"
      }
     ],
     "route": "financial",
     "scenarios": {
      "bear": {
       "book_growth": [
-       -0.06999999999999999,
+       -0.04,
+       0.04000000000000001,
+       0.03,
+       0.03,
+       0.025
+      ],
+      "long_run_roe": 0.15,
+      "terminal_growth": 0.03
+     },
+     "bull": {
+      "book_growth": [
+       0.030000000000000006,
+       0.11000000000000001,
+       0.1,
+       0.1,
+       0.095
+      ],
+      "long_run_roe": 0.25,
+      "terminal_growth": 0.04
+     }
+    },
+    "situation": {
+     "base_year_representative": "no",
+     "capital_constrained": "no",
+     "debt_note": "Debt-to-capital is 19.6%.",
+     "institution": "insurer",
+     "roe_position": "Return on equity is very high because underwriting is far above the 4% goal (Q3 margin 11.3%, nine-month combined ratio 87.5), investment income is growing, and the large year-end variable dividend keeps the common equity base small. The base-year 44% is a peak. Margins are now narrowing: severity is rising, rate cuts are lowering premium per policy, and retention is weakening. 2026 is tracking about 36%, and further mean reversion is expected.",
+     "why": "Progressive paid $8.1bn of dividends and $1.5bn of buybacks in nine months while also issuing $1.5bn of debt. That shows capital is not binding, and growth is set by the payout choice and the premium-to-surplus ratio. The big dividend is accrued at year-end, so book equity is roughly flat in 2026 and then grows mid-single digits. Underwriting margins above target will fade under competition, so ROE should drift toward a still-high long-run level well above the cost of equity."
+    },
+    "value_at_old_defaults": 277.286259233224,
+    "values": {
+     "base": 246.25466856356766,
+     "bear": 164.50232931616605,
+     "bull": 415.14506381116365
+    }
+   },
+   "3000": {
+    "confidence": "low",
+    "diagnostics": {
+     "equity_value": 138247624325.96338,
+     "implied_pb": 4.5870245074499625,
+     "seam_ratio": 1.0361842105263155,
+     "tv_share": 0.5026573923200577
+    },
+    "flags": [
+     "base_year_not_representative",
+     "confidence_low",
+     "quotes_verified: 13 of 13",
+     "preferred_balance_not_filed_taken_as_0:2025-12-31",
+     "shares_at_the_interim: 588,100,000 to 580,662,175, 1,681,543,476 paid for it since the base year"
+    ],
+    "inputs": {
+     "book_growth": [
+      0.0,
+      0.06,
+      0.06,
+      0.05,
+      0.05
+     ],
+     "fade_years": 10,
+     "long_run_roe": 0.2,
+     "roe": [
+      0.35,
+      0.31,
+      0.28,
+      0.26,
+      0.24
+     ],
+     "terminal_growth": 0.035
+    },
+    "old_defaults_inputs": "roe 0.2510, growth 0.0375, r 0.0783, F 10",
+    "prior_read_claims": {
+     "dropped_unsupported": 14,
+     "kept": 73
+    },
+    "ranges": {
+     "book_growth_y3": [
+      0.02,
+      0.09
+     ],
+     "long_run_roe": [
+      0.15,
+      0.25
+     ],
+     "terminal_growth": [
+      0.03,
+      0.04
+     ]
+    },
+    "reasons": {
+     "book_growth": {
+      "quotes": [
+       {
+        "id": "F3",
+        "quote": "Dividends paid to common shareholders | (8,088) | (2,812)"
+       },
+       {
+        "id": "F1",
+        "quote": "Dividends payable on common shares | 58 | 7,972 | 59"
+       },
+       {
+        "id": "P3",
+        "quote": "the repurchase of 7.7 million of our common shares at a total cost of $1.6 billion"
+       }
+      ],
+      "quotes_given": 3,
+      "why": "The large annual dividend (7,972 payable at year-end 2025, 8,088 paid in 2026) means equity does not compound; year-1 growth is near zero, depending on the year-end 2026 dividend, which is not in the evidence. Later growth tracks premium and policy growth of about 5-6%, with some drag from buybacks and AOCI swings. Policy growth continues but is slowing."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "P3",
+        "quote": "both the trailing 3-month and 12-month total personal auto policy life expectancy decreased 9% year over year"
+       }
+      ],
+      "quotes_given": 1,
+      "why": "Moving from 24% ROE in year 5 to a 20% long-run level takes some years in a competitive, mature market where retention is falling. I use 10 years."
+     },
+     "long_run_roe": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Cost of equity r 0.0783; long-run nominal growth anchor g_anchor 0.0375."
+       },
+       {
+        "id": "P3",
+        "quote": "aggregate rate decreases taken over the last 12 months"
+       },
+       {
+        "id": "P3",
+        "quote": "both the trailing 3-month and 12-month total personal auto policy life expectancy decreased 9% year over year"
+       }
+      ],
+      "quotes_given": 3,
+      "why": "Progressive has scale, brand and low-cost direct distribution, and it pays out excess capital, so long-run ROE should stay well above the 7.83% cost of equity. Competition, shopping and rate cuts should pull it down toward a mid-cycle level of about 20%. The filed record's own median is 0.2510 and its 2022 trough was 0.0392, so the range is wide."
+     },
+     "roe": {
+      "quotes": [
+       {
+        "id": "P3",
+        "quote": "producing a companywide underwriting profit margin of 11.3%"
+       },
+       {
+        "id": "P4",
+        "quote": "Net income | 34.4%"
+       },
+       {
+        "id": "P3",
+        "quote": "a 3.7 point increase in the loss and loss adjustment expense (LAE) ratio"
+       },
+       {
+        "id": "P6",
+        "quote": "Combined ratio | 90.8 | 87.1 | 3.7 | pts."
+       }
+      ],
+      "quotes_given": 4,
+      "why": "2026 ROE is about 0.35 on opening equity of 30.3 billion, from 8.7 billion of 9-month income and a similar Q4. After that margins normalize toward but stay above the 4% target, because severity is rising, rates are falling and retention is weakening. Return on equity therefore fades gradually from the exceptional base-year level."
+     },
+     "terminal_growth": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Cost of equity r 0.0783; long-run nominal growth anchor g_anchor 0.0375."
+       },
+       {
+        "id": "P5",
+        "quote": "approximately $1.2 billion in cash"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "The long-run nominal growth anchor is 0.0375. Progressive is the number two US auto insurer in a mature industry, and the pending Fetch pet acquisition adds only a small product line, so I set growth near the anchor."
+     }
+    },
+    "risks": [
+     {
+      "bear_value": 0.12,
+      "input_hit": "long_run_roe",
+      "risk": "Claim severity keeps rising while rates are cut, and competition pushes the combined ratio toward 95-100, which would take long-run ROE down to the level of the 2022 trough."
+     },
+     {
+      "bear_value": 0.0,
+      "input_hit": "book_growth",
+      "risk": "Fixed-income yields rise further, adding to unrealized losses (AOCI already (2,744)), and a catastrophe or reserve shortfall reduces equity. Book growth would then be lower and income hit."
+     },
+     {
+      "bear_value": 0.025,
+      "input_hit": "terminal_growth",
+      "risk": "Retention declines and premium per policy keeps falling, so growth fades toward inflation."
+     }
+    ],
+    "route": "financial",
+    "scenarios": {
+     "bear": {
+      "book_growth": [
+       -0.039999999999999994,
+       0.020000000000000004,
+       0.020000000000000004,
        0.010000000000000009,
-       0.020000000000000004,
-       0.020000000000000004,
        0.010000000000000009
       ],
       "long_run_roe": 0.15,
@@ -358,47 +384,46 @@
      },
      "bull": {
       "book_growth": [
-       0.010000000000000009,
-       0.09000000000000001,
-       0.1,
-       0.1,
-       0.09000000000000001
+       0.03,
+       0.09,
+       0.09,
+       0.08,
+       0.08
       ],
       "long_run_roe": 0.25,
-      "terminal_growth": 0.045
+      "terminal_growth": 0.04
      }
     },
     "situation": {
      "base_year_representative": "no",
      "capital_constrained": "no",
      "institution": "insurer",
-     "roe_position": "Return on equity is very high at present. Underwriting margins run well above the company's 4% goal, auto severity and rate trends have been favourable, and the book is small because most earnings are paid out through a large annual variable dividend. 2022 shows how low it can fall (3.9%) when loss costs outrun pricing. Margins are now narrowing: rates are being cut to defend growth, retention is falling, loss severity is rising and advertising spend is up, so I expect the return to fade toward a mid-cycle level.",
-     "why": "The 2025 return of 44% is a peak, helped by a low opening equity base and a very strong underwriting year, so it is not a base to extend. Growth in book equity is set by payout choices, not by regulatory capital. The company pays out most earnings through the annual variable dividend ($7,972 accrued at year-end 2025) and buys back shares, and its debt-to-capital ratio is 19.6%. Year-end 2026 equity will probably fall below the September level once the 2026 annual dividend is accrued, so year-1 growth is about zero or slightly negative."
+     "roe_position": "Return on equity is very high (0.4419 in 2025; 34.4% trailing 12 months) because underwriting margins are far above the 4% goal (Q3 margin 11.3%, 9-month combined ratio 87.5) and because large variable dividends keep common equity small. The 2025 base-year figure is boosted by unusually strong margins and by opening equity of only 25.6 billion. Margins are now compressing: Q3 loss ratio up 3.7 points on severity, personal auto rate cuts, and November combined ratio 90.8 vs 87.1. 2026 net income is on pace for about 10.5 to 11 billion, so year-1 ROE is about 0.35. It should fade as competition and severity erode margins, though it stays well above the 7.83% cost of equity.",
+     "why": "Insurance subsidiaries need statutory capital, but Progressive has paid out most excess capital through the variable dividend (8,088 paid in 2026) and has also bought back stock and added debt, so payout policy rather than regulatory capital sets book growth. Debt-to-capital is a moderate 19.6%. Equity grows roughly in line with premiums (about 5-6%) after the annual dividend; year-1 growth is about flat because the year-end dividend sweeps out most of the year's earnings. The dividend size is not in the evidence, so year-1 growth is highly uncertain."
     },
-    "value_at_old_defaults": 212.30044861076667,
+    "value_at_old_defaults": 277.286259233224,
     "values": {
-     "base": 190.46416734493386,
-     "bear": 139.2293017124444,
-     "bull": 299.3095676000015
+     "base": 239.54090713658974,
+     "bear": 153.84962577791742,
+     "bull": 377.33020992761055
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": 212.30044861076667,
-  "value_at_old_defaults_quoted": 212.30044861076667,
-  "version": "decided.fin.v1 2026-11-18 WO_NC9b"
+  "value_at_old_defaults": 277.286259233224,
+  "value_at_old_defaults_quoted": 277.286259233224,
+  "version": "decided.fin.v4 2026-12-23 audit"
  },
- "equity_value": 110786188309.79813,
+ "equity_value": 141041557795.71527,
  "family": "financial",
  "far_from_price": false,
- "filed_shares": 588100000.0,
+ "filed_shares": 580662175.0,
  "flags": [
-  "Progressive issued $1.5 billion of senior notes in the first quarter of 2026, which raised its debt and total capital.",
-  "In the first nine months of 2026 Progressive repurchased 7.7 million common shares at a total cost of $1.6 billion.",
-  "Progressive paid its annual variable common share dividend in 2026. Cash dividends paid in the nine months were 8,088 (table in millions), against 2,812 a year earlier."
+  "Progressive announced a definitive agreement to acquire Fetch Pet Insurance from Warburg Pincus for approximately $1.2 billion in cash. Closing is subject to customary conditions, including required regulatory approvals.",
+  "Progressive issued $1.5 billion of senior notes in the first quarter of 2026. This was one of the main drivers of the increase in total capital from year-end 2025."
  ],
  "in_code_book": false,
- "ke": 0.09360305732783658,
+ "ke": 0.07832070234716138,
  "market_cap_at_publish": 129615391530,
  "model": "claude-sonnet-5-5",
  "news": [
@@ -459,19 +484,26 @@
  "price_at_publish": 224.52,
  "qwen_book": null,
  "rate_band_verdicts": null,
- "screener_commit": "c11d60fc02dd794e7de6a1f1d58b97de3498a8a4",
+ "reading": {
+  "date": "2026-12-22T22:47:55Z",
+  "model": "claude-sonnet-5-5 via the Claude Code command line",
+  "reused": false,
+  "run_dir": "cache/m3m_sonnet/runs/PGR_20261222T224755Z_ea3b96fde10a_1"
+ },
+ "release_truncated": [],
+ "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
  "seed_base": {
-  "1000": 186.2955276382259,
-  "3000": 190.46416734493386
+  "1000": 246.25466856356766,
+  "3000": 239.54090713658974
  },
  "seeds_agree": true,
  "share_unit_note": null,
- "source": "valuation inputs decided by claude-sonnet-5-5 (new valuation method; inputs recovered 2026-11-19)",
+ "source": "on request (method_changed)",
  "tasks": {
   "business_model": [
    {
-    "basis": "stated in the 10-K Item 1 text",
-    "claim": "Progressive is a property-casualty insurance holding company. Its insurance subsidiaries sell personal and commercial auto, personal residential property, and motorcycle, watercraft and other recreational-vehicle cover. It also sells small-business liability and commercial property, and workers' compensation mainly for the transportation industry.",
+    "basis": "stated in the 10-K Item 1 business description",
+    "claim": "Progressive is an insurance holding company whose insurance subsidiaries sell personal and commercial auto insurance, personal residential property insurance, and cover for motorcycles, watercraft and other recreational vehicles. They also sell small-business general liability and commercial property, and workers' compensation mainly for transportation. Customers are consumers and small businesses across the United States.",
     "facts": [
      "P1"
     ],
@@ -481,165 +513,21 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items",
-    "claim": "There are two operating segments, Personal Lines and Commercial Lines. Personal Lines was 87% of total net premiums written in 2025 and Commercial Lines was 13%. In the third quarter 2026 Personal Lines was 89% of companywide net premiums written.",
+    "basis": "stated in the 10-K Item 1 and the 10-Q MD&A",
+    "claim": "There are two operating segments, Personal Lines and Commercial Lines. In the latest 10-K year Personal Lines was 87% of total net premiums written and Commercial Lines was 13%. In the third quarter Personal Lines was 89% of companywide net premiums written.",
     "facts": [
      "P1",
      "P3"
     ],
     "quotes": [
      "The Personal Lines segment accounted for 87% of our total net premiums written in 2025, 85% in 2024, and 84% in 2023.",
-     "The Commercial Lines business accounted for 13% of our total net premiums written in 2025, 15% in 2024, and 16% in 2023.",
-     "Personal Lines represented 89% of companywide net premiums written during the third quarter 2026"
+     "The Commercial Lines business accounted for 13% of our total net premiums written in 2025, 15% in 2024, and 16% in 2023."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-K Item 1 text",
-    "claim": "Customers are individual consumers (personal vehicles, homeowners and renters) and business owners, mostly small businesses (commercial auto, business owners' policies, workers' compensation). Personal products are sold through independent agents and brokers and directly online or by phone. In 2025 the direct channel was 57% of personal vehicle net premiums written and the agency channel was 43%.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "The agency personal vehicle business includes business written by our network of more than 40,000 independent insurance agencies located throughout the U.S., as well as brokerages in New York and California."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the income statement. The mechanism is inferred from the line items and from P1's description of service revenues.",
-    "claim": "Revenue comes mostly from premiums earned. In the nine-month income statement, net premiums earned were 64,410.0 of total revenues of 68,989.0 (table in millions). The rest was investment income of 2,931.0, fees and other revenues of 913.0, service revenues of 421.0 and net realized securities gains.",
-    "facts": [
-     "F2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 10-Q MD&A",
-    "claim": "Premium growth is driven by policies sold, retention, business mix and premium per policy. In the third quarter, net premiums written were $22.3 billion, up 4%, and policies in force rose 6%. Falling average premium per policy partly offset the volume growth. Aggregate personal auto rate decreases over the prior 12 months contributed to it.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Changes in net premiums written are a function of new business applications (i.e., policies sold), retention, business mix, and premium per policy.",
-     "Policies in force increased 6%, or by 2.4 million policies, compared to September 30, 2025"
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "stated in the MD&A. The attribution is management's belief.",
-    "claim": "Retention is a key volume driver and weakened. Both the trailing 3-month and 12-month personal auto policy life expectancy fell 9% year over year, which management attributes mainly to more shopping and competition.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "both the trailing 3-month and 12-month total personal auto policy life expectancy decreased 9% year over year."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the statements and MD&A. The cost drivers are listed in P2.",
-    "claim": "The largest cost is claims. Losses and loss adjustment expenses were 43,303.0 of total expenses of 57,978.0 for the nine months (table in millions). In the third quarter the loss and LAE ratio rose 3.7 points, primarily on higher severity.",
-    "facts": [
-     "F2",
-     "P3"
-    ],
-    "quotes": [
-     "The increase in the loss and LAE ratio was primarily due to higher severity."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 10-Q MD&A",
-    "claim": "Selling costs are a second lever. Third-quarter advertising expense was $1.6 billion, 18% higher than a year earlier. It added 0.8 points to the underwriting expense ratio, net of premium growth. Management says it will keep spending while spend stays efficient and the profitability goal remains on track.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "During the third quarter 2026, advertising expense was $1.6 billion, or 18% higher than the third quarter last year."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items",
-    "claim": "Management steers the business by underwriting profit margin against a 4% calendar-year goal. The third-quarter companywide margin was 11.3%. The 8-K release shows a third-quarter combined ratio of 88.7 against 89.5 a year earlier.",
-    "facts": [
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "producing a companywide underwriting profit margin of 11.3%."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items",
-    "claim": "Personal property is a smaller, catastrophe-exposed business. Its third-quarter underwriting margin was 27.2%, helped by low catastrophe losses, prior rate increases and lower frequency. Property policies in force were flat year over year in the 8-K release.",
-    "facts": [
-     "P3",
-     "P1",
-     "P4"
-    ],
-    "quotes": [
-     "As a property insurer, we have exposure to losses from catastrophes, including hurricanes, and other severe weather events.",
-     "The strong underwriting profit margin in personal property was primarily driven by a low level of incurred catastrophe losses, prior period rate increases, and lower loss frequency"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 8-K reinsurance report",
-    "claim": "Catastrophe reinsurance is used to limit volatility in the property business. The company says it does not reinsure personal auto outside regulated programs.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "The Property Catastrophe Reinsurance Program provides excess of loss protection for personal property (Property) and for certain business owners property (BOP) business",
-     "Progressive does not reinsure its personal auto business outside of the regulated programs discussed in our Annual Report on Form 10-K filed with the SEC for the year ended December 31, 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 10-Q MD&A",
-    "claim": "Commercial Lines is growing faster but with a lower margin. Third-quarter net premiums written rose 9% and the underwriting margin was 7.4%, down from 10.8%. The growth came from core commercial auto, helped by targeted rate decreases and more advertising and agent incentives.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Total Commercial Lines generated an underwriting profit margin of 7.4%, compared to 10.8% in the same period last year"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "balances and yield are stated. The float mechanism is inferred from the balance sheet and the MD&A liquidity sentence.",
-    "claim": "Premiums are collected before claims are paid, so the company holds a large investment portfolio. Loss and LAE reserves were 46,786 and unearned premiums were 27,873, against total investments of 99,197 (table in millions). Nine-month net cash from operations was 12,492 (table in millions). The portfolio yielded a pretax book yield of 4.3% in the third quarter.",
-    "facts": [
-     "F1",
-     "F3",
-     "P3"
-    ],
-    "quotes": [
-     "Progressive\u2019s insurance operations generate liquidity by collecting and investing premiums",
-     "Our recurring investment income generated a pretax book yield of 4.3% in the third quarter 2026, compared to 4.2% in the same period last year."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the statement and MD&A",
-    "claim": "Investment valuation swings move reported comprehensive income more than net income. In the third quarter, net income was 2,542.0 but comprehensive income was 645.0 (table in millions). Management says the decline was driven mainly by net unrealized losses on fixed-maturity securities.",
-    "facts": [
-     "F2",
-     "P3"
-    ],
-    "quotes": [
-     "The decrease in total comprehensive income was primarily driven by net unrealized losses on our fixed-maturity securities in the current period, compared to net unrealized gains during the third quarter last year."
-    ],
-    "support": "supported"
-   }
-  ],
-  "competitive_position": [
-   {
-    "basis": "Stated in the cited item",
-    "claim": "Progressive describes itself as second in the U.S. private passenger auto market, on the premiums-written data its 10-K cites.",
+    "basis": "stated in the 10-K Item 1 (latest 10-K year percentages)",
+    "claim": "Personal auto is the core product. Personal vehicle products were 96% of Personal Lines net premiums written, and personal auto was 95% of personal vehicle premiums. Progressive says it ranks second in the U.S. private passenger auto market. Personal property was only 4% of Personal Lines premiums.",
     "facts": [
      "P1"
     ],
@@ -649,53 +537,53 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the cited item",
-    "claim": "Progressive describes itself as the leading U.S. commercial auto writer.",
+    "basis": "stated in the 10-K Item 1 (latest 10-K year)",
+    "claim": "Personal vehicle insurance is sold through two channels. The direct channel (online or phone) was 57% of personal vehicle volume and the independent agency channel (more than 40,000 agencies) was 43%. Commercial auto is written about 90% through agents.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "Progressive has ranked number one in the U.S. commercial auto market since 2015, and we believe that we continued to hold that position for 2025."
+     "The total net premiums written by the direct personal vehicle business represented 57% of our total personal vehicle volume in 2025, 55% in 2024, and 54% in 2023.",
+     "The total personal vehicle net premiums written through the agency channel represented 43% of our total personal vehicle volume in 2025, 45% in 2024, and 46% in 2023."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the cited item",
-    "claim": "Growth continues. Policies in force rose 6%, or 2.4 million, over the year, and third-quarter net premiums written were $22.3 billion, up 4%. The company says the pace is more moderate than a year earlier.",
+    "basis": "stated in the 10-Q income statement; the mechanism is inferred from line items",
+    "claim": "Revenue is mostly earned premium, with smaller investment income, fees and service revenue. For the nine months, net premiums earned were 64,410.0 of total revenues of 68,989.0 (table in millions). Investment income was 2,931.0, fees and other revenues were 913.0, and service revenues were 421.0. Realized gains and losses on securities add volatility: they were 314.0 for the nine months but (170.0) in the third quarter.",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-Q MD&A",
+    "claim": "Insurance profitability is managed against a 4% companywide underwriting profit goal. The third-quarter underwriting profit margin was 11.3%, with Personal Lines at 12.0% and Commercial Lines at 7.4% (against 10.8% a year earlier).",
     "facts": [
      "P3"
     ],
     "quotes": [
-     "Policies in force increased 6%, or by 2.4 million policies, compared to September 30, 2025; with policies in force increasing by 0.4 million in the third quarter 2026."
+     "continued to generate underwriting profitability above our 4% companywide calendar-year underwriting profit goal during the third quarter 2026, producing a companywide underwriting profit margin of 11.3%",
+     "Total Commercial Lines generated an underwriting profit margin of 7.4%, compared to 10.8% in the same period last year"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the cited items",
-    "claim": "Underwriting profitability is well above the company's goal: the third-quarter underwriting profit margin was 11.3% against a 4% goal. The combined ratio was 88.7, against 89.5 a year earlier.",
-    "facts": [
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "producing a companywide underwriting profit margin of 11.3%"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the cited item",
-    "claim": "The year-over-year margin gain of 0.8 points came from a 4.5 point lower underwriting expense ratio, driven mostly by the Florida policyholder credits that added 4.6 points to the prior-year ratio. A 3.7 point higher loss ratio from higher severity partly offset it.",
+    "basis": "stated in the 10-Q MD&A",
+    "claim": "Premium growth is a volume story: third-quarter companywide net premiums written were $22.3 billion, up 4%, and policies in force rose 6%, or by 2.4 million. The personal auto policy count was up 7%.",
     "facts": [
      "P3"
     ],
     "quotes": [
-     "The increase in the loss and LAE ratio was primarily due to higher severity."
+     "Companywide net premiums written were $22.3 billion, an increase of $0.9 billion, or 4%, compared to the third quarter last year, while net premiums earned increased 5%.",
+     "The current period net premiums written growth was primarily driven by policies in force growth in our personal auto products, which were up 7%, compared to September 30, 2025."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the cited item",
-    "claim": "Competition is pressuring price and retention. Average written premium per policy fell year over year in personal auto, personal property and core commercial auto, and the company attributes this to rate decreases taken in response to increased competition.",
+    "basis": "stated in the 10-Q MD&A; the competition link is the company's stated explanation",
+    "claim": "Price per policy is a drag on revenue. Average written premium per policy fell 2% in personal auto, 1% in personal property and 3% in core commercial auto. Management attributes this partly to rate decreases taken in response to competition.",
     "facts": [
      "P3"
     ],
@@ -705,30 +593,31 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the cited item, which also gives the company's own explanation",
-    "claim": "Personal auto retention weakened: trailing 3-month and 12-month policy life expectancy both fell 9% year over year. The company ties this mainly to more shopping and competition.",
+    "basis": "stated in the 10-Q MD&A",
+    "claim": "Retention is a weakening driver. Third-quarter personal auto policy life expectancy fell 9% year over year, and personal property fell 7% on a trailing 12-month basis. Management attributes this mainly to more shopping and competition. Commercial auto retention improved by 3%.",
     "facts": [
      "P3"
     ],
     "quotes": [
-     "both the trailing 3-month and 12-month total personal auto policy life expectancy decreased 9% year over year"
+     "For the third quarter 2026, both the trailing 3-month and 12-month total personal auto policy life expectancy decreased 9% year over year."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the cited item",
-    "claim": "Personal vehicle new business applications fell 1% year over year while renewal applications rose 9%. The company says total application growth continued but slowed from double-digit growth a year earlier.",
+    "basis": "stated in the 10-Q income statement and MD&A",
+    "claim": "The largest cost is claims. For the nine months, losses and loss adjustment expenses were 43,303.0 of total expenses of 57,978.0 (table in millions). Policy acquisition costs were 4,712.0 and other underwriting expenses were 9,253.0. In the third quarter the loss and LAE ratio rose 3.7 points, mainly on higher severity.",
     "facts": [
+     "F2",
      "P3"
     ],
     "quotes": [
-     "Personal vehicles experienced a decrease in new business applications of 1% and an increase in renewal business applications of 9% during the third quarter 2026, compared to the same period in the prior year."
+     "The increase in the loss and LAE ratio was primarily due to higher severity."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the cited items",
-    "claim": "Progressive is spending more on advertising to defend growth: third-quarter advertising was $1.6 billion, 18% higher, adding 0.8 points to the underwriting expense ratio after the offset from premium growth.",
+    "basis": "stated in the 10-Q MD&A",
+    "claim": "Advertising is a significant, growing discretionary cost. Third-quarter advertising expense was $1.6 billion, up 18% year over year, and added 0.8 points to the underwriting expense ratio. The company says it will keep spending while spend remains efficient and the profit goal is on track.",
     "facts": [
      "P3"
     ],
@@ -738,20 +627,219 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in P3, with policy counts from P4",
-    "claim": "Personal property shows strong margins but no unit growth: the third-quarter margin was 27.2%, while property policies in force were 3,652 against 3,651 a year earlier (table in thousands). Trailing 12-month property retention fell 7%.",
+    "basis": "stated in the 10-Q income statement and MD&A",
+    "claim": "Year-over-year expense comparisons are distorted by Florida policyholder credits in the prior-year third quarter. That quarter included policyholder credit expense of 950.0 (table in millions), and none was recorded this year. The credits added 4.6 points to the prior-year expense ratio.",
+    "facts": [
+     "F2",
+     "P3"
+    ],
+    "quotes": [
+     "This expense added 4.6 points to the third quarter 2025 underwriting expense ratio."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-Q MD&A and the 10-K Items 1 and 1A",
+    "claim": "Property insurance brings catastrophe exposure. The third-quarter personal property margin of 27.2% was helped by low incurred catastrophe losses, prior rate increases and lower frequency. The 10-K says severe weather has periodically hurt results materially.",
+    "facts": [
+     "P3",
+     "P2",
+     "P1"
+    ],
+    "quotes": [
+     "The strong underwriting profit margin in personal property was primarily driven by a low level of incurred catastrophe losses, prior period rate increases, and lower loss frequency, and we believe was influenced by our sustained efforts to reduce exposure and improve profitability.",
+     "As a property insurer, we have exposure to losses from catastrophes, including hurricanes, and other severe weather events."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "balance sheet and MD&A figures are stated; the float mechanism is inferred",
+    "claim": "Premiums are collected before claims are paid, and the float is invested. Loss and LAE reserves were 46,786 and total investments were 99,197 at quarter-end (table in millions). The third-quarter pretax book yield was 4.3%. Reserve accuracy is flagged as a key dependency.",
+    "facts": [
+     "F1",
+     "P3",
+     "P2"
+    ],
+    "quotes": [
+     "Our success depends on our ability to establish accurate loss reserves.",
+     "Our recurring investment income generated a pretax book yield of 4.3% in the third quarter 2026, compared to 4.2% in the same period last year."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K Item 1; the counter uses the 8-K policies-in-force table",
+    "claim": "Management's strategy is to bundle auto with property and other products, which it says keeps customers longer and lowers claims costs. Unaffiliated products offered by referral earn commissions reported as service revenues.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Customers who prefer to bundle represent a sizable segment of the insurance market, and our experience is that they tend to stay with us longer and generally have lower claims costs."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 8-K and press release",
+    "claim": "On December 18 Progressive agreed to buy Fetch Pet Insurance, a managing general agent for pet insurance, for approximately $1.2 billion in cash. The deal is subject to regulatory approvals and fits the bundling and 'destination' strategy.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "for approximately $1.2 billion in cash"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "stated in the 10-Q cash flow statement and MD&A",
+    "claim": "Capital is returned through a variable annual dividend and share repurchases, and debt was added this year. For the nine months, dividends paid were 8,088, open-market buybacks were 1,490 and net debt issuance proceeds were 1,487 (table in millions).",
+    "facts": [
+     "F3",
+     "P3"
+    ],
+    "quotes": [
+     "the payment of our annual variable common share dividend"
+    ],
+    "support": "supported"
+   }
+  ],
+  "competitive_position": [
+   {
+    "basis": "Stated in the 10-K Item 1; the rank is sourced to S&P Global Market Intelligence or A.M. Best data.",
+    "claim": "Progressive ranks second in U.S. private passenger auto, a market where it and the next 15 largest insurers hold about 85% of premiums among roughly 230 competitors. The 10-K says it held that rank on 2024 premiums and believes it held it in 2025.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "We ranked second in market share in the U.S. private passenger auto insurance market, based on 2024 premiums written"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the 10-K Item 1; the 2025 position is a company belief.",
+    "claim": "Progressive says it has been number one in U.S. commercial auto since 2015 and that it believes it kept that position for 2025. It competes there with about 64 other large groups.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Progressive has ranked number one in the U.S. commercial auto market since 2015"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the 10-K Item 1.",
+    "claim": "Distribution runs through both channels. In 2025, direct was 57% and agency 43% of personal vehicle net premiums written. The agency channel is a network of more than 40,000 independent agencies.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "our network of more than 40,000 independent insurance agencies located throughout the U.S."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A and the 8-K earnings release.",
+    "claim": "In the third quarter of 2026 the insurance operations earned an underwriting profit margin of 11.3%, above the company's 4% goal. The quarterly combined ratio was 88.7 against 89.5 a year earlier.",
     "facts": [
      "P3",
      "P4"
     ],
     "quotes": [
-     "The strong underwriting profit margin in personal property was primarily driven by a low level of incurred catastrophe losses, prior period rate increases, and lower loss frequency, and we believe was influenced by our sustained efforts to reduce exposure and improve profitability."
+     "producing a companywide underwriting profit margin of 11.3%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A; the 8-K release gives matching totals.",
+    "claim": "Growth continues, but at a slower pace. Third-quarter net premiums written were $22.3 billion, up 4%, and policies in force rose 6%, or 2.4 million policies, year over year. Management says this pace is slower than last year's and came despite increased competition.",
+    "facts": [
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "Policies in force increased 6%, or by 2.4 million policies, compared to September 30, 2025"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A; the link between rate cuts and competition is the company's explanation.",
+    "claim": "Competition is named as a present pressure. Management reports continued competition, aggregate personal auto rate decreases over the last 12 months, and a 2% fall in personal auto average written premium per policy. It also says it believes it is currently adequately priced in most states.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "albeit at a more moderate pace than in the third quarter last year"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A; the causes are management's belief.",
+    "claim": "Customer retention in personal auto weakened. Trailing 3-month and 12-month policy life expectancy both fell 9% year over year, which management attributes mainly to more shopping and competition. Personal property policy life expectancy fell 7%, while core commercial auto rose 3%.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "For the third quarter 2026, both the trailing 3-month and 12-month total personal auto policy life expectancy decreased 9% year over year."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A; the income statement shows a 950 policyholder credit expense in the 2025 quarter and none in 2026.",
+    "claim": "The year-over-year improvement in the underwriting margin came from last year's Florida policyholder credit expense dropping out, not from claims costs. The expense ratio fell 4.5 points, with that credit adding 4.6 points a year earlier, while the loss and LAE ratio rose 3.7 points on higher severity.",
+    "facts": [
+     "P3",
+     "F2"
+    ],
+    "quotes": [
+     "The increase in the loss and LAE ratio was primarily due to higher severity."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A.",
+    "claim": "Advertising spending was stepped up to support growth. Third-quarter advertising was $1.6 billion, 18% higher than a year earlier, and added 0.8 points to the underwriting expense ratio. Management says it will keep spending while the spend stays efficient and the profit goal is on track.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "During the third quarter 2026, advertising expense was $1.6 billion, or 18% higher than the third quarter last year."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A; the benefit is management's belief.",
+    "claim": "Product segmentation and usage-based pricing are used as competitive tools. Snapshot is available in all states except California, and the latest segmentation model covered states representing 85% of countrywide personal auto net premiums written (excluding California) on a trailing 12-month basis.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Snapshot is available in all states, other than California"
     ],
     "support": "number_not_listed"
    },
    {
-    "basis": "Stated in the cited item",
-    "claim": "Commercial Lines grew faster but with a weaker margin. The third-quarter underwriting margin was 7.4% against 10.8% a year earlier, with net premiums written up 9%, helped by targeted rate decreases and more advertising and agent incentives.",
+    "basis": "Stated in the 10-K Item 1; the policies-in-force comparison comes from the 8-K release.",
+    "claim": "The Personal Lines strategy aims to deepen customer relationships through bundling. The company says bundled customers tend to stay longer and have lower claims costs.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "our experience is that they tend to stay with us longer and generally have lower claims costs."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 8-K and its Exhibit 99.",
+    "claim": "Progressive announced a deal to buy Fetch Pet Insurance for about $1.2 billion in cash, extending its product range. Fetch covers more than 600,000 pets, and the deal is subject to regulatory approvals.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "for approximately $1.2 billion in cash"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A.",
+    "claim": "Commercial Lines grew faster than its margin held. Third-quarter net premiums written rose 9%, but the underwriting profit margin fell to 7.4% from 10.8%. Management ties the growth to targeted rate decreases, more advertising and agent incentive spend.",
     "facts": [
      "P3"
     ],
@@ -761,46 +849,20 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the cited items",
-    "claim": "Distribution and product capabilities support the position: a network of more than 40,000 independent agencies, a direct channel, and Snapshot usage-based pricing. About half of direct new customers chose Snapshot, and the latest segmentation model reached states representing 85% of countrywide personal auto premiums (excluding California).",
-    "facts": [
-     "P1",
-     "P3"
-    ],
-    "quotes": [
-     "The agency personal vehicle business includes business written by our network of more than 40,000 independent insurance agencies located throughout the U.S., as well as brokerages in New York and California.",
-     "Approximately half of direct new business customers elected Snapshot in both the third quarter 2025 and 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Strategy stated in P1; results inferred from P3 and P4",
-    "claim": "The strategy rests on bundling auto with property. The company says bundled customers stay longer and have lower claims costs, but property policy count is flat and auto retention is falling, which limits how far bundling has progressed.",
-    "facts": [
-     "P1",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "Customers who prefer to bundle represent a sizable segment of the insurance market, and our experience is that they tend to stay with us longer and generally have lower claims costs."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the cited items",
-    "claim": "Capital looks sizeable: total capital was $42.9 billion and the debt-to-total-capital ratio was 19.6%. The company issued senior notes and repurchased shares in 2026.",
+    "basis": "The margin and its drivers are stated in the 10-Q MD&A; the risk is stated in the 10-K Item 1A.",
+    "claim": "Personal property is highly profitable at present, with a 27.2% third-quarter margin, but management ties this to a low level of catastrophe losses. The 10-K names weather and catastrophe exposure, with concentration in hurricane and hail states, as a threat to this business.",
     "facts": [
      "P3",
-     "P4"
+     "P2"
     ],
     "quotes": [
-     "Debt-to-total capital ratio | 19.6%"
+     "our property business has a concentration of policies in force in states with significant exposure to hurricanes and hailstorms"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the cited item",
-    "claim": "The 10-K names intense competition as a threat, including from insurtechs and well-financed new entrants.",
+    "basis": "Stated in the 10-K Item 1A.",
+    "claim": "The 10-K names competition as a threat. It describes the markets as highly competitive, with large well-capitalized rivals, smaller regional insurers, and possible entrants such as vehicle makers and insurtech firms. Rivals could win by offering lower prices or bundled products.",
     "facts": [
      "P2"
     ],
@@ -810,33 +872,45 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the cited item",
-    "claim": "The filings name regulatory limits on rating factors as a threat to risk-based pricing, which is central to its pricing edge.",
+    "basis": "Risks are stated in the 10-K Item 1A; the reserve balances come from the 10-Q balance sheet.",
+    "claim": "The 10-K names accurate pricing and loss reserving as key dependencies, and regulatory limits on rating factors as a risk to risk-based pricing. Reserves have grown, with loss and LAE reserves at 46,786 (table in millions) at September 30, 2026 against 43,310 at December 31, 2025.",
     "facts": [
-     "P2"
+     "P2",
+     "F1"
     ],
     "quotes": [
-     "In our view, these efforts have the potential to significantly undermine the effectiveness of risk-based pricing."
+     "Our success depends on our ability to underwrite and price risks accurately and to charge adequate rates to policyholders."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in P2; the low third-quarter level is stated in P3",
-    "claim": "The filings name catastrophe and weather risk, with a property concentration in hurricane and hail states, as a threat; reinsurance is used to mitigate it.",
+    "basis": "Figures from the 10-Q statements; the explanation is stated in the 10-Q MD&A.",
+    "claim": "Earnings and capital remain large but are partly absorbed by shareholder returns and unrealized bond losses. Nine-month net income was 8,671 (table in millions) against 8,357. Third-quarter net income was 2,542 against 2,615, with comprehensive income of 645 against 2,899 on fixed-maturity unrealized losses. Dividends paid were 8,088 against 2,812, and shareholders' equity was 34,485.",
     "facts": [
-     "P2",
+     "F2",
+     "F3",
+     "F1",
      "P3"
     ],
     "quotes": [
-     "Catastrophe losses have in the past, and may in the future, adversely affect the profitability of our property business more than they affect the profitability of our other businesses."
+     "The decrease in total comprehensive income was primarily driven by net unrealized losses on our fixed-maturity securities in the current period"
     ],
     "support": "supported"
+   },
+   {
+    "basis": "Stated in the November 8-K release table; the October comparison comes from the October 8-K.",
+    "claim": "Monthly data after the quarter show policy growth continuing but margins softer. November policies in force were up 6% to 40,572 (thousands), while the combined ratio was 90.8 against 87.1 a year earlier and net income fell 38%.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [],
+    "support": "number_not_listed"
    }
   ],
   "financial_health": [
    {
-    "basis": "Stated in the balance sheet; the reading that the portfolio serves as the liquidity pool is inferred.",
-    "claim": "Liquid resources sit mainly in the investment portfolio rather than in cash. At Sep. 30, 2026 total investments were 99,197 (table in millions) against cash and cash equivalents of 141. Short-term investments were 2,125, versus 10,005 at Dec. 31, 2025.",
+    "basis": "stated in the 10-Q balance sheet; the reading of the investments as a liquidity reserve is inferred",
+    "claim": "Cash on hand is small next to the investment portfolio, so liquidity rests on investments. Cash and cash equivalents were 141 against total investments of 99,197 (balance sheet in millions). Available-for-sale securities were 94,372, of which short-term investments were 2,125.",
     "facts": [
      "F1"
     ],
@@ -844,32 +918,29 @@
     "support": "supported"
    },
    {
-    "basis": "The amount is stated in the release; its relevance to parent liquidity is inferred.",
-    "claim": "Part of the portfolio sits outside the insurance subsidiaries. The earnings release says it includes $6 billion of investments in a consolidated non-insurance subsidiary of the holding company.",
+    "basis": "stated in the cash flow statement; the link to duration is from the 10-Q MD&A [P3]",
+    "claim": "Short-term investments were drawn down during the nine months. Net sales of short-term investments of 7,945 offset the heavy purchases of fixed maturities of 43,791 (cash flow in millions). The 2025 nine-month period showed a net purchase of 825.",
     "facts": [
+     "F3"
+    ],
+    "quotes": [],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "stated in the balance sheet and earnings release",
+    "claim": "Leverage is moderate. Debt was 8,389 against shareholders' equity of 34,485 (millions). The company reports a debt-to-total-capital ratio of 19.6%. Debt was 6,897 at December 31, 2025.",
+    "facts": [
+     "F1",
      "P4"
     ],
     "quotes": [
-     "Includes $6 billion, net of unsettled transactions, of investments in a consolidated, non-insurance subsidiary of the holding company."
+     "Debt-to-total capital ratio | 19.6%"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the balance sheet, the release and the MD&A.",
-    "claim": "Leverage rose in 2026 but stays moderate. Debt was 8,389 (table in millions) at Sep. 30, 2026, up from 6,897 at Dec. 31, 2025. Shareholders' equity was 34,485, and the debt-to-total capital ratio was 19.6%.",
-    "facts": [
-     "F1",
-     "P4",
-     "P3"
-    ],
-    "quotes": [
-     "the issuance of $1.5 billion of senior notes during the first quarter 2026"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Interest figures are stated; the link to the new notes is inferred from the timing of the issuance.",
-    "claim": "Debt service cost is rising with the higher debt. Interest expense was 245 (table in millions) for the nine months of 2026 versus 209 a year earlier, and 87 for the third quarter versus 70.",
+    "basis": "stated in the income statement; the comparison of scale is inferred",
+    "claim": "Interest cost is small against earnings. Nine-month interest expense was 245, up from 209, against income before income taxes of 11,011 (millions).",
     "facts": [
      "F2"
     ],
@@ -877,8 +948,8 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the cash flow statement.",
-    "claim": "Operating cash generation is large but lower than a year ago. Net cash provided by operating activities was 12,492 (table in millions) for the nine months of 2026 versus 14,378 in 2025, and it exceeded net income of 8,671.",
+    "basis": "figures stated in the cash flow statement; the quality assessment is inferred from the line items and the risk factor in P2",
+    "claim": "Cash generation is strong but lower than a year earlier. Net cash from operating activities was 12,492 against 14,378 in the prior-year nine months, and exceeded net income of 8,671.",
     "facts": [
      "F3"
     ],
@@ -886,23 +957,10 @@
     "support": "supported"
    },
    {
-    "basis": "Cash flow lines are stated; the float interpretation is inferred; the reserve risk is stated in the 10-K risk factors.",
-    "claim": "Part of the cash generation is insurance float, not realized profit. Unearned premiums added 2,654 (table in millions) and loss and loss adjustment expense reserves added 3,476 to operating cash flow in the nine months.",
-    "facts": [
-     "F3",
-     "P2"
-    ],
-    "quotes": [
-     "ultimate losses paid could materially exceed reported loss reserves"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the MD&A, the release and the income statement.",
-    "claim": "Underlying profitability supports cash generation. The third-quarter underwriting profit margin was 11.3% against a 4% goal, and the quarterly combined ratio was 88.7. Net income for the nine months was 8,671 (table in millions).",
+    "basis": "stated in the MD&A and income statement; the link to cash quality is inferred",
+    "claim": "Underwriting earnings support the cash flow. The company reported a third-quarter underwriting profit margin of 11.3% against its 4% goal. Net income for the nine months was 8,671 against 8,357 a year earlier.",
     "facts": [
      "P3",
-     "P4",
      "F2"
     ],
     "quotes": [
@@ -911,158 +969,20 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the cash flow statement and balance sheet; the mechanism is inferred from the listed lines.",
-    "claim": "Cash was used mainly for shareholder returns and securities purchases. Dividends paid were 8,088 (table in millions) versus 2,812, and open-market share repurchases were 1,490 versus 15. Net proceeds from debt issuances were 1,487, and net cash used in investing was 4,310.",
+    "basis": "stated in the cash flow statement and balance sheet; the funding link is inferred",
+    "claim": "Cash returned to shareholders was large in 2026. Dividends paid were 8,088 against 2,812 a year earlier, open-market repurchases were 1,490, and financing outflow was 8,164. Dividends payable on the balance sheet fell to 58 from 7,972 at year-end 2025.",
     "facts": [
-     "F3"
+     "F3",
+     "F1"
     ],
     "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Stated in the balance sheet, the release and the MD&A; the mechanism is inferred.",
-    "claim": "Rate moves reduced the value of the bond portfolio, though this is a balance-sheet effect. Accumulated other comprehensive income was (2,744) (table in millions) versus 103 at Dec. 31, 2025. Pretax net unrealized losses on fixed maturities were $(3,455), and portfolio duration was 3.6 with AA- average credit quality.",
+    "basis": "stated in the cash flow statement and MD&A",
+    "claim": "The company raised new debt in 2026. Net proceeds from debt issuances were 1,487 (none in the prior-year period), and the 10-Q MD&A attributes this to 1.5 billion of senior notes issued in the first quarter of 2026.",
     "facts": [
-     "F1",
-     "P4",
-     "P3"
-    ],
-    "quotes": [
-     "The decrease in the fixed-income portfolio\u2019s FTE total return primarily reflected year-over-year movements in U.S. Treasury yields."
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "The debt composition and issuance are stated; the repayment routes are inferred from cash flow and issuance history.",
-    "claim": "Refinancing needs cannot be sized from the packet. Debt of 8,389 (table in millions) is described as a mix of short-term and long-term debt, and its maturity schedule sits in Note 4, which is not provided. The company raised 1,487 of net proceeds from new debt in 2026, which shows it can borrow.",
-    "facts": [
-     "F1",
      "F3",
-     "P3"
-    ],
-    "quotes": [
-     "Consists of both short-term and long-term debt."
-    ],
-    "support": "supported"
-   }
-  ],
-  "growth_thesis": [
-   {
-    "basis": "Stated in P3, with the policy count table in P4.",
-    "claim": "Growth in policies in force is the main volume driver. Policies in force were up 6%, or 2.4 million, against September 30, 2025, with 0.4 million added in the third quarter 2026. For this to continue, the company must keep adding customers faster than it loses them.",
-    "facts": [
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "Policies in force increased 6%, or by 2.4 million policies, compared to September 30, 2025; with policies in force increasing by 0.4 million in the third quarter 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P3 for the figures. The conditional reading is inferred from the stated offsetting effect.",
-    "claim": "Premium growth is slower than policy growth because price per policy is falling. Net premiums written rose $0.9 billion, or 4%, to $22.3 billion. Average written premium per policy fell 2% in personal auto, which offsets part of the policy growth. Continued premium growth therefore needs policy growth to outpace further rate and premium-per-policy declines.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Companywide net premiums written were $22.3 billion, an increase of $0.9 billion, or 4%, compared to the third quarter last year, while net premiums earned increased 5%.",
-     "For the third quarter 2026, on a year-over-year basis, average written premium per policy decreased 2% in personal auto, 1% in personal property products, and 3% in core commercial auto products."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P3. The link from margin to growth capacity is inferred.",
-    "claim": "Growth is being funded by underwriting profit well above the company's target. The third quarter companywide underwriting margin was 11.3% against a 4% goal. Continuing to price competitively requires that margin to stay above goal. Higher severity raised the loss ratio by 3.7 points in the quarter.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "The Progressive Corporation\u2019s insurance subsidiaries continued to generate underwriting profitability above our 4% companywide calendar-year underwriting profit goal during the third quarter 2026, producing a companywide underwriting profit margin of 11.3%.",
-     "The increase in the loss and LAE ratio was primarily due to higher severity."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P3. The new-application observation is from P3, and the combined reading is inferred.",
-    "claim": "Higher advertising spend supports growth, on the condition that it stays efficient. Third quarter advertising expense was $1.6 billion, 18% above the prior-year quarter. Management says it will keep investing only while spend is efficient and the profitability goal is on track.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "During the third quarter 2026, advertising expense was $1.6 billion, or 18% higher than the third quarter last year.",
-     "We will continue to invest in advertising to maximize growth as long as the spend remains efficient and we remain on track to achieve our calendar-year profitability goal."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P3. The framing of retention as a continuation condition is inferred from the company's own statement.",
-    "claim": "Retention is the condition most at risk for continued policy growth. Personal auto policy life expectancy fell 9% year over year on both the 3-month and 12-month measures, and personal property fell 7%. Management ties this to shopping and competition. Growth continuing depends on the company retaining customers longer or acquiring enough new ones to offset this.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "We realize that to grow policies in force, it is critical that we retain our customers for longer periods.",
-     "For the third quarter 2026, both the trailing 3-month and 12-month total personal auto policy life expectancy decreased 9% year over year."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P3. The conditional on margin is inferred.",
-    "claim": "Commercial Lines is a growth driver, but at lower margin. Commercial net premiums written grew 9% and policies in force grew 5%, led by core commercial auto. New business applications rose 11%, aided by targeted rate decreases and more advertising and agent incentive spend. The underwriting margin fell from 10.8% to 7.4%. Continued growth requires margin to hold up as rates are cut.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Total Commercial Lines generated an underwriting profit margin of 7.4%, compared to 10.8% in the same period last year, with a net premiums written increase of 9% and a policies in force increase of 5% for the third quarter 2026, compared to the third quarter 2025.",
-     "Core commercial auto products experienced an increase in new business applications of 11% and an increase in renewal business applications of 8% during the third quarter 2026, compared to the same period last year."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P3 and P4. Dependence on catastrophe experience is stated in P3 and is also a risk factor.",
-    "claim": "Personal property is being reopened selectively and is growing. Property net premiums written rose 5%, and homeowners new business applications rose 22%. This follows actions since late 2025 to expand agency relationships, reopen new business in some markets and lift certain underwriting restrictions. The quarter's 27.2% margin was driven partly by a low level of incurred catastrophe losses. Continued growth requires that weather losses stay manageable and the new business remains profitable.",
-    "facts": [
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "New business applications in our homeowners product (which excludes our renters and umbrella products) increased 22%, compared to the prior-year period, and was flat in our renters product.",
-     "The strong underwriting profit margin in personal property was primarily driven by a low level of incurred catastrophe losses, prior period rate increases, and lower loss frequency, and we believe was influenced by our sustained efforts to reduce exposure and improve profitability."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P1 as of December 31, 2025. Its contribution to growth is inferred.",
-    "claim": "Product model rollouts and bundling underpin the personal auto growth plan. As of December 31, 2025, model 9.0 was live in 10 states representing about 25% of personal auto net premiums written, with favorable conversion results. The 9.1 model is expected to reach its first state in early 2027. Continued growth requires the rollout to proceed and conversion gains to hold as more states move to the new model.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "As of December 31, 2025, 10 states, that represented about 25% of our companywide personal auto net premiums written, are on model 9.0 and, overall, we are seeing favorable conversion results in both the agency and direct channels.",
-     "Our 9.1 model is currently in execution planning, and we expect the first state to elevate in early 2027."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P3, P4 and F1. The link to growth capacity is inferred.",
-    "claim": "Investment income adds to earnings and supports capacity to write more business. Nine-month investment income was 2,931 (table in millions) against 2,609 a year earlier. The third quarter pretax book yield was 4.3% against 4.2%. This needs yields to hold and the portfolio to avoid large unrealized losses; the fixed-maturity portfolio carried net unrealized losses of (2,730) (table in millions) in accumulated other comprehensive income at September 30, 2026.",
-    "facts": [
-     "P3",
-     "P4",
-     "F1"
-    ],
-    "quotes": [
-     "Our recurring investment income generated a pretax book yield of 4.3% in the third quarter 2026, compared to 4.2% in the same period last year."
-    ],
-    "support": "supported"
-   }
-  ],
-  "material_events": [
-   {
-    "basis": "stated in the cited 10-Q MD&A overview",
-    "claim": "Progressive issued $1.5 billion of senior notes in the first quarter of 2026, which raised its debt and total capital.",
-    "facts": [
      "P3"
     ],
     "quotes": [
@@ -1071,86 +991,227 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the cited 10-Q MD&A; the period is inferred from the surrounding sentence on first-nine-month capital changes",
-    "claim": "In the first nine months of 2026 Progressive repurchased 7.7 million common shares at a total cost of $1.6 billion.",
+    "basis": "stated in the financial statements and earnings release; the cause is from the MD&A [P3] and the cash effect is inferred",
+    "claim": "Capital is affected by unrealized losses on fixed maturities. Accumulated other comprehensive loss was 2,744 against income of 103 at year-end 2025, and nine-month comprehensive income of 5,824 trailed net income of 8,671. The portfolio is high quality (weighted average credit quality AA-) with duration of 3.6 years.",
     "facts": [
-     "P3"
+     "F1",
+     "F2",
+     "P4"
+    ],
+    "quotes": [],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "stated in the 8-K exhibit; the size comparison is inferred",
+    "claim": "A cash acquisition is announced but not yet closed. On December 18, 2026 the company agreed to acquire Fetch Pet Insurance for approximately 1.2 billion in cash, subject to customary closing conditions including regulatory approvals. The filing does not state how it will be funded.",
+    "facts": [
+     "P5"
     ],
     "quotes": [
-     "the repurchase of 7.7 million of our common shares at a total cost of $1.6 billion"
+     "has entered into a definitive agreement to acquire Fetch Pet Insurance"
+    ],
+    "support": "supported"
+   }
+  ],
+  "growth_thesis": [
+   {
+    "basis": "Stated in the cited items (10-Q MD&A and monthly releases).",
+    "claim": "Policy count growth is the main volume driver. Total policies in force rose 6%, or 2.4 million, year over year at September 30, 2026. The November release shows 40,572 vs 38,414 (table in thousands), still 6%. To continue, Progressive must keep adding customers faster than it loses them.",
+    "facts": [
+     "P3",
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "Policies in force increased 6%, or by 2.4 million policies, compared to September 30, 2025"
     ],
     "support": "supported"
    },
    {
-    "basis": "figures stated in the cash flow statement; the link to the annual variable dividend comes from the MD&A investments discussion",
-    "claim": "Progressive paid its annual variable common share dividend in 2026. Cash dividends paid in the nine months were 8,088 (table in millions), against 2,812 a year earlier.",
+    "basis": "Stated in the 10-Q MD&A; the new-application counter is also stated there.",
+    "claim": "Premium growth is positive but slowing. Third-quarter net premiums written were $22.3 billion, up 4%, while net premiums earned rose 5%. Continuing growth needs new and renewal applications to keep outrunning lower premium per policy.",
+    "facts": [
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "We also maintained growth in both premiums and policies in force, albeit at a more moderate pace than in the third quarter last year, despite the continued increase in competition in the marketplace."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A; the company says retention is one of its most important priorities.",
+    "claim": "Retention is a condition for continued growth and is currently weakening. Personal auto policy life expectancy fell 9% year over year, which the company attributes mainly to more shopping and competition. If retention keeps falling, policy growth depends increasingly on new business.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "both the trailing 3-month and 12-month total personal auto policy life expectancy decreased 9% year over year"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A.",
+    "claim": "Underwriting profitability above target funds the growth spending. The companywide underwriting margin was 11.3% against a 4% goal. Management says it will keep investing in advertising only while spend stays efficient and the profit goal stays on track.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "We will continue to invest in advertising to maximize growth as long as the spend remains efficient and we remain on track to achieve our calendar-year profitability goal."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A; the link to new applications is an inference.",
+    "claim": "Advertising is a growth lever. Advertising expense was $1.6 billion in the quarter, 18% higher than a year earlier, and added 0.8 points to the underwriting expense ratio. It keeps working only if it stays efficient in a more competitive market.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "During the third quarter 2026, advertising expense was $1.6 billion, or 18% higher than the third quarter last year."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A; the causal link between price and volume is inferred.",
+    "claim": "Price competitiveness supports volume, and the condition is that rates stay adequate against loss costs. Personal auto average written premium per policy fell 2% year over year, and management believes it is adequately priced in most states for the rest of the year. Higher severity raised the loss ratio by 3.7 points.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "We believe we are currently adequately priced in our personal auto, personal property, and core commercial auto products in most states through the remainder of the year."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A.",
+    "claim": "Commercial Lines is a faster-growing segment, but with lower margin. Net premiums written rose 9% and policies in force 5% in the quarter, while the margin fell to 7.4% from 10.8%. Growth rests on rate decreases and more advertising and agent incentive spend, so it requires margins to hold at an acceptable level.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "primarily resulting from targeted rate decreases in certain states and business market targets (BMT)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A and the earnings release; the dependence on catastrophe experience is stated in the 10-Q and the 10-K risk factors.",
+    "claim": "Personal property is being reopened for growth. Homeowners new business applications rose 22%, and the property segment's margin was 27.2%. Continued growth needs benign catastrophe losses and the underwriting restrictions that remain in place to keep working.",
+    "facts": [
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "New business applications in our homeowners product (which excludes our renters and umbrella products) increased 22%, compared to the prior-year period"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 8-K release; the 10-K describes the same bundling logic.",
+    "claim": "Bundling (the Destination Era strategy) and acquisitions are positioned as a longer-term driver. Progressive agreed to buy Fetch Pet Insurance for about $1.2 billion in cash, citing that multi-product customers stay longer. It depends on closing and regulatory approvals, and on customers actually bundling.",
+    "facts": [
+     "P5",
+     "P1"
+    ],
+    "quotes": [
+     "Progressive customers who have multiple products with us tend to stay with us longer"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K Item 1; the extension of benefits to more states is inferred.",
+    "claim": "Product-model upgrades are a pricing and conversion driver. At year-end 2025, 10 states representing about 25% of personal auto net premiums written were on the latest model, with favorable conversion results. The benefit grows only as the rollout extends to more states.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "overall, we are seeing favorable conversion results in both the agency and direct channels."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited items; the float mechanism is inferred.",
+    "claim": "Investment income is a second earnings driver and depends on portfolio size and yield. Nine-month investment income was 2,931 vs 2,609 (table in millions), with the book yield at 4.3% vs 4.2%. Unrealized losses on fixed maturities reduced comprehensive income.",
+    "facts": [
+     "P3",
+     "P4",
+     "F2"
+    ],
+    "quotes": [
+     "Our recurring investment income generated a pretax book yield of 4.3% in the third quarter 2026, compared to 4.2% in the same period last year."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated in the statements; the link to financing growth is inferred.",
+    "claim": "Growth must be financed by operating cash flow and capital. Nine-month operating cash flow was 12,492 (table in millions), versus 14,378 a year earlier. Dividends paid were 8,088, and net debt proceeds were 1,487. The debt-to-total capital ratio was 19.6%.",
     "facts": [
      "F3",
+     "P4",
      "P3"
     ],
     "quotes": [
-     "the payment of our annual variable common share dividend"
+     "significant positive cash flows from insurance operations"
+    ],
+    "support": "supported"
+   }
+  ],
+  "material_events": [
+   {
+    "basis": "stated in the 8-K Item 7.01 body and its Exhibit 99 press release",
+    "claim": "Progressive announced a definitive agreement to acquire Fetch Pet Insurance from Warburg Pincus for approximately $1.2 billion in cash. Closing is subject to customary conditions, including required regulatory approvals.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Progressive Announces Agreement to Acquire Fetch Pet Insurance",
+     "The acquisition is subject to customary closing conditions, including receipt of certain required regulatory approvals."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited 8-K",
-    "claim": "The board declared a quarterly common share dividend of $0.10 per share.",
+    "basis": "stated in the 10-Q MD&A overview",
+    "claim": "Progressive issued $1.5 billion of senior notes in the first quarter of 2026. This was one of the main drivers of the increase in total capital from year-end 2025.",
     "facts": [
-     "P7"
+     "P3"
     ],
     "quotes": [
-     "declared the Company\u2019s quarterly common share dividend in the amount of ten cents ($0.10) per share"
+     "the issuance of $1.5 billion of senior notes during the first quarter 2026"
     ],
     "support": "supported"
    }
   ],
   "risks": [
    {
-    "basis": "stated in the cited MD&A; the mechanism is inferred from the retention and rate discussion",
-    "claim": "Growth and retention are weakening under competition: Q3 2026 net premiums written rose 4%, personal auto policy life expectancy fell 9% year over year, and the underwriting profit margin was still 11.3%.",
+    "basis": "stated in P3 (Q3 ratio drivers) and P6 (November combined ratio); the margin-narrowing trend is inferred from those comparisons.",
+    "claim": "Underwriting margin is narrowing on loss costs: the Q3 2026 loss and LAE ratio rose 3.7 points on higher severity, and the November 2026 combined ratio was 90.8 versus 87.1 a year earlier.",
+    "facts": [
+     "P3",
+     "P6"
+    ],
+    "quotes": [
+     "The increase in the loss and LAE ratio was primarily due to higher severity."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3, which attributes the retention drop to increased shopping and competition.",
+    "claim": "Retention and growth are weakening under heavy competition: personal auto policy life expectancy fell 9% year over year, and Q3 net premiums written grew 4% as rate decreases lowered average premium.",
     "facts": [
      "P3"
     ],
     "quotes": [
-     "We also maintained growth in both premiums and policies in force, albeit at a more moderate pace than in the third quarter last year, despite the continued increase in competition in the marketplace.",
      "For the third quarter 2026, both the trailing 3-month and 12-month total personal auto policy life expectancy decreased 9% year over year."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited MD&A and statements; the margin-compression mechanism is inferred",
-    "claim": "Claims cost pressure is rising: Q3 2026 losses and loss adjustment expenses were 14,904 (table in millions) versus 13,445 a year earlier, and the loss ratio rose 3.7 points, mainly on higher severity.",
+    "basis": "stated in F1, F2 and P3; the mechanism is inferred from the yield-driven return decline described in P3.",
+    "claim": "Fixed-income valuation risk: accumulated other comprehensive income fell to (2,744) from 103 at year-end 2025, and Q3 comprehensive income was 645.0 versus 2,899.0 a year earlier, both in tables in millions.",
     "facts": [
+     "F1",
      "F2",
      "P3"
-    ],
-    "quotes": [
-     "The increase in the loss and LAE ratio was primarily due to higher severity."
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "risk wording is stated in the 10-K; the balance sheet and development figures are stated; no reserve deficiency is shown in the evidence",
-    "claim": "Loss reserve adequacy is a stated risk: reserves were 46,786 (table in millions) at Sep 30, 2026 versus 43,310 at Dec 31, 2025, and the 10-K warns ultimate losses could exceed reserves.",
-    "facts": [
-     "F1",
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "Consequently, ultimate losses paid could materially exceed reported loss reserves and have a material adverse effect on our financial condition, cash flows, or results of operations."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "figures stated in the statements and MD&A; the interest-rate mechanism is inferred from the stated yield and duration discussion",
-    "claim": "Investment mark-to-market losses cut equity: shareholders' equity was 34,485 (table in millions) at Sep 30, 2026 versus 35,445 a year earlier, with accumulated other comprehensive loss of (2,744).",
-    "facts": [
-     "F1",
-     "F2",
-     "P3",
-     "P4"
     ],
     "quotes": [
      "The decrease in total comprehensive income was primarily driven by net unrealized losses on our fixed-maturity securities in the current period, compared to net unrealized gains during the third quarter last year."
@@ -1158,51 +1219,223 @@
     "support": "supported"
    },
    {
-    "basis": "risk wording and the property margin are stated; the link to expanded availability is inferred",
-    "claim": "Property catastrophe exposure is a stated risk, and the company is expanding property availability, though Q3 2026 property results were strong with a 27.2% underwriting profit margin.",
+    "basis": "stated in the risk-factor text in P2 and the F1 balance sheet; the link between the two is inferred.",
+    "claim": "Reserve and catastrophe risk: loss and LAE reserves grew to 46,786 from 43,310 at year-end 2025 (table in millions), and the filing warns ultimate losses could materially exceed reserves.",
     "facts": [
-     "P2",
-     "P3",
-     "P7"
+     "F1",
+     "P2"
     ],
     "quotes": [
-     "In addition, our property business has a concentration of policies in force in states with significant exposure to hurricanes and hailstorms and its results have in the past been impacted by catastrophe events in these states to a greater relative degree than some other insurers."
+     "Consequently, ultimate losses paid could materially exceed reported loss reserves and have a material adverse effect on our financial condition, cash flows, or results of operations."
     ],
     "support": "supported"
    },
    {
-    "basis": "figures stated in the statements and release; the leverage and cushion mechanism is inferred",
-    "claim": "Capital return and leverage are rising while operating cash flow is lower: debt was 8,389 (table in millions) versus 6,897 at year-end, nine-month dividends paid were 8,088 versus 2,812, and operating cash flow was 12,492 versus 14,378.",
+    "basis": "stated in P5; the integration risk is inferred.",
+    "claim": "Acquisition risk: the pending purchase of Fetch Pet Insurance for approximately $1.2 billion in cash depends on closing conditions including regulatory approvals.",
     "facts": [
-     "F1",
-     "F3",
-     "F2",
-     "P3",
-     "P4"
+     "P5"
     ],
     "quotes": [
-     "At September 30, 2026, total capital (debt plus shareholders\u2019 equity) was $42.9 billion, an increase of $5.7 billion from year-end 2025."
+     "The acquisition is subject to customary closing conditions, including receipt of certain required regulatory approvals."
     ],
     "support": "supported"
    }
   ],
-  "thesis_change": [],
-  "unresolved_questions": [
+  "thesis_change": [
    {
-    "basis": "Inferred from the release schedule in P4 and the credit-expense explanation in P3; the October figures are not in the evidence.",
-    "claim": "Is the improvement in the September combined ratio, 90.0 against 100.4 a year earlier, a lasting underwriting trend? The prior-year month included Florida policyholder credits, and the packet has no data after September.",
+    "basis": "Stated in the November and October releases (P6, P7).",
+    "claim": "Policy growth continued after the earlier analysis. Total policies in force at November 30, 2026 were 40,572 (table in thousands) against 38,414, a 6 percent change, the same rate as at September 30.",
     "facts": [
-     "P4",
-     "P3"
+     "P6",
+     "P7",
+     "P4"
     ],
     "quotes": [
-     "We plan to release October results on Wednesday, November 18, 2026, before the market opens."
+     "Total | 40,572 | 38,414 | 6"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Inferred from the monthly figures in P6 and P7. The rate and premium-per-policy cause is not covered.",
+    "claim": "October net premiums written grew 1% (against 6 percent policy growth), but November grew 6%, in line with policy growth. The gap between premium and policy growth was therefore not constant. The newer items say nothing about premium per policy, so the stated cause is not updated.",
+    "facts": [
+     "P6",
+     "P7"
+    ],
+    "quotes": [
+     "Net premiums written | $6,557 | $6,193 | 6%"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in P3 as higher severity; the drivers and persistence are not in the evidence.",
-    "claim": "Will loss severity keep pushing the loss ratio up? The 3.7 point rise in the loss and LAE ratio was attributed to higher severity, and the cause of that severity is not explained.",
+    "basis": "Combined ratios are stated in P6 and P7. Profitability against the goal is inferred.",
+    "claim": "Combined ratios were higher than a year earlier: 91.2 in October (89.7 a year earlier) and 90.8 in November (87.1), which is 1.5 and 3.7 points worse. Both are below 100, so underwriting stays profitable, but the cushion is narrower year over year. The newer items do not restate the margin goal or the loss-severity driver.",
+    "facts": [
+     "P6",
+     "P7"
+    ],
+    "quotes": [
+     "Combined ratio | 91.2 | 89.7 | 1.5 | pts.",
+     "Combined ratio | 90.8 | 87.1 | 3.7 | pts."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Advertising is not mentioned in the monthly releases or the 8-K shown.",
+    "claim": "The newer items give no advertising spend or efficiency data, so the Q3 advertising point is neither confirmed nor changed.",
+    "facts": [
+     "P6",
+     "P7"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Retention metrics are absent from the newer items.",
+    "claim": "The newer items contain no policy life expectancy or retention measures. Policies in force kept growing, but that does not show whether retention improved or worsened.",
+    "facts": [
+     "P6",
+     "P7"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P6 and P7 for policy counts. Margin status is unknown.",
+    "claim": "Commercial Lines policy growth continued: policies in force were 1,263 (table in thousands) against 1,196 at November 30, a 6 percent change, after a 5 percent change in October. Commercial margins are not shown in the newer text.",
+    "facts": [
+     "P6",
+     "P7"
+    ],
+    "quotes": [
+     "Commercial Lines | 1,263 | 1,196 | 6"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Policy counts are stated in P6. Other property metrics are absent.",
+    "claim": "Property policies in force were flat at 3,662 (table in thousands) against 3,657 in November, a 0 percent change, consistent with September. The newer items do not give property premium growth, homeowners applications, catastrophe losses or margin, so the growth claim cannot be tested.",
+    "facts": [
+     "P6",
+     "P7"
+    ],
+    "quotes": [
+     "Property | 3,662 | 3,657 | 0"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Product rollouts are not mentioned in the newer items.",
+    "claim": "The newer items say nothing about product model 9.0 or 9.1 rollouts or conversion.",
+    "facts": [
+     "P5",
+     "P6",
+     "P7"
+    ],
+    "quotes": [],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the monthly releases. The direction of the net unrealized position is inferred.",
+    "claim": "Investment income kept growing: year-to-date through November was 3,656 (table in millions) against 3,250. The unrealized-loss picture shifted, with October's change in net unrealized gains (losses) on fixed-maturity securities at 809 and November's at (46) (table in millions). That partly offsets the September loss position of (2,730). Yield data is not updated.",
+    "facts": [
+     "P6",
+     "P7",
+     "F1"
+    ],
+    "quotes": [
+     "Change in total net unrealized gains (losses) on fixed-maturity securities | 809",
+     "Investment income | 3,656 | 3,250"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Monthly growth figures are stated. Retention and competition are not covered.",
+    "claim": "The newer items do not address retention or competitive pressure. Monthly net premiums written growth was mixed, at 1% in October and 6% in November, and combined ratios were higher year over year, so the weakening claim is neither confirmed nor refuted.",
+    "facts": [
+     "P6",
+     "P7"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "No balance sheet or reserve data in the newer items.",
+    "claim": "The newer items show monthly loss expense but no loss reserve balances or development, so reserve adequacy is not updated.",
+    "facts": [
+     "P6",
+     "P7"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated monthly OCI figures in P6 and P7. The effect on equity is inferred.",
+    "claim": "October's positive 809 (table in millions) change in unrealized gains on fixed-maturity securities partly reversed the September mark-to-market hit, and November's change was a small (46) loss. Equity balances after September are not shown, so the current equity level is unknown.",
+    "facts": [
+     "P6",
+     "P7",
+     "F1"
+    ],
+    "quotes": [
+     "Change in total net unrealized gains (losses) on fixed-maturity securities | 809"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Catastrophe and property margin data are absent from the retained newer text.",
+    "claim": "The newer text gives property policies in force that are flat, but no catastrophe loss ratios or property margin. The catastrophe-exposure risk and the strong Q3 property result are not updated.",
+    "facts": [
+     "P6",
+     "P7"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "The price is stated in P5. Share count comes from P6. The link to capital deployment is inferred.",
+    "claim": "Progressive agreed on December 18 to buy Fetch Pet Insurance for approximately $1.2 billion in cash, subject to regulatory approvals, a new use of cash. Average diluted shares were 579.1 in November against 588.0 a year earlier, consistent with continued repurchases. Newer debt, dividend and cash flow figures are not shown.",
+    "facts": [
+     "P5",
+     "P6"
+    ],
+    "quotes": [
+     "for approximately $1.2 billion in cash",
+     "The acquisition is subject to customary closing conditions, including receipt of certain required regulatory approvals."
+    ],
+    "support": "number_not_listed"
+   }
+  ],
+  "unresolved_questions": [
+   {
+    "basis": "Stated in the 8-K; the missing financial impact is inferred from its absence.",
+    "claim": "Will the Fetch Pet Insurance acquisition clear the required regulatory approvals and close, and what will it add to Progressive's revenue, earnings and policy count?",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "The acquisition is subject to customary closing conditions, including receipt of certain required regulatory approvals."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: the funding source is absent from the 8-K excerpt.",
+    "claim": "How will the roughly $1.2 billion cash price for Fetch be funded (cash and investments, new debt, or other), and what effect will that have on the debt-to-capital position?",
+    "facts": [
+     "P5",
+     "F1",
+     "F3",
+     "P4"
+    ],
+    "quotes": [
+     "for approximately $1.2 billion in cash"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Severity cause stated in the 10-Q MD&A; persistence cannot be judged from the evidence.",
+    "claim": "Will the higher claim severity that lifted the loss and LAE ratio by 3.7 points in the third quarter persist, or is it transitory?",
     "facts": [
      "P3",
      "F2"
@@ -1213,11 +1446,12 @@
     "support": "supported"
    },
    {
-    "basis": "The retention decline is stated in P3; its effect on future growth is inferred and not settled.",
-    "claim": "Can policy growth continue while personal auto retention is falling and rates are being cut? Policy life expectancy fell 9% and growth in policies in force has slowed.",
+    "basis": "Retention change and cause stated in the 10-Q; future direction is not in the evidence.",
+    "claim": "Will personal auto retention keep falling, and will policy-in-force growth slow as a result?",
     "facts": [
      "P3",
-     "P4"
+     "P4",
+     "P6"
     ],
     "quotes": [
      "For the third quarter 2026, both the trailing 3-month and 12-month total personal auto policy life expectancy decreased 9% year over year."
@@ -1225,64 +1459,50 @@
     "support": "supported"
    },
    {
-    "basis": "Figures are stated in F1, F2 and P3; the sensitivity to future yields is inferred.",
-    "claim": "How much more could fixed-maturity unrealized losses affect equity and comprehensive income? Net unrealized losses were large and portfolio duration was lengthened.",
+    "basis": "Monthly and quarterly figures are stated; the trend is inferred and uncertain.",
+    "claim": "Will premium growth hold, given rate decreases and competition? Q3 net premiums written growth was 4%, with October at 1% and November at 6%.",
+    "facts": [
+     "P3",
+     "P7",
+     "P6"
+    ],
+    "quotes": [
+     "aggregate rate decreases taken over the last 12 months"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the balance sheet and MD&A; the direction after November is not in the evidence.",
+    "claim": "Will the accumulated unrealized losses on fixed-maturity securities, which reduced equity, reverse or widen, and how does this affect book value?",
     "facts": [
      "F1",
      "F2",
+     "P3",
+     "P7",
+     "P6"
+    ],
+    "quotes": [
+     "The decrease in total comprehensive income was primarily driven by net unrealized losses on our fixed-maturity securities in the current period, compared to net unrealized gains during the third quarter last year."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Past payments are stated in the cash flow statement; the future amount is not in the evidence.",
+    "claim": "How large will the annual variable common dividend for 2026 be, and will share repurchases continue at the pace seen in 2026?",
+    "facts": [
+     "F3",
+     "F1",
      "P3"
     ],
-    "quotes": [
-     "During 2026, we modestly increased our duration to take advantage of higher yields available in the market."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Debt amounts are stated in F1 and F3; the purpose is not given in the retrieved passages.",
-    "claim": "What were the use of the senior notes issued in 2026 and the intended capital structure? Debt rose and the debt-to-total capital ratio is 19.6%, but the evidence does not say how the proceeds were used.",
-    "facts": [
-     "F1",
-     "F3",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "the issuance of $1.5 billion of senior notes during the first quarter 2026"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Payments are stated in F3 and P3; the next declaration is not in the evidence.",
-    "claim": "What annual variable dividend and buyback pace will follow the large 2026 capital return? Dividends paid rose sharply, and no figure for the next annual variable dividend is in the evidence.",
-    "facts": [
-     "F3",
-     "F1",
-     "P3",
-     "P7"
-    ],
-    "quotes": [
-     "partially offset by the payment of our annual variable common share dividend"
-    ],
+    "quotes": [],
     "support": "number_not_listed"
    },
    {
-    "basis": "Margin and drivers are stated in P3; sustainability is inferred.",
-    "claim": "Is the 27.2% personal property margin sustainable while underwriting restrictions are lifted and rates are trimmed? The margin was helped by a low level of catastrophe losses.",
+    "basis": "Margin change stated; the split of causes is partly inferred from the MD&A wording.",
+    "claim": "Is the drop in Commercial Lines underwriting margin to 7.4% from 10.8% a temporary result of rate cuts and higher advertising and agent incentives, or a lasting trend?",
     "facts": [
      "P3",
-     "P4",
-     "P7"
-    ],
-    "quotes": [
-     "The strong underwriting profit margin in personal property was primarily driven by a low level of incurred catastrophe losses, prior period rate increases, and lower loss frequency"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Margins are stated in P3; the direction ahead is inferred.",
-    "claim": "Will Commercial Lines margin keep falling as growth is bought with rate cuts and advertising? Its underwriting margin fell to 7.4% from 10.8%.",
-    "facts": [
-     "P3"
+     "P4"
     ],
     "quotes": [
      "Total Commercial Lines generated an underwriting profit margin of 7.4%, compared to 10.8% in the same period last year"
@@ -1290,10 +1510,11 @@
     "support": "supported"
    },
    {
-    "basis": "The line items are stated in F3; the cause is not given in the retrieved passages.",
-    "claim": "Why did operating cash flow fall to 12,492 from 14,378 (table in millions)? The cash flow lines show a swing in accounts payable and accrued liabilities, but the evidence gives no explanation.",
+    "basis": "Inferred from line items in the cash flow statement; the 10-Q liquidity text was not provided.",
+    "claim": "Why was net cash provided by operating activities lower than a year earlier despite higher net income, and is that a timing effect?",
     "facts": [
-     "F3"
+     "F3",
+     "F2"
     ],
     "quotes": [],
     "support": "supported"
@@ -1302,18 +1523,18 @@
  },
  "ticker": "PGR",
  "under_review": null,
- "upside": -0.14526980937941913,
+ "upside": 0.08815439378640955,
  "valuation": null,
- "value_base": 188.37984749157988,
- "value_bear": 139.1452792101485,
- "value_bull": 283.25381959470474,
+ "value_base": 242.8977878500787,
+ "value_bear": 159.17597754704173,
+ "value_bull": 396.2376368693871,
  "value_per_filed_share": {
-  "base": 188.37984749157988,
-  "bear": 139.1452792101485,
-  "bull": 283.25381959470474
+  "base": 242.8977878500787,
+  "bear": 159.17597754704173,
+  "bull": 396.2376368693871
  },
  "valued": true,
- "verdict": "AVOID",
+ "verdict": "WATCH",
  "verdict_depends_on_rate": null,
- "verdict_reason": "expected return -4.2 points a year against the required return over 3 years"
+ "verdict_reason": "expected return +5.4 points a year against the required return over 3 years; the two runs do not both reach BUY"
 }
