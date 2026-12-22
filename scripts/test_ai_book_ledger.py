@@ -43,8 +43,8 @@ def test_targets_are_the_buy_names_with_no_screener_gate():
     assert tp.ai_book_targets({}) == {} and tp.ai_book_targets(None) == {} and tp.ai_book_targets({"tickers": {}}) == {}
 
 
-def _run(tmp_path, monkeypatch, session, overlay, seed=None, paused=False):
-    monkeypatch.setattr(tp, "AI_BOOK_PAUSED", paused)
+def _run(tmp_path, monkeypatch, session, overlay, seed=None, start="2026-11-27"):
+    monkeypatch.setattr(tp, "AI_BOOK_START", start)
     d = tmp_path / "data"
     d.mkdir(parents=True, exist_ok=True)
     sp = d / "stocks.json"
@@ -102,12 +102,19 @@ def test_a_name_that_stops_being_buy_leaves_after_the_exit_grace_and_a_new_buy_e
     assert set(_ai(book)["state"]["holdings"]) == {"TESTB", "TESTE"}
 
 
-def test_a_paused_book_is_not_advanced_while_the_others_are(tmp_path, monkeypatch):
-    before = _run(tmp_path, monkeypatch, "2026-11-27", read())
-    for session in ("2026-11-30", "2026-12-01"):
-        book = _run(tmp_path, monkeypatch, session, read(TESTA="AVOID", TESTB="BUY"), paused=True)
-    assert _ai(book) == _ai(before)                                       # no trade, no row, no exit clock
-    assert book["ledgers"]["equal"]["nav_series"][-1]["date"] == "2026-12-01"
+def test_the_restart_keeps_the_old_record_and_starts_a_new_book_from_cash(tmp_path, monkeypatch):
+    _run(tmp_path, monkeypatch, "2026-11-27", read())
+    before = _run(tmp_path, monkeypatch, "2026-11-30", read(TESTA="AVOID"))                     # TESTA is in its exit grace
+    start = "2026-12-22"
+    wait = _run(tmp_path, monkeypatch, "2026-12-21", read(TESTB="BUY"), start=start)             # before the start: neither traded nor marked
+    assert _ai(wait) == _ai(before) and tp.AI_BOOK_OLD not in wait["ledgers"]
+    assert wait["ledgers"]["equal"]["nav_series"][-1]["date"] == "2026-12-21"
+    new = _run(tmp_path, monkeypatch, start, read(TESTA="AVOID", TESTB="BUY"), start=start)
+    assert new["ledgers"][tp.AI_BOOK_OLD] == _ai(before)                                        # the whole old record
+    assert set(_ai(new)["state"]["holdings"]) == {"TESTB", "TESTE"}                            # today's BUY names at once, no leftover, no exit wait
+    assert [r["date"] for r in _ai(new)["nav_series"]] == [start] and _ai(new)["summary"]["inception"] == start and _ai(new)["closed"] == []
+    nxt = _run(tmp_path, monkeypatch, "2026-12-23", read(TESTB="BUY"), start=start)              # once only
+    assert nxt["ledgers"][tp.AI_BOOK_OLD] == _ai(before) and [r["date"] for r in _ai(nxt)["nav_series"]] == [start, "2026-12-23"]
 
 
 def test_the_monthly_books_are_no_longer_seeded_or_advanced(tmp_path, monkeypatch):
