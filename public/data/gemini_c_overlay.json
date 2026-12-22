@@ -2,10 +2,10 @@
  "count": 296,
  "effort": "high",
  "fill_complete": false,
- "generated_at": "2026-12-22T10:47:59Z",
+ "generated_at": "2026-12-22T10:48:22Z",
  "list_covered": 157,
  "list_names": 159,
- "model": "glm-5.3-flash",
+ "model": "claude-haiku-5-5",
  "note": "Gemini reading of SEC filings in the place of the local model; values per share from code using Gemini's choices, where both seeds agree. Paper only, not investment advice.",
  "schema": "gemini_c_site_v1",
  "tickers": {
@@ -12990,99 +12990,49 @@
    "verdict_reason": "too little filed history (fewer than 3 fiscal years, or no revenue in SEC's company facts)"
   },
   "MRX": {
-   "alpha_pts": 54.455894097275646,
+   "alpha_pts": null,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-11-05T12:35:05.000Z",
     "accepted_utc": "2026-11-05T17:35:05Z",
     "accession": "0001997464-26-000075",
-    "decision_time": "2026-12-21T05:31:05Z",
+    "decision_time": "2026-12-22T10:48:03Z",
     "form": "6-K",
     "period": "2026-09-30"
    },
    "claims": 106,
    "claims_supported": 97,
-   "date": "2026-12-21T05:31:05Z",
-   "decided": {
-    "method": "decided.v1",
-    "version": "decided.v3.8.5 2026-12-21 G2"
-   },
-   "equity_value": 14267361285.531868,
-   "family": "operating",
-   "far_from_price": true,
-   "filed_shares": 74083452.8937793,
+   "date": "2026-12-22T10:48:03Z",
+   "family": "financial",
    "flags": [
     "Marex completed the acquisition of Winterflood Securities in December 2025.",
     "Marex announced the acquisition of Webb Traders, a European equity derivatives market maker, on February 05, 2026 and completed the acquisition in August 2026.",
     "Marex completed the acquisition of Levmet in June 2026, contributing within the Market Making segment."
    ],
    "in_code_book": false,
-   "ke": 0.1100011037187017,
-   "market_cap_at_publish": 4494344388,
-   "model": "glm-5.3-flash",
+   "ke": null,
+   "model": "claude-haiku-5-5",
    "news_count": 4,
-   "no_value_reason": null,
+   "no_value_reason": "too little filed history (fewer than 3 fiscal years, or no revenue in SEC's company facts)",
    "pending_offer": null,
-   "price_at_publish": 62.02,
    "qwen_book": null,
-   "rate": {
-    "beta": {
-     "beta_own": 1.059771528639627,
-     "beta_se": 0.059094640381347825,
-     "beta_used": 1.0536399662802038,
-     "beta_used_unclamped": 1.0536399662802038,
-     "days": 665,
-     "first_day": "2024-04-26",
-     "last_day": "2026-12-18",
-     "sector_loading": 0.8780600000000001,
-     "source": "own_vasicek",
-     "tau2": 0.1,
-     "ticker": "MRX",
-     "version": "m3q.beta.v3",
-     "weight_own": 0.9662566134062782,
-     "why": null
-    },
-    "closure_erp": 0.057041404694322756,
-    "ke": 0.1100011037187017,
-    "loading_adjusted": 0.8780600000000001,
-    "rf": 0.0499,
-    "version": "m3q.coe.v4"
-   },
-   "rate_band_verdicts": {
-    "high": "BUY",
-    "low": "BUY"
-   },
+   "rate_band_verdicts": null,
    "reading": {
     "date": "2026-12-21T05:31:05Z",
     "model": "glm-5.3-flash via the Z.ai API",
-    "reused": false,
+    "reused": true,
     "run_dir": "cache/m3m_glm/runs/MRX_20261221T053105Z_353cc62a2583_1"
    },
    "release_truncated": [
     "0001997464-26-000075"
    ],
-   "screener_commit": "ac08cc60ee0f634fcaa9e9d77ea3446989d68b1e",
-   "seed_base": {
-    "1000": 170.17286804222047,
-    "3000": 214.99711872900582
-   },
-   "seeds_agree": false,
-   "share_unit_note": null,
+   "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
    "source": "on request (method_changed)",
    "under_review": null,
-   "upside": 2.174514468367409,
-   "value_base": 192.58499338561313,
-   "value_bear": 116.89874481341879,
-   "value_bull": 319.5477051642257,
-   "value_per_filed_share": {
-    "base": 192.58499338561313,
-    "bear": 116.89874481341879,
-    "bull": 319.5477051642257
-   },
-   "valued": true,
-   "verdict": "BUY",
-   "verdict_depends_on_rate": false,
-   "verdict_reason": "expected return +54.5 points a year against the required return over 3 years"
+   "valued": false,
+   "verdict": "NO_CALL",
+   "verdict_depends_on_rate": null,
+   "verdict_reason": "too little filed history (fewer than 3 fiscal years, or no revenue in SEC's company facts)"
   },
   "MSFT": {
    "alpha_pts": -11.43398631394722,
@@ -22224,11 +22174,11 @@
    "verdict_reason": "expected return +10.0 points a year against the required return over 3 years; the two runs do not both reach BUY"
   }
  },
- "valued_count": 189,
+ "valued_count": 188,
  "verdict_counts": {
   "AVOID": 96,
-  "BUY": 61,
-  "NO_CALL": 109,
+  "BUY": 60,
+  "NO_CALL": 110,
   "WATCH": 30
  },
  "verdict_rule": "Expected value = the bear, base and bull values weighted by the valuation's probabilities. BUY: its return over 3 years is 4 points a year or more above the required return, in both runs. WATCH: above zero. AVOID: zero or less. NO_CALL: not valued."
