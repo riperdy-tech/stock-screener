@@ -1,68 +1,261 @@
 {
- "alpha_pts": 24.599333028602267,
+ "alpha_pts": 37.91572105987259,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
- "claims": 67,
- "claims_supported": 63,
- "date": "2026-11-17T23:35:25Z",
+ "based_on": {
+  "accepted": "2026-11-06T18:00:48.000Z",
+  "accepted_utc": "2026-11-06T23:00:48Z",
+  "accession": "0001193125-26-451363",
+  "decision_time": "2026-12-22T18:22:54Z",
+  "form": "10-Q",
+  "period": "2026-09-30"
+ },
+ "claims": 88,
+ "claims_supported": 87,
+ "date": "2026-12-22T18:22:54Z",
  "decided": {
   "flags": [
+   "situation_unclear",
    "run 1000: base_year_not_representative",
    "run 1000: confidence_low",
-   "run 1000: quotes_verified: 11 of 11",
+   "run 1000: quotes_verified: 10 of 10",
+   "run 1000: shares_at_the_interim: 30,949,899 to 29,689,724, 26,253,000 paid for it since the base year",
    "run 3000: base_year_not_representative",
    "run 3000: confidence_low",
-   "run 3000: quotes_verified: 10 of 10"
+   "run 3000: quotes_verified: 12 of 12",
+   "run 3000: shares_at_the_interim: 30,949,899 to 29,689,724, 26,253,000 paid for it since the base year"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "roe 0.2794, growth 0.0375, r 0.0936, F 10",
+  "old_defaults_inputs": "roe 0.2794, growth 0.0375, r 0.0783, F 10",
   "route": "financial",
-  "run_gap": 0.08341043417625595,
+  "run_gap": 0.09636020823868148,
   "runs": {
    "1000": {
     "confidence": "low",
     "diagnostics": {
-     "equity_value": 1505624416.3338675,
-     "implied_pb": 3.2239234710918687,
-     "seam_ratio": 1.074600000000003,
-     "tv_share": 0.4774376611426544
+     "equity_value": 1699545444.6638536,
+     "implied_pb": 3.568518911728882,
+     "seam_ratio": 1.1108571428571439,
+     "tv_share": 0.5783772310506269
     },
     "flags": [
      "base_year_not_representative",
      "confidence_low",
-     "quotes_verified: 11 of 11"
+     "quotes_verified: 10 of 10",
+     "shares_at_the_interim: 30,949,899 to 29,689,724, 26,253,000 paid for it since the base year"
     ],
     "inputs": {
      "book_growth": [
-      0.25,
-      0.17,
-      0.13,
-      0.1,
+      0.27,
+      0.16,
+      0.12,
+      0.09,
       0.08
+     ],
+     "fade_years": 10,
+     "long_run_roe": 0.12,
+     "roe": [
+      0.39,
+      0.25,
+      0.2,
+      0.17,
+      0.15
+     ],
+     "terminal_growth": 0.03
+    },
+    "old_defaults_inputs": "roe 0.2794, growth 0.0375, r 0.0783, F 10",
+    "prior_read_claims": {
+     "dropped_unsupported": 1,
+     "kept": 87
+    },
+    "ranges": {
+     "book_growth_y3": [
+      0.07,
+      0.17
+     ],
+     "long_run_roe": [
+      0.09,
+      0.16
+     ],
+     "terminal_growth": [
+      0.02,
+      0.04
+     ]
+    },
+    "reasons": {
+     "book_growth": {
+      "quotes": [
+       {
+        "id": "F1",
+        "quote": "Total Stockholders' Equity | 599,141 | 505,251"
+       },
+       {
+        "id": "P7",
+        "quote": "repurchasing up to an aggregate of $50.0 million of common stock through December 31, 2027"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "Equity was $599.1 million at September 30, 2026, up from $505.3 million. Year 1 growth is large (about 0.27) from retained earnings, partly offset by a $22.7 million after-tax unrealized loss and $27.9 million of buybacks. Later growth slows as ROE falls and the new $50 million buyback program takes about a third to half of earnings."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "P3",
+        "quote": "Net combined ratio of 73.1%, a 21.1 point improvement from 94.2% in the prior year"
+       }
+      ],
+      "quotes_given": 1,
+      "why": "The step from the peak to a through-cycle return is large and the business is volatile. A ten-year fade lets reserve releases, reinsurance savings and cheap catastrophe years normalize gradually."
+     },
+     "long_run_roe": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Return on opening common equity over the years above: min -0.4500, p25 -0.1689, median 0.2794, p75 0.3458, max 0.6726, last 0.6726."
+       },
+       {
+        "id": "P2",
+        "quote": "nearly all of our premium in force related to business in coastal states"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "Through the cycle a coastal property insurer earns well below the 2025-26 peak, given the record's median of 0.28 and its loss years. Rate adequacy, lower litigated-claim costs in Florida and a 73% combined ratio support a return above the 7.83% cost of equity, but catastrophe concentration, reinsurance repricing and competition cap it. I use 0.12 with a wide range."
+     },
+     "roe": {
+      "quotes": [
+       {
+        "id": "P7",
+        "quote": "Annualized return on equity of 35.1% for the third quarter of 2026 and 36.1% year to date"
+       },
+       {
+        "id": "P4",
+        "quote": "favorable net loss development to moderate as loss reserves now more closely reflect the current claims environment"
+       },
+       {
+        "id": "P7",
+        "quote": "The catastrophe excess of loss reinsurance placement generated treaty-year expense savings of $63.2 million, of which seven-twelfths will be recognized in calendar year 2026."
+       }
+      ],
+      "quotes_given": 3,
+      "why": "Year 1 (2026) is mostly known: year-to-date return is 36.1% annualized and net income is $149.3 million after nine months, which gives about 0.39 on the $505.3 million opening equity. After that the return fades. Reserve releases are expected to moderate, and the reinsurance saving is recognized only through the treaty year ending May 2027, after which it depends on renewal pricing. Equity also becomes a bigger base for earnings."
+     },
+     "terminal_growth": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "long-run nominal growth anchor g_anchor 0.0375"
+       },
+       {
+        "id": "P4",
+        "quote": "Premiums-in-force were $1.40 billion, down 2.8% from $1.44 billion in the third quarter of 2025"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "Premiums in force are shrinking (down 2.8%) and the company is only beginning to grow again, so the long-run growth of equity should sit at or below the nominal anchor of 0.0375. I use 0.03."
+     }
+    },
+    "risks": [
+     {
+      "bear_value": 0.05,
+      "input_hit": "roe",
+      "risk": "A major hurricane or series of storms exceeds reinsurance protection, or reserve releases stop and reserves turn adverse"
+     },
+     {
+      "bear_value": 0.08,
+      "input_hit": "long_run_roe",
+      "risk": "Reinsurance renewal in June 2027 is much costlier and the treaty savings reverse, so the through-cycle return is lower"
+     },
+     {
+      "bear_value": 0.015,
+      "input_hit": "terminal_growth",
+      "risk": "Commercial residential competition keeps shrinking premium, and growth is held back by capital return"
+     }
+    ],
+    "route": "financial",
+    "scenarios": {
+     "bear": {
+      "book_growth": [
+       0.22000000000000003,
+       0.11000000000000001,
+       0.07,
+       0.04000000000000001,
+       0.030000000000000013
+      ],
+      "long_run_roe": 0.09,
+      "terminal_growth": 0.02
+     },
+     "bull": {
+      "book_growth": [
+       0.32000000000000006,
+       0.21000000000000002,
+       0.17,
+       0.14,
+       0.13
+      ],
+      "long_run_roe": 0.16,
+      "terminal_growth": 0.04
+     }
+    },
+    "situation": {
+     "_note": "capital_constrained marked unclear",
+     "base_year_representative": "no",
+     "capital_constrained": "unclear",
+     "institution": "insurer",
+     "roe_position": "The 2025 return on opening equity of 0.6726 is far above the long-run level. It reflects a very light catastrophe year, $13.5 million of favorable prior-year reserve development, falling reinsurance cost, and a small opening equity base after losses in 2021-22. 2026 is still very strong (36.1% annualized year to date) but is helped by cheaper catastrophe reinsurance, reserve releases and low catastrophe losses. These tailwinds should fade, and Florida hurricane exposure can reverse earnings quickly.",
+     "why": "The base year is not representative: the record runs from -0.45 to 0.67 over five years, and 2025 is the peak. Growth in book equity is driven by retained earnings less buybacks of about $50 million a year, and no dividends are shown. Statutory surplus of $392.5 million against net earned premium of roughly $800 million could limit payouts. The evidence does not show holding-company cash or subsidiary dividend capacity, so I cannot say whether capital binds."
+    },
+    "value_at_old_defaults": 107.64278756851147,
+    "values": {
+     "base": 60.72800638597817,
+     "bear": 39.953942831631366,
+     "bull": 122.36065701057801
+    }
+   },
+   "3000": {
+    "confidence": "low",
+    "diagnostics": {
+     "equity_value": 1869134443.3813243,
+     "implied_pb": 3.9297881255014233,
+     "seam_ratio": 1.054699999999999,
+     "tv_share": 0.5484268647970291
+    },
+    "flags": [
+     "base_year_not_representative",
+     "confidence_low",
+     "quotes_verified: 12 of 12",
+     "shares_at_the_interim: 30,949,899 to 29,689,724, 26,253,000 paid for it since the base year"
+    ],
+    "inputs": {
+     "book_growth": [
+      0.26,
+      0.15,
+      0.1,
+      0.08,
+      0.06
      ],
      "fade_years": 10,
      "long_run_roe": 0.13,
      "roe": [
       0.38,
-      0.27,
+      0.29,
       0.23,
-      0.2,
-      0.18
+      0.19,
+      0.16
      ],
      "terminal_growth": 0.035
     },
-    "old_defaults_inputs": "roe 0.2794, growth 0.0375, r 0.0936, F 10",
+    "old_defaults_inputs": "roe 0.2794, growth 0.0375, r 0.0783, F 10",
     "prior_read_claims": {
-     "dropped_unsupported": 4,
-     "kept": 63
+     "dropped_unsupported": 1,
+     "kept": 87
     },
     "ranges": {
      "book_growth_y3": [
-      0.08,
-      0.17
+      0.04,
+      0.15
      ],
      "long_run_roe": [
-      0.1,
+      0.09,
       0.17
      ],
      "terminal_growth": [
@@ -80,24 +273,24 @@
        {
         "id": "P7",
         "quote": "repurchasing up to an aggregate of $50.0 million of common stock through December 31, 2027"
+       },
+       {
+        "id": "P4",
+        "quote": "The Florida commercial residential market remains highly competitive"
        }
       ],
-      "quotes_given": 2,
-      "why": "Equity was already 599.1M at September 30 against 505.3M at year-end, so year 1 growth is about 25%. After that, growth slows as earnings fall and payouts continue, including a new 50M buyback programme. Unrealized losses on bonds and the buybacks are modest offsets."
+      "quotes_given": 3,
+      "why": "Equity was $599.1M at September 30 versus $505.3M at year-end, so 2026 growth is already about 18% with the fourth quarter still to come, which supports about 0.26 for the year. Growth then slows as earnings fall back and the $50.0M buyback program plus the gradual build-up of payout absorb more earnings. Premium growth is thin (gross premiums written down 3.1% in Q3), so there is little need for capital to support growth."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P4",
-        "quote": "We successfully completed the placement of our catastrophe excess of loss reinsurance program with higher coverage levels than the prior-year while achieving a lower total and risk-adjusted cost."
-       },
-       {
         "id": "P7",
-        "quote": "Debt-to-capital ratio improved to 10.5% from 15.3% in the prior-year quarter."
+        "quote": "The catastrophe excess of loss reinsurance placement generated treaty-year expense savings of $63.2 million, of which seven-twelfths will be recognized in calendar year 2026."
        }
       ],
-      "quotes_given": 2,
-      "why": "The excess return should compete away over about a decade as the cycle softens and reinsurance and cat experience normalise. Debt is low and the 2026 reinsurance placement was cheaper."
+      "quotes_given": 1,
+      "why": "The 2026 combined ratio is at a cyclical extreme, and the reinsurance savings are fixed only through the treaty year ending May 31, 2027. A ten-year fade lets the return move gradually toward a through-cycle level."
      },
      "long_run_roe": {
       "quotes": [
@@ -107,11 +300,15 @@
        },
        {
         "id": "P2",
-        "quote": "As of December 31, 2025, nearly all of our premium in force related to business in coastal states"
+        "quote": "nearly all of our premium in force related to business in coastal states"
+       },
+       {
+        "id": "P3",
+        "quote": "Net combined ratio of 73.1%, a 21.1 point improvement from 94.2% in the prior year"
        }
       ],
-      "quotes_given": 2,
-      "why": "A coastal property writer has volatile returns. The filed record shows a median of 0.28 but a minimum of -0.45, and 2021-22 were losses. Cost of equity is 9.4%, and competition in commercial residential and a softening cycle should erode excess returns. I settle at about 13%, above r, because the underwriting franchise and reinsurance structure now look much better."
+      "quotes_given": 3,
+      "why": "A coastal property writer with 2021-2022 losses cannot be assumed to earn the current return forever. Through-cycle, I put it near 13%, above the 7.83% cost of equity because rates are adequate, but well below the 28% median since 2020 because catastrophes, reinsurance repricing and competition will pull it down."
      },
      "roe": {
       "quotes": [
@@ -121,46 +318,46 @@
        },
        {
         "id": "P4",
-        "quote": "this level of favorable net loss development is not expected to continue in the future"
+        "quote": "the Company expects favorable net loss development to moderate as loss reserves now more closely reflect the current claims environment"
        },
        {
-        "id": "P3",
-        "quote": "Net combined ratio of 73.1%, a 21.1 point improvement from 94.2% in the prior year"
+        "id": "P7",
+        "quote": "The catastrophe excess of loss reinsurance placement generated treaty-year expense savings of $63.2 million, of which seven-twelfths will be recognized in calendar year 2026."
        }
       ],
       "quotes_given": 3,
-      "why": "Nine-month 2026 net income of 149.3M and a 36.1% year-to-date ROE put 2026 near 0.38 on the 505.3M opening equity. The 2025 return was 0.67, and the Q3 ROE is already below the prior-year quarter's 49.2%. Management says reserve releases will moderate, and the 2024 combined ratio was 94.2%, so I fade the return steadily through year 5."
+      "why": "Nine-month 2026 earnings put year 1 at about $190-200M on $505.3M opening equity, roughly 0.38. After that I fade the return as reserve releases moderate, catastrophe losses revert toward normal, and the equity base keeps growing."
      },
      "terminal_growth": {
       "quotes": [
        {
-        "id": "P4",
-        "quote": "The Florida commercial residential market remains highly competitive"
+        "id": "REC",
+        "quote": "Cost of equity r 0.0783; long-run nominal growth anchor g_anchor 0.0375."
        },
        {
-        "id": "P7",
-        "quote": "includes our entry to the State of Texas on an excess and surplus lines basis"
+        "id": "P4",
+        "quote": "Our rates are now adequate in nearly all of our territories which are currently open for new business."
        }
       ],
       "quotes_given": 2,
-      "why": "The growth anchor is 3.75%. Premium in force is shrinking in Florida commercial residential, partly offset by personal lines growth elsewhere and Texas E&S entry, so I use a slightly lower rate."
+      "why": "A mature regional insurer that is shrinking its Florida commercial book and growing selectively elsewhere should grow its equity about in line with the long-run nominal anchor, slightly below it."
      }
     },
     "risks": [
      {
-      "bear_value": 0.05,
+      "bear_value": 0.0,
       "input_hit": "roe",
-      "risk": "A severe hurricane or series of storms exceeds reinsurance protection and cuts earnings and equity."
+      "risk": "A major hurricane or run of storms exceeds reinsurance protection in the coastal footprint, producing a loss year"
      },
      {
       "bear_value": 0.09,
       "input_hit": "long_run_roe",
-      "risk": "Reserve releases end and reinsurance costs rise at renewal, so margins revert toward 2024 levels."
+      "risk": "Reinsurance cost rises at the June 2027 renewal and reserve releases fade, pushing the combined ratio toward 90% or higher"
      },
      {
-      "bear_value": 0.06,
+      "bear_value": 0.04,
       "input_hit": "book_growth",
-      "risk": "Statutory surplus limits dividends to the holding company, or the company chooses to retain capital for growth, slowing buybacks and changing book growth."
+      "risk": "Competition and shrinking commercial premium cut earnings, and heavier buybacks or capital needs for the Texas expansion change how fast equity grows"
      }
     ],
     "route": "financial",
@@ -168,21 +365,21 @@
      "bear": {
       "book_growth": [
        0.2,
-       0.12000000000000001,
-       0.08,
-       0.05,
-       0.03
+       0.09,
+       0.04,
+       0.019999999999999997,
+       -6.938893903907228e-18
       ],
-      "long_run_roe": 0.1,
+      "long_run_roe": 0.09,
       "terminal_growth": 0.025
      },
      "bull": {
       "book_growth": [
-       0.29000000000000004,
-       0.21000000000000002,
-       0.17,
-       0.14,
-       0.12000000000000001
+       0.31,
+       0.19999999999999998,
+       0.15,
+       0.13,
+       0.10999999999999999
       ],
       "long_run_roe": 0.17,
       "terminal_growth": 0.045
@@ -190,214 +387,35 @@
     },
     "situation": {
      "base_year_representative": "no",
-     "capital_constrained": "unclear",
+     "capital_constrained": "no",
      "institution": "insurer",
-     "roe_position": "The return on equity is very high because Heritage is a Florida-weighted coastal property insurer in a benign stretch. Rate increases, Florida litigation reform, a lower reinsurance bill and favourable reserve releases have pushed the combined ratio to the low 70s, and the base-year equity is small. It was loss-making in 2021 and 2022 and earned a 94.2% combined ratio in 2024. The current level reflects a light catastrophe run and reserve releases that management says will fade, so I expect a step down toward a mid-teens or lower ROE.",
-     "why": "The 2025 ROE of 0.67 sits on equity rebuilt from 131.0M in 2022 and is not a normal level. Nearly all premium is coastal, so one severe season could wipe out several years of earnings. Book growth is limited more by management's choice to return capital through buybacks than by a shortage of regulatory capital. Year-end statutory surplus was 392.5M against 505.3M of GAAP equity, and the packet gives no current surplus or dividend capacity, so I rate the constraint as unclear."
+     "roe_position": "The 2025 and 2026 return on equity is far above any normal level. It comes from a very low combined ratio (73.1% in 2025, 72.9% year to date in 2026) after years of rate increases and re-underwriting, light catastrophe losses, Florida legal reform, a sharp cut in reinsurance cost, and favorable reserve releases that management says will moderate. The 2020-2022 losses show how volatile a coastal property insurer is. Also, the opening equity base is small ($505.3M), which inflates the ratio.",
+     "why": "Heritage earned a 67% return on opening equity in 2025 on a base rebuilt from $131.0M in 2022, so the base year is a peak, not a through-cycle figure. Equity grew 37% in a year while the company repurchased only $27.9M of stock, so earnings are retained far faster than they are returned. Combined statutory surplus was $392.5M at year-end 2025, and 2026 year-end surplus is not in the packet, so the constraint looks loose but is not verified. Growth in equity will slow as buybacks continue and the return fades toward a cat-exposed through-cycle level."
     },
-    "value_at_old_defaults": 76.14012670079295,
+    "value_at_old_defaults": 107.64278756851147,
     "values": {
-     "base": 52.629915131310696,
-     "bear": 37.963904328747255,
-     "bull": 88.3849425791306
-    }
-   },
-   "3000": {
-    "confidence": "low",
-    "diagnostics": {
-     "equity_value": 1385067483.1317606,
-     "implied_pb": 2.9657805223347586,
-     "seam_ratio": 1.0759444444444457,
-     "tv_share": 0.48815682528212534
-    },
-    "flags": [
-     "base_year_not_representative",
-     "confidence_low",
-     "quotes_verified: 10 of 10"
-    ],
-    "inputs": {
-     "book_growth": [
-      0.25,
-      0.18,
-      0.12,
-      0.09,
-      0.07
-     ],
-     "fade_years": 10,
-     "long_run_roe": 0.13,
-     "roe": [
-      0.37,
-      0.26,
-      0.21,
-      0.18,
-      0.16
-     ],
-     "terminal_growth": 0.035
-    },
-    "old_defaults_inputs": "roe 0.2794, growth 0.0375, r 0.0936, F 10",
-    "prior_read_claims": {
-     "dropped_unsupported": 4,
-     "kept": 63
-    },
-    "ranges": {
-     "book_growth_y3": [
-      0.06,
-      0.17
-     ],
-     "long_run_roe": [
-      0.09,
-      0.16
-     ],
-     "terminal_growth": [
-      0.025,
-      0.045
-     ]
-    },
-    "reasons": {
-     "book_growth": {
-      "quotes": [
-       {
-        "id": "F1",
-        "quote": "Total Stockholders' Equity | 599,141 | 505,251"
-       },
-       {
-        "id": "P7",
-        "quote": "for the purpose of repurchasing up to an aggregate of $50.0 million of common stock through December 31, 2027"
-       }
-      ],
-      "quotes_given": 2,
-      "why": "Equity rose from $505.3M to $599.1M in nine months, so year 1 growth is high even after buybacks. Growth should slow as ROE falls and as buybacks (the new $50M program) and limits on subsidiary dividends take a larger share of earnings."
-     },
-     "fade_years": {
-      "quotes": [
-       {
-        "id": "P1",
-        "quote": "combined statutory surplus for our three insurance company subsidiaries of $392.5 million"
-       }
-      ],
-      "quotes_given": 1,
-      "why": "Moving from the current exceptional returns to a cycle-average ROE should take about a decade, since rate adequacy and reform gains fade slowly while competition and reinsurance costs reset over several treaty years."
-     },
-     "long_run_roe": {
-      "quotes": [
-       {
-        "id": "P3",
-        "quote": "Net combined ratio of 73.1%, a 21.1 point improvement from 94.2% in the prior year"
-       },
-       {
-        "id": "P4",
-        "quote": "The Florida commercial residential market remains highly competitive"
-       }
-      ],
-      "quotes_given": 2,
-      "why": "A Florida-heavy, coastal property writer should earn modestly above the 9.4% cost of equity over a full cycle. Competition in commercial residential, reinsurance cost swings and a 94.2% combined ratio as recently as 2024 argue against holding anything near current returns."
-     },
-     "roe": {
-      "quotes": [
-       {
-        "id": "P7",
-        "quote": "Annualized return on equity of 35.1% for the third quarter of 2026 and 36.1% year to date"
-       },
-       {
-        "id": "P4",
-        "quote": "the Company expects favorable net loss development to moderate"
-       },
-       {
-        "id": "REC",
-        "quote": "$-154.4 million"
-       }
-      ],
-      "quotes_given": 3,
-      "why": "Year 1 (2026) is mostly known: nine-month income is $149.3M, about 0.37 of opening equity of $505.3M. After that, ROE should fall as reserve releases fade, catastrophe losses normalize and equity grows. The 2022 loss year shows how far the ROE can drop."
-     },
-     "terminal_growth": {
-      "quotes": [
-       {
-        "id": "REC",
-        "quote": "Cost of equity r 0.0936; long-run nominal growth anchor g_anchor 0.0375."
-       },
-       {
-        "id": "P4",
-        "quote": "Gross premiums written decreased 3.1% to $322.8 million from $333.2 million in the prior-year quarter"
-       }
-      ],
-      "quotes_given": 2,
-      "why": "Premiums written are shrinking (-3.1% in Q3), with growth plans in Texas not yet showing in the numbers. A long-run growth rate near the nominal anchor is reasonable, set slightly below it."
-     }
-    },
-    "risks": [
-     {
-      "bear_value": 0.1,
-      "input_hit": "roe",
-      "risk": "A major hurricane or run of storms exceeds reinsurance protection, or reserve releases reverse into adverse development."
-     },
-     {
-      "bear_value": 0.09,
-      "input_hit": "long_run_roe",
-      "risk": "Reinsurance costs reset higher and Florida competition erodes margins, so the long-run ROE sits close to the cost of equity."
-     },
-     {
-      "bear_value": 0.05,
-      "input_hit": "book_growth",
-      "risk": "Statutory surplus limits dividends or buybacks, or premium shrinkage continues, so book growth is slower."
-     }
-    ],
-    "route": "financial",
-    "scenarios": {
-     "bear": {
-      "book_growth": [
-       0.19,
-       0.12,
-       0.06,
-       0.03,
-       0.010000000000000009
-      ],
-      "long_run_roe": 0.09,
-      "terminal_growth": 0.025
-     },
-     "bull": {
-      "book_growth": [
-       0.30000000000000004,
-       0.23,
-       0.17,
-       0.14,
-       0.12000000000000002
-      ],
-      "long_run_roe": 0.16,
-      "terminal_growth": 0.045
-     }
-    },
-    "situation": {
-     "base_year_representative": "no",
-     "capital_constrained": "unclear",
-     "institution": "insurer",
-     "roe_position": "The 2025 return on opening equity of 0.6726 and the current 36% annualized ROE are inflated by peak conditions. Catastrophe losses are light, Florida litigation reform has cut claim costs, rates are adequate, reinsurance now costs less, and reserve releases are large ($14.0M in Q3 alone). The record also shows a long loss history (-0.45 in 2022, -0.17 in 2021) before the turn. Management says reserve releases will moderate, and the book is nearly all coastal, so a normal cat year would lower returns. Equity is also still small relative to earnings, which flatters the ratio.",
-     "why": "Statutory surplus of the three insurance subsidiaries was $392.5M at year-end 2025, against net premiums earned of roughly $0.8B, so regulatory capital and rating agencies likely limit how much can be paid out. The evidence gives no current surplus or dividend capacity. Buybacks are modest ($50M authorized for 2027), so book equity will keep compounding fast and growth sits above ROE-supportable payout until returns normalize. Heavy cat and reserve risk argues for retaining capital."
-    },
-    "value_at_old_defaults": 76.14012670079295,
-    "values": {
-     "base": 48.41578238074894,
-     "bear": 32.874674884370094,
-     "bull": 79.80228904488692
+     "base": 66.87597972273907,
+     "bear": 40.70672004925925,
+     "bull": 134.38668817871329
     }
    }
   },
-  "situation_unclear": false,
-  "value_at_old_defaults": 76.14012670079295,
-  "value_at_old_defaults_quoted": 76.14012670079295,
-  "version": "decided.fin.v1 2026-11-18 WO_NC9b"
+  "situation_unclear": true,
+  "value_at_old_defaults": 107.64278756851147,
+  "value_at_old_defaults_quoted": 107.64278756851147,
+  "version": "decided.fin.v4 2026-12-23 audit"
  },
- "equity_value": 1563677066.1913984,
+ "equity_value": 1894263564.4338243,
  "family": "financial",
- "far_from_price": false,
- "filed_shares": 30949899.0,
+ "far_from_price": true,
+ "filed_shares": 29689724.0,
  "flags": [
-  "The Board established a new share repurchase program of up to $50.0 million of common stock. It starts when the existing program expires.",
-  "The company repurchased 1,101,508 shares of common stock at a cost of $27.9 million in 2026, reducing shares outstanding.",
-  "Third-quarter results absorbed $15.8 million of pre-tax catastrophe losses, including $9.1 million from Hurricanes Lala and Lowell. The prior-year quarter had none."
+  "Heritage absorbed $15.8 million of pre-tax catastrophe losses in Q3 2026, including $9.1 million from Hurricanes Lala and Lowell. The prior-year quarter had no catastrophe losses.",
+  "The Board established a new share repurchase program of up to $50.0 million, to start when the existing program expires.",
+  "The company and the President of subsidiary Narragansett Bay Insurance Company determined that he will depart effective year-end 2026, as a termination without cause."
  ],
  "in_code_book": false,
- "ke": 0.09360305732783658,
+ "ke": 0.07832070234716138,
  "market_cap_at_publish": 888972455,
  "model": "claude-sonnet-5-5",
  "news": [
@@ -453,19 +471,26 @@
  "price_at_publish": 30.0,
  "qwen_book": null,
  "rate_band_verdicts": null,
- "screener_commit": "c11d60fc02dd794e7de6a1f1d58b97de3498a8a4",
- "seed_base": {
-  "1000": 52.629915131310696,
-  "3000": 48.41578238074894
+ "reading": {
+  "date": "2026-12-22T18:22:54Z",
+  "model": "claude-sonnet-5-5 via the Claude Code command line",
+  "reused": false,
+  "run_dir": "cache/m3m_sonnet/runs/HRTG_20261222T182254Z_038608f1713d_1"
  },
- "seeds_agree": true,
+ "release_truncated": [],
+ "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
+ "seed_base": {
+  "1000": 60.72800638597817,
+  "3000": 66.87597972273907
+ },
+ "seeds_agree": false,
  "share_unit_note": null,
- "source": "valuation inputs decided by claude-sonnet-5-5 (new valuation method, 2026-11-18)",
+ "source": "on request (method_changed)",
  "tasks": {
   "business_model": [
    {
-    "basis": "stated in the 10-K Item 1 business description",
-    "claim": "Heritage is a property and casualty insurance holding company. It sells mainly personal and commercial residential property insurance through its insurance subsidiaries.",
+    "basis": "stated in the cited item",
+    "claim": "Heritage is a super-regional property and casualty insurance holding company. It sells mainly personal and commercial residential property insurance through its insurance subsidiaries.",
     "facts": [
      "P1"
     ],
@@ -475,8 +500,28 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-K Item 1",
-    "claim": "The company reports a single operating and reporting segment, so the evidence gives no segment-level revenue or cost split.",
+    "basis": "stated in the cited item; the per-policy comparison is inferred from the policy and premium counts",
+    "claim": "Personal residential is the largest line by size. At December 31, 2025 it had 345,121 policies in force and $1.2 billion of annualized premium. Commercial residential had 3,059 policies and $265.0 million of annualized premium.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "345,121 personal residential policies in force, representing $1.2 billion of annualized premium"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item (table in thousands)",
+    "claim": "The premium mix at September 30, 2026 is still dominated by personal residential, which had premiums-in-force of 1,157,426 out of a total of 1,399,670. Commercial residential had 232,126 (table in thousands).",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Heritage reports a single operating and reporting segment. The evidence gives no profit breakdown by product or state.",
     "facts": [
      "P1"
     ],
@@ -486,30 +531,43 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the supplemental information table of the quarterly MD&A",
-    "claim": "The book is mostly personal residential. In the latest quarterly report, personal residential had 335,909 policies and 1,157,426 of premiums in force (table in thousands). Commercial residential had 3,228 policies and 232,126 of premiums in force (table in thousands).",
+    "basis": "stated in P2; the footprint list is in P3",
+    "claim": "Nearly all in-force premium is written in coastal states, and the company's footprint spans eastern and gulf states, California and Hawaii. This concentrates both its market and its catastrophe exposure.",
     "facts": [
-     "P4"
+     "P2",
+     "P3"
     ],
-    "quotes": [],
+    "quotes": [
+     "nearly all of our premium in force related to business in coastal states"
+    ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-K Item 1 and Item 1A",
-    "claim": "Heritage sells through independent agents and controls underwriting and claims in-house, as a vertically integrated insurer.",
+    "basis": "stated in the cited items",
+    "claim": "Policies are sold through independent agents, with some concentration in large agency networks. Heritage P&C alone uses a network of more than 2,500 agents.",
     "facts": [
      "P1",
      "P2"
     ],
     "quotes": [
-     "We write personal and commercial insurance policies through a network of independent agents.",
+     "We write personal and commercial insurance policies through a network of independent agents."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "The company is vertically integrated, controlling underwriting, distribution and claims handling. It also runs its own vendor network for claims, which it says helps manage loss costs.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
      "We are vertically integrated and control or manage substantially all aspects of insurance underwriting, customer service, financial reporting and actuarial analysis, distribution and claims processing and adjusting."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the income statement and the 10-K MD&A definitions",
-    "claim": "Revenue is mainly net premiums earned, meaning gross premiums earned less premiums ceded to reinsurers. For the nine months, gross premiums earned were 1,057,497, ceded premiums were (451,089) and net premiums earned were 606,408, against total revenues of 646,095 (table in thousands).",
+    "basis": "stated in the cited items (table in thousands)",
+    "claim": "Revenue is mostly net premiums earned, which is gross premiums earned less premiums ceded to reinsurers. In Q3 2026 gross premiums earned of 352,781 less ceded premiums of 147,190 left net premiums earned of 205,591, within total revenue of 219,241 (table in thousands).",
     "facts": [
      "F2",
      "P3"
@@ -520,45 +578,11 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the quarterly MD&A",
-    "claim": "Premium volume is currently shrinking at the top line. In the third quarter, gross premiums written fell 3.1% to $322.8 million from $333.2 million, because lower commercial residential premiums outweighed personal lines growth.",
+    "basis": "stated in the cited items",
+    "claim": "Reinsurance is the largest cost lever on revenue. The ceded premium ratio fell to 41.7% in Q3 2026 from 46.1%, and ceded premiums fell 11.8% to $147.2 million, which lifted net premiums earned even as gross premiums earned fell.",
     "facts": [
-     "P4",
-     "F2"
-    ],
-    "quotes": [
-     "primarily reflecting lower commercial residential premiums, partially offset by growth in personal lines"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the supplemental table and MD&A",
-    "claim": "Commercial residential premiums in force fell (16.1)% while personal residential rose 0.2%, so mix and competition in the commercial line are a key revenue driver.",
-    "facts": [
+     "P7",
      "P4"
-    ],
-    "quotes": [
-     "primarily due to commercial residential premium reductions resulting from competitive pricing pressure"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 10-K MD&A",
-    "claim": "Rate changes reach earnings slowly, which is why they drive revenue with a lag. The company says a rate change can take up to twenty-four months to be fully earned.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "it can take up to twenty-four months for the complete impact of a rate change to be fully earned in our financial statements"
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "stated in the quarterly MD&A and earnings release",
-    "claim": "Reinsurance is the largest revenue offset and a major swing factor. Third-quarter ceded premiums fell 11.8% to $147.2 million from $166.8 million, and the ceded premium ratio was 41.7%.",
-    "facts": [
-     "P4",
-     "P7"
     ],
     "quotes": [
      "The reduction in ceded premiums reflected a full quarter of savings driven by the improved pricing of the Company\u2019s June 2026 catastrophe excess of loss program as well as the decrease in the northeast net quota share program, which was effective December 31, 2025."
@@ -566,89 +590,79 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-K and balance sheet",
-    "claim": "The reinsurance program mixes several coverage types and sits on the balance sheet as large prepaid and recoverable balances. Prepaid reinsurance premiums were 383,966 and reinsurance recoverable was 218,885 (table in thousands).",
-    "facts": [
-     "P1",
-     "F1"
-    ],
-    "quotes": [
-     "Our reinsurance program includes excess of loss, quota share, per risk and facultative coverage."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the quarterly MD&A",
-    "claim": "Investment income is a secondary revenue stream. Third-quarter net investment income rose 17.3% to $11.4 million from $9.7 million, on a larger invested asset base.",
-    "facts": [
-     "P4",
-     "F2"
-    ],
-    "quotes": [
-     "Net investment income increased 17.3% to $11.4 million from $9.7 million in the third quarter of 2025, reflecting growth in invested assets."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 10-K MD&A and the income statement",
-    "claim": "Other revenue is small and fee-based. It is mainly policy and pay-plan fees, and was 7,923 for the nine months (table in thousands).",
-    "facts": [
-     "P3",
-     "F2"
-    ],
-    "quotes": [
-     "Other revenue is primarily comprised of policy and pay-plan fees"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the income statement and earnings release",
-    "claim": "Losses and loss adjustment expenses are the largest cost. For the nine months they were 234,045 of total expenses of 442,198 (table in thousands), and the net loss ratio was 38.6%.",
-    "facts": [
-     "F2",
-     "P7"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 10-K risk factors and earnings release",
-    "claim": "Catastrophe exposure is a key cost driver because nearly all in-force premium is in coastal states. Third-quarter results absorbed $15.8 million of pre-tax catastrophe losses, with none in the prior-year quarter.",
-    "facts": [
-     "P2",
-     "P7"
-    ],
-    "quotes": [
-     "nearly all of our premium in force related to business in coastal states"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the quarterly MD&A",
-    "claim": "Prior-year reserve development has been flattering costs, and management expects that to fade. Third-quarter favorable development was $14.0 million, against $5.0 million in the prior-year quarter.",
+    "basis": "stated in the cited item",
+    "claim": "Written and earned premium volume is the main top-line driver, and it is currently shrinking in commercial residential. Gross premiums written fell 3.1% to $322.8 million in Q3 2026, with lower commercial residential premiums partly offset by personal lines growth.",
     "facts": [
      "P4"
     ],
     "quotes": [
-     "this level of favorable net loss development is not expected to continue in the future the Company expects favorable net loss development to moderate as loss reserves now more closely reflect the current claims environment"
+     "Gross premiums written decreased 3.1% to $322.8 million from $333.2 million in the prior-year quarter, primarily reflecting lower commercial residential premiums, partially offset by growth in personal lines."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the income statement footnote and the 10-K MD&A",
-    "claim": "Acquisition and administrative costs are shown net of ceding commission income from reinsurers. For the nine months, policy acquisition costs were 135,959 and G&A was 72,194 (table in thousands), net of $33.9 million of ceding commission income in acquisition costs.",
+    "basis": "stated in the cited items; the 8.9% figure is as printed in P3",
+    "claim": "Rate increases and an inflation-guard feature lift average premium per policy. They also raise total insured value, and rate changes reach reported earnings only gradually.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "As a result of this timing, it can take up to twenty-four months for the complete impact of a rate change to be fully earned in our financial statements."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "Catastrophe and weather losses are the main swing factor in costs. Q3 2026 absorbed $15.8 million of pre-tax catastrophe losses, versus none in the prior-year quarter, and net losses and LAE were 81,391 (table in thousands).",
+    "facts": [
+     "P4",
+     "P7",
+     "F2"
+    ],
+    "quotes": [
+     "Third quarter results absorbed $15.8 million of pre-tax catastrophe losses"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item; the effect on the loss ratio is inferred",
+    "claim": "Reserve development has flattered recent loss costs. Net favorable prior-year development was $14.0 million in Q3 2026, and management expects it to moderate.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "the Company expects favorable net loss development to moderate as loss reserves now more closely reflect the current claims environment"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "Acquisition and administrative costs are reduced by ceding commission income from reinsurers. Q3 2026 policy acquisition costs were 45,114 and G&A was 23,506 (table in thousands), after $11.5 million of ceding commission income in policy acquisition costs.",
     "facts": [
      "F2",
      "P3"
     ],
     "quotes": [
-     "We earn ceding commissions on our net quota share reinsurance contract and certain other reinsurance contracts, which are reported as a reduction to policy acquisition costs and general and administrative expenses"
+     "We earn ceding commissions on our net quota share reinsurance contract and certain other reinsurance contracts, which are reported as a reduction to policy acquisition costs and general and administrative expenses based upon the proportion these costs bear to production of new business."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the earnings release",
-    "claim": "Underwriting profitability is high. The third-quarter combined ratio was 73.0%, made up of a 39.6% loss ratio and a 33.4% expense ratio.",
+    "basis": "stated in the cited items",
+    "claim": "Investment income is a secondary earnings stream. Net investment income rose 17.3% to $11.4 million in Q3 2026 on a larger invested asset base. Other revenue, mainly policy and pay-plan fees, was 2,327 versus 4,895 a year earlier (table in thousands).",
+    "facts": [
+     "P7",
+     "F2",
+     "P3"
+    ],
+    "quotes": [
+     "Net investment income rose 17.3% to $11.4 million in the third quarter of 2026 from $9.7 million in the prior-year quarter, driven by growth in invested assets."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Underwriting profitability is the central measure. The net combined ratio was 73.0% in Q3 2026, against 72.9% a year earlier, and the company describes a ratio below 100% as generally profitable.",
     "facts": [
      "P7"
     ],
@@ -658,8 +672,19 @@
     "support": "supported"
    },
    {
-    "basis": "stated management plan in the quarterly MD&A",
-    "claim": "Management plans to grow into new geographies, including Texas on an excess and surplus lines basis.",
+    "basis": "stated in the cited item",
+    "claim": "Florida regulation shapes the reinsurance structure. Admitted residential writers in Florida must buy reinsurance through the Florida Hurricane Catastrophe Fund (FHCF), which forms a significant part of Heritage P&C's program.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "All residential insurance companies that write admitted business in Florida, including Heritage P&C, are required to obtain reinsurance through the FHCF"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Management's stated growth plan is managed growth in rate-adequate territories, plus entry into Texas on an excess and surplus lines basis.",
     "facts": [
      "P4"
     ],
@@ -671,33 +696,22 @@
   ],
   "competitive_position": [
    {
-    "basis": "stated in the 10-K Item 1 business description",
-    "claim": "Heritage describes itself as a vertically integrated, super-regional residential property insurer. It controls or manages underwriting, distribution, claims and adjusting in-house, which it presents as a differentiator.",
+    "basis": "Stated by the company in the 10-K (self-assessment, not independent evidence).",
+    "claim": "Heritage describes itself as a vertically integrated, super-regional residential property insurer. It controls underwriting, claims, distribution and vendor management in-house, and said it ranked in the top 31 US homeowners writers for 2024.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "We are vertically integrated and control or manage substantially all aspects of insurance underwriting, customer service, financial reporting and actuarial analysis, distribution and claims processing and adjusting."
+     "We are vertically integrated and control or manage substantially all aspects of insurance underwriting, customer service, financial reporting and actuarial analysis, distribution and claims processing and adjusting.",
+     "For the year 2024, we ranked in the top 31 writers of homeowners\u2019 insurance business nationwide."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-K Item 1 business description",
-    "claim": "The company has meaningful scale: it ranked in the top 31 homeowners writers nationwide for 2024, with 357,275 policies in force and $1.4 billion of annualized premium at year-end.",
+    "basis": "Stated in the Q3 2026 earnings release.",
+    "claim": "Underwriting profitability is a core strength. The Q3 2026 net combined ratio was 73.0% against 72.9% a year earlier, and the nine-month combined ratio improved to 72.9% from 76.8%.",
     "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "For the year 2024, we ranked in the top 31 writers of homeowners\u2019 insurance business nationwide."
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "stated in the earnings release and the income statement",
-    "claim": "Underwriting profitability is a core strength. The third-quarter net combined ratio was flat year over year, and net income rose slightly despite higher catastrophe losses.",
-    "facts": [
-     "P7",
-     "F2"
+     "P7"
     ],
     "quotes": [
      "Net combined ratio was relatively flat at 73.0%, compared with 72.9% in the prior-year quarter."
@@ -705,109 +719,85 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-Q MD&A, which gives $14.0 million of favorable development in the quarter",
-    "claim": "Management says favorable reserve development, which flattered recent results, is expected to moderate.",
+    "basis": "Stated in the financial statements and release.",
+    "claim": "Earnings have grown. Nine-month net income was 149,317 (table in thousands) against 128,919 a year earlier, and diluted EPS rose with a lower share count from buybacks.",
     "facts": [
-     "P4"
+     "F2",
+     "P7"
     ],
     "quotes": [
-     "the Company expects favorable net loss development to moderate as loss reserves now more closely reflect the current claims environment"
+     "Earnings per share increased 5.5% to $1.72 per diluted share in the third quarter, as compared to $1.63 per diluted share in the prior-year quarter, aided by a 4.0% reduction in diluted shares outstanding."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated by management in the 10-Q and 10-K",
-    "claim": "Management says rates are adequate in nearly all open territories. This supports the underwriting-discipline position, and it is the basis for the managed growth strategy.",
+    "basis": "Stated in the balance sheet and the earnings release.",
+    "claim": "The balance sheet has strengthened. Stockholders' equity was 599,141 (table in thousands) against 505,251 at year-end 2025, and the debt-to-capital ratio improved to 10.5% from 15.3% a year earlier. Management cites this capital as a strength.",
     "facts": [
-     "P4",
-     "P3"
+     "F1",
+     "P7"
     ],
     "quotes": [
-     "Our rates are now adequate in nearly all of our territories which are currently open for new business."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 10-Q MD&A",
-    "claim": "A lower reinsurance cost is helping net revenue. The catastrophe reinsurance program was placed with higher coverage at a lower total and risk-adjusted cost, and ceded premiums fell.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "We successfully completed the placement of our catastrophe excess of loss reinsurance program with higher coverage levels than the prior-year while achieving a lower total and risk-adjusted cost."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the earnings release and the balance sheet",
-    "claim": "The balance sheet and capital position have strengthened, which supports ratings and underwriting capacity.",
-    "facts": [
-     "P7",
-     "F1"
-    ],
-    "quotes": [
-     "Book value per share of $20.22, up 23.4% from year-end 2025 and 42.9% from the prior-year quarter.",
      "Debt-to-capital ratio improved to 10.5% from 15.3% in the prior-year quarter."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-K",
-    "claim": "Financial strength ratings are in place and the KBRA outlook is stable. The insurance subsidiaries report statutory surplus above the minimum levels required by regulators and rating agencies.",
+    "basis": "Stated in the release and the 10-Q MD&A.",
+    "claim": "A cheaper reinsurance program is the main driver of recent revenue growth. Ceded premiums fell 11.8% to $147.2 million, and the catastrophe excess-of-loss placement saved $63.2 million over the treaty year. Net premiums earned rose even though gross premiums earned fell.",
     "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "The KBRA outlook for each entity listed above is stable.",
-     "The surplus for each of our insurance subsidiaries is in excess of the minimum capital levels required by our insurance regulators and our ratings agencies."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 10-Q and the income statement",
-    "claim": "The top line is shrinking in the quarter. Gross premiums written fell, driven by Florida commercial residential, where competition is intense and in-force premium dropped.",
-    "facts": [
-     "P4",
      "P7",
-     "F2"
+     "P4"
     ],
     "quotes": [
-     "The Florida commercial residential market remains highly competitive, and management continues to emphasize underwriting discipline and adequate profitability by writing business that meets Heritage\u2019s pricing and risk standards."
+     "The catastrophe excess of loss reinsurance placement generated treaty-year expense savings of $63.2 million, of which seven-twelfths will be recognized in calendar year 2026.",
+     "We successfully completed the placement of our catastrophe excess of loss reinsurance program with higher coverage levels than the prior-year while achieving a lower total and risk-adjusted cost."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-Q and the earnings release",
-    "claim": "Personal residential policy count is declining, but premium per policy is rising. Growth in other states is offsetting a decline in Florida personal lines premium.",
-    "facts": [
-     "P4",
-     "P7"
-    ],
-    "quotes": [
-     "A reduction in Florida personal lines in-force premiums was more than offset by personal lines growth in other states."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 10-K and 10-Q MD&A",
-    "claim": "The company is pursuing managed growth and geographic expansion, including entry into Texas on an excess and surplus lines basis. It reported strong new business production late in the prior year.",
+    "basis": "Stated by management in the 10-K and 10-Q.",
+    "claim": "Management says rate adequacy is broad. It believes rates are adequate in over 90% of the portfolio, with those territories open for new business, and it cites Florida legal reform as lowering litigated-claim costs.",
     "facts": [
      "P3",
      "P4"
     ],
     "quotes": [
-     "Leverage infrastructure and capabilities to foster future growth, which includes our entry to the State of Texas on an excess and surplus lines basis.",
-     "New business premium production for the fourth quarter of 2025 increased over 60% compared to new business production for the fourth quarter of 2024."
+     "we believe we have achieved rate adequacy in over 90% of our portfolio, with each of those rate adequate territories being currently open for writing new business.",
+     "Our rates are now adequate in nearly all of our territories which are currently open for new business."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-K risk factors and 10-Q",
-    "claim": "Catastrophe exposure is a persistent threat because nearly all premium is in coastal states. Third-quarter results absorbed catastrophe losses, and the company says its risk factors are unchanged.",
+    "basis": "Retention is stated by management; the policy-count comparison is read from the supplemental table.",
+    "claim": "Policy retention is in the upper 80s to low 90s in most states, but personal policy counts are falling. Premiums in force on personal residential are roughly flat, while total policies in force are 347,920 against 363,309.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Our policy retention has remained consistent with most states in the upper 80s to low 90s."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A and the release.",
+    "claim": "The main named competitive threat is Florida commercial residential pricing pressure. It has pulled premiums in force down to $1.40 billion from $1.44 billion (down 2.8%) and gross premiums written down to $322.8 million in Q3.",
+    "facts": [
+     "P4",
+     "P7"
+    ],
+    "quotes": [
+     "The Florida commercial residential market remains highly competitive, and management continues to emphasize underwriting discipline and adequate profitability by writing business that meets Heritage\u2019s pricing and risk standards.",
+     "Premiums-in-force were $1.40 billion, down 2.8% from $1.44 billion in the third quarter of 2025, primarily due to commercial residential premium reductions resulting from competitive pricing pressure."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K risk factors and the release; the limit figure is for the prior treaty year, not the current one.",
+    "claim": "Catastrophe exposure is a standing threat. Nearly all in-force premium is in coastal states, Q3 2026 carried $15.8 million of pre-tax catastrophe losses against none a year earlier, and reinsurance is the main buffer.",
     "facts": [
      "P2",
-     "P4",
-     "P5"
+     "P7"
     ],
     "quotes": [
      "As of December 31, 2025, nearly all of our premium in force related to business in coastal states, which are especially subject to adverse weather conditions such as hurricanes, tropical storms, and winter storms."
@@ -815,27 +805,51 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-K risk factors, with balance sheet figures",
-    "claim": "The company depends on reinsurers and the Florida Hurricane Catastrophe Fund, which creates counterparty and availability risk.",
+    "basis": "Stated in the 10-Q MD&A.",
+    "claim": "Recent results benefited from favorable prior-year reserve development that management does not expect to persist. Q3 favorable development was $14.0 million against $5.0 million a year earlier, and management expects it to moderate.",
     "facts": [
-     "P2",
-     "F1"
+     "P4",
+     "P7"
     ],
     "quotes": [
-     "To the extent that our reinsurers are unable to meet the obligations they assume under our reinsurance agreements, we remain liable for the entire insured loss."
+     "the Company expects favorable net loss development to moderate as loss reserves now more closely reflect the current claims environment"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-K risk factors. The 10-K also gives about 25% of voluntary personal lines policies from eight agency networks in Item 1, versus 23% in Item 1A.",
-    "claim": "Competitive pressure is a named threat. Some rivals have greater financial resources, larger agency networks and more name recognition, and the company relies on independent agents.",
+    "basis": "Stated in the 10-K Item 1 and Item 1A.",
+    "claim": "Distribution rests on independent agents, which is both an asset and a dependence. Heritage P&C uses more than 2,500 agents, and the company notes that its agency relationships are concentrated.",
     "facts": [
-     "P2",
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "Heritage P&C writes personal residential insurance policies through a network of more than 2,500 independent agents in the states in which it is licensed.",
+     "As a result, our business is dependent on the marketing efforts of these independent agents, and our agency relationships are concentrated."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K Item 1 (the rating table); the risk-factor text on ratings is cut off in the excerpt.",
+    "claim": "Financial strength ratings support the competitive position: Heritage P&C is rated A by Demotech and BBB+ by KBRA, with a stable KBRA outlook. The company says ratings can significantly affect its ability to write policies.",
+    "facts": [
      "P1"
     ],
     "quotes": [
-     "Some of these competitors have greater financial resources, larger agency networks and greater name recognition than we do.",
-     "We write personal and commercial insurance policies through a network of independent agents."
+     "The KBRA outlook for each entity listed above is stable.",
+     "Our financial strength ratings are important in establishing our competitive position and can significantly impact our ability to write policies."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the release and 10-Q MD&A; plans are forward-looking statements.",
+    "claim": "Management is pursuing selective growth and capital return. Plans include entering Texas on an excess and surplus lines basis, a new $50.0 million buyback program beginning after the current one expires on December 31, 2026, and $27.9 million repurchased in 2026.",
+    "facts": [
+     "P7",
+     "P4"
+    ],
+    "quotes": [
+     "Leverage infrastructure and capabilities to foster future growth, which includes our entry to the State of Texas on an excess and surplus lines basis."
     ],
     "support": "supported"
    }
@@ -843,7 +857,7 @@
   "financial_health": [
    {
     "basis": "Stated in the balance sheet and the 10-Q MD&A.",
-    "claim": "Liquidity is substantial. Cash and cash equivalents were 532,098 (table in thousands) at the latest quarter-end, against 559,274 at year-end, and total investments were 854,656. Management puts cash and invested assets at $1.4 billion, up 8.8% from year-end.",
+    "claim": "Liquidity is mainly cash plus a fixed-income portfolio: cash and cash equivalents were 532,098 (table in thousands) at Sep 30, 2026, down from 559,274 at Dec 31, 2025, and total investments were 854,656. Management puts cash and invested assets at $1.4 billion, up 8.8% from year-end.",
     "facts": [
      "F1",
      "P4"
@@ -854,8 +868,8 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the earnings release and the balance sheet.",
-    "claim": "Financial leverage is low and falling. Long-term debt, net was 70,432 (table in thousands) against 78,428 at year-end and stockholders' equity of 599,141. The company reports a debt-to-capital ratio of 10.5%, improved from 15.3% a year earlier.",
+    "basis": "Debt and equity figures are stated in F1; the ratio is stated in P7.",
+    "claim": "Leverage is low and falling: long-term debt, net was 70,432 (table in thousands) at Sep 30, 2026 against 78,428 at year-end, and total stockholders' equity was 599,141 against 505,251. The company reports a debt-to-capital ratio of 10.5%, down from 15.3% a year earlier.",
     "facts": [
      "F1",
      "P7"
@@ -866,46 +880,49 @@
     "support": "supported"
    },
    {
-    "basis": "Read directly from the balance sheet. The reading that these items differ in nature from borrowings is inferred.",
-    "claim": "Most liabilities are insurance obligations, not borrowings. Total liabilities were 1,663,681 (table in thousands), of which unpaid losses and loss adjustment expenses were 459,875 and unearned premiums were 708,385. Long-term debt, net was only 70,432.",
+    "basis": "Stated in the income statement and cash flow statement; the comparison of the two figures is inferred.",
+    "claim": "Interest cost is small relative to earnings: net interest expense for nine months was 4,983 (table in thousands) against operating income of 203,897, and interest paid was 4,230.",
     "facts": [
+     "F2",
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cash flow statement; the comparison with net income is inferred.",
+    "claim": "Operating cash generation is solid and above net income: net cash provided by operating activities was 176,170 (table in thousands) for nine months against 168,432 a year earlier, and net income was 149,317.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Line items are stated; the interpretation is inferred from the cash flow statement and balance sheet.",
+    "claim": "Cash quality depends on reinsurance and reserve timing. Reinsurance payable added 106,342 (table in thousands) to operating cash and reinsurance recoverable added 99,703, offset by the reserve change of (119,602) and prepaid reinsurance premiums of (76,927). In the prior-year period these swings were much larger: 360,749 recoverable inflow against (393,103) from unpaid losses.",
+    "facts": [
+     "F3",
      "F1"
     ],
     "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Stated in the cash flow statement. The comparison with net income is inferred from the same statement.",
-    "claim": "Cash generation is solid. Operating cash flow for nine months was 176,170 (table in thousands), up from 168,432. It was above net income of 149,317, and capital spending was small at 2,632.",
+    "basis": "Stated in the 10-Q MD&A and earnings release.",
+    "claim": "Earnings include catastrophe and reserve-release effects. Q3 absorbed $15.8 million of pre-tax catastrophe losses, and the company said favorable prior-year development, which was $14.0 million in the quarter, should moderate.",
     "facts": [
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "The line items are stated. The reading of working-capital timing is inferred from the cash flow statement.",
-    "claim": "The quality of operating cash flow depends partly on reinsurance and reserve timing. Reinsurance payable rose by 106,342 (table in thousands), which adds to operating cash until it is paid. Reinsurance recoverable fell by 99,703 and unpaid losses fell by 119,602, and prepaid reinsurance premiums used 76,927. These swings are much smaller than the prior-year 360,749 recoverable change and 393,103 reserve change.",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-Q MD&A. The link to cash is inferred.",
-    "claim": "Earnings carry a reserve-release tailwind that management expects to fade. Net favorable prior-year loss development was $14.0 million in the quarter. Management says this level is not expected to continue and expects favorable development to moderate.",
-    "facts": [
-     "P4"
+     "P4",
+     "P7"
     ],
     "quotes": [
-     "Net favorable prior-year loss development was $14.0 million in the third quarter of 2026, compared with $5.0 million in the prior-year quarter."
+     "the Company expects favorable net loss development to moderate as loss reserves now more closely reflect the current claims environment"
     ],
     "support": "supported"
    },
    {
     "basis": "Stated in the cash flow statement.",
-    "claim": "Nine-month cash uses were mainly investing and shareholder returns. Net cash used in investing was (159,893) (table in thousands), with fixed maturity purchases of (280,700) against sales and maturities of 112,116. Financing used (43,474), including treasury stock purchases of (26,253). Cash, cash equivalents and restricted cash fell by (27,197).",
+    "claim": "Cash was used for investing and shareholder returns rather than retained: investing outflow was (159,893) (table in thousands), driven by fixed maturity purchases of (280,700) against 112,116 of sales and maturities. Financing outflow was (43,474), including treasury stock purchases of (26,253). Cash, cash equivalents and restricted cash fell by (27,197) to 545,384.",
     "facts": [
      "F3"
     ],
@@ -913,8 +930,42 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the earnings release.",
-    "claim": "Capital returns are ongoing and funded from cash flow. The company repurchased 1,101,508 shares for $27.9 million this year, and $34.1 million remained under the current authorization. A new program of up to $50.0 million runs through the end of next year.",
+    "basis": "Repayment amounts are stated; that cash covers them is inferred from the balance sheet and cash flow.",
+    "claim": "Debt falling due is not scheduled in the packet. The cash flow statement shows scheduled and voluntary repayment activity: principal payments on the term loan facility of (2,812) (table in thousands) and repayment of the loan agreement of (5,500) in nine months. Long-term debt, net stood at 70,432, and finance lease liabilities at 13,612.",
+    "facts": [
+     "F3",
+     "F1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A and balance sheet; the funding-need framing is inferred.",
+    "claim": "Reinsurance renewal is the main recurring funding need besides debt. The catastrophe excess of loss program was placed with higher coverage at lower cost and runs through May 31, 2027. Prepaid reinsurance premiums were 383,966 (table in thousands) at Sep 30, 2026, up from 307,039.",
+    "facts": [
+     "P4",
+     "F1"
+    ],
+    "quotes": [
+     "We successfully completed the placement of our catastrophe excess of loss reinsurance program with higher coverage levels than the prior-year while achieving a lower total and risk-adjusted cost."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Balance sheet figures are stated; the expectation is management's statement.",
+    "claim": "Unrealized investment losses weigh on equity but not on cash: fixed maturities were carried at fair value of 852,630 (table in thousands) against amortized cost of $895,936, and accumulated other comprehensive loss was (33,243). Management says it does not expect to sell before maturity.",
+    "facts": [
+     "F1",
+     "P7"
+    ],
+    "quotes": [
+     "Heritage does not anticipate a need to sell investments in advance of their maturity."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Q3 earnings release.",
+    "claim": "Capital return continues to draw on liquidity: the company repurchased 1,101,508 shares for $27.9 million in 2026, had $34.1 million left under the existing authorization at Sep 30, 2026, and set a new $50.0 million program from Dec 31, 2026 through Dec 31, 2027.",
     "facts": [
      "P7"
     ],
@@ -922,41 +973,28 @@
      "On October 28, 2026, the Board of Directors established a new share repurchase program to commence upon the expiration of the existing program on December 31, 2026, for the purpose of repurchasing up to an aggregate of $50.0 million of common stock through December 31, 2027."
     ],
     "support": "supported"
-   },
-   {
-    "basis": "The repayment and cash figures are stated. The ability to meet debt is inferred.",
-    "claim": "The evidence gives no debt maturity schedule, so near-term refinancing needs cannot be stated. Recorded repayments in the nine months were small (repayment of loan agreement (5,500), term loan principal (2,812); table in thousands) against cash of 532,098 and operating cash flow of 176,170. Combined statutory surplus of the insurance subsidiaries was $392.5 million at year-end.",
-    "facts": [
-     "F1",
-     "F3",
-     "P1"
-    ],
-    "quotes": [
-     "combined statutory surplus for our three insurance company subsidiaries of $392.5 million"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-K risk factors and the 10-Q MD&A.",
-    "claim": "The main contingent liquidity risk is a severe catastrophe. Management has placed its catastrophe reinsurance program with higher coverage, but the risk factors warn that a very severe event or series of events could exceed reinsurance protection.",
-    "facts": [
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "We successfully completed the placement of our catastrophe excess of loss reinsurance program with higher coverage levels than the prior-year while achieving a lower total and risk-adjusted cost.",
-     "an especially severe catastrophe or series of catastrophes could exceed our reinsurance protection and may have a material adverse impact on our results of operations and financial condition."
-    ],
-    "support": "supported"
    }
   ],
   "growth_thesis": [
    {
-    "basis": "Stated in the cited 10-Q MD&A; the condition is inferred from the treaty-year statement.",
-    "claim": "Lower reinsurance cost is lifting net premiums earned even though gross premiums are shrinking. Third-quarter ceded premiums fell 11.8% to $147.2 million, and net premiums earned rose 5.4% to $205.6 million. For this to continue, the cheaper catastrophe program must stay in force and gross earned premium must not fall further.",
+    "basis": "Stated in the cited items (P4 and P7 attribute the rise to lower ceded premiums); the figures match the income statement F2.",
+    "claim": "Lower ceded premiums are the main driver of earnings-base growth. Third-quarter net premiums earned rose to $205.6 million from $195.1 million because ceded premiums fell to $147.2 million from $166.8 million, even though gross premiums earned fell to $352.8 million from $362.0 million.",
     "facts": [
      "P4",
+     "P7",
      "F2"
+    ],
+    "quotes": [
+     "The reduction in ceded premiums reflected a full quarter of savings driven by the improved pricing of the Company\u2019s June 2026 catastrophe excess of loss program as well as the decrease in the northeast net quota share program, which was effective December 31, 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited items for the current treaty year; anything beyond it is not covered.",
+    "claim": "Condition for the ceded-premium benefit to continue: the catastrophe reinsurance savings must persist. The placement generated treaty-year expense savings of $63.2 million, and management says it should favorably affect ceded premium through the treaty year ending May 31, 2027.",
+    "facts": [
+     "P7",
+     "P4"
     ],
     "quotes": [
      "This should also favorably impact the ceded premium through the remainder of the treaty year ending May 31, 2027."
@@ -964,31 +1002,104 @@
     "support": "supported"
    },
    {
-    "basis": "Stated by management in the cited 10-Q; the conditions are inferred from the stated mechanism.",
-    "claim": "Rate adequacy and better Florida claim costs support margins. For the quarter, net losses and LAE were $81.4 million and the net loss ratio was 39.6%. Continued margin support requires rates to stay adequate and litigation-related claim costs in Florida to stay low.",
+    "basis": "Stated as a risk factor in the 10-K; the 10-Q (P5) says there were no material changes to the risk factors.",
+    "claim": "Condition: reinsurance must stay available at acceptable prices. The 10-K warns that the cost of reinsurance may rise and that coverage may not remain available in sufficient amounts.",
     "facts": [
-     "P4",
-     "F2"
+     "P2"
     ],
     "quotes": [
-     "Our rates are now adequate in nearly all of our territories which are currently open for new business."
+     "We cannot be assured that reinsurance will remain continuously available to us in the amounts we consider sufficient and at prices acceptable to us."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the cited 10-Q MD&A.",
-    "claim": "Reserve releases boosted recent earnings, and management says this will not continue at the same level. Favorable prior-year development was $14.0 million in the third quarter against $5.0 million a year earlier. Earnings growth therefore has to come from other sources.",
+    "basis": "Stated in the cited items.",
+    "claim": "Underwriting results are a second driver. The third-quarter net loss ratio was 39.6% against 38.3%, with $14.0 million of favorable prior-year development against $5.0 million a year earlier, which largely offset the higher catastrophe and weather losses. The nine-month loss ratio improved to 38.6% from 42.2%.",
+    "facts": [
+     "P7",
+     "P4"
+    ],
+    "quotes": [
+     "Net loss ratio increased 1.3 percentage points to 39.6%, from 38.3% in the prior-year quarter, reflecting higher catastrophe and weather losses, largely offset by $14.0 million of favorable prior-year reserve development."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item.",
+    "claim": "Condition for the loss ratio to stay low: the favorable reserve development must be replaced by underlying loss performance, because management expects the releases to moderate.",
     "facts": [
      "P4"
     ],
     "quotes": [
-     "this level of favorable net loss development is not expected to continue in the future"
+     "the Company expects favorable net loss development to moderate as loss reserves now more closely reflect the current claims environment"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the cited items; the condition is inferred from the offsetting premium trends.",
-    "claim": "Personal lines growth outside Florida is the volume driver, and it must outpace the commercial residential decline. Total premiums-in-force fell 2.8%, with commercial residential down 16.1% to $232,126 (table in thousands). Personal residential premiums-in-force were up 0.2%.",
+    "basis": "Stated by management in P4 and P3; the persistence of the effect is not shown.",
+    "claim": "Condition: Florida claim-cost relief from legislation must hold, because management attributes lower litigated claim costs and a positive outlook to it.",
+    "facts": [
+     "P4",
+     "P3"
+    ],
+    "quotes": [
+     "Florida personal lines claim costs associated with litigated claims have decreased over the last several years due to favorable legislation aimed to curtail claims abuse and stabilize the Florida property insurance market."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P7 (the $15.8 million) and P2 (the risk wording).",
+    "claim": "Condition: catastrophe losses must stay within what the reinsurance program absorbs. The third quarter took $15.8 million of pre-tax catastrophe losses, against none a year earlier, and still produced higher net income.",
+    "facts": [
+     "P7",
+     "P2"
+    ],
+    "quotes": [
+     "an especially severe catastrophe or series of catastrophes could exceed our reinsurance protection and may have a material adverse impact on our results of operations and financial condition"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P7 and P4; the cash-flow link is inferred from F3.",
+    "claim": "Investment income is a third driver. Third-quarter net investment income rose 17.3% to $11.4 million from $9.7 million, driven by growth in invested assets, with cash and invested assets of $1.4 billion, up 8.8% from year-end. Operating cash flow of 176,170 (table in thousands) for nine months supports the asset growth.",
+    "facts": [
+     "P7",
+     "P4",
+     "F3",
+     "F1"
+    ],
+    "quotes": [
+     "Net investment income rose 17.3% to $11.4 million in the third quarter of 2026 from $9.7 million in the prior-year quarter, driven by growth in invested assets."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P7; the share counts agree with F2.",
+    "claim": "Share repurchases are lifting per-share results. Third-quarter diluted EPS rose to $1.72 from $1.63 on net income of $51.1 million against $50.4 million, aided by a 4.0% reduction in diluted shares. Year to date the company repurchased 1,101,508 shares for $27.9 million.",
+    "facts": [
+     "P7",
+     "F2"
+    ],
+    "quotes": [
+     "Earnings per share increased 5.5% to $1.72 per diluted share in the third quarter, as compared to $1.63 per diluted share in the prior-year quarter, aided by a 4.0% reduction in diluted shares outstanding."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Buyback figures are stated in P7; the surplus statement is from the 10-K as of year-end, so the current margin is inferred.",
+    "claim": "Condition for repurchases to continue: capital generation and regulatory surplus must stay sufficient. A new program of up to $50.0 million starts after the existing one expires, $34.1 million remains on the current one, the debt-to-capital ratio was 10.5%, and combined statutory surplus was $392.5 million at year-end.",
+    "facts": [
+     "P7",
+     "P1"
+    ],
+    "quotes": [
+     "The surplus for each of our insurance subsidiaries is in excess of the minimum capital levels required by our insurance regulators and our ratings agencies."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P4 and P7; the thinness of the evidence is inferred from the small percentage changes.",
+    "claim": "Premium growth is a stated aim but thin so far. Third-quarter gross premiums written fell 3.1% to $322.8 million, while personal residential premiums in force rose only 0.2%. Management says growth in other states more than offset Florida personal lines declines.",
     "facts": [
      "P4",
      "P7"
@@ -996,123 +1107,110 @@
     "quotes": [
      "A reduction in Florida personal lines in-force premiums was more than offset by personal lines growth in other states."
     ],
-    "support": "number_not_found"
+    "support": "supported"
    },
    {
-    "basis": "Stated as an initiative; its effect on results is not quantified.",
-    "claim": "Entering Texas on an excess and surplus lines basis is a planned geographic growth lever. The evidence shows no premium contribution from it yet.",
+    "basis": "Stated by management in P4 and P3; the effect on future premium is not quantified.",
+    "claim": "Condition for premium growth: rate adequacy and open territories. Management says rates are adequate in nearly all open territories, and the 10-K reported new business premium production up over 60% in the fourth quarter against the prior year's fourth quarter. It also plans entry to Texas on an excess and surplus lines basis.",
+    "facts": [
+     "P4",
+     "P3"
+    ],
+    "quotes": [
+     "Our rates are now adequate in nearly all of our territories which are currently open for new business."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P4 and P7.",
+    "claim": "Condition: the shrinking commercial residential line must stabilize. Commercial residential premiums in force fell (16.1)%, and Florida competition for this product is described as highly competitive.",
     "facts": [
      "P4",
      "P7"
     ],
     "quotes": [
-     "Leverage infrastructure and capabilities to foster future growth, which includes our entry to the State of Texas on an excess and surplus lines basis."
+     "The Florida commercial residential market remains highly competitive, and management continues to emphasize underwriting discipline and adequate profitability by writing business that meets Heritage\u2019s pricing and risk standards."
     ],
     "support": "supported"
-   },
-   {
-    "basis": "Stated in the cited 10-Q MD&A; the balance sheet figures are from the statements.",
-    "claim": "Investment income is growing with the invested asset base. Net investment income rose 17.3% to $11.4 million from $9.7 million. Continued growth requires the asset base to keep growing and the portfolio to hold up.",
-    "facts": [
-     "P4",
-     "F2",
-     "F1"
-    ],
-    "quotes": [
-     "Net investment income increased 17.3% to $11.4 million from $9.7 million in the third quarter of 2025, reflecting growth in invested assets."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the cited earnings release; the condition is inferred.",
-    "claim": "Share repurchases add to per-share growth. Third-quarter diluted EPS rose 5.5% to $1.72 against net income up only 1.4%, aided by a 4.0% reduction in diluted shares. This requires continued capital generation and use of the new $50.0 million program.",
-    "facts": [
-     "P7",
-     "F2",
-     "F3"
-    ],
-    "quotes": [
-     "Earnings per share increased 5.5% to $1.72 per diluted share in the third quarter, as compared to $1.63 per diluted share in the prior-year quarter, aided by a 4.0% reduction in diluted shares outstanding."
-    ],
-    "support": "number_not_listed"
    }
   ],
   "material_events": [
    {
-    "basis": "stated in the cited item (8-K earnings release)",
-    "claim": "The Board established a new share repurchase program of up to $50.0 million of common stock. It starts when the existing program expires.",
+    "basis": "stated in the cited items",
+    "claim": "Heritage absorbed $15.8 million of pre-tax catastrophe losses in Q3 2026, including $9.1 million from Hurricanes Lala and Lowell. The prior-year quarter had no catastrophe losses.",
+    "facts": [
+     "P7",
+     "P4"
+    ],
+    "quotes": [
+     "despite $15.8 million of pre-tax catastrophe losses in the current quarter"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "The Board established a new share repurchase program of up to $50.0 million, to start when the existing program expires.",
     "facts": [
      "P7"
     ],
     "quotes": [
-     "On October 28, 2026, the Board of Directors established a new share repurchase program to commence upon the expiration of the existing program on December 31, 2026, for the purpose of repurchasing up to an aggregate of $50.0 million of common stock through December 31, 2027."
+     "the Board of Directors established a new share repurchase program to commence upon the expiration of the existing program on December 31, 2026"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (8-K earnings release)",
-    "claim": "The company repurchased 1,101,508 shares of common stock at a cost of $27.9 million in 2026, reducing shares outstanding.",
+    "basis": "stated in the cited item (8-K Item 5.02)",
+    "claim": "The company and the President of subsidiary Narragansett Bay Insurance Company determined that he will depart effective year-end 2026, as a termination without cause.",
     "facts": [
-     "P7"
+     "P8"
     ],
     "quotes": [
-     "Repurchased 1,101,508 shares of common stock at a cost of $27.9 million in 2026."
+     "Mr. Moura will depart the Company effective December 31, 2026"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (10-Q MD&A)",
-    "claim": "Third-quarter results absorbed $15.8 million of pre-tax catastrophe losses, including $9.1 million from Hurricanes Lala and Lowell. The prior-year quarter had none.",
+    "basis": "stated in the cited items",
+    "claim": "Heritage placed its 2026-27 catastrophe excess of loss reinsurance program with higher coverage and lower cost. Treaty-year expense savings were $63.2 million.",
     "facts": [
+     "P7",
      "P4"
     ],
     "quotes": [
-     "Third quarter results absorbed $15.8 million of pre-tax catastrophe losses, including $9.1 million from Hurricanes Lala and Lowell"
+     "The catastrophe excess of loss reinsurance placement generated treaty-year expense savings of $63.2 million, of which seven-twelfths will be recognized in calendar year 2026."
     ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (10-Q MD&A)",
-    "claim": "The company completed placement of its catastrophe excess of loss reinsurance program with higher coverage levels and a lower total and risk-adjusted cost than the prior year.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "We successfully completed the placement of our catastrophe excess of loss reinsurance program with higher coverage levels than the prior-year while achieving a lower total and risk-adjusted cost."
-    ],
-    "support": "supported"
+    "support": "number_not_listed"
    }
   ],
   "risks": [
    {
-    "basis": "stated in the risk factor and the 10-Q MD&A; the severity of any future event is not stated",
-    "claim": "Catastrophe exposure is concentrated in coastal states, and Q3 2026 already absorbed $15.8 million of pre-tax catastrophe losses against none in the prior-year quarter.",
+    "basis": "Stated in the 10-K risk factor and the 10-Q MD&A; the mechanism is the filing's own description.",
+    "claim": "Nearly all premium in force is in coastal states, so a severe catastrophe or a series of them could exceed reinsurance protection; third-quarter catastrophe losses were $15.8 million against none a year earlier.",
     "facts": [
      "P2",
      "P4"
     ],
     "quotes": [
      "As of December 31, 2025, nearly all of our premium in force related to business in coastal states, which are especially subject to adverse weather conditions such as hurricanes, tropical storms, and winter storms.",
-     "Third quarter results absorbed $15.8 million of pre-tax catastrophe losses"
+     "compared with no catastrophe losses in the prior-year quarter"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-Q MD&A (moderation) and the 10-K risk factor (reserve uncertainty); the size of any future change is not stated",
-    "claim": "Recent earnings were helped by favorable prior-year reserve development of $14.0 million in Q3, which management says will not continue at this level. Reserves are also estimates that could prove inadequate.",
+    "basis": "Moderation is stated in the 10-Q MD&A; the earnings effect is inferred from the quarter's loss-development figures.",
+    "claim": "Recent earnings were helped by favorable prior-year reserve development ($14.0 million in the third quarter against $5.0 million a year earlier), and management says this level is not expected to continue.",
     "facts": [
      "P4",
      "P2"
     ],
     "quotes": [
-     "this level of favorable net loss development is not expected to continue in the future",
-     "Because of the inherent uncertainties in the reserving process, we cannot be certain that our reserves will be adequate to cover our actual losses and loss adjustment expenses."
+     "this level of favorable net loss development is not expected to continue in the future the Company expects favorable net loss development to moderate as loss reserves now more closely reflect the current claims environment"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-Q MD&A and the earnings release",
-    "claim": "Premium volume is shrinking because of Florida commercial residential competition. Gross premiums written fell 3.1% to $322.8 million, and commercial residential premiums-in-force were down (16.1)%.",
+    "basis": "Stated in the 10-Q MD&A and the earnings release.",
+    "claim": "Premium volume is shrinking: premiums-in-force fell to $1.40 billion from $1.44 billion (down 2.8%) and gross premiums written fell 3.1%, mainly from commercial residential competition.",
     "facts": [
      "P4",
      "P7"
@@ -1123,21 +1221,57 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-Q MD&A and the 10-K risk factor; the renewal outlook is inferred, not stated",
-    "claim": "Net premiums earned grew 5.4% in Q3 because ceded premiums fell, not because gross premiums grew, so the margin benefit depends on reinsurance pricing that resets after the current treaty year.",
+    "basis": "The savings are stated in the earnings release and MD&A; the renewal risk is stated in the 10-K risk factor, and the link to earnings is inferred.",
+    "claim": "Earnings growth leans on lower reinsurance cost: ceded premiums fell 11.8% to $147.2 million and the catastrophe placement is cited as saving $63.2 million for the treaty year. Reinsurance could become costlier or less available later.",
     "facts": [
      "P4",
+     "P7",
      "P2"
     ],
     "quotes": [
-     "Net premiums earned increased 5.4% to $205.6 million from $195.1 million in the prior-year quarter, driven by lower ceded premiums more than offsetting the decrease in gross earned premiums.",
-     "The cost of reinsurance is subject to prevailing market conditions beyond our control"
+     "Our total cost of obtaining reinsurance could increase in the future.",
+     "The catastrophe excess of loss reinsurance placement generated treaty-year expense savings of $63.2 million, of which seven-twelfths will be recognized in calendar year 2026."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the earnings release; the weakness of the growth is inferred from the comparison of net income and EPS growth rates",
-    "claim": "Per-share earnings growth leans partly on buybacks. Q3 net income rose 1.4% while diluted EPS rose 5.5%, aided by a 4.0% reduction in diluted shares.",
+    "basis": "Balance sheet figures are stated in the 10-Q. The risk is stated in the 10-K risk factor; its size relative to the company is not quantified.",
+    "claim": "Reinsurance recoverable of 218,885 (table in thousands) and prepaid reinsurance premiums of 383,966 (table in thousands) depend on reinsurers' ability and willingness to pay.",
+    "facts": [
+     "F1",
+     "P2"
+    ],
+    "quotes": [
+     "To the extent that our reinsurers are unable to meet the obligations they assume under our reinsurance agreements, we remain liable for the entire insured loss."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K risk factors.",
+    "claim": "A large part of the Florida reinsurance program is the state's FHCF, which may not be able to pay claims in full or on time after a catastrophic event.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "If a catastrophic event occurs in Florida, the FHCF may not have sufficient funds to pay all of its claims from insurance companies in full or in a timely manner."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The figures are in the balance sheet; the explanation and intent are stated in the earnings release.",
+    "claim": "Unrealized investment losses are weighing on equity: accumulated other comprehensive loss is (33,243) (table in thousands) against (10,555) at year-end.",
+    "facts": [
+     "F1",
+     "P7"
+    ],
+    "quotes": [
+     "Heritage does not anticipate a need to sell investments in advance of their maturity."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The figures are stated in the earnings release and income statement; the dependence on buybacks is inferred from the gap between net income and EPS growth.",
+    "claim": "Third-quarter per-share growth outpaced earnings growth: net income rose 1.4% while diluted EPS rose 5.5%, aided by a 4.0% fall in diluted shares.",
     "facts": [
      "P7",
      "F2"
@@ -1148,35 +1282,158 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the balance sheet and the 10-K risk factor; no specific reinsurer problem is stated",
-    "claim": "Reinsurance recoverables of $218,885 (table in thousands) depend on reinsurers' ability and willingness to pay. The company remains liable for the full insured loss if they cannot.",
+    "basis": "Departure is stated in the 8-K; the mechanism is inferred.",
+    "claim": "The president of subsidiary Narragansett Bay Insurance Company is leaving at the end of the year, a key-person change at an insurance subsidiary.",
     "facts": [
-     "F1",
-     "P2"
+     "P8"
     ],
     "quotes": [
-     "To the extent that our reinsurers are unable to meet the obligations they assume under our reinsurance agreements, we remain liable for the entire insured loss."
+     "determined that Mr. Moura will depart the Company effective December 31, 2026."
     ],
     "support": "supported"
    }
   ],
-  "thesis_change": [],
+  "thesis_change": [
+   {
+    "basis": "Inferred: P8 covers only an officer departure and has no reinsurance or premium content.",
+    "claim": "The only newer item is an 8-K about the departure of the Narragansett Bay Insurance Company president. It says nothing about ceded premiums, net premiums earned or the catastrophe reinsurance program, so the point is neither confirmed nor altered.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: P8 has no underwriting or claims content.",
+    "claim": "The newer 8-K on an executive departure does not address rate adequacy, Florida claim costs or loss ratios, so the point is unchanged in the evidence but not re-tested.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: P8 is limited to a personnel announcement.",
+    "claim": "The newer evidence gives no information on prior-year reserve development or how management expects it to move.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: P8 has no growth or geographic content.",
+    "claim": "The newer evidence does not mention the Texas excess and surplus lines entry or any premium from it.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: P8 has no investment content.",
+    "claim": "The newer evidence does not address investment income, the invested asset base or portfolio performance.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: P8 is an officer-departure notice.",
+    "claim": "The newer evidence does not address catastrophe exposure or catastrophe losses, so the coastal concentration risk and the third-quarter catastrophe losses are neither updated nor contradicted.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: P8 has no reserving content.",
+    "claim": "The newer evidence says nothing about reserve development or reserve adequacy.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: P8 gives no reason for the departure beyond a termination without cause.",
+    "claim": "The newer evidence does not address premium volume or Florida commercial residential competition. It states only that the president of the Narragansett Bay Insurance Company subsidiary is leaving and does not tie the departure to any business trend.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: P8 has no reinsurance content.",
+    "claim": "The newer evidence does not address how net premiums earned depend on reinsurance pricing or on the treaty-year reset.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: P8 has no earnings or capital-return content.",
+    "claim": "The newer evidence does not address earnings per share, net income or share repurchases.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: P8 has no balance-sheet or reinsurance content.",
+    "claim": "The newer evidence does not address reinsurance recoverables or reinsurer credit exposure.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [],
+    "support": "supported"
+   }
+  ],
   "unresolved_questions": [
    {
-    "basis": "Stated in the cited items (management expects favorable development to moderate); the size of the effect is not given.",
-    "claim": "Favorable prior-year loss development was $14.0 million in the third quarter versus $5.0 million a year earlier, and management expects it to moderate. How much will the loss ratio rise as it does?",
+    "basis": "Reserve development and management's expectation of moderation are stated in the cited items. The size of the earnings effect is inferred and not quantified in the evidence.",
+    "claim": "How much of 2026 profit comes from favorable prior-year reserve development, and what is the loss ratio once that moderates? Q3 2026 favorable development was $14.0 million against $5.0 million a year earlier. Management says it will moderate. The full-year 2025 figure was $13.5 million.",
     "facts": [
      "P4",
-     "P7"
+     "P7",
+     "P3"
     ],
     "quotes": [
-     "Net favorable prior-year loss development was $14.0 million in the third quarter of 2026, compared with $5.0 million in the prior-year quarter."
+     "this level of favorable net loss development is not expected to continue in the future"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the cited items for the decline and its cause; any future trend is not stated.",
-    "claim": "Commercial residential premiums-in-force fell (16.1)%. Will Florida competitive pressure ease, or will this keep shrinking total premiums-in-force?",
+    "basis": "Inferred from the balance sheet and cash flow changes. The cited items give no explanation.",
+    "claim": "What drove the fall in unpaid losses and LAE from 579,477 to 459,875 (table in thousands) in nine months, alongside a 99,703 drop in reinsurance recoverable? The evidence does not name the specific claims or events being paid or the reinsurers involved.",
+    "facts": [
+     "F1",
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "The savings figure is stated in the cited items. Persistence beyond the current treaty year is not addressed and is inferred as uncertain.",
+    "claim": "How durable is the improvement in net premiums earned that comes from lower reinsurance cost? Gross premiums written and earned fell while net premiums earned rose, and the cat excess-of-loss program is said to save $63.2 million for the treaty year. The June 2027 renewal terms are unknown.",
+    "facts": [
+     "P4",
+     "P7",
+     "F2"
+    ],
+    "quotes": [
+     "The catastrophe excess of loss reinsurance placement generated treaty-year expense savings of $63.2 million, of which seven-twelfths will be recognized in calendar year 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The declines and the stated causes are in the cited items. Whether growth resumes is not addressed.",
+    "claim": "Can the company resume gross premium growth? Gross premiums written fell 3.1% and premiums-in-force fell 2.8% in Q3 2026, mainly from Florida commercial residential, while personal lines grew outside Florida. The evidence does not show whether personal lines growth can offset commercial pricing pressure.",
     "facts": [
      "P4",
      "P7",
@@ -1188,77 +1445,62 @@
     "support": "supported"
    },
    {
-    "basis": "Inferred from the stated decline and the stated growth intentions; no growth target or Texas premium figure is given.",
-    "claim": "Gross premiums written fell 3.1% to $322.8 million, while management says it is pursuing managed growth and entry to Texas. When will growth initiatives turn written premium positive?",
-    "facts": [
-     "P4",
-     "P3",
-     "F2"
-    ],
-    "quotes": [
-     "We anticipate growing our portfolio during 2026 while maintaining our disciplined underwriting standards."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Authorization sizes are stated; actual pace and use of the authorizations are not.",
-    "claim": "A new share repurchase program of up to $50.0 million was authorized, with $34.1 million left under the current one. How fast will the company repurchase shares compared with accumulating capital or funding growth?",
+    "basis": "The buyback and the year-end 2025 surplus are stated in the cited items. The holding-company liquidity question is inferred from what the items omit.",
+    "claim": "How much capital is available at the holding company versus the insurance subsidiaries to fund the new $50.0 million buyback, Texas expansion and growth? Consolidated equity rose, but statutory surplus and dividend capacity at 2026 year-end are not in the evidence. At year-end 2025 combined statutory surplus was $392.5 million.",
     "facts": [
      "P7",
-     "F3"
-    ],
-    "quotes": [
-     "On October 28, 2026, the Board of Directors established a new share repurchase program to commence upon the expiration of the existing program on December 31, 2026, for the purpose of repurchasing up to an aggregate of $50.0 million of common stock through December 31, 2027.",
-     "As of September 30, 2026, the Company had $34.1 million remaining under the existing authorization."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Inferred; the filings describe the new program only qualitatively.",
-    "claim": "The new catastrophe excess of loss program has higher coverage levels at a lower cost, but its limit and retention are not given. The prior program carried an aggregate limit of $3.75 billion. How large is the new limit, and what loss is retained?",
-    "facts": [
-     "P4",
-     "P2"
-    ],
-    "quotes": [
-     "We successfully completed the placement of our catastrophe excess of loss reinsurance program with higher coverage levels than the prior-year while achieving a lower total and risk-adjusted cost.",
-     "In total, for the period from June 1, 2025 through May 31, 2026, we have purchased an aggregate limit of $3.75 billion of catastrophe reinsurance coverage for Heritage P&C, Zephyr, and NBIC, for multiple catastrophic events."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Balance sheet figures are stated; the cause of the move is inferred from the unrealized loss line in the income statement.",
-    "claim": "Accumulated other comprehensive loss widened to (33,243) from (10,555) (table in thousands) as fixed maturities were carried below amortized cost. Will the unrealized losses reverse or be realized?",
-    "facts": [
-     "F1",
-     "F2"
-    ],
-    "quotes": [
-     "Accumulated other comprehensive loss, net of taxes | (33,243) | (10,555)"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Inferred from the cash flow and balance sheet lines; the split between recurring and run-off cash is not given.",
-    "claim": "Operating cash flow of 176,170 (table in thousands) included 99,703 collected on reinsurance recoverables, offset by a (119,602) decline in unpaid losses. How much of operating cash flow is recurring rather than run-off of past catastrophe claims?",
-    "facts": [
-     "F3",
-     "F1"
-    ],
-    "quotes": [
-     "Reinsurance recoverable on paid and unpaid claims | 99,703 | 360,749"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Inferred; the surplus figure is stated only for year-end 2025 and dividend capacity is not stated.",
-    "claim": "Only year-end statutory surplus of $392.5 million for the insurance subsidiaries is given. What is the statutory surplus now, and how much can be paid up to the holding company for buybacks?",
-    "facts": [
      "P1",
      "F1"
     ],
     "quotes": [
-     "As of December 31, 2025, we had stockholders\u2019 equity of $505.3 million and combined statutory surplus for our three insurance company subsidiaries of $392.5 million."
+     "On October 28, 2026, the Board of Directors established a new share repurchase program to commence upon the expiration of the existing program on December 31, 2026, for the purpose of repurchasing up to an aggregate of $50.0 million of common stock through December 31, 2027."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The accumulated loss and management's expectation are stated in the cited items. Whether the reversal occurs depends on future rates and is not knowable from the evidence.",
+    "claim": "Will the unrealized losses on the bond portfolio reverse as management expects, or will they keep weighing on book value? The accumulated other comprehensive loss grew from (10,555) to (33,243) (table in thousands) while the portfolio was extended in duration and grew.",
+    "facts": [
+     "F1",
+     "F2",
+     "P7"
+    ],
+    "quotes": [
+     "Heritage does not anticipate a need to sell investments in advance of their maturity."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The movements are in the cited statements. The timing explanation is inferred and not stated in the evidence.",
+    "claim": "How much of the 176,170 (table in thousands) of nine-month operating cash flow reflects reinsurance payable timing rather than steady earnings cash? Reinsurance payable added 106,342 (table in thousands) to operating cash flow, and prepaid reinsurance premiums used 76,927 (table in thousands).",
+    "facts": [
+     "F3",
+     "F1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "The entry is stated in the cited items. Its size and risk profile are not addressed.",
+    "claim": "How large will the Texas excess-and-surplus-lines entry be, and how much extra catastrophe exposure will it add? Only the intent and the non-admitted basis are stated, not any premium or exposure targets.",
+    "facts": [
+     "P4",
+     "P7",
+     "P3"
+    ],
+    "quotes": [
+     "Leverage infrastructure and capabilities to foster future growth, which includes our entry to the State of Texas on an excess and surplus lines basis."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The departure is stated in the cited item. Any business effect is inferred as uncertain.",
+    "claim": "What does the departure of the President of Narragansett Bay Insurance Company mean for the Northeast business, and who replaces him? The filing gives a termination without cause and no reason or successor.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "Mr. Moura\u2019s departure constitutes a termination without cause under the terms of his employment agreement with the Company"
     ],
     "support": "supported"
    }
@@ -1266,18 +1508,18 @@
  },
  "ticker": "HRTG",
  "under_review": null,
- "upside": 0.7589713352720231,
+ "upside": 1.1308461851428504,
  "valuation": null,
- "value_base": 50.522848756029816,
- "value_bear": 35.41928960655868,
- "value_bull": 84.09361581200875,
+ "value_base": 63.80199305435862,
+ "value_bear": 40.330331440445306,
+ "value_bull": 128.37367259464565,
  "value_per_filed_share": {
-  "base": 50.522848756029816,
-  "bear": 35.41928960655868,
-  "bull": 84.09361581200875
+  "base": 63.80199305435862,
+  "bear": 40.330331440445306,
+  "bull": 128.37367259464565
  },
  "valued": true,
  "verdict": "BUY",
  "verdict_depends_on_rate": null,
- "verdict_reason": "expected return +24.6 points a year against the required return over 3 years"
+ "verdict_reason": "expected return +37.9 points a year against the required return over 3 years"
 }
