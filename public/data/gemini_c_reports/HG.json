@@ -1,44 +1,82 @@
 {
- "alpha_pts": 38.45852877762091,
+ "alpha_pts": 37.88160389256448,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-11-04T21:19:16.000Z",
   "accepted_utc": "2026-11-05T02:19:16Z",
   "accession": "0001593275-26-000128",
-  "decision_time": "2026-12-22T18:30:23Z",
+  "decision_time": "2026-12-23T00:42:20Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
  "claims": 108,
  "claims_supported": 100,
- "date": "2026-12-22T18:30:23Z",
+ "date": "2026-12-23T00:42:20Z",
  "decided": {
   "flags": [
    "situation_unclear",
    "run 1000: base_year_not_representative",
-   "run 1000: quotes_verified: 14 of 15",
+   "run 1000: quotes_verified: 13 of 15",
    "run 1000: shares_at_year_end: 103,844,000 to 102,509,434, 0 paid for it since the base year",
    "run 3000: base_year_not_representative",
-   "run 3000: quotes_verified: 18 of 19",
+   "run 3000: quotes_verified: 16 of 19",
    "run 3000: shares_at_year_end: 103,844,000 to 102,509,434, 0 paid for it since the base year"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "roe 0.1755, growth 0.0375, r 0.0783, F 10",
+  "old_defaults_inputs": "roe 0.1755, growth 0.0375, r 0.0787, F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 0.22596575894114618,
+    "beta_se": 0.04837104166033048,
+    "beta_used": 0.5,
+    "beta_used_unclamped": 0.24085904088722143,
+    "days": 778,
+    "first_day": "2023-11-13",
+    "last_day": "2026-12-18",
+    "sector_loading": 0.8773900000000001,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "HG",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9771373538051531,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.07872070234716139,
+   "loading_adjusted": 0.8773900000000001,
+   "rf": 0.0502,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.09868519399017435,
+   "ke_low": 0.05875621070414842,
+   "values_high": {
+    "base": 49.90653163497526,
+    "bear": 36.75276651209616,
+    "bull": 82.415252084885
+   },
+   "values_low": {
+    "base": 149.66681834830135,
+    "bear": 68.7580505097084,
+    "bull": 576.3556496771703
+   }
+  },
   "route": "financial",
-  "run_gap": 0.06033273508082125,
+  "run_gap": 0.060765423964903045,
   "runs": {
    "1000": {
     "confidence": "medium",
     "diagnostics": {
-     "equity_value": 7721192784.380487,
-     "implied_pb": 2.8749970891000696,
+     "equity_value": 7643209197.649117,
+     "implied_pb": 2.8469151105415516,
      "seam_ratio": 1.1082142857142883,
-     "tv_share": 0.6116892415018083
+     "tv_share": 0.6088801197261555
     },
     "flags": [
      "base_year_not_representative",
-     "quotes_verified: 14 of 15",
+     "quotes_verified: 13 of 15",
      "shares_at_year_end: 103,844,000 to 102,509,434, 0 paid for it since the base year"
     ],
     "inputs": {
@@ -60,7 +98,7 @@
      ],
      "terminal_growth": 0.035
     },
-    "old_defaults_inputs": "roe 0.1755, growth 0.0375, r 0.0783, F 10",
+    "old_defaults_inputs": "roe 0.1755, growth 0.0375, r 0.0787, F 10",
     "prior_read_claims": {
      "dropped_unsupported": 8,
      "kept": 100
@@ -78,6 +116,44 @@
       0.02,
       0.05
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.22596575894114618,
+      "beta_se": 0.04837104166033048,
+      "beta_used": 0.5,
+      "beta_used_unclamped": 0.24085904088722143,
+      "days": 778,
+      "first_day": "2023-11-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.8773900000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "HG",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9771373538051531,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.07872070234716139,
+     "loading_adjusted": 0.8773900000000001,
+     "rf": 0.0502,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.09868519399017435,
+     "ke_low": 0.05875621070414842,
+     "values_high": {
+      "base": 51.76803996282454,
+      "bear": 38.68326543713423,
+      "bull": 84.55408278489449
+     },
+     "values_low": {
+      "base": 150.88476183299196,
+      "bear": 72.8283354226118,
+      "bull": 598.1217391166093
+     }
     },
     "reasons": {
      "book_growth": {
@@ -155,10 +231,6 @@
      "terminal_growth": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Cost of equity r 0.0783; long-run nominal growth anchor g_anchor 0.0375."
-       },
-       {
         "id": "P7",
         "quote": "\u2022Book value per share plus accumulated dividends, of $31.80 compared to $28.50 at December 31, 2025, an increase of 11.6%."
        }
@@ -226,24 +298,24 @@
      "roe_position": "The return is high because the specialty (re)insurance cycle remains profitable \u2014 combined ratios of 90.1%, 91.3% and 92.9% in 2023-2025 and 94.1% year-to-date 2026 \u2014 while high rates support the investment-grade fixed income book and the Two Sigma-managed TS Hamilton Fund added net returns of 16.0% and 16.3% in 2025 and 2024. Reserve releases every year since inception and the absence of any payout until 2026 flattered the 24.8% opening-equity ROE of 2025; against that, the market is turning (Q3 2026 combined ratio of 97.3% on Ukraine prior-year development and a casualty-heavy mix) and a large share of consolidated fund gains now accrues to the fund's non-controlling interest rather than to common shareholders.",
      "why": "2025 was the top of a hard specialty market \u2014 a 92.9% combined ratio, a 16.0% net TS Hamilton Fund return and no payout \u2014 producing the 0.2476 opening-equity ROE that I deliberately do not carry forward. From 2026 the group returns excess capital (the $205.8 million special dividend plus $44.9 million of buybacks), so common book grows near 8% while ROE runs 14-17%, comfortably above the 7.83% cost of equity. Solvency is not the binding constraint (5.0% debt-to-capital, BMA-supervised group with Hamilton Re as designated insurer); the company's own payout choice is what holds book growth below ROE."
     },
-    "value_at_old_defaults": 98.25268903180071,
+    "value_at_old_defaults": 97.33711175777609,
     "values": {
-     "base": 79.1490704177746,
-     "bear": 50.37219428024624,
-     "bull": 163.63867887328595
+     "base": 78.37596963557716,
+     "bear": 50.07740411791148,
+     "bull": 161.00445995645953
     }
    },
    "3000": {
     "confidence": "medium",
     "diagnostics": {
-     "equity_value": 7279708914.079938,
-     "implied_pb": 2.706619977207992,
+     "equity_value": 7203245330.002061,
+     "implied_pb": 2.6790221503119427,
      "seam_ratio": 1.1610000000000034,
-     "tv_share": 0.7458811903286297
+     "tv_share": 0.7437206565478107
     },
     "flags": [
      "base_year_not_representative",
-     "quotes_verified: 18 of 19",
+     "quotes_verified: 16 of 19",
      "shares_at_year_end: 103,844,000 to 102,509,434, 0 paid for it since the base year"
     ],
     "inputs": {
@@ -265,7 +337,7 @@
      ],
      "terminal_growth": 0.0375
     },
-    "old_defaults_inputs": "roe 0.1755, growth 0.0375, r 0.0783, F 10",
+    "old_defaults_inputs": "roe 0.1755, growth 0.0375, r 0.0787, F 10",
     "prior_read_claims": {
      "dropped_unsupported": 8,
      "kept": 100
@@ -283,6 +355,44 @@
       0.02,
       0.05
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.22596575894114618,
+      "beta_se": 0.04837104166033048,
+      "beta_used": 0.5,
+      "beta_used_unclamped": 0.24085904088722143,
+      "days": 778,
+      "first_day": "2023-11-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.8773900000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "HG",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9771373538051531,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.07872070234716139,
+     "loading_adjusted": 0.8773900000000001,
+     "rf": 0.0502,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.09868519399017435,
+     "ke_low": 0.05875621070414842,
+     "values_high": {
+      "base": 48.04502330712598,
+      "bear": 34.82226758705808,
+      "bull": 80.27642138487549
+     },
+     "values_low": {
+      "base": 148.44887486361074,
+      "bear": 64.68776559680501,
+      "bull": 554.5895602377311
+     }
     },
     "reasons": {
      "book_growth": {
@@ -334,10 +444,6 @@
        {
         "id": "P3",
         "quote": "Hamilton reported an income tax benefit of $15.1 million for the year ended December 31, 2025, which equates to an ETR of (1.8)%."
-       },
-       {
-        "id": "REC",
-        "quote": "Cost of equity r 0.0783; long-run nominal growth anchor g_anchor 0.0375."
        }
       ],
       "quotes_given": 3,
@@ -371,10 +477,6 @@
      },
      "terminal_growth": {
       "quotes": [
-       {
-        "id": "REC",
-        "quote": "Cost of equity r 0.0783; long-run nominal growth anchor g_anchor 0.0375."
-       },
        {
         "id": "P1",
         "quote": "has grown gross premiums written to $2.9 billion, $2.4 billion and $2.0 billion for the years ended December 31, 2025, 2024 and 2023, respectively, with corresponding combined ratios of 92.9%, 91.3% and 90.1% for the same periods"
@@ -442,20 +544,20 @@
      "roe_position": "Return on opening common equity has run from -0.0559 (2022) to 0.2476 (2025), with 2023-2025 lifted by reserve releases every year since inception, Two Sigma Fund gains (16.0% net in 2025) and a near-zero tax rate (2025 ETR of (1.8)%). 2026 GAAP ROE is running 16.6% annualized (operating 23.4%) as fixed-income mark losses, Middle East and Ukraine conflict losses, and a new non-controlling interest absorbing a large share of TS Hamilton Fund returns all bite, while property and some specialty pricing softens and a 15% Bermuda minimum tax arrives from 2030.",
      "why": "Hamilton is a scaled, A-rated specialty (re)insurer whose earnings mix consistently profitable underwriting (combined ratios 90.1%-92.9% over 2023-2025) with a volatile investment engine in which Two Sigma managed 37% of invested assets at end-2025. The base year's 0.2476 return was the maximum of the filed history and was flattered by investment gains and tax benefits, so I project mid-cycle returns that drift down as markets soften, part of fund returns accrues to the fund's non-controlling interest, and Bermuda's 15% minimum tax applies from 2030. Book growth is limited only by the board's discretionary special dividends and buybacks, not by regulatory capital or leverage (5.0% debt-to-capital)."
     },
-    "value_at_old_defaults": 98.25268903180071,
+    "value_at_old_defaults": 97.33711175777609,
     "values": {
-     "base": 74.51362506848587,
-     "bear": 45.03360367819952,
-     "bull": 153.9429358337595
+     "base": 73.75385304900993,
+     "bear": 44.77614633151346,
+     "bull": 151.50079855045095
     }
    }
   },
   "situation_unclear": true,
-  "value_at_old_defaults": 98.25268903180071,
-  "value_at_old_defaults_quoted": 98.25268903180071,
-  "version": "decided.fin.v4 2026-12-23 audit"
+  "value_at_old_defaults": 97.33711175777609,
+  "value_at_old_defaults_quoted": 97.33711175777609,
+  "version": "decided.fin.v5 2026-12-23 audit"
  },
- "equity_value": 7875937970.605458,
+ "equity_value": 7797371008.958693,
  "family": "financial",
  "far_from_price": true,
  "filed_shares": 102509434.0,
@@ -465,7 +567,7 @@
   "Hamilton announced its third quarter 2026 results on October 29, 2026, reporting net income of $81.5 million, operating income of $179.9 million, gross premiums written of $819.7 million, an increase of 17.3% compared to the third quarter of 2025, and a combined ratio of 97.3%."
  ],
  "in_code_book": false,
- "ke": 0.07832070234716138,
+ "ke": 0.07872070234716139,
  "market_cap_at_publish": 3550641343,
  "model": "glm-5.3-flash",
  "news": [
@@ -516,20 +618,23 @@
  "pending_offer": null,
  "price_at_publish": 36.06,
  "qwen_book": null,
- "rate_band_verdicts": null,
+ "rate_band_verdicts": {
+  "high": "BUY",
+  "low": "BUY"
+ },
  "reading": {
   "date": "2026-12-22T18:30:23Z",
   "model": "glm-5.3-flash via the Z.ai API",
-  "reused": false,
+  "reused": true,
   "run_dir": "cache/m3m_glm/runs/HG_20261222T183023Z_621a2ed35d95_1"
  },
  "release_truncated": [
   "0001593275-26-000119"
  ],
- "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
+ "screener_commit": "5cb6ea88450c7289b0cbd47c4435228fbb2aa450",
  "seed_base": {
-  "1000": 79.1490704177746,
-  "3000": 74.51362506848587
+  "1000": 78.37596963557716,
+  "3000": 73.75385304900993
  },
  "seeds_agree": false,
  "share_unit_note": null,
@@ -1986,18 +2091,18 @@
  },
  "ticker": "HG",
  "under_review": null,
- "upside": 1.218173341031099,
+ "upside": 1.1960458001005967,
  "valuation": null,
- "value_base": 76.83134774313024,
- "value_bear": 47.70289897922288,
- "value_bull": 158.79080735352272,
+ "value_base": 76.06491134229356,
+ "value_bear": 47.42677522471247,
+ "value_bull": 156.25262925345524,
  "value_per_filed_share": {
-  "base": 76.83134774313024,
-  "bear": 47.70289897922288,
-  "bull": 158.79080735352272
+  "base": 76.06491134229356,
+  "bear": 47.42677522471247,
+  "bull": 156.25262925345524
  },
  "valued": true,
  "verdict": "BUY",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return +38.5 points a year against the required return over 3 years"
+ "verdict_depends_on_rate": false,
+ "verdict_reason": "expected return +37.9 points a year against the required return over 3 years"
 }
