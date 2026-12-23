@@ -1,0 +1,1261 @@
+{
+ "alpha_pts": -8.474006996918215,
+ "analysis": "complete",
+ "authority": "diagnostic: paper only, not investment advice",
+ "based_on": {
+  "accepted": "2026-11-06T19:42:47.000Z",
+  "accepted_utc": "2026-11-07T00:42:47Z",
+  "accession": "0001172052-26-000032",
+  "decision_time": "2026-12-22T22:10:04Z",
+  "form": "10-Q",
+  "period": "2026-09-30"
+ },
+ "claims": 66,
+ "claims_supported": 64,
+ "date": "2026-12-22T22:10:04Z",
+ "decided": {
+  "flags": [
+   "run 1000: base_year_not_representative",
+   "run 1000: quotes_verified: 13 of 14",
+   "run 3000: base_year_not_representative",
+   "run 3000: confidence_low",
+   "run 3000: quotes_verified: 11 of 11"
+  ],
+  "method": "decided.v1",
+  "old_defaults_inputs": "roe 0.0879, growth 0.0375, r 0.0783, F 10",
+  "route": "financial",
+  "run_gap": 0.030647398120230658,
+  "runs": {
+   "1000": {
+    "confidence": "medium",
+    "diagnostics": {
+     "equity_value": 1140772818.662557,
+     "implied_pb": 1.315471557931461,
+     "seam_ratio": 1.0349999999999975,
+     "tv_share": 0.4877189797139791
+    },
+    "flags": [
+     "base_year_not_representative",
+     "quotes_verified: 13 of 14"
+    ],
+    "inputs": {
+     "book_growth": [
+      -0.025,
+      0.04,
+      0.04,
+      0.038,
+      0.035
+     ],
+     "fade_years": 10,
+     "long_run_roe": 0.09,
+     "roe": [
+      0.088,
+      0.1,
+      0.1,
+      0.098,
+      0.095
+     ],
+     "terminal_growth": 0.03
+    },
+    "old_defaults_inputs": "roe 0.0879, growth 0.0375, r 0.0783, F 10",
+    "prior_read_claims": {
+     "dropped_unsupported": 2,
+     "kept": 64
+    },
+    "ranges": {
+     "book_growth_y3": [
+      0.015,
+      0.06
+     ],
+     "long_run_roe": [
+      0.075,
+      0.105
+     ],
+     "terminal_growth": [
+      0.02,
+      0.04
+     ]
+    },
+    "reasons": {
+     "book_growth": {
+      "quotes": [
+       {
+        "id": "F1",
+        "quote": "Accumulated other comprehensive loss, net of taxes | (67,278) | (17,133)"
+       },
+       {
+        "id": "P5",
+        "quote": "book value per share decreased to $58.29 at September 30, 2026 from $60.98 at December 31, 2025"
+       },
+       {
+        "id": "F3",
+        "quote": "Dividends paid to shareholders | (40,318) | (40,413)"
+       }
+      ],
+      "quotes_given": 4,
+      "why": "Year 1 shrinks: equity was $855.8M at 30 September against $892.3M at year-end because of a widening unrealized bond loss, and Q4 retained earnings are small after a $0.92 quarterly dividend. Years 2-5 grow about 3.5-4%, being ROE of about 0.10 less a dividend payout of roughly 60%, with some recovery of the unrealized loss possible."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "P5",
+        "quote": "Safety shareholders will receive $105 for each Safety common share in cash"
+       },
+       {
+        "id": "P2",
+        "quote": "The ability of Safety Insurance Company to pay dividends is subject to limits under Massachusetts insurance law."
+       }
+      ],
+      "quotes_given": 2,
+      "why": "A ROE of 0.095 at year 5 fading to 0.09 is a small gap, and underwriting returns in a competitive regional market revert slowly, so a 10-year fade is a middle choice. The standalone case is uncertain given the pending acquisition."
+     },
+     "long_run_roe": {
+      "quotes": [
+       {
+        "id": "P3",
+        "quote": "Loss, expense, and combined ratios calculated under U.S. GAAP for the year ended December 31, 2025 were 70.0%, 29.0%, and 99.0%, respectively"
+       },
+       {
+        "id": "P5",
+        "quote": "The decreases in direct written premiums and net written premiums are due to a softening, more competitive market, in addition to the cancellation of certain underperforming agency relationships."
+       },
+       {
+        "id": "P5",
+        "quote": "Total prior year favorable development included in the pre-tax results for the nine months ended September 30, 2026 was $31.3 million compared to $33.2 million for the comparable 2025 period."
+       }
+      ],
+      "quotes_given": 3,
+      "why": "A Massachusetts-concentrated auto and homeowners writer that runs a combined ratio near 99% earns an ROE a little above the 0.0783 cost of equity. The history runs 0.0232 to 0.1477 with a median of 0.0879, and the 2025 combined ratio of 99.0% was helped by reserve releases. A competitive, softening market and the weaker private-auto pricing limit the upside, so I fade to 0.09."
+     },
+     "roe": {
+      "quotes": [
+       {
+        "id": "P5",
+        "quote": "Net income for the nine months ended September 30, 2026 was $50.2 million, or $3.43 per diluted share, compared to net income of $79.1 million, or $5.33 per diluted share, for the comparable 2025 period."
+       },
+       {
+        "id": "P5",
+        "quote": "The increase in losses during the nine months ended September 30, 2026 is due to the impact of two severe winter weather events that occurred during the quarter ended March 31, 2026."
+       },
+       {
+        "id": "REC",
+        "quote": "Return on opening common equity over the years above: min 0.0232, p25 0.0502, median 0.0879, p75 0.1198, max 0.1477, last 0.1198."
+       }
+      ],
+      "quotes_given": 3,
+      "why": "Year 1 (FY2026) is held down by the Q1 storms: nine-month income was $50.2M and Q4 should add roughly $25-30M, giving about 0.088 on $892M of opening equity. Years 2-5 assume a combined ratio of about 97-98% and rising investment income, offset by softening premiums and fading reserve releases, so ROE settles near 0.095-0.10, below 2025's 0.1198 and near the 0.0879 median."
+     },
+     "terminal_growth": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Cost of equity r 0.0783; long-run nominal growth anchor g_anchor 0.0375."
+       },
+       {
+        "id": "P5",
+        "quote": "Direct written premiums for the nine months ended September 30, 2026 decreased by $17.7 million, or 1.8%"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "A mature three-state regional insurer with a falling written-premium base should grow book equity somewhat below the 0.0375 long-run nominal anchor, so I use 0.03."
+     }
+    },
+    "risks": [
+     {
+      "bear_value": 0.07,
+      "input_hit": "long_run_roe",
+      "risk": "Softening Massachusetts market and weaker private-auto pricing erode underwriting margins, while reserve releases and storm luck run out, so long-run ROE reverts towards the cost of equity or below."
+     },
+     {
+      "bear_value": -0.05,
+      "input_hit": "book_growth",
+      "risk": "Further unrealized bond losses or severe weather in Q4 2026 and 2027 cut equity, so book value falls more than assumed in year 1."
+     },
+     {
+      "bear_value": 0.07,
+      "input_hit": "roe",
+      "risk": "Reserve strengthening or adverse weather: prior-year favorable development of $31.3M over nine months is a large support to earnings and may not last."
+     }
+    ],
+    "route": "financial",
+    "scenarios": {
+     "bear": {
+      "book_growth": [
+       -0.05,
+       0.015,
+       0.015,
+       0.012999999999999998,
+       0.010000000000000002
+      ],
+      "long_run_roe": 0.075,
+      "terminal_growth": 0.02
+     },
+     "bull": {
+      "book_growth": [
+       -0.0050000000000000044,
+       0.06,
+       0.06,
+       0.057999999999999996,
+       0.055
+      ],
+      "long_run_roe": 0.105,
+      "terminal_growth": 0.04
+     }
+    },
+    "situation": {
+     "base_year_representative": "no",
+     "capital_constrained": "no",
+     "institution": "insurer",
+     "roe_position": "2025 return on opening equity of 0.1198 was the best of the recent record, helped by a 99.0% combined ratio, $17.98M of realized gains and favorable reserve development. 2026 is lower: two severe Q1 winter storms pushed the nine-month combined ratio to 101.7%, and nine-month net income was $50.2M against $79.1M. Q3 recovered, with a 96.3% combined ratio and record net investment income. The record runs from 0.0232 in 2023, a bad underwriting year, to 0.1477 in 2021, so the return swings with underwriting and catastrophe results rather than with a stable franchise margin.",
+     "why": "Regulatory capital does not appear to be the binding limit. Liabilities are mostly insurance reserves, debt is only $50M, and the company pays out roughly 60-70% of earnings as dividends, so retained earnings, not capital rules, set book growth. Massachusetts insurance law caps subsidiary dividends, but the packet gives no figure for that capacity. The pending cash takeover by Mapfre (all-cash, $105 per share) means a standalone forecast may never be realised, but the inputs are set for the standalone business."
+    },
+    "value_at_old_defaults": 76.83230330925204,
+    "values": {
+     "base": 79.60663211260535,
+     "bear": 66.69203838831129,
+     "bull": 105.30213932268325
+    }
+   },
+   "3000": {
+    "confidence": "low",
+    "diagnostics": {
+     "equity_value": 1107853841.214919,
+     "implied_pb": 1.275764240364575,
+     "seam_ratio": 1.029999999999998,
+     "tv_share": 0.5290895104400429
+    },
+    "flags": [
+     "base_year_not_representative",
+     "confidence_low",
+     "quotes_verified: 11 of 11"
+    ],
+    "inputs": {
+     "book_growth": [
+      -0.03,
+      0.045,
+      0.035,
+      0.03,
+      0.03
+     ],
+     "fade_years": 8,
+     "long_run_roe": 0.09,
+     "roe": [
+      0.085,
+      0.1,
+      0.095,
+      0.092,
+      0.09
+     ],
+     "terminal_growth": 0.03
+    },
+    "old_defaults_inputs": "roe 0.0879, growth 0.0375, r 0.0783, F 10",
+    "prior_read_claims": {
+     "dropped_unsupported": 2,
+     "kept": 64
+    },
+    "ranges": {
+     "book_growth_y3": [
+      0.015,
+      0.055
+     ],
+     "long_run_roe": [
+      0.075,
+      0.105
+     ],
+     "terminal_growth": [
+      0.02,
+      0.04
+     ]
+    },
+    "reasons": {
+     "book_growth": {
+      "quotes": [
+       {
+        "id": "F1",
+        "quote": "Accumulated other comprehensive loss, net of taxes | (67,278) | (17,133)"
+       },
+       {
+        "id": "F1",
+        "quote": "Total shareholders' equity | 855,772 | 892,311"
+       },
+       {
+        "id": "P5",
+        "quote": "Safety paid $3.64 per share in dividends to investors during the year ended December 31, 2025."
+       }
+      ],
+      "quotes_given": 3,
+      "why": "Year 1 is negative: equity was already $855.8 million at Sep 30, 2026 against $892.3 million at the start of the year because AOCI fell, and Q4 earnings only roughly cover the dividend. In year 2 I assume some AOCI recovery plus retained earnings of about $30 million. After that growth is limited to retained earnings of roughly 3-3.5%, since the dividend of $3.68 per share takes most of income."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Return on opening common equity over the years above: min 0.0232, p25 0.0502, median 0.0879, p75 0.1198, max 0.1477, last 0.1198."
+       }
+      ],
+      "quotes_given": 1,
+      "why": "The 2026 ROE is depressed and the 2025 ROE is flattered, so I assume a moderate eight-year fade from the year-5 return of 9.0% to the long-run return rather than a quick one. The long-run return is already close to the year-5 level, so the fade length matters little."
+     },
+     "long_run_roe": {
+      "quotes": [
+       {
+        "id": "P3",
+        "quote": "were 70.0%, 29.0%, and 99.0%, respectively"
+       },
+       {
+        "id": "P5",
+        "quote": "Total prior year favorable development included in the pre-tax results for the nine months ended September 30, 2026 was $31.3 million compared to $33.2 million for the comparable 2025 period."
+       }
+      ],
+      "quotes_given": 2,
+      "why": "A Massachusetts-only auto and homeowners writer with a combined ratio around 97-99 and a 4% portfolio yield should earn a little above the 7.83% cost of equity. The softer market, weaker pricing power and reliance on reserve releases argue against holding the 2025 level. The range is wide because the 2020-2025 ROE ran from 2.3% to 14.8%."
+     },
+     "roe": {
+      "quotes": [
+       {
+        "id": "P5",
+        "quote": "Net income for the nine months ended September 30, 2026 was $50.2 million, or $3.43 per diluted share, compared to net income of $79.1 million, or $5.33 per diluted share, for the comparable 2025 period."
+       },
+       {
+        "id": "P5",
+        "quote": "The increase in the combined ratio during the nine months ended September 30, 2026 was primarily driven by the increase in losses discussed above."
+       },
+       {
+        "id": "REC",
+        "quote": "Return on opening common equity over the years above: min 0.0232, p25 0.0502, median 0.0879, p75 0.1198, max 0.1477, last 0.1198."
+       }
+      ],
+      "quotes_given": 3,
+      "why": "Year 1 (2026) is depressed by the Q1 storms: nine-month income is $50.2 million against $79.1 million a year earlier, and Q4 2025 earned only about $20 million. I put it near 8.5%. Later years move back toward about 9-10%, near the 8.8% historical median, because Q3 showed a 96.3% combined ratio and record investment income. Pricing power and written premium are weakening, which holds me below the 2025 level of 12%."
+     },
+     "terminal_growth": {
+      "quotes": [
+       {
+        "id": "P5",
+        "quote": "The decreases in direct written premiums and net written premiums are due to a softening, more competitive market, in addition to the cancellation of certain underperforming agency relationships."
+       },
+       {
+        "id": "P3",
+        "quote": "The increase in premium is driven by rate increases."
+       }
+      ],
+      "quotes_given": 2,
+      "why": "A mature single-state carrier with falling policy counts should grow book value somewhat below the 3.75% nominal anchor. Retained earnings at about a 9% ROE and a 60%+ payout give roughly 3%."
+     }
+    },
+    "risks": [
+     {
+      "bear_value": 0.065,
+      "input_hit": "long_run_roe",
+      "risk": "Catastrophe or winter-storm losses recur, reserve releases stop, and soft-market pricing erodes the combined ratio above 100%"
+     },
+     {
+      "bear_value": 0.075,
+      "input_hit": "roe",
+      "risk": "Written premiums keep shrinking and earned premium follows, lowering earnings in years 2-5"
+     },
+     {
+      "bear_value": 0.01,
+      "input_hit": "book_growth",
+      "risk": "Bond yields rise further and widen the AOCI loss, or the merger fails and the company returns to standalone capital policy with disruption and deal costs"
+     }
+    ],
+    "route": "financial",
+    "scenarios": {
+     "bear": {
+      "book_growth": [
+       -0.05,
+       0.024999999999999994,
+       0.015,
+       0.009999999999999995,
+       0.009999999999999995
+      ],
+      "long_run_roe": 0.075,
+      "terminal_growth": 0.02
+     },
+     "bull": {
+      "book_growth": [
+       -0.010000000000000002,
+       0.065,
+       0.055,
+       0.049999999999999996,
+       0.049999999999999996
+      ],
+      "long_run_roe": 0.105,
+      "terminal_growth": 0.04
+     }
+    },
+    "situation": {
+     "base_year_representative": "no",
+     "capital_constrained": "no",
+     "institution": "insurer",
+     "roe_position": "The 2025 return of 11.98% is the top of a volatile six-year record and is flattered by a combined ratio of 99.0%, favorable prior-year reserve releases of about $33 million in the first nine months and realized investment gains. 2026 is weaker. Two severe Q1 winter storms pushed the nine-month combined ratio to 101.7% and nine-month net income fell to $50.2 million from $79.1 million. Q3 recovered to a 96.3% combined ratio. Net investment income is at a record, but written premiums are falling in a softer market. Year 1 should be roughly 8-9%, then recover to about 9-10% if weather is normal and reserve releases continue.",
+     "why": "Debt is only $50 million, and the company pays out about 60-65% of earnings as dividends ($0.92 a quarter). Premiums are about 1.3x equity, so book growth is limited by the payout and the earnings level rather than by regulatory capital. The Massachusetts insurance law dividend limits and the Division's approval rights are real but their size is not given, so I treat capital as not binding. Book value also moves with unrealized bond marks (AOCI -$67.3 million at Sep 30, 2026) and with the pending Mapfre cash merger at $105 a share, which would end the standalone path."
+    },
+    "value_at_old_defaults": 76.83230330925204,
+    "values": {
+     "base": 77.20371750554534,
+     "bear": 64.49789756549751,
+     "bull": 102.12594733353228
+    }
+   }
+  },
+  "situation_unclear": false,
+  "value_at_old_defaults": 76.83230330925204,
+  "value_at_old_defaults_quoted": 76.83230330925204,
+  "version": "decided.fin.v4 2026-12-23 audit"
+ },
+ "equity_value": 1156094103.2066672,
+ "family": "financial",
+ "far_from_price": false,
+ "filed_shares": 14745125.0,
+ "flags": [
+  "Safety entered a merger agreement on July 23, 2026 under which an affiliate of Mapfre will acquire the company for $105 per share in cash. Shareholders approved the deal on November 3, 2026. The HSR waiting period expired on September 14, 2026. Closing still needs other regulatory approvals, including that of the Massachusetts Commissioner of Insurance.",
+  "Severe winter weather events in the first quarter of 2026 raised losses and loss adjustment expenses for the nine months ended September 30, 2026, according to the company's earnings release."
+ ],
+ "in_code_book": false,
+ "ke": 0.07832070234716138,
+ "market_cap_at_publish": 1529999874,
+ "model": "claude-sonnet-5-5",
+ "news": [],
+ "no_value_reason": null,
+ "pending_offer": {
+  "claim": "Safety entered a merger agreement on July 23, 2026 under which an affiliate of Mapfre will acquire the company for $105 per share in cash. Shareholders approved the deal on November 3, 2026. The HSR waiting period expired on September 14, 2026. Closing still needs other regulatory approvals, including that of the Massachusetts Commissioner of Insurance.",
+  "date": "July 23, 2026"
+ },
+ "price_at_publish": 104.22,
+ "qwen_book": null,
+ "rate_band_verdicts": null,
+ "reading": {
+  "date": "2026-12-22T22:10:04Z",
+  "model": "claude-sonnet-5-5 via the Claude Code command line",
+  "reused": false,
+  "run_dir": "cache/m3m_sonnet/runs/SAFT_20261222T221004Z_e2d17a6ff1a5_1"
+ },
+ "release_truncated": [],
+ "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
+ "seed_base": {
+  "1000": 79.60663211260535,
+  "3000": 77.20371750554534
+ },
+ "seeds_agree": true,
+ "share_unit_note": null,
+ "source": "on request (method_changed)",
+ "tasks": {
+  "business_model": [
+   {
+    "basis": "stated in the 10-K business section and MD&A",
+    "claim": "It sells property and casualty insurance: private passenger auto, commercial auto and homeowners, plus smaller lines (dwelling fire, umbrella, business owner policies). Private passenger auto is the largest line at 54.9% of latest full-year direct written premiums, against 15.2% for commercial auto and 25.2% for homeowners.",
+    "facts": [
+     "P1",
+     "P3"
+    ],
+    "quotes": [
+     "Private passenger automobile insurance is our primary product."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K tables; the dependence on Massachusetts conditions is stated in the risk factors",
+    "claim": "Its customers are insureds in only three states, with Massachusetts dominant: Massachusetts direct written premiums were $1,204,809 of a $1,278,605 total (thousands, per the MD&A) in the latest full year. Results therefore depend on Massachusetts regulatory, economic and competitive conditions.",
+    "facts": [
+     "P1",
+     "P2",
+     "P3"
+    ],
+    "quotes": [
+     "Operating exclusively in Massachusetts, New Hampshire and Maine through our insurance company subsidiaries"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K business section and risk factors",
+    "claim": "It distributes only through independent agents (797 agents in 1,063 locations), so agent relationships and commission competitiveness drive new business and retention. It cancels agencies that do not meet profitability standards.",
+    "facts": [
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "We distribute our products exclusively through independent agents, unlike some of our competitors who use multiple distribution channels."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the income statement; the share of revenue is read directly from the printed lines, not computed",
+    "claim": "Earned premium is the main revenue source. For the nine months, net earned premiums were 876,509 of total revenue of 968,118 (table in thousands), and net investment income added 51,469.",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the earnings release; the lead-lag link is inferred from how premiums are earned",
+    "claim": "Premium revenue moves with rate increases and policy counts. Average written premium per policy rose 2.0% in private passenger auto, 6.0% in commercial auto and 9.7% in homeowners. However, direct written premiums fell 4.3% in the third quarter to $319.7 million, which management attributes to a softer, more competitive market and cancelled agency relationships. Earned premium still grew as past rate increases earned in.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "The decreases in direct written premiums and net written premiums are due to a softening, more competitive market, in addition to the cancellation of certain underperforming agency relationships."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K risk factors and the rate-change table",
+    "claim": "Premium rates are set through state regulators, so rate approvals are a revenue driver. For example, a 1.3% Massachusetts private passenger auto increase took effect at the start of the current year.",
+    "facts": [
+     "P2",
+     "P3"
+    ],
+    "quotes": [
+     "approval or filing of premium rates and policy forms;"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the income statement and earnings release",
+    "claim": "Claims are the largest cost. Losses and loss adjustment expenses were 640,234 of 903,838 total expenses for the nine months. The nine-month loss ratio was 73.0% against 69.7% a year earlier, which management ties to two severe winter weather events in the first quarter.",
+    "facts": [
+     "F2",
+     "P5"
+    ],
+    "quotes": [
+     "The increase in losses during the nine months ended September 30, 2026 is due to the impact of two severe winter weather events that occurred during the quarter ended March 31, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K risk factors",
+    "claim": "Inflation and severe weather are named cost drivers. The 10-K says inflation has significantly increased loss costs across all lines, especially private passenger auto, and that it is exposed to storm losses on its auto and homeowners books.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Inflation in recent periods has significantly increased our loss costs across all lines of business, especially private passenger automobile."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "ratios are stated in the release; the expense composition is stated in the 10-K accounting description",
+    "claim": "Underwriting profitability is tracked through the combined ratio. For the third quarter the loss, expense and combined ratios were 67.2%, 29.1% and 96.3%, against a 98.9% combined ratio a year earlier. Underwriting, operating and related expenses (which include acquisition costs) were 251,541 for the nine months.",
+    "facts": [
+     "F2",
+     "P3",
+     "P5"
+    ],
+    "quotes": [
+     "Loss, expense, and combined ratios calculated for the quarter ended September 30, 2026 were 67.2%, 29.1%, and 96.3%, respectively"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the earnings release and the 10-K risk factors",
+    "claim": "Favourable development of prior-year reserves has supported results: $10.1 million in the third quarter and $31.3 million for the nine months, in pre-tax results. Reserve estimates are uncertain, and a shortfall would be charged to earnings.",
+    "facts": [
+     "P5",
+     "P2"
+    ],
+    "quotes": [
+     "Total prior year favorable development included in the pre-tax results for the quarter ended September 30, 2026 was $10.1 million compared to $9.7 million for the comparable 2025 period."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "balance sheet figures and income drivers are stated; the float link is inferred from the balance sheet structure",
+    "claim": "Investing the float is a second profit source. Investments of 1,703,896 sit against loss reserves of 820,025 and unearned premium reserves of 666,959 (table in thousands). Net investment income rose 15.0% in the third quarter to 17,872 on a 4.2% annualized yield.",
+    "facts": [
+     "F1",
+     "F2",
+     "P5"
+    ],
+    "quotes": [
+     "The increase is primarily driven by higher assets under management, reinvestment rates that exceeded the yields on maturing securities, and strong alternative asset returns."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the income statement and the non-GAAP reconciliation",
+    "claim": "Reported earnings also include investment-market items that are not underwriting. For the nine months these were net realized gains of 18,402, a change in unrealized equity gains of (15,276) and partnership earnings of 13,312. Management strips the first, second and credit-loss items out of its non-GAAP operating income.",
+    "facts": [
+     "F2",
+     "P5"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated as income statement lines; the characterisation as fee-type income is inferred from the line names",
+    "claim": "Smaller revenue lines are commission income of 6,700 and finance and other service income of 17,353 for the nine months. These are small beside premiums.",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K, the risk factors and the release premium table (dollar amounts in thousands per the 10-K)",
+    "claim": "It cedes part of its risk to reinsurers, with ceded written premiums of 97,508 over the nine months. The 10-K describes three layers of catastrophe reinsurance providing $675,000 of coverage for property losses in excess of $75,000 up to $750,000, a cover that limits storm losses but adds cost.",
+    "facts": [
+     "F2",
+     "P2",
+     "P3",
+     "P5"
+    ],
+    "quotes": [
+     "In order to reduce risk, to increase our underwriting capacity, and mitigate the volatility of losses on our financial condition and operations, we purchase reinsurance."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-Q risk factors, the earnings release and the 8-K",
+    "claim": "The business is currently operating under a pending all-cash acquisition by an affiliate of Mapfre at $105 per share, valued at about $1.54 billion. Shareholders approved it and it awaits regulatory approval, including from the Massachusetts Commissioner of Insurance. The merger agreement requires it to run the business in the ordinary course, and it has incurred about $3,766 in legal fees so far.",
+    "facts": [
+     "P4",
+     "P5",
+     "P6"
+    ],
+    "quotes": [
+     "On November 3, 2026, Safety\u2019s shareholders voted in favor of the transaction which remains subject to regulatory approval."
+    ],
+    "support": "supported"
+   }
+  ],
+  "competitive_position": [
+   {
+    "basis": "stated in the 10-K Item 1 and Item 7, which cite CAR statistics",
+    "claim": "Safety holds leading Massachusetts market positions: fourth largest private passenger auto carrier and largest commercial auto carrier (about 9.4% and 13.0% share in 2025), and third largest homeowners carrier (7.0% share in 2024).",
+    "facts": [
+     "P1",
+     "P3"
+    ],
+    "quotes": [
+     "We also are the third largest homeowners insurance carrier in Massachusetts with a 7.0% share of that market in 2024."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K Item 1 table and Item 1A; the thousands scale is inferred from the Item 7 statement that amounts are in thousands",
+    "claim": "Premium is concentrated in one state and one line. Massachusetts produced $1,204,809 of $1,278,605 total 2025 direct written premiums (table in thousands), and private passenger auto was 54.9% of direct written premiums. The company names this as a risk.",
+    "facts": [
+     "P1",
+     "P2",
+     "P3"
+    ],
+    "quotes": [
+     "A majority of our direct written premiums are currently generated in Massachusetts."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "stated in the 10-K Item 1 and Item 1A",
+    "claim": "Distribution runs exclusively through independent agents (797 agents in 1,063 locations in 2025), a channel that accounted for 68.8% of the Massachusetts personal lines market against 39.0% nationwide. Safety presents this as a competitive advantage.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "We distribute our products exclusively through independent agents, unlike some of our competitors who use multiple distribution channels."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K and the Q3 2026 earnings release; the claim that the ratio is below industry averages is management's own statement",
+    "claim": "Underwriting results have been better than breakeven recently. The GAAP combined ratio was 99.0% in 2025 against 101.1% in 2024, and 96.3% in Q3 2026 against 98.9% a year earlier. Safety says its combined ratio is typically below industry averages.",
+    "facts": [
+     "P1",
+     "P3",
+     "P5"
+    ],
+    "quotes": [
+     "maintaining a combined ratio that is typically below industry averages",
+     "For the quarter ended September 30, 2026, our combined ratio improved to 96.3% compared to 98.9% in the same period in the prior year."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the Q3 2026 release; the risk factor is stated in the 10-K Item 1A",
+    "claim": "Weather is a named threat and hurt 2026 results. Two severe winter events in Q1 2026 lifted nine-month losses 8.6% to $640.2 million and pushed the nine-month combined ratio to 101.7%.",
+    "facts": [
+     "P5",
+     "P2"
+    ],
+    "quotes": [
+     "The increase in losses during the nine months ended September 30, 2026 is due to the impact of two severe winter weather events that occurred during the quarter ended March 31, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the Q3 2026 earnings release",
+    "claim": "Growth has reversed in 2026 as the market has softened. Q3 direct written premiums fell 4.3% to $319.7 million from $334.2 million, and nine-month direct written premiums fell 1.8% to $961.3 million from $979.0 million. Management points to a softer, more competitive market and cancelled underperforming agencies, and says policy counts fell in private passenger auto and homeowners.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "The decreases in direct written premiums and net written premiums are due to a softening, more competitive market, in addition to the cancellation of certain underperforming agency relationships."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in both items; the narrowing is an inference from the two printed figures",
+    "claim": "Pricing power has weakened in private passenger auto. Average written premium per policy rose 2.0% in the nine months of 2026, against 8.1% in full-year 2025. Commercial auto rose 6.0% and homeowners 9.7%.",
+    "facts": [
+     "P5",
+     "P3"
+    ],
+    "quotes": [
+     "Average written premium per policy increased 2.0%, 6.0% and 9.7% in Private Passenger Automobile, Commercial Automobile and Homeowners lines, respectively, compared to the same period in 2025 reflecting the result of rate increases."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K Item 1A",
+    "claim": "Competition is a named threat. Larger rivals with greater resources are active in Massachusetts private passenger auto, including direct writers that sell without agents.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "The property and casualty insurance business is highly competitive and many of our competitors have substantially greater financial and other resources than we do.",
+     "Progressive Corporation, GEICO and Allstate, large insurers that market directly to policyholders rather than through agents, along with other carriers have entered the Massachusetts private passenger automobile insurance market."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K Item 1A and Item 7; the rating was reaffirmed in June 2025",
+    "claim": "Safety's A.M. Best rating is \"A (Excellent)\", which the company says is lower than those of some competitors. It names a rating decrease as a competitive risk.",
+    "facts": [
+     "P2",
+     "P3"
+    ],
+    "quotes": [
+     "Our A.M. Best rating is lower than those of some of our competitors."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K Item 1",
+    "claim": "Safety was reappointed as a servicing carrier in CAR's Commercial Automobile Program from January 1, 2027, which supports its commercial auto franchise.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Safety was reappointed for this program for an additional five-year term effective January 1, 2027."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the Q3 2026 release, the 10-Q risk factors and the September 2026 8-K",
+    "claim": "Safety agreed on July 23, 2026 to be acquired by an affiliate of Mapfre for $105 per share in cash, valued at about $1.54 billion. Shareholders approved on November 3, 2026, and the deal still needs regulatory approval. The screener price of 104.14 as of 2026-12-21 is shown for reference.",
+    "facts": [
+     "P5",
+     "P4",
+     "P6",
+     "S0"
+    ],
+    "quotes": [
+     "On November 3, 2026, Safety\u2019s shareholders voted in favor of the transaction which remains subject to regulatory approval."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "stated in the 10-Q Part II Item 1A",
+    "claim": "The pending merger is itself a threat to the business. Safety names risks to employee retention, relationships with customers and business partners, and its freedom to change the business. Termination fees run both ways: $46.2 million payable by Safety and $111.8 million payable by the Parent in some circumstances.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "The announcement and pendency of our proposed acquisition by Parent could adversely impact our business, financial condition, and results of operations.",
+     "difficulties maintaining relationships with customers and business partners;"
+    ],
+    "support": "supported"
+   }
+  ],
+  "financial_health": [
+   {
+    "basis": "Stated in the balance sheet; the link to portfolio liquidity is inferred.",
+    "claim": "Cash was 56,017 (table in thousands) at the latest quarter-end, down from 73,901 at year-end 2025. Total investments were 1,703,896 (table in thousands). Liquidity therefore rests mainly on the investment portfolio rather than on cash.",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Cash and cash equivalents | 56,017 | 73,901"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures stated in the balance sheet; book value cause stated in the earnings release.",
+    "claim": "Fixed maturities were carried at fair value of 1,383,059 (table in thousands) against amortized cost of 1,468,572. The accumulated other comprehensive loss widened to (67,278) from (17,133). Shareholders' equity fell to 855,772 from 892,311. The company attributes the fall in book value per share to $58.29 from $60.98 mainly to lower fixed maturity values.",
+    "facts": [
+     "F1",
+     "P5"
+    ],
+    "quotes": [
+     "Safety\u2019s book value per share decreased to $58.29 at September 30, 2026 from $60.98 at December 31, 2025, primarily due to decreases in the value of our fixed maturity portfolio."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the balance sheet; the split between debt and insurance liabilities is inferred from the line items.",
+    "claim": "Financial debt is small: long-term debt was 50,000 (table in thousands) at both balance sheet dates. Against that, total liabilities were 1,659,071 and shareholders' equity was 855,772. Most liabilities are insurance obligations: loss reserves of 820,025 and unearned premium reserves of 666,959.",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Long-term debt | 50,000 | 50,000"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures stated; the reading of the loan lines and the link to interest cost are inferred.",
+    "claim": "Interest expense for the nine months rose to 2,053 (table in thousands) from 972 although long-term debt stayed at 50,000. Income before income taxes for the nine months was 64,280. The cash flow statement shows a 30,000 Citizens loan inflow and a 30,000 FHLB loan repayment. Each line carries a single value, so the period it belongs to cannot be identified.",
+    "facts": [
+     "F2",
+     "F3",
+     "F1"
+    ],
+    "quotes": [
+     "Interest expense | 621 | 426 | 2,053 | 972"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures stated; the cause of the decline is inferred.",
+    "claim": "Operating cash flow for the nine months was 78,991 (table in thousands), down from 120,948. Net income fell over the same period to 50,213 from 79,143. The unearned premium reserve change contributed only 12,156 against 55,949 a year earlier.",
+    "facts": [
+     "F3",
+     "F2",
+     "P5"
+    ],
+    "quotes": [
+     "Net cash provided by operating activities | 78,991 | 120,948"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures stated; the quality assessment is inferred.",
+    "claim": "Part of operating cash flow comes from reserve build rather than cash earnings. The loss and loss adjustment expense reserve increase added 58,286 (table in thousands). Realized investment gains of (18,402) were removed from the cash flow, and the 15,276 unrealized loss on equity securities was added back. Working capital outflows included receivable from reinsurers (18,106) and taxes recoverable/payable (9,879).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Losses and loss adjustment expense reserves | 58,286 | 48,143"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cash flow statement; the coverage reading is inferred.",
+    "claim": "Dividends of 40,318 (table in thousands) were paid in the nine months, covered by operating cash flow of 78,991. Net investing outflow of 56,557 and the dividends together exceeded operating cash flow, so cash declined by 17,884.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Net (decrease) increase in cash and cash equivalents | (17,884) | (2,741)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the earnings release; the link to cash is inferred.",
+    "claim": "Underwriting results are mixed. The nine-month combined ratio was 101.7% against 98.9%, which the company ties to two severe winter weather events in the first quarter. The third-quarter combined ratio improved to 96.3% from 98.9%. Prior-year favorable reserve development of 31.3 million supported nine-month results, against 33.2 million a year earlier.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "The increase in the combined ratio during the nine months ended September 30, 2026 was primarily driven by the increase in losses discussed above."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Debt amount and dividend restrictions are stated; how repayment would be met is inferred.",
+    "claim": "Refinancing needs cannot be sized from the evidence. The only debt on the balance sheet is long-term debt of 50,000 (table in thousands), with no maturity date, lender or rate in the items provided. The 10-K risk factors say the parent depends on dividends from Safety Insurance Company, which are limited by Massachusetts insurance law, and on a revolving credit facility that limits dividends and indebtedness.",
+    "facts": [
+     "F1",
+     "P2"
+    ],
+    "quotes": [
+     "The ability of Safety Insurance Company to pay dividends is subject to limits under Massachusetts insurance law."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q risk factors; any effect on financing is inferred.",
+    "claim": "A pending cash acquisition adds uncertainty. The 10-Q says the company agreed on July 23, 2026 to be acquired and stockholders approved the Merger on November 3, 2026. It still needs other regulatory approvals, including the Massachusetts Commissioner of Insurance. The Company may owe a termination fee of $46.2 million, and Parent may owe $111.8 million in certain circumstances. Legal fees of approximately 3,766 had been incurred through September 30, 2026.",
+    "facts": [
+     "P4",
+     "P5"
+    ],
+    "quotes": [
+     "the Company may be required to pay Parent a termination fee of $46.2 million"
+    ],
+    "support": "supported"
+   }
+  ],
+  "growth_thesis": [
+   {
+    "basis": "Stated in the cited release; the mechanism is inferred.",
+    "claim": "Rate increases earning into premiums are the main driver of top-line growth: nine-month net earned premiums rose 3.6% to $876.5 million, and average written premium per policy rose 2.0%, 6.0% and 9.7% in private passenger auto, commercial auto and homeowners.",
+    "facts": [
+     "P5",
+     "F2"
+    ],
+    "quotes": [
+     "The increase in net earned premium is the result of rate increases earning into top-line results."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Decline and causes are stated in the release; the link to future earned premium is inferred.",
+    "claim": "For earned-premium growth to continue, the decline in written premium must stop. Direct written premiums fell 4.3% to $319.7 million in Q3 and 1.8% to $961.3 million over nine months.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "The decreases in direct written premiums and net written premiums are due to a softening, more competitive market, in addition to the cancellation of certain underperforming agency relationships."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Rate table is stated in the 10-K; the implication for growth is inferred.",
+    "claim": "Rate increases must keep being approved at a meaningful size. The latest Massachusetts private passenger auto filing in the packet, effective January 1, 2026, is 1.3%, against 5.1% (July 2025) and 5.3% (January 2025).",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the release.",
+    "claim": "Underwriting improvement supports earnings growth: the Q3 combined ratio was 96.3% against 98.9%, and the loss ratio was 67.2% against 70.4%. Management credits premium growth earning in and better private passenger auto loss frequency.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "The combined ratio of 96.3% reflects the impact of previous written premium growth earning into top-line revenue, as well as a decrease in losses and loss adjustment expenses incurred, driven by improved loss frequency in our private passenger automobile line."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the release and the risk factors; the condition is inferred.",
+    "claim": "For underwriting gains to continue, weather losses must stay low. Nine-month losses and loss adjustment expenses rose 8.6% to $640.2 million because of two severe winter events in Q1 2026, which pushed the nine-month combined ratio to 101.7% from 98.9%.",
+    "facts": [
+     "P5",
+     "P2"
+    ],
+    "quotes": [
+     "The increase in losses during the nine months ended September 30, 2026 is due to the impact of two severe winter weather events that occurred during the quarter ended March 31, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated in the release; their role as a condition is inferred.",
+    "claim": "For results to hold, favorable prior-year reserve development must persist. It was $10.1 million in Q3 (against $9.7 million) and $31.3 million over nine months (against $33.2 million).",
+    "facts": [
+     "P5",
+     "P2"
+    ],
+    "quotes": [
+     "The establishment of appropriate reserves is an inherently uncertain process."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the release; the continuation conditions are inferred from the cited drivers.",
+    "claim": "Net investment income is a growth driver: Q3 was $17.9 million, up 15.0%, and the CEO calls it the company's largest quarterly net investment income. The net effective annualized yield was 4.2% against 4.0%.",
+    "facts": [
+     "P5",
+     "F2"
+    ],
+    "quotes": [
+     "The increase is primarily driven by higher assets under management, reinvestment rates that exceeded the yields on maturing securities, and strong alternative asset returns."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Growth is stated in the release and the share in the 10-K; the offset condition is inferred.",
+    "claim": "Commercial auto is the one line with policy-count growth: private passenger auto and homeowners policy counts fell over nine months while commercial auto policies grew. Commercial auto average premium per policy rose 6.0%, and the line was 15.2% of 2025 direct written premiums.",
+    "facts": [
+     "P5",
+     "P1"
+    ],
+    "quotes": [
+     "partially offset by growth in Commercial Automobile policies"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the quarterly risk factors, the earnings release and the 8-K; the effect on growth is inferred.",
+    "claim": "The pending all-cash acquisition by a Mapfre affiliate at $105 per share limits standalone growth. Shareholders have approved it, but it still needs other regulatory approvals, including the Massachusetts Commissioner of Insurance, and the company must run its business in the ordinary course until closing.",
+    "facts": [
+     "P4",
+     "P5",
+     "P6"
+    ],
+    "quotes": [
+     "the Merger remains subject to certain other regulatory approvals, including the approval of the Massachusetts Commissioner of Insurance",
+     "the inability to pursue alternative business opportunities or make appropriate changes to our business because the Merger Agreement requires us to conduct our business in the ordinary course in all material respects"
+    ],
+    "support": "supported"
+   }
+  ],
+  "material_events": [
+   {
+    "basis": "stated in the cited items (10-Q risk factors, 8-K Item 8.01, earnings release)",
+    "claim": "Safety entered a merger agreement on July 23, 2026 under which an affiliate of Mapfre will acquire the company for $105 per share in cash. Shareholders approved the deal on November 3, 2026. The HSR waiting period expired on September 14, 2026. Closing still needs other regulatory approvals, including that of the Massachusetts Commissioner of Insurance.",
+    "facts": [
+     "P4",
+     "P5",
+     "P6"
+    ],
+    "quotes": [
+     "On July 23, 2026, we entered into the Merger Agreement.",
+     "The waiting period under the HSR Act with respect to the Merger expired at 11:59 p.m. Eastern Time on September 14, 2026, satisfying one of the conditions to Closing."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the earnings release; the release gives no separate dollar amount for these storm losses",
+    "claim": "Severe winter weather events in the first quarter of 2026 raised losses and loss adjustment expenses for the nine months ended September 30, 2026, according to the company's earnings release.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "The increase in losses during the nine months ended September 30, 2026 is due to the impact of two severe winter weather events that occurred during the quarter ended March 31, 2026."
+    ],
+    "support": "supported"
+   }
+  ],
+  "risks": [
+   {
+    "basis": "stated in P4 and P6; the likelihood of denial is not stated and is not assessed here",
+    "claim": "The pending all-cash merger with Mapfre still needs other regulatory approvals, including that of the Massachusetts Commissioner of Insurance. Regulators could attach conditions or withhold approval.",
+    "facts": [
+     "P4",
+     "P6",
+     "P5"
+    ],
+    "quotes": [
+     "Although our stockholders approved the Merger on November 3, 2026, and the waiting period under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended, expired on September 14, 2026, the Merger remains subject to certain other regulatory approvals, including the approval of the Massachusetts Commissioner of Insurance."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P4",
+    "claim": "If the merger agreement is terminated under specified circumstances, the company may owe the buyer a termination fee of $46.2 million. The buyer may owe the company $111.8 million if termination follows a failure to timely receive required regulatory approvals.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "the Company may be required to pay Parent a termination fee of $46.2 million"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P4 for the mechanism; the link to the screener price is inferred from comparing the two printed figures",
+    "claim": "The market price may reflect the assumption that the merger closes. The deal price is $105.00 per share and the screener price is 104.14. If the merger fails and no other buyer appears at that price, the filing says the stock may fall.",
+    "facts": [
+     "S0",
+     "P4"
+    ],
+    "quotes": [
+     "may decline to the extent that the current market price of the common stock reflects an assumption that the Merger will be completed"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P4 and P5; the link between other expense and merger costs is partly inferred",
+    "claim": "The company bears merger costs even if the deal does not close. About $3,766 in legal fees had been incurred through the end of the third quarter, and other expense in the quarter was 5,763 against 1,979 a year earlier (table in thousands).",
+    "facts": [
+     "P4",
+     "F2",
+     "P5"
+    ],
+    "quotes": [
+     "we have incurred approximately $3,766 in legal fees through September 30, 2026"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P5; the earned-premium lag is inferred",
+    "claim": "Written premiums are shrinking. Third-quarter direct written premiums fell 4.3% to $319.7 million from $334.2 million, which the company attributes to a softer, more competitive market and cancelled underperforming agencies.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "The decreases in direct written premiums and net written premiums are due to a softening, more competitive market, in addition to the cancellation of certain underperforming agency relationships."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P5 and F2; the general weather exposure is stated in P2",
+    "claim": "Underwriting results are exposed to weather and catastrophe losses. The nine-month combined ratio rose to 101.7% from 98.9%, and nine-month net income fell to 50,213 from 79,143 (table in thousands), after two severe winter events in the first quarter.",
+    "facts": [
+     "P5",
+     "F2",
+     "P2"
+    ],
+    "quotes": [
+     "The increase in losses during the nine months ended September 30, 2026 is due to the impact of two severe winter weather events that occurred during the quarter ended March 31, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2 and P5 for the facts; the earnings sensitivity is inferred",
+    "claim": "Reported results lean on favorable prior-year reserve development of $31.3 million over nine months, while loss reserves rose to 820,025 from 761,739 (table in thousands). If reserves prove inadequate or the favorable development stops, earnings would suffer.",
+    "facts": [
+     "P5",
+     "F1",
+     "P2"
+    ],
+    "quotes": [
+     "there can be no assurance that our ultimate liability will not materially exceed our reserves and have a negative effect on our results of operations or financial condition"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F1 and P5; the interest-rate mechanism is inferred",
+    "claim": "Unrealized investment losses are eroding book value. Accumulated other comprehensive loss went to (67,278) from (17,133) (table in thousands), and book value per share fell to $58.29 from $60.98, mainly because of the fixed maturity portfolio.",
+    "facts": [
+     "F1",
+     "P5"
+    ],
+    "quotes": [
+     "book value per share decreased to $58.29 at September 30, 2026 from $60.98 at December 31, 2025"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F3 and F1; any pressure is inferred from the year-over-year comparison",
+    "claim": "Operating cash flow weakened. Nine-month net cash provided by operating activities was 78,991 against 120,948 a year earlier (table in thousands), while dividends paid were 40,318 and cash fell to 56,017 from 73,901.",
+    "facts": [
+     "F3",
+     "F1"
+    ],
+    "quotes": [],
+    "support": "supported"
+   }
+  ],
+  "thesis_change": [],
+  "unresolved_questions": [
+   {
+    "basis": "Stated in P4 and P6. The outcome and timing are not in the evidence.",
+    "claim": "Will the Massachusetts Commissioner of Insurance and the other remaining regulatory approvals be obtained so the $105 per share cash merger with Mapfre closes, and on what timetable?",
+    "facts": [
+     "P4",
+     "P5",
+     "P6"
+    ],
+    "quotes": [
+     "the Merger remains subject to certain other regulatory approvals, including the approval of the Massachusetts Commissioner of Insurance."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The fee amounts are stated in P4. The detailed triggers are not in the evidence.",
+    "claim": "What are the precise regulatory conditions and circumstances that would trigger the $46.2 million fee payable by the Company or the $111.8 million fee payable by Parent?",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "the Company may be required to pay Parent a termination fee of $46.2 million"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from comparing S0 with P5. Neither item gives a reason for the gap.",
+    "claim": "Why does the screener price of 104.14 sit below the $105 cash price, and does the gap reflect time to closing, approval risk, or something else?",
+    "facts": [
+     "S0",
+     "P5"
+    ],
+    "quotes": [
+     "Safety shareholders will receive $105 for each Safety common share in cash"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The causes are stated in P5. The split and the outlook are not in the evidence.",
+    "claim": "How much of the fall in direct written premiums comes from the softening market and how much from cancelled agency relationships, and will premiums keep falling?",
+    "facts": [
+     "P5",
+     "F2"
+    ],
+    "quotes": [
+     "The decreases in direct written premiums and net written premiums are due to a softening, more competitive market, in addition to the cancellation of certain underperforming agency relationships."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The cause is stated in P5. The storm loss size is not in the evidence.",
+    "claim": "How large were the losses from the two severe winter weather events in Q1 2026, and are they the whole reason the nine-month combined ratio rose?",
+    "facts": [
+     "P5",
+     "F2"
+    ],
+    "quotes": [
+     "The increase in losses during the nine months ended September 30, 2026 is due to the impact of two severe winter weather events that occurred during the quarter ended March 31, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in F1 and P5. Whether the losses reverse is not in the evidence.",
+    "claim": "Will the unrealized losses on the fixed maturity portfolio, which drove the drop in book value, reverse or be realized?",
+    "facts": [
+     "P5",
+     "F1"
+    ],
+    "quotes": [
+     "Safety\u2019s book value per share decreased to $58.29 at September 30, 2026 from $60.98 at December 31, 2025, primarily due to decreases in the value of our fixed maturity portfolio."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The figures are stated in F3. The causal link is inferred from the statement lines and not confirmed.",
+    "claim": "Why did net cash from operating activities fall for the nine months, and was the smaller change in unearned premium reserves a one-off?",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the layout of F3, F2 and F1. The terms are not in the evidence.",
+    "claim": "Which period do the 30,000 Citizens loan proceeds and the (30,000) FHLB loan payment belong to, and what are the terms of the Citizens borrowing behind the higher interest expense?",
+    "facts": [
+     "F3",
+     "F2",
+     "F1"
+    ],
+    "quotes": [
+     "Proceeds from Citizens loan | 30,000"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The incurred amount is stated in P4. The total and its split are not in the evidence.",
+    "claim": "How large will total merger-related costs be, and how much falls in other expense, given about $3,766 of legal fees incurred through September 30, 2026?",
+    "facts": [
+     "P4",
+     "P5",
+     "F2"
+    ],
+    "quotes": [
+     "we have incurred approximately $3,766 in legal fees through September 30, 2026"
+    ],
+    "support": "supported"
+   }
+  ]
+ },
+ "ticker": "SAFT",
+ "under_review": null,
+ "upside": -0.24438287685331717,
+ "valuation": null,
+ "value_base": 78.40517480907535,
+ "value_bear": 65.5949679769044,
+ "value_bull": 103.71404332810776,
+ "value_per_filed_share": {
+  "base": 78.40517480907535,
+  "bear": 65.5949679769044,
+  "bull": 103.71404332810776
+ },
+ "valued": true,
+ "verdict": "NO_CALL",
+ "verdict_depends_on_rate": null,
+ "verdict_reason": "an offer to acquire the company is announced and pending: the price follows the offer's terms, not the company's standalone value (on the value alone: AVOID, expected return -8.5 points a year against the required return over 3 years)"
+}

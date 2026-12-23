@@ -1,0 +1,1367 @@
+{
+ "alpha_pts": 2.7017339488302983,
+ "analysis": "complete",
+ "authority": "diagnostic: paper only, not investment advice",
+ "based_on": {
+  "accepted": "2026-11-06T02:55:43.000Z",
+  "accepted_utc": "2026-11-06T07:55:43Z",
+  "accession": "0001193125-26-450504",
+  "decision_time": "2026-12-22T22:21:22Z",
+  "form": "10-Q",
+  "period": "2026-09-30"
+ },
+ "claims": 70,
+ "claims_supported": 60,
+ "date": "2026-12-22T22:21:22Z",
+ "decided": {
+  "flags": [
+   "run 1000: base_year_not_representative",
+   "run 1000: confidence_low",
+   "run 1000: quotes_verified: 10 of 10",
+   "run 1000: shares_at_the_interim: 27,485,250 to 26,982,026, 72,991,000 paid for it since the base year",
+   "run 3000: base_year_not_representative",
+   "run 3000: confidence_low",
+   "run 3000: quotes_verified: 10 of 10",
+   "run 3000: shares_at_the_interim: 27,485,250 to 26,982,026, 72,991,000 paid for it since the base year"
+  ],
+  "method": "decided.v1",
+  "old_defaults_inputs": "roe 0.2058, growth 0.0375, r 0.0783, F 10",
+  "route": "financial",
+  "run_gap": 0.026340548990450272,
+  "runs": {
+   "1000": {
+    "confidence": "low",
+    "diagnostics": {
+     "equity_value": 4302962815.050654,
+     "implied_pb": 4.810498667868652,
+     "seam_ratio": 1.1244444444444441,
+     "tv_share": 0.6499055457555951
+    },
+    "flags": [
+     "base_year_not_representative",
+     "confidence_low",
+     "quotes_verified: 10 of 10",
+     "shares_at_the_interim: 27,485,250 to 26,982,026, 72,991,000 paid for it since the base year"
+    ],
+    "inputs": {
+     "book_growth": [
+      0.085,
+      0.13,
+      0.12,
+      0.11,
+      0.1
+     ],
+     "fade_years": 10,
+     "long_run_roe": 0.15,
+     "roe": [
+      0.233,
+      0.235,
+      0.22,
+      0.205,
+      0.19
+     ],
+     "terminal_growth": 0.04
+    },
+    "old_defaults_inputs": "roe 0.2058, growth 0.0375, r 0.0783, F 10",
+    "prior_read_claims": {
+     "dropped_unsupported": 10,
+     "kept": 60
+    },
+    "ranges": {
+     "book_growth_y3": [
+      0.08,
+      0.16
+     ],
+     "long_run_roe": [
+      0.12,
+      0.18
+     ],
+     "terminal_growth": [
+      0.03,
+      0.045
+     ]
+    },
+    "reasons": {
+     "book_growth": {
+      "quotes": [
+       {
+        "id": "F1",
+        "quote": "Total stockholders' equity | 984,972 | 942,667"
+       },
+       {
+        "id": "F3",
+        "quote": "Repurchases of common stock | (72,991) | (37,277)"
+       },
+       {
+        "id": "F3",
+        "quote": "Dividends paid | (11,846) | 0"
+       }
+      ],
+      "quotes_given": 3,
+      "why": "Year 1 is held down by the $63.8M unrealized bond loss, buybacks and dividends, so equity moves from $942.7M to roughly $1.02B. In later years net income of $240-300M less roughly 45% paid out through dividends and buybacks gives growth of 10-13%, slowing as ROE fades."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "2023-12-31 | $471.3 million | $0.0 million | $471.3 million | $79.2 million | 0.2058 | 0.2248"
+       }
+      ],
+      "quotes_given": 1,
+      "why": "The franchise is young, with a 10-year-plus record of compounding but a short earnings history. Moving from about 19% to 15% ROE and from 10% to 4% growth is gradual, so I use a 10-year fade."
+     },
+     "long_run_roe": {
+      "quotes": [
+       {
+        "id": "P3",
+        "quote": "Annualized return on equity | 23.6% | 19.6%"
+       },
+       {
+        "id": "REC",
+        "quote": "Cost of equity r 0.0783"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "The 2025 ROE of 23.6% and Q3 2026 annualized ROE of 26.6% come from a niche franchise with granular pricing and a cat-light period. Competition, a hard-to-soft reinsurance cycle and a mix shift to lower-margin casualty and crop should pull ROE down. I expect about 15% in the long run, still above the 7.83% cost of equity, with a wide range."
+     },
+     "roe": {
+      "quotes": [
+       {
+        "id": "P6",
+        "quote": "Annualized return on equity | 26.6% | 23.9%"
+       },
+       {
+        "id": "P6",
+        "quote": "For the full year 2026, the Company expects to achieve adjusted net income of $280 million to $285 million."
+       },
+       {
+        "id": "REC",
+        "quote": "Return on opening common equity over the years above: min 0.1261, p25 0.1324, median 0.2058, p75 0.2495, max 0.2703, last 0.2703."
+       }
+      ],
+      "quotes_given": 3,
+      "why": "Nine-month net income of $160.9M, plus a Q4 around $55-65M, gives 2026 income of about $220M on opening equity of $942.7M, or about 23%. Management guides to higher adjusted net income and Q3 ROE is 26.6%, but the rising loss ratio, new interest cost and amortization pull GAAP ROE below the 2025 level of 27%. I fade it to about 19% by year 5 as the catastrophe load normalizes and competition erodes margins."
+     },
+     "terminal_growth": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "long-run nominal growth anchor g_anchor 0.0375"
+       }
+      ],
+      "quotes_given": 1,
+      "why": "After the fade, book growth should sit near the long-run nominal growth anchor, slightly above it given the company's specialty niche and premium growth."
+     }
+    },
+    "risks": [
+     {
+      "bear_value": 0.1,
+      "input_hit": "roe",
+      "risk": "A major earthquake or hurricane, or a reserve shortfall in the growing casualty and crop books, cuts earnings and equity. The 10-K says catastrophe claims could reduce or eliminate earnings and equity."
+     },
+     {
+      "bear_value": 0.11,
+      "input_hit": "long_run_roe",
+      "risk": "Attritional loss ratio keeps rising (Q3 loss ratio of 41.5% against 32.3%) and competition compresses margins, so long-run ROE settles near the low teens."
+     },
+     {
+      "bear_value": 0.04,
+      "input_hit": "book_growth",
+      "risk": "Debt-funded acquisitions underperform, or a rating downgrade or covenant issue restricts payouts and growth. The term loan stands at $294.0M and unrealized losses grow."
+     }
+    ],
+    "route": "financial",
+    "scenarios": {
+     "bear": {
+      "book_growth": [
+       0.04500000000000001,
+       0.09000000000000001,
+       0.08,
+       0.07,
+       0.06000000000000001
+      ],
+      "long_run_roe": 0.12,
+      "terminal_growth": 0.03
+     },
+     "bull": {
+      "book_growth": [
+       0.125,
+       0.17,
+       0.16,
+       0.15000000000000002,
+       0.14
+      ],
+      "long_run_roe": 0.18,
+      "terminal_growth": 0.045
+     }
+    },
+    "situation": {
+     "base_year_representative": "no",
+     "capital_constrained": "unclear",
+     "institution": "insurer",
+     "roe_position": "Return on equity is high (27.0% in 2025, 26.6% annualized in Q3 2026) because a fast-growing specialty book is written with heavy reinsurance and few catastrophe losses (2025 catastrophe losses were -$728 thousand; 2026 nine-month $4.3 million). The attritional loss ratio is rising as Casualty, Crop and Surety grow: the Q3 loss ratio was 41.5% against 32.3%. Acquisition debt interest and intangible amortization now take a larger share of earnings. A catastrophe-light stretch and strong premium growth flatter the base year. I expect ROE to fade toward a still-above-cost level as margins normalize and catastrophe load returns.",
+     "why": "Equity grew from $942.7M to $985.0M in nine months despite $63.8M of unrealized bond losses, buybacks of $73.0M and dividends of $11.8M, so payout is discretionary. Growth is partly funded by new term debt, and the A.M. Best rating and reinsurance availability act as softer limits. The packet does not give regulatory capital ratios or covenant levels, so I cannot say whether capital binds."
+    },
+    "value_at_old_defaults": 151.49666361624034,
+    "values": {
+     "base": 168.06367126559505,
+     "bear": 102.21255968906559,
+     "bull": 289.2293240646236
+    }
+   },
+   "3000": {
+    "confidence": "low",
+    "diagnostics": {
+     "equity_value": 4193428467.4582806,
+     "implied_pb": 4.685434619880648,
+     "seam_ratio": 1.1716666666666657,
+     "tv_share": 0.6539643417820639
+    },
+    "flags": [
+     "base_year_not_representative",
+     "confidence_low",
+     "quotes_verified: 10 of 10",
+     "shares_at_the_interim: 27,485,250 to 26,982,026, 72,991,000 paid for it since the base year"
+    ],
+    "inputs": {
+     "book_growth": [
+      0.1,
+      0.13,
+      0.13,
+      0.12,
+      0.11
+     ],
+     "fade_years": 12,
+     "long_run_roe": 0.14,
+     "roe": [
+      0.24,
+      0.22,
+      0.2,
+      0.185,
+      0.17
+     ],
+     "terminal_growth": 0.04
+    },
+    "old_defaults_inputs": "roe 0.2058, growth 0.0375, r 0.0783, F 10",
+    "prior_read_claims": {
+     "dropped_unsupported": 10,
+     "kept": 60
+    },
+    "ranges": {
+     "book_growth_y3": [
+      0.07,
+      0.17
+     ],
+     "long_run_roe": [
+      0.11,
+      0.17
+     ],
+     "terminal_growth": [
+      0.03,
+      0.05
+     ]
+    },
+    "reasons": {
+     "book_growth": {
+      "quotes": [
+       {
+        "id": "F3",
+        "quote": "Repurchases of common stock | (72,991) | (37,277)"
+       },
+       {
+        "id": "F3",
+        "quote": "Dividends paid | (11,846) | 0"
+       },
+       {
+        "id": "F1",
+        "quote": "Accumulated other comprehensive loss | (66,266) | (2,506)"
+       }
+      ],
+      "quotes_given": 3,
+      "why": "Equity rose only from $942.7M to $985.0M in nine months despite $160.9M of net income, because of $73.0M of buybacks, $11.8M of dividends and a wider AOCI loss. I expect year 1 at about 10%, then roughly 11-13% as earnings are partly retained and partly returned through buybacks and the dividend."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "P1",
+        "quote": "Our current reinsurance program limits our pre-tax net loss from any single event to $20.0 million for earthquakes and $11.0 million for hurricanes"
+       }
+      ],
+      "quotes_given": 1,
+      "why": "The franchise has a 2nd/3rd place earthquake position and proprietary underwriting, which should delay the fade, but the diversification into casualty, crop and surety invites more competition. About twelve years is a middle estimate."
+     },
+     "long_run_roe": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Return on opening common equity over the years above: min 0.1261, p25 0.1324, median 0.2058, p75 0.2495, max 0.2703, last 0.2703."
+       },
+       {
+        "id": "P2",
+        "quote": "which may result in pricing pressure, reduced underwriting margins, or changes in market share"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "The filed ROE history runs from 12.6% to 27.0%, with a median of 20.6%. The 2023-2025 returns came in a benign catastrophe period, and the company itself lists competition and catastrophe risk as threats to margins. With acquisition goodwill now in equity and debt-funded growth, I fade to a mid-teens return, well above the 7.8% cost of equity but below recent levels."
+     },
+     "roe": {
+      "quotes": [
+       {
+        "id": "P6",
+        "quote": "Annualized return on equity | 22.3% | 23.4%"
+       },
+       {
+        "id": "P6",
+        "quote": "For the full year 2026, the Company expects to achieve adjusted net income of $280 million to $285 million. This includes an estimate of $8 million to $12 million of catastrophe losses for the year."
+       },
+       {
+        "id": "P6",
+        "quote": "Loss ratio | 41.5% | 32.3%"
+       }
+      ],
+      "quotes_given": 3,
+      "why": "Nine-month 2026 ROE is 22.3% and full-year GAAP net income of roughly $230M on $942.7M opening equity implies about 24%. The attritional loss ratio is rising, debt costs and intangible amortization add drag, and catastrophe losses are guided to only $8-12M, so I fade ROE toward a more normal level over the five years."
+     },
+     "terminal_growth": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Cost of equity r 0.0783; long-run nominal growth anchor g_anchor 0.0375."
+       }
+      ],
+      "quotes_given": 1,
+      "why": "A maturing specialty insurer should grow book equity roughly in line with long-run nominal growth, with a small premium for continued share gains in niche markets."
+     }
+    },
+    "risks": [
+     {
+      "bear_value": 0.1,
+      "input_hit": "long_run_roe",
+      "risk": "A severe catastrophe, reserve strengthening in casualty or surety, or sustained attritional loss inflation pushes ROE well below the fade path"
+     },
+     {
+      "bear_value": 0.16,
+      "input_hit": "roe",
+      "risk": "Margin compression and the cost of acquisition debt in the near years, with full-year results missing guidance"
+     },
+     {
+      "bear_value": 0.05,
+      "input_hit": "book_growth",
+      "risk": "Further unrealized bond losses, continued buybacks, a rating downgrade or covenant strain slow book equity growth"
+     }
+    ],
+    "route": "financial",
+    "scenarios": {
+     "bear": {
+      "book_growth": [
+       0.04000000000000001,
+       0.07,
+       0.07,
+       0.06,
+       0.05
+      ],
+      "long_run_roe": 0.11,
+      "terminal_growth": 0.03
+     },
+     "bull": {
+      "book_growth": [
+       0.14,
+       0.17,
+       0.17,
+       0.16,
+       0.15000000000000002
+      ],
+      "long_run_roe": 0.17,
+      "terminal_growth": 0.05
+     }
+    },
+    "situation": {
+     "base_year_representative": "no",
+     "capital_constrained": "unclear",
+     "capital_constrained_note": "unclear",
+     "institution": "insurer",
+     "roe_position": "Return on equity is high because Palomar retains a growing share of a profitable specialty book (combined ratio 76.9% in 2025 and 82.7% for nine months of 2026), and 2025 had almost no catastrophe losses (a net -$0.7M). 2026 ROE is slightly lower because attritional losses are rising with the casualty, crop and surety mix, interest and intangible amortization are higher after the debt-funded Gray Surety deal, and unrealized bond losses are dragging on book equity. Catastrophe load is still very light, so ROE is flattered relative to a normal cat year.",
+     "why": "The 2025 ROE of 27.0% came with near-zero catastrophe losses and a combined ratio of 76.9%, and the 2026 year to date already shows a margin drift, so it overstates a through-the-cycle level. Book equity grows slower than earnings because of buybacks, dividends and rate-driven AOCI losses. Reinsurance and A.M. Best ratings, rather than a stated regulatory limit in this packet, set how fast the book can grow, and the filings give no explicit regulatory capital ratio, so I can't call the constraint binding."
+    },
+    "value_at_old_defaults": 151.49666361624034,
+    "values": {
+     "base": 163.6943273577392,
+     "bear": 88.92257376616297,
+     "bull": 334.2822189121641
+    }
+   }
+  },
+  "situation_unclear": false,
+  "value_at_old_defaults": 151.49666361624034,
+  "value_at_old_defaults_quoted": 151.49666361624034,
+  "version": "decided.fin.v4 2026-12-23 audit"
+ },
+ "equity_value": 4475751472.281385,
+ "family": "financial",
+ "far_from_price": false,
+ "filed_shares": 26982026.0,
+ "flags": [
+  "Palomar acquired The Gray Casualty & Surety Company, a surety carrier, and renamed it Palomar Casualty & Surety Company. The nine-month 2026 cash flow statement also shows an outflow for acquisitions, net of cash acquired, of 246,321 (table in thousands). That line is not tied to this deal alone.",
+  "To fund the Gray Surety acquisition, the company entered into a credit agreement for unsecured credit facilities totaling $450 million maturing January 27, 2031. The nine-month cash flow statement shows term loan proceeds of 300,000 (table in thousands), and the balance sheet carries a term loan of 294,038 (table in thousands).",
+  "In the Q3 2026 earnings release the company gave full-year 2026 adjusted net income guidance of $280 million to $285 million, including an estimate of $8 million to $12 million of catastrophe losses. The CEO describes this as the fourth increase to the range."
+ ],
+ "in_code_book": false,
+ "ke": 0.07832070234716138,
+ "market_cap_at_publish": 4510898583,
+ "model": "claude-sonnet-5-5",
+ "news": [
+  {
+   "day": "2026-12-18",
+   "direction": "unclear",
+   "headline": "San Diego State men\u2019s basketball lands jersey patch deal",
+   "id": "7cb956a166f9",
+   "new_matter": true,
+   "outlets": 1,
+   "quote": "San Diego State men\u2019s basketball lands jersey patch deal",
+   "serious": false,
+   "source": "9 hours ago | Sports Business Journal",
+   "touches": [],
+   "url": "https://www.sportsbusinessjournal.com/Articles/2026/12/18/san-diego-state-mens-basketball-lands-jersey-patch-deal/",
+   "why": "The only item that concerns this company is the San Diego State jersey patch deal, a branding arrangement that does not alter premium, loss ratios, leverage or reserves in any measurable way."
+  },
+  {
+   "day": "2026-12-16",
+   "direction": "better",
+   "headline": "AM Best Upgrades Credit Ratings of Palomar Casualty and Surety Company",
+   "id": "4ad7f2cd3a55",
+   "new_matter": false,
+   "outlets": 1,
+   "quote": "AM Best Upgrades Credit Ratings of Palomar Casualty and Surety Company",
+   "serious": false,
+   "source": "5 hours ago | Yahoo Finance",
+   "touches": [
+    {
+     "claim": "Financial strength ratings from A.M. Best support market access: \"A\" for the main insurance subsidiaries and \"A-\" for PCSC. The company lists a downgrade as a threat to business written and to reinsurance cost.",
+     "id": "C12"
+    },
+    {
+     "claim": "Surety & Credit is a newer growth driver tied to acquisitions. Nine-month premium rose to $119,504 (table in thousands) from $40,249, up 196.9%. Continuation requires the acquired surety carrier to be integrated and its expected benefits realised.",
+     "id": "G3"
+    }
+   ],
+   "url": "https://finance.yahoo.com/markets/stocks/articles/am-best-upgrades-credit-ratings-165400634.html",
+   "why": "The upgrade applies to Palomar Casualty & Surety Company, the carrier Palomar Holdings bought and renamed, so it bears on the ratings and acquisition-integration points the analysis named."
+  },
+  {
+   "day": "2026-12-15",
+   "direction": "unclear",
+   "headline": "Palomar Holdings Insider Sold Shares Worth $1,459,895, According to a Recent SEC Filing",
+   "id": "835ef82ecaec",
+   "new_matter": true,
+   "outlets": 1,
+   "quote": "Palomar Holdings Insider Sold Shares Worth $1,459,895, According to a Recent SEC Filing",
+   "serious": false,
+   "source": "31 minutes ago | MarketScreener",
+   "touches": [],
+   "url": "https://www.marketscreener.com/news/palomar-holdings-insider-sold-shares-worth-1-459-895-according-to-a-recent-sec-filing-ce7850dfdd89fe27",
+   "why": "It is the only item that concerns Palomar Holdings itself, reporting an SEC-filed insider sale; everything else is about Palomar College, a TV plot device, or a place in Argentina."
+  }
+ ],
+ "no_value_reason": null,
+ "pending_offer": null,
+ "price_at_publish": 171.55,
+ "qwen_book": null,
+ "rate_band_verdicts": null,
+ "reading": {
+  "date": "2026-12-22T22:21:22Z",
+  "model": "claude-sonnet-5-5 via the Claude Code command line",
+  "reused": false,
+  "run_dir": "cache/m3m_sonnet/runs/PLMR_20261222T222122Z_5b4de467b363_1"
+ },
+ "release_truncated": [],
+ "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
+ "seed_base": {
+  "1000": 168.06367126559505,
+  "3000": 163.6943273577392
+ },
+ "seeds_agree": true,
+ "share_unit_note": null,
+ "source": "on request (method_changed)",
+ "tasks": {
+  "business_model": [
+   {
+    "basis": "Stated in the 10-Q MD&A overview (P4) and the 10-K Item 1 (P1).",
+    "claim": "Palomar is a specialty property and casualty insurer selling to individuals and businesses. Its 2026 filings describe five product categories: Earthquake, Inland Marine and Property, Casualty, Crop, and Surety & Credit.",
+    "facts": [
+     "P4",
+     "P1"
+    ],
+    "quotes": [
+     "We are a specialty insurance company that provides property and casualty insurance products to individuals and businesses."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the 10-K Item 1 (P1).",
+    "claim": "Personal lines are sold mainly as admitted products and commercial lines mainly as excess and surplus lines (E&S) products. Palomar writes admitted business through PSIC and E&S business through PESIC.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "We write surplus lines policies primarily for our commercial business."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1 (business section) and P2 (risk factor summary).",
+    "claim": "Palomar sells through intermediaries and partners: retail agents, program administrators, wholesale brokers and other insurance companies. It serves over 35 insurance companies as a specialty partner.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "We distribute our products through multiple channels, including retail agents, program administrators, wholesale brokers, and strategic partnerships with other insurance companies."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Q3 2026 earnings release (P6).",
+    "claim": "Palomar reports a single reportable segment. Its disclosure splits gross written premiums by product, state and insurance subsidiary instead.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "The Company has a single reportable segment and offers specialty insurance products."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the product table of P6. The list of premium drivers comes from the MD&A (P4).",
+    "claim": "Gross written premiums for the nine months to 2026-09-30 were 2,027,330 (table in thousands). Casualty was the largest line at 580,576 (28.7%), followed by Inland Marine and Property at 496,998 (24.5%), Earthquake at 438,442 (21.6%), Crop at 391,810 (19.3%) and Surety & Credit at 119,504 (5.9%).",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Seasonality is stated in P4. The figures are from the P6 product table.",
+    "claim": "Crop premium is highly seasonal and concentrated in the third quarter. Crop was 226,668 (29.6%) of third-quarter gross written premiums, up 89.3% from the prior year (table in thousands).",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "The majority of our Crop written premiums are recognized in the third quarter, as we receive the requisite reporting from insureds at that time."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are from the income statement (F2). The earning mechanism is stated in P4.",
+    "claim": "Revenue is mostly net earned premiums, with investment income as a smaller second source. For the nine months, total revenues were 979,952, of which net earned premiums were 913,781 and net investment income was 60,340 (table in thousands).",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are from F2. The mechanism is stated in P4, and the net earned premium ratio is from P3.",
+    "claim": "Reinsurance cessions determine how much of the written premium Palomar keeps. For the nine months, 975,669 of 2,027,330 gross written premiums was ceded, leaving net written premiums of 1,051,661 (table in thousands).",
+    "facts": [
+     "F2",
+     "P4"
+    ],
+    "quotes": [
+     "Ceded written premiums are the amount of gross written premiums ceded to reinsurers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are from F2 and P6. Cost components and drivers are defined in the MD&A (P4).",
+    "claim": "The largest cost is losses and loss adjustment expenses, at 337,732 for the nine months. Acquisition expenses were 213,923 and other underwriting expenses were 207,057 (table in thousands). The nine-month loss ratio rose to 37.0% from 27.7%, and the combined ratio rose to 82.7% from 76.9%.",
+    "facts": [
+     "F2",
+     "P6"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P6. The attritional-loss mechanism is inferred from the 2025 10-K discussion (P3).",
+    "claim": "In Q3 2026 most of the loss cost was attritional, not catastrophe. Attritional losses were $147.2 million of the $151.6 million total, and catastrophe losses were $4.5 million. The loss ratio was 41.5% versus 32.3% a year earlier.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Losses and loss adjustment expenses for the third quarter were $151.6 million, comprised of $147.2 million of attritional losses and $4.5 million of catastrophe losses from hurricane and flood events in Hawaii and flood events in the Midwest."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Definition is stated in P4. The offset effect is inferred from that wording.",
+    "claim": "Acquisition expense is mainly commission paid to agents, program administrators and wholesale brokers, reduced by ceding commissions and fronting fees received from reinsurers. More ceded quota-share business therefore offsets part of the commission cost.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Acquisition expenses are principally comprised of the commissions we pay retail agents, program administrators and wholesale brokers, net of ceding commissions and fronting fees we receive on business ceded under quota share and fronting reinsurance agreements."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1 and P2. The 10-Q update is from P5.",
+    "claim": "Catastrophe risk, mainly earthquake and hurricane, is capped through reinsurance. The 10-K for 2025 says the program limits pre-tax net loss from a single event to $20.0 million for earthquakes and $11.0 million for hurricanes.",
+    "facts": [
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "Our current reinsurance program limits our pre-tax net loss from any single event to $20.0 million for earthquakes and $11.0 million for hurricanes"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Percentages are from the state table in P6. The mechanism is inferred from the product mix and risk factors.",
+    "claim": "Business is geographically concentrated in California, though less so than a year ago. California was 24.6% of nine-month 2026 gross written premiums, down from 30.8%, as Texas, Missouri and other states grew.",
+    "facts": [
+     "P6",
+     "P2"
+    ],
+    "quotes": [],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "The acquisition is stated in P1. Interest and balance sheet figures are from F1 and F2. The link between the acquisition and the debt is stated in P1 and inferred for the amounts.",
+    "claim": "Palomar is expanding through acquisitions, funded with debt, which adds interest cost and intangible amortization. It acquired Gray Surety in January 2026 and used a credit agreement to fund it. Interest expense for the nine months was 13,243 versus 304, and goodwill and intangibles were 228,426 versus 61,054 at year-end 2025 (tables in thousands).",
+    "facts": [
+     "P1",
+     "F1",
+     "F2"
+    ],
+    "quotes": [
+     "In January 2026, we acquired The Gray Casualty & Surety Company (\u201cGray Surety\u201d), a Treasury-listed surety carrier specializing in contract bonds for mid-sized and emerging contractors nationwide."
+    ],
+    "support": "supported"
+   }
+  ],
+  "competitive_position": [
+   {
+    "basis": "Stated in the 10-K Item 1 (management's own assertion).",
+    "claim": "Palomar presents itself as a specialty insurer with a strong niche position in earthquake cover: 2nd largest earthquake insurer in California and 3rd largest in the United States, per its 10-K.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "we have grown to become the 2nd largest earthquake insurer in California and the 3rd largest earthquake insurer in the United States"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Q3 2026 earnings release tables.",
+    "claim": "Premium growth is strong. Nine-month 2026 gross written premiums were $2,027,330 (table in thousands) against $1,535,623 a year earlier, up 32.0%. Third-quarter premiums rose 28.4% to $767.0 million.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Gross written premiums increased by 28.4% to $767.0 million compared to $597.2 million in the third quarter of 2025"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the 10-K and the Q3 release product table; the shift is inferred by comparing the two.",
+    "claim": "The book is diversifying away from earthquake. Earthquake was approximately 28% of 2025 gross written premiums. In the nine months of 2026 it was 21.6%, behind Casualty at 28.7%, with Crop at 19.3%.",
+    "facts": [
+     "P1",
+     "P6"
+    ],
+    "quotes": [
+     "approximately 28% of our gross written premiums were related to earthquake insurance"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Q3 release and the 10-Q income statement.",
+    "claim": "Underwriting is profitable and returns are high. Nine-month 2026 net income was $160,874 (table in thousands) against $140,905, and third-quarter annualized ROE was 26.6% against 23.9%.",
+    "facts": [
+     "P6",
+     "F2"
+    ],
+    "quotes": [
+     "Annualized return on equity of 26.6% compared to 23.9% in the third quarter of 2025"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the Q3 release; the narrowing is inferred from comparing the two periods.",
+    "claim": "Underwriting margins are narrowing. The third-quarter loss ratio was 41.5% against 32.3%, and the combined ratio was 80.8% against 78.1%. Nine-month combined ratio was 82.7% against 76.9%.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Total loss ratio of 41.5% compared to 32.3% in the third quarter of 2025"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K and 10-Q risk factors and business section; recoverable balance from the 10-Q balance sheet.",
+    "claim": "A large reinsurance program is a core part of the competitive model. Retained single-event loss is limited to $20.0 million for earthquakes and $11.0 million for hurricanes, and coverage exhausts at $3.9 billion for earthquakes. The company depends on reinsurers paying, with $604,411 (table in thousands) of reinsurance recoverable on unpaid losses.",
+    "facts": [
+     "P1",
+     "P5",
+     "F1",
+     "P2"
+    ],
+    "quotes": [
+     "Our current reinsurance program limits our pre-tax net loss from any single event to $20.0 million for earthquakes and $11.0 million for hurricanes",
+     "Our reinsurance coverage currently exhausts at $3.9 billion for earthquake events and $135 million for continental U.S. hurricane events"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K as management belief; the claim about competitors is not independently evidenced.",
+    "claim": "Management says granular, automated underwriting is a differentiator, with pricing at the geocode or ZIP code level.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Our proprietary models enable automated pricing of risks at the geocode or ZIP code level, in contrast to our competitors who we believe use less granular analytics and more manual underwriting processes."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K business section and risk factors.",
+    "claim": "Distribution is multi-channel, which supports reach, but reliance on a select group of brokers and program administrators is a named threat.",
+    "facts": [
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "We serve over 35 insurance companies as a specialty partner",
+     "We rely on a select group of brokers and program administrators, and such relationships may not continue or may not perform as expected"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K risk factor summary; the risk is repeated in the 10-Q.",
+    "claim": "Competition is named as a threat to pricing and margins.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "There is intense competition for business in our industry, which may result in pricing pressure, reduced underwriting margins, or changes in market share"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K, the 10-Q risk factors and the Q3 release state table.",
+    "claim": "Geographic concentration in California is a vulnerability, although the share is falling. California was 31% of 2025 gross written premiums and 24.6% in the nine months of 2026, against 30.8% in the prior-year nine months.",
+    "facts": [
+     "P1",
+     "P2",
+     "P6"
+    ],
+    "quotes": [
+     "Our business is concentrated in California and we are exposed more significantly to California loss activity and regulatory environments"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K, the 10-Q balance sheet and the 10-Q income statement.",
+    "claim": "The company is expanding through acquisition, adding surety capability and debt. It bought Gray Surety in January 2026. Goodwill and intangibles rose to 228,426 (table in thousands) from 61,054, a term loan of 294,038 is outstanding, and nine-month interest expense was 13,243 against 304.",
+    "facts": [
+     "P1",
+     "F1",
+     "F2"
+    ],
+    "quotes": [
+     "In January 2026, we acquired The Gray Casualty & Surety Company"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Q3 release product table; the quote is the company's own named risk factor.",
+    "claim": "Surety & Credit is a fast-growing new line after the acquisition, with nine-month gross written premiums of $119,504 (table in thousands) against $40,249, up 196.9%.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "our ability to integrate PCSC and realize the anticipated benefits of acquisitions"
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Stated in the Q3 release and risk factors; the seasonality point is in the 10-Q MD&A.",
+    "claim": "Crop is now a large and volatile source of growth, which weakens predictability. Third-quarter Crop premium was $226,668 (table in thousands), 29.6% of the total and up 89.3%, and the release cites $4.0 million of unfavorable prior-year development related to Crop.",
+    "facts": [
+     "P6",
+     "P2",
+     "P4"
+    ],
+    "quotes": [
+     "Volatility in crop prices, as a result of weather conditions or other events, could adversely impact the performance of our crop insurance business and our results of operations",
+     "$4.0 million of attritional unfavorable prior year development primarily related to Crop losses reallocated between calendar years"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K risk factors; current ratings from the Q3 release.",
+    "claim": "The A.M. Best financial strength rating underpins distribution and reinsurance access, and a downgrade is a named threat.",
+    "facts": [
+     "P2",
+     "P6"
+    ],
+    "quotes": [
+     "Causing our current and future distribution partners and insureds to choose other, more highly-rated competitors"
+    ],
+    "support": "supported"
+   }
+  ],
+  "financial_health": [
+   {
+    "basis": "Balance sheet and cash flow figures are stated in F1 and F3. The portfolio composition comes from the MD&A description in P4.",
+    "claim": "Cash on hand fell over the nine months to 55,627 (table in thousands) at the latest quarter end, from 106,875 at the prior year-end. Total investments, mostly fixed maturities, rose to 1,758,031 from 1,352,023, so the liquidity buffer is mainly the investment portfolio rather than cash.",
+    "facts": [
+     "F1",
+     "F3"
+    ],
+    "quotes": [
+     "Cash and cash equivalents | 55,627 | 106,875"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Balance sheet figures are stated in F1. The use of the debt is inferred from the debt figures in F1 and F3 together with the acquisition and credit-agreement description in P1.",
+    "claim": "The company went from no debt to meaningful borrowings. A term loan of 294,038 and credit-agreement borrowings of 21,000 (table in thousands) now sit on the balance sheet, against 0 for both at the prior year-end. Total liabilities are 3,184,272 against stockholders' equity of 984,972, and equity rose from 942,667.",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Term loan | 294,038 | 0"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in F2 and F3.",
+    "claim": "The cost of carrying this debt shows up in earnings and cash. Nine-month interest expense was 13,243 (table in thousands), against 304 a year earlier. Cash paid for interest was 12,379, against 228.",
+    "facts": [
+     "F2",
+     "F3"
+    ],
+    "quotes": [
+     "Interest expense | 5,138 | 133 | 13,243 | 304"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The figures are stated in F1 to F3. The float interpretation and the acquisition effect on reserves are inferred.",
+    "claim": "Operating cash generation is strong. Nine-month net cash from operations was 334,759 (table in thousands), up from 291,705 a year earlier and about twice the 160,874 of net income. Premiums are collected before claims are paid, and the reserve for losses (1,104,974, up from 688,231) and unearned premiums (1,257,218, up from 988,143) grew.",
+    "facts": [
+     "F1",
+     "F2",
+     "F3"
+    ],
+    "quotes": [
+     "Net cash provided by operating activities | $ 334,759 | $ 291,705"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Ratios are stated in P6. The link to growth lines is inferred.",
+    "claim": "Earnings quality is helped by modest investment gains inside net income and catastrophe losses that were small so far this year. A large share of reported income is underwriting-driven: the nine-month loss ratio rose to 37.0% from 27.7%, and the combined ratio to 82.7% from 76.9%. Catastrophe losses were 4,302 (table in thousands) for nine months.",
+    "facts": [
+     "F2",
+     "P6"
+    ],
+    "quotes": [
+     "Loss ratio | 37.0% | 27.7%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in F3. The conclusion that debt funded the shortfall is inferred.",
+    "claim": "The cash generated was more than used up by investing and financing. The company spent 246,321 (table in thousands) on acquisitions, 72,991 on share repurchases and 11,846 on dividends, and bought securities. Net investing outflow was 623,043, and the gap was filled by 237,019 of net financing inflow, which was mostly term-loan proceeds of 300,000. Cash fell by 51,265.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Proceeds from term loan | 300,000 | 0"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The maturity is stated in P1. The term-loan and revolver link comes from P4. The conclusion that nothing is due near term is inferred from the absence of other dates.",
+    "claim": "The filings show one dated maturity for the new credit facilities: unsecured facilities totalling $450 million maturing on January 27, 2031. The statements show a term loan outstanding with 3,738 (table in thousands) of repayments so far. Interest costs also come from an FHLB line of credit. The evidence does not give the term-loan amortisation schedule, the revolver limit or the FHLB amount, so nothing falls due in the near term on the evidence given.",
+    "facts": [
+     "P1",
+     "P4",
+     "F3"
+    ],
+    "quotes": [
+     "the Company entered into a credit agreement providing for unsecured credit facilities totaling $450 million maturing on January 27, 2031",
+     "including the Term Loan and Revolving Facility under our 2026 Credit Agreement"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2. The current ratings are in P4.",
+    "claim": "The risk factors tie the credit facility to the insurer's rating. A downgrade could cause the company to be out of compliance with the covenants. The insurance subsidiaries carry an 'A' rating, and the newly acquired surety carrier carries 'A-'. The financial covenant levels are not disclosed in the evidence.",
+    "facts": [
+     "P2",
+     "P4"
+    ],
+    "quotes": [
+     "Causing us to be out of compliance with the financial covenants in our credit agreement."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated in F1 and F2. The rate-driven explanation is inferred.",
+    "claim": "Unrealized losses on the securities portfolio reduced book equity without touching cash. Available-for-sale fixed maturities are carried at 1,565,619 (table in thousands) against an amortized cost of 1,650,443, and accumulated other comprehensive loss widened to (66,266) from (2,506). Because the securities are available for sale, an actual sale at current prices would realize those losses.",
+    "facts": [
+     "F1",
+     "F2"
+    ],
+    "quotes": [
+     "Accumulated other comprehensive loss | (66,266) | (2,506)"
+    ],
+    "support": "supported"
+   }
+  ],
+  "growth_thesis": [
+   {
+    "basis": "Stated: the premium table in the earnings release. The attribution of the share of growth is inferred from the printed figures.",
+    "claim": "Crop was the largest driver of third-quarter gross written premium growth. Crop premium was 226,668 against 119,757 a year earlier (table in thousands), up 89.3% and accounting for 106,911 of the total increase of 169,875.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "We were especially pleased with written premium growth across all five product categories this quarter"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q MD&A and the 10-K risk factors.",
+    "claim": "For crop-led growth to continue, crop volumes must hold up beyond the seasonal third-quarter recognition, and crop price and weather volatility must not damage results.",
+    "facts": [
+     "P4",
+     "P2"
+    ],
+    "quotes": [
+     "The majority of our Crop written premiums are recognized in the third quarter, as we receive the requisite reporting from insureds at that time.",
+     "Volatility in crop prices, as a result of weather conditions or other events, could adversely impact the performance of our crop insurance business and our results of operations"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the release premium tables and the 10-K business section. The link between the acquisition and the line's growth is inferred from the PCSC subsidiary premium.",
+    "claim": "Surety & Credit is a fast-growing line, and the acquired PCSC supplies part of it. Surety & Credit premium rose from 14,741 to 48,410 in the third quarter (table in thousands), up 228.4%. PCSC contributed 26,706 of third-quarter premium and had none a year earlier.",
+    "facts": [
+     "P6",
+     "P1"
+    ],
+    "quotes": [
+     "In January 2026, we completed the acquisition of Gray Surety, a Louisiana-domiciled, Treasury-listed surety carrier specializing in contract bonds for mid-sized and emerging contractors across the United States."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the financial statements and filings. The conditions are inferred from the company's own forward-looking caution.",
+    "claim": "Acquisition-led growth has been paid for with cash and debt, so it depends on successful integration and on servicing that debt. Acquisitions, net of cash acquired, were 246,321 over nine months and goodwill and intangibles are 228,426 against 61,054 at year-end (tables in thousands). Term loan proceeds were 300,000, and quarterly interest expense was 5,138 against 133.",
+    "facts": [
+     "F1",
+     "F2",
+     "F3",
+     "P1",
+     "P6"
+    ],
+    "quotes": [
+     "To facilitate this acquisition, the Company entered into a credit agreement providing for unsecured credit facilities totaling $450 million maturing on January 27, 2031.",
+     "our ability to integrate PCSC and realize the anticipated benefits of acquisitions"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the release premium table. The 10-K quote supports the diversification rationale.",
+    "claim": "Casualty and Inland Marine and Property add steady premium growth. Over nine months Casualty rose from 448,484 to 580,576 (+29.5%) and Inland Marine and Property from 408,105 to 496,998 (+21.8%) (table in thousands). Casualty's third-quarter growth slowed to 3.4%, from 170,994 to 176,784.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "These new products diversify our book of business and broaden our specialty product portfolio."
+    ],
+    "support": "quote_not_found"
+   },
+   {
+    "basis": "The growth rates are stated. The explanation for the current quarter is inferred from the 10-K's explanation of the same effect in the prior year.",
+    "claim": "Earnings-relevant premium is growing faster than gross premium because the company retains more of it. Third-quarter net earned premiums rose 62.3% against gross written premiums up 28.4%, and net written premiums were 388,569 against 275,244 (table in thousands).",
+    "facts": [
+     "P6",
+     "F2"
+    ],
+    "quotes": [
+     "while net earned premiums increased 62.3% compared to the prior year\u2019s third quarter"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K risk factors.",
+    "claim": "For growth to continue, the company must keep securing reinsurance for a substantial part of the risk it writes, on acceptable terms.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Our ability to grow our business is dependent in part on our ability to secure reinsurance for a substantial portion of the risk associated with our policies."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the release. The condition on yields follows from the company's description of what drives net investment income.",
+    "claim": "Investment income is a second growth contributor, rising with the size of the portfolio and with yields. Third-quarter net investment income was 22,406 against 14,572, up 53.8%. Nine-month operating cash flow was 334,759 against 291,705 (tables in thousands).",
+    "facts": [
+     "P6",
+     "F2",
+     "F3"
+    ],
+    "quotes": [
+     "The increase was primarily due to higher yields on invested assets and a higher average balance of investments held during the three months ended September 30, 2026 due to cash generated from operations."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Ratios and growth rates are stated. The reasons for the gap are partly inferred from the expense lines and the release text.",
+    "claim": "For premium growth to turn into profit growth, underwriting margins must hold, and in the third quarter profit grew more slowly than premium. The loss ratio was 41.5% against 32.3% and the combined ratio 80.8% against 78.1%. Net income rose 27.0% while net earned premiums rose 62.3%.",
+    "facts": [
+     "P6",
+     "F2"
+    ],
+    "quotes": [
+     "Total loss ratio of 41.5% compared to 32.3% in the third quarter of 2025"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated by management in the release. It is guidance, not a result.",
+    "claim": "Management guides to continued profit growth that depends on low catastrophe losses. It expects full-year adjusted net income of $280 million to $285 million, including an estimate of $8 million to $12 million of catastrophe losses, and nine-month catastrophe losses were 4,302 (table in thousands).",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "For the full year 2026, the Company expects to achieve adjusted net income of $280 million to $285 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Balance-sheet figures are stated. The dependence on rating and capital is stated in the 10-K risk factors.",
+    "claim": "Growth consumes capital and relies on the company keeping its financial strength rating. Stockholders' equity was 984,972 against 942,667 at year-end (table in thousands). Accumulated other comprehensive loss widened to (66,266), and nine-month share repurchases were 72,991.",
+    "facts": [
+     "F1",
+     "F3",
+     "P2"
+    ],
+    "quotes": [
+     "We can offer no assurance that our rating will remain at its current level."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the release premium tables.",
+    "claim": "Earthquake, the original franchise, is growing slowly and is a shrinking share of premium, which is diversification. Nine-month Earthquake premium was 438,442 against 431,345 (+1.6%), a share of 21.6% against 28.1% (table in thousands).",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [],
+    "support": "supported"
+   }
+  ],
+  "material_events": [
+   {
+    "basis": "stated in the 10-K Item 1; cash flow figure from the 10-Q statement",
+    "claim": "Palomar acquired The Gray Casualty & Surety Company, a surety carrier, and renamed it Palomar Casualty & Surety Company. The nine-month 2026 cash flow statement also shows an outflow for acquisitions, net of cash acquired, of 246,321 (table in thousands). That line is not tied to this deal alone.",
+    "facts": [
+     "P1",
+     "F3"
+    ],
+    "quotes": [
+     "In January 2026, we acquired The Gray Casualty & Surety Company",
+     "Acquisitions, net of cash acquired"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K; the drawn amounts come from the 10-Q statements",
+    "claim": "To fund the Gray Surety acquisition, the company entered into a credit agreement for unsecured credit facilities totaling $450 million maturing January 27, 2031. The nine-month cash flow statement shows term loan proceeds of 300,000 (table in thousands), and the balance sheet carries a term loan of 294,038 (table in thousands).",
+    "facts": [
+     "P1",
+     "F3",
+     "F1"
+    ],
+    "quotes": [
+     "To facilitate this acquisition, the Company entered into a credit agreement providing for unsecured credit facilities totaling $450 million maturing on January 27, 2031."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the Q3 earnings release",
+    "claim": "The board declared a quarterly cash dividend of $0.45 per share, payable December 2, 2026 to holders of record November 17, 2026. The nine-month 2026 cash flow shows dividends paid of 11,846 (table in thousands) against 0 in the prior-year period.",
+    "facts": [
+     "P6",
+     "F3"
+    ],
+    "quotes": [
+     "On October 29, 2026, the Company\u2019s Board of Directors declared a quarterly cash dividend of $0.45 per share of common stock, payable on December 2, 2026, to stockholders of record as of November 17, 2026."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "stated in the earnings release",
+    "claim": "In the Q3 2026 earnings release the company gave full-year 2026 adjusted net income guidance of $280 million to $285 million, including an estimate of $8 million to $12 million of catastrophe losses. The CEO describes this as the fourth increase to the range.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "the Company expects to achieve adjusted net income of $280 million to $285 million."
+    ],
+    "support": "supported"
+   }
+  ],
+  "risks": [
+   {
+    "basis": "Ratios and loss figures are stated in the cited items; the mix-shift reading is the filings' own explanation (P3) and is not tied to this quarter.",
+    "claim": "Underwriting margin pressure: the third-quarter loss ratio was 41.5% against 32.3% a year earlier, the nine-month loss ratio was 37.0% against 27.7%, and losses and loss adjustment expenses rose to 151,646 from 72,812 (table in thousands).",
+    "facts": [
+     "F2",
+     "P6",
+     "P3"
+    ],
+    "quotes": [
+     "Total loss ratio of 41.5% compared to 32.3% in the third quarter of 2025"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Debt balances, interest and cash are stated in the statements. The covenant link comes from the 10-K risk factor, and the severity is inferred.",
+    "claim": "The balance sheet now carries acquisition debt: the term loan is 294,038 and credit-agreement borrowings are 21,000 (table in thousands), against none at year-end. Interest expense was 5,138 in the quarter against 133, and cash fell to 55,627 from 106,875. The credit facilities total $450 million and mature January 27, 2031.",
+    "facts": [
+     "F1",
+     "F2",
+     "F3",
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "To facilitate this acquisition, the Company entered into a credit agreement providing for unsecured credit facilities totaling $450 million maturing on January 27, 2031.",
+     "Causing us to be out of compliance with the financial covenants in our credit agreement."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Retentions and limits are stated in the 10-K and 10-Q. The tail-event scenario is inferred from the risk-factor language. The 10-K retentions are as of the year-end filing, and the 2026 retentions in the 10-Q excerpt are cut off.",
+    "claim": "Catastrophe and reinsurance risk: the 10-K says reinsurance limits the pre-tax net loss from one event to $20.0 million for earthquakes and $11.0 million for hurricanes, but a severe event could exceed reinsurance limits. The book is weighted to California, and reinsurance cost or availability could worsen.",
+    "facts": [
+     "P1",
+     "P2",
+     "P5",
+     "P6"
+    ],
+    "quotes": [
+     "Our current reinsurance program limits our pre-tax net loss from any single event to $20.0 million for earthquakes and $11.0 million for hurricanes, equivalent to approximately 2.1% and 1.2%, respectively, of our total stockholders\u2019 equity as of December 31, 2025.",
+     "While we believe our risk transfer program reduces exposure to catastrophe losses and earnings volatility, one or more severe catastrophe events could result in claims that exceed the limits of our reinsurance coverage."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Reserve balances and risk language are stated. The mechanism is inferred from the company's own risk disclosure. The risk_type label is a loose fit.",
+    "claim": "Reserve adequacy risk: the reserve for losses and loss adjustment expenses grew to 1,104,974 from 688,231 (table in thousands), and the company's own risk factors say reserves rest on estimates that may prove inadequate.",
+    "facts": [
+     "F1",
+     "P2",
+     "P6"
+    ],
+    "quotes": [
+     "Our loss reserves are established based on estimates and assumptions, which may be inadequate to cover actual incurred losses"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Premium figures and the development item are stated. The concentration risk is inferred from the Crop share and the cited risk factor.",
+    "claim": "Crop concentration and seasonality: Crop was 226,668 of third-quarter gross written premiums, or 29.6%, up 89.3% (table in thousands). Crop is also the line tied to the $4.0 million of unfavorable prior-year development, and the company lists crop price volatility as a risk.",
+    "facts": [
+     "P6",
+     "P2",
+     "P4"
+    ],
+    "quotes": [
+     "Additionally, our third quarter results include $4.0 million of attritional unfavorable prior year development primarily related to Crop losses reallocated between calendar years."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The statements show the balances. The cause (rates) is inferred, since the items state only that unrealized losses were recognized.",
+    "claim": "Rate-driven investment marks: accumulated other comprehensive loss widened to (66,266) from (2,506), and comprehensive income for the quarter was 14,228 against 60,996 a year earlier (table in thousands), as net unrealized losses on available-for-sale securities weighed on equity.",
+    "facts": [
+     "F1",
+     "F2",
+     "P4"
+    ],
+    "quotes": [
+     "Unrealized gains and losses on available-for-sale fixed maturity securities are recognized as a component of other comprehensive income and do not impact our net income."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The range is stated in the release. The shortfall pathway is inferred and no evidence shows guidance withdrawal.",
+    "claim": "Guidance risk: management expects full-year adjusted net income of $280 million to $285 million, including an estimate of $8 million to $12 million of catastrophe losses. A shortfall could come from catastrophe losses or attritional loss costs above that assumption.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "For the full year 2026, the Company expects to achieve adjusted net income of $280 million to $285 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Balances and the integration risk language are stated. The impairment pathway is inferred.",
+    "claim": "Acquisition integration and intangibles risk: goodwill and intangible assets rose to 228,426 from 61,054 and nine-month acquisitions were 246,321 net of cash (tables in thousands). Third-quarter intangible amortization was 6,161 against 1,346, and the company flags integration of PCSC as a risk.",
+    "facts": [
+     "F1",
+     "F3",
+     "P6"
+    ],
+    "quotes": [
+     "our ability to integrate PCSC and realize the anticipated benefits of acquisitions"
+    ],
+    "support": "supported"
+   }
+  ],
+  "thesis_change": [],
+  "unresolved_questions": [
+   {
+    "basis": "Figures and the development explanation are stated in the Q3 release; the open question about underlying trend is inferred because no reserve roll-forward is in the packet.",
+    "claim": "Is the Q3 2026 loss ratio of 41.5% (32.3% a year earlier, attritional ratio 40.3%) a result of business mix and Crop timing, or does it show weaker underlying loss experience, including $4.0 million of unfavorable prior-year development?",
+    "facts": [
+     "P6",
+     "F2"
+    ],
+    "quotes": [
+     "Additionally, our third quarter results include $4.0 million of attritional unfavorable prior year development primarily related to Crop losses reallocated between calendar years."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Balances and interest expense are stated in the statements; the covenant and terms gap is inferred because the debt note is not in the packet.",
+    "claim": "What are the repayment terms, covenants and covenant headroom on the new term loan (294,038, table in thousands) and the 21,000 (table in thousands) of credit agreement borrowings, given that interest expense rose to 5,138 (table in thousands) in Q3 from 133 (table in thousands)?",
+    "facts": [
+     "F1",
+     "F2",
+     "F3",
+     "P1",
+     "P4"
+    ],
+    "quotes": [
+     "the Company entered into a credit agreement providing for unsecured credit facilities totaling $450 million maturing on January 27, 2031"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Balance sheet and cash flow figures are stated; regulatory capital adequacy is not in the packet, so that part of the question is inferred.",
+    "claim": "How much capital headroom remains after unrealized losses on available-for-sale bonds (fair value 1,565,619 against amortized cost 1,650,443, tables in thousands), share repurchases and dividends, and are those losses likely to be realized or to reverse?",
+    "facts": [
+     "F1",
+     "F2",
+     "F3",
+     "P6"
+    ],
+    "quotes": [
+     "Stockholders\u2019 equity was $985.0 million at September 30, 2026, compared to $878.1 million at September 30, 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Guidance is stated in the release; the outcome cannot be known from the evidence.",
+    "claim": "Will full-year 2026 adjusted net income land in the guided $280 million to $285 million range, and will catastrophe losses stay within the $8 million to $12 million estimate through the remaining hurricane season and year-end?",
+    "facts": [
+     "P6",
+     "P2"
+    ],
+    "quotes": [
+     "For the full year 2026, the Company expects to achieve adjusted net income of $280 million to $285 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Seasonality is stated in the 10-Q; the size of the effect on margins is inferred and cannot be measured from the packet.",
+    "claim": "How much of the Q3 2026 Crop premium (226,668, table in thousands, up 89.3%) and associated earnings reflects third-quarter seasonality rather than a run-rate for the full year?",
+    "facts": [
+     "P6",
+     "P4"
+    ],
+    "quotes": [
+     "As such, our interim results may not be indicative of full-year performance."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Balance sheet, cash flow and adjustment figures are stated; the purchase accounting is not in the packet.",
+    "claim": "What did the Gray Surety (PCSC) acquisition cost, how was the price allocated between goodwill and amortizing intangibles, and is the acquired surety book integrating as planned?",
+    "facts": [
+     "F1",
+     "F3",
+     "P6",
+     "P1"
+    ],
+    "quotes": [
+     "our ability to integrate PCSC and realize the anticipated benefits of acquisitions"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Balances are stated; the causes are inferred because the roll-forward is not included.",
+    "claim": "How much of the growth in the loss reserve (1,104,974, table in thousands, against 688,231 at year-end 2025) and in reinsurance recoverable on unpaid losses (604,411, table in thousands, against 412,273) comes from the acquisition, from premium growth and from reserve changes, and how collectible are the recoverables?",
+    "facts": [
+     "F1",
+     "P2"
+    ],
+    "quotes": [
+     "The reserve for losses and loss adjustment expenses represents our estimated ultimate cost of all reported and unreported losses and loss adjustment expenses incurred and unpaid at the balance sheet date."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Limits are stated in the 10-K and 10-Q extracts; the retention and bond status gaps are inferred from the omitted text.",
+    "claim": "What are the current catastrophe retentions and the reinsurance program after the 2026 renewals, and was the catastrophe bond expiring June 1, 2026 replaced?",
+    "facts": [
+     "P5",
+     "P2"
+    ],
+    "quotes": [
+     "Our reinsurance coverage currently exhausts at $3.9 billion for earthquake events and $135 million for continental U.S. hurricane events"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Premium figures and the generic caveat are stated; the specific cause for 2026 is inferred, since the 10-Q cession discussion is cut off.",
+    "claim": "Is the sharp rise in net earned premiums (up 62.3%) against gross written premium growth of 28.4% a lasting result of lower cession rates, or a result of quota share changes that may not repeat?",
+    "facts": [
+     "P6",
+     "F2",
+     "P4"
+    ],
+    "quotes": [
+     "Our ceded written premiums can be impacted significantly in certain periods due to changes in quota share agreements."
+    ],
+    "support": "supported"
+   }
+  ]
+ },
+ "ticker": "PLMR",
+ "under_review": null,
+ "upside": -0.007791598518989473,
+ "valuation": null,
+ "value_base": 165.87899931166714,
+ "value_bear": 95.56756672761428,
+ "value_bull": 311.75577148839386,
+ "value_per_filed_share": {
+  "base": 165.87899931166714,
+  "bear": 95.56756672761428,
+  "bull": 311.75577148839386
+ },
+ "valued": true,
+ "verdict": "WATCH",
+ "verdict_depends_on_rate": null,
+ "verdict_reason": "expected return +2.7 points a year against the required return over 3 years (BUY needs 4 or more)"
+}

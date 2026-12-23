@@ -1,0 +1,1166 @@
+{
+ "alpha_pts": 26.24123001356492,
+ "analysis": "complete",
+ "authority": "diagnostic: paper only, not investment advice",
+ "based_on": {
+  "accepted": "2026-10-28T20:24:13.000Z",
+  "accepted_utc": "2026-10-29T00:24:13Z",
+  "accession": "0000913144-26-000098",
+  "decision_time": "2026-12-22T18:15:57Z",
+  "form": "10-Q",
+  "period": "2026-09-30"
+ },
+ "claims": 60,
+ "claims_supported": 48,
+ "date": "2026-12-22T18:15:57Z",
+ "decided": {
+  "flags": [
+   "run 1000: base_year_not_representative",
+   "run 1000: confidence_low",
+   "run 1000: quotes_verified: 9 of 9",
+   "run 1000: shares_at_the_interim: 46,483,000 to 40,576,229, 1,012,608,000 paid for it since the base year",
+   "run 3000: base_year_not_representative",
+   "run 3000: confidence_low",
+   "run 3000: quotes_verified: 9 of 10",
+   "run 3000: shares_at_the_interim: 46,483,000 to 40,576,229, 1,012,608,000 paid for it since the base year"
+  ],
+  "method": "decided.v1",
+  "old_defaults_inputs": "roe 0.2108, growth 0.0375, r 0.0783, F 10",
+  "route": "financial",
+  "run_gap": 0.18202169635103446,
+  "runs": {
+   "1000": {
+    "confidence": "low",
+    "diagnostics": {
+     "equity_value": 20481968152.313416,
+     "implied_pb": 1.9308303568564995,
+     "seam_ratio": 1.0232236842105271,
+     "tv_share": 0.5203234095395745
+    },
+    "flags": [
+     "base_year_not_representative",
+     "confidence_low",
+     "quotes_verified: 9 of 9",
+     "shares_at_the_interim: 46,483,000 to 40,576,229, 1,012,608,000 paid for it since the base year"
+    ],
+    "inputs": {
+     "book_growth": [
+      -0.015,
+      0.03,
+      0.03,
+      0.03,
+      0.03
+     ],
+     "fade_years": 8,
+     "long_run_roe": 0.12,
+     "roe": [
+      0.115,
+      0.15,
+      0.14,
+      0.13,
+      0.125
+     ],
+     "terminal_growth": 0.03
+    },
+    "old_defaults_inputs": "roe 0.2108, growth 0.0375, r 0.0783, F 10",
+    "prior_read_claims": {
+     "dropped_unsupported": 12,
+     "kept": 48
+    },
+    "ranges": {
+     "book_growth_y3": [
+      0.0,
+      0.07
+     ],
+     "long_run_roe": [
+      0.1,
+      0.145
+     ],
+     "terminal_growth": [
+      0.02,
+      0.04
+     ]
+    },
+    "reasons": {
+     "book_growth": {
+      "quotes": [
+       {
+        "id": "P7",
+        "quote": "repurchased an additional $143.8 million of common shares from October 1, 2026 to October 23, 2026."
+       },
+       {
+        "id": "P7",
+        "quote": "Our strong capital and liquidity position gives us the flexibility to pursue underwriting opportunities while returning capital to shareholders."
+       }
+      ],
+      "quotes_given": 2,
+      "why": "Common equity at Sep 30, 2026 was about $10.6B against $10.86B at the 2025 year-end. Buybacks of $1.01B in nine months, plus $143.8M more in October, exceed retained earnings, so year 1 is slightly negative. Later years assume earnings of 13-15% with a high payout via buybacks and dividends, giving growth of about 3%."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "P3",
+        "quote": "Return on average common equity | 25.9% | 19.3% | 40.5% | (22.0)% | (1.1)%"
+       }
+      ],
+      "quotes_given": 1,
+      "why": "The cycle and the post-peak normalisation of returns should take several years to settle. A medium fade of 8 years is used."
+     },
+     "long_run_roe": {
+      "quotes": [
+       {
+        "id": "P3",
+        "quote": "However, there is no assurance that this favorable development on prior accident years net claims and claim expenses will occur in future periods."
+       },
+       {
+        "id": "REC",
+        "quote": "Cost of equity r 0.0783"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "The long-run return is set above the 7.83% cost of equity. The franchise is strong in cat reinsurance, fees and investment income, but through the cycle it carries cat and long-tail casualty reserve risk and a softening market. Reserve releases are not guaranteed to continue."
+     },
+     "roe": {
+      "quotes": [
+       {
+        "id": "P7",
+        "quote": "Annualized return on average common equity of (6.0)% and annualized operating return on average common equity of 18.9%."
+       },
+       {
+        "id": "P2",
+        "quote": "We are at a relatively attractive point in the cycle, characterized by price adequacy and stable terms and conditions."
+       },
+       {
+        "id": "P7",
+        "quote": "significantly higher new money yields will compound net investment income over time."
+       }
+      ],
+      "quotes_given": 3,
+      "why": "Year 1 (FY2026) is about 11-12%. Nine-month GAAP income was depressed by mark-to-market bond losses, while operating ROE ran near 19%, and Q4 is not in the packet. Years 2-5 assume no repeat of 2025's 26.9% and a drift down toward 12-13% as pricing softens. Higher new-money yields partly offset this."
+     },
+     "terminal_growth": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "long-run nominal growth anchor g_anchor 0.0375"
+       }
+      ],
+      "quotes_given": 1,
+      "why": "Long-run growth of common equity is anchored a little below nominal growth. A cyclical reinsurer that returns excess capital should grow book value at about 3%."
+     }
+    },
+    "risks": [
+     {
+      "bear_value": 0.02,
+      "input_hit": "roe",
+      "risk": "A major catastrophe year or reserve strengthening in long-tail casualty cuts earnings"
+     },
+     {
+      "bear_value": 0.09,
+      "input_hit": "long_run_roe",
+      "risk": "Soft reinsurance market and falling rates compress underwriting returns permanently"
+     },
+     {
+      "bear_value": -0.03,
+      "input_hit": "book_growth",
+      "risk": "Further mark-to-market losses on bonds, or heavier buybacks, shrink book equity"
+     }
+    ],
+    "route": "financial",
+    "scenarios": {
+     "bear": {
+      "book_growth": [
+       -0.045,
+       0.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "long_run_roe": 0.1,
+      "terminal_growth": 0.02
+     },
+     "bull": {
+      "book_growth": [
+       0.02500000000000001,
+       0.07,
+       0.07,
+       0.07,
+       0.07
+      ],
+      "long_run_roe": 0.145,
+      "terminal_growth": 0.04
+     }
+    },
+    "situation": {
+     "base_year_representative": "no",
+     "capital_constrained": "no",
+     "institution": "insurer",
+     "roe_position": "2025 return on opening common equity was 26.9%, helped by a 87.2% combined ratio, $1.09B of favorable prior-year reserve development and $1.18B of investment gains. 2026 is much lower on a GAAP basis. Nine-month income to common was $777M, after $1.18B of mark-to-market investment losses (mostly fixed maturities, which swung to a Q3 net loss). Underlying operating ROE is about 19-20%. A soft market and a property cat-pricing downturn are likely to pull future underwriting returns down from the 2023-2025 peak.",
+     "why": "2025 was a peak-ish year with large reserve releases and investment gains, so it overstates the normal return. The company is returning capital through heavy buybacks, with common shares down from 43.96M to 40.84M in nine months, and calls its capital position strong. Book growth is therefore limited by payout, not by regulatory capital."
+    },
+    "value_at_old_defaults": 1196.2159868877916,
+    "values": {
+     "base": 516.7120032345126,
+     "bear": 400.60642854483547,
+     "bull": 818.2556028100089
+    }
+   },
+   "3000": {
+    "confidence": "low",
+    "diagnostics": {
+     "equity_value": 24382683245.939972,
+     "implied_pb": 2.3174719534208506,
+     "seam_ratio": 1.033500000000001,
+     "tv_share": 0.5572084224895889
+    },
+    "flags": [
+     "base_year_not_representative",
+     "confidence_low",
+     "quotes_verified: 9 of 10",
+     "shares_at_the_interim: 46,483,000 to 40,576,229, 1,012,608,000 paid for it since the base year"
+    ],
+    "inputs": {
+     "book_growth": [
+      -0.02,
+      0.03,
+      0.04,
+      0.04,
+      0.04
+     ],
+     "fade_years": 8,
+     "long_run_roe": 0.13,
+     "roe": [
+      0.115,
+      0.17,
+      0.16,
+      0.15,
+      0.14
+     ],
+     "terminal_growth": 0.035
+    },
+    "old_defaults_inputs": "roe 0.2108, growth 0.0375, r 0.0783, F 10",
+    "prior_read_claims": {
+     "dropped_unsupported": 12,
+     "kept": 48
+    },
+    "ranges": {
+     "book_growth_y3": [
+      0.0,
+      0.08
+     ],
+     "long_run_roe": [
+      0.105,
+      0.16
+     ],
+     "terminal_growth": [
+      0.025,
+      0.045
+     ]
+    },
+    "reasons": {
+     "book_growth": {
+      "quotes": [
+       {
+        "id": "F3",
+        "quote": "RenaissanceRe common share repurchases | (1,012,608) | (939,637)"
+       },
+       {
+        "id": "P7",
+        "quote": "Repurchased $310.1 million of common shares in Q3 2026; repurchased an additional $143.8 million of common shares from October 1, 2026 to October 23, 2026."
+       },
+       {
+        "id": "F1",
+        "quote": "Total shareholders\u2019 equity attributable to RenaissanceRe | 11,352,541 | 11,608,657"
+       }
+      ],
+      "quotes_given": 3,
+      "why": "Year 1 common equity shrinks because buybacks ($1.01B over nine months) exceed retained earnings, and a further $143.8M was repurchased in October. Later years assume earnings of 16-17% with payout of about 75-80% via buybacks and dividends, leaving growth of 3-4%, below ROE as the company returns excess capital in a soft market."
+     },
+     "fade_years": {
+      "quotes": [
+       {
+        "id": "P5",
+        "quote": "Return on average common equity - annualized | (6.0)% | 34.9% | (40.9) | pts"
+       }
+      ],
+      "quotes_given": 1,
+      "why": "The soft-cycle compression of returns and the roll-off of higher-yield reinvestment should play out over several years, so I use a medium 8-year fade from the year-5 return to the long-run return."
+     },
+     "long_run_roe": {
+      "quotes": [
+       {
+        "id": "P2",
+        "quote": "We believe the reinsurance industry will remain cyclical, and that we may return to soft market conditions in the future."
+       },
+       {
+        "id": "P3",
+        "quote": "Return on average common equity | 25.9% | 19.3% | 40.5% | (22.0)% | (1.1)%"
+       }
+      ],
+      "quotes_given": 2,
+      "why": "Reinsurance returns are cyclical and the company itself expects a return to soft conditions. The record shows a median ROE of 0.2108 over a period dominated by hard-market years, with a -18.7% year in 2022. I assume a through-cycle level of about 13%, above the 7.83% cost of equity because of underwriting, fee and investment income, with a wide range."
+     },
+     "roe": {
+      "quotes": [
+       {
+        "id": "P7",
+        "quote": "Annualized return on average common equity of (6.0)% and annualized operating return on average common equity of 18.9%."
+       },
+       {
+        "id": "P7",
+        "quote": "Net investment income of $440.9 million. Weighted average yield to maturity of 5.8%, up 1.0 percentage point from December 31, 2025."
+       }
+      ],
+      "quotes_given": 3,
+      "why": "2026 is depressed by Q3 mark-to-market losses (nine-month income to common $777.4M against $1,895.3M), though operating ROE stayed near 19-20%. I assume the unrealized loss partly reverses as bonds pull to par, with a 5.8% yield to maturity supporting income. ROE then drifts down from about 17% as the market softens and Casualty and Specialty stays loss-making."
+     },
+     "terminal_growth": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "long-run nominal growth anchor g_anchor 0.0375"
+       }
+      ],
+      "quotes_given": 1,
+      "why": "Long-run growth of book equity is set near the nominal growth anchor, slightly below it, since the company returns excess capital and premiums are not growing."
+     }
+    },
+    "risks": [
+     {
+      "bear_value": 0.09,
+      "input_hit": "long_run_roe",
+      "risk": "Soft reinsurance market and large catastrophe or casualty reserve losses cut the through-cycle ROE"
+     },
+     {
+      "bear_value": 0.1,
+      "input_hit": "roe",
+      "risk": "Casualty and Specialty (about 58% of premiums) stays above a 100% combined ratio and social inflation forces reserve strengthening, lowering near-term ROE"
+     },
+     {
+      "bear_value": 0.0,
+      "input_hit": "book_growth",
+      "risk": "Third-party capital keeps leaving and premiums keep shrinking, reducing fee income and growth of equity"
+     }
+    ],
+    "route": "financial",
+    "scenarios": {
+     "bear": {
+      "book_growth": [
+       -0.06,
+       -0.010000000000000002,
+       0.0,
+       0.0,
+       0.0
+      ],
+      "long_run_roe": 0.105,
+      "terminal_growth": 0.025
+     },
+     "bull": {
+      "book_growth": [
+       0.02,
+       0.07,
+       0.08,
+       0.08,
+       0.08
+      ],
+      "long_run_roe": 0.16,
+      "terminal_growth": 0.045
+     }
+    },
+    "situation": {
+     "base_year_representative": "no",
+     "capital_constrained": "no",
+     "institution": "insurer",
+     "roe_position": "2025 return on opening common equity of 26.9% was a strong year in a hard reinsurance market (combined ratio 87.2%) with large favorable reserve releases and investment gains. 2026 is lower: the nine-month return is 9.6% annualized because $1.18B of mark-to-market losses on fixed maturities hit income in Q3, while operating ROE was about 20%. Underlying earnings are intact, but premiums are shrinking and pricing is softening, so I fade the return toward a mid-teens level, still well above the 7.83% cost of equity.",
+     "why": "2025 benefited from a benign catastrophe year, large favorable prior-year development and investment gains, so it overstates a through-the-cycle return. The company is shrinking common equity through buybacks (common equity about $10.60B at Sep 30, 2026 versus $10.86B at year-end 2025) and shrinking premiums, which shows payout is not limited by regulatory capital. Year 1 (2026) is nearly complete: the nine-month income to common is $777M, and I assume a roughly $450M Q4."
+    },
+    "value_at_old_defaults": 1196.2159868877916,
+    "values": {
+     "base": 620.1816597919188,
+     "bear": 439.37480981221967,
+     "bull": 1071.3607107202154
+    }
+   }
+  },
+  "situation_unclear": false,
+  "value_at_old_defaults": 1196.2159868877916,
+  "value_at_old_defaults_quoted": 1196.2159868877916,
+  "version": "decided.fin.v4 2026-12-23 audit"
+ },
+ "equity_value": 23065428809.80466,
+ "family": "financial",
+ "far_from_price": false,
+ "filed_shares": 40576229.0,
+ "flags": [
+  "The company recorded mark-to-market investment losses of $879.8 million in the quarter, primarily from $899.6 million of losses on fixed maturity-related investments, and reported a net loss to common shareholders.",
+  "The company repurchased $310.1 million of common shares in Q3 and a further $143.8 million between October 1 and October 23."
+ ],
+ "in_code_book": false,
+ "ke": 0.07832070234716138,
+ "market_cap_at_publish": 13148355407,
+ "model": "claude-sonnet-5-5",
+ "news": [],
+ "no_value_reason": null,
+ "pending_offer": null,
+ "price_at_publish": 325.38,
+ "qwen_book": null,
+ "rate_band_verdicts": null,
+ "reading": {
+  "date": "2026-12-22T18:15:57Z",
+  "model": "claude-sonnet-5-5 via the Claude Code command line",
+  "reused": false,
+  "run_dir": "cache/m3m_sonnet/runs/RNR_20261222T181557Z_f77d21f57f2a_1"
+ },
+ "release_truncated": [
+  "0000913144-26-000096"
+ ],
+ "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
+ "seed_base": {
+  "1000": 516.7120032345126,
+  "3000": 620.1816597919188
+ },
+ "seeds_agree": true,
+ "share_unit_note": null,
+ "source": "on request (method_changed)",
+ "tasks": {
+  "business_model": [
+   {
+    "basis": "Stated in the 10-K business description.",
+    "claim": "RenaissanceRe sells property, casualty and specialty reinsurance, plus some insurance solutions. Its customers are insurance companies and other reinsurers, and it reaches them mainly through intermediaries.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "We provide property, casualty and specialty reinsurance and certain insurance solutions to customers, principally through intermediaries.",
+     "We offer this coverage to insurance companies and other reinsurers primarily on an excess of loss basis."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K risk factors.",
+    "claim": "Distribution is concentrated: three brokerage firms account for 81.3% of gross premiums written, so a loss of a broker or a change in broker terms could affect premium volume.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "We market our insurance and reinsurance products worldwide through a limited number of insurance and reinsurance brokers, with three brokerage firms (Aon plc, Marsh & McLennan Companies, Inc. and Arthur J. Gallagher) accounting for 81.3% of our gross premiums written."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K segment table.",
+    "claim": "There are two reportable segments. Property covers catastrophe and other property business and was $4,942,141 (table in thousands) of gross premiums written, or 42.1%. Casualty and Specialty covers general casualty, professional liability, credit and other specialty lines and was $6,796,279 (table in thousands), or 57.9%.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Our business consists of the following reportable segments: (1) Property, which is comprised of catastrophe and other property (re)insurance, and (2) Casualty and Specialty, which is comprised of general casualty, professional liability, credit and other specialty (re)insurance."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Table and statement in the 10-K; the mechanism sentence is stated in the filing.",
+    "claim": "The contract mix is mostly proportional business at $6,132,065 (table in thousands), then excess of loss at $4,745,317, then delegated authority at $861,038. Excess of loss dominates Property, while Casualty and Specialty is mostly proportional. The filing says proportional and delegated authority business carry higher premium per unit of expected underwriting income, but also higher acquisition expense and combined ratios.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Proportional and delegated authority business typically have relatively higher premiums per unit of expected underwriting income as well as a higher acquisition expense ratio and combined ratio than traditional excess of loss reinsurance, as these coverages tend to be exposed to relatively more attritional, and frequent, losses while being subject to less expected severity."
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Stated in the 10-K and the earnings release.",
+    "claim": "Profit comes from three drivers: underwriting income, fee income and investment income. In the third quarter these were $426.1M, $81.7M and $440.9M respectively.",
+    "facts": [
+     "P1",
+     "P7"
+    ],
+    "quotes": [
+     "We have three principal drivers of profit that generate diversified earnings streams for our business: underwriting income, fee income, and investment income.",
+     "Underwriting Income $426.1M | Fee Income $81.7M | Net Investment Income $440.9M"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are from the income statement; the link to the cycle is inferred from the risk-factor text.",
+    "claim": "Premium volume, the main revenue driver, was lower. Nine-month gross premiums written were $8,577,305 (table in thousands) against $9,900,309 a year earlier. Third-quarter net premiums earned were $2,101,076 against $2,433,805. The filing says the industry is cyclical and that rates have recently decreased in certain lines.",
+    "facts": [
+     "F2",
+     "P2"
+    ],
+    "quotes": [
+     "The (re)insurance industry has historically been cyclical by product and market.",
+     "However, rates recently have, and may in the future, decrease in certain lines of business."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are from the income statement; the purpose is stated in the 10-K.",
+    "claim": "The company buys reinsurance and retrocession for its own account, so net premiums written fall below gross. Nine-month net premiums written were $6,620,733 (table in thousands) against gross premiums written of $8,577,305.",
+    "facts": [
+     "F2",
+     "P1"
+    ],
+    "quotes": [
+     "We frequently purchase reinsurance or other protection for our own account for a number of reasons, including to optimize the expected outcome of our underwriting portfolio, to manage capital requirements for regulated entities and to reduce the financial impact that a large catastrophe or a series of catastrophes could have on our results."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are from the statements and the earnings release; the ratio definition is stated in the 10-Q.",
+    "claim": "Claims are the largest cost, followed by acquisition expenses. Over the nine months, net claims and claim expenses were $2,952,841 (table in thousands), acquisition expenses $1,628,022 and operational expenses $289,382, against net premiums earned of $6,484,211. The combined ratio was 75.1% against 92.1% a year earlier.",
+    "facts": [
+     "F2",
+     "P7"
+    ],
+    "quotes": [
+     "A combined ratio below 100% indicates profitable underwriting prior to the consideration of investment income."
+    ],
+    "support": "quote_not_found"
+   },
+   {
+    "basis": "Figures are from the earnings release; the volatility statement is from the 10-K risk factors.",
+    "claim": "Catastrophe and large-loss events make claims costs volatile. In the third quarter, the Property combined ratio was 32.4% while Casualty and Specialty was 110.6%. The 2026 large loss events had a net negative effect on underwriting result of $(191,449) (table in thousands), or 9.3 percentage points of the consolidated combined ratio.",
+    "facts": [
+     "P2",
+     "P7"
+    ],
+    "quotes": [
+     "The occurrence, or nonoccurrence, of catastrophic events, the frequency and severity of which are inherently unpredictable, may cause significant volatility in our quarterly and annual financial results and may materially adversely affect our financial condition, results of operations and cash flows."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the 10-K and the earnings release table.",
+    "claim": "Reserve releases from prior accident years reduce reported claims cost. Management says it has generally seen favorable development, but gives no assurance it will continue. In the third quarter the prior-accident-year net claims item was $(267,145) (table in thousands), of which $(265,032) was in Property.",
+    "facts": [
+     "P3",
+     "P7"
+    ],
+    "quotes": [
+     "we have generally experienced favorable development on prior accident years net claims and claim expenses in the last several years"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K and the earnings release.",
+    "claim": "Fee income comes from managing third-party capital in joint ventures and managed funds. Third-quarter fee income was $81,741 (table in thousands) against $101,810 a year earlier, made up of management fees of $48,405 and performance fees of $33,336. Nine-month fee income was $258,894 against $227,224.",
+    "facts": [
+     "P1",
+     "P7"
+    ],
+    "quotes": [
+     "Fee income is the income that we earn primarily from managing third-party capital in our Capital Partners unit and is composed of management fee income and performance fee income."
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Figures are from the income statement; the structure is stated in the 10-Q.",
+    "claim": "Consolidated entities (DaVinci, Fontana, Medici and Vermeer) carry outside investors' share of results, so part of reported profit goes to third parties. Over the nine months, $(688,411) (table in thousands) of net income was allocated to redeemable noncontrolling interests, against $(548,287) a year earlier, leaving $803,916 attributable to RenaissanceRe from net income of $1,492,327.",
+    "facts": [
+     "F2",
+     "P5"
+    ],
+    "quotes": [
+     "We manage several entities - DaVinci, Fontana, Medici, and Vermeer - where we control the decision making authority through ownership of the voting interests but do not own all of the economic interest."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated in the statements and the release; the rate mechanism is inferred from the risk factors.",
+    "claim": "Investment income is steady, but investment gains and losses add volatility. Nine-month net investment income was $1,293,844 (table in thousands), against realized and unrealized losses of $(1,180,128) compared with gains of $994,550 a year earlier. In the third quarter, mark-to-market losses were $879.8 million, mostly from fixed maturity investments.",
+    "facts": [
+     "F2",
+     "P7"
+    ],
+    "quotes": [
+     "Weighted average yield to maturity of 5.8%, up 1.0 percentage point from December 31, 2025.",
+     "Mark-to-market losses of $879.8 million, primarily driven by $899.6 million of losses from fixed maturity-related investments."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the balance sheet and cash flow statement; the filing text only says the portfolio supports the business.",
+    "claim": "Underwriting gives the company premiums to invest before claims are paid. Total investments were $36,191,038 (table in thousands) against a reserve for claims and claim expenses of $22,294,195, and nine-month operating cash flow was $2,334,425.",
+    "facts": [
+     "F1",
+     "F3",
+     "P1"
+    ],
+    "quotes": [
+     "Investment income is income derived from the investment portfolio that we maintain to support our business."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The tax rule is stated in the 10-K; the link between lower tax and lower profit is inferred.",
+    "claim": "Taxes are a growing cost line. Bermuda introduced a 15% corporate income tax from the start of 2025. Nine-month income tax expense was $(142,231) (table in thousands), against $(280,204) a year earlier.",
+    "facts": [
+     "F2",
+     "P3"
+    ],
+    "quotes": [
+     "On December 27, 2023, the Government of Bermuda announced the implementation of a 15% CIT, which became effective on January 1, 2025."
+    ],
+    "support": "supported"
+   }
+  ],
+  "competitive_position": [
+   {
+    "basis": "stated in the 10-K Item 1 Business section",
+    "claim": "RenaissanceRe presents itself as a global reinsurance and insurance provider that sells mainly through intermediaries, and says its position rests on risk selection, customer relationships and capital management.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "We provide property, casualty and specialty reinsurance and certain insurance solutions to customers, principally through intermediaries.",
+     "superior risk selection, superior customer relationships and superior capital management"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K segment premium table",
+    "claim": "The 2025 premium base was large and tilted to Casualty and Specialty, with Property the smaller segment.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "stated in the Q3 2026 earnings release",
+    "claim": "Underwriting results have been strong in 2026. The nine-month combined ratio was 75.1% against 92.1% a year earlier, and the Q3 2026 combined ratio was 79.7%.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "Combined ratio of 79.7% with strong current and prior year performance."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the Q3 2026 earnings release; the nine-month comparison is read from its segment table",
+    "claim": "Profitability differs sharply by segment. Property had a Q3 2026 combined ratio of 32.4%, while Casualty and Specialty ran at 110.6%, including a 10.5 percentage point impact from the 2026 large loss events.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "Casualty and Specialty combined ratio of 110.6% and adjusted combined ratio of 109.5%, which included a 10.5 percentage point impact from the 2026 Large Loss Events, primarily due to the Middle East War and the Ras Laffan Explosion."
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "stated in the earnings release and the 10-K risk factors",
+    "claim": "Catastrophe and large-loss exposure is a named threat and showed up in Q3 2026. The Middle East War, Ras Laffan Explosion and Colombian Earthquake reduced underwriting results and added to the consolidated combined ratio.",
+    "facts": [
+     "P7",
+     "P2"
+    ],
+    "quotes": [
+     "We cannot predict or eliminate our exposure to these loss events, and as a result, our operating results have historically been, and we expect will continue to be, significantly affected by the frequency and severity of such events."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K MD&A and the Q3 2026 release; the link to margins is inferred",
+    "claim": "Reserving has been favorable but is not assured. Prior accident years lowered 2025 net claims by $(1,090,933) (table in thousands), and prior-year development was again favorable in Q3 2026 at (12.7)% of net premiums earned.",
+    "facts": [
+     "P3",
+     "P7"
+    ],
+    "quotes": [
+     "we have developed a reserving philosophy which attempts to incorporate prudent assumptions and estimates",
+     "However, there is no assurance that this favorable development on prior accident years net claims and claim expenses will occur in future periods."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "stated in the earnings release and 10-K Item 1",
+    "claim": "Fee income from managing third-party capital is a second profit driver. It was $81,741 in Q3 2026 against $101,810 a year earlier, but $258,894 for nine months against $227,224.",
+    "facts": [
+     "P7",
+     "P1"
+    ],
+    "quotes": [
+     "Fee income of $81.7 million, with strong contributions from management and performance fees."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "cash flow figures are stated; the link to future fee income is inferred from the risk factor",
+    "claim": "The third-party capital that supports the fee and joint-venture model can leave. Redemptions of third-party redeemable noncontrolling interest shares were much higher in the nine months of 2026 than in 2025, while subscriptions were much lower.",
+    "facts": [
+     "F3",
+     "P2"
+    ],
+    "quotes": [
+     "Our third-party capital providers may, subject to restrictions, redeem their interests in our joint ventures and managed funds or we may be unable to attract and raise additional third-party capital for our existing or potential new joint ventures and managed funds."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated figures; the cause is not given",
+    "claim": "Premium volume contracted in 2026. Nine-month gross premiums written were 8,577,305 against 9,900,309, and net premiums written were 6,620,733 against 8,271,601 (table in thousands).",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K risk factors",
+    "claim": "Pricing-cycle and competitive pressure is a named threat. The company says it is at an attractive point in the cycle but that rates have already decreased in some lines, and that added competitor capital can cut prices.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "However, rates recently have, and may in the future, decrease in certain lines of business.",
+     "Increased capital from competitors in the market has caused, and may in the future cause reductions in prices of our products or the duration or amplitude of attractive portions of the historical market cycles."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K risk factors",
+    "claim": "Distribution is concentrated in three brokers, which gives those brokers leverage over terms.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "with three brokerage firms (Aon plc, Marsh & McLennan Companies, Inc. and Arthur J. Gallagher) accounting for 81.3% of our gross premiums written"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K risk factors; the segment-size link is read from the 10-K premium table",
+    "claim": "Social inflation and fraud have hurt underwriting results, and long-tail casualty business is described as more exposed than property.",
+    "facts": [
+     "P2",
+     "P1"
+    ],
+    "quotes": [
+     "We believe that our underwriting results have been adversely impacted over recent periods by increasing fraud and abuses at the primary claims level, as well as other forms of social inflation, and that these trends may continue."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the Q3 2026 earnings release",
+    "claim": "Investment income is a stable support, but market-value swings drove the Q3 2026 net loss.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "Mark-to-market losses of $879.8 million, primarily driven by $899.6 million of losses from fixed maturity-related investments."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the balance sheet and earnings release",
+    "claim": "The company is returning capital through buybacks, which cut the common share count while book value per share rose over nine months.",
+    "facts": [
+     "P7",
+     "F1"
+    ],
+    "quotes": [
+     "Our strong capital and liquidity position gives us the flexibility to pursue underwriting opportunities while returning capital to shareholders."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the 10-K risk factors",
+    "claim": "A financial strength ratings downgrade is a named threat to the franchise.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "if we are downgraded below a certain rating level, nearly all of our reinsurance contracts contain provisions permitting cedants to cancel coverage and/or requiring us to post collateral for our obligations."
+    ],
+    "support": "supported"
+   }
+  ],
+  "financial_health": [
+   {
+    "basis": "Stated in the balance sheet and cash flow statement; the reading of availability is inferred.",
+    "claim": "Liquidity buffer shrank over nine months but stays large. Cash and cash equivalents fell to 1,098,282 at Sep. 30, 2026 from 1,731,181 at Dec. 31, 2025 (table in thousands). Short term investments were 4,009,923 (table in thousands). Total investments were 36,191,038 (table in thousands). Much of this is a portfolio of fair-valued securities rather than cash.",
+    "facts": [
+     "F1",
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Balance sheet and income statement figures are stated; the link between interest expense and the 2025 issuance is inferred from the 2025 cash flow items.",
+    "claim": "Reported leverage is moderate against equity. Debt was 2,331,768 against 2,329,201 at year-end (table in thousands). Shareholders' equity attributable to RenaissanceRe was 11,352,541, including 750,000 of preference shares (table in thousands). Redeemable noncontrolling interests of 7,433,760 sit outside shareholders' equity (table in thousands). Nine-month interest expense was 95,358 versus 89,461 a year earlier (table in thousands).",
+    "facts": [
+     "F1",
+     "F2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated in the cash flow statement; the interpretation of the add-back is inferred from the reconciling lines.",
+    "claim": "Cash generation is solid but lower than a year earlier. Net cash provided by operating activities was 2,334,425 for nine months versus 3,210,132, and net income was 1,492,327 versus 2,470,139 (table in thousands). Operating cash flow exceeded net income mainly because 1,180,128 of net realized and unrealized investment losses is non-cash and was added back (table in thousands).",
+    "facts": [
+     "F3",
+     "F2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Working-capital lines are stated; the assessment of quality is inferred.",
+    "claim": "Quality of operating cash flow is mixed. Unearned premiums added 591,278, but the build in premiums receivable (281,770) and prepaid reinsurance premiums (452,826) absorbed cash (table in thousands). Reinsurance recoverable contributed 71,651, against 396,297 in the prior-year period (table in thousands). Reserves were flat, so the nine-month cash flow came from premium and investment income rather than reserve growth.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the earnings release, MD&A and statements; the non-cash interpretation is inferred.",
+    "claim": "Underlying earning power is intact despite the Q3 net loss. Q3 underwriting income was 426,091 and net investment income was 440,853 (table in thousands), against net realized and unrealized investment losses of (879,843). The Q3 combined ratio was 79.7%, with the Casualty and Specialty segment at 110.6%. The release notes a weighted average yield to maturity of 5.8%.",
+    "facts": [
+     "F2",
+     "P5",
+     "P7"
+    ],
+    "quotes": [
+     "Mark-to-market losses of $879.8 million, primarily driven by $899.6 million of losses from fixed maturity-related investments."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Cash flow lines and release statements are stated; the funding mechanism is inferred.",
+    "claim": "The main cash uses in 2026 were shareholder returns and third-party fund redemptions, not debt service. Net cash used in financing was (2,124,187) for nine months (table in thousands). It included common share repurchases of (1,012,608), redemptions of third-party redeemable noncontrolling interest shares of (1,016,741), and dividends of (51,531) on common and (26,531) on preference shares. Q3 repurchases were $310.1 million, with a further $143.8 million repurchased from October 1 to October 23, 2026.",
+    "facts": [
+     "F3",
+     "P7"
+    ],
+    "quotes": [
+     "Our strong capital and liquidity position gives us the flexibility to pursue underwriting opportunities while returning capital to shareholders."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the cash flow statement; the inference on maturities is limited to the absence of repayment flows.",
+    "claim": "No debt was issued or repaid in the nine months to Sep. 30, 2026. Debt financing lines show 0 for both repayment and issuance, whereas the prior-year period had repayment of (450,000) and issuance of 789,903 (table in thousands). No Medici Revolving Credit Facility drawdown was recorded in 2026.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Quotations are stated in the 10-K risk factors; applying them to current liquidity is inferred.",
+    "claim": "The ability to meet debt obligations rests on operating cash flow and a large investment portfolio, and the risk factors flag covenant and third-party capital risks. The 10-K warns that covenant breaches could trigger acceleration or loss of borrowing capacity. It also notes that third-party capital providers may redeem their interests in the joint ventures and managed funds.",
+    "facts": [
+     "P2",
+     "F1"
+    ],
+    "quotes": [
+     "Failure to comply with these or other covenants could result in an event of default, an acceleration of repayment obligations, cross-default, or a loss of borrowing capacity if not cured or waived.",
+     "Our third-party capital providers may, subject to restrictions, redeem their interests in our joint ventures and managed funds or we may be unable to attract and raise additional third-party capital for our existing or potential new joint ventures and managed funds."
+    ],
+    "support": "supported"
+   }
+  ],
+  "growth_thesis": [
+   {
+    "basis": "Figures are stated in the 8-K earnings release. The conditions are inferred from the claims mechanics and the 10-K reserving discussion.",
+    "claim": "Underwriting income is the largest swing factor in 2026 earnings: nine-month underwriting income was $1,613,966 (table in thousands) against $601,280 a year earlier, and the combined ratio was 75.1% against 92.1%. For this to continue, catastrophe and large-loss activity must stay moderate and reserves must keep developing favorably.",
+    "facts": [
+     "P7",
+     "P3"
+    ],
+    "quotes": [
+     "However, there is no assurance that this favorable development on prior accident years net claims and claim expenses will occur in future periods."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated in the 10-Q and 8-K. The condition on rates is stated in the 10-K risk factor. The link to asset-base stability is inferred.",
+    "claim": "Net investment income is a steady contributor. Nine-month net investment income was 1,293,844 against 1,256,815 (table in thousands), and the weighted average yield to maturity was 5.8%, up 1.0 percentage point from December 31, 2025. It continues only if the invested asset base is maintained and yields do not fall.",
+    "facts": [
+     "F2",
+     "P7",
+     "P2"
+    ],
+    "quotes": [
+     "Weighted average yield to maturity of 5.8%, up 1.0 percentage point from December 31, 2025.",
+     "Conversely, any decline in interest rates could reduce our investment yield and net investment income, which would reduce our overall profitability over the medium- to long-term."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated in the 8-K and cash flow statement. The capital-retention condition comes from the 10-K risk factor.",
+    "claim": "Fee income from managing third-party capital is a growth driver: nine-month fee income was 258,894 against 227,224 (table in thousands), helped by performance fees. It continues only if third-party investors keep their capital in the joint ventures and managed funds. Q3 fee income was 81,741 against 101,810.",
+    "facts": [
+     "P7",
+     "P2",
+     "F3"
+    ],
+    "quotes": [
+     "Our third-party capital providers may, subject to restrictions, redeem their interests in our joint ventures and managed funds or we may be unable to attract and raise additional third-party capital for our existing or potential new joint ventures and managed funds."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Share counts, cash flows and book value are stated in the filings. The capital-sufficiency condition is inferred.",
+    "claim": "Per-share growth is supported by share repurchases. Book value per common share was $259.61 at September 30, 2026 against $247.00 at December 31, 2025. Common shares outstanding fell to 40,841,495 from 43,961,539, and nine-month repurchases were (1,012,608) (table in thousands). Continuing this needs surplus capital and earnings that cover the buybacks.",
+    "facts": [
+     "F1",
+     "F3",
+     "P7"
+    ],
+    "quotes": [
+     "We repurchased $310.1 million of shares in the third quarter and a further $143.8 million through October 23, 2026, reflecting our commitment to strong capital management."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Premium figures are stated in the 10-Q. The market-cycle condition is stated in the 10-K, and the link to growth is inferred.",
+    "claim": "Premium volume is shrinking, not growing, in 2026, so top-line growth would need pricing and market conditions to hold. Nine-month gross premiums written were $8,577,305 (table in thousands) against $9,900,309. For premiums to grow again, the reinsurance market cycle must not soften further.",
+    "facts": [
+     "F2",
+     "P2"
+    ],
+    "quotes": [
+     "We believe the reinsurance industry will remain cyclical, and that we may return to soft market conditions in the future."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Segment share and ratios are stated in the 10-K and 8-K. The importance to overall growth is inferred.",
+    "claim": "The Casualty and Specialty segment, 57.9% of 2025 gross premiums written, must stop absorbing large losses for overall underwriting growth to continue. Its Q3 2026 combined ratio was 110.6%, including a 10.5 percentage point impact from large loss events.",
+    "facts": [
+     "P1",
+     "P7"
+    ],
+    "quotes": [
+     "Casualty and Specialty combined ratio of 110.6% and adjusted combined ratio of 109.5%, which included a 10.5 percentage point impact from the 2026 Large Loss Events, primarily due to the Middle East War and the Ras Laffan Explosion."
+    ],
+    "support": "supported"
+   }
+  ],
+  "material_events": [
+   {
+    "basis": "stated in the cited item; event dates are not printed",
+    "claim": "The company reports 2026 Large Loss Events, primarily the Middle East War and the Ras Laffan Explosion, which added 10.5 percentage points to the Casualty and Specialty combined ratio of 110.6%.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "Casualty and Specialty combined ratio of 110.6% and adjusted combined ratio of 109.5%, which included a 10.5 percentage point impact from the 2026 Large Loss Events, primarily due to the Middle East War and the Ras Laffan Explosion."
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "The company recorded mark-to-market investment losses of $879.8 million in the quarter, primarily from $899.6 million of losses on fixed maturity-related investments, and reported a net loss to common shareholders.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "Mark-to-market losses of $879.8 million, primarily driven by $899.6 million of losses from fixed maturity-related investments."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "The company repurchased $310.1 million of common shares in Q3 and a further $143.8 million between October 1 and October 23.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "Repurchased $310.1 million of common shares in Q3 2026; repurchased an additional $143.8 million of common shares from October 1, 2026 to October 23, 2026."
+    ],
+    "support": "supported"
+   }
+  ],
+  "risks": [
+   {
+    "basis": "Stated in the Q3 2026 earnings release (P7) and the 10-K risk factors (P2); the mechanism is inferred from the income statement (F2).",
+    "claim": "Investment mark-to-market losses drove a $161.4 million Q3 2026 net loss to common shareholders, with $879.8 million of mark-to-market losses, mainly from fixed maturity-related investments. The company states that further interest-rate increases could reduce capital resources.",
+    "facts": [
+     "P7",
+     "P2",
+     "F2"
+    ],
+    "quotes": [
+     "Mark-to-market losses of $879.8 million, primarily driven by $899.6 million of losses from fixed maturity-related investments.",
+     "further increases in interest rates could cause the market value of our investment portfolio to decrease, which could reduce our capital resources over the near-to medium-term."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the earnings release segment tables (P7); the interpretation of the mechanism is inferred.",
+    "claim": "Casualty and Specialty underwriting was unprofitable in Q3 2026, with a 110.6% combined ratio that included a 10.5 percentage point hit from the 2026 Large Loss Events. Property is carrying the underwriting result.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "Casualty and Specialty combined ratio of 110.6% and adjusted combined ratio of 109.5%, which included a 10.5 percentage point impact from the 2026 Large Loss Events, primarily due to the Middle East War and the Ras Laffan Explosion."
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Stated in the 10-K risk factors (P2); the balance sheet figure is from F1.",
+    "claim": "The reserve for claims and claim expenses is large and judgment-based, so a small percentage change could materially hurt results.",
+    "facts": [
+     "P2",
+     "F1"
+    ],
+    "quotes": [
+     "Our claims reserves are large, and a small percentage increase to those liabilities could materially adversely affect our financial condition and results of operations."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Premium figures are stated in F2; the link to market softening is inferred from the 10-K language (P2).",
+    "claim": "Premium volume is shrinking, and the 10-K warns of falling rates and a return to a soft market. Nine-month gross premiums written were 8,577,305 (table in thousands) versus 9,900,309 a year earlier.",
+    "facts": [
+     "F2",
+     "P2"
+    ],
+    "quotes": [
+     "However, rates recently have, and may in the future, decrease in certain lines of business."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Cash flow and fee figures are stated in F3 and P7; the causal link is inferred.",
+    "claim": "Third-party capital is flowing out of the managed vehicles: redemptions of redeemable noncontrolling interest shares were 1,016,741 in the nine months versus 304,655, while subscriptions were only 10,600 versus 121,616 (table in thousands). Q3 fee income fell to 81,741 from 101,810.",
+    "facts": [
+     "F3",
+     "P7",
+     "P2"
+    ],
+    "quotes": [
+     "Our third-party capital providers may, subject to restrictions, redeem their interests in our joint ventures and managed funds or we may be unable to attract and raise additional third-party capital for our existing or potential new joint ventures and managed funds."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated in the statements (F1, F3); the risk framing is inferred, and the counter evidence is substantial.",
+    "claim": "Cash and cash equivalents fell to 1,098,282 from 1,731,181 (table in thousands) as financing outflows of 2,124,187 included 1,012,608 of share repurchases. The evidence shows no sign of acute liquidity stress, and this is a lower-probability risk.",
+    "facts": [
+     "F1",
+     "F3",
+     "P7"
+    ],
+    "quotes": [
+     "Repurchased $310.1 million of common shares in Q3 2026; repurchased an additional $143.8 million of common shares from October 1, 2026 to October 23, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K risk factors (P2); the 10-Q statement is in P6.",
+    "claim": "Three brokers account for 81.3% of gross premiums written, so losing one could remove a large part of the business.",
+    "facts": [
+     "P2",
+     "P6"
+    ],
+    "quotes": [
+     "with three brokerage firms (Aon plc, Marsh & McLennan Companies, Inc. and Arthur J. Gallagher) accounting for 81.3% of our gross premiums written."
+    ],
+    "support": "supported"
+   }
+  ],
+  "thesis_change": [],
+  "unresolved_questions": [
+   {
+    "basis": "inferred from the Q3 release; the filings give no later loss estimates",
+    "claim": "How will the 2026 Large Loss Events (Middle East War, Ras Laffan Explosion, Colombian Earthquake) develop after the Q3 estimate? They added 10.5 percentage points to a Casualty and Specialty combined ratio of 110.6%.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "Casualty and Specialty combined ratio of 110.6% and adjusted combined ratio of 109.5%, which included a 10.5 percentage point impact from the 2026 Large Loss Events, primarily due to the Middle East War and the Ras Laffan Explosion."
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "inferred from the gap between amortized cost and fair value; the cause of the losses is only partly stated in the release",
+    "claim": "Will the Q3 fixed-maturity mark-to-market losses reverse or persist? Fair value of fixed maturities is below amortized cost, and the reported weighted average yield to maturity rose to 5.8%.",
+    "facts": [
+     "P7",
+     "F1"
+    ],
+    "quotes": [
+     "Mark-to-market losses of $879.8 million, primarily driven by $899.6 million of losses from fixed maturity-related investments."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred; the packet shows the decline but not the stated drivers",
+    "claim": "Is the fall in nine-month gross premiums written a deliberate underwriting choice or a softening market cycle? Premiums written dropped against the prior-year nine months.",
+    "facts": [
+     "F2",
+     "P2"
+    ],
+    "quotes": [
+     "However, rates recently have, and may in the future, decrease in certain lines of business."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred from cash flow and fee data; the evidence does not say why redemptions occurred",
+    "claim": "Will third-party capital in the managed joint ventures and funds keep being redeemed, and what would that do to fee income? Redemptions far exceeded subscriptions in the nine months, and Q3 fee income was lower than a year earlier.",
+    "facts": [
+     "F3",
+     "P7",
+     "P2",
+     "F1"
+    ],
+    "quotes": [
+     "Our third-party capital providers may, subject to restrictions, redeem their interests in our joint ventures and managed funds or we may be unable to attract and raise additional third-party capital for our existing or potential new joint ventures and managed funds."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated for repurchase amounts through October 23, 2026; later pace is not in the packet",
+    "claim": "How much will the company repurchase through year-end, and how does that interact with its liquidity? Cash fell and repurchases ran above $1 billion in the nine months.",
+    "facts": [
+     "F3",
+     "P7",
+     "F1"
+    ],
+    "quotes": [
+     "repurchased an additional $143.8 million of common shares from October 1, 2026 to October 23, 2026."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "inferred from the segment tables and the stated reserving uncertainty; the evidence does not explain the adverse movement",
+    "claim": "Are Casualty and Specialty reserves adequate? Nine-month prior-year development there turned adverse while the current accident year ratio stayed high.",
+    "facts": [
+     "P7",
+     "P3",
+     "P2"
+    ],
+    "quotes": [
+     "However, there is no assurance that this favorable development on prior accident years net claims and claim expenses will occur in future periods."
+    ],
+    "support": "supported"
+   }
+  ]
+ },
+ "ticker": "RNR",
+ "under_review": null,
+ "upside": 0.7542443975559825,
+ "valuation": null,
+ "value_base": 568.4468315132158,
+ "value_bear": 419.9906191785276,
+ "value_bull": 944.8081567651121,
+ "value_per_filed_share": {
+  "base": 568.4468315132158,
+  "bear": 419.9906191785276,
+  "bull": 944.8081567651121
+ },
+ "valued": true,
+ "verdict": "BUY",
+ "verdict_depends_on_rate": null,
+ "verdict_reason": "expected return +26.2 points a year against the required return over 3 years"
+}
