@@ -1,18 +1,18 @@
 {
- "alpha_pts": 20.82354346692348,
+ "alpha_pts": 20.49036709990861,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-11-05T19:11:34.000Z",
   "accepted_utc": "2026-11-06T00:11:34Z",
   "accession": "0001193125-26-449402",
-  "decision_time": "2026-12-22T18:58:00Z",
+  "decision_time": "2026-12-23T00:43:53Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
  "claims": 58,
  "claims_supported": 57,
- "date": "2026-12-22T18:58:00Z",
+ "date": "2026-12-23T00:43:53Z",
  "decided": {
   "flags": [
    "run 1000: quotes_verified: 13 of 13",
@@ -21,17 +21,55 @@
    "run 3000: shares_at_the_interim: 32,680,000 to 30,391,612, 392,314,000 paid for it since the base year"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "roe 0.2839, growth 0.0375, r 0.0821, F 10",
+  "old_defaults_inputs": "roe 0.2839, growth 0.0375, r 0.0825, F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 0.5616265131994391,
+    "beta_se": 0.03827783180589432,
+    "beta_used": 0.5661862469616226,
+    "beta_used_unclamped": 0.5661862469616226,
+    "days": 1260,
+    "first_day": "2021-12-13",
+    "last_day": "2026-12-18",
+    "sector_loading": 0.8773900000000001,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "PRI",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9855596547644425,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.08249605884529768,
+   "loading_adjusted": 0.8773900000000001,
+   "rf": 0.0502,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.10246055048831064,
+   "ke_low": 0.06253156720228471,
+   "values_high": {
+    "base": 299.9922585380474,
+    "bear": 226.14477494056186,
+    "bull": 415.80380762159416
+   },
+   "values_low": {
+    "base": 662.2380506980944,
+    "bear": 398.3211723493092,
+    "bull": 1235.701745633205
+   }
+  },
   "route": "financial",
-  "run_gap": 0.04326204863068546,
+  "run_gap": 0.04300072319786852,
   "runs": {
    "1000": {
     "confidence": "medium",
     "diagnostics": {
-     "equity_value": 11940098844.529259,
-     "implied_pb": 5.052223827167961,
+     "equity_value": 11851153190.901827,
+     "implied_pb": 5.015973346201426,
      "seam_ratio": 1.0176399999999999,
-     "tv_share": 0.4607662903291407
+     "tv_share": 0.45814035675604325
     },
     "flags": [
      "quotes_verified: 13 of 13",
@@ -56,7 +94,7 @@
      ],
      "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "roe 0.2839, growth 0.0375, r 0.0821, F 10",
+    "old_defaults_inputs": "roe 0.2839, growth 0.0375, r 0.0825, F 10",
     "prior_read_claims": {
      "dropped_unsupported": 1,
      "kept": 57
@@ -74,6 +112,44 @@
       0.02,
       0.04
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.5616265131994391,
+      "beta_se": 0.03827783180589432,
+      "beta_used": 0.5661862469616226,
+      "beta_used_unclamped": 0.5661862469616226,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.8773900000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "PRI",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9855596547644425,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.08249605884529768,
+     "loading_adjusted": 0.8773900000000001,
+     "rf": 0.0502,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.10246055048831064,
+     "ke_low": 0.06253156720228471,
+     "values_high": {
+      "base": 295.3486889276162,
+      "bear": 224.37498941939256,
+      "bull": 406.5688369756819
+     },
+     "values_low": {
+      "base": 643.3253049223895,
+      "bear": 390.75688664695423,
+      "bull": 1191.8308016084663
+     }
     },
     "reasons": {
      "book_growth": {
@@ -208,20 +284,20 @@
      "roe_position": "ROE is very high (about 31-33%) because Primerica is mainly a distribution and fee business. It cedes most mortality risk to reinsurers, so little capital is tied up, and it pays out most of its earnings. Reported ROE is also flattered by buybacks that keep the equity base small. The 2021 and 2022 swings in the record reflect equity restructuring and AOCI effects. In 2026 GAAP equity jumped from AOCI, mainly the discount-rate effect on policy liabilities, which will dilute GAAP ROE and may reverse.",
      "why": "Primerica Life's statutory RBC ratio is about 445%, and nine-month buybacks plus dividends were about 505 million against net income of 601.5 million, so capital is not the limit on payouts. Book equity grows slowly because most earnings are returned. The 2026 GAAP equity increase is mostly a volatile AOCI item, not retained earnings, and could unwind if rates fall. Term Life profit is softening as the sales force shrinks, but ISP growth offsets it, so ROE should stay far above the cost of equity and drift down modestly."
     },
-    "value_at_old_defaults": 462.4606651610964,
+    "value_at_old_defaults": 458.46716167322114,
     "values": {
-     "base": 406.6004910604206,
-     "bear": 283.7428078356202,
-     "bull": 619.5221098135183
+     "base": 403.6830701649113,
+     "bear": 282.2919841249498,
+     "bull": 613.4844961708468
     }
    },
    "3000": {
     "confidence": "medium",
     "diagnostics": {
-     "equity_value": 12446045976.777464,
-     "implied_pb": 5.2756257934364585,
+     "equity_value": 12350080858.677288,
+     "implied_pb": 5.236403148076823,
      "seam_ratio": 1.0359130434782597,
-     "tv_share": 0.4817778237600485
+     "tv_share": 0.47915822394170965
     },
     "flags": [
      "quotes_verified: 8 of 8",
@@ -246,7 +322,7 @@
      ],
      "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "roe 0.2839, growth 0.0375, r 0.0821, F 10",
+    "old_defaults_inputs": "roe 0.2839, growth 0.0375, r 0.0825, F 10",
     "prior_read_claims": {
      "dropped_unsupported": 1,
      "kept": 57
@@ -264,6 +340,44 @@
       0.02,
       0.04
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.5616265131994391,
+      "beta_se": 0.03827783180589432,
+      "beta_used": 0.5661862469616226,
+      "beta_used_unclamped": 0.5661862469616226,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.8773900000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "PRI",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9855596547644425,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.08249605884529768,
+     "loading_adjusted": 0.8773900000000001,
+     "rf": 0.0502,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.10246055048831064,
+     "ke_low": 0.06253156720228471,
+     "values_high": {
+      "base": 304.6358281484786,
+      "bear": 227.91456046173116,
+      "bull": 425.0387782675064
+     },
+     "values_low": {
+      "base": 681.1507964737992,
+      "bear": 405.88545805166416,
+      "bull": 1279.5726896579438
+     }
     },
     "reasons": {
      "book_growth": {
@@ -378,20 +492,20 @@
      "roe_position": "Return on equity is very high (about 31-33%) because Primerica is mostly a fee-like distribution business. It reinsures most mortality risk, pays its sales force on commission, and pays out most of its earnings, so equity stays small. Year 1 is flattered by earnings on a base that excludes the large 2026 rise in accumulated other comprehensive income (AOCI); that rise raises equity and should pull the ratio down slightly from year 2. Term Life profit is slipping while Investment and Savings Products profit grows.",
      "why": "Primerica Life's statutory risk-based capital ratio is about 445%, ratings are stable, and the company returned most of its earnings through buybacks and dividends, so payout is a choice and not a constraint. Base-year ROE of 0.3325 sits at the top of the company's 2022-2025 range (0.2277-0.5101) but is close to the current run rate. Equity grows slowly because most income is distributed, apart from AOCI swings that could reverse if rates fall."
     },
-    "value_at_old_defaults": 462.4606651610964,
+    "value_at_old_defaults": 458.46716167322114,
     "values": {
-     "base": 424.5797715309679,
-     "bear": 291.163741436918,
-     "bull": 656.0855195503331
+     "base": 421.4231523055571,
+     "bear": 289.61076870174776,
+     "bull": 649.5182725281079
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": 462.4606651610964,
-  "value_at_old_defaults_quoted": 462.4606651610964,
-  "version": "decided.fin.v4 2026-12-23 audit"
+  "value_at_old_defaults": 458.46716167322114,
+  "value_at_old_defaults_quoted": 458.46716167322114,
+  "version": "decided.fin.v5 2026-12-23 audit"
  },
- "equity_value": 12630454021.367798,
+ "equity_value": 12538154086.05408,
  "family": "financial",
  "far_from_price": false,
  "filed_shares": 30391612.0,
@@ -400,7 +514,7 @@
   "The Senior Health business (e-TeleQuote) was disposed of and is reported in discontinued operations."
  ],
  "in_code_book": false,
- "ke": 0.08209605884529768,
+ "ke": 0.08249605884529768,
  "market_cap_at_publish": 7859165895,
  "model": "claude-sonnet-5-5",
  "news": [
@@ -473,7 +587,10 @@
  "pending_offer": null,
  "price_at_publish": 258.98,
  "qwen_book": null,
- "rate_band_verdicts": null,
+ "rate_band_verdicts": {
+  "high": "BUY",
+  "low": "BUY"
+ },
  "reading": {
   "date": "2026-11-20T10:09:33Z",
   "model": "gemini-4-hydrogen-high via agy",
@@ -483,10 +600,10 @@
  "release_truncated": [
   "0001193125-26-447427"
  ],
- "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
+ "screener_commit": "5cb6ea88450c7289b0cbd47c4435228fbb2aa450",
  "seed_base": {
-  "1000": 406.6004910604206,
-  "3000": 424.5797715309679
+  "1000": 403.6830701649113,
+  "3000": 421.4231523055571
  },
  "seeds_agree": true,
  "share_unit_note": null,
@@ -1178,18 +1295,18 @@
  },
  "ticker": "PRI",
  "under_review": null,
- "upside": 0.6070985382053444,
+ "upside": 0.5953542975891182,
  "valuation": null,
- "value_base": 415.5901312956943,
- "value_bear": 287.4532746362691,
- "value_bull": 637.8038146819257,
+ "value_base": 412.5531112352342,
+ "value_bear": 285.9513764133488,
+ "value_bull": 631.5013843494773,
  "value_per_filed_share": {
-  "base": 415.5901312956943,
-  "bear": 287.4532746362691,
-  "bull": 637.8038146819257
+  "base": 412.5531112352342,
+  "bear": 285.9513764133488,
+  "bull": 631.5013843494773
  },
  "valued": true,
  "verdict": "BUY",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return +20.8 points a year against the required return over 3 years"
+ "verdict_depends_on_rate": false,
+ "verdict_reason": "expected return +20.5 points a year against the required return over 3 years"
 }
