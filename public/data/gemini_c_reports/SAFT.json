@@ -1,42 +1,80 @@
 {
- "alpha_pts": -8.474006996918215,
+ "alpha_pts": -8.751489444768962,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-11-06T19:42:47.000Z",
   "accepted_utc": "2026-11-07T00:42:47Z",
   "accession": "0001172052-26-000032",
-  "decision_time": "2026-12-22T22:10:04Z",
+  "decision_time": "2026-12-23T00:44:23Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
  "claims": 66,
  "claims_supported": 64,
- "date": "2026-12-22T22:10:04Z",
+ "date": "2026-12-23T00:44:23Z",
  "decided": {
   "flags": [
    "run 1000: base_year_not_representative",
-   "run 1000: quotes_verified: 13 of 14",
+   "run 1000: quotes_verified: 12 of 14",
    "run 3000: base_year_not_representative",
    "run 3000: confidence_low",
    "run 3000: quotes_verified: 11 of 11"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "roe 0.0879, growth 0.0375, r 0.0783, F 10",
+  "old_defaults_inputs": "roe 0.0879, growth 0.0375, r 0.0787, F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 0.12605707837173538,
+    "beta_se": 0.0326174951110667,
+    "beta_used": 0.5,
+    "beta_used_unclamped": 0.13396636971431827,
+    "days": 1260,
+    "first_day": "2021-12-13",
+    "last_day": "2026-12-18",
+    "sector_loading": 0.8773900000000001,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "SAFT",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9894729871207532,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.07872070234716139,
+   "loading_adjusted": 0.8773900000000001,
+   "rf": 0.0502,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.09868519399017435,
+   "ke_low": 0.05875621070414842,
+   "values_high": {
+    "base": 55.981726256556854,
+    "bear": 51.63152697545661,
+    "bull": 65.16958069494314
+   },
+   "values_low": {
+    "base": 129.9420239848431,
+    "bear": 92.18857389983017,
+    "bull": 221.51682131265738
+   }
+  },
   "route": "financial",
-  "run_gap": 0.030647398120230658,
+  "run_gap": 0.03058759937524736,
   "runs": {
    "1000": {
     "confidence": "medium",
     "diagnostics": {
-     "equity_value": 1140772818.662557,
-     "implied_pb": 1.315471557931461,
+     "equity_value": 1131686980.238769,
+     "implied_pb": 1.3052894918030782,
      "seam_ratio": 1.0349999999999975,
-     "tv_share": 0.4877189797139791
+     "tv_share": 0.484893255133427
     },
     "flags": [
      "base_year_not_representative",
-     "quotes_verified: 13 of 14"
+     "quotes_verified: 12 of 14"
     ],
     "inputs": {
      "book_growth": [
@@ -57,7 +95,7 @@
      ],
      "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "roe 0.0879, growth 0.0375, r 0.0783, F 10",
+    "old_defaults_inputs": "roe 0.0879, growth 0.0375, r 0.0787, F 10",
     "prior_read_claims": {
      "dropped_unsupported": 2,
      "kept": 64
@@ -75,6 +113,44 @@
       0.02,
       0.04
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.12605707837173538,
+      "beta_se": 0.0326174951110667,
+      "beta_used": 0.5,
+      "beta_used_unclamped": 0.13396636971431827,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.8773900000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "SAFT",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9894729871207532,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.07872070234716139,
+     "loading_adjusted": 0.8773900000000001,
+     "rf": 0.0502,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.09868519399017435,
+     "ke_low": 0.05875621070414842,
+     "values_high": {
+      "base": 56.76133900655068,
+      "bear": 52.69534432474737,
+      "bull": 65.94681962888981
+     },
+     "values_low": {
+      "base": 132.13898394230907,
+      "bear": 93.23495702089166,
+      "bull": 225.81472883958224
+     }
     },
     "reasons": {
      "book_growth": {
@@ -148,10 +224,6 @@
      "terminal_growth": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Cost of equity r 0.0783; long-run nominal growth anchor g_anchor 0.0375."
-       },
-       {
         "id": "P5",
         "quote": "Direct written premiums for the nine months ended September 30, 2026 decreased by $17.7 million, or 1.8%"
        }
@@ -209,20 +281,20 @@
      "roe_position": "2025 return on opening equity of 0.1198 was the best of the recent record, helped by a 99.0% combined ratio, $17.98M of realized gains and favorable reserve development. 2026 is lower: two severe Q1 winter storms pushed the nine-month combined ratio to 101.7%, and nine-month net income was $50.2M against $79.1M. Q3 recovered, with a 96.3% combined ratio and record net investment income. The record runs from 0.0232 in 2023, a bad underwriting year, to 0.1477 in 2021, so the return swings with underwriting and catastrophe results rather than with a stable franchise margin.",
      "why": "Regulatory capital does not appear to be the binding limit. Liabilities are mostly insurance reserves, debt is only $50M, and the company pays out roughly 60-70% of earnings as dividends, so retained earnings, not capital rules, set book growth. Massachusetts insurance law caps subsidiary dividends, but the packet gives no figure for that capacity. The pending cash takeover by Mapfre (all-cash, $105 per share) means a standalone forecast may never be realised, but the inputs are set for the standalone business."
     },
-    "value_at_old_defaults": 76.83230330925204,
+    "value_at_old_defaults": 76.09657707646548,
     "values": {
-     "base": 79.60663211260535,
-     "bear": 66.69203838831129,
-     "bull": 105.30213932268325
+     "base": 78.99045764076578,
+     "bear": 66.34281342732929,
+     "bull": 104.14264640664706
     }
    },
    "3000": {
     "confidence": "low",
     "diagnostics": {
-     "equity_value": 1107853841.214919,
-     "implied_pb": 1.275764240364575,
+     "equity_value": 1099104133.3409612,
+     "implied_pb": 1.265965237034383,
      "seam_ratio": 1.029999999999998,
-     "tv_share": 0.5290895104400429
+     "tv_share": 0.5263790069174907
     },
     "flags": [
      "base_year_not_representative",
@@ -248,7 +320,7 @@
      ],
      "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "roe 0.0879, growth 0.0375, r 0.0783, F 10",
+    "old_defaults_inputs": "roe 0.0879, growth 0.0375, r 0.0787, F 10",
     "prior_read_claims": {
      "dropped_unsupported": 2,
      "kept": 64
@@ -266,6 +338,44 @@
       0.02,
       0.04
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.12605707837173538,
+      "beta_se": 0.0326174951110667,
+      "beta_used": 0.5,
+      "beta_used_unclamped": 0.13396636971431827,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.8773900000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "SAFT",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9894729871207532,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.07872070234716139,
+     "loading_adjusted": 0.8773900000000001,
+     "rf": 0.0502,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.09868519399017435,
+     "ke_low": 0.05875621070414842,
+     "values_high": {
+      "base": 55.20211350656302,
+      "bear": 50.56770962616586,
+      "bull": 64.39234176099647
+     },
+     "values_low": {
+      "base": 127.74506402737711,
+      "bear": 91.14219077876871,
+      "bull": 217.2189137857325
+     }
     },
     "reasons": {
      "book_growth": {
@@ -392,20 +502,20 @@
      "roe_position": "The 2025 return of 11.98% is the top of a volatile six-year record and is flattered by a combined ratio of 99.0%, favorable prior-year reserve releases of about $33 million in the first nine months and realized investment gains. 2026 is weaker. Two severe Q1 winter storms pushed the nine-month combined ratio to 101.7% and nine-month net income fell to $50.2 million from $79.1 million. Q3 recovered to a 96.3% combined ratio. Net investment income is at a record, but written premiums are falling in a softer market. Year 1 should be roughly 8-9%, then recover to about 9-10% if weather is normal and reserve releases continue.",
      "why": "Debt is only $50 million, and the company pays out about 60-65% of earnings as dividends ($0.92 a quarter). Premiums are about 1.3x equity, so book growth is limited by the payout and the earnings level rather than by regulatory capital. The Massachusetts insurance law dividend limits and the Division's approval rights are real but their size is not given, so I treat capital as not binding. Book value also moves with unrealized bond marks (AOCI -$67.3 million at Sep 30, 2026) and with the pending Mapfre cash merger at $105 a share, which would end the standalone path."
     },
-    "value_at_old_defaults": 76.83230330925204,
+    "value_at_old_defaults": 76.09657707646548,
     "values": {
-     "base": 77.20371750554534,
-     "bear": 64.49789756549751,
-     "bull": 102.12594733353228
+     "base": 76.61072433250904,
+     "bear": 64.14855499718946,
+     "bull": 101.01652083917475
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": 76.83230330925204,
-  "value_at_old_defaults_quoted": 76.83230330925204,
-  "version": "decided.fin.v4 2026-12-23 audit"
+  "value_at_old_defaults": 76.09657707646548,
+  "value_at_old_defaults_quoted": 76.09657707646548,
+  "version": "decided.fin.v5 2026-12-23 audit"
  },
- "equity_value": 1156094103.2066672,
+ "equity_value": 1147179439.171842,
  "family": "financial",
  "far_from_price": false,
  "filed_shares": 14745125.0,
@@ -414,7 +524,7 @@
   "Severe winter weather events in the first quarter of 2026 raised losses and loss adjustment expenses for the nine months ended September 30, 2026, according to the company's earnings release."
  ],
  "in_code_book": false,
- "ke": 0.07832070234716138,
+ "ke": 0.07872070234716139,
  "market_cap_at_publish": 1529999874,
  "model": "claude-sonnet-5-5",
  "news": [],
@@ -425,18 +535,21 @@
  },
  "price_at_publish": 104.22,
  "qwen_book": null,
- "rate_band_verdicts": null,
+ "rate_band_verdicts": {
+  "high": "AVOID",
+  "low": "BUY"
+ },
  "reading": {
   "date": "2026-12-22T22:10:04Z",
   "model": "claude-sonnet-5-5 via the Claude Code command line",
-  "reused": false,
+  "reused": true,
   "run_dir": "cache/m3m_sonnet/runs/SAFT_20261222T221004Z_e2d17a6ff1a5_1"
  },
  "release_truncated": [],
- "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
+ "screener_commit": "5cb6ea88450c7289b0cbd47c4435228fbb2aa450",
  "seed_base": {
-  "1000": 79.60663211260535,
-  "3000": 77.20371750554534
+  "1000": 78.99045764076578,
+  "3000": 76.61072433250904
  },
  "seeds_agree": true,
  "share_unit_note": null,
@@ -1244,18 +1357,18 @@
  },
  "ticker": "SAFT",
  "under_review": null,
- "upside": -0.24438287685331717,
+ "upside": -0.2502094551336923,
  "valuation": null,
- "value_base": 78.40517480907535,
- "value_bear": 65.5949679769044,
- "value_bull": 103.71404332810776,
+ "value_base": 77.80059098663742,
+ "value_bear": 65.24568421225938,
+ "value_bull": 102.5795836229109,
  "value_per_filed_share": {
-  "base": 78.40517480907535,
-  "bear": 65.5949679769044,
-  "bull": 103.71404332810776
+  "base": 77.80059098663742,
+  "bear": 65.24568421225938,
+  "bull": 102.5795836229109
  },
  "valued": true,
  "verdict": "NO_CALL",
- "verdict_depends_on_rate": null,
- "verdict_reason": "an offer to acquire the company is announced and pending: the price follows the offer's terms, not the company's standalone value (on the value alone: AVOID, expected return -8.5 points a year against the required return over 3 years)"
+ "verdict_depends_on_rate": true,
+ "verdict_reason": "an offer to acquire the company is announced and pending: the price follows the offer's terms, not the company's standalone value (on the value alone: AVOID, expected return -8.8 points a year against the required return over 3 years)"
 }
