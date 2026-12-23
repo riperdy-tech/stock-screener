@@ -370,3 +370,15 @@ def test_a_refused_batch_writes_no_small_price_file(tmp_path, monkeypatch):
     rows = _rows()
     _, _, code, _ = _run(tmp_path, monkeypatch, rows, _bars(rows, "2026-11-09"), "2026-11-11T01:36:00")
     assert code == 4 and not (tmp_path / "prices.json").exists()
+
+
+@pytest.mark.parametrize("held, code", [("2026-11-10", 3), ("2026-11-09", None), ("2026-11-06", None)])
+def test_prices_never_go_back_to_an_older_session(tmp_path, monkeypatch, held, code):
+    """2026-12-23: the source had dropped its newest bar, so a later run wrote the day before's closes over the newer ones."""
+    rows = _rows()
+    (tmp_path / "prices.json").write_text(json.dumps({"asof": held, "prices": {}}), encoding="utf-8")
+    path, before, got, _ = _run(tmp_path, monkeypatch, rows, _bars(rows, "2026-11-09", ref_dates=["2026-11-06", "2026-11-09"]),
+                                "2026-11-11T03:15:00")
+    assert got == code
+    assert (path.read_bytes() == before) == (code == 3)
+    assert json.loads((tmp_path / "prices.json").read_text(encoding="utf-8"))["asof"] == (held if code else "2026-11-09")

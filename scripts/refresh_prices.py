@@ -231,6 +231,13 @@ def roll_monthly(metrics: dict, session: str, p_new: float, bars: list[tuple[str
     return "roll"
 
 
+def stored_session(prices_json: Path) -> str | None:
+    """The session of the prices already published (prices.json's stamp), or None when there is no such file."""
+    if not prices_json.exists():
+        return None
+    return json.loads(prices_json.read_text(encoding="utf-8")).get("asof")
+
+
 def _now() -> datetime:
     return datetime.now(timezone.utc)
 
@@ -257,6 +264,11 @@ def main():
         sys.exit(3)
     d_session = date.fromisoformat(session)
     print(f"session this run prices: {session} (last completed New York session)")
+    held = stored_session(path.parent / "prices.json")
+    if held and session < held:
+        # Yahoo sometimes drops the newest bar for some hours (2026-12-23 03:15 UTC: a later run put the 12-21 closes over the 12-22 ones).
+        print(f"ABORT: the stored prices are already of {held}, newer than {session} — stocks.json left untouched")
+        sys.exit(3)
 
     vols: dict[str, dict] = {}
     bars = fetch_bars(symbols, (d_session - timedelta(days=ADV_WINDOW_DAYS)).isoformat(),
