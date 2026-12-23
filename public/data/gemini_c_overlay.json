@@ -2,10 +2,10 @@
  "count": 296,
  "effort": "high",
  "fill_complete": false,
- "generated_at": "2026-12-23T00:49:41Z",
+ "generated_at": "2026-12-23T00:51:52Z",
  "list_covered": 155,
  "list_names": 159,
- "model": "claude-sonnet-5-5",
+ "model": "glm-5.3-flash",
  "note": "Gemini reading of SEC filings in the place of the local model; values per share from code using Gemini's choices, where both seeds agree. Paper only, not investment advice.",
  "schema": "gemini_c_site_v1",
  "tickers": {
@@ -15655,24 +15655,24 @@
    "verdict_reason": "packet refused: PacketRefused: ticker_not_in_factor_profiles: PGY has no profile in public/data/factor_scores_dual_door.json at 66e779f8d7bd30fc478bb9b79d2d6b9992536096"
   },
   "PLMR": {
-   "alpha_pts": 2.7017339488302983,
+   "alpha_pts": 8.000632934133916,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-11-06T02:55:43.000Z",
     "accepted_utc": "2026-11-06T07:55:43Z",
     "accession": "0001193125-26-450504",
-    "decision_time": "2026-12-22T22:21:22Z",
+    "decision_time": "2026-12-23T00:44:50Z",
     "form": "10-Q",
     "period": "2026-09-30"
    },
    "claims": 70,
    "claims_supported": 60,
-   "date": "2026-12-22T22:21:22Z",
+   "date": "2026-12-23T00:44:50Z",
    "decided": {
     "method": "decided.v1",
-    "version": "decided.fin.v4 2026-12-23 audit"
+    "version": "decided.fin.v5 2026-12-23 audit"
    },
-   "equity_value": 4475751472.281385,
+   "equity_value": 4883513900.370384,
    "family": "financial",
    "far_from_price": false,
    "filed_shares": 26982026.0,
@@ -15682,44 +15682,70 @@
     "In the Q3 2026 earnings release the company gave full-year 2026 adjusted net income guidance of $280 million to $285 million, including an estimate of $8 million to $12 million of catastrophe losses. The CEO describes this as the fourth increase to the range."
    ],
    "in_code_book": false,
-   "ke": 0.07832070234716138,
+   "ke": 0.07872070234716139,
    "market_cap_at_publish": 4510898583,
-   "model": "claude-sonnet-5-5",
+   "model": "glm-5.3-flash",
    "news_count": 3,
    "no_value_reason": null,
    "pending_offer": null,
    "price_at_publish": 171.55,
    "qwen_book": null,
-   "rate_band_verdicts": null,
+   "rate": {
+    "beta": {
+     "beta_own": 0.24312999971365684,
+     "beta_se": 0.05364579549625687,
+     "beta_used": 0.5,
+     "beta_used_unclamped": 0.2608725781163956,
+     "days": 1260,
+     "first_day": "2021-12-13",
+     "last_day": "2026-12-18",
+     "sector_loading": 0.8773900000000001,
+     "source": "own_vasicek",
+     "tau2": 0.1,
+     "ticker": "PLMR",
+     "version": "m3q.beta.v3",
+     "weight_own": 0.9720263324271928,
+     "why": null
+    },
+    "closure_erp": 0.057041404694322756,
+    "ke": 0.07872070234716139,
+    "loading_adjusted": 0.8773900000000001,
+    "rf": 0.0502,
+    "version": "m3q.coe.v4"
+   },
+   "rate_band_verdicts": {
+    "high": "AVOID",
+    "low": "BUY"
+   },
    "reading": {
     "date": "2026-12-22T22:21:22Z",
     "model": "claude-sonnet-5-5 via the Claude Code command line",
-    "reused": false,
+    "reused": true,
     "run_dir": "cache/m3m_sonnet/runs/PLMR_20261222T222122Z_5b4de467b363_1"
    },
    "release_truncated": [],
-   "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
+   "screener_commit": "5cb6ea88450c7289b0cbd47c4435228fbb2aa450",
    "seed_base": {
-    "1000": 168.06367126559505,
-    "3000": 163.6943273577392
+    "1000": 166.21631530288914,
+    "3000": 195.76642834804235
    },
-   "seeds_agree": true,
+   "seeds_agree": false,
    "share_unit_note": null,
    "source": "on request (method_changed)",
    "under_review": null,
-   "upside": -0.007791598518989473,
-   "value_base": 165.87899931166714,
-   "value_bear": 95.56756672761428,
-   "value_bull": 311.75577148839386,
+   "upside": 0.0826033462101412,
+   "value_base": 180.99137182546576,
+   "value_bear": 105.87366094199578,
+   "value_bull": 382.62943839051354,
    "value_per_filed_share": {
-    "base": 165.87899931166714,
-    "bear": 95.56756672761428,
-    "bull": 311.75577148839386
+    "base": 180.99137182546576,
+    "bear": 105.87366094199578,
+    "bull": 382.62943839051354
    },
    "valued": true,
    "verdict": "WATCH",
-   "verdict_depends_on_rate": null,
-   "verdict_reason": "expected return +2.7 points a year against the required return over 3 years (BUY needs 4 or more)"
+   "verdict_depends_on_rate": true,
+   "verdict_reason": "expected return +8.0 points a year against the required return over 3 years; the two runs do not both reach BUY"
   },
   "PMTS": {
    "alpha_pts": -6.0524291331679,

@@ -1,46 +1,84 @@
 {
- "alpha_pts": 2.7017339488302983,
+ "alpha_pts": 8.000632934133916,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-11-06T02:55:43.000Z",
   "accepted_utc": "2026-11-06T07:55:43Z",
   "accession": "0001193125-26-450504",
-  "decision_time": "2026-12-22T22:21:22Z",
+  "decision_time": "2026-12-23T00:44:50Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
  "claims": 70,
  "claims_supported": 60,
- "date": "2026-12-22T22:21:22Z",
+ "date": "2026-12-23T00:44:50Z",
  "decided": {
   "flags": [
+   "situation_unclear",
    "run 1000: base_year_not_representative",
    "run 1000: confidence_low",
-   "run 1000: quotes_verified: 10 of 10",
+   "run 1000: quotes_verified: 9 of 10",
    "run 1000: shares_at_the_interim: 27,485,250 to 26,982,026, 72,991,000 paid for it since the base year",
    "run 3000: base_year_not_representative",
-   "run 3000: confidence_low",
-   "run 3000: quotes_verified: 10 of 10",
+   "run 3000: quotes_verified: 19 of 19",
    "run 3000: shares_at_the_interim: 27,485,250 to 26,982,026, 72,991,000 paid for it since the base year"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "roe 0.2058, growth 0.0375, r 0.0783, F 10",
+  "old_defaults_inputs": "roe 0.2058, growth 0.0375, r 0.0787, F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 0.24312999971365684,
+    "beta_se": 0.05364579549625687,
+    "beta_used": 0.5,
+    "beta_used_unclamped": 0.2608725781163956,
+    "days": 1260,
+    "first_day": "2021-12-13",
+    "last_day": "2026-12-18",
+    "sector_loading": 0.8773900000000001,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "PLMR",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9720263324271928,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.07872070234716139,
+   "loading_adjusted": 0.8773900000000001,
+   "rf": 0.0502,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.09868519399017435,
+   "ke_low": 0.05875621070414842,
+   "values_high": {
+    "base": 114.49068978353579,
+    "bear": 77.89873793183509,
+    "bull": 202.45207403161737
+   },
+   "values_low": {
+    "base": 377.53562889197315,
+    "bear": 167.3952038881565,
+    "bull": 1313.0945992887666
+   }
+  },
   "route": "financial",
-  "run_gap": 0.026340548990450272,
+  "run_gap": 0.16326807597021298,
   "runs": {
    "1000": {
     "confidence": "low",
     "diagnostics": {
-     "equity_value": 4302962815.050654,
-     "implied_pb": 4.810498667868652,
+     "equity_value": 4254228976.910662,
+     "implied_pb": 4.757621663988187,
      "seam_ratio": 1.1244444444444441,
-     "tv_share": 0.6499055457555951
+     "tv_share": 0.6469506478331
     },
     "flags": [
      "base_year_not_representative",
      "confidence_low",
-     "quotes_verified: 10 of 10",
+     "quotes_verified: 9 of 10",
      "shares_at_the_interim: 27,485,250 to 26,982,026, 72,991,000 paid for it since the base year"
     ],
     "inputs": {
@@ -62,7 +100,7 @@
      ],
      "terminal_growth": 0.04
     },
-    "old_defaults_inputs": "roe 0.2058, growth 0.0375, r 0.0783, F 10",
+    "old_defaults_inputs": "roe 0.2058, growth 0.0375, r 0.0787, F 10",
     "prior_read_claims": {
      "dropped_unsupported": 10,
      "kept": 60
@@ -80,6 +118,44 @@
       0.03,
       0.045
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.24312999971365684,
+      "beta_se": 0.05364579549625687,
+      "beta_used": 0.5,
+      "beta_used_unclamped": 0.2608725781163956,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.8773900000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "PLMR",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9720263324271928,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.07872070234716139,
+     "loading_adjusted": 0.8773900000000001,
+     "rf": 0.0502,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.09868519399017435,
+     "ke_low": 0.05875621070414842,
+     "values_high": {
+      "base": 105.2960203190365,
+      "bear": 74.29491811746547,
+      "bull": 160.84859869671158
+     },
+     "values_low": {
+      "base": 359.74687556724365,
+      "bear": 165.49791287059597,
+      "bull": 785.5998128131869
+     }
     },
     "reasons": {
      "book_growth": {
@@ -115,10 +191,6 @@
        {
         "id": "P3",
         "quote": "Annualized return on equity | 23.6% | 19.6%"
-       },
-       {
-        "id": "REC",
-        "quote": "Cost of equity r 0.0783"
        }
       ],
       "quotes_given": 2,
@@ -202,113 +274,182 @@
      "roe_position": "Return on equity is high (27.0% in 2025, 26.6% annualized in Q3 2026) because a fast-growing specialty book is written with heavy reinsurance and few catastrophe losses (2025 catastrophe losses were -$728 thousand; 2026 nine-month $4.3 million). The attritional loss ratio is rising as Casualty, Crop and Surety grow: the Q3 loss ratio was 41.5% against 32.3%. Acquisition debt interest and intangible amortization now take a larger share of earnings. A catastrophe-light stretch and strong premium growth flatter the base year. I expect ROE to fade toward a still-above-cost level as margins normalize and catastrophe load returns.",
      "why": "Equity grew from $942.7M to $985.0M in nine months despite $63.8M of unrealized bond losses, buybacks of $73.0M and dividends of $11.8M, so payout is discretionary. Growth is partly funded by new term debt, and the A.M. Best rating and reinsurance availability act as softer limits. The packet does not give regulatory capital ratios or covenant levels, so I cannot say whether capital binds."
     },
-    "value_at_old_defaults": 151.49666361624034,
+    "value_at_old_defaults": 150.079259601598,
     "values": {
-     "base": 168.06367126559505,
-     "bear": 102.21255968906559,
-     "bull": 289.2293240646236
+     "base": 166.21631530288914,
+     "bear": 101.46546811869239,
+     "bull": 285.21636115042025
     }
    },
    "3000": {
-    "confidence": "low",
+    "confidence": "medium",
     "diagnostics": {
-     "equity_value": 4193428467.4582806,
-     "implied_pb": 4.685434619880648,
-     "seam_ratio": 1.1716666666666657,
-     "tv_share": 0.6539643417820639
+     "equity_value": 4994594152.800024,
+     "implied_pb": 5.60343669568789,
+     "seam_ratio": 1.255416666666663,
+     "tv_share": 0.6828008359868156
     },
     "flags": [
      "base_year_not_representative",
-     "confidence_low",
-     "quotes_verified: 10 of 10",
+     "quotes_verified: 19 of 19",
      "shares_at_the_interim: 27,485,250 to 26,982,026, 72,991,000 paid for it since the base year"
     ],
     "inputs": {
      "book_growth": [
       0.1,
       0.13,
-      0.13,
-      0.12,
-      0.11
+      0.14,
+      0.15,
+      0.15
      ],
-     "fade_years": 12,
-     "long_run_roe": 0.14,
+     "fade_years": 10,
+     "long_run_roe": 0.15,
      "roe": [
       0.24,
+      0.24,
+      0.23,
       0.22,
-      0.2,
-      0.185,
-      0.17
+      0.21
      ],
-     "terminal_growth": 0.04
+     "terminal_growth": 0.035
     },
-    "old_defaults_inputs": "roe 0.2058, growth 0.0375, r 0.0783, F 10",
+    "old_defaults_inputs": "roe 0.2058, growth 0.0375, r 0.0787, F 10",
     "prior_read_claims": {
      "dropped_unsupported": 10,
      "kept": 60
     },
     "ranges": {
      "book_growth_y3": [
-      0.07,
-      0.17
+      0.09,
+      0.19
      ],
      "long_run_roe": [
-      0.11,
-      0.17
+      0.12,
+      0.19
      ],
      "terminal_growth": [
-      0.03,
+      0.02,
       0.05
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.24312999971365684,
+      "beta_se": 0.05364579549625687,
+      "beta_used": 0.5,
+      "beta_used_unclamped": 0.2608725781163956,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.8773900000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "PLMR",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9720263324271928,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.07872070234716139,
+     "loading_adjusted": 0.8773900000000001,
+     "rf": 0.0502,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.09868519399017435,
+     "ke_low": 0.05875621070414842,
+     "values_high": {
+      "base": 123.68535924803507,
+      "bear": 81.5025577462047,
+      "bull": 244.05554936652314
+     },
+     "values_low": {
+      "base": 395.3243822167026,
+      "bear": 169.292494905717,
+      "bull": 1840.5893857643464
+     }
     },
     "reasons": {
      "book_growth": {
       "quotes": [
        {
+        "id": "P6",
+        "quote": "Stockholders\u2019 equity was $985.0 million at September 30, 2026, compared to $878.1 million at September 30, 2025."
+       },
+       {
         "id": "F3",
         "quote": "Repurchases of common stock | (72,991) | (37,277)"
        },
        {
-        "id": "F3",
-        "quote": "Dividends paid | (11,846) | 0"
+        "id": "F2",
+        "quote": "Net unrealized (losses) gains on securities available for sale | (51,107) | 9,541 | (63,760) | 22,753"
+       },
+       {
+        "id": "P3",
+        "quote": "Net earned premium ratio | 44.9% | 36.5%"
        },
        {
         "id": "F1",
-        "quote": "Accumulated other comprehensive loss | (66,266) | (2,506)"
+        "quote": "Reserve for losses and loss adjustment expenses | 1,104,974 | 688,231"
        }
       ],
-      "quotes_given": 3,
-      "why": "Equity rose only from $942.7M to $985.0M in nine months despite $160.9M of net income, because of $73.0M of buybacks, $11.8M of dividends and a wider AOCI loss. I expect year 1 at about 10%, then roughly 11-13% as earnings are partly retained and partly returned through buybacks and the dividend."
+      "quotes_given": 5,
+      "why": "Year 1 book growth is only ~0.10: equity reached $985.0M at September 30, 2026 from $942.7M at year-end 2025 because $73.0M of buybacks, $11.8M of dividends and a $63.8M nine-month unrealized-bond-loss swing absorbed most of the $160.9M of net income. I lift growth to 0.13-0.15 in years 2-5 as retention rises, because a 28-32% premium grower with a rising net earned premium ratio and reserves up to $1,105.0M from $688.2M must add surplus to protect its ratings; most of the ~24% ROE is retained and reinvested above the 7.87% cost of equity."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P1",
-        "quote": "Our current reinsurance program limits our pre-tax net loss from any single event to $20.0 million for earthquakes and $11.0 million for hurricanes"
+        "id": "P6",
+        "quote": "Gross written premiums increased by 28.4% to $767.0 million compared to $597.2 million in the third quarter of 2025"
+       },
+       {
+        "id": "P6",
+        "quote": "our 16th consecutive earnings beat and the fourth increase to our 2026 adjusted net income guidance range"
+       },
+       {
+        "id": "P2",
+        "quote": "There is intense competition for business in our industry, which may result in pricing pressure, reduced underwriting margins, or changes in market share"
        }
       ],
-      "quotes_given": 1,
-      "why": "The franchise has a 2nd/3rd place earthquake position and proprietary underwriting, which should delay the fade, but the diversification into casualty, crop and surety invites more competition. About twelve years is a middle estimate."
+      "quotes_given": 3,
+      "why": "Ten years: premium is still compounding at 28-32% and management has raised 2026 guidance four times, so excess returns should persist well past year 5; but specialty-cycle competition and catastrophe loss years argue they erode gradually rather than hold or collapse."
      },
      "long_run_roe": {
       "quotes": [
+       {
+        "id": "P1",
+        "quote": "for example, we have grown to become the 2nd largest earthquake insurer in California and the 3rd largest earthquake insurer in the United States."
+       },
+       {
+        "id": "P1",
+        "quote": "Our current reinsurance program limits our pre-tax net loss from any single event to $20.0 million for earthquakes and $11.0 million for hurricanes"
+       },
+       {
+        "id": "REC",
+        "quote": "Cost of equity r 0.0787; long-run nominal growth anchor g_anchor 0.0375."
+       },
+       {
+        "id": "F1",
+        "quote": "Goodwill and intangible assets, net | 228,426 | 61,054"
+       }
+      ],
+      "quotes_given": 4,
+      "why": "The franchise should earn well above the 7.87% cost of equity indefinitely \u2014 2nd largest earthquake insurer in California, granular automated pricing, and reinsurance capping single-event losses at $20.0M/$11.0M \u2014 so I fade slowly over ten years to 0.15 rather than toward the cost of equity. That sits above the 0.1261 historical floor and near half the 0.2058 median, reflecting competitive pressure on specialty margins and a goodwill-and-intangibles-heavy book ($228.4M vs $61.1M) that dilutes returns on total equity."
+     },
+     "roe": {
+      "quotes": [
+       {
+        "id": "REC",
+        "quote": "Base year (the last filed fiscal year): ended 2025-12-31; common equity at its end, which opens year 1, $942.7 million; income to common $197.1 million; return on opening common equity 0.2703."
+       },
        {
         "id": "REC",
         "quote": "Return on opening common equity over the years above: min 0.1261, p25 0.1324, median 0.2058, p75 0.2495, max 0.2703, last 0.2703."
        },
        {
-        "id": "P2",
-        "quote": "which may result in pricing pressure, reduced underwriting margins, or changes in market share"
-       }
-      ],
-      "quotes_given": 2,
-      "why": "The filed ROE history runs from 12.6% to 27.0%, with a median of 20.6%. The 2023-2025 returns came in a benign catastrophe period, and the company itself lists competition and catastrophe risk as threats to margins. With acquisition goodwill now in equity and debt-funded growth, I fade to a mid-teens return, well above the 7.8% cost of equity but below recent levels."
-     },
-     "roe": {
-      "quotes": [
-       {
         "id": "P6",
-        "quote": "Annualized return on equity | 22.3% | 23.4%"
+        "quote": "Annualized return on equity of 26.6% compared to 23.9% in the third quarter of 2025"
        },
        {
         "id": "P6",
@@ -316,87 +457,95 @@
        },
        {
         "id": "P6",
-        "quote": "Loss ratio | 41.5% | 32.3%"
+        "quote": "Total loss ratio of 41.5% compared to 32.3% in the third quarter of 2025"
        }
       ],
-      "quotes_given": 3,
-      "why": "Nine-month 2026 ROE is 22.3% and full-year GAAP net income of roughly $230M on $942.7M opening equity implies about 24%. The attritional loss ratio is rising, debt costs and intangible amortization add drag, and catastrophe losses are guided to only $8-12M, so I fade ROE toward a more normal level over the five years."
+      "quotes_given": 5,
+      "why": "Return on opening common equity climbed from 0.1261 to 0.2703 over 2021-2025 on specialty underwriting margins plus float income. Year 1 (2026) at 0.24 is anchored by reported results: $160.9M of nine-month GAAP net income plus a Q4 implied by the $280-285M adjusted guidance gives full-year GAAP ROE near 24% (Q3 annualized GAAP ROE 26.6%, versus 23.6% reported for 2025). I fade to 0.21 by year 5 because the attritional loss ratio is deteriorating, the new term loan now costs real interest, and acquisition amortization grows, while investment income on a larger portfolio only partly offsets."
      },
      "terminal_growth": {
       "quotes": [
        {
+        "id": "P1",
+        "quote": "We compete in the United States property and casualty market that represented over $1 trillion in total written premiums during 2024."
+       },
+       {
         "id": "REC",
-        "quote": "Cost of equity r 0.0783; long-run nominal growth anchor g_anchor 0.0375."
+        "quote": "Cost of equity r 0.0787; long-run nominal growth anchor g_anchor 0.0375."
        }
       ],
-      "quotes_given": 1,
-      "why": "A maturing specialty insurer should grow book equity roughly in line with long-run nominal growth, with a small premium for continued share gains in niche markets."
+      "quotes_given": 2,
+      "why": "Book equity cannot compound faster than nominal premium growth in a $1 trillion P&C market forever; 0.035 sits just under the supplied 0.0375 anchor and, at a 0.15 long-run ROE, implies roughly three-quarters of income paid out in the terminal state."
      }
     },
     "risks": [
      {
-      "bear_value": 0.1,
-      "input_hit": "long_run_roe",
-      "risk": "A severe catastrophe, reserve strengthening in casualty or surety, or sustained attritional loss inflation pushes ROE well below the fade path"
-     },
-     {
-      "bear_value": 0.16,
+      "bear_value": 0.17,
       "input_hit": "roe",
-      "risk": "Margin compression and the cost of acquisition debt in the near years, with full-year results missing guidance"
+      "risk": "Attritional loss-cost inflation and adverse development in the fast-growing Casualty and Crop lines compress the underwriting margin (Q3 loss ratio 41.5% vs 32.3%, with $4.0 million of unfavorable prior-year Crop development)"
      },
      {
-      "bear_value": 0.05,
+      "bear_value": 0.13,
+      "input_hit": "roe",
+      "risk": "A severe catastrophe year or reinsurer non-payment drives losses through the $20 million earthquake / $11 million hurricane retentions and forces costly reinsurance renewal"
+     },
+     {
+      "bear_value": 0.08,
       "input_hit": "book_growth",
-      "risk": "Further unrealized bond losses, continued buybacks, a rating downgrade or covenant strain slow book equity growth"
+      "risk": "Buybacks and dividends keep absorbing income while unrealized bond losses persist, or growth forces dilutive equity issuance, so book equity compounds well below plan"
+     },
+     {
+      "bear_value": 0.11,
+      "input_hit": "long_run_roe",
+      "risk": "A.M. Best downgrade tied to catastrophe losses or reserve inadequacy restricts writings, raises reinsurance cost and breaches credit covenants"
      }
     ],
     "route": "financial",
     "scenarios": {
      "bear": {
       "book_growth": [
-       0.04000000000000001,
-       0.07,
-       0.07,
-       0.06,
-       0.05
+       0.04999999999999999,
+       0.07999999999999999,
+       0.09,
+       0.09999999999999998,
+       0.09999999999999998
       ],
-      "long_run_roe": 0.11,
-      "terminal_growth": 0.03
+      "long_run_roe": 0.12,
+      "terminal_growth": 0.02
      },
      "bull": {
       "book_growth": [
-       0.14,
-       0.17,
-       0.17,
-       0.16,
-       0.15000000000000002
+       0.15,
+       0.18,
+       0.19,
+       0.19999999999999998,
+       0.19999999999999998
       ],
-      "long_run_roe": 0.17,
+      "long_run_roe": 0.19,
       "terminal_growth": 0.05
      }
     },
     "situation": {
      "base_year_representative": "no",
-     "capital_constrained": "unclear",
-     "capital_constrained_note": "unclear",
+     "capital_constrained": "yes",
      "institution": "insurer",
-     "roe_position": "Return on equity is high because Palomar retains a growing share of a profitable specialty book (combined ratio 76.9% in 2025 and 82.7% for nine months of 2026), and 2025 had almost no catastrophe losses (a net -$0.7M). 2026 ROE is slightly lower because attritional losses are rising with the casualty, crop and surety mix, interest and intangible amortization are higher after the debt-funded Gray Surety deal, and unrealized bond losses are dragging on book equity. Catastrophe load is still very light, so ROE is flattered relative to a normal cat year.",
-     "why": "The 2025 ROE of 27.0% came with near-zero catastrophe losses and a combined ratio of 76.9%, and the 2026 year to date already shows a margin drift, so it overstates a through-the-cycle level. Book equity grows slower than earnings because of buybacks, dividends and rate-driven AOCI losses. Reinsurance and A.M. Best ratings, rather than a stated regulatory limit in this packet, set how fast the book can grow, and the filings give no explicit regulatory capital ratio, so I can't call the constraint binding."
+     "roe_position": "Palomar is a specialty P&C insurer whose return on opening common equity rose from 0.1261 (2021) to 0.2703 (2025), earned from granular, heavily reinsured underwriting margins (2025 combined ratio 76.9%, catastrophe loss ratio -0.1% on favorable prior-year development) plus fast-growing investment income on a $1.8 billion cash-and-invested-asset base. The 2025 base year was flattered by near-zero catastrophe losses; 2026 GAAP profitability normalizes toward ~24% as attritional loss ratios rise (Q3 loss ratio 41.5% vs 32.3%), the Gray Surety acquisition adds interest expense and intangible amortization, and guidance embeds $8-12 million of catastrophe losses.",
+     "why": "Growth of 28-32% in gross premiums with a rising net earned premium ratio (36.5% to 44.9% in 2025, higher again in 2026) and reserves of $1,105.0M requires proportional surplus to keep the 'A' A.M. Best ratings that underpin distribution, reinsurance access and the new credit facilities; the filings tie a downgrade to covenant non-compliance. Palomar therefore retains most earnings rather than paying them out, so regulatory and rating capital anchors book growth to premium and reserve growth. Even so, 2026 book growth came in near 9-10% because buybacks, newly initiated dividends and a $63.8M unrealized-bond-loss swing absorbed most of nine-month net income."
     },
-    "value_at_old_defaults": 151.49666361624034,
+    "value_at_old_defaults": 150.079259601598,
     "values": {
-     "base": 163.6943273577392,
-     "bear": 88.92257376616297,
-     "bull": 334.2822189121641
+     "base": 195.76642834804235,
+     "bear": 110.28185376529918,
+     "bull": 480.0425156306069
     }
    }
   },
-  "situation_unclear": false,
-  "value_at_old_defaults": 151.49666361624034,
-  "value_at_old_defaults_quoted": 151.49666361624034,
-  "version": "decided.fin.v4 2026-12-23 audit"
+  "situation_unclear": true,
+  "value_at_old_defaults": 150.079259601598,
+  "value_at_old_defaults_quoted": 150.079259601598,
+  "version": "decided.fin.v5 2026-12-23 audit"
  },
- "equity_value": 4475751472.281385,
+ "equity_value": 4883513900.370384,
  "family": "financial",
  "far_from_price": false,
  "filed_shares": 26982026.0,
@@ -406,9 +555,9 @@
   "In the Q3 2026 earnings release the company gave full-year 2026 adjusted net income guidance of $280 million to $285 million, including an estimate of $8 million to $12 million of catastrophe losses. The CEO describes this as the fourth increase to the range."
  ],
  "in_code_book": false,
- "ke": 0.07832070234716138,
+ "ke": 0.07872070234716139,
  "market_cap_at_publish": 4510898583,
- "model": "claude-sonnet-5-5",
+ "model": "glm-5.3-flash",
  "news": [
   {
    "day": "2026-12-18",
@@ -466,20 +615,23 @@
  "pending_offer": null,
  "price_at_publish": 171.55,
  "qwen_book": null,
- "rate_band_verdicts": null,
+ "rate_band_verdicts": {
+  "high": "AVOID",
+  "low": "BUY"
+ },
  "reading": {
   "date": "2026-12-22T22:21:22Z",
   "model": "claude-sonnet-5-5 via the Claude Code command line",
-  "reused": false,
+  "reused": true,
   "run_dir": "cache/m3m_sonnet/runs/PLMR_20261222T222122Z_5b4de467b363_1"
  },
  "release_truncated": [],
- "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
+ "screener_commit": "5cb6ea88450c7289b0cbd47c4435228fbb2aa450",
  "seed_base": {
-  "1000": 168.06367126559505,
-  "3000": 163.6943273577392
+  "1000": 166.21631530288914,
+  "3000": 195.76642834804235
  },
- "seeds_agree": true,
+ "seeds_agree": false,
  "share_unit_note": null,
  "source": "on request (method_changed)",
  "tasks": {
@@ -1350,18 +1502,18 @@
  },
  "ticker": "PLMR",
  "under_review": null,
- "upside": -0.007791598518989473,
+ "upside": 0.0826033462101412,
  "valuation": null,
- "value_base": 165.87899931166714,
- "value_bear": 95.56756672761428,
- "value_bull": 311.75577148839386,
+ "value_base": 180.99137182546576,
+ "value_bear": 105.87366094199578,
+ "value_bull": 382.62943839051354,
  "value_per_filed_share": {
-  "base": 165.87899931166714,
-  "bear": 95.56756672761428,
-  "bull": 311.75577148839386
+  "base": 180.99137182546576,
+  "bear": 105.87366094199578,
+  "bull": 382.62943839051354
  },
  "valued": true,
  "verdict": "WATCH",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return +2.7 points a year against the required return over 3 years (BUY needs 4 or more)"
+ "verdict_depends_on_rate": true,
+ "verdict_reason": "expected return +8.0 points a year against the required return over 3 years; the two runs do not both reach BUY"
 }
