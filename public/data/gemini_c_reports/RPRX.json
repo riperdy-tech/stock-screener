@@ -1,41 +1,79 @@
 {
- "alpha_pts": -38.00307681053424,
+ "alpha_pts": -38.19492065601261,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-11-04T14:03:11.000Z",
   "accepted_utc": "2026-11-04T19:03:11Z",
   "accession": "0001802768-26-000028",
-  "decision_time": "2026-12-22T20:11:45Z",
+  "decision_time": "2026-12-23T00:41:30Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
  "claims": 116,
  "claims_supported": 102,
- "date": "2026-12-22T20:11:45Z",
+ "date": "2026-12-23T00:41:30Z",
  "decided": {
   "flags": [
    "situation_unclear",
-   "run 1000: quotes_verified: 19 of 19",
+   "run 1000: quotes_verified: 17 of 19",
    "run 1000: shares_scale_proven_eps_gap:-23%",
-   "run 3000: quotes_verified: 19 of 19",
+   "run 3000: quotes_verified: 18 of 19",
    "run 3000: shares_scale_proven_eps_gap:-23%"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "roe 0.1286, growth 0.0375, r 0.0783, F 10",
+  "old_defaults_inputs": "roe 0.1286, growth 0.0375, r 0.0787, F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 0.28386025576993473,
+    "beta_se": 0.036607337302072315,
+    "beta_used": 0.5,
+    "beta_used_unclamped": 0.28904211506378896,
+    "days": 1260,
+    "first_day": "2021-12-13",
+    "last_day": "2026-12-18",
+    "sector_loading": 0.6757200000000001,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "RPRX",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9867762397894796,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.07872070234716139,
+   "loading_adjusted": 0.6757200000000001,
+   "rf": 0.0502,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.09868519399017435,
+   "ke_low": 0.05875621070414842,
+   "values_high": {
+    "base": 12.361014559856516,
+    "bear": 11.275800611041483,
+    "bull": 16.09197328376063
+   },
+   "values_low": {
+    "base": 26.185709491113492,
+    "bear": 18.565448870002754,
+    "bull": 49.38916223662433
+   }
+  },
   "route": "financial",
-  "run_gap": 0.11362964260284794,
+  "run_gap": 0.11348953189684913,
   "runs": {
    "1000": {
     "confidence": "medium",
     "diagnostics": {
-     "equity_value": 9842315961.289993,
-     "implied_pb": 1.5521264791648597,
+     "equity_value": 9771375858.852215,
+     "implied_pb": 1.5412625558043214,
      "seam_ratio": 1.0085416666666667,
-     "tv_share": 0.494146279643799
+     "tv_share": 0.4916515103184153
     },
     "flags": [
-     "quotes_verified: 19 of 19",
+     "quotes_verified: 17 of 19",
      "shares_scale_proven_eps_gap:-23%"
     ],
     "inputs": {
@@ -57,7 +95,7 @@
      ],
      "terminal_growth": 0.025
     },
-    "old_defaults_inputs": "roe 0.1286, growth 0.0375, r 0.0783, F 10",
+    "old_defaults_inputs": "roe 0.1286, growth 0.0375, r 0.0787, F 10",
     "prior_read_claims": {
      "dropped_unsupported": 14,
      "kept": 102
@@ -75,6 +113,44 @@
       0.015,
       0.035
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.28386025576993473,
+      "beta_se": 0.036607337302072315,
+      "beta_used": 0.5,
+      "beta_used_unclamped": 0.28904211506378896,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.6757200000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "RPRX",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9867762397894796,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.07872070234716139,
+     "loading_adjusted": 0.6757200000000001,
+     "rf": 0.0502,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.09868519399017435,
+     "ke_low": 0.05875621070414842,
+     "values_high": {
+      "base": 13.027392146827932,
+      "bear": 11.411781763636586,
+      "bull": 17.20395549468029
+     },
+     "values_low": {
+      "base": 27.781630397306852,
+      "bear": 19.701290705228143,
+      "bull": 50.13681786120542
+     }
     },
     "reasons": {
      "book_growth": {
@@ -115,10 +191,6 @@
      },
      "long_run_roe": {
       "quotes": [
-       {
-        "id": "REC",
-        "quote": "Cost of equity r 0.0783; long-run nominal growth anchor g_anchor 0.0375. Growth of book equity adds value only where the return on equity is above r."
-       },
        {
         "id": "F2",
         "quote": "includes $105,146 and $73,353 of share-based compensation expense for the three months ended September 30, 2026 and 2025, respectively, and $334,794 and $165,099 for the nine months ended September 30, 2026 and 2025, respectively"
@@ -174,10 +246,6 @@
        {
         "id": "P1",
         "quote": "The estimated weighted average duration of our portfolio is approximately 13 years based on projected cumulative cash royalty receipts."
-       },
-       {
-        "id": "REC",
-        "quote": "Cost of equity r 0.0783; long-run nominal growth anchor g_anchor 0.0375. Growth of book equity adds value only where the return on equity is above r."
        }
       ],
       "quotes_given": 2,
@@ -238,23 +306,23 @@
      "roe_position": "The return on equity comes from effective-interest accretion on a $16.1 billion financial royalty portfolio, not from a credit cycle or reserve releases; GAAP income is whipsawed by non-cash provisions, impairments (2026: $150 million pelacarsen charge) and securities marks, with no income tax expense recorded. Structural positives: the Internalization removed the management fee and operating costs are guided to 5.5-6.0% of Portfolio Receipts. Structural drags: heavy share-based compensation inside G&A and rising interest expense on $8.8 billion of debt.",
      "why": "RPRX is a levered royalty aggregator, not a regulated bank or insurer, so nothing regulatory caps how fast its book can grow; book growth is a payout-policy choice funded by Portfolio Cash Flow, with credit-agreement covenants only a backstop. The base year's 0.1110 is a noisy anchor: 2025 mixed $295.8 million of provision income, a $452 million jump in R&D funding expense and internalization-inflated G&A of $573,481 thousand, and the five-year ROE band runs 0.0074 to 0.2016. I therefore anchor on the multi-year pattern and the 2026 run rate rather than any single year."
     },
-    "value_at_old_defaults": 26.606878751136062,
+    "value_at_old_defaults": 26.354943101075406,
     "values": {
-     "base": 17.810043303545687,
-     "bear": 14.387601559631735,
-     "bull": 26.334081681687934
+     "base": 17.685384038920745,
+     "bear": 14.314996728428902,
+     "bull": 26.07693888889494
     }
    },
    "3000": {
     "confidence": "medium",
     "diagnostics": {
-     "equity_value": 8838054988.86616,
-     "implied_pb": 1.3852404991927674,
+     "equity_value": 8775874634.49569,
+     "implied_pb": 1.3757380397388113,
      "seam_ratio": 1.0008823529411772,
-     "tv_share": 0.429839318133076
+     "tv_share": 0.42727801781363206
     },
     "flags": [
-     "quotes_verified: 19 of 19",
+     "quotes_verified: 18 of 19",
      "shares_scale_proven_eps_gap:-23%"
     ],
     "inputs": {
@@ -276,7 +344,7 @@
      ],
      "terminal_growth": 0.025
     },
-    "old_defaults_inputs": "roe 0.1286, growth 0.0375, r 0.0783, F 10",
+    "old_defaults_inputs": "roe 0.1286, growth 0.0375, r 0.0787, F 10",
     "prior_read_claims": {
      "dropped_unsupported": 14,
      "kept": 102
@@ -294,6 +362,44 @@
       0.0,
       0.0375
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.28386025576993473,
+      "beta_se": 0.036607337302072315,
+      "beta_used": 0.5,
+      "beta_used_unclamped": 0.28904211506378896,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.6757200000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "RPRX",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9867762397894796,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.07872070234716139,
+     "loading_adjusted": 0.6757200000000001,
+     "rf": 0.0502,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.09868519399017435,
+     "ke_low": 0.05875621070414842,
+     "values_high": {
+      "base": 11.6946369728851,
+      "bear": 11.139819458446377,
+      "bull": 14.979991072840972
+     },
+     "values_low": {
+      "base": 24.58978858492013,
+      "bear": 17.429607034777366,
+      "bull": 48.64150661204323
+     }
     },
     "reasons": {
      "book_growth": {
@@ -387,10 +493,6 @@
      "terminal_growth": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Cost of equity r 0.0783; long-run nominal growth anchor g_anchor 0.0375."
-       },
-       {
         "id": "P6",
         "quote": "In the third quarter of 2026, Royalty Pharma paid a quarterly dividend of $0.235 per share, equating to $135 million in dividends and distributions."
        },
@@ -457,20 +559,20 @@
      "roe_position": "Return on opening common equity was 0.1110 in the base year and I hold years 1-5 near that level: accretion income on a $16.1 billion financial royalty asset book, boosted by the internalization cutting operating costs from 8.9% toward 5.6% of Portfolio Receipts and by 10-11% guided Royalty Receipts growth, but damped by non-cash impairments (a $150 million pelacarsen charge in Q3 2026), generic erosion (Promacta (75)%) and rising interest expense on $8.8 billion of debt. Income tax expense is booked at zero, which flatters the level.",
      "why": "Royalty Pharma is not a lender or insurer: it holds royalties as financial assets at amortized cost under the effective interest method, so GAAP income and therefore ROE swing with sell-side consensus sales forecasts while cash receipts are steadier. 2025 combined $295.8 million of provision income with a $452.0 million R&D funding expense ramp and an internalization-year G&A spike, so the 0.1110 base ROE is level-representative but its composition is noisy. Credit-agreement covenants on leverage, coverage and Portfolio Cash Flow constrain how aggressively it can lever new deployment, and its distribution-heavy payout (quarterly dividend plus buybacks) limits how fast book equity itself can compound."
     },
-    "value_at_old_defaults": 26.606878751136062,
+    "value_at_old_defaults": 26.354943101075406,
     "values": {
-     "base": 15.895092060875776,
-     "bear": 13.586819448223368,
-     "bull": 23.814896347439035
+     "base": 15.786055061225973,
+     "bear": 13.530300474832273,
+     "bull": 23.560442798363418
     }
    }
   },
   "situation_unclear": true,
-  "value_at_old_defaults": 26.606878751136062,
-  "value_at_old_defaults_quoted": 26.606878751136062,
-  "version": "decided.fin.v4 2026-12-23 audit"
+  "value_at_old_defaults": 26.354943101075406,
+  "value_at_old_defaults_quoted": 26.354943101075406,
+  "version": "decided.fin.v5 2026-12-23 audit"
  },
- "equity_value": 9512516091.06226,
+ "equity_value": 9446560578.636658,
  "family": "financial",
  "far_from_price": true,
  "filed_shares": 564455000.0,
@@ -480,7 +582,7 @@
   "Royalty Pharma completed the Internalization on May 16, 2025 by acquiring all equity interests of RP Manager, and following the Internalization it no longer pays Management Fees."
  ],
  "in_code_book": false,
- "ke": 0.07832070234716138,
+ "ke": 0.07872070234716139,
  "market_cap_at_publish": 38518558011,
  "model": "glm-5.3-flash",
  "news": [],
@@ -488,18 +590,21 @@
  "pending_offer": null,
  "price_at_publish": 66.99,
  "qwen_book": null,
- "rate_band_verdicts": null,
+ "rate_band_verdicts": {
+  "high": "AVOID",
+  "low": "AVOID"
+ },
  "reading": {
   "date": "2026-12-22T20:11:45Z",
   "model": "glm-5.3-flash via the Z.ai API",
-  "reused": false,
+  "reused": true,
   "run_dir": "cache/m3m_glm/runs/RPRX_20261222T201145Z_3cc28a2da27e_1"
  },
  "release_truncated": [],
- "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
+ "screener_commit": "5cb6ea88450c7289b0cbd47c4435228fbb2aa450",
  "seed_base": {
-  "1000": 17.810043303545687,
-  "3000": 15.895092060875776
+  "1000": 17.685384038920745,
+  "3000": 15.786055061225973
  },
  "seeds_agree": false,
  "share_unit_note": null,
@@ -2057,18 +2162,18 @@
  },
  "ticker": "RPRX",
  "under_review": null,
- "upside": -0.7530407008396911,
+ "upside": -0.7547530056566775,
  "valuation": null,
- "value_base": 16.852567682210733,
- "value_bear": 13.987210503927551,
- "value_bull": 25.074489014563483,
+ "value_base": 16.73571955007336,
+ "value_bear": 13.922648601630588,
+ "value_bull": 24.818690843629177,
  "value_per_filed_share": {
-  "base": 16.852567682210733,
-  "bear": 13.987210503927551,
-  "bull": 25.074489014563483
+  "base": 16.73571955007336,
+  "bear": 13.922648601630588,
+  "bull": 24.818690843629177
  },
  "valued": true,
  "verdict": "AVOID",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return -38.0 points a year against the required return over 3 years"
+ "verdict_depends_on_rate": false,
+ "verdict_reason": "expected return -38.2 points a year against the required return over 3 years"
 }

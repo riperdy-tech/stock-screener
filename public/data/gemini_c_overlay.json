@@ -2,10 +2,10 @@
  "count": 296,
  "effort": "high",
  "fill_complete": false,
- "generated_at": "2026-12-23T00:41:38Z",
+ "generated_at": "2026-12-23T00:41:58Z",
  "list_covered": 155,
  "list_names": 159,
- "model": "glm-5.3-flash",
+ "model": "claude-sonnet-5-5",
  "note": "Gemini reading of SEC filings in the place of the local model; values per share from code using Gemini's choices, where both seeds agree. Paper only, not investment advice.",
  "schema": "gemini_c_site_v1",
  "tickers": {
@@ -17132,24 +17132,24 @@
    "verdict_reason": "an offer to acquire the company is announced and pending: the price follows the offer's terms, not the company's standalone value"
   },
   "RPRX": {
-   "alpha_pts": -38.00307681053424,
+   "alpha_pts": -38.19492065601261,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-11-04T14:03:11.000Z",
     "accepted_utc": "2026-11-04T19:03:11Z",
     "accession": "0001802768-26-000028",
-    "decision_time": "2026-12-22T20:11:45Z",
+    "decision_time": "2026-12-23T00:41:30Z",
     "form": "10-Q",
     "period": "2026-09-30"
    },
    "claims": 116,
    "claims_supported": 102,
-   "date": "2026-12-22T20:11:45Z",
+   "date": "2026-12-23T00:41:30Z",
    "decided": {
     "method": "decided.v1",
-    "version": "decided.fin.v4 2026-12-23 audit"
+    "version": "decided.fin.v5 2026-12-23 audit"
    },
-   "equity_value": 9512516091.06226,
+   "equity_value": 9446560578.636658,
    "family": "financial",
    "far_from_price": true,
    "filed_shares": 564455000.0,
@@ -17159,7 +17159,7 @@
     "Royalty Pharma completed the Internalization on May 16, 2025 by acquiring all equity interests of RP Manager, and following the Internalization it no longer pays Management Fees."
    ],
    "in_code_book": false,
-   "ke": 0.07832070234716138,
+   "ke": 0.07872070234716139,
    "market_cap_at_publish": 38518558011,
    "model": "glm-5.3-flash",
    "news_count": 0,
@@ -17167,36 +17167,62 @@
    "pending_offer": null,
    "price_at_publish": 66.99,
    "qwen_book": null,
-   "rate_band_verdicts": null,
+   "rate": {
+    "beta": {
+     "beta_own": 0.28386025576993473,
+     "beta_se": 0.036607337302072315,
+     "beta_used": 0.5,
+     "beta_used_unclamped": 0.28904211506378896,
+     "days": 1260,
+     "first_day": "2021-12-13",
+     "last_day": "2026-12-18",
+     "sector_loading": 0.6757200000000001,
+     "source": "own_vasicek",
+     "tau2": 0.1,
+     "ticker": "RPRX",
+     "version": "m3q.beta.v3",
+     "weight_own": 0.9867762397894796,
+     "why": null
+    },
+    "closure_erp": 0.057041404694322756,
+    "ke": 0.07872070234716139,
+    "loading_adjusted": 0.6757200000000001,
+    "rf": 0.0502,
+    "version": "m3q.coe.v4"
+   },
+   "rate_band_verdicts": {
+    "high": "AVOID",
+    "low": "AVOID"
+   },
    "reading": {
     "date": "2026-12-22T20:11:45Z",
     "model": "glm-5.3-flash via the Z.ai API",
-    "reused": false,
+    "reused": true,
     "run_dir": "cache/m3m_glm/runs/RPRX_20261222T201145Z_3cc28a2da27e_1"
    },
    "release_truncated": [],
-   "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
+   "screener_commit": "5cb6ea88450c7289b0cbd47c4435228fbb2aa450",
    "seed_base": {
-    "1000": 17.810043303545687,
-    "3000": 15.895092060875776
+    "1000": 17.685384038920745,
+    "3000": 15.786055061225973
    },
    "seeds_agree": false,
    "share_unit_note": null,
    "source": "on request (method_changed)",
    "under_review": null,
-   "upside": -0.7530407008396911,
-   "value_base": 16.852567682210733,
-   "value_bear": 13.987210503927551,
-   "value_bull": 25.074489014563483,
+   "upside": -0.7547530056566775,
+   "value_base": 16.73571955007336,
+   "value_bear": 13.922648601630588,
+   "value_bull": 24.818690843629177,
    "value_per_filed_share": {
-    "base": 16.852567682210733,
-    "bear": 13.987210503927551,
-    "bull": 25.074489014563483
+    "base": 16.73571955007336,
+    "bear": 13.922648601630588,
+    "bull": 24.818690843629177
    },
    "valued": true,
    "verdict": "AVOID",
-   "verdict_depends_on_rate": null,
-   "verdict_reason": "expected return -38.0 points a year against the required return over 3 years"
+   "verdict_depends_on_rate": false,
+   "verdict_reason": "expected return -38.2 points a year against the required return over 3 years"
   },
   "RRC": {
    "alpha_pts": 2.0879806542768664,
