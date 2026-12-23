@@ -1,31 +1,31 @@
 {
- "alpha_pts": -30.6339404529829,
+ "alpha_pts": -24.221072047858105,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-10-29T19:34:36.000Z",
   "accepted_utc": "2026-10-29T23:34:36Z",
   "accession": "0000876883-26-000033",
-  "decision_time": "2026-12-22T22:34:12Z",
+  "decision_time": "2026-12-23T05:09:49Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
  "claims": 113,
  "claims_supported": 99,
- "date": "2026-12-22T22:34:12Z",
+ "date": "2026-12-23T05:09:49Z",
  "decided": {
   "flags": [
    "run 1000: base_year_not_representative",
    "run 1000: confidence_low",
    "run 1000: shares_unreconciled_no_eps",
-   "run 1000: quotes_verified: 14 of 14",
+   "run 1000: quotes_verified: 16 of 16",
+   "run 1000: capital_event_read_differs_from_xbrl: acquisitions_paid xbrl 6,347,000, read 20,000,000",
    "run 1000: shares_issued_proceeds_not_filed_taken_as_0",
    "run 1000: special_distributions_not_filed_taken_as_0",
    "run 1000: disposals_received_not_filed_taken_as_0",
    "run 1000: shares_from_latest_interim",
-   "run 3000: confidence_low",
    "run 3000: shares_unreconciled_no_eps",
-   "run 3000: quotes_verified: 12 of 12",
+   "run 3000: quotes_verified: 21 of 22",
    "run 3000: acquisitions_paid_read_figure_failed_its_check_dropped",
    "run 3000: shares_issued_proceeds_not_filed_taken_as_0",
    "run 3000: special_distributions_not_filed_taken_as_0",
@@ -33,17 +33,17 @@
    "run 3000: shares_from_latest_interim"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "year 1 growth 0.0975 and margin 0.0300, margin 0.0507 (persist), growth 0.0375, terminal RONIC 0.0692 (equity return r 0.1037), F 10",
+  "old_defaults_inputs": "year 1 growth 0.0975 and margin 0.0300, margin 0.0507 (persist), growth 0.0375, terminal RONIC 0.0693 (equity return r 0.1041), F 10",
   "rate": {
    "beta": {
     "beta_own": 0.943483195067948,
     "beta_se": 0.055520631276518004,
-    "beta_used": 0.9447324725152376,
-    "beta_used_unclamped": 0.9447324725152376,
+    "beta_used": 0.9447525079365927,
+    "beta_used_unclamped": 0.9447525079365927,
     "days": 1260,
     "first_day": "2021-12-13",
     "last_day": "2026-12-18",
-    "sector_loading": 0.98526,
+    "sector_loading": 0.98593,
     "source": "own_vasicek",
     "tau2": 0.1,
     "ticker": "STGW",
@@ -52,44 +52,52 @@
     "why": null
    },
    "closure_erp": 0.057041404694322756,
-   "ke": 0.10368886729260982,
-   "loading_adjusted": 0.98526,
-   "rf": 0.0498,
-   "version": "m3q.coe.v4"
+   "ke": 0.10409001014118756,
+   "loading_adjusted": 0.98593,
+   "rf": 0.0502,
+   "version": "m3q.coe.v5"
   },
   "rate_band": {
    "half_width": 0.019964491643012963,
-   "ke_high": 0.12365335893562278,
-   "ke_low": 0.08372437564959685,
+   "ke_high": 0.12405450178420052,
+   "ke_low": 0.0841255184981746,
    "values_high": {
-    "base": 3.5906108466514333,
-    "bear": 3.0129302007925762,
-    "bull": 4.318100799659913
+    "base": 4.272916981996088,
+    "bear": 3.0359499264707086,
+    "bull": 6.292447475725183
    },
    "values_low": {
-    "base": 4.96632126343903,
-    "bear": 3.6883082653934958,
-    "bull": 6.709884563353135
+    "base": 6.064627784961205,
+    "bear": 3.5122688463008975,
+    "bull": 10.942533551064603
    }
   },
-  "run_gap": 0.06214291570980889,
+  "run_gap": 0.12418157784396601,
   "runs": {
    "1000": {
     "adjustments": {
      "capital_events": {
-      "excess_cash_after": 7474000.0,
+      "excess_cash_after": -6179000.0,
       "excess_cash_before": 104537000.0,
       "figures": {
        "acquisitions_paid": {
-        "accn": "0000876883-26-000033",
-        "amount": 6347000.0,
-        "end": "2026-09-30",
-        "filed": "2026-10-29",
-        "form": "10-Q",
-        "read_amount": 6347000.0,
-        "source": "xbrl",
-        "start": "2026-01-01",
-        "tag": "us-gaap:PaymentsToAcquireBusinessesNetOfCashAcquired"
+        "amount": 20000000.0,
+        "printed": 20,
+        "quotes": [
+         {
+          "id": "P4",
+          "quote": "for $50.0 million: $30.0 million in 3,442,043 shares of Class A Common Stock, par value $0.001 per share (the \u201cClass A Common Stock\u201d) and $20.0 million in cash, subject to post-closing adjustments"
+         },
+         {
+          "id": "F3",
+          "quote": "Acquisitions, net of cash acquired | (6,347) | (6,179)"
+         }
+        ],
+        "read_above_xbrl": true,
+        "scale": "millions",
+        "source": "read",
+        "xbrl_amount": 6347000.0,
+        "xbrl_tag": "us-gaap:PaymentsToAcquireBusinessesNetOfCashAcquired"
        },
        "buybacks_paid": {
         "accn": "0000876883-26-000033",
@@ -115,11 +123,13 @@
         "source": "none"
        }
       },
-      "flags": [],
-      "gross_events": 97063000.0,
+      "flags": [
+       "capital_event_read_differs_from_xbrl: acquisitions_paid xbrl 6,347,000, read 20,000,000"
+      ],
+      "gross_events": 110716000.0,
       "interim_end": "2026-09-30",
-      "market_cap": 2623557610.0,
-      "net_effect_on_excess_cash": -97063000.0,
+      "market_cap": 2660753388.0,
+      "net_effect_on_excess_cash": -110716000.0,
       "shares": {
        "after": 254296313.0,
        "before": 264523000.0,
@@ -127,11 +137,11 @@
        "dilution": 6323000.0,
        "dilution_source": "from_interim_quarter",
        "explained_range": [
-        -17148582.23062382,
-        -4287145.557655955
+        -16908853.681267474,
+        -4227213.420316868
        ],
        "interim": 247973313.0,
-       "price_used": 10.58,
+       "price_used": 10.73,
        "replaced": true,
        "source": "xbrl"
       },
@@ -153,7 +163,7 @@
      },
      "cash_interest_returned": 0.0,
      "cash_not_free": null,
-     "excess_cash_after": 7474000.0,
+     "excess_cash_after": -6179000.0,
      "excess_cash_before": 104537000.0,
      "k0_after": 96764471.17743826,
      "k0_before": 96764471.17743826,
@@ -168,8 +178,8 @@
        "flagged": false,
        "flips": false,
        "high": 12047440.005220883,
-       "impact_median_prior": 0.04667456803918171,
-       "impact_zero": 0.005557982777179628,
+       "impact_median_prior": 0.04818515909898023,
+       "impact_zero": 0.005737863158433012,
        "k_other0": -1973214.0967871547,
        "low": -85114280.41440001,
        "mad_prior": 29345299.6500208,
@@ -228,7 +238,7 @@
          }
         }
        },
-       "price": 10.58,
+       "price": 10.73,
        "same_sign": false,
        "short": false,
        "sign_changes": 4,
@@ -239,7 +249,7 @@
       },
       "unused_answer": null,
       "value_affine": true,
-      "value_slope": -3.510907276540021e-08
+      "value_slope": -3.544205044376802e-08
      },
      "nonop_taken_out": 0.0,
      "stamps": [
@@ -257,16 +267,17 @@
     "diagnostics": {
      "da_rule": "net_rollforward",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 979381858.0662618,
-     "seam_ratio": 0.9835774514736447,
-     "tv_share": 0.18912095498798093,
-     "wedge_rate_5": 0.001162742104474664
+     "equity_value": 1160667515.613926,
+     "seam_ratio": 0.9967311540921009,
+     "tv_share": 0.22589717994909944,
+     "wedge_rate_5": 0.0007748191719083756
     },
     "flags": [
      "base_year_not_representative",
      "confidence_low",
      "shares_unreconciled_no_eps",
-     "quotes_verified: 14 of 14",
+     "quotes_verified: 16 of 16",
+     "capital_event_read_differs_from_xbrl: acquisitions_paid xbrl 6,347,000, read 20,000,000",
      "shares_issued_proceeds_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
      "disposals_received_not_filed_taken_as_0",
@@ -275,40 +286,40 @@
     "inputs": {
      "capex_to_revenue": 0.04,
      "fade_years": 10,
-     "long_run_op_margin": 0.05,
+     "long_run_op_margin": 0.06,
      "op_margin": [
       0.043,
-      0.045,
       0.047,
-      0.048,
+      0.05,
+      0.053,
+      0.056
+     ],
+     "return_on_new_investment_long_run": 0.1,
+     "rev_growth": [
+      0.1,
+      0.04,
+      0.05,
+      0.05,
       0.05
      ],
-     "return_on_new_investment_long_run": 0.12,
-     "rev_growth": [
-      0.09,
-      0.05,
-      0.06,
-      0.05,
-      0.045
-     ],
-     "terminal_growth": 0.035
+     "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "year 1 growth 0.0975 and margin 0.0300, margin 0.0507 (persist), growth 0.0375, terminal RONIC 0.0692 (equity return r 0.1037), F 10",
+    "old_defaults_inputs": "year 1 growth 0.0975 and margin 0.0300, margin 0.0507 (persist), growth 0.0375, terminal RONIC 0.0693 (equity return r 0.1041), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 14,
      "kept": 99
     },
     "ranges": {
      "long_run_op_margin": [
-      0.042,
-      0.058
+      0.04,
+      0.08
      ],
      "rev_growth_y3": [
-      0.04,
-      0.075
+      0.02,
+      0.08
      ],
      "terminal_growth": [
-      0.025,
+      0.02,
       0.04
      ]
     },
@@ -316,12 +327,12 @@
      "beta": {
       "beta_own": 0.943483195067948,
       "beta_se": 0.055520631276518004,
-      "beta_used": 0.9447324725152376,
-      "beta_used_unclamped": 0.9447324725152376,
+      "beta_used": 0.9447525079365927,
+      "beta_used_unclamped": 0.9447525079365927,
       "days": 1260,
       "first_day": "2021-12-13",
       "last_day": "2026-12-18",
-      "sector_loading": 0.98526,
+      "sector_loading": 0.98593,
       "source": "own_vasicek",
       "tau2": 0.1,
       "ticker": "STGW",
@@ -330,24 +341,24 @@
       "why": null
      },
      "closure_erp": 0.057041404694322756,
-     "ke": 0.10368886729260982,
-     "loading_adjusted": 0.98526,
-     "rf": 0.0498,
-     "version": "m3q.coe.v4"
+     "ke": 0.10409001014118756,
+     "loading_adjusted": 0.98593,
+     "rf": 0.0502,
+     "version": "m3q.coe.v5"
     },
     "rate_band": {
      "half_width": 0.019964491643012963,
-     "ke_high": 0.12365335893562278,
-     "ke_low": 0.08372437564959685,
+     "ke_high": 0.12405450178420052,
+     "ke_low": 0.0841255184981746,
      "values_high": {
-      "base": 3.67984834043942,
-      "bear": 3.095309097045825,
-      "bull": 4.367259260869944
+      "base": 4.52250952274747,
+      "bear": 3.287924182966588,
+      "bull": 6.516953881895761
      },
      "values_low": {
-      "base": 5.176224186706983,
-      "bear": 3.8490153669015004,
-      "bull": 6.892299893845539
+      "base": 6.4862321883293825,
+      "bear": 3.8852534222366244,
+      "bull": 11.407816245330572
      }
     },
     "reasons": {
@@ -362,40 +373,36 @@
         "quote": "Capital expenditures | (27,405) | (26,338)"
        },
        {
-        "id": "REC",
-        "quote": "Pooled over those years: capital expenditure / revenue 0.0087"
+        "id": "F3",
+        "quote": "Right-of-use assets obtained in exchange for new operating lease liabilities | 13,163 | 33,322"
        }
       ],
       "quotes_given": 3,
-      "why": "The 2025 property-and-equipment ratio understates the spend, because capitalized software has grown fast. Nine-month 2026 capitalized software plus capex was about 4.5% of revenue, so I use 4%."
+      "why": "The AI pivot stepped spending up: nine-month 2026 capital expenditures of $27.4 million plus capitalized software of $75.9 million (vs $45.3 million a year earlier) plus $13.2 million of new right-of-use assets run at roughly 4%-5% of revenue, against a pooled 0.87% property-and-equipment ratio for 2021-2025; I hold 4% to cover the software build the growth strategy needs."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "P2",
-        "quote": "Our revenues are highly susceptible to declines as a result of unfavorable economic conditions."
+        "id": "P6",
+        "quote": "YTD enterprise technology products contracted to date of $59 million, more than double initial FY26 target;"
        }
       ],
       "quotes_given": 1,
-      "why": "Growth and margin are both cyclical and tied to client budgets, so a ten-year fade to the long-run rates is used rather than an abrupt change."
+      "why": "Ten years lets the software mix (Marketing Cloud was about 6% of nine-month 2026 net revenue) mature and lets even-year advocacy spikes average out before the terminal steady state; the enterprise-technology bookings are contracted but early-stage."
      },
      "long_run_op_margin": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "2024-12-31 | $2,841.2 million | 0.1243 | 0.0468"
-       },
-       {
-        "id": "REC",
-        "quote": "2025-12-31 | $2,909.0 million | 0.0239 | 0.0547"
+        "id": "P6",
+        "quote": "Software products, like our agentic Stagwell Machines, and the Digital Transformation segment are driving our business as we pivot from primarily marketing services to AI-powered marketing transformation."
        },
        {
         "id": "P6",
-        "quote": "YTD Adjusted EBITDA Margin of 18%"
+        "quote": "Q3 Adjusted EBITDA Margin of 22% on net revenue; YTD Adjusted EBITDA Margin of 18%;"
        }
       ],
-      "quotes_given": 3,
-      "why": "The base-year margin is above the five-year median, and the 2026 year-to-date margin is below it. Applying the base rate for an above-median margin in a cyclical business, I set the long-run margin near 5%."
+      "quotes_given": 2,
+      "why": "The CEO frames a pivot from services to AI-powered marketing transformation with software driving the business, and Q3's Marketing Cloud earned roughly a 44% Adjusted-EBITDA margin on its $56 million of net revenue, supporting a fade above the ~4.7% five-year median to 6%; but stock comp, serial-acquirer amortization, and the fact that GAAP margin has never durably held above ~6% outside the 2017 and 2020 outliers cap it there."
      },
      "op_margin": {
       "quotes": [
@@ -404,99 +411,106 @@
         "quote": "Operating Income (Loss), Total | 48,059 | 60,913 | 69,247 | 102,370"
        },
        {
-        "id": "P6",
-        "quote": "Raise Adjusted EBITDA to $490 million to $540 million"
+        "id": "P3",
+        "quote": "higher software license fees due to investments in automation and AI intended to improve workflow efficiency and support future margin expansion"
+       },
+       {
+        "id": "F3",
+        "quote": "Stock-based compensation | 61,735 | 44,143"
        }
       ],
-      "quotes_given": 2,
-      "why": "The GAAP margin runs near 3% for nine months, and the fourth quarter is seasonally stronger. The margin then rises gradually as the higher-margin software and Digital Transformation mix grows."
+      "quotes_given": 3,
+      "why": "Nine-month 2026 GAAP operating margin is 3.0% ($69.2 million operating income on $2,306.5 million revenue), and a seasonally big election-year Q4 (guidance implies roughly $147-197 million of Q4 Adjusted EBITDA against $343 million YTD) lifts the full year to ~4.3%; thereafter margin climbs toward 5.6% by year 5 on automation and a higher software mix, capped by stock-based compensation (9M 2026: $61.7 million vs $44.1 million) and acquisition amortization."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0692."
+        "quote": "Base year: return on tangible capital 1.0000; tax rate 0.3369; total debt $1,326.0 million; cash counted as excess $104.5 million; net debt (debt less that cash) $1,221.5 million."
        },
        {
         "id": "REC",
-        "quote": "Base year: return on tangible capital 1.0000; tax rate 0.3369"
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0693."
        }
       ],
       "quotes_given": 2,
-      "why": "I assume 12% on new capital, above the 6.9% threshold where growth adds no value. The reported base-year return on tangible capital of 1.0000 reflects a small tangible base and is not a reliable guide."
+      "why": "Tangible capital is negligible in this asset-light services model (the FILED RECORD prints base-year return on tangible capital of 1.0000) and capital spending is only ~4% of revenue, so incremental returns sit well above the 6.93% no-value hurdle; I take 10% rather than higher because acquisition returns are uneven, with goodwill of $1.60 billion against total equity of $710 million carrying impairment risk."
      },
      "rev_growth": {
       "quotes": [
        {
-        "id": "F2",
-        "quote": "Revenues | $ 816,027 | $ 742,998 | $ 2,306,477 | $ 2,101,556"
+        "id": "P6",
+        "quote": "Reiterate Total Net Revenue growth of 8% to 12%"
        },
        {
-        "id": "P4",
-        "quote": "client concentration increases during election years due to the cyclical nature of our advocacy services"
+        "id": "P3",
+        "quote": "primarily reflecting lower Advocacy revenue due to political seasonality following the 2024 presidential election cycle"
+       },
+       {
+        "id": "P6",
+        "quote": "Q3 The Marketing Cloud Net Revenue of $56 million, an organic increase of 108% versus the prior year period;"
        }
       ],
-      "quotes_given": 2,
-      "why": "Year 1 is set near the nine-month total revenue growth of about 9.8%. Year 2 is lower because 2027 is a non-election year, and year 3 picks up with the 2028 election cycle."
+      "quotes_given": 3,
+      "why": "Year 1 is 10% because 2026 revenue is up ~10% through nine months and management reiterated 8%-12% growth; year 2 drops to 4% for the post-midterm Advocacy reversal that produced a Communications organic decline in 2025; years 3-5 hold 5% as Marketing Cloud (+108% organic in Q3) and Digital Transformation (+23%) offset flat Media & Commerce and soft Marketing Services (-2.2% organic 9M)."
      },
      "terminal_growth": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "long-run nominal growth anchor g_anchor 0.0375"
+        "id": "P2",
+        "quote": "Advertising, marketing and communications expenditures are sensitive to global, national and regional macroeconomic conditions, including inflationary pressures, currency fluctuations, geopolitical uncertainty and elevated interest rates"
+       },
+       {
+        "id": "P3",
+        "quote": "For the year ended December 31, 2025, organic net revenue increased by $2.6 million, or 0.1%."
        }
       ],
-      "quotes_given": 1,
-      "why": "I anchor terminal growth near the company's long-run nominal growth anchor, adjusted down slightly for the cyclical advertising exposure."
+      "quotes_given": 2,
+      "why": "Marketing spend tracks the macro cycle and demand is explicitly macro-sensitive, while organic growth has oscillated between 0.1% (2025) and 7% (Q3 2026); 3% perpetual growth, just under the code's 0.0375 nominal anchor, reflects an ad market growing with nominal GDP plus a challenger still taking share."
      }
     },
     "risks": [
      {
-      "bear_value": 0.03,
-      "input_hit": "long_run_op_margin",
-      "risk": "GAAP margin stays near the 2026 nine-month run rate because amortization, stock-based compensation and deferred acquisition items keep absorbing operating income"
-     },
-     {
       "bear_value": 0.02,
       "input_hit": "rev_growth",
-      "risk": "A non-election 2027 Communications decline and falling Marketing Services revenue outweigh Digital Transformation and Marketing Cloud growth"
+      "risk": "Post-midterm Advocacy reversal repeats the 2025 pattern (Communications organic -16.5% that year), cutting 2027-2028 growth well below plan"
      },
      {
-      "bear_value": 0.0692,
-      "input_hit": "return_on_new_investment_long_run",
-      "risk": "AI and software products fail to earn above the cost of new investment"
+      "bear_value": 0.032,
+      "input_hit": "op_margin",
+      "risk": "GAAP margin stays pinned near the 9M-2026 run-rate of 3.0% because stock-based compensation, deferred acquisition consideration charges and AI/software investment outrun the Adjusted-EBITDA improvement"
      },
      {
-      "bear_value": 0.05,
-      "input_hit": "capex_to_revenue",
-      "risk": "Capitalized software spending keeps rising toward the 2026 pace"
+      "bear_value": 0.04,
+      "input_hit": "long_run_op_margin",
+      "risk": "Macro or ad-cycle downturn with $1.41 billion of debt at 2.7x net leverage forces both weaker growth and a permanently lower margin"
      },
      {
-      "bear_value": 0.025,
+      "bear_value": 0.015,
       "input_hit": "terminal_growth",
-      "risk": "Ad spending slows in a macro downturn and lowers long-run growth"
+      "risk": "AI/software products fail to convert the $59 million of contracted enterprise-technology bookings into durable revenue and the pivot stalls"
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.042,
+      "long_run_op_margin": 0.04,
       "rev_growth": [
        0.07,
-       0.030000000000000006,
-       0.04,
-       0.030000000000000006,
-       0.025
+       0.009999999999999998,
+       0.02,
+       0.02,
+       0.02
       ],
-      "terminal_growth": 0.025
+      "terminal_growth": 0.02
      },
      "bull": {
-      "long_run_op_margin": 0.058,
+      "long_run_op_margin": 0.08,
       "rev_growth": [
-       0.105,
-       0.065,
-       0.075,
-       0.065,
-       0.06
+       0.13,
+       0.07,
+       0.08,
+       0.08,
+       0.08
       ],
       "terminal_growth": 0.04
      }
@@ -505,21 +519,21 @@
      "base_year_representative": "no",
      "cyclical": "yes",
      "debt_level_representative": {
-      "answer": "unclear",
-      "why": "Long-term debt rose from 1,326,013 to 1,414,574 this year while leverage fell, so the debt level follows EBITDA growth and revolver use rather than a stated target."
+      "answer": "yes",
+      "why": "The CFO describes net leverage of 2.7x as the lowest-ever third-quarter ratio and the business routinely runs revolver-funded debt at this level, so base-year debt of $1,326.0 million is the going-forward structure."
      },
-     "margin_position": "The adjusted EBITDA margin is about 18% year to date, but the GAAP operating margin is about 3%. Amortization of acquired intangibles, stock-based compensation, deferred acquisition consideration and other items sit between the two measures.",
+     "margin_position": "Structurally thin and volatile GAAP operating margin: it ranged roughly 0.1%-9.4% over 2016-2025 and printed 5.47% in the base year (9M 2026: 3.0%), because staff-heavy marketing services leave slim spreads and operating income absorbs stock-based compensation, acquired-intangible amortization and swings in deferred acquisition consideration; Adjusted EBITDA ($421.9 million on $2,909.0 million of 2025 revenue) is the steadier management lens.",
      "tax_rate_representative": {
-      "answer": "unclear",
-      "why": "The filed base-year rate of 0.3369 sits between the company's 26.5% non-GAAP normalized rate and its GAAP rate, which was 265.3% for the nine months to September 2026."
+      "answer": "yes",
+      "why": "The company pays cash taxes ($17.2 million in the first nine months of 2026) and reports a normalized 26.5% non-GAAP effective rate, so the FILED RECORD's 0.3369 is a sustainable planning rate."
      },
-     "why": "The 2025 operating margin was 5.47%, but the nine-month 2026 operating margin fell to about 3.0% from about 4.9% a year earlier. Q3 2026 was about 5.9% against about 8.2% in Q3 2025. The base year overstates the margin the company is currently earning, although it sits above the 2021 to 2025 median of about 4.7%."
+     "why": "The 2025 margin sat near the five-year median, but 2025 growth was a political-cycle trough: organic net revenue rose only 0.1% as Advocacy fell after the 2024 election, while 2026 is an even-year peak tracking ~10% revenue growth with raised EBITDA guidance. The base year therefore understates near-term growth. Debt at ~2.7x net leverage and the AI/software pivot are structural features, not artifacts."
     },
-    "value_at_old_defaults": 4.662136665148158,
+    "value_at_old_defaults": 4.8695627781586595,
     "values": {
-     "base": 4.240354447250626,
-     "bear": 3.4044813415980157,
-     "bull": 5.260907341255233
+     "base": 5.2593258015089335,
+     "bear": 3.5422525372241727,
+     "bull": 8.203565886278245
     }
    },
    "3000": {
@@ -565,7 +579,7 @@
       "flags": [],
       "gross_events": 97063000.0,
       "interim_end": "2026-09-30",
-      "market_cap": 2623557610.0,
+      "market_cap": 2660753388.0,
       "net_effect_on_excess_cash": -97063000.0,
       "shares": {
        "after": 254296313.0,
@@ -574,11 +588,11 @@
        "dilution": 6323000.0,
        "dilution_source": "from_interim_quarter",
        "explained_range": [
-        -17148582.23062382,
-        -4287145.557655955
+        -16908853.681267474,
+        -4227213.420316868
        ],
        "interim": 247973313.0,
-       "price_used": 10.58,
+       "price_used": 10.73,
        "replaced": true,
        "source": "xbrl"
       },
@@ -616,8 +630,8 @@
        "flagged": false,
        "flips": false,
        "high": 12047440.005220883,
-       "impact_median_prior": 0.04667456803918171,
-       "impact_zero": 0.005557982777179628,
+       "impact_median_prior": 0.04818515909898023,
+       "impact_zero": 0.005737863158433012,
        "k_other0": -1973214.0967871547,
        "low": -85114280.41440001,
        "mad_prior": 29345299.6500208,
@@ -676,7 +690,7 @@
          }
         }
        },
-       "price": 10.58,
+       "price": 10.73,
        "same_sign": false,
        "short": false,
        "sign_changes": 4,
@@ -687,7 +701,7 @@
       },
       "unused_answer": null,
       "value_affine": true,
-      "value_slope": -3.276440013115778e-08
+      "value_slope": -3.629792382922048e-08
      },
      "nonop_taken_out": 0.0,
      "stamps": [
@@ -702,19 +716,18 @@
      "x0_after": 137690887.53288698,
      "x0_before": 137690887.53288698
     },
-    "confidence": "low",
+    "confidence": "medium",
     "diagnostics": {
      "da_rule": "net_rollforward",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 920354286.5144825,
-     "seam_ratio": 0.9764682862639589,
-     "tv_share": 0.164120203839392,
-     "wedge_rate_5": 0.0014903603549202243
+     "equity_value": 1020246563.2988504,
+     "seam_ratio": 1.0036681615168268,
+     "tv_share": 0.21541779877557732,
+     "wedge_rate_5": 0.0019746785653512165
     },
     "flags": [
-     "confidence_low",
      "shares_unreconciled_no_eps",
-     "quotes_verified: 12 of 12",
+     "quotes_verified: 21 of 22",
      "acquisitions_paid_read_figure_failed_its_check_dropped",
      "shares_issued_proceeds_not_filed_taken_as_0",
      "special_distributions_not_filed_taken_as_0",
@@ -722,42 +735,42 @@
      "shares_from_latest_interim"
     ],
     "inputs": {
-     "capex_to_revenue": 0.04,
+     "capex_to_revenue": 0.05,
      "fade_years": 10,
-     "long_run_op_margin": 0.05,
+     "long_run_op_margin": 0.055,
      "op_margin": [
-      0.04,
+      0.043,
       0.045,
-      0.048,
       0.05,
+      0.048,
+      0.051
+     ],
+     "return_on_new_investment_long_run": 0.2,
+     "rev_growth": [
+      0.09,
+      0.04,
+      0.07,
+      0.04,
       0.05
      ],
-     "return_on_new_investment_long_run": 0.1,
-     "rev_growth": [
-      0.08,
-      0.045,
-      0.05,
-      0.04,
-      0.035
-     ],
-     "terminal_growth": 0.03
+     "terminal_growth": 0.025
     },
-    "old_defaults_inputs": "year 1 growth 0.0975 and margin 0.0300, margin 0.0507 (persist), growth 0.0375, terminal RONIC 0.0692 (equity return r 0.1037), F 10",
+    "old_defaults_inputs": "year 1 growth 0.0975 and margin 0.0300, margin 0.0507 (persist), growth 0.0375, terminal RONIC 0.0693 (equity return r 0.1041), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 14,
      "kept": 99
     },
     "ranges": {
      "long_run_op_margin": [
-      0.04,
-      0.06
+      0.035,
+      0.075
      ],
      "rev_growth_y3": [
       0.03,
-      0.07
+      0.1
      ],
      "terminal_growth": [
-      0.02,
+      0.012,
       0.035
      ]
     },
@@ -765,12 +778,12 @@
      "beta": {
       "beta_own": 0.943483195067948,
       "beta_se": 0.055520631276518004,
-      "beta_used": 0.9447324725152376,
-      "beta_used_unclamped": 0.9447324725152376,
+      "beta_used": 0.9447525079365927,
+      "beta_used_unclamped": 0.9447525079365927,
       "days": 1260,
       "first_day": "2021-12-13",
       "last_day": "2026-12-18",
-      "sector_loading": 0.98526,
+      "sector_loading": 0.98593,
       "source": "own_vasicek",
       "tau2": 0.1,
       "ticker": "STGW",
@@ -779,24 +792,24 @@
       "why": null
      },
      "closure_erp": 0.057041404694322756,
-     "ke": 0.10368886729260982,
-     "loading_adjusted": 0.98526,
-     "rf": 0.0498,
-     "version": "m3q.coe.v4"
+     "ke": 0.10409001014118756,
+     "loading_adjusted": 0.98593,
+     "rf": 0.0502,
+     "version": "m3q.coe.v5"
     },
     "rate_band": {
      "half_width": 0.019964491643012963,
-     "ke_high": 0.12365335893562278,
-     "ke_low": 0.08372437564959685,
+     "ke_high": 0.12405450178420052,
+     "ke_low": 0.0841255184981746,
      "values_high": {
-      "base": 3.501373352863446,
-      "bear": 2.930551304539328,
-      "bull": 4.268942338449882
+      "base": 4.023324441244708,
+      "bear": 2.7839756699748293,
+      "bull": 6.067941069554604
      },
      "values_low": {
-      "base": 4.756418340171078,
-      "bear": 3.527601163885491,
-      "bull": 6.5274692328607316
+      "base": 5.643023381593027,
+      "bear": 3.1392842703651707,
+      "bull": 10.477250856798634
      }
     },
     "reasons": {
@@ -809,34 +822,46 @@
        {
         "id": "F3",
         "quote": "Capital expenditures | (27,405) | (26,338)"
+       },
+       {
+        "id": "F3",
+        "quote": "Right-of-use assets obtained in exchange for new operating lease liabilities | 13,163 | 33,322"
+       },
+       {
+        "id": "F3",
+        "quote": "Operating Lease, Right-of-Use Asset, Amortization Expense | 47,471 | 51,208"
+       },
+       {
+        "id": "REC",
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0087; depreciation (without amortization of acquired intangibles) / revenue 0.0105."
        }
       ],
-      "quotes_given": 2,
-      "why": "Capitalized software plus capital expenditure reached about 4.5% of revenue in the nine months of 2026, up from about 3.4% a year earlier, so 4% is a reasonable hold level."
+      "quotes_given": 5,
+      "why": "The pooled 0.0087 counts only the property-and-equipment line; Stagwell also capitalizes software for its AI/Marketing Cloud products ($75,855 in 9M 2026) and adds right-of-use lease assets ($13,163 in 9M 2026; $33,322 in 9M 2025) whose amortization runs through operating costs, so all-in capitalized spend is about 5.0% of revenue in both nine-month periods."
      },
      "fade_years": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Cost of equity r 0.1037; long-run nominal growth anchor g_anchor 0.0375."
+        "id": "P6",
+        "quote": "Software products, like our agentic Stagwell Machines, and the Digital Transformation segment are driving our business as we pivot from primarily marketing services to AI-powered marketing transformation."
        }
       ],
       "quotes_given": 1,
-      "why": "A ten-year linear fade lets growth move from year 5 to the terminal rate without an abrupt step."
+      "why": "Ten years lets the software/Digital Transformation mix mature gradually toward the long-run margin instead of assuming an immediate step-change, matching management's framing of a multi-year pivot."
      },
      "long_run_op_margin": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "2025-12-31 | $2,909.0 million | 0.0239 | 0.0547"
+        "id": "P6",
+        "quote": "Software products, like our agentic Stagwell Machines, and the Digital Transformation segment are driving our business as we pivot from primarily marketing services to AI-powered marketing transformation."
        },
        {
-        "id": "REC",
-        "quote": "2024-12-31 | $2,841.2 million | 0.1243 | 0.0468"
+        "id": "P6",
+        "quote": "Raise Full-Year Adjusted EBITDA Guidance to $490 million to $540 million; Raise Full-Year Adjusted EPS Guidance to $1.07 to $1.21"
        }
       ],
       "quotes_given": 2,
-      "why": "Half the gap between the 2025 margin and the five-year median is a reasonable persistence assumption, which gives about 5%. The 2026 nine-month pace argues against going higher."
+      "why": "Adjusted EBITDA is guided to $490-540 million (roughly 18-19% of net revenue), but stock compensation, roughly 5%-of-revenue amortization of acquired intangibles and recurring 'other items' keep the GAAP margin near 5-5.5%; 0.055 assumes the pivot to AI-powered marketing transformation eventually adds mix-driven margin, and the wide band reflects that the pivot may not deliver."
      },
      "op_margin": {
       "quotes": [
@@ -845,126 +870,160 @@
         "quote": "Operating Income (Loss), Total | 48,059 | 60,913 | 69,247 | 102,370"
        },
        {
-        "id": "REC",
-        "quote": "2025-12-31 | $2,909.0 million | 0.0239 | 0.0547"
+        "id": "F2",
+        "quote": "Office and general expenses | 206,942 | 166,422 | 611,323 | 528,845"
+       },
+       {
+        "id": "P6",
+        "quote": "Raise Full-Year Adjusted EBITDA Guidance to $490 million to $540 million; Raise Full-Year Adjusted EPS Guidance to $1.07 to $1.21"
+       },
+       {
+        "id": "P3",
+        "quote": "primarily attributable to higher software license fees due to investments in automation and AI intended to improve workflow efficiency and support future margin expansion"
        }
       ],
-      "quotes_given": 2,
-      "why": "Nine-month 2026 GAAP operating margin is about 3.0%, and the fourth quarter is seasonally stronger, so year 1 is set near 4%. Margin recovers gradually toward the 5% level as costs are absorbed."
+      "quotes_given": 4,
+      "why": "The 9M 2026 GAAP operating margin fell to 3.0% ($69,247 on $2,306,477) as office and general expenses grew 15.7% and stock compensation rose 40%, so year 1 sits below the 0.0547 base year despite the Q4 rebound implied by raised EBITDA guidance of $490-540 million. Thereafter I let mix shift toward higher-margin software and Digital Transformation, and management's stated aim of margin expansion, lift the GAAP margin only gradually to about 0.05, close to the five-year median-plus pattern."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0692."
+        "quote": "Base year: return on tangible capital 1.0000; tax rate 0.3369; total debt $1,326.0 million; cash counted as excess $104.5 million; net debt (debt less that cash) $1,221.5 million."
+       },
+       {
+        "id": "REC",
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0693."
+       },
+       {
+        "id": "REC",
+        "quote": "Pooled over those years: capital expenditure / revenue 0.0087; depreciation (without amortization of acquired intangibles) / revenue 0.0105."
        }
       ],
-      "quotes_given": 1,
-      "why": "Set at 10%, above the 6.92% break-even return but close to the cost of equity, because the company's organic growth has been weak even though its base return on tangible capital is high."
+      "quotes_given": 3,
+      "why": "Stagwell is a people-based, asset-light network - pooled property-and-equipment capex was only about 0.9% of revenue and the code prints base-year return on tangible capital at 1.0000 - so incremental tangible investment earns far above the 0.0693 no-value threshold; 0.20 after tax is deliberately well below the capped 1.0."
      },
      "rev_growth": {
       "quotes": [
+       {
+        "id": "P6",
+        "quote": "Q3 Revenue of $816 million, an increase of 10% versus the prior year period; YTD Revenue of $2,306 million, an increase of 10%;"
+       },
        {
         "id": "P6",
         "quote": "Reiterate Total Net Revenue growth of 8% to 12%"
        },
        {
         "id": "P6",
-        "quote": "YTD Net Revenue of $1,880 million, an increase of 6%"
+        "quote": "Q3 YoY Digital Transformation Organic Net Revenue Growth of 23%; Q3 YoY The Marketing Cloud Organic Net Revenue Growth of 108%; Enterprise Technology Products Contracted to Date of $59 million More Than Double Initial 2026 Goal"
        },
        {
-        "id": "F2",
-        "quote": "Revenues | $ 816,027 | $ 742,998 | $ 2,306,477 | $ 2,101,556"
+        "id": "P6",
+        "quote": "Marketing Services | $692,760 | $3,086 | $(7,740) | $(15,436) | $(20,090) | $672,670 | (2.2)% | (2.9)%"
+       },
+       {
+        "id": "P3",
+        "quote": "These increases were partially offset by a decrease in the Communications segment, primarily reflecting lower Advocacy revenue due to political seasonality following the 2024 presidential election cycle, as well as more measured client spending and timing of project activity."
        }
       ],
-      "quotes_given": 3,
-      "why": "Reported revenue grew about 10% in the first nine months of 2026, but net revenue grew only 6%, and the company guides to 8% to 12%, so I set year 1 at the low end. Growth then eases toward the mid-single digits as acquisition help fades."
+      "quotes_given": 5,
+      "why": "Year 1 (FY2026) is anchored on reported momentum and raised guidance: YTD revenue is up 10% with the seasonally strongest, election-year fourth quarter ahead plus Freestar closing Oct 23, 2026, so 0.09 sits inside the reiterated 8-12% range. Years 2-5 alternate around the election calendar - an odd-year Advocacy trough in 2027 and 2029 (2025 Communications organic fell 16.5% after the 2024 cycle) and a 2028 presidential-year lift - while Digital Transformation and The Marketing Cloud growth offsets declining Marketing Services and flat Media & Commerce."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Cost of equity r 0.1037; long-run nominal growth anchor g_anchor 0.0375."
+        "quote": "Cost of equity r 0.1041; long-run nominal growth anchor g_anchor 0.0375."
        }
       ],
-      "quotes_given": 1,
-      "why": "Terminal growth is set a little below the long-run nominal anchor, since the company's organic growth has been low and its end markets are mature."
+      "quotes_given": 2,
+      "why": "Set below the 0.0375 long-run nominal anchor: digital ad spend keeps rising with nominal GDP, but Advocacy cyclicality, clients that can leave on short notice, and AI-driven disruption of agency economics argue for 2.5% forever growth."
      }
     },
     "risks": [
      {
-      "bear_value": -0.02,
+      "bear_value": 0.0,
       "input_hit": "rev_growth",
-      "risk": "A macro slowdown or election-cycle drop in client budgets lowers year-3 growth."
+      "risk": "Advertising is macro-sensitive - 'Our revenues are highly susceptible to declines as a result of unfavorable economic conditions' - and filed revenue already fell 5.98% in 2023"
+     },
+     {
+      "bear_value": 0.02,
+      "input_hit": "rev_growth",
+      "risk": "Election-cycle swing: Advocacy revenue drops in odd years after even-year peaks (Communications organic -16.5% in 2025), hitting 2027 and 2029 growth"
      },
      {
       "bear_value": 0.03,
+      "input_hit": "rev_growth",
+      "risk": "The AI/software pivot stalls: there can be no assurance client demand for new products will be sustained, the $59 million of enterprise bookings may not convert, and Marketing Services keeps shrinking"
+     },
+     {
+      "bear_value": 0.035,
       "input_hit": "long_run_op_margin",
-      "risk": "Nine-month 2026 GAAP margin pace of about 3% persists, not recovering toward 5%."
+      "risk": "GAAP costs persist: stock compensation ($61,735 in 9M 2026, up 40% YoY), acquired-intangible amortization ($119,962 in 9M 2026) and 'other items' ($47,846) keep reported margins low even as Adjusted EBITDA grows 17%"
      },
      {
-      "bear_value": 0.05,
-      "input_hit": "capex_to_revenue",
-      "risk": "Capitalized software and technology spending keep rising toward the 2026 pace."
+      "bear_value": 0.036,
+      "input_hit": "op_margin",
+      "risk": "Year-1 margin hinges on the raised guidance: if Q4 2026 underdelivers, the full-year GAAP margin stays near the 3.0% nine-month level"
      },
      {
-      "bear_value": 0.069,
-      "input_hit": "return_on_new_investment_long_run",
-      "risk": "Growth stays near zero organically, so new investment earns only its cost of capital."
+      "bear_value": 0.012,
+      "input_hit": "terminal_growth",
+      "risk": "Debt burden: $1,414,574 of long-term debt, 2.7x net leverage and $84,516 of cash interest for 9M 2026 constrain reinvestment and debt paydown if cash flow disappoints"
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.04,
+      "long_run_op_margin": 0.035,
       "rev_growth": [
-       0.06,
-       0.024999999999999994,
+       0.04999999999999999,
+       -6.938893903907228e-18,
        0.03,
-       0.019999999999999997,
-       0.015
+       -6.938893903907228e-18,
+       0.009999999999999995
       ],
-      "terminal_growth": 0.02
+      "terminal_growth": 0.012
      },
      "bull": {
-      "long_run_op_margin": 0.06,
+      "long_run_op_margin": 0.075,
       "rev_growth": [
-       0.1,
-       0.065,
+       0.12,
        0.07,
-       0.060000000000000005,
-       0.05500000000000001
+       0.1,
+       0.07,
+       0.08
       ],
       "terminal_growth": 0.035
      }
     },
     "situation": {
-     "base_year_representative": "unclear",
+     "base_year_representative": "yes",
      "cyclical": "yes",
      "debt_level_representative": {
-      "answer": "unclear",
-      "why": "Long-term debt rose from $1,326.0 million to $1,414.6 million while buybacks and acquisitions continued, so the company has not yet shown a stable debt level even as leverage falls relative to EBITDA."
+      "answer": "yes",
+      "why": "The CFO calls 2.7x net leverage the lowest-ever third-quarter ratio while the company keeps drawing its revolver to fund M&A and buybacks, so a debt load near the filed $1,326.0 million is the intended steady state rather than a temporary peak."
      },
-     "margin_position": "GAAP operating margin was 5.47% in 2025 and fell to about 3.0% for the nine months of 2026. Office and general expenses, stock-based compensation, acquisition-related charges and amortization sit between adjusted EBITDA and operating income, and they absorbed most of the gain in adjusted results.",
+     "margin_position": "GAAP operating margin sits in the mid-single digits (0.0547 base year; 0.030 for 9M 2026) well below the adjusted-EBITDA picture because stock-based compensation, amortization of acquired intangibles and recurring 'other items' (restructuring, system implementation) all run through operating income; mix shift toward Digital Transformation and The Marketing Cloud is the main expansion lever, while Marketing Services declines and odd-year Advocacy troughs drag.",
      "tax_rate_representative": {
-      "answer": "unclear",
-      "why": "The filed base-year rate of 0.3369 is not stable: the GAAP rate was 37.7% in Q3 2026 and 265.3% for nine months, while the release's normalized non-GAAP rate is 26.5%."
+      "answer": "yes",
+      "why": "The filed base-year rate of 0.3369 sits between management's normalized 26.5% non-GAAP rate and GAAP quarterly rates distorted by a small pretax base, and nothing in the filings suggests it cannot be sustained, apart from the disclosed Canadian emigration-tax tail risk."
      },
-     "why": "Marketing spend is sensitive to macro conditions, and advocacy revenue follows the election calendar, so revenue and margin swing with the cycle. The 2025 base-year margin of 5.47% sits above the 2021 to 2025 median of 4.68%, but the nine months of 2026 ran near 3.0%, so the base year is not a clean run-rate. Reported revenue growth of about 10% year to date is partly acquired, and organic net revenue growth is about 5%."
+     "why": "Stagwell is an acquisition-built challenger network whose growth is lumpy: organic net revenue rose just 0.1% in 2025 while total revenue grew 2.4%, and Communications swings with the US election calendar. The FY2025 GAAP operating margin of 0.0547 is near the five-year median, making it a usable launch year, though the post-election Communications trough makes it look weak on top line. The stated strategy is a pivot from marketing services to AI-powered marketing transformation and software, which is the main upside lever but is not yet proven in GAAP results."
     },
-    "value_at_old_defaults": 4.662136665148158,
+    "value_at_old_defaults": 4.8695627781586595,
     "values": {
-     "base": 3.9847873020370197,
-     "bear": 3.1843374872970274,
-     "bull": 5.092090917238416
+     "base": 4.644395907342574,
+     "bear": 2.9450910809016637,
+     "bull": 7.628935092134404
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": 4.662136665148158,
-  "value_at_old_defaults_quoted": 4.662136665148158,
-  "version": "decided.v3.9 2026-12-23 audit"
+  "value_at_old_defaults": 4.8695627781586595,
+  "value_at_old_defaults_quoted": 4.8695627781586595,
+  "version": "decided.v3.10 2026-12-23 mid-year"
  },
- "equity_value": 1045811610.3731093,
+ "equity_value": 1259239957.7694988,
  "family": "operating",
  "far_from_price": true,
  "filed_shares": 254296313.0,
@@ -974,9 +1033,9 @@
   "Company announced its largest multi-agency deal in company history, with ServiceNow."
  ],
  "in_code_book": false,
- "ke": 0.10368886729260982,
+ "ke": 0.10409001014118756,
  "market_cap_at_publish": 2745064230,
- "model": "claude-haiku-5-5",
+ "model": "glm-5.3-flash",
  "news": [
   {
    "day": "2026-12-21",
@@ -1240,10 +1299,10 @@
  "release_truncated": [
   "0000876883-26-000030"
  ],
- "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
+ "screener_commit": "5cb6ea88450c7289b0cbd47c4435228fbb2aa450",
  "seed_base": {
-  "1000": 4.240354447250626,
-  "3000": 3.9847873020370197
+  "1000": 5.2593258015089335,
+  "3000": 4.644395907342574
  },
  "seeds_agree": true,
  "share_unit_note": null,
@@ -2595,18 +2654,18 @@
  },
  "ticker": "STGW",
  "under_review": null,
- "upside": -0.6190210782889006,
+ "upside": -0.5412712227249055,
  "valuation": null,
- "value_base": 4.112570874643823,
- "value_bear": 3.2944094144475216,
- "value_bull": 5.1764991292468245,
+ "value_base": 4.951860854425753,
+ "value_bear": 3.243671809062918,
+ "value_bull": 7.916250489206325,
  "value_per_filed_share": {
-  "base": 4.112570874643823,
-  "bear": 3.2944094144475216,
-  "bull": 5.1764991292468245
+  "base": 4.951860854425753,
+  "bear": 3.243671809062918,
+  "bull": 7.916250489206325
  },
  "valued": true,
  "verdict": "AVOID",
  "verdict_depends_on_rate": false,
- "verdict_reason": "expected return -30.6 points a year against the required return over 3 years"
+ "verdict_reason": "expected return -24.2 points a year against the required return over 3 years"
 }
