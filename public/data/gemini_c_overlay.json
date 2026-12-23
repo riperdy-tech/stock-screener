@@ -2,10 +2,10 @@
  "count": 296,
  "effort": "high",
  "fill_complete": false,
- "generated_at": "2026-12-23T00:44:43Z",
+ "generated_at": "2026-12-23T00:49:41Z",
  "list_covered": 155,
  "list_names": 159,
- "model": "glm-5.3-flash",
+ "model": "claude-sonnet-5-5",
  "note": "Gemini reading of SEC filings in the place of the local model; values per share from code using Gemini's choices, where both seeds agree. Paper only, not investment advice.",
  "schema": "gemini_c_site_v1",
  "tickers": {
@@ -14898,41 +14898,97 @@
    "verdict_reason": "expected return +1.5 points a year against the required return over 3 years (BUY needs 4 or more)"
   },
   "OPRT": {
-   "alpha_pts": null,
+   "alpha_pts": -7.422594793311776,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-11-03T23:48:43.000Z",
     "accepted_utc": "2026-11-04T04:48:43Z",
     "accession": "0001538716-26-000119",
-    "decision_time": "2026-11-21T04:47:12Z",
+    "decision_time": "2026-12-23T00:42:12Z",
     "form": "10-Q",
     "period": "2026-09-30"
    },
-   "claims": 66,
-   "claims_supported": 61,
-   "date": "2026-11-21T04:47:12Z",
-   "family": "operating",
+   "claims": 68,
+   "claims_supported": 57,
+   "date": "2026-12-23T00:42:12Z",
+   "decided": {
+    "method": "decided.v1",
+    "version": "decided.fin.v5 2026-12-23 audit"
+   },
+   "equity_value": 399383056.38679063,
+   "family": "financial",
+   "far_from_price": false,
+   "filed_shares": 48474552.0,
    "flags": [
-    "Oportun raised its full-year 2026 revenue and earnings outlook and lowered its expected credit losses. This is a guidance raise, not a withdrawal.",
-    "The company added three senior leaders: Bill Franklin as Chief Financial Officer, Bernardo Martinez as Chief Retail and Sales Officer, and Garrett Hope as Chief Product Officer.",
-    "The company repaid $68 million of Corporate Debt as part of balance sheet optimization actions, which the release credits for part of the lower Cost of Debt."
+    "With Q3 2026 results the company raised its full-year revenue and earnings outlook and lowered expected credit losses. It also revised its full-year operating expense expectation upward to a low-single-digit increase.",
+    "Management additions were announced: Bill Franklin as Chief Financial Officer, Bernardo Martinez as Chief Retail and Sales Officer and Garrett Hope as Chief Product Officer.",
+    "The company repaid $68 million of corporate debt as part of balance sheet optimization, which lowered its Cost of Debt."
    ],
    "in_code_book": false,
-   "ke": null,
+   "ke": 0.13269816657369748,
+   "market_cap_at_publish": 493054094,
    "model": "claude-sonnet-5-5",
    "news_count": 1,
-   "no_value_reason": "some filed figures are years older than the latest annual report",
+   "no_value_reason": null,
    "pending_offer": null,
+   "price_at_publish": 10.7,
    "qwen_book": null,
-   "rate_band_verdicts": null,
+   "rate": {
+    "beta": {
+     "beta_own": 1.4680192092365787,
+     "beta_se": 0.061808591474415225,
+     "beta_used": 1.446285676444928,
+     "beta_used_unclamped": 1.446285676444928,
+     "days": 1260,
+     "first_day": "2021-12-13",
+     "last_day": "2026-12-18",
+     "sector_loading": 0.8773900000000001,
+     "source": "own_vasicek",
+     "tau2": 0.1,
+     "ticker": "OPRT",
+     "version": "m3q.beta.v3",
+     "weight_own": 0.9632027464071025,
+     "why": null
+    },
+    "closure_erp": 0.057041404694322756,
+    "ke": 0.13269816657369748,
+    "loading_adjusted": 0.8773900000000001,
+    "rf": 0.0502,
+    "version": "m3q.coe.v4"
+   },
+   "rate_band_verdicts": {
+    "high": "AVOID",
+    "low": "WATCH"
+   },
+   "reading": {
+    "date": "2026-12-23T00:42:12Z",
+    "model": "claude-sonnet-5-5 via the Claude Code command line",
+    "reused": false,
+    "run_dir": "cache/m3m_sonnet/runs/OPRT_20261223T004212Z_2e8bbf8dbf9f_1"
+   },
    "release_truncated": [],
-   "screener_commit": "1c6396ca5d60cb0d335576b3f6eb8abbb9c871dd",
-   "source": "on request (operator)",
+   "screener_commit": "5cb6ea88450c7289b0cbd47c4435228fbb2aa450",
+   "seed_base": {
+    "1000": 9.354704265993442,
+    "3000": 7.123346171142757
+   },
+   "seeds_agree": false,
+   "share_unit_note": null,
+   "source": "screener list refresh",
    "under_review": null,
-   "valued": false,
-   "verdict": "NO_CALL",
-   "verdict_depends_on_rate": null,
-   "verdict_reason": "some filed figures are years older than the latest annual report"
+   "upside": -0.18998125916222364,
+   "value_base": 8.239025218568099,
+   "value_bear": 7.181351061118245,
+   "value_bull": 11.265852041069465,
+   "value_per_filed_share": {
+    "base": 8.239025218568099,
+    "bear": 7.181351061118245,
+    "bull": 11.265852041069465
+   },
+   "valued": true,
+   "verdict": "AVOID",
+   "verdict_depends_on_rate": true,
+   "verdict_reason": "expected return -7.4 points a year against the required return over 3 years"
   },
   "OPTX": {
    "alpha_pts": null,
@@ -22592,11 +22648,11 @@
    "verdict_reason": "an offer to acquire the company is announced and pending: the price follows the offer's terms, not the company's standalone value (on the value alone: WATCH, expected return +6.3 points a year against the required return over 3 years; the two runs do not both reach BUY)"
   }
  },
- "valued_count": 189,
+ "valued_count": 190,
  "verdict_counts": {
-  "AVOID": 99,
+  "AVOID": 100,
   "BUY": 47,
-  "NO_CALL": 118,
+  "NO_CALL": 117,
   "WATCH": 32
  },
  "verdict_rule": "Expected value = the bear, base and bull values weighted by the valuation's probabilities. BUY: its return over 3 years is 4 points a year or more above the required return, in both runs, which lie within 20% of each other. WATCH: above zero. AVOID: zero or less. NO_CALL: not valued."
