@@ -2,10 +2,10 @@
  "count": 300,
  "effort": "high",
  "fill_complete": true,
- "generated_at": "2026-12-23T04:15:12Z",
+ "generated_at": "2026-12-23T04:21:53Z",
  "list_covered": 159,
  "list_names": 159,
- "model": "glm-5.3-flash",
+ "model": "claude-sonnet-5-5",
  "note": "Gemini reading of SEC filings in the place of the local model; values per share from code using Gemini's choices, where both seeds agree. Paper only, not investment advice.",
  "schema": "gemini_c_site_v1",
  "tickers": {
@@ -13111,47 +13111,97 @@
    "verdict_reason": "expected return +12.4 points a year against the required return over 3 years"
   },
   "MLAB": {
-   "alpha_pts": null,
+   "alpha_pts": -28.63069632410874,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-11-09T21:16:25.000Z",
     "accepted_utc": "2026-11-10T02:16:25Z",
     "accession": "0001437749-26-035896",
-    "decision_time": "2026-12-18T04:31:53Z",
+    "decision_time": "2026-12-23T04:12:34Z",
     "form": "10-Q",
     "period": "2026-09-30"
    },
-   "claims": 68,
-   "claims_supported": 58,
-   "date": "2026-12-18T04:31:53Z",
+   "claims": 83,
+   "claims_supported": 80,
+   "date": "2026-12-23T04:12:34Z",
+   "decided": {
+    "method": "decided.v1",
+    "version": "decided.v3.10 2026-12-23 mid-year"
+   },
+   "equity_value": 359824152.16038275,
    "family": "operating",
+   "far_from_price": true,
+   "filed_shares": 5736520.0,
    "flags": [
-    "The Board approved and the company announced a Restructuring Program that refocuses Clinical Genomics and cuts costs. It is part of a Savings Plan expected to cut annualized operating costs by approximately $9,300 (release in thousands). About 40 positions will be eliminated. Charges are expected mainly in the second half of fiscal 2027, and no restructuring charges were incurred in the quarter ended September 30, 2026.",
-    "The Board terminated the existing share repurchase program and authorized a new program to repurchase up to $40,000 of common stock (release in thousands).",
-    "The company issued full-year fiscal 2027 guidance for the first time: revenues of $250,000 to $255,000 and adjusted EBITDA of $66,000 to $68,000 (release in thousands)."
+    "The Board approved a Restructuring Program in October 2026 that refocuses Clinical Genomics and cuts about 40 positions (about 6% of employees). The related Savings Plan targets about $9.3 million of annualized cost reduction. Most charges are expected in the second half of fiscal 2027.",
+    "On November 4, 2026 the Board terminated the 2005 share repurchase program and authorized a new program to repurchase up to $40,000 (amounts in thousands) of common stock, expiring December 31, 2028.",
+    "The company issued full-year fiscal 2027 guidance for the first time, with revenues of $250,000 to $255,000 and adjusted EBITDA of $66,000 to $68,000 (amounts in thousands)."
    ],
    "in_code_book": false,
-   "ke": null,
-   "model": "claude-haiku-5-5",
+   "ke": 0.1158965092037545,
+   "market_cap_at_publish": 868089315,
+   "model": "claude-sonnet-5-5",
    "news_count": 0,
-   "no_value_reason": "the cloud read's valuation inputs did not pass the code's checks, even after one repair, so no value is given",
+   "no_value_reason": null,
    "pending_offer": null,
+   "price_at_publish": 154.45,
    "qwen_book": null,
-   "rate_band_verdicts": null,
+   "rate": {
+    "beta": {
+     "beta_own": 1.1483358731677897,
+     "beta_se": 0.05256647556817332,
+     "beta_used": 1.1517337196693047,
+     "beta_used_unclamped": 1.1517337196693047,
+     "days": 1260,
+     "first_day": "2021-12-10",
+     "last_day": "2026-12-17",
+     "sector_loading": 1.2747,
+     "source": "own_vasicek",
+     "tau2": 0.1,
+     "ticker": "MLAB",
+     "version": "m3q.beta.v3",
+     "weight_own": 0.9731106716225989,
+     "why": null
+    },
+    "closure_erp": 0.057041404694322756,
+    "ke": 0.1158965092037545,
+    "loading_adjusted": 1.2747,
+    "rf": 0.0502,
+    "version": "m3q.coe.v5"
+   },
+   "rate_band_verdicts": {
+    "high": "AVOID",
+    "low": "AVOID"
+   },
    "reading": {
-    "date": "2026-11-20T11:05:25Z",
-    "model": "gemini-4-hydrogen-high via agy",
-    "reused": true,
-    "run_dir": "cache/m3m/runs/MLAB_20261120T110525Z_7013643e1384_1"
+    "date": "2026-12-23T04:12:34Z",
+    "model": "claude-sonnet-5-5 via the Claude Code command line",
+    "reused": false,
+    "run_dir": "cache/m3m_sonnet/runs/MLAB_20261223T041234Z_9589b8504d09_1"
    },
    "release_truncated": [],
-   "screener_commit": "cd3713f0b45de05557aade36a3a3a6097d8c1533",
-   "source": "on request (method_changed)",
+   "screener_commit": "5cb6ea88450c7289b0cbd47c4435228fbb2aa450",
+   "seed_base": {
+    "1000": 63.39442419168432,
+    "3000": 62.055901845837646
+   },
+   "seeds_agree": true,
+   "share_unit_note": null,
+   "source": "screener list refresh",
    "under_review": null,
-   "valued": false,
-   "verdict": "NO_CALL",
-   "verdict_depends_on_rate": null,
-   "verdict_reason": "the cloud read's valuation inputs did not pass the code's checks, even after one repair, so no value is given"
+   "upside": -0.5854986970316727,
+   "value_base": 62.72516301876098,
+   "value_bear": 51.171806294414225,
+   "value_bull": 77.22131609848522,
+   "value_per_filed_share": {
+    "base": 62.72516301876098,
+    "bear": 51.171806294414225,
+    "bull": 77.22131609848522
+   },
+   "valued": true,
+   "verdict": "AVOID",
+   "verdict_depends_on_rate": false,
+   "verdict_reason": "expected return -28.6 points a year against the required return over 3 years"
   },
   "MLR": {
    "alpha_pts": -24.838520424054938,
@@ -23226,11 +23276,11 @@
    "verdict_reason": "an offer to acquire the company is announced and pending: the price follows the offer's terms, not the company's standalone value (on the value alone: WATCH, expected return +6.9 points a year against the required return over 3 years; the two runs do not both reach BUY)"
   }
  },
- "valued_count": 193,
+ "valued_count": 194,
  "verdict_counts": {
-  "AVOID": 101,
+  "AVOID": 102,
   "BUY": 49,
-  "NO_CALL": 118,
+  "NO_CALL": 117,
   "WATCH": 32
  },
  "verdict_rule": "Expected value = the bear, base and bull values weighted by the valuation's probabilities. BUY: its return over 3 years is 4 points a year or more above the required return, in both runs, which lie within 20% of each other. WATCH: above zero. AVOID: zero or less. NO_CALL: not valued."
