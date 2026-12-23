@@ -1,39 +1,77 @@
 {
- "alpha_pts": 1.507853194473334,
+ "alpha_pts": 1.345756447052615,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-10-30T20:09:05.000Z",
   "accepted_utc": "2026-10-31T00:09:05Z",
   "accession": "0001584207-26-000041",
-  "decision_time": "2026-12-22T18:43:45Z",
+  "decision_time": "2026-12-23T00:53:49Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
  "claims": 63,
  "claims_supported": 61,
- "date": "2026-12-22T18:43:45Z",
+ "date": "2026-12-23T00:53:49Z",
  "decided": {
   "flags": [
    "run 1000: base_year_not_representative",
    "run 1000: quotes_verified: 12 of 13",
    "run 1000: shares_at_year_end: 119,268,556 to 117,801,128, 0 paid for it since the base year",
    "run 3000: confidence_low",
-   "run 3000: quotes_verified: 8 of 9",
+   "run 3000: quotes_verified: 7 of 9",
    "run 3000: shares_at_year_end: 119,268,556 to 117,801,128, 0 paid for it since the base year"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "roe 0.2454, growth 0.0375, r 0.1139, F 10",
+  "old_defaults_inputs": "roe 0.2454, growth 0.0375, r 0.1143, F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 1.1288248366667157,
+    "beta_se": 0.041750248651511945,
+    "beta_used": 1.124517203741308,
+    "beta_used_unclamped": 1.124517203741308,
+    "days": 1260,
+    "first_day": "2021-12-13",
+    "last_day": "2026-12-18",
+    "sector_loading": 0.8773900000000001,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "OMF",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9828677959565418,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.11434404090433614,
+   "loading_adjusted": 0.8773900000000001,
+   "rf": 0.0502,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.1343085325473491,
+   "ke_low": 0.09437954926132318,
+   "values_high": {
+    "base": 44.56825459320666,
+    "bear": 39.46298947232742,
+    "bull": 52.40871204727702
+   },
+   "values_low": {
+    "base": 70.29328919212298,
+    "bear": 55.49082150735859,
+    "bull": 94.25564902371798
+   }
+  },
   "route": "financial",
-  "run_gap": 0.059516859643135425,
+  "run_gap": 0.05955284696727151,
   "runs": {
    "1000": {
     "confidence": "medium",
     "diagnostics": {
-     "equity_value": 6052757871.557903,
-     "implied_pb": 1.835865581681241,
+     "equity_value": 6025386620.979915,
+     "implied_pb": 1.8281978509177248,
      "seam_ratio": 1.0362857142857156,
-     "tv_share": 0.29271038032149277
+     "tv_share": 0.29107383478911836
     },
     "flags": [
      "base_year_not_representative",
@@ -59,7 +97,7 @@
      ],
      "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "roe 0.2454, growth 0.0375, r 0.1139, F 10",
+    "old_defaults_inputs": "roe 0.2454, growth 0.0375, r 0.1143, F 10",
     "prior_read_claims": {
      "dropped_unsupported": 2,
      "kept": 61
@@ -77,6 +115,44 @@
       0.02,
       0.04
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 1.1288248366667157,
+      "beta_se": 0.041750248651511945,
+      "beta_used": 1.124517203741308,
+      "beta_used_unclamped": 1.124517203741308,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.8773900000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "OMF",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9828677959565418,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.11434404090433614,
+     "loading_adjusted": 0.8773900000000001,
+     "rf": 0.0502,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.1343085325473491,
+     "ke_low": 0.09437954926132318,
+     "values_high": {
+      "base": 43.20788912149944,
+      "bear": 38.245489030770514,
+      "bull": 51.14776747314894
+     },
+     "values_low": {
+      "base": 68.28041004078223,
+      "bear": 53.54104709832561,
+      "bull": 92.88769265542061
+     }
     },
     "reasons": {
      "book_growth": {
@@ -207,24 +283,24 @@
      "roe_position": "OneMain is a nonprime consumer lender, so return on equity is the yield on receivables less funding cost, credit losses and operating costs, all on a thin equity base. The 2021-2022 returns of 38% and 29% reflected low credit losses after the pandemic. Losses then normalized, and 2024 (16%) was depressed by high provisions and Foursight-related items. 2025 recovered to 24.5% as net charge-offs eased. In 2026 the provision is rising because the book is growing and reserves are being built (Q3 provision 615 vs 488). Pretax income is therefore slipping even as receivables grow, and 9-month net income was 563 vs 579. Goodwill and intangibles of about 1.75bn sit inside the 3.4bn of book equity, which inflates return on book.",
      "why": "2025 was a favorable year, with a 24.5% return and lower net charge-offs, and 2026 is already running a little lower. The company is not a bank with regulatory capital ratios. Book equity is flat at about 3.4bn because earnings are paid out almost entirely in dividends and buybacks while receivables grow, and net leverage is 5.5x. Growth in equity is therefore limited by payout policy and leverage and funding comfort, not by a regulator. The industrial bank is approved but not yet open."
     },
-    "value_at_old_defaults": 83.14168485049902,
+    "value_at_old_defaults": 82.74379973714373,
     "values": {
-     "base": 53.00270845706928,
-     "bear": 44.51703016576565,
-     "bull": 66.60524197089543
+     "base": 52.781335769307596,
+     "bear": 44.383848152042816,
+     "bull": 66.2371861937206
     }
    },
    "3000": {
     "confidence": "low",
     "diagnostics": {
-     "equity_value": 6397504321.243166,
-     "implied_pb": 1.948481818201071,
+     "equity_value": 6368685033.5337715,
+     "implied_pb": 1.9404136220830854,
      "seam_ratio": 1.0299354838709691,
-     "tv_share": 0.28858797417620996
+     "tv_share": 0.2869694778328544
     },
     "flags": [
      "confidence_low",
-     "quotes_verified: 8 of 9",
+     "quotes_verified: 7 of 9",
      "shares_at_year_end: 119,268,556 to 117,801,128, 0 paid for it since the base year"
     ],
     "inputs": {
@@ -246,7 +322,7 @@
      ],
      "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "roe 0.2454, growth 0.0375, r 0.1139, F 10",
+    "old_defaults_inputs": "roe 0.2454, growth 0.0375, r 0.1143, F 10",
     "prior_read_claims": {
      "dropped_unsupported": 2,
      "kept": 61
@@ -264,6 +340,44 @@
       0.02,
       0.04
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 1.1288248366667157,
+      "beta_se": 0.041750248651511945,
+      "beta_used": 1.124517203741308,
+      "beta_used_unclamped": 1.124517203741308,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.8773900000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "OMF",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9828677959565418,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.11434404090433614,
+     "loading_adjusted": 0.8773900000000001,
+     "rf": 0.0502,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.1343085325473491,
+     "ke_low": 0.09437954926132318,
+     "values_high": {
+      "base": 45.92862006491388,
+      "bear": 40.68048991388434,
+      "bull": 53.6696566214051
+     },
+     "values_low": {
+      "base": 72.30616834346372,
+      "bear": 57.44059591639156,
+      "bull": 95.62360539201535
+     }
     },
     "reasons": {
      "book_growth": {
@@ -299,10 +413,6 @@
        {
         "id": "P7",
         "quote": "Provision for finance receivable losses | (615) | (610) | (465) | (542) | (488) | (1,997) | (2,040)"
-       },
-       {
-        "id": "REC",
-        "quote": "Cost of equity r 0.1139; long-run nominal growth anchor g_anchor 0.0375."
        }
       ],
       "quotes_given": 2,
@@ -378,20 +488,20 @@
      "roe_position": "OneMain is a leveraged nonprime consumer lender (net leverage 5.5x). Return on equity is high because loan yields are about 22.6% on a book funded about 88% with debt. Credit losses are the swing factor: net charge-offs run about 7-8% of receivables, and a growing book requires large upfront provisions. 2025 (0.2454) was helped by lower provisions and was well above 2024 (0.1598). 2026 nine-month net income of 563 is slightly below 579, because the provision rose to 1,689 from 1,454 and funding costs rose, so ROE is drifting down to about 0.22.",
      "why": "The company is a non-bank lender and funds growth with debt at about 5.5x net leverage. Equity was flat (3,391 vs 3,401) over nine months because dividends of 371 and buybacks of 173 absorbed most of earnings of 563. Book growth is therefore capped by payout policy and leverage targets, not by a formal regulatory capital rule. The planned industrial bank adds uncertain future capital requirements."
     },
-    "value_at_old_defaults": 83.14168485049902,
+    "value_at_old_defaults": 82.74379973714373,
     "values": {
-     "base": 56.254017055777624,
-     "bear": 47.548399198467806,
-     "bull": 69.26556990519069
+     "base": 56.02108265639505,
+     "bear": 47.40200528656415,
+     "bull": 68.89592238493958
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": 83.14168485049902,
-  "value_at_old_defaults_quoted": 83.14168485049902,
-  "version": "decided.fin.v4 2026-12-23 audit"
+  "value_at_old_defaults": 82.74379973714373,
+  "value_at_old_defaults_quoted": 82.74379973714373,
+  "version": "decided.fin.v5 2026-12-23 audit"
  },
- "equity_value": 6435282753.499872,
+ "equity_value": 6408523809.837878,
  "family": "financial",
  "far_from_price": false,
  "filed_shares": 117801128.0,
@@ -399,7 +509,7 @@
   "The Utah Department of Financial Institutions and the FDIC approved, subject to customary conditions, OneMain's applications to establish OneMain Bank, a Utah state-chartered, FDIC-insured industrial bank. The company announced the approvals by press release and 8-K."
  ],
  "in_code_book": false,
- "ke": 0.11394404090433614,
+ "ke": 0.11434404090433614,
  "market_cap_at_publish": 6135143232,
  "model": "claude-sonnet-5-5",
  "news": [],
@@ -407,18 +517,21 @@
  "pending_offer": null,
  "price_at_publish": 53.6,
  "qwen_book": null,
- "rate_band_verdicts": null,
+ "rate_band_verdicts": {
+  "high": "AVOID",
+  "low": "BUY"
+ },
  "reading": {
   "date": "2026-12-22T18:43:45Z",
   "model": "claude-sonnet-5-5 via the Claude Code command line",
-  "reused": false,
+  "reused": true,
   "run_dir": "cache/m3m_sonnet/runs/OMF_20261222T184345Z_6d607f13e13a_1"
  },
  "release_truncated": [],
- "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
+ "screener_commit": "5cb6ea88450c7289b0cbd47c4435228fbb2aa450",
  "seed_base": {
-  "1000": 53.00270845706928,
-  "3000": 56.254017055777624
+  "1000": 52.781335769307596,
+  "3000": 56.02108265639505
  },
  "seeds_agree": true,
  "share_unit_note": null,
@@ -1177,18 +1290,18 @@
  },
  "ticker": "OMF",
  "under_review": null,
- "upside": 0.04892135523982377,
+ "upside": 0.04455977105994302,
  "valuation": null,
- "value_base": 54.628362756423456,
- "value_bear": 46.032714682116726,
- "value_bull": 67.93540593804306,
+ "value_base": 54.40120921285133,
+ "value_bear": 45.89292671930348,
+ "value_bull": 67.5665542893301,
  "value_per_filed_share": {
-  "base": 54.628362756423456,
-  "bear": 46.032714682116726,
-  "bull": 67.93540593804306
+  "base": 54.40120921285133,
+  "bear": 45.89292671930348,
+  "bull": 67.5665542893301
  },
  "valued": true,
  "verdict": "WATCH",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return +1.5 points a year against the required return over 3 years (BUY needs 4 or more)"
+ "verdict_depends_on_rate": true,
+ "verdict_reason": "expected return +1.3 points a year against the required return over 3 years (BUY needs 4 or more)"
 }
