@@ -2,10 +2,10 @@
  "count": 296,
  "effort": "high",
  "fill_complete": false,
- "generated_at": "2026-12-23T00:41:10Z",
+ "generated_at": "2026-12-23T00:41:38Z",
  "list_covered": 155,
  "list_names": 159,
- "model": "claude-sonnet-5-5",
+ "model": "glm-5.3-flash",
  "note": "Gemini reading of SEC filings in the place of the local model; values per share from code using Gemini's choices, where both seeds agree. Paper only, not investment advice.",
  "schema": "gemini_c_site_v1",
  "tickers": {
@@ -680,24 +680,24 @@
    "verdict_reason": "debt_unavailable"
   },
   "ALL": {
-   "alpha_pts": 17.033125730407615,
+   "alpha_pts": 16.64937158016527,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-11-04T21:18:21.000Z",
     "accepted_utc": "2026-11-05T02:18:21Z",
     "accession": "0000899051-26-000157",
-    "decision_time": "2026-12-22T23:15:49Z",
+    "decision_time": "2026-12-23T00:41:13Z",
     "form": "10-Q",
     "period": "2026-09-30"
    },
    "claims": 85,
    "claims_supported": 80,
-   "date": "2026-12-22T23:15:49Z",
+   "date": "2026-12-23T00:41:13Z",
    "decided": {
     "method": "decided.v1",
-    "version": "decided.fin.v4 2026-12-23 audit"
+    "version": "decided.fin.v5 2026-12-23 audit"
    },
-   "equity_value": 91958094497.4994,
+   "equity_value": 91206452865.99155,
    "family": "financial",
    "far_from_price": false,
    "filed_shares": 251149496.0,
@@ -707,7 +707,7 @@
     "Allstate initiated a share repurchase authorization. As of Sept. 30, $1.3 billion remained under the $4.0 billion authorization."
    ],
    "in_code_book": false,
-   "ke": 0.07832070234716138,
+   "ke": 0.07872070234716139,
    "market_cap_at_publish": 64195821399,
    "model": "claude-sonnet-5-5",
    "news_count": 9,
@@ -715,38 +715,64 @@
    "pending_offer": null,
    "price_at_publish": 259.43,
    "qwen_book": null,
-   "rate_band_verdicts": null,
+   "rate": {
+    "beta": {
+     "beta_own": 0.18398464213774862,
+     "beta_se": 0.0409714277247326,
+     "beta_used": 0.5,
+     "beta_used_unclamped": 0.19543237757175325,
+     "days": 1260,
+     "first_day": "2021-12-13",
+     "last_day": "2026-12-18",
+     "sector_loading": 0.8773900000000001,
+     "source": "own_vasicek",
+     "tau2": 0.1,
+     "ticker": "ALL",
+     "version": "m3q.beta.v3",
+     "weight_own": 0.9834905581501452,
+     "why": null
+    },
+    "closure_erp": 0.057041404694322756,
+    "ke": 0.07872070234716139,
+    "loading_adjusted": 0.8773900000000001,
+    "rf": 0.0502,
+    "version": "m3q.coe.v4"
+   },
+   "rate_band_verdicts": {
+    "high": "WATCH",
+    "low": "BUY"
+   },
    "reading": {
     "date": "2026-12-22T23:15:49Z",
     "model": "claude-sonnet-5-5 via the Claude Code command line",
-    "reused": false,
+    "reused": true,
     "run_dir": "cache/m3m_sonnet/runs/ALL_20261222T231549Z_cc3e60e683f6_1"
    },
    "release_truncated": [
     "0000899051-26-000156"
    ],
-   "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
+   "screener_commit": "5cb6ea88450c7289b0cbd47c4435228fbb2aa450",
    "seed_base": {
-    "1000": 367.1959909692938,
-    "3000": 365.10167207279653
+    "1000": 364.2552721426957,
+    "3000": 362.0567795923518
    },
    "seeds_agree": true,
    "share_unit_note": null,
    "source": "on request (method_changed)",
    "under_review": null,
-   "upside": 0.43246230819210085,
-   "value_base": 366.14883152104517,
-   "value_bear": 254.94415503722433,
-   "value_bull": 623.9994127879177,
+   "upside": 0.4207537325383035,
+   "value_base": 363.15602586752374,
+   "value_bear": 253.6302924065963,
+   "value_bull": 616.2512669356603,
    "value_per_filed_share": {
-    "base": 366.14883152104517,
-    "bear": 254.94415503722433,
-    "bull": 623.9994127879177
+    "base": 363.15602586752374,
+    "bear": 253.6302924065963,
+    "bull": 616.2512669356603
    },
    "valued": true,
    "verdict": "BUY",
-   "verdict_depends_on_rate": null,
-   "verdict_reason": "expected return +17.0 points a year against the required return over 3 years"
+   "verdict_depends_on_rate": true,
+   "verdict_reason": "expected return +16.6 points a year against the required return over 3 years"
   },
   "ALX": {
    "alpha_pts": null,
@@ -16972,24 +16998,24 @@
    "verdict_reason": "expected return -20.9 points a year against the required return over 3 years"
   },
   "RNR": {
-   "alpha_pts": 26.24123001356492,
+   "alpha_pts": 25.83986720081913,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-10-28T20:24:13.000Z",
     "accepted_utc": "2026-10-29T00:24:13Z",
     "accession": "0000913144-26-000098",
-    "decision_time": "2026-12-22T18:15:57Z",
+    "decision_time": "2026-12-23T00:40:44Z",
     "form": "10-Q",
     "period": "2026-09-30"
    },
    "claims": 60,
    "claims_supported": 48,
-   "date": "2026-12-22T18:15:57Z",
+   "date": "2026-12-23T00:40:44Z",
    "decided": {
     "method": "decided.v1",
-    "version": "decided.fin.v4 2026-12-23 audit"
+    "version": "decided.fin.v5 2026-12-23 audit"
    },
-   "equity_value": 23065428809.80466,
+   "equity_value": 22878401998.34571,
    "family": "financial",
    "far_from_price": false,
    "filed_shares": 40576229.0,
@@ -16998,7 +17024,7 @@
     "The company repurchased $310.1 million of common shares in Q3 and a further $143.8 million between October 1 and October 23."
    ],
    "in_code_book": false,
-   "ke": 0.07832070234716138,
+   "ke": 0.07872070234716139,
    "market_cap_at_publish": 13148355407,
    "model": "claude-sonnet-5-5",
    "news_count": 0,
@@ -17006,38 +17032,64 @@
    "pending_offer": null,
    "price_at_publish": 325.38,
    "qwen_book": null,
-   "rate_band_verdicts": null,
+   "rate": {
+    "beta": {
+     "beta_own": 0.12609754146128196,
+     "beta_se": 0.03983131958993975,
+     "beta_used": 0.5,
+     "beta_used_unclamped": 0.13783089821120817,
+     "days": 1260,
+     "first_day": "2021-12-13",
+     "last_day": "2026-12-18",
+     "sector_loading": 0.8773900000000001,
+     "source": "own_vasicek",
+     "tau2": 0.1,
+     "ticker": "RNR",
+     "version": "m3q.beta.v3",
+     "weight_own": 0.9843824377357017,
+     "why": null
+    },
+    "closure_erp": 0.057041404694322756,
+    "ke": 0.07872070234716139,
+    "loading_adjusted": 0.8773900000000001,
+    "rf": 0.0502,
+    "version": "m3q.coe.v4"
+   },
+   "rate_band_verdicts": {
+    "high": "BUY",
+    "low": "BUY"
+   },
    "reading": {
     "date": "2026-12-22T18:15:57Z",
     "model": "claude-sonnet-5-5 via the Claude Code command line",
-    "reused": false,
+    "reused": true,
     "run_dir": "cache/m3m_sonnet/runs/RNR_20261222T181557Z_f77d21f57f2a_1"
    },
    "release_truncated": [
     "0000913144-26-000096"
    ],
-   "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
+   "screener_commit": "5cb6ea88450c7289b0cbd47c4435228fbb2aa450",
    "seed_base": {
-    "1000": 516.7120032345126,
-    "3000": 620.1816597919188
+    "1000": 512.777180280835,
+    "3000": 614.8979419364472
    },
    "seeds_agree": true,
    "share_unit_note": null,
    "source": "on request (method_changed)",
    "under_review": null,
-   "upside": 0.7542443975559825,
-   "value_base": 568.4468315132158,
-   "value_bear": 419.9906191785276,
-   "value_bull": 944.8081567651121,
+   "upside": 0.7400200473867302,
+   "value_base": 563.837561108641,
+   "value_bear": 417.766908202983,
+   "value_bull": 933.3172326765298,
    "value_per_filed_share": {
-    "base": 568.4468315132158,
-    "bear": 419.9906191785276,
-    "bull": 944.8081567651121
+    "base": 563.837561108641,
+    "bear": 417.766908202983,
+    "bull": 933.3172326765298
    },
    "valued": true,
    "verdict": "BUY",
-   "verdict_depends_on_rate": null,
-   "verdict_reason": "expected return +26.2 points a year against the required return over 3 years"
+   "verdict_depends_on_rate": false,
+   "verdict_reason": "expected return +25.8 points a year against the required return over 3 years"
   },
   "RNW": {
    "alpha_pts": null,

@@ -1,23 +1,23 @@
 {
- "alpha_pts": 26.24123001356492,
+ "alpha_pts": 25.83986720081913,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-10-28T20:24:13.000Z",
   "accepted_utc": "2026-10-29T00:24:13Z",
   "accession": "0000913144-26-000098",
-  "decision_time": "2026-12-22T18:15:57Z",
+  "decision_time": "2026-12-23T00:40:44Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
  "claims": 60,
  "claims_supported": 48,
- "date": "2026-12-22T18:15:57Z",
+ "date": "2026-12-23T00:40:44Z",
  "decided": {
   "flags": [
    "run 1000: base_year_not_representative",
    "run 1000: confidence_low",
-   "run 1000: quotes_verified: 9 of 9",
+   "run 1000: quotes_verified: 8 of 9",
    "run 1000: shares_at_the_interim: 46,483,000 to 40,576,229, 1,012,608,000 paid for it since the base year",
    "run 3000: base_year_not_representative",
    "run 3000: confidence_low",
@@ -25,22 +25,60 @@
    "run 3000: shares_at_the_interim: 46,483,000 to 40,576,229, 1,012,608,000 paid for it since the base year"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "roe 0.2108, growth 0.0375, r 0.0783, F 10",
+  "old_defaults_inputs": "roe 0.2108, growth 0.0375, r 0.0787, F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 0.12609754146128196,
+    "beta_se": 0.03983131958993975,
+    "beta_used": 0.5,
+    "beta_used_unclamped": 0.13783089821120817,
+    "days": 1260,
+    "first_day": "2021-12-13",
+    "last_day": "2026-12-18",
+    "sector_loading": 0.8773900000000001,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "RNR",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9843824377357017,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.07872070234716139,
+   "loading_adjusted": 0.8773900000000001,
+   "rf": 0.0502,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.09868519399017435,
+   "ke_low": 0.05875621070414842,
+   "values_high": {
+    "base": 400.5800522669149,
+    "bear": 331.7817126513694,
+    "bull": 566.5006552483785
+   },
+   "values_low": {
+    "base": 979.4299347964155,
+    "bear": 593.1185247912265,
+    "bull": 2269.249599911353
+   }
+  },
   "route": "financial",
-  "run_gap": 0.18202169635103446,
+  "run_gap": 0.18111734424861323,
   "runs": {
    "1000": {
     "confidence": "low",
     "diagnostics": {
-     "equity_value": 20481968152.313416,
-     "implied_pb": 1.9308303568564995,
+     "equity_value": 20322055369.998466,
+     "implied_pb": 1.9161268555632105,
      "seam_ratio": 1.0232236842105271,
-     "tv_share": 0.5203234095395745
+     "tv_share": 0.5176106503663114
     },
     "flags": [
      "base_year_not_representative",
      "confidence_low",
-     "quotes_verified: 9 of 9",
+     "quotes_verified: 8 of 9",
      "shares_at_the_interim: 46,483,000 to 40,576,229, 1,012,608,000 paid for it since the base year"
     ],
     "inputs": {
@@ -62,7 +100,7 @@
      ],
      "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "roe 0.2108, growth 0.0375, r 0.0783, F 10",
+    "old_defaults_inputs": "roe 0.2108, growth 0.0375, r 0.0787, F 10",
     "prior_read_claims": {
      "dropped_unsupported": 12,
      "kept": 48
@@ -80,6 +118,44 @@
       0.02,
       0.04
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.12609754146128196,
+      "beta_se": 0.03983131958993975,
+      "beta_used": 0.5,
+      "beta_used_unclamped": 0.13783089821120817,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.8773900000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "RNR",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9843824377357017,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.07872070234716139,
+     "loading_adjusted": 0.8773900000000001,
+     "rf": 0.0502,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.09868519399017435,
+     "ke_low": 0.05875621070414842,
+     "values_high": {
+      "base": 370.439687660973,
+      "bear": 317.0256662610404,
+      "bull": 504.487921040338
+     },
+     "values_low": {
+      "base": 851.6094521986515,
+      "bear": 559.1307775226605,
+      "bull": 1778.888125240533
+     }
     },
     "reasons": {
      "book_growth": {
@@ -111,10 +187,6 @@
        {
         "id": "P3",
         "quote": "However, there is no assurance that this favorable development on prior accident years net claims and claim expenses will occur in future periods."
-       },
-       {
-        "id": "REC",
-        "quote": "Cost of equity r 0.0783"
        }
       ],
       "quotes_given": 2,
@@ -198,20 +270,20 @@
      "roe_position": "2025 return on opening common equity was 26.9%, helped by a 87.2% combined ratio, $1.09B of favorable prior-year reserve development and $1.18B of investment gains. 2026 is much lower on a GAAP basis. Nine-month income to common was $777M, after $1.18B of mark-to-market investment losses (mostly fixed maturities, which swung to a Q3 net loss). Underlying operating ROE is about 19-20%. A soft market and a property cat-pricing downturn are likely to pull future underwriting returns down from the 2023-2025 peak.",
      "why": "2025 was a peak-ish year with large reserve releases and investment gains, so it overstates the normal return. The company is returning capital through heavy buybacks, with common shares down from 43.96M to 40.84M in nine months, and calls its capital position strong. Book growth is therefore limited by payout, not by regulatory capital."
     },
-    "value_at_old_defaults": 1196.2159868877916,
+    "value_at_old_defaults": 1185.0396870098486,
     "values": {
-     "base": 516.7120032345126,
-     "bear": 400.60642854483547,
-     "bull": 818.2556028100089
+     "base": 512.777180280835,
+     "bear": 398.5226960037756,
+     "bull": 809.0066910139568
     }
    },
    "3000": {
     "confidence": "low",
     "diagnostics": {
-     "equity_value": 24382683245.939972,
-     "implied_pb": 2.3174719534208506,
+     "equity_value": 24169727060.76584,
+     "implied_pb": 2.2977279514070648,
      "seam_ratio": 1.033500000000001,
-     "tv_share": 0.5572084224895889
+     "tv_share": 0.5542961556827017
     },
     "flags": [
      "base_year_not_representative",
@@ -238,7 +310,7 @@
      ],
      "terminal_growth": 0.035
     },
-    "old_defaults_inputs": "roe 0.2108, growth 0.0375, r 0.0783, F 10",
+    "old_defaults_inputs": "roe 0.2108, growth 0.0375, r 0.0787, F 10",
     "prior_read_claims": {
      "dropped_unsupported": 12,
      "kept": 48
@@ -256,6 +328,44 @@
       0.025,
       0.045
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.12609754146128196,
+      "beta_se": 0.03983131958993975,
+      "beta_used": 0.5,
+      "beta_used_unclamped": 0.13783089821120817,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.8773900000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "RNR",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9843824377357017,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.07872070234716139,
+     "loading_adjusted": 0.8773900000000001,
+     "rf": 0.0502,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.09868519399017435,
+     "ke_low": 0.05875621070414842,
+     "values_high": {
+      "base": 430.72041687285684,
+      "bear": 346.53775904169845,
+      "bull": 628.513389456419
+     },
+     "values_low": {
+      "base": 1107.2504173941795,
+      "bear": 627.1062720597923,
+      "bull": 2759.611074582173
+     }
     },
     "reasons": {
      "book_growth": {
@@ -374,20 +484,20 @@
      "roe_position": "2025 return on opening common equity of 26.9% was a strong year in a hard reinsurance market (combined ratio 87.2%) with large favorable reserve releases and investment gains. 2026 is lower: the nine-month return is 9.6% annualized because $1.18B of mark-to-market losses on fixed maturities hit income in Q3, while operating ROE was about 20%. Underlying earnings are intact, but premiums are shrinking and pricing is softening, so I fade the return toward a mid-teens level, still well above the 7.83% cost of equity.",
      "why": "2025 benefited from a benign catastrophe year, large favorable prior-year development and investment gains, so it overstates a through-the-cycle return. The company is shrinking common equity through buybacks (common equity about $10.60B at Sep 30, 2026 versus $10.86B at year-end 2025) and shrinking premiums, which shows payout is not limited by regulatory capital. Year 1 (2026) is nearly complete: the nine-month income to common is $777M, and I assume a roughly $450M Q4."
     },
-    "value_at_old_defaults": 1196.2159868877916,
+    "value_at_old_defaults": 1185.0396870098486,
     "values": {
-     "base": 620.1816597919188,
-     "bear": 439.37480981221967,
-     "bull": 1071.3607107202154
+     "base": 614.8979419364472,
+     "bear": 437.01112040219044,
+     "bull": 1057.6277743391029
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": 1196.2159868877916,
-  "value_at_old_defaults_quoted": 1196.2159868877916,
-  "version": "decided.fin.v4 2026-12-23 audit"
+  "value_at_old_defaults": 1185.0396870098486,
+  "value_at_old_defaults_quoted": 1185.0396870098486,
+  "version": "decided.fin.v5 2026-12-23 audit"
  },
- "equity_value": 23065428809.80466,
+ "equity_value": 22878401998.34571,
  "family": "financial",
  "far_from_price": false,
  "filed_shares": 40576229.0,
@@ -396,7 +506,7 @@
   "The company repurchased $310.1 million of common shares in Q3 and a further $143.8 million between October 1 and October 23."
  ],
  "in_code_book": false,
- "ke": 0.07832070234716138,
+ "ke": 0.07872070234716139,
  "market_cap_at_publish": 13148355407,
  "model": "claude-sonnet-5-5",
  "news": [],
@@ -404,20 +514,23 @@
  "pending_offer": null,
  "price_at_publish": 325.38,
  "qwen_book": null,
- "rate_band_verdicts": null,
+ "rate_band_verdicts": {
+  "high": "BUY",
+  "low": "BUY"
+ },
  "reading": {
   "date": "2026-12-22T18:15:57Z",
   "model": "claude-sonnet-5-5 via the Claude Code command line",
-  "reused": false,
+  "reused": true,
   "run_dir": "cache/m3m_sonnet/runs/RNR_20261222T181557Z_f77d21f57f2a_1"
  },
  "release_truncated": [
   "0000913144-26-000096"
  ],
- "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
+ "screener_commit": "5cb6ea88450c7289b0cbd47c4435228fbb2aa450",
  "seed_base": {
-  "1000": 516.7120032345126,
-  "3000": 620.1816597919188
+  "1000": 512.777180280835,
+  "3000": 614.8979419364472
  },
  "seeds_agree": true,
  "share_unit_note": null,
@@ -1149,18 +1262,18 @@
  },
  "ticker": "RNR",
  "under_review": null,
- "upside": 0.7542443975559825,
+ "upside": 0.7400200473867302,
  "valuation": null,
- "value_base": 568.4468315132158,
- "value_bear": 419.9906191785276,
- "value_bull": 944.8081567651121,
+ "value_base": 563.837561108641,
+ "value_bear": 417.766908202983,
+ "value_bull": 933.3172326765298,
  "value_per_filed_share": {
-  "base": 568.4468315132158,
-  "bear": 419.9906191785276,
-  "bull": 944.8081567651121
+  "base": 563.837561108641,
+  "bear": 417.766908202983,
+  "bull": 933.3172326765298
  },
  "valued": true,
  "verdict": "BUY",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return +26.2 points a year against the required return over 3 years"
+ "verdict_depends_on_rate": false,
+ "verdict_reason": "expected return +25.8 points a year against the required return over 3 years"
 }
