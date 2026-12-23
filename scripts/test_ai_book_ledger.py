@@ -53,7 +53,7 @@ def _run(tmp_path, monkeypatch, session, overlay, seed=None, start="2026-11-27")
               "tickers": {t: {"fct_rank": i + 1, "fct_band": "research_now", "fct_veto": None, "fct_llm_veto": None} for i, t in enumerate(ON_LIST)}}
     (d / "factor_scores.json").write_text(json.dumps(factor), encoding="utf-8")
     monkeypatch.setattr(tp, "FACTOR_SCORES_JSON", d / "factor_scores.json")
-    for name in ("DEPTH_OVERLAY_JSON", "GEMINI_OVERLAY_JSON", "OPUS_OVERLAY_JSON", "V4_PAPER_OVERLAY_JSON", "DIVIDENDS_JSON", "MY_PORTFOLIO_JSON", "RISK_STATE_JSON"):
+    for name in ("DEPTH_OVERLAY_JSON", "GEMINI_OVERLAY_JSON", "OPUS_OVERLAY_JSON", "V4_PAPER_OVERLAY_JSON", "DIVIDENDS_JSON", "MY_PORTFOLIO_JSON", "RISK_STATE_JSON", "CIK_MAP_JSON"):
         monkeypatch.setattr(tp, name, d / f"absent_{name}.json")
     op = d / "gemini_c_overlay.json"
     if overlay is None:
@@ -155,3 +155,16 @@ def test_main_does_not_enter_a_stock_under_review_keeps_a_held_one_and_enters_wh
     book = _run(tmp_path, monkeypatch, "2026-12-03", _under_review(read(TESTB="BUY"), "TESTA"))      # TESTB was read again: the mark is gone
     assert set(_ai(book)["state"]["holdings"]) == {"TESTA", "TESTB", "TESTE"}
     assert [t["date"] for t in _ai(book)["trades"] if t["ticker"] == "TESTB"] == ["2026-12-03"]
+
+
+def test_one_share_class_for_each_company():
+    r = read(TESTB="BUY")
+    for t, alpha in (("TESTA", 17.0), ("TESTB", 20.0), ("TESTE", 5.0)):
+        r["tickers"][t]["alpha_pts"] = alpha
+    cik = {"TESTA": "1", "TESTB": "1", "TESTE": "2"}
+    pick = lambda *held, m=cik: set(tp.ai_book_targets(r, held=frozenset(held), cik=m))    # noqa: E731
+    assert pick() == pick("TESTA", "TESTB") == {"TESTB", "TESTE"}                          # the higher expected return, new or both held
+    assert pick("TESTA") == {"TESTA", "TESTE"}                                             # a class held alone stays
+    assert pick(m={}) == pick(m=None) == {"TESTA", "TESTB", "TESTE"}                       # no map: every ticker is its own company
+    r["tickers"]["TESTB"]["verdict"] = "WATCH"
+    assert pick("TESTB") == {"TESTA", "TESTE"}

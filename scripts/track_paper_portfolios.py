@@ -64,6 +64,7 @@ STOCKS_JSON = DATA / "stocks.json"
 FACTOR_SCORES_JSON = DATA / "factor_scores.json"
 DEPTH_OVERLAY_JSON = DATA / "depth_overlay.json"             # RS2 depth verdicts — rn_depth ledger targets
 GEMINI_OVERLAY_JSON = DATA / "gemini_overlay.json"           # interim Gemini verdicts — rn_gemini ledger targets (paper only)
+CIK_MAP_JSON = DATA / "cik_map.json"                         # {ticker: the SEC's company number}: two share classes, one company
 GEMINI_C_OVERLAY_JSON = DATA / "gemini_c_overlay.json"       # the filings read by Gemini and Claude Opus (rs2-local gemini_ondemand): the Claude books follow it once it covers the list
 OPUS_OVERLAY_JSON = DATA / "opus_overlay.json"               # Opus valuation verdicts (SPEC opus_v1) — rn_opus ledger targets (paper only)
 V4_PAPER_OVERLAY_JSON = DATA / "v4_paper_overlay.json"       # engine v2.1 shadow verdicts, EXPERIMENTAL and unpromoted — rn_v4 targets (paper only)
@@ -206,16 +207,32 @@ def ai_verdicts(opus_tk: dict, read: dict) -> dict:
     return out
 
 
-def ai_book_targets(read: dict, held=frozenset()) -> dict:
+def one_per_company(names, rows, cik, held):
+    """`names` with one share class for each company (operator 2026-12-23: two classes gave one company twice the weight). `cik`: {ticker: the SEC's
+    number of the company}; a ticker without one stands alone. Of two, a class already held alone stays, so the book does not swap back and forth; else
+    the one with the higher expected return in its report (the same company, cheaper)."""
+    best = {}
+    for t in names:
+        c = cik.get(t) or t
+        alpha = rows[t].get("alpha_pts")
+        key = (t in held, float("-inf") if alpha is None else alpha, t)
+        if c not in best or key > best[c][0]:
+            best[c] = (key, t)
+    keep = {t for _, t in best.values()}
+    return [t for t in names if t in keep]
+
+
+def ai_book_targets(read: dict, held=frozenset(), cik=None) -> dict:
     """{ticker: weight_pct} for the AI book (operator 2026-11-27): every stock the filings read ran on and gives BUY, equally
     weighted. No screener gate: a stock read on request counts as one on the list. Names the operator excluded are never in
     the file (rs2-local leaves them out when it publishes).
     Under review (operator 2026-11-27, the held-names plan, H3): a BUY stock whose report carries `under_review` (a serious
     warning raised after the report was made; rs2-local news_watch) is not ENTERED until it has been read again. A stock the
-    book already holds (`held`) stays: monitoring never sells, only a changed verdict does."""
+    book already holds (`held`) stays: monitoring never sells, only a changed verdict does. One share class for each company (one_per_company)."""
     tk = (read or {}).get("tickers") if isinstance(read, dict) else None
     names = [t for t, r in (tk or {}).items() if isinstance(r, dict) and r.get("analysis") != "not run" and r.get("verdict") == "BUY"
              and (not r.get("under_review") or t in held)]
+    names = one_per_company(names, tk or {}, cik or {}, held)
     if not names:
         return {}
     weight = 100.0 / max(len(names), MIN_EQUAL_NAMES)
@@ -1575,7 +1592,8 @@ def main():
         restart_ai_book(ledgers, as_of)
         read_raw = load_json(GEMINI_C_OVERLAY_JSON, {}) or {}
         read_tk = (read_raw.get("tickers") or {}) if isinstance(read_raw, dict) else {}
-        ai_targets = ai_book_targets(read_raw, held=frozenset(ledgers["ai_book"]["state"]["holdings"]))
+        ai_targets = ai_book_targets(read_raw, held=frozenset(ledgers["ai_book"]["state"]["holdings"]),
+                                     cik=(load_json(CIK_MAP_JSON, {}) or {}).get("map"))
         unknown_ai = {t for t in ledgers["ai_book"]["state"]["holdings"] if t not in read_tk}
         if as_of < AI_BOOK_START:
             print(f"  · ai_book: not advanced before its restart on {AI_BOOK_START}", file=sys.stderr)
@@ -1587,7 +1605,7 @@ def main():
             backfill_benches(ledgers["ai_book"])
         if read_tk and as_of >= AI_BOOK_START:
             waiting = sorted(t for t, r in read_tk.items() if isinstance(r, dict) and r.get("analysis") != "not run"
-                             and r.get("verdict") == "BUY" and t not in ai_targets)
+                             and r.get("verdict") == "BUY" and t not in ai_targets and r.get("under_review"))
             print(f"  · ai_book: {len(ai_targets)} BUY name(s) of {len(read_tk)} read"
                   + (f"; not entered while under review: {waiting}" if waiting else ""), file=sys.stderr)
 
