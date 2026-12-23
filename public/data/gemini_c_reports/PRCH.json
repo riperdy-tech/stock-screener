@@ -2,18 +2,25 @@
  "alpha_pts": null,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
- "claims": 123,
- "claims_supported": 120,
- "date": "2026-11-18T06:17:13Z",
+ "based_on": {
+  "accepted": "2026-10-28T21:06:59.000Z",
+  "accepted_utc": "2026-10-29T01:06:59Z",
+  "accession": "0001784535-26-000059",
+  "decision_time": "2026-12-23T08:25:20Z",
+  "form": "10-Q",
+  "period": "2026-09-30"
+ },
+ "claims": 71,
+ "claims_supported": 60,
+ "date": "2026-12-23T08:25:20Z",
  "family": "operating",
  "flags": [
-  "Homeowners of America Holding Corporation and Porch Insurance Reciprocal Exchange entered into a Purchase Agreement to acquire Allied Trust Insurance Company, Allied Underwriters LLC, and Lonestar Lagniappe Reinsurance Holdings, LLC.",
-  "Porch and the Reciprocal entered into an at-the-market distribution agreement with StoneX Financial Inc. under which the Reciprocal may sell up to 10 million existing Porch common shares and Porch may issue and sell up to 5 million common shares.",
-  "Porch reported quarterly results that exceeded expectations and raised full-year Porch-Owned Segments guidance for Revenue (Excluding Reciprocal) to $518m to $523m, Gross Profit (Excluding Reciprocal) to $438m to $443m, and Adjusted EBITDA (Excluding Reciprocal) to $135m to $140m."
+  "Porch entered a purchase agreement for the Allied Trust acquisition. The Reciprocal will buy the insurance carrier for $55 million in cash base price. Porch's subsidiary will buy the managing general agency and captive reinsurer for a $95 million base price, of which $75 million is cash and $20 million is expected PRCH shares. The deal had not closed at the release date.",
+  "With its third-quarter results, Porch raised full-year Adjusted EBITDA (Excluding Reciprocal) guidance to $135m to $140m from a prior $119m to $125m."
  ],
  "in_code_book": false,
  "ke": null,
- "model": "gemini-4-hydrogen-high",
+ "model": "claude-sonnet-5-5",
  "news": [
   {
    "day": "2026-12-21",
@@ -51,1713 +58,851 @@
  "pending_offer": null,
  "qwen_book": null,
  "rate_band_verdicts": null,
- "screener_commit": "66e779f8d7bd30fc478bb9b79d2d6b9992536096",
- "source": "on request (tax fallback rerun)",
+ "reading": {
+  "date": "2026-12-23T08:25:20Z",
+  "model": "claude-sonnet-5-5 via the Claude Code command line",
+  "reused": false,
+  "run_dir": "cache/m3m_sonnet/runs/PRCH_20261223T082520Z_4e906f69c2b7_1"
+ },
+ "release_truncated": [],
+ "screener_commit": "5cb6ea88450c7289b0cbd47c4435228fbb2aa450",
+ "source": "screener list refresh",
  "tasks": {
   "business_model": [
    {
-    "basis": "stated in the 2025 Form 10-K (Item 1 and Item 7) and Q3 2026 Form 10-Q (Item 2)",
-    "claim": "Beginning in January 2025, Porch operates four reportable segments: three owned by Porch (Insurance Services, Software & Data, and Consumer Services, collectively called Porch Shareholder Interest) and the Reciprocal Segment, which Porch manages but does not own.",
+    "basis": "Stated in the 10-K Business and MD&A sections.",
+    "claim": "Porch describes itself as a homeowners insurance company, but it manages the insurer rather than owning it. It operates the Porch Reciprocal Exchange (the Reciprocal) and earns commissions and fees for doing so.",
     "facts": [
      "P1",
-     "P3",
-     "P4"
+     "P3"
     ],
     "quotes": [
-     "Beginning in January 2025, we operate under four reportable segments that are also our operating segments.",
-     "We collectively call these three segments, along with corporate functions, the \u201cPorch Shareholder Interest.\u201d",
-     "Our fourth segment, the Reciprocal Segment, is managed, but not owned, by Porch and, at this time, is consolidated for reporting purposes."
+     "Porch continues to manage and operate the Reciprocal, providing critical services such as underwriting, policy renewal, risk and portfolio management, financial oversight, and investment guideline setting."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 2025 Form 10-K (Item 1, Item 1A, and Item 7), Q3 2026 Form 10-Q (Item 2), and Q3 2026 earnings release",
-    "claim": "The Insurance Services segment earns management fees and commissions from operating the Reciprocal, policy fees from policyholders, agency lead fees, interest on $106 million of surplus notes at 9.75% plus SOFR, and captive reinsurance premiums.",
+    "basis": "Stated in the 10-K and 10-Q text.",
+    "claim": "Porch reports four segments. Three are owned by Porch: Insurance Services, Software & Data, and Consumer Services. The fourth, the Reciprocal Segment, is managed but not owned by Porch and is consolidated for reporting.",
     "facts": [
      "P1",
-     "P3",
-     "P4",
+     "P4"
+    ],
+    "quotes": [
+     "Beginning in January 2025, we operate under four reportable segments that are also our operating segments."
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Stated in the 10-K and the Q3 earnings release; the elimination in consolidation is inferred from the footnote and the 10-K.",
+    "claim": "Insurance Services is the largest earner in the latest quarter. It collects management fees and policy fees from the Reciprocal and policyholders, lead fees from agencies, and interest on surplus notes, and it includes a captive reinsurer. Q3 2026 segment revenue was $102,815 (table in thousands) and Adjusted EBITDA was $50,126 (table in thousands).",
+    "facts": [
+     "P1",
      "P6"
     ],
     "quotes": [
      "Our Insurance Services segment earns management fees from the Reciprocal in exchange for managing and operating its business.",
-     "Porch now holds $106 million of surplus notes due from the Reciprocal which pay interest of 9.75% plus SOFR.",
-     "Porch earns management fees and quota share reinsurance premiums from the Reciprocal.",
-     "The Insurance Services segment also holds the surplus notes issued by the Reciprocal and includes our captive reinsurer which provides reinsurance support to improve capital efficiency for the Reciprocal."
+     "Insurance Services revenue of $102.8 million, up 39% YoY"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 2025 Form 10-K (Item 1) and Q3 2026 Form 10-Q (Item 2)",
-    "claim": "The Software & Data segment sells subscription and predominantly transactional SaaS products to inspection, mortgage, title, and roofing companies, serving approximately 18 thousand companies.",
+    "basis": "Stated in the 10-K and the Q3 release segment and KPI tables.",
+    "claim": "Software & Data sells subscription and mostly transactional software to home inspection, mortgage, title and roofing companies, plus property data (Home Factors) to insurers. Q3 2026 revenue was $22,329 (table in thousands), down from $24,635 (table in thousands). The company count fell while revenue per company rose.",
     "facts": [
      "P1",
-     "P4"
+     "P6"
     ],
     "quotes": [
-     "We provide software, on a subscription and predominantly transactional basis, to inspection, mortgage, title, and roofing companies.",
-     "Beyond insurance, Porch is a leader in the home software-as-a-service (\u201cSaaS\u201d) space, serving approximately 18 thousand companies across industries essential to the home-buying process\u2014home inspectors, title companies, mortgage providers, and more."
+     "We provide software, on a subscription and predominantly transactional basis, to inspection, mortgage, title, and roofing companies."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 2025 Form 10-K (Item 1 and Item 1A) and Q3 2026 Form 10-Q (Item 2)",
-    "claim": "Through Porch Group Media and Home Factors, the Software & Data segment sells property insights covering approximately 90% of U.S. homes and mover marketing products to insurance carriers and other businesses.",
+    "basis": "Stated in the 10-K and the Q3 release tables.",
+    "claim": "Consumer Services sells home warranty products and moving-related services (movers, TV/Internet, security) to consumers. Q3 2026 revenue was $18,309 (table in thousands), down from $19,367 (table in thousands). Monetized services fell while revenue per service rose.",
     "facts": [
      "P1",
-     "P4"
+     "P6"
     ],
     "quotes": [
-     "Porch Group Media is a leading provider of data solutions, including Home Factors, our unique property insights product.",
-     "With insights into approximately 90% of U.S. homes, Home Factors provides interior and exterior attributes and condition data to help insurance carriers improve underwriting, pricing, and risk selection.",
-     "This segment includes several strategically important businesses, including home inspection software, title and mortgage software, Home Factors (our unique property insights product), and mover marketing products."
+     "Our Consumer Services segment provides warranty products through Porch Warranty and other warranty brands to protect the whole home."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 2025 Form 10-K (Item 1) and Q3 2026 Form 10-Q (Item 2)",
-    "claim": "The Consumer Services segment sells whole-home, service line, and extended labor warranties across 50 states and Washington, D.C., alongside moving and home-setup services to consumers.",
+    "basis": "Stated in the 10-K, 10-Q MD&A, the Q3 release and the income statement.",
+    "claim": "The Reciprocal Segment sells property insurance and earns revenue mainly from premiums. It is owned by its policyholder-members, not by Porch, so its results do not accrue to Porch shareholders even though they are consolidated. Q3 2026 Reciprocal revenue was $58,141 (table in thousands). Net loss attributable to the Reciprocal was (3,172) (table in thousands) in the quarter and (16,276) (table in thousands) over nine months.",
     "facts": [
      "P1",
-     "P4"
-    ],
-    "quotes": [
-     "Our warranty business offers various products such as whole-home, service line, and extended labor warranties in 50 states and Washington, D.C.",
-     "Porch Moving Group includes the MovingPlace, HireAHelper, SML, and Moving Staffers brands, and is primarily a marketplace offering labor-only moving services which has recently expanded to offer full-service moving services.",
-     "Our Consumer Services segment also provides moving-related services such as movers, TV/Internet, and security."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 2025 Form 10-K (Item 1) and Q3 2026 Form 10-Q (Item 2)",
-    "claim": "The Reciprocal Segment, which includes HOA and the policyholder-owned Reciprocal, sells property-related insurance products in 20 states and earns revenue primarily from policy premiums.",
-    "facts": [
-     "P1",
-     "P4"
+     "P4",
+     "P6",
+     "F2"
     ],
     "quotes": [
      "The Reciprocal Segment provides policyholders with insurance to protect their homes, earning revenue primarily through premiums collected on policies.",
-     "The Reciprocal offers property-related insurance products in 20 states.",
      "The Reciprocal is a separate legal entity, owned by its member policyholders, and is not owned, wholly or in part, by the Company."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the Q3 2026 earnings release (Exhibit 99.1)",
-    "claim": "In the Three Months Ended September 30, 2026, Consolidated Revenue was $143,860 (table in thousands) and Porch-Owned Segments Revenue (Excluding Reciprocal) was $140,785 (table in thousands), led by Insurance Services at $102,815 (table in thousands), Software & Data at $22,329 (table in thousands), and Consumer Services at $18,309 (table in thousands).",
+    "basis": "Stated in the Q3 earnings release KPI table and highlights.",
+    "claim": "Insurance Services revenue is driven by Reciprocal written premium and policies written, which in turn depend on distribution. Q3 2026 Reciprocal Written Premium was $161.0 million versus $137.5 million, and policies written were 67.5 (thousands) versus 47.7 (thousands). Premium per policy fell from $2,884 to $2,384, so growth came from volume.",
     "facts": [
      "P6"
     ],
     "quotes": [
-     "Porch-Owned Segments Revenue (Excluding Reciprocal)\u00b2, representing the revenue contributions across the Porch-owned businesses, was $140.8 million, up 22% YoY, led by Insurance Services revenue of $102.8 million, up 39% YoY.",
-     "Revenue | (a) | $102,815 | $22,329 | $18,309 | $58,141",
-     "Consolidated Revenue | $143,860 | $127,288",
-     "Porch-Owned Segments Revenue (Excluding Reciprocal) | $140,785 | $115,074"
+     "Top-of-funnel expansion continued, with Q3 2026 producing agency branch locations rising 114% from Q3 2025 and quote volumes rising 79% from Q3 2025."
     ],
-    "support": "supported"
+    "support": "number_not_listed"
    },
    {
-    "basis": "stated in the 2025 Form 10-K (Item 1A), Q3 2026 Form 10-Q (Item 2), and Q3 2026 earnings release",
-    "claim": "Insurance Services revenue is driven by Reciprocal Written Premium, producing agency branch locations, quote volumes, and customer conversion, with Reciprocal Policies Written growing 42% year-over-year on $161.0 million of Reciprocal Written Premium in 2026.",
+    "basis": "Stated in the 10-K MD&A and repeated in the 10-Q MD&A.",
+    "claim": "Porch's fee income depends on the Reciprocal's size and health. The filings say a decline in the Reciprocal's business would reduce premiums and the management fees Porch receives.",
     "facts": [
-     "P2",
+     "P3",
      "P4",
-     "P6"
+     "P2"
     ],
     "quotes": [
-     "Adjusted EBITDA (Excluding Reciprocal)\u00b2 of $44.5 million grew 116% YoY, largely driven by $161.0 million of Reciprocal Written Premium (\u201cRWP\u201d)\u00b9 and 42% YoY growth in Reciprocal Policies Written\u00b9.",
-     "Top-of-funnel expansion continued, with Q3 2026 producing agency branch locations rising 114% from Q3 2025 and quote volumes rising 79% from Q3 2025.",
      "A decline in the business of the Reciprocal almost certainly could have as a consequence a decline in the total premiums paid and a correspondingly adverse effect on the amount of the management fees received by our Insurance Services segment."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 2025 Form 10-K (Item 1A and Item 7)",
-    "claim": "Consolidated revenue increases when Porch's captive reinsurer retains a higher proportion of premiums, reducing the external reinsurance costs that offset revenue.",
+    "basis": "Stated in the 10-K risk factors and MD&A and the Q3 table. The link between the Q3 margin drop and claims is inferred, as the cause is not given in the excerpt.",
+    "claim": "Claims and reinsurance costs sit mainly in the Reciprocal, not with Porch. Q3 2026 Reciprocal cost of revenue was $20,932 (table in thousands) versus $11,509 (table in thousands), and its gross margin fell to 64% from 78%. Weather and catastrophe losses are the main swing factor.",
     "facts": [
      "P2",
-     "P3"
+     "P3",
+     "P6"
     ],
     "quotes": [
-     "This increase was primarily attributable to lower external reinsurance costs offsetting revenue.",
-     "In 2025, our captive reinsurer retained a higher proportion of premiums than in the prior year.",
-     "Additionally, capital held by the captive cannot be used elsewhere within the Company without applicable regulatory pre-approval."
+     "The Reciprocal bears the cost of paying insured claims."
     ],
-    "support": "supported"
+    "support": "number_not_found"
    },
    {
-    "basis": "stated in the 2025 Form 10-K (Item 1, Item 1A, and Item 7)",
-    "claim": "Non-insurance revenue is driven by early access to homebuyers before a move, SaaS utilization and price increases such as Rynoh's 20% price increase, Home Factors monetization, and U.S. housing market conditions.",
-    "facts": [
-     "P1",
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "We know when homebuyers are moving approximately six weeks before they move due to our unique early insight.",
-     "In Software and Data, Rynoh implemented a 20% price increase in the first quarter, in line with strategic pricing goals.",
-     "Our brands and businesses are sensitive to general economic events, trends and conditions, including those related to, without limitation, the housing and financial markets, which impacts the demand and costs for a portion of our products and services."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 2025 Form 10-K (Item 1, Item 1A, and Item 7)",
-    "claim": "Consolidated cost of revenue is driven by insurance claims and loss adjustment expenses, which fluctuate with seasonal weather, catastrophes, and material and labor inflation, and fell 40% in 2025 to $142.4 million due to strong underwriting and fewer catastrophic weather events.",
-    "facts": [
-     "P1",
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "Total consolidated cost of revenue including the Reciprocal decreased by $93.5 million, or 40%, from $235.9 million for the year ended December 31, 2024, to $142.4 million for the year ended December 31, 2025.",
-     "The decrease was primarily the result of strong underwriting at the Reciprocal and fewer catastrophic weather events impacting the Reciprocal, which limited the number of claims.",
-     "Claims costs may be adversely affected by increases in costs of home repair as a result of inflated material costs, supply chain shortages, increases in labor costs, and demand surge during catastrophic events."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the Q3 2026 Form 10-Q financial statements and 2025 Form 10-K (Item 1A and Item 7)",
-    "claim": "For the 9 Months Ended Sep. 30, 2026, operating expenses consisted of selling and marketing of 124,857 (table in thousands), general and administrative of 92,028 (table in thousands), and product and technology of 43,620 (table in thousands), driven by insurance agency incentives, digital marketing, software development payroll, and legal and partnership costs.",
+    "basis": "The figures are stated in the 10-Q income statement. The quote is the 10-K explanation for 2025. Applying it to 2026 is inferred.",
+    "claim": "Selling and marketing is the largest operating expense. Nine-month 2026 selling and marketing was 124,857 (table in thousands) versus 102,542 (table in thousands). Nine-month cost of revenue was 119,568 and revenue was 405,865.",
     "facts": [
      "F2",
-     "P2",
      "P3"
     ],
     "quotes": [
-     "Selling and marketing | 43,461 | 39,386 | 124,857 | 102,542",
-     "The increase was primarily attributable to incentives to insurance agencies as part of our growth strategy, as well as increased marketing expenses related to new warranty products.",
-     "The increase was primarily driven by an increase in payroll expenses related to software development and an increase in overall software expense.",
-     "We have made, and expect to continue to make, significant marketing expenditures, primarily for digital marketing such as paid search engine marketing, display advertising and third-party affiliate agreements."
+     "The increase was primarily attributable to incentives to insurance agencies as part of our growth strategy, as well as increased marketing expenses related to new warranty products."
     ],
-    "support": "supported"
+    "support": "number_not_listed"
    },
    {
-    "basis": "stated in the October 13, 2026 Form 8-K (Exhibit 99.1) and Q3 2026 Form 10-Q (Part II, Item 1A)",
-    "claim": "On October 13, 2026, Porch and the Reciprocal agreed to acquire Allied Trust's managing general agency and insurance carrier to expand the fee-and-commission insurance model into new states including Louisiana, subject to closing conditions and regulatory approval.",
+    "basis": "Stated in the 10-Q income statement and the Q3 release. The inference that interest absorbs most operating profit is a comparison of the two stated figures.",
+    "claim": "Debt service is a major fixed cost. Nine-month 2026 interest expense was (44,507) (table in thousands) against operating income of 25,792. Convertible debt principal was $467.3 million, made up of 9.00% notes due 2030 and 6.75% secured notes due 2028.",
     "facts": [
-     "P5",
-     "P9"
-    ],
-    "quotes": [
-     "Porch Group, Inc. (\u201cPorch Group\u201d, \u201cPorch\u201d or the \u201cCompany\u201d) (NASDAQ: PRCH), a new kind of homeowners insurance company, today announced that Porch Insurance Reciprocal Exchange (the \u201cReciprocal\u201d) and Porch Group have entered into a definitive agreement to acquire Allied Trust\u2019s insurance carrier and managing general agency, respectively.",
-     "Following closing, Allied Trust is expected to operate under the same structure as Porch Group\u2019s existing insurance business.",
-     "Completion of the Acquisition is subject to conditions, including the receipt of required approvals from the Texas Department of Insurance and other applicable insurance regulators, the absence of any legal restraint, and the accuracy of representations and the performance of covenants by the parties."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the Q3 2026 Form 10-Q financial statements and 2025 Form 10-K (Item 1A)",
-    "claim": "Debt service is a significant non-operating cost, with interest expense of (44,507) (table in thousands) in the 9 Months Ended Sep. 30, 2026, on 12,376 of current debt and 391,879 of long-term debt (table in thousands).",
-    "facts": [
-     "F1",
      "F2",
-     "P2"
+     "P6"
+    ],
+    "quotes": [],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the Q3 release; the interest income in Insurance Services comes from the 10-K segment description.",
+    "claim": "Porch holds $106 million of surplus notes issued by the Reciprocal and earns interest on them. The notes are eliminated in consolidation.",
+    "facts": [
+     "P6"
     ],
     "quotes": [
-     "Interest expense | (15,126) | (13,963) | (44,507) | (37,265)",
-     "Long-term debt | 391,879 | 385,060",
-     "In addition, servicing our indebtedness requires a significant amount of cash, and we may not have sufficient cash flow from our business to make such payments."
+     "Porch also holds $106 million surplus notes from the Reciprocal, which are eliminated in consolidation."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Q3 release and the 10-Q risk factors. Nothing has been recognized in the financial statements yet.",
+    "claim": "A pending Allied Trust acquisition would expand the insurance business. The Reciprocal would buy the carrier for a base price of $55 million in cash plus $50 million of deferred consideration. Porch would buy the managing general agency and captive reinsurer for $95 million. Closing is expected in the first quarter of 2027 and needs regulatory approval.",
+    "facts": [
+     "P6",
+     "P5"
+    ],
+    "quotes": [
+     "The closing will not occur earlier than January 1, 2027, and the Company currently expects the acquisition to close in the first quarter of 2027."
     ],
     "support": "supported"
    }
   ],
   "competitive_position": [
    {
-    "basis": "Stated directly in the Business section of the 10-K and the MD&A Business Overview of the Q3 2026 10-Q.",
-    "claim": "Porch's home SaaS platform provides visibility into approximately 90% of U.S. homebuyers and approximately 90% of U.S. homes, with companies served reported as approximately 24 thousand in the annual report and approximately 18 thousand in the third-quarter report.",
+    "basis": "Stated in the 10-K as management's own description. The packet has no independent test of the claim.",
+    "claim": "Porch presents itself as a data-advantaged homeowners insurer: it says it has visibility into approximately 90% of U.S. homes and uses that data to price and select risk.",
     "facts": [
-     "P1",
-     "P4"
+     "P1"
     ],
     "quotes": [
-     "Beyond insurance, Porch is a leader in the home software-as-a-service (\u201cSaaS\u201d) space, serving approximately 24 thousand companies across industries essential to the home-buying process\u2014home inspectors, title companies, mortgage providers, and more.",
-     "Beyond insurance, Porch is a leader in the home software-as-a-service (\u201cSaaS\u201d) space, serving approximately 18 thousand companies across industries essential to the home-buying process\u2014home inspectors, title companies, mortgage providers, and more.",
-     "Our deep relationships and proprietary data give us unique visibility into approximately 90% of U.S. homebuyers and approximately 90% of U.S. homes, enabling superior risk assessment and competitive pricing."
+     "Leveraging unique property insights, we can assess risk with greater precision, enabling competitive pricing for low-risk customers and avoiding high-risk customers, while delivering superior underwriting performance.",
+     "Our deep relationships and proprietary data give us unique visibility into approximately 90% of U.S. homes, enabling superior risk assessment and competitive pricing."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in Item 1 and Item 7 of the 2025 Form 10-K.",
-    "claim": "Porch holds embedded software positions in home inspections and real estate closings, with ISN covering roughly half of U.S. home inspections in 2025 and Rynoh utilized in approximately 40% of real estate closings in 2025 while implementing a 20% price increase.",
+    "basis": "Stated in the 10-K.",
+    "claim": "The 10-K cites an improving Reciprocal attritional loss ratio as evidence for the data advantage: 17% for 2025 versus 22% for 2024.",
     "facts": [
-     "P1",
-     "P3"
+     "P1"
+    ],
+    "quotes": [
+     "which was 17% and 22% for the years ended December 31, 2025, and 2024, respectively."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company's earnings release.",
+    "claim": "Insurance distribution is expanding quickly. In Q3 2026 Insurance Services revenue was $102.8 million (up 39%), Reciprocal policies written grew 42%, agency branch locations rose 114% and quote volumes rose 79%.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Top-of-funnel expansion continued, with Q3 2026 producing agency branch locations rising 114% from Q3 2025 and quote volumes rising 79% from Q3 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the earnings release tables and text.",
+    "claim": "Insurance Services economics improved in Q3 2026. Gross profit was 57% of Reciprocal Written Premium (45% a year earlier) and Adjusted EBITDA was 31% of RWP (18% a year earlier). Adjusted EBITDA (Excluding Reciprocal) was $44.5 million, up 116%. These are non-GAAP measures.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Importantly, Insurance Services is operating as a Rule of 80 business in a soft insurance market"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the key performance table (dollars in millions unless otherwise indicated) and the CEO's 'soft insurance market' remark.",
+    "claim": "The growth is skewed toward volume over price. RWP rose 17% to $161.0 million from $137.5 million, while policies written rose 42%. RWP per policy written fell to $2,384 from $2,884, which is consistent with the soft market the CEO mentions.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the segment tables. Any link to competitive position is inferred.",
+    "claim": "The Reciprocal segment's margin weakened even as it grew. Its Q3 2026 gross margin was 64% versus 78% a year earlier, and its cost of revenue rose to 20,932 from 11,509 (table in thousands).",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K as management's own figures.",
+    "claim": "Porch holds leading positions in niche home-transaction software. ISN brands account for roughly half of U.S. home inspections and Rynoh was used in approximately 40% of real estate closings in 2025.",
+    "facts": [
+     "P1"
     ],
     "quotes": [
      "ISN brands provide a range of offerings for inspection businesses, and together represent roughly half of all U.S. home inspections in 2025.",
-     "Rynoh software was utilized in approximately 40% of all real estate closings in 2025.",
-     "In Software and Data, Rynoh implemented a 20% price increase in the first quarter, in line with strategic pricing goals."
+     "Rynoh software was utilized in approximately 40% of all real estate closings in 2025."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in Item 1 of the 2025 Form 10-K.",
-    "claim": "Early mover visibility gives Porch lead time to cross-sell home services, while its warranty business operates across 50 states and Washington, D.C., pairing warranty protection with homeowners insurance.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "We know when homebuyers are moving approximately six weeks before they move due to our unique early insight.",
-     "Therefore, we have the ability to cross-sell a variety of products at the time they are most needed.",
-     "Our warranty business offers various products such as whole-home, service line, and extended labor warranties in 50 states and Washington, D.C."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Item 1 of the 2025 Form 10-K.",
-    "claim": "Porch uses Home Factors property data to price risk and avoid adverse selection across the Reciprocal's 20 insurance states, evidenced by the Reciprocal's Attritional Loss Ratio improving from 22% in 2024 to 17% in 2025.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "The Reciprocal offers property-related insurance products in 20 states.",
-     "Our unique property data from Home Factors enhances our underwriting models and, where applicable, helps create a pricing advantage for well-maintained homes and prevent adverse selection for poorly maintained homes.",
-     "This data has enabled us to more accurately underwrite risk, and as a result, we have seen an improvement in the Reciprocal\u2019s Attritional Loss Ratio (see Non-GAAP Financial Measures in Item 7. Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations for definition), which was 17% and 22% for the years ended December 31, 2025, and 2024, respectively."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the Q3 2026 earnings release (Exhibit 99.1 to Form 8-K).",
-    "claim": "In the third quarter of 2026, distribution and conversion expanded sharply, with producing agency branch locations up 114%, quote volumes up 79%, Reciprocal Policies Written up 42%, and RWP from new customers up 178% year-over-year.",
+    "basis": "Stated in the release's key performance and segment tables.",
+    "claim": "The software customer base is shrinking while revenue per customer rises. The average number of companies fell to 18.5 from 23.8 (thousands), but annualized revenue per company rose to $4,840 from $4,140. Software & Data revenue was 22,329 versus 24,635 (table in thousands).",
     "facts": [
      "P6"
     ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the release's tables.",
+    "claim": "Consumer Services (warranty and moving) is slipping in volume. Monetized services were 83.7 versus 93.9 (thousands) and segment revenue was 18,309 versus 19,367 (table in thousands). Revenue per monetized service rose to $219 from $206.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K risk factors.",
+    "claim": "The 10-K names a competitive threat. The industries are crowded, and some competitors have stronger brands, better economies of scale, more developed platforms or better access to capital.",
+    "facts": [
+     "P2",
+     "P1"
+    ],
     "quotes": [
-     "Top-of-funnel expansion continued, with Q3 2026 producing agency branch locations rising 114% from Q3 2025 and quote volumes rising 79% from Q3 2025.",
-     "Conversion continued to track well above prior-year levels, supporting Q3 2026 RWP\u00b9 from new customers growth of 178% YoY.",
-     "Adjusted EBITDA (Excluding Reciprocal)\u00b2 of $44.5 million grew 116% YoY, largely driven by $161.0 million of Reciprocal Written Premium (\u201cRWP\u201d)\u00b9 and 42% YoY growth in Reciprocal Policies Written\u00b9."
+     "Our brands and businesses, including the insurance business we manage, operate in an especially competitive and evolving industry.",
+     "Some of our competitors have stronger brand name recognition, better economies of scale, more developed software platforms or other intellectual property, and/or better access to capital."
     ],
     "support": "supported"
    },
    {
-    "basis": "Observed directly in the Q3 2026 10-Q statement of operations and Q3 2026 earnings release.",
-    "claim": "For the 9 Months Ended Sep. 30, 2026, consolidated revenue rose to $ 405,865 from $ 358,110 (table in thousands) and operating income rose to 25,792 from 20,118 (table in thousands), led by third-quarter Insurance Services revenue of $102.8 million, up 39% YoY.",
+    "basis": "Stated in the risk factors and the segment table footnote. Reading the $55.1 million as most of the segment's revenue is an inference.",
+    "claim": "The business depends on a Reciprocal that Porch does not own. A large share of Insurance Services revenue is intercompany revenue from it, so Porch's fee income depends on the Reciprocal's growth and financial health.",
     "facts": [
-     "F2",
+     "P2",
      "P6"
     ],
     "quotes": [
-     "Revenue | $ 143,860 | $ 127,288 | $ 405,865 | $ 358,110",
-     "Operating income | 18,090 | 16,335 | 25,792 | 20,118",
-     "Porch-Owned Segments Revenue (Excluding Reciprocal)\u00b2, representing the revenue contributions across the Porch-owned businesses, was $140.8 million, up 22% YoY, led by Insurance Services revenue of $102.8 million, up 39% YoY."
+     "Includes $2.7 million of intercompany revenue between Insurance Services, Software & Data, and Consumer Services and $55.1 million of intercompany revenue between Insurance Services and the Reciprocal.",
+     "We do not own the Reciprocal but provide certain management services for which we receive compensation."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the October 13, 2026 Form 8-K announcement and Part II Item 1A of the Q3 2026 Form 10-Q.",
-    "claim": "Porch agreed to acquire Allied Trust to enter Louisiana and add approximately $200 million of Reciprocal Written Premium and approximately $25 million of Adjusted EBITDA (Excluding Reciprocal) in its first full year post-closing, though expansion into new Gulf Coast markets carries integration, catastrophe, and data-predictiveness risks.",
+    "basis": "Stated in the 10-K.",
+    "claim": "Catastrophe losses and reinsurance availability are a standing threat. The Reciprocal depends on reinsurance, and its effective retention is $23.1 million per occurrence (from $25.0 million before its quota share).",
     "facts": [
-     "P9",
-     "P5"
+     "P2",
+     "P3"
     ],
     "quotes": [
-     "Allied Trust is a regional insurance carrier operating in Louisiana, Texas, South Carolina and North Carolina.",
-     "The acquisition is expected to add approximately $200 million of Reciprocal Written Premium (\u201cRWP\u201d)i and approximately $25 million of Adjusted EBITDA (Excluding Reciprocal) to Porch.",
-     "The acquired businesses underwrite and write insurance policies in states in which we do not currently operate, including Louisiana, which will require us to maintain licenses, build distribution, and price risks in markets where we have limited operating experience and where regulatory, catastrophe, and litigation environments differ from those in which we operate today.",
+     "The Reciprocal is dependent on the use of reinsurance, including reinsurance from our wholly owned reinsurance captive."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the release and in the 10-Q risk factors.",
+    "claim": "The pending Allied Trust acquisition would add scale but also risk. The Reciprocal would pay a base price of $55 million for the carrier and Porch $95 million for the MGA and captive. It would push the book toward Louisiana and the Gulf Coast, and the 10-Q says Porch's data may prove less predictive there.",
+    "facts": [
+     "P5",
+     "P6"
+    ],
+    "quotes": [
+     "The Acquisition will increase our exposure to catastrophe losses and our reliance on reinsurance.",
      "Our proprietary property data may prove less predictive in those markets."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in Item 1 and Item 1A Risk Factors of the 2025 Form 10-K.",
-    "claim": "Porch faces intense competition in a fragmented market from rivals with stronger brands, greater scale, more developed software, and better capital access, compounded by ongoing industry consolidation and vertical integration.",
+    "basis": "Stated in the release, the 10-Q income statement and the 10-K risk factors. Linking the debt to competitive flexibility is an inference.",
+    "claim": "Leverage is a competitive constraint. Convertible debt principal was $467.3 million, of which $333.3 million is 2028 Notes and $134.0 million is 2030 Notes. Nine-month interest expense was 44,507 (table in thousands), against nine-month operating income of 25,792.",
     "facts": [
-     "P1",
+     "P6",
+     "F2",
      "P2"
     ],
     "quotes": [
-     "The home services industry is highly competitive, fragmented, and localized.",
-     "Some of our competitors have stronger brand name recognition, better economies of scale, more developed software platforms or other intellectual property, and/or better access to capital.",
-     "Additionally, the home and home-related services industries continue to undergo consolidation and vertical integration, which may make it more difficult to compete with existing competitors and new entrants."
+     "As of September 30, 2026, outstanding principal for convertible debt was $467.3 million.",
+     "restrictions that may limit our flexibility in operating our business"
     ],
-    "support": "supported"
+    "support": "number_not_listed"
    },
    {
-    "basis": "Stated directly in the 2025 Form 10-K Risk Factors, Q3 2026 Form 10-Q MD&A, and October 30, 2026 Form 8-K.",
-    "claim": "Because Porch does not own the Reciprocal, its revenue and profitability depend heavily on the Reciprocal's premium growth, management fee rates, financial strength ratings, and statutory surplus, which is sensitive to Porch's own stock price due to the Reciprocal holding approximately 16.2 million Porch shares.",
+    "basis": "Figures stated in the 10-Q income statement. The cause for 2026 is inferred.",
+    "claim": "Growth spending is rising. Nine-month selling and marketing was 124,857 versus 102,542, and consolidated Q3 revenue was 143,860 versus 127,288 (tables in thousands).",
     "facts": [
-     "P2",
-     "P4",
-     "P7"
-    ],
-    "quotes": [
-     "Our operating results are, in large part, tied to the growth and financial condition of the Reciprocal.",
-     "If the management fee rate retained by Porch\u2019s insurance services businesses is reduced or if there is a significant decrease in the amount of gross premiums written by the Reciprocal, revenues and profitability of the Company could be materially adversely affected.",
-     "Regulatory factors could, and a sustained decline in the price of our common stock would, negatively impact the Reciprocal\u2019s statutory surplus, which may require it to raise additional funds to enable the Reciprocal to adhere to regulatory requirements and maintain its financial stability rating.",
-     "The Reciprocal currently holds approximately 16.2 million shares of Porch Common Stock, a significant portion of which constitutes a non-admitted asset or is subject to statutory investment limitations applicable to affiliate holdings under Texas insurance law."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Item 1A Risk Factors of the 2025 Form 10-K.",
-    "claim": "The Reciprocal relies heavily on third-party independent agents and agencies for distribution, exposing Porch to lost sales, policy attrition, price pressure, or higher commission demands if agency relationships deteriorate.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "The Reciprocal is highly dependent on maintaining successful relationships with third-party independent agents and agencies.",
-     "Negative changes in such relationships could adversely affect its insurance business, including, but not limited to, reduced sales, the loss of existing policies, the need to lower prices, or the need to pay higher commissions."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Item 1A of the 2025 Form 10-K and Part II Item 1A of the Q3 2026 Form 10-Q.",
-    "claim": "Severe weather catastrophes, rising home repair claim costs, and tighter or costlier reinsurance markets threaten the Reciprocal's underwriting capacity and margins, an exposure that will increase in catastrophe-prone Gulf Coast states if the Allied Trust acquisition closes.",
-    "facts": [
-     "P2",
-     "P5"
-    ],
-    "quotes": [
-     "Reinsurance may be unavailable at current levels and prices, which may limit the Reciprocal\u2019s ability to write new business.",
-     "Claims costs may be adversely affected by increases in costs of home repair as a result of inflated material costs, supply chain shortages, increases in labor costs, and demand surge during catastrophic events.",
-     "Following the closing, the properties insured through the Reciprocal and the acquired businesses will be more concentrated in catastrophe-exposed regions than the Reciprocal\u2019s current book of business."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Item 1A Risk Factors of the 2025 Form 10-K.",
-    "claim": "Porch's data and customer-acquisition advantages face threats from third-party data suppliers restricting access, intensifying federal and state privacy scrutiny, and unilateral policy changes by digital advertising and search platforms.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "In the future, any of these third parties could sever its relationship with us, change its data sharing policies, including making them more restrictive, or alter its own data collection practices, any of which could result in the loss of, or significant impairment to, our ability to access, collect and use personal information about their customers or consumers.",
-     "Practices in this industry are under scrutiny by federal and state law enforcement agencies and regulators in light of new and proposed federal and state laws, and pressure from some lawmakers and privacy advocates regarding how consumer data is collected and used in the ad tech industry.",
-     "Our ability to market our brands on any given property or channel is subject to the policies of the relevant third-party seller or publisher of advertising or marketing affiliate."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Item 1 and Item 1A Risk Factors of the 2025 Form 10-K.",
-    "claim": "State insurance regulators constrain how quickly the Reciprocal can reprice policies or exit unprofitable markets, and regulatory scrutiny or carrier differences could limit monetization of Home Factors with third-party insurers.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "The speed with which we can change our rates in response to competition or in response to increasing costs depends, in part, on the willingness of state regulators to allow adequate rates for the business we write.",
-     "Regulations that limit policy cancellation and non-renewal may restrict the Reciprocal\u2019s ability to exit unprofitable markets.",
-     "We may not be able to consistently replicate favorable results with the use of Home Factors in underwriting for carriers other than HOA and the Reciprocal, which may be due to carrier location, modeling capabilities, or business goals of other carriers, and we may also face risks with regulators impacting our ability to use Home Factors."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Item 1A Risk Factors of the 2025 Form 10-K.",
-    "claim": "Cyberattacks exposing sensitive consumer or property data, consumer backlash over using home data in risk scoring, and legal or regulatory risks from AI and machine learning could damage Porch's reputation and operations.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "If personal, confidential, or sensitive user information or property data that we maintain and store is breached or otherwise accessed by unauthorized persons, it may be costly to mitigate, and our reputation could be harmed.",
-     "Negative publicity and potential for reputational harm using home data to inform risk calculations.",
-     "Implementation of artificial intelligence (\u201cAI\u201d) and machine learning technologies may result in legal and regulatory risks, reputational harm or have other adverse consequences to our business."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Observed directly in the 2025 Form 10-K Risk Factors and Q3 2026 Form 10-Q financial statements.",
-    "claim": "Porch carries 391,879 (table in thousands) of long-term debt and incurred (44,507) (table in thousands) of interest expense for the 9 Months Ended Sep. 30, 2026, with 2028 Notes covenants and cash debt-service requirements potentially limiting operating flexibility.",
-    "facts": [
-     "P2",
-     "F1",
      "F2"
     ],
-    "quotes": [
-     "The indenture governing our 2028 Notes contains, and instruments governing any future indebtedness of ours would likely contain, restrictions that may limit our flexibility in operating our business, and any default on our 2028 Notes or other future secured indebtedness could result in foreclosure by our secured debtholders on our assets.",
-     "In addition, servicing our indebtedness requires a significant amount of cash, and we may not have sufficient cash flow from our business to make such payments.",
-     "Long-term debt | 391,879 | 385,060",
-     "Interest expense | (15,126) | (13,963) | (44,507) | (37,265)"
-    ],
+    "quotes": [],
     "support": "supported"
    }
   ],
   "financial_health": [
    {
-    "basis": "Stated directly in the Q3 2026 balance sheet, cash flow statement, and MD&A.",
-    "claim": "Consolidated cash and cash equivalents, including restricted cash, rose to 230,542 from 169,111 at the prior year-end, but 143,387 of that balance sits inside the consolidated variable interest entity not owned by Porch (table in thousands).",
+    "basis": "Stated in the earnings release; the balance sheet shows matching ex-VIE cash of 80,063 and long-term investments of 72,300 (table in thousands).",
+    "claim": "Porch's own liquidity (excluding the Reciprocal) was $164.7 million of cash, restricted cash and investments at quarter-end, of which $157.6 million was unrestricted. The company says the rise was driven mainly by $44.5 million of Adjusted EBITDA (Excluding Reciprocal), partly offset by the $7.8 million repayment of the 2026 convertible notes.",
+    "facts": [
+     "P6",
+     "F1"
+    ],
+    "quotes": [
+     "At September 30, 2026, the total of cash, cash equivalents, restricted cash and cash equivalents, and investments of Porch-Owned Segments and corporate was $164.7 million."
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Stated in the balance sheet and the 10-Q; the point about availability is inferred from the ownership statement.",
+    "claim": "Consolidated cash including restricted cash was 230,542 (table in thousands), up from 169,111 at year-end. Most of the increase sits in the consolidated Reciprocal, which held 143,387, against 80,063 of cash outside it. The Reciprocal is owned by its policyholders, so that cash is not freely available to Porch's shareholders or lenders.",
     "facts": [
      "F1",
-     "F3",
      "P4"
     ],
     "quotes": [
-     "Cash and cash equivalents, including restricted | 230,542 | 169,111",
-     "Cash and cash equivalents, including restricted | [1] | 143,387 | 115,932",
      "The Reciprocal is a separate legal entity, owned by its member policyholders, and is not owned, wholly or in part, by the Company."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the Q3 2026 condensed consolidated balance sheet.",
-    "claim": "Excluding the consolidated variable interest entity, Porch held 80,063 in unrestricted cash and cash equivalents, 7,092 in restricted cash, 5,212 in short-term investments, and 72,300 in long-term investments, with total current assets of 117,665 against total current liabilities of 80,512 (table in thousands).",
+    "basis": "Stated in the balance sheet; the interpretation is inferred.",
+    "claim": "Debt is heavy relative to equity. Long-term debt was 391,879 and current debt 12,376 (table in thousands). Porch stockholders' equity was only 7,542, up from a deficit of (24,619) at year-end. Total liabilities were 836,805 against total assets of 866,486.",
     "facts": [
      "F1"
     ],
-    "quotes": [
-     "Cash and cash equivalents | 80,063 | 44,676",
-     "Restricted cash and cash equivalents | 7,092 | 8,503",
-     "Short-term investments | 5,212 | 12,616",
-     "Long-term investments | 72,300 | 55,412",
-     "Total current assets | 117,665 | 88,208",
-     "Total current liabilities | 80,512 | 67,782"
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the Q3 2026 earnings release, 2025 Form 10-K MD&A, and 2025 Form 10-K risk factors.",
-    "claim": "Porch-Owned Segments and corporate held $164.7 million in total cash, cash equivalents, restricted cash and cash equivalents, and investments, plus $106 million in surplus notes from the Reciprocal bearing interest at 9.75% plus SOFR.",
-    "facts": [
-     "P6",
-     "P3",
-     "P2"
-    ],
-    "quotes": [
-     "At September 30, 2026, the total of cash, cash equivalents, restricted cash and cash equivalents, and investments of Porch-Owned Segments and corporate was $164.7 million.",
-     "Porch also holds $106 million surplus notes from the Reciprocal, which are eliminated in consolidation.",
-     "Porch now holds $106 million of surplus notes due from the Reciprocal which pay interest of 9.75% plus SOFR.",
-     "Additionally, capital held by the captive cannot be used elsewhere within the Company without applicable regulatory pre-approval."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the October 30, 2026 Form 8-K and Q3 2026 Form 10-Q MD&A.",
-    "claim": "To address statutory investment limits on its approximately 16.2 million Porch shares, the Reciprocal entered an at-the-market agreement allowing it to sell up to 10 million shares into admitted cash assets, with Porch receiving no proceeds.",
-    "facts": [
-     "P7",
-     "P4"
-    ],
-    "quotes": [
-     "The Reciprocal currently holds approximately 16.2 million shares of Porch Common Stock, a significant portion of which constitutes a non-admitted asset or is subject to statutory investment limitations applicable to affiliate holdings under Texas insurance law.",
-     "The Distribution Agreement provides the Reciprocal with an opportunity to convert a portion of these holdings into cash that qualify as fully admitted assets on its statutory financial statements.",
-     "The Company will not receive any proceeds from the sale of the Reciprocal ATM Shares."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the Q3 2026 condensed consolidated balance sheet.",
-    "claim": "Consolidated debt consisted of 12,376 in current debt and 391,879 in long-term debt, alongside total liabilities of 836,805 against Porch stockholders' equity of 7,542 and total stockholders' equity of 29,665 (table in thousands).",
-    "facts": [
-     "F1"
-    ],
-    "quotes": [
-     "Current debt | 12,376 | 7,772",
-     "Long-term debt | 391,879 | 385,060",
-     "Total liabilities | 836,805 | 775,037",
-     "Porch stockholders' equity (deficit) | 7,542 | (24,619)",
-     "Total stockholders' equity | 29,665 | 22,386"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the Q3 2026 condensed consolidated statement of operations.",
-    "claim": "Interest expense of (44,507) during the nine-month period exceeded consolidated operating income of 25,792, resulting in a pre-tax loss of (1,806) (table in thousands).",
-    "facts": [
-     "F2"
-    ],
-    "quotes": [
-     "Operating income | 18,090 | 16,335 | 25,792 | 20,118",
-     "Interest expense | (15,126) | (13,963) | (44,507) | (37,265)",
-     "Income (loss) before income taxes | 8,018 | 3,340 | (1,806) | 15,139"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the 2025 Form 10-K risk factors.",
-    "claim": "The indenture for the 2028 Notes and future debt instruments restrict operating flexibility, and any default on the 2028 Notes or other secured debt could result in asset foreclosure.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "The indenture governing our 2028 Notes contains, and instruments governing any future indebtedness of ours would likely contain, restrictions that may limit our flexibility in operating our business, and any default on our 2028 Notes or other future secured indebtedness could result in foreclosure by our secured debtholders on our assets.",
-     "In addition, servicing our indebtedness requires a significant amount of cash, and we may not have sufficient cash flow from our business to make such payments."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated qualitatively in the CEO summary of the Q3 2026 earnings release; underlying metrics are absent.",
-    "claim": "Management stated that third-quarter performance further improved Porch's leverage ratio to the low end of its targeted range, though the numerical ratio and target range are not disclosed.",
+    "basis": "Stated in the earnings release; the comparison with carrying value is inferred.",
+    "claim": "Convertible principal outstanding was $467.3 million. It comprises $134.0 million of 9.00% notes due May 2030 and $333.3 million of 6.75% secured notes due October 2028. Management says the leverage ratio improved to the low end of its target range, but the ratio itself is not given.",
     "facts": [
      "P6"
     ],
     "quotes": [
-     "In Q3, we rapidly grew Reciprocal Policies Written\u00b9 42% year-over-year, more than doubled Adjusted EBITDA (Excluding Reciprocal)\u00b2 versus the prior-year period, generated strong Adjusted EBITDA (Excluding Reciprocal)\u00b2 conversion to cash for Porch shareholders, further improved our leverage ratio to the low end of our targeted range, and raised our full-year outlook again."
+     "further improved our leverage ratio to the low end of our targeted range"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the Q3 2026 condensed consolidated statement of cash flows.",
-    "claim": "Consolidated net cash provided by operating activities grew to 113,810 from 65,218 in the prior-year period (table in thousands).",
+    "basis": "Stated in the statements; the cash-versus-accrual reading is inferred.",
+    "claim": "Interest weighs heavily on earnings but less on cash. Nine-month interest expense was 44,507 against operating income of 25,792. Cash paid for interest was 17,352, and non-cash interest expense was 36,931 (table in thousands).",
     "facts": [
+     "F2",
      "F3"
     ],
-    "quotes": [
-     "Net cash provided by operating activities | 113,810 | 65,218"
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the Q3 2026 condensed consolidated statement of cash flows.",
-    "claim": "Despite a consolidated net loss of $ (3,201), operating cash flow was lifted by large non-cash add-backs including 36,931 of non-cash interest expense, 26,521 of stock-based compensation, and 20,844 of depreciation and amortization (table in thousands).",
+    "basis": "Stated in the cash flow statement.",
+    "claim": "Reported operating cash flow was strong: 113,810 over nine months, against 65,218 a year earlier, despite a net loss of (3,201) (table in thousands).",
     "facts": [
-     "F3"
+     "F3",
+     "F2"
     ],
-    "quotes": [
-     "Net income (loss) | $ (3,201) | $ 11,001",
-     "Non-cash interest expense | 36,931 | 31,632",
-     "Cash paid for interest | 17,352 | 12,106",
-     "Stock-based compensation | 26,521 | 20,091",
-     "Depreciation and amortization | 20,844 | 17,283"
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Stated in the Q3 2026 cash flow statement and inferred as VIE-attributable from the VIE balance sheet breakdown in F1.",
-    "claim": "Operating cash flow also included substantial working-capital inflows from deferred revenue of 34,142, reinsurance balance due of 32,166, other current insurance liabilities of 10,024, and loss reserves of 8,761, partially offset by outflows in accrued expenses of (17,206) and deferred policy acquisition costs of (16,055) (table in thousands).",
+    "basis": "Line items are stated; the attribution to the Reciprocal and the timing reading are inferred.",
+    "claim": "Operating cash flow quality is mixed. Non-cash add-backs were stock-based compensation of 26,521, non-cash interest of 36,931 and depreciation and amortization of 20,844. Working-capital inflows were deferred revenue of 34,142 and reinsurance balance due of 32,166 (table in thousands). These inflows reverse in part the prior-year deferred revenue outflow of (28,448).",
     "facts": [
      "F3",
      "F1"
     ],
-    "quotes": [
-     "Deferred revenue | 34,142 | (28,448)",
-     "Reinsurance balance due | 32,166 | 55,449",
-     "Other insurance liabilities, current | 10,024 | (12,425)",
-     "Losses and loss adjustment expense reserves | 8,761 | (10,724)",
-     "Accrued expenses and other current liabilities | (17,206) | 1,046",
-     "Deferred policy acquisition costs | (16,055) | 6,955"
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the Q3 2026 condensed consolidated statement of cash flows.",
-    "claim": "Porch capitalized (12,003) of internal-use software development costs and spent (915) on property and equipment inside investing cash flows, compared with (10,513) and (362) in the prior-year period (table in thousands).",
+    "basis": "Stated in the cash flow statement; the reading is inferred.",
+    "claim": "Cash needs outside operations include capitalized software of 12,003 and property purchases of 915 (table in thousands). Income taxes paid were 13,516 against 451 a year earlier.",
     "facts": [
      "F3"
     ],
-    "quotes": [
-     "Capitalized internal use software development costs | (12,003) | (10,513)",
-     "Purchases of property and equipment | (915) | (362)"
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the Q3 2026 earnings release.",
-    "claim": "Porch-Owned Segments generated $44.5 million of Adjusted EBITDA (Excluding Reciprocal) in the third quarter, up 116% year-over-year, and management raised full-year guidance to $135m to $140m.",
+    "basis": "Stated by management in the release.",
+    "claim": "For Porch-owned operations, management reports Adjusted EBITDA (Excluding Reciprocal) of $44.5 million for the quarter, up 116% year over year, and raised full-year guidance to $135m to $140m. This is a non-GAAP measure.",
     "facts": [
      "P6"
     ],
     "quotes": [
-     "Adjusted EBITDA (Excluding Reciprocal)\u00b2 of $44.5 million grew 116% YoY, largely driven by $161.0 million of Reciprocal Written Premium (\u201cRWP\u201d)\u00b9 and 42% YoY growth in Reciprocal Policies Written\u00b9.",
-     "Adjusted EBITDA (Excluding Reciprocal)(b) | $135m to $140m | 76% to 83%"
+     "generated strong Adjusted EBITDA (Excluding Reciprocal)\u00b2 conversion to cash for Porch shareholders"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 2025 Form 10-K MD&A and Q3 2026 earnings release.",
-    "claim": "Porch repaid the remaining $7.8 million of its 0.75% Convertible Senior Unsecured Notes due 2026 in the third quarter, after exchanging $96.8 million of 2026 Notes for $83.0 million of 9.00% Convertible Senior Unsecured Notes due 2030 and issuing $51.0 million of additional 2030 Notes for cash in 2025.",
+    "basis": "Stated in the release and the cash flow statement; the link between the two figures is inferred.",
+    "claim": "The nearest maturity has been paid. The 0.75% notes due September 2026 were repaid with $7.8 million, matching the 7,799 of principal repayments in the cash flow statement. Current debt was still 12,376 at quarter-end; its makeup is not shown.",
     "facts": [
      "P6",
-     "P3"
+     "F3",
+     "F1"
     ],
     "quotes": [
-     "The increase from June 30, 2026, was primarily driven by Adjusted EBITDA (Excluding Reciprocal)1 of $44.5 million, partially offset by the $7.8 million repayment of the 0.75% Convertible Senior Unsecured Notes due September 2026 (the \u201c2026 Notes\u201d).",
-     "As of December 31, 2025, outstanding principal on the 2026 Notes was $7.8 million.",
-     "Exchanged $96.8 million aggregate principal amount of 2026 Notes for $83.0 million aggregate principal amount of newly issued 9.00% Convertible Senior Unsecured Notes due 2030 (the \u201c2030 Notes\u201d),",
-     "Issued an additional $51.0 million aggregate principal amount of 2030 Notes for cash to the same investors that participated in the exchange, and"
+     "the $7.8 million repayment of the 0.75% Convertible Senior Unsecured Notes due September 2026"
     ],
     "support": "supported"
    },
    {
-    "basis": "Balance sheet debt stated in F1; existence of 2028 Notes and 2030 Notes stated in P2 and P3.",
-    "claim": "Following the 2026 Notes repayment, Porch still carried 12,376 of current debt and 391,879 of long-term debt (table in thousands), including its 2028 Notes and 2030 Notes.",
-    "facts": [
-     "F1",
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "Current debt | 12,376 | 7,772",
-     "Long-term debt | 391,879 | 385,060",
-     "The indenture governing our 2028 Notes contains, and instruments governing any future indebtedness of ours would likely contain, restrictions that may limit our flexibility in operating our business, and any default on our 2028 Notes or other future secured indebtedness could result in foreclosure by our secured debtholders on our assets."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the Q3 2026 earnings release, October 30, 2026 Form 8-K, and 2025 Form 10-K risk factors.",
-    "claim": "Near-term obligations can be met using Porch-owned cash and investments of $164.7 million, ongoing Porch-owned earnings, and an at-the-market agreement allowing Porch to issue and sell up to 5 million common shares.",
+    "basis": "Maturities and amounts are stated; the risk factor comes from the 10-K, filed before the latest quarter.",
+    "claim": "The next large maturities are the $333.3 million 2028 secured notes and the $134.0 million 2030 notes. The company's own risk factors say the 2028 indenture restricts its operating flexibility, and that debt service takes a significant amount of cash. The evidence contains no repayment or refinancing plan for either.",
     "facts": [
      "P6",
-     "P7",
      "P2"
     ],
     "quotes": [
-     "At September 30, 2026, the total of cash, cash equivalents, restricted cash and cash equivalents, and investments of Porch-Owned Segments and corporate was $164.7 million.",
-     "On October 30, 2026, Porch Reciprocal Exchange (the \u201cReciprocal\u201d) and Porch Group, Inc. (the \u201cCompany\u201d or \u201cPorch\u201d) entered into a distribution agreement (the \u201cDistribution Agreement\u201d) with StoneX Financial Inc., acting as sales agent (the \u201cSales Agent\u201d), pursuant to which (i) the Reciprocal may offer and sell up to 10 million shares of the Company\u2019s common stock (the \u201cCommon Stock\u201d), par value $0.0001 per share (the \u201cReciprocal ATM Shares\u201d) it currently holds and (ii) the Company may offer, issue and sell up to 5 million shares of the Company\u2019s Common Stock (the \u201cCompany ATM Shares\u201d and, together with the Reciprocal ATM Shares, the \u201cShares\u201d), in each case from time to time through the Sales Agent.",
-     "Neither the Company nor the Reciprocal has an obligation to sell any of the Shares.",
-     "In addition, servicing our indebtedness requires a significant amount of cash, and we may not have sufficient cash flow from our business to make such payments."
+     "The indenture governing our 2028 Notes contains, and instruments governing any future indebtedness of ours would likely contain, restrictions that may limit our flexibility in operating our business"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in Part II, Item 1A Risk Factors of the Q3 2026 Form 10-Q.",
-    "claim": "For the pending Allied Trust acquisition, HOA Holdco may elect to pay up to $20.0 million of closing consideration in newly issued Porch shares and the Reciprocal may elect to pay up to $50.0 million of deferred payments in Porch shares it already holds.",
+    "basis": "Stated in the 10-K MD&A and risk factors; the conclusion on funding sources is inferred.",
+    "claim": "The company can meet maturities from its cash, from cash generation and from refinancing. It used a privately negotiated exchange in May 2025: $96.8 million of 2026 notes were exchanged for $83.0 million of new 9.00% 2030 notes. It also warns that it may be unable to access the capital markets when needed.",
     "facts": [
+     "P3",
+     "P2"
+    ],
+    "quotes": [
+     "we completed a series of privately negotiated refinancing transactions with certain holders of our 0.75% Convertible Senior Unsecured Notes due in September 2026",
+     "We may be unable to access the capital markets when needed"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the release and the 10-Q risk factors; the effect on liquidity is inferred.",
+    "claim": "The pending Allied Trust acquisition is a competing call on Porch cash. Porch will pay a base price of $95 million, made up of $75 million in cash and an expected $20 million in PRCH shares. The Reciprocal pays a separate $55 million in cash plus $50 million deferred. Closing is expected in the first quarter of 2027 and is subject to regulatory approval.",
+    "facts": [
+     "P6",
      "P5"
     ],
     "quotes": [
-     "HOA Holdco may elect to satisfy up to $20.0 million of the amount payable at the closing of the Acquisition in shares of our common stock, which we expect would be newly issued from our authorized but unissued shares.",
-     "The Reciprocal may elect to satisfy up to $50.0 million of the deferred payments in shares of our common stock that it already holds, a significant portion of the value of which is treated as a non-admitted asset in the Reciprocal\u2019s statutory filings."
+     "The closing will not occur earlier than January 1, 2027, and the Company currently expects the acquisition to close in the first quarter of 2027."
     ],
     "support": "supported"
    }
   ],
   "growth_thesis": [
    {
-    "basis": "stated in the cited item",
-    "claim": "Insurance Services revenue grew 39% year-over-year to $102.8 million in third quarter 2026, driven by 42% growth in Reciprocal Policies Written and $161.0 million in Reciprocal Written Premium.",
+    "basis": "Stated in the Q3 2026 earnings release (P6); the mechanism comes from the business description in P1.",
+    "claim": "The main growth driver is Insurance Services. Its Q3 2026 revenue was $102.8 million, up 39%, on Reciprocal policy growth of 42%.",
     "facts": [
      "P6"
     ],
     "quotes": [
-     "Porch-Owned Segments Revenue (Excluding Reciprocal)\u00b2, representing the revenue contributions across the Porch-owned businesses, was $140.8 million, up 22% YoY, led by Insurance Services revenue of $102.8 million, up 39% YoY.",
-     "Adjusted EBITDA (Excluding Reciprocal)\u00b2 of $44.5 million grew 116% YoY, largely driven by $161.0 million of Reciprocal Written Premium (\u201cRWP\u201d)\u00b9 and 42% YoY growth in Reciprocal Policies Written\u00b9."
+     "Insurance Services revenue of $102.8 million, up 39% YoY"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item",
-    "claim": "Top-of-funnel distribution and conversion expanded in 2026 versus 2025, with producing agency branch locations up 114%, quote volumes up 79%, and new-customer Reciprocal Written Premium up 178%.",
+    "basis": "Stated in P6; the dependency is stated in P1 and P2.",
+    "claim": "For policy growth to continue, agency distribution and quoting must keep expanding. In Q3 2026 agency branch locations rose 114%, quote volumes rose 79% and RWP from new customers grew 178%.",
     "facts": [
-     "P1",
-     "P6"
+     "P6",
+     "P1"
     ],
     "quotes": [
-     "Top-of-funnel expansion continued, with Q3 2026 producing agency branch locations rising 114% from Q3 2025 and quote volumes rising 79% from Q3 2025.",
-     "Conversion continued to track well above prior-year levels, supporting Q3 2026 RWP\u00b9 from new customers growth of 178% YoY."
+     "Top-of-funnel expansion continued, with Q3 2026 producing agency branch locations rising 114% from Q3 2025 and quote volumes rising 79% from Q3 2025."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item",
-    "claim": "Continued insurance growth requires maintaining third-party independent agency relationships, limiting policy attrition, and navigating insurance market pricing cycles.",
+    "basis": "Surplus figures are stated in P6; the capital condition is stated in P2.",
+    "claim": "Growth also requires the Reciprocal to keep enough statutory surplus (capital) to write more business. Surplus was $174.4 million at Q3 2026, up $22 million from Q3 2025.",
     "facts": [
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "The Reciprocal is highly dependent on maintaining successful relationships with third-party independent agents and agencies.",
-     "A decline in the business of the Reciprocal almost certainly could have as a consequence a decline in the total premiums paid and a correspondingly adverse effect on the amount of the management fees received by our Insurance Services segment."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "To support additional premium growth, the Reciprocal must build statutory surplus and maintain regulatory alignment, including converting part of its approximately 16.2 million Porch shares into admitted cash assets.",
-    "facts": [
-     "P2",
-     "P7"
-    ],
-    "quotes": [
-     "The insurance industry is highly competitive and regulated, and our growth depends on our ability to continue to obtain reinsurance at levels and pricing favorable to us, manage risk, limit policy attrition, obtain regulatory alignment on our business plans and financials, and continue to build generate surplus at the Reciprocal to support additional growth, which may require raising capital if unable to grow organically.",
-     "The Reciprocal currently holds approximately 16.2 million shares of Porch Common Stock, a significant portion of which constitutes a non-admitted asset or is subject to statutory investment limitations applicable to affiliate holdings under Texas insurance law.",
-     "The Distribution Agreement provides the Reciprocal with an opportunity to convert a portion of these holdings into cash that qualify as fully admitted assets on its statutory financial statements."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Continued insurance growth requires securing adequate reinsurance at favorable pricing and managing severe weather and catastrophe losses.",
-    "facts": [
+     "P6",
      "P2"
     ],
     "quotes": [
-     "While we intend to mitigate our risk via reinsurance, there can be no guarantee this will adequately reduce our exposure to losses due to various risks inherent in reinsurance generally and with our reinsurance program, including, but not limited to, the inability to negotiate reinsurance contracts at renewal at acceptable terms or at all, our limited number of reinsurance partners, large catastrophes that exceed aggregate reinsurance coverage limits, the inability or unwillingness of counterparties to pay reinsurance receivables we believe we are owed, multiple losses in a single year that exceed our ability to reinstate reinsurance contracts, and the potential for fraud or misrepresentation committed by our reinsurance partners."
-    ],
-    "support": "quote_not_found"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Home Factors property data covering approximately 90% of U.S. homes supports underwriting selection\u2014improving the Reciprocal's Attritional Loss Ratio from 22% in 2024 to 17% in 2025\u2014and creates third-party data monetization opportunities.",
-    "facts": [
-     "P1",
-     "P4"
-    ],
-    "quotes": [
-     "Our deep relationships and proprietary data give us unique visibility into approximately 90% of U.S. homebuyers and approximately 90% of U.S. homes, enabling superior risk assessment and competitive pricing.",
-     "This data has enabled us to more accurately underwrite risk, and as a result, we have seen an improvement in the Reciprocal\u2019s Attritional Loss Ratio (see Non-GAAP Financial Measures in Item 7. Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations for definition), which was 17% and 22% for the years ended December 31, 2025, and 2024, respectively.",
-     "We intend to add new categories of Home Factors, our property insights product, each quarter and further monetize Home Factors with third parties."
+     "Capacity remained strong with Q3 2026 statutory surplus at the Porch Reciprocal Exchange",
+     "continue to build generate surplus at the Reciprocal to support additional growth, which may require raising capital if unable to grow organically"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item",
-    "claim": "Data-driven underwriting and monetization require continued third-party data access, compliance with privacy laws, regulatory acceptance of Home Factors, and effective pricing models.",
+    "basis": "Stated in the risk factors (P2, P5).",
+    "claim": "Growth depends on reinsurance staying available at acceptable cost. The pending acquisition would raise catastrophe concentration and increase reliance on reinsurance.",
     "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "If we are unable to collect information from our customers or our service providers and commercial partners do not continue to provide us with information of their customers, or if applicable laws prohibit or materially impair our use of such information, our ability to provide services to consumers and drive consumer access to service providers may be materially impacted.",
-     "We may not be able to consistently replicate favorable results with the use of Home Factors in underwriting for carriers other than HOA and the Reciprocal, which may be due to carrier location, modeling capabilities, or business goals of other carriers, and we may also face risks with regulators impacting our ability to use Home Factors."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "The pending Allied Trust acquisition is expected to enter Louisiana and add approximately $200 million in Reciprocal Written Premium and approximately $25 million of Adjusted EBITDA (Excluding Reciprocal) in the first full year post-closing.",
-    "facts": [
-     "P9"
-    ],
-    "quotes": [
-     "Louisiana represented almost half of Allied Trust\u2019s 2025 premiums and would be a new state for the Reciprocal.",
-     "The acquisition is expected to add approximately $200 million of Reciprocal Written Premium (\u201cRWP\u201d)i and approximately $25 million of Adjusted EBITDA (Excluding Reciprocal) to Porch.",
-     "These expected contributions reflect the first full year following closing and planned portfolio optimization."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Realizing Allied Trust growth requires Texas Department of Insurance and other regulatory approvals, successful operational integration, and managing higher Gulf Coast catastrophe exposure and reinsurance terms.",
-    "facts": [
+     "P2",
      "P5"
     ],
     "quotes": [
-     "Completion of the Acquisition is subject to conditions, including the receipt of required approvals from the Texas Department of Insurance and other applicable insurance regulators, the absence of any legal restraint, and the accuracy of representations and the performance of covenants by the parties.",
-     "The acquired businesses underwrite and write insurance policies in states in which we do not currently operate, including Louisiana, which will require us to maintain licenses, build distribution, and price risks in markets where we have limited operating experience and where regulatory, catastrophe, and litigation environments differ from those in which we operate today.",
-     "The combined policyholder count and geographic concentration may cause reinsurers to require higher premiums, higher attachment points or retentions, reduced limits, or less favorable terms when existing programs are renewed or new programs are placed for the combined operations, and reinsurance may not be available on acceptable terms or at all."
+     "our growth depends on our ability to continue to obtain reinsurance at levels and pricing favorable to us, manage risk, limit policy attrition",
+     "Our ability to manage this increased exposure depends on the availability, cost, and performance of reinsurance."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item",
-    "claim": "Software & Data growth is driven by launching new SaaS products and features, increasing product utilization, and implementing strategic price increases such as Rynoh's 20% price increase.",
+    "basis": "Figures are stated in P6; the leverage explanation is management's own statement.",
+    "claim": "Profit growth is driven by operating leverage in Insurance Services. Its gross profit was 57% of RWP versus 45% a year earlier, and its Adjusted EBITDA was 31% of RWP versus 18%. Adjusted EBITDA (Excluding Reciprocal) was $44.5 million, up 116%. Management attributes this to a largely fixed cost base.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Our proprietary data, disciplined underwriting, expanding distribution, and largely fixed cost base are creating a powerful combination of growth and operating leverage."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P6 and P3.",
+    "claim": "The Insurance Services revenue stream depends on the Reciprocal staying healthy. It includes $55.1 million of intercompany revenue from the Reciprocal, and Porch's results are largely tied to the Reciprocal's condition.",
+    "facts": [
+     "P6",
+     "P3"
+    ],
+    "quotes": [
+     "Porch Shareholder Interest is, in large part, tied to the growth and financial condition of the Reciprocal."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The loss ratio is stated in P1; the caveat is stated in P5.",
+    "claim": "Advantaged underwriting from proprietary property data (Home Factors) underpins profitable growth. The Reciprocal's Attritional Loss Ratio was 17% in 2025 versus 22% in 2024. This requires the data to stay predictive as the book expands.",
     "facts": [
      "P1",
-     "P3"
+     "P5"
     ],
     "quotes": [
-     "We expect to launch new products and features to meet the needs of our customers, while increasing prices and maintaining high customer retention rates.",
-     "In Software and Data, Rynoh implemented a 20% price increase in the first quarter, in line with strategic pricing goals."
+     "which was 17% and 22% for the years ended December 31, 2025, and 2024, respectively"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item",
-    "claim": "Continued Software & Data growth requires maintaining customer satisfaction and retention despite price increases, competing effectively against software peers, and resilient housing market activity.",
+    "basis": "Figures are stated in P6; the pricing mechanism is inferred from those two metrics.",
+    "claim": "Software & Data revenue growth depends on pricing per company, since the customer base is shrinking. Annualized average revenue per company rose 17% to $4,840, while the average number of companies fell 22%.",
     "facts": [
-     "P2"
+     "P6"
+    ],
+    "quotes": [],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in P6 and P5.",
+    "claim": "The pending Allied Trust acquisition is a further growth driver, but only if it is approved and integrated. Porch's part has a base price of $95 million ($75 million cash and an expected $20 million in shares), with closing expected in Q1 2027.",
+    "facts": [
+     "P6",
+     "P5"
     ],
     "quotes": [
-     "If we are unable to compete effectively against competitors, services or products or if we are unable to establish or maintain a consumer brand that resonates with customers and/or enhance our existing brands and the brands of any acquired companies, or if we are unable to maintain high customer satisfaction or compete with the pricing offered by our competitors, the result could be decreases in the size and level of engagement of our consumer and service provider bases, any of which could adversely affect our business, financial condition and results of operations.",
-     "Our brands and businesses are sensitive to general economic events, trends and conditions, including those related to, without limitation, the housing and financial markets, which impacts the demand and costs for a portion of our products and services."
+     "The closing will not occur earlier than January 1, 2027, and the Company currently expects the acquisition to close in the first quarter of 2027."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item",
-    "claim": "Consumer Services grows by expanding moving and utility partnerships, launching new moving and warranty offerings, and cross-selling to homebuyers identified early in their moving journey.",
+    "basis": "Stated in P6; guidance is management's expectation, not a result.",
+    "claim": "Management has raised full-year 2026 guidance for Porch-owned segments. Revenue (Excluding Reciprocal) is now $518m to $523m and Adjusted EBITDA (Excluding Reciprocal) is $135m to $140m, up 76% to 83%. This holds only if recent growth and margins persist.",
     "facts": [
-     "P1",
-     "P3"
+     "P6"
     ],
     "quotes": [
-     "We know when homebuyers are moving approximately six weeks before they move due to our unique early insight.",
-     "By leveraging existing partnerships with moving companies, major utilities, and other partnerships, we are expanding access to high-value homebuyers early in their journey, and fostering long-term customer relationships.",
-     "In Consumer Services, new services were launched including packing services online for movers."
+     "Porch provides full year 2026 guidance based on current market conditions, assumptions, and expectations as of the date of this release."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item",
-    "claim": "Continued Consumer Services growth requires increasing value-add touchpoints and revenue per consumer while maintaining cost-effective digital marketing and third-party affiliate channels.",
+    "basis": "Debt and cash are stated in P6 and cash flow in F3. That the debt must be serviced from Porch-level cash is inferred, supported by the 2028 Notes risk factor in P2.",
+    "claim": "Debt service must stay covered by cash generation. Outstanding convertible debt is $467.3 million against $164.7 million of cash, investments and restricted cash at Porch excluding the Reciprocal. Consolidated operating cash flow was 113,810 for nine months (table in thousands).",
     "facts": [
-     "P2"
+     "P6",
+     "F3",
+     "F2"
     ],
     "quotes": [
-     "Our future growth also depends in part on increasing the revenue generated from each customer or consumer we serve.",
-     "We plan on increasing this revenue by increasing the number of value-add touchpoints with customers and consumers for whom we have access rights by offering new services and by improving conversion rates and revenue generation of both existing and new services.",
-     "As a result, we cannot assure you that these parties will not limit or prohibit us from purchasing certain types of advertising, advertising certain of our products and services and/or using one or more current or prospective marketing channels in the future."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Porch's wholly owned captive reinsurer provides low-volatility quota share reinsurance to the Reciprocal, improving capital efficiency and retaining a higher proportion of premiums for Porch shareholders.",
-    "facts": [
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "In addition, within our new Insurance Services segment, our wholly owned reinsurance captive provides reinsurance support to the Reciprocal to increase capital efficiency at the Reciprocal and increase revenue and profit for Porch Shareholder Interest.",
-     "In 2025, our captive reinsurer retained a higher proportion of premiums than in the prior year."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "Sustaining captive reinsurance earnings requires controlled attritional losses, continued annual renewal by the Reciprocal, a favorable regulatory and tax environment, and adequate collateral.",
-    "facts": [
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "The success of the Company\u2019s captive reinsurance program is dependent on a number of factors outside the control of the Company, including, but not limited to, continued access to financial solutions, losses of the Reciprocal increasing unexpectedly, in particular, attritional losses, a favorable regulatory environment, and the overall tax position of the Company.",
-     "This contract was approved for an initial period of 10 years but can be cancelled by Porch or the Reciprocal each year."
+     "As of September 30, 2026, outstanding principal for convertible debt was $467.3 million."
     ],
     "support": "supported"
    }
   ],
   "material_events": [
    {
-    "basis": "Stated directly in Form 10-Q Part II Item 1A (P5) and Form 8-K Exhibit 99.1 (P9).",
-    "claim": "Homeowners of America Holding Corporation and Porch Insurance Reciprocal Exchange entered into a Purchase Agreement to acquire Allied Trust Insurance Company, Allied Underwriters LLC, and Lonestar Lagniappe Reinsurance Holdings, LLC.",
-    "facts": [
-     "P5",
-     "P9"
-    ],
-    "quotes": [
-     "The following risk factors relate to the pending acquisition by Homeowners of America Holding Corporation (\u201cHOA Holdco\u201d) and Porch Insurance Reciprocal Exchange (the \u201cReciprocal\u201d) of Allied Trust Insurance Company (\u201cATIC\u201d), Allied Underwriters LLC (\u201cAU MGA\u201d), and Lonestar Lagniappe Reinsurance Holdings, LLC (\u201cLonestar\u201d) pursuant to the Stock and Membership Interest Purchase Agreement, dated as of October 13, 2026 (the \u201cPurchase Agreement\u201d and such acquisition, the \u201cAcquisition\u201d).",
-     "SEATTLE, October 13, 2026 (BUSINESS WIRE) \u2013 Porch Group, Inc. (\u201cPorch Group\u201d, \u201cPorch\u201d or the \u201cCompany\u201d) (NASDAQ: PRCH), a new kind of homeowners insurance company, today announced that Porch Insurance Reciprocal Exchange (the \u201cReciprocal\u201d) and Porch Group have entered into a definitive agreement to acquire Allied Trust\u2019s insurance carrier and managing general agency, respectively.",
-     "Completion of the Acquisition is subject to conditions, including the receipt of required approvals from the Texas Department of Insurance and other applicable insurance regulators, the absence of any legal restraint, and the accuracy of representations and the performance of covenants by the parties."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Form 8-K Item 1.01 (P7).",
-    "claim": "Porch and the Reciprocal entered into an at-the-market distribution agreement with StoneX Financial Inc. under which the Reciprocal may sell up to 10 million existing Porch common shares and Porch may issue and sell up to 5 million common shares.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "On October 30, 2026, Porch Reciprocal Exchange (the \u201cReciprocal\u201d) and Porch Group, Inc. (the \u201cCompany\u201d or \u201cPorch\u201d) entered into a distribution agreement (the \u201cDistribution Agreement\u201d) with StoneX Financial Inc., acting as sales agent (the \u201cSales Agent\u201d), pursuant to which (i) the Reciprocal may offer and sell up to 10 million shares of the Company\u2019s common stock (the \u201cCommon Stock\u201d), par value $0.0001 per share (the \u201cReciprocal ATM Shares\u201d) it currently holds and (ii) the Company may offer, issue and sell up to 5 million shares of the Company\u2019s Common Stock (the \u201cCompany ATM Shares\u201d and, together with the Reciprocal ATM Shares, the \u201cShares\u201d), in each case from time to time through the Sales Agent.",
-     "The Shares, if any, will be issued (with respect to the Company ATM Shares) and offered and sold pursuant to the Company\u2019s registration statement on Form S-3 (Registration No. 333-299730), filed with the Securities and Exchange Commission (the \u201cCommission\u201d) under the Securities Act, on October 30, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Form 8-K Item 2.02 Exhibit 99.1 (P6, P8).",
-    "claim": "Porch reported quarterly results that exceeded expectations and raised full-year Porch-Owned Segments guidance for Revenue (Excluding Reciprocal) to $518m to $523m, Gross Profit (Excluding Reciprocal) to $438m to $443m, and Adjusted EBITDA (Excluding Reciprocal) to $135m to $140m.",
+    "basis": "stated in the cited items (the 10-Q risk factors and the 8-K earnings release)",
+    "claim": "Porch entered a purchase agreement for the Allied Trust acquisition. The Reciprocal will buy the insurance carrier for $55 million in cash base price. Porch's subsidiary will buy the managing general agency and captive reinsurer for a $95 million base price, of which $75 million is cash and $20 million is expected PRCH shares. The deal had not closed at the release date.",
     "facts": [
      "P6",
-     "P8"
+     "P5"
     ],
     "quotes": [
-     "SEATTLE, October 28, 2026 (BUSINESS WIRE) \u2013 Porch Group, Inc. (\u201cPorch,\u201d \u201cthe Company,\u201d \u201cwe,\u201d \u201cour,\u201d \u201cus\u201d) (NASDAQ: PRCH), a new kind of homeowners insurance company, today reported third quarter results through September 30, 2026, that exceeded our expectations.",
+     "On October 13, 2026, we entered into a Stock and Membership Interest Purchase Agreement pursuant to which the Reciprocal will acquire Allied Trust Insurance Company, and our wholly owned subsidiary, Homeowners of America Holding Corporation, will acquire Allied Underwriters, LLC and Lonestar Lagniappe Reinsurance Holdings, LLC, in each case subject to certain adjustments and customary closing conditions.",
+     "Separately, Porch Group will acquire Allied Trust\u2019s managing general agency and captive reinsurance entity for an aggregate base purchase price of $95 million, consisting of $75 million in cash and an expected $20 million in PRCH shares."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item (the earnings release guidance table)",
+    "claim": "With its third-quarter results, Porch raised full-year Adjusted EBITDA (Excluding Reciprocal) guidance to $135m to $140m from a prior $119m to $125m.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
      "As a result, the Company raised guidance for the remainder of the year."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Form 8-K Exhibit 99.1 (P6) and reflected in principal repayments on the 9-month cash flow statement (F3).",
-    "claim": "Porch completed a $7.8 million repayment of its convertible senior unsecured notes.",
-    "facts": [
-     "P6",
-     "F3"
-    ],
-    "quotes": [
-     "The increase from June 30, 2026, was primarily driven by Adjusted EBITDA (Excluding Reciprocal)1 of $44.5 million, partially offset by the $7.8 million repayment of the 0.75% Convertible Senior Unsecured Notes due September 2026 (the \u201c2026 Notes\u201d)."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Form 8-K Exhibit 99.1 (P10).",
-    "claim": "Porch reported quarterly results that exceeded expectations and raised full-year guidance for the remainder of the year.",
-    "facts": [
-     "P10"
-    ],
-    "quotes": [
-     "SEATTLE, July 29, 2026 (BUSINESS WIRE) \u2013 Porch Group, Inc. (\u201cPorch,\u201d \u201cthe Company,\u201d \u201cwe,\u201d \u201cour,\u201d \u201cus\u201d) (NASDAQ: PRCH), a new kind of homeowners insurance company, today reported second quarter results through June 30, 2026, that exceeded our expectations.",
-     "As a result, the Company raised guidance for the remainder of the year."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Form 10-K Item 7 Recent Developments (P3).",
-    "claim": "Porch completed privately negotiated refinancing transactions exchanging $96.8 million of existing convertible notes for $83.0 million of newly issued 9.00% notes, issuing $51.0 million of additional notes for cash, and repurchasing $47.5 million of existing notes for $47.3 million in cash.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "On May 27, 2025, we completed a series of privately negotiated refinancing transactions with certain holders of our 0.75% Convertible Senior Unsecured Notes due in September 2026 (the \u201c2026 Notes\u201d).",
-     "After funding the cash portion of the repurchase and related expenses, net cash proceeds were approximately $3.7 million."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Form 10-K Item 7 Recent Developments (P3).",
-    "claim": "Porch repurchased an additional $8.9 million aggregate principal amount of convertible notes for $8.4 million in cash.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "We used these proceeds, along with existing cash on hand, to repurchase an additional $8.9 million aggregate principal amount of the 2026 Notes for $8.4 million cash in May 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Form 10-K Item 7 Recent Developments (P3).",
-    "claim": "Porch repurchased $12.8 million in aggregate principal amount of convertible notes for $12.3 million, representing 96.5% par value.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "During the third quarter of 2025, we repurchased in a series of privately negotiated transactions $12.8 million in aggregate principal amount of our 2026 Notes for $12.3 million, representing 96.5% par value.",
-     "As a result, we recognized a gain on extinguishment of debt of $0.4 million during the third quarter."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Form 10-K Item 1A (P2) and Item 7 (P3).",
-    "claim": "Porch's captive reinsurer began providing low-volatility reinsurance coverage to the Reciprocal alongside excess of loss catastrophe reinsurance starting at $25.0 million per occurrence up to a loss of $410.0 million.",
-    "facts": [
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "Effective April 1, 2025, our captive reinsurer provides reinsurance coverage for the Reciprocal for risks with low earnings volatility, such as non-catastrophic weather quota share.",
-     "As of April 1, 2025, coverage for excess of loss catastrophe reinsurance starts at $25.0 million per occurrence up to a loss of $410.0 million."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Form 10-K Item 1 (P1), Item 1A (P2), and Item 7 (P3).",
-    "claim": "Porch completed the formation of Porch Reciprocal Exchange and sold Homeowners of America to the Reciprocal for HOA's estimated surplus of approximately $105 million less $58 million under a prior surplus note, financed by a surplus note bringing total surplus notes held to approximately $106 million.",
-    "facts": [
-     "P1",
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "Effective January 1, 2025, we sold HOA to the Reciprocal, a newly formed reciprocal insurance exchange.",
-     "In connection with the formation, we completed the sale of our homeowners insurance carrier, Homeowners of America (\u201cHOA\u201d), to the Reciprocal for a purchase price equal to HOA\u2019s estimated surplus at December 31, 2024, of approximately $105 million, less $58 million of principal and unpaid interest under a surplus note issued by HOA to Porch in 2023.",
-     "The purchase price was financed by a surplus note issued by the Reciprocal to Porch, bringing the total surplus notes held by Porch to approximately $106 million."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in Form 10-K Item 1 (P1) and Item 7 (P3).",
-    "claim": "Porch changed its reportable and operating segments from Vertical Software and Insurance to Insurance Services, Software & Data, Consumer Services, and the Reciprocal Segment.",
-    "facts": [
-     "P1",
-     "P3"
-    ],
-    "quotes": [
-     "Beginning in January 2025, there was a change in internal reporting provided to the chief operating decision-maker (\u201cCODM\u201d) and a change in the lens through which the CODM makes decisions and allocates resources.",
-     "As a result, our reportable segments, that are also our operating segments, changed from Vertical Software and Insurance prior to 2025 to Insurance Services, Software & Data, Consumer Services, and the Reciprocal Segment."
     ],
     "support": "supported"
    }
   ],
   "risks": [
    {
-    "basis": "stated in [P2] and [P4], with recent operating growth context from [P6]",
-    "claim": "Porch does not own the Reciprocal, and its Insurance Services revenue and surplus note recoveries depend on the Reciprocal's growth, premium volume, management fee rate, and financial health.",
+    "basis": "Stated in the 10-Q risk factor and the Q3 earnings release.",
+    "claim": "The pending Allied Trust acquisition could be delayed, conditioned or not completed because it needs Texas Department of Insurance and other insurance regulatory approvals.",
     "facts": [
-     "P2",
-     "P4",
+     "P5",
      "P6"
     ],
     "quotes": [
-     "A decline in the business of the Reciprocal almost certainly could have as a consequence a decline in the total premiums paid and a correspondingly adverse effect on the amount of the management fees received by our Insurance Services segment.",
-     "The growth and financial health of the Reciprocal directly affect our operating revenue and the payment of interest and principal on surplus notes we hold is uncertain.",
-     "If the management fee rate retained by Porch\u2019s insurance services businesses is reduced or if there is a significant decrease in the amount of gross premiums written by the Reciprocal, revenues and profitability of the Company could be materially adversely affected."
+     "The Acquisition is subject to closing conditions, including required insurance regulatory approvals, and may not be completed on the anticipated timeline or at all."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in [P2] and [P5], with reinsurance and loss-ratio context stated in [P1] and [P3]",
-    "claim": "Catastrophe and severe weather losses could exceed the Reciprocal's reserves, reinsurance recoveries, and capital, with geographic concentration set to increase in Louisiana and the Gulf Coast if the Allied Trust acquisition closes.",
+    "basis": "Stated in the 10-Q risk factors. The historical counter-evidence comes from the 10-K.",
+    "claim": "The acquisition would increase catastrophe concentration (Louisiana and the Gulf Coast) and reliance on reinsurance for the Reciprocal and its book.",
     "facts": [
+     "P5",
      "P1",
-     "P2",
-     "P3",
-     "P5"
-    ],
-    "quotes": [
-     "The incidence, frequency and severity of weather events, extensive wildfires, and other catastrophes, particularly occurring where the Porch Reciprocal Exchange (the \u201cReciprocal\u201d) has a concentration of homeowners insurance policyholders, or that adversely impact consumer confidence and spending behavior in the industries we serve, could have a material effect on our results of operations and financial condition.",
-     "A single catastrophe event, or a series of events, could produce claims that exceed the combined reserves, reinsurance recoveries, and capital resources available to the Reciprocal and the acquired businesses."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in [P2], with contract structure stated in [P3]",
-    "claim": "Reinsurance may become unavailable at current levels and prices or counterparties may fail to pay, while capital held in Porch's captive reinsurer is restricted from use elsewhere without regulatory pre-approval.",
-    "facts": [
-     "P2",
      "P3"
     ],
     "quotes": [
-     "Reinsurance may be unavailable at current levels and prices, which may limit the Reciprocal\u2019s ability to write new business.",
-     "Additionally, capital held by the captive cannot be used elsewhere within the Company without applicable regulatory pre-approval."
+     "The Acquisition will increase our exposure to catastrophe losses and our reliance on reinsurance."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in [P1], [P2], and [P4], with surplus and ATM conversion context in [P3] and [P7]",
-    "claim": "State insurance regulation limits rates, dividends, and market exits, and a sustained decline in Porch's common stock price would negatively impact the Reciprocal's statutory surplus and could require additional capital support.",
+    "basis": "Margin and loss figures are from the Q3 release and 10-Q income statement. The link to Porch's results is stated in the 10-K. The causes of the Reciprocal's margin decline are not given in the cited items.",
+    "claim": "Porch's results depend on the Reciprocal, which it does not own. The Reciprocal's Q3 2026 gross margin fell to 64% from 78%, and its attributable net result swung to a loss of 3,172 (table in thousands) from income of 9,875.",
     "facts": [
-     "P1",
-     "P2",
-     "P3",
-     "P4",
-     "P7"
+     "P6",
+     "F2",
+     "P3"
     ],
     "quotes": [
-     "Regulatory factors could, and a sustained decline in the price of our common stock would, negatively impact the Reciprocal\u2019s statutory surplus, which may require it to raise additional funds to enable the Reciprocal to adhere to regulatory requirements and maintain its financial stability rating.",
-     "The speed with which we can change our rates in response to competition or in response to increasing costs depends, in part, on the willingness of state regulators to allow adequate rates for the business we write."
+     "Porch Shareholder Interest is, in large part, tied to the growth and financial condition of the Reciprocal."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in [P5], with organic standalone performance context in [P6]",
-    "claim": "The pending Allied Trust acquisition requires approvals from the Texas Department of Insurance and other regulators and could be delayed, conditioned on capital or dividend restrictions, or terminated.",
+    "basis": "Debt and cash figures are stated in the release and statements. The risk mechanism is stated in the 10-K risk summary. The liquidity-rupture inference is the analyst's.",
+    "claim": "Porch carries heavy convertible debt: $467.3 million of principal, including $333.3 million of secured notes, against $164.7 million of Porch cash and investments. Nine-month interest expense of 44,507 (table in thousands) exceeded operating income of 25,792 (table in thousands), and Porch stockholders' equity was only 7,542 (table in thousands).",
+    "facts": [
+     "P6",
+     "F2",
+     "F1",
+     "P2"
+    ],
+    "quotes": [
+     "As of September 30, 2026, outstanding principal for convertible debt was $467.3 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q risk factors, forward-looking statements and the release.",
+    "claim": "Share-based settlement of the acquisition could dilute shareholders, and a lower share price would raise the number of shares delivered. A share price decline could also weaken the Reciprocal's surplus and the captive's capital.",
     "facts": [
      "P5",
+     "P4",
      "P6"
     ],
     "quotes": [
-     "Completion of the Acquisition is subject to conditions, including the receipt of required approvals from the Texas Department of Insurance and other applicable insurance regulators, the absence of any legal restraint, and the accuracy of representations and the performance of covenants by the parties.",
-     "A failure to complete the Acquisition could adversely affect the trading price of our common stock and our ability to pursue other opportunities."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in [P5], with expected operational synergies and financial targets stated in [P6] and [P9]",
-    "claim": "Integrating Allied Trust poses operational execution risks, and Porch's proprietary property data may prove less predictive in new states such as Louisiana.",
-    "facts": [
-     "P5",
-     "P6",
-     "P9"
-    ],
-    "quotes": [
-     "Our proprietary property data may prove less predictive in those markets.",
-     "In addition, the financial and operating results of the acquired businesses, once integrated and reported on a basis consistent with ours, may differ from the results reflected in our due diligence, and we expect to record goodwill and intangible assets that may become impaired."
-    ],
-    "support": "quote_not_found"
-   },
-   {
-    "basis": "stated in [P5] and [P7]",
-    "claim": "Issuing up to 5 million new Company ATM Shares, selling up to 10 million Reciprocal ATM Shares, and electing to pay up to $20.0 million of Allied Trust closing consideration and $50.0 million of deferred payments in common stock could dilute shareholders and pressure the share price.",
-    "facts": [
-     "P5",
-     "P7"
-    ],
-    "quotes": [
-     "On October 30, 2026, Porch Reciprocal Exchange (the \u201cReciprocal\u201d) and Porch Group, Inc. (the \u201cCompany\u201d or \u201cPorch\u201d) entered into a distribution agreement (the \u201cDistribution Agreement\u201d) with StoneX Financial Inc., acting as sales agent (the \u201cSales Agent\u201d), pursuant to which (i) the Reciprocal may offer and sell up to 10 million shares of the Company\u2019s common stock (the \u201cCommon Stock\u201d), par value $0.0001 per share (the \u201cReciprocal ATM Shares\u201d) it currently holds and (ii) the Company may offer, issue and sell up to 5 million shares of the Company\u2019s Common Stock (the \u201cCompany ATM Shares\u201d and, together with the Reciprocal ATM Shares, the \u201cShares\u201d), in each case from time to time through the Sales Agent.",
      "A decline in our share price would increase the number of shares required to satisfy a given dollar amount, increasing the potential dilution, and we cannot predict the number of shares that ultimately will be delivered."
     ],
     "support": "supported"
    },
    {
-    "basis": "debt balances stated in [F1] and risks stated in [P2], with cash flow, interest, and refinancing context in [F2], [F3], [P3], and [P6]",
-    "claim": "Porch carries 12,376 (table in thousands) of current debt and 391,879 (table in thousands) of long-term debt, and any default on its 2028 Notes or future secured debt could allow debtholders to foreclose on its assets if operating cash flow or refinancing access is insufficient.",
+    "basis": "Metrics are stated in the Q3 release table. The thesis implication is inferred.",
+    "claim": "The non-insurance businesses show shrinking customer or service counts: average Software & Data companies fell to 18.5 thousand from 23.8 thousand, and Consumer Services monetized services fell to 83.7 thousand from 93.9 thousand.",
     "facts": [
-     "F1",
-     "F2",
-     "F3",
-     "P2",
-     "P3",
+     "P6",
+     "P1"
+    ],
+    "quotes": [],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "The caveat is stated in the release. The risk of a miss is the analyst's inference and appears low.",
+    "claim": "The raised full-year 2026 guidance for Porch-owned segments (Adjusted EBITDA (Excluding Reciprocal) of $135m to $140m) could be missed, since the company says there is no guarantee it will be achieved and it excludes the Reciprocal.",
+    "facts": [
      "P6"
     ],
     "quotes": [
-     "The indenture governing our 2028 Notes contains, and instruments governing any future indebtedness of ours would likely contain, restrictions that may limit our flexibility in operating our business, and any default on our 2028 Notes or other future secured indebtedness could result in foreclosure by our secured debtholders on our assets.",
-     "In addition, servicing our indebtedness requires a significant amount of cash, and we may not have sufficient cash flow from our business to make such payments."
+     "Actual results may vary due to a number of factors, and there is no guarantee that the Company will be able to achieve these results."
     ],
     "support": "supported"
    },
    {
-    "basis": "reserve balance stated in [F1] and risks stated in [P2] and [P3], with statutory oversight and loss-ratio context in [P1]",
-    "claim": "Consolidated losses and loss adjustment expense reserves of 57,920 (table in thousands) rely on actuarial estimates and may prove inadequate if repair material, labor, or demand-surge inflation raises actual claims above rate approvals.",
+    "basis": "Stated in the 10-Q MD&A. Any broader implication is inferred and weakly supported.",
+    "claim": "The 10-Q says certain 2025 comparative amounts were revised to correct prior-period errors, which signals a past reporting-quality issue.",
     "facts": [
-     "F1",
-     "P1",
-     "P2",
-     "P3"
+     "P4"
     ],
     "quotes": [
-     "The Reciprocal\u2019s and our insurance captive\u2019s loss reserves may be inadequate to cover actual losses.",
-     "Although the Reciprocal believes that the balance of these reserves is adequate, such liabilities are necessarily dependent on estimates, the ultimate expense may be more or less than the amounts presented."
+     "have been revised to correct certain immaterial prior period errors"
     ],
-    "support": "supported"
-   },
+    "support": "number_not_listed"
+   }
+  ],
+  "thesis_change": [],
+  "unresolved_questions": [
    {
-    "basis": "goodwill balance stated in [F1], impairment methodology in [P3], and acquisition impairment risk in [P5]",
-    "claim": "Porch carries 191,907 (table in thousands) of goodwill and expects to record additional goodwill and intangible assets from the Allied Trust acquisition that could become impaired.",
+    "basis": "stated in P5 (closing conditions and the risk of delay) and P6 (expected timing); the outcome is not in the evidence",
+    "claim": "Will the pending Allied Trust acquisition win insurance regulatory approval and close in the first quarter as the company expects, and on what final adjusted terms?",
     "facts": [
-     "F1",
-     "P3",
      "P5",
      "P6"
     ],
     "quotes": [
-     "In addition, the financial and operating results of the acquired businesses, once integrated and reported on a basis consistent with ours, may differ from the results reflected in our due diligence, and we expect to record goodwill and intangible assets that may become impaired."
-    ],
-    "support": "quote_not_found"
-   },
-   {
-    "basis": "stated in [P2], with internal SaaS data footprint and agency growth metrics in [P1], [P4], and [P6]",
-    "claim": "Porch depends on third-party data providers and independent insurance agencies, and restrictions on data access or disruptions in agency relationships could impair underwriting differentiation and policy growth.",
-    "facts": [
-     "P1",
-     "P2",
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "In the future, any of these third parties could sever its relationship with us, change its data sharing policies, including making them more restrictive, or alter its own data collection practices, any of which could result in the loss of, or significant impairment to, our ability to access, collect and use personal information about their customers or consumers.",
-     "The Reciprocal is highly dependent on maintaining successful relationships with third-party independent agents and agencies."
+     "The closing will not occur earlier than January 1, 2027, and the Company currently expects the acquisition to close in the first quarter of 2027."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in [P2] and [F2], with Porch-owned profitability and guidance in [F2], [P3], and [P6]",
-    "claim": "Porch had a history of losses and reported a consolidated net loss of (3,201) (table in thousands) in the latest year-to-date period, leaving sustained profitability uncertain.",
+    "basis": "inferred from the segment table in P6 and the income statement in F2; no cause is stated in the cited items",
+    "claim": "Why did the Reciprocal's net result attributable move from 9,875 to (3,172) (table in thousands) and its gross margin fall from 78% to 64% in the third quarter while policies written grew? The evidence does not say whether claims, reinsurance cost or growth costs drove it.",
     "facts": [
      "F2",
-     "P2",
-     "P3",
+     "P6"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "metrics are stated in P6; the cause is inferred and not explained in the item",
+    "claim": "Why did Reciprocal Written Premium per policy written fall from $2,884 to $2,384, down (17)%, while policies written grew 42%? It is unclear whether this reflects rate cuts, mix shift or new-state or agency business, and how durable the margin is.",
+    "facts": [
      "P6"
     ],
     "quotes": [
-     "Prior to the fourth quarter of fiscal 2024, we had a history of losses, and we may be unable to sustain profitability."
+     "Insurance Services is operating as a Rule of 80 business in a soft insurance market"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in [P2] and [P4], with technology expense figure in [F2]",
-    "claim": "Cyberattacks or data breaches involving stored consumer and property information, as well as legal and regulatory risks from AI and machine learning deployment, could cause significant mitigation costs and reputational harm.",
+    "basis": "inferred from the purchase terms and liquidity figures in P6; funding sources are not stated",
+    "claim": "How will Porch fund the $75 million cash portion of the Allied Trust managing general agency and captive purchase, given unrestricted cash and investments of 157.6 (table in millions) and $467.3 million of convertible debt outstanding, and will new financing or dilution be needed?",
     "facts": [
+     "P6",
+     "P5",
+     "F1"
+    ],
+    "quotes": [
+     "As of September 30, 2026, outstanding principal for convertible debt was $467.3 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "balance-sheet and income-statement figures are stated in F1 and F2; the support risk is stated in P4 as a possibility only",
+    "claim": "The noncontrolling interest related to the Reciprocal fell from 47,005 to 22,123 (table in thousands). How much of Porch's attributable income reflects Reciprocal losses allocated to others, and could Porch be required to provide capital support to the Reciprocal?",
+    "facts": [
+     "F1",
      "F2",
-     "P2",
      "P4"
     ],
     "quotes": [
-     "If personal, confidential, or sensitive user information or property data that we maintain and store is breached or otherwise accessed by unauthorized persons, it may be costly to mitigate, and our reputation could be harmed.",
-     "Implementation of artificial intelligence (\u201cAI\u201d) and machine learning technologies may result in legal and regulatory risks, reputational harm or have other adverse consequences to our business."
-    ],
-    "support": "supported"
-   }
-  ],
-  "thesis_change": [
-   {
-    "basis": "stated in the cited item, with no evidence items effective after 2026-11-16T16:45:19Z",
-    "claim": "Insurance Services led Porch-owned segment revenue growth in the third quarter with revenue of $102.8 million, up 39% YoY, supported by $161.0 million of Reciprocal Written Premium and 42% YoY growth in Reciprocal Policies Written.",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "Porch-Owned Segments Revenue (Excluding Reciprocal)\u00b2, representing the revenue contributions across the Porch-owned businesses, was $140.8 million, up 22% YoY, led by Insurance Services revenue of $102.8 million, up 39% YoY.",
-     "Adjusted EBITDA (Excluding Reciprocal)\u00b2 of $44.5 million grew 116% YoY, largely driven by $161.0 million of Reciprocal Written Premium (\u201cRWP\u201d)\u00b9 and 42% YoY growth in Reciprocal Policies Written\u00b9."
+     "the possibility that a decline in our share price would result in a negative impact to the Reciprocal\u2019s surplus position and may require further financial support to enable the Reciprocal to meet applicable regulatory requirements and maintain financial stability rating"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items, with no evidence items effective after 2026-11-16T16:45:19Z",
-    "claim": "Insurance premium expansion remains driven by expanding third-party insurance agency relationships and sales execution, with producing agency branch locations up 114% YoY, quote volumes up 79% YoY, and Reciprocal Written Premium from new customers up 178% YoY.",
+    "basis": "guidance is stated in P6; delivery cannot be determined from evidence dated before the results",
+    "claim": "Will Porch deliver the raised full-year Adjusted EBITDA (Excluding Reciprocal) guidance of $135m to $140m? Fourth-quarter results are not in the evidence.",
     "facts": [
-     "P1",
-     "P6"
-    ],
-    "quotes": [
-     "This includes expanding our offering within our existing states and into new states, and recruiting a high performing sales team who will increase our quote volumes and therefore insurance gross written premiums by expanding the number of third-party insurance agency relationships and building deeper relationships with existing third-party insurance agencies.",
-     "Top-of-funnel expansion continued, with Q3 2026 producing agency branch locations rising 114% from Q3 2025 and quote volumes rising 79% from Q3 2025.",
-     "Conversion continued to track well above prior-year levels, supporting Q3 2026 RWP\u00b9 from new customers growth of 178% YoY."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items, with no evidence items effective after 2026-11-16T16:45:19Z",
-    "claim": "Continued growth in Insurance Services remains dependent on the Reciprocal maintaining third-party independent agency relationships, limiting policy attrition, obtaining reinsurance at favorable levels and pricing, and building or raising statutory surplus.",
-    "facts": [
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "The Reciprocal is highly dependent on maintaining successful relationships with third-party independent agents and agencies.",
-     "The insurance industry is highly competitive and regulated, and our growth depends on our ability to continue to obtain reinsurance at levels and pricing favorable to us, manage risk, limit policy attrition, obtain regulatory alignment on our business plans and financials, and continue to build generate surplus at the Reciprocal to support additional growth, which may require raising capital if unable to grow organically.",
-     "If any events occurred that impaired the Reciprocal's ability to grow or sustain its financial condition, including but not limited to reduced financial strength ratings, disruption in the independent agency relationships, significant catastrophe losses, or products not meeting customer demands, the Reciprocal could find it more difficult to retain its existing business and attract new business."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items, with no evidence items effective after 2026-11-16T16:45:19Z",
-    "claim": "The Reciprocal's statutory surplus remains exposed to declines in Porch's common stock price because the Reciprocal holds approximately 16.2 million Porch shares and has a distribution agreement permitting it to sell up to 10 million of those shares for cash.",
-    "facts": [
-     "P2",
-     "P7"
-    ],
-    "quotes": [
-     "Regulatory factors could, and a sustained decline in the price of our common stock would, negatively impact the Reciprocal\u2019s statutory surplus, which may require it to raise additional funds to enable the Reciprocal to adhere to regulatory requirements and maintain its financial stability rating.",
-     "The Reciprocal currently holds approximately 16.2 million shares of Porch Common Stock, a significant portion of which constitutes a non-admitted asset or is subject to statutory investment limitations applicable to affiliate holdings under Texas insurance law.",
-     "The Distribution Agreement provides the Reciprocal with an opportunity to convert a portion of these holdings into cash that qualify as fully admitted assets on its statutory financial statements."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item, with no evidence items effective after 2026-11-16T16:45:19Z",
-    "claim": "Home Factors provides property insights into approximately 90% of U.S. homes, supported an improvement in the Reciprocal's Attritional Loss Ratio from 22% to 17%, and includes plans to add new categories each quarter and monetize them with third parties.",
-    "facts": [
+     "P6",
      "P1"
     ],
     "quotes": [
-     "With insights into approximately 90% of U.S. homes, Home Factors provides interior and exterior attributes and condition data to help insurance carriers improve underwriting, pricing, and risk selection.",
-     "This data has enabled us to more accurately underwrite risk, and as a result, we have seen an improvement in the Reciprocal\u2019s Attritional Loss Ratio (see Non-GAAP Financial Measures in Item 7. Management\u2019s Discussion and Analysis of Financial Condition and Results of Operations for definition), which was 17% and 22% for the years ended December 31, 2025, and 2024, respectively.",
-     "We intend to add new categories of Home Factors, our property insights product, each quarter and further monetize Home Factors with third parties."
+     "As a result, the Company raised guidance for the remainder of the year."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item, with no evidence items effective after 2026-11-16T16:45:19Z",
-    "claim": "Data-driven underwriting growth remains contingent on maintaining third-party property and consumer data access, avoiding restrictive privacy or regulatory limits, and replicating favorable Home Factors underwriting results without regulatory blocks.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "In the future, any of these third parties could sever its relationship with us, change its data sharing policies, including making them more restrictive, or alter its own data collection practices, any of which could result in the loss of, or significant impairment to, our ability to access, collect and use personal information about their customers or consumers.",
-     "Our ability to access, collect and use personal information and property data provided by these parties may be adversely affected by federal and state laws and regulations that make it burdensome for us to collect or use personal information and property data.",
-     "\u2022We may not be able to consistently replicate favorable results with the use of Home Factors in underwriting for carriers other than HOA and the Reciprocal, which may be due to carrier location, modeling capabilities, or business goals of other carriers, and we may also face risks with regulators impacting our ability to use Home Factors."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items, with no evidence items effective after 2026-11-16T16:45:19Z",
-    "claim": "Software & Data growth remains driven by increasing SaaS product utilization, launching new products and features, and implementing price increases while maintaining retention, including Rynoh's 20% price increase.",
-    "facts": [
-     "P1",
-     "P3"
-    ],
-    "quotes": [
-     "We expect to launch new products and features to meet the needs of our customers, while increasing prices and maintaining high customer retention rates.",
-     "\u2022In Software and Data, Rynoh implemented a 20% price increase in the first quarter, in line with strategic pricing goals."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items, with no evidence items effective after 2026-11-16T16:45:19Z",
-    "claim": "Continued Software & Data growth still depends on maintaining high customer retention during price increases while navigating industry competition and sensitivity to housing and financial market conditions.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "We plan to continue increasing utilization of our SaaS products and maintain high customer retention.",
-     "\u2022Our brands and businesses, including the insurance business we manage, operate in an especially competitive and evolving industry.",
-     "\u2022Our brands and businesses are sensitive to general economic events, trends and conditions, including those related to, without limitation, the housing and financial markets, which impacts the demand and costs for a portion of our products and services."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items, with no evidence items effective after 2026-11-16T16:45:19Z",
-    "claim": "Consumer Services growth remains driven by partnerships with moving companies and major utilities to reach homebuyers early, cross-selling warranty and moving-related services, and launching offerings such as online packing services for movers.",
-    "facts": [
-     "P1",
-     "P3"
-    ],
-    "quotes": [
-     "By leveraging existing partnerships with moving companies, major utilities, and other partnerships, we are expanding access to high-value homebuyers early in their journey, and fostering long-term customer relationships.",
-     "\u2022In Consumer Services, new services were launched including packing services online for movers."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item, with no evidence items effective after 2026-11-16T16:45:19Z",
-    "claim": "Continued Consumer Services growth remains dependent on increasing revenue per customer via conversion rates and additional touchpoints, keeping marketing channels cost-effective, and managing cost increases in parts, appliances, and home systems.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "We plan on increasing this revenue by increasing the number of value-add touchpoints with customers and consumers for whom we have access rights by offering new services and by improving conversion rates and revenue generation of both existing and new services.",
-     "These efforts may not be successful or cost-effective.",
-     "\u2022Increases in parts, appliance and home system prices and other operating costs could adversely impact our business, financial position, results of operations and cash flows."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items, with no evidence items effective after 2026-11-16T16:45:19Z",
-    "claim": "The pending acquisition of Allied Trust's insurance carrier and managing general agency is still expected to expand operations into Louisiana and add approximately $200 million of Reciprocal Written Premium and approximately $25 million of Adjusted EBITDA (Excluding Reciprocal) in the first full year post-closing.",
+    "basis": "metrics are stated in P6, P1 and P4; the cause is inferred and not stated",
+    "claim": "Why did the average number of Software & Data companies fall from 23.8 to 18.5 (thousand), down (22)%, while annualized revenue per company rose 17%? The 10-K said approximately 24 thousand companies and the 10-Q says approximately 18 thousand. It is unclear whether this is churn, a pruning of customers or a definition change.",
     "facts": [
      "P6",
-     "P9"
-    ],
-    "quotes": [
-     "With that organic foundation firmly in place, we are excited to further accelerate our growth through the pending acquisition of Allied Trust.",
-     "Porch Group, Inc. (\u201cPorch Group\u201d, \u201cPorch\u201d or the \u201cCompany\u201d) (NASDAQ: PRCH), a new kind of homeowners insurance company, today announced that Porch Insurance Reciprocal Exchange (the \u201cReciprocal\u201d) and Porch Group have entered into a definitive agreement to acquire Allied Trust\u2019s insurance carrier and managing general agency, respectively.",
-     "Louisiana represented almost half of Allied Trust\u2019s 2025 premiums and would be a new state for the Reciprocal.",
-     "The acquisition is expected to add approximately $200 million of Reciprocal Written Premium (\u201cRWP\u201d)i and approximately $25 million of Adjusted EBITDA (Excluding Reciprocal) to Porch."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item, with no evidence items effective after 2026-11-16T16:45:19Z",
-    "claim": "Realizing the Allied Trust growth contribution remains contingent on regulatory approvals from the Texas Department of Insurance and other regulators, integrating operations in new states including Louisiana where proprietary property data may be less predictive, and securing reinsurance for Gulf Coast catastrophe concentration.",
-    "facts": [
-     "P5"
-    ],
-    "quotes": [
-     "Completion of the Acquisition is subject to conditions, including the receipt of required approvals from the Texas Department of Insurance and other applicable insurance regulators, the absence of any legal restraint, and the accuracy of representations and the performance of covenants by the parties.",
-     "Our proprietary property data may prove less predictive in those markets.",
-     "The acquired businesses write residential property insurance in states exposed to hurricanes, windstorms, hail, severe weather events, and other catastrophe events, with a significant concentration in Louisiana and along the Gulf Coast.",
-     "Our ability to manage this increased exposure depends on the availability, cost, and performance of reinsurance."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items, with no evidence items effective after 2026-11-16T16:45:19Z",
-    "claim": "Porch's captive reinsurer continues to provide low-volatility non-catastrophic weather quota share coverage for the Reciprocal, which retained a higher proportion of premiums, lowered external reinsurance cost offsets, and contributed to a 10% consolidated revenue increase.",
-    "facts": [
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "Our intent is to continue this quota share as we believe this is a long-term strategy to create capital efficiency for the Reciprocal and attractive, lower-risk economics for Porch shareholders.",
-     "Total consolidated revenue including the Reciprocal increased by 10% compared to the prior year.",
-     "In 2025, our captive reinsurer retained a higher proportion of premiums than in the prior year."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item, with no evidence items effective after 2026-11-16T16:45:19Z",
-    "claim": "Ongoing contribution from the captive reinsurer still depends on Reciprocal attritional losses not rising unexpectedly, a favorable regulatory and tax environment, and third-party reinsurance pricing, capital levels, and regulatory requirements.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "The success of the Company\u2019s captive reinsurance program is dependent on a number of factors outside the control of the Company, including, but not limited to, continued access to financial solutions, losses of the Reciprocal increasing unexpectedly, in particular, attritional losses, a favorable regulatory environment, and the overall tax position of the Company.",
-     "Whether the Reciprocal will continue to use the captive reinsurer going forward depends upon a number of circumstances, including the availability and pricing of reinsurance from third parties, the amount of capital it holds and regulatory requirements."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items, with no evidence items effective after 2026-11-16T16:45:19Z",
-    "claim": "Severe weather and catastrophe risk remains unchanged, including the risk that the pending Allied Trust acquisition's concentration in Louisiana and along the Gulf Coast could produce claims exceeding combined reserves, reinsurance recoveries, and capital resources.",
-    "facts": [
-     "P2",
-     "P5"
-    ],
-    "quotes": [
-     "The acquired businesses write residential property insurance in states exposed to hurricanes, windstorms, hail, severe weather events, and other catastrophe events, with a significant concentration in Louisiana and along the Gulf Coast.",
-     "A single catastrophe event, or a series of events, could produce claims that exceed the combined reserves, reinsurance recoveries, and capital resources available to the Reciprocal and the acquired businesses."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items, with no evidence items effective after 2026-11-16T16:45:19Z",
-    "claim": "Reinsurance availability, pricing, terms upon renewal, and counterparty credit and recovery dispute risks remain unchanged.",
-    "facts": [
-     "P2",
-     "P5"
-    ],
-    "quotes": [
-     "Reinsurance may be unavailable at current levels and prices, which may limit the Reciprocal\u2019s ability to write new business.",
-     "We are also exposed to the credit risk of reinsurers and to disputes over recoveries."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items, with no evidence items effective after 2026-11-16T16:45:19Z",
-    "claim": "Porch's operating revenues, profitability, and surplus note principal and interest recoveries remain directly tied to the Reciprocal's premium volume, financial health, and management fee rates.",
-    "facts": [
-     "P2",
+     "P1",
      "P4"
     ],
-    "quotes": [
-     "The growth and financial health of the Reciprocal directly affect our operating revenue and the payment of interest and principal on surplus notes we hold is uncertain.",
-     "\u2022If the management fee rate retained by Porch\u2019s insurance services businesses is reduced or if there is a significant decrease in the amount of gross premiums written by the Reciprocal, revenues and profitability of the Company could be materially adversely affected.",
-     "A decline in the business of the Reciprocal almost certainly could have as a consequence a decline in the total premiums paid and a correspondingly adverse effect on the amount of the management fees received by our Insurance Services segment."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items, with no evidence items effective after 2026-11-16T16:45:19Z",
-    "claim": "Porch's debt and interest obligations remain unchanged at 12,376 of current debt and 391,879 of long-term debt (table in thousands) alongside nine-month interest expense of (44,507) (table in thousands), with ongoing cash-service demands and foreclosure risk on secured debt default.",
+    "basis": "figures are stated in F2 and F3; the explanation is not in the cited items",
+    "claim": "Why did income taxes paid rise to 13,516 from 451 (table in thousands) while the third-quarter tax line was a benefit of 995? It is unclear whether cash taxes will stay elevated and how the captive reinsurance structure affects them.",
     "facts": [
-     "F1",
+     "F3",
      "F2",
      "P2"
     ],
-    "quotes": [
-     "Current debt | 12,376 | 7,772",
-     "Long-term debt | 391,879 | 385,060",
-     "Interest expense | (15,126) | (13,963) | (44,507) | (37,265)",
-     "In addition, servicing our indebtedness requires a significant amount of cash, and we may not have sufficient cash flow from our business to make such payments."
-    ],
+    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item, with no evidence items effective after 2026-11-16T16:45:19Z",
-    "claim": "Regulatory approval risks for the pending Allied Trust acquisition remain unchanged, as the Texas Department of Insurance and other regulators could delay closing, impose adverse conditions, or prevent completion.",
-    "facts": [
-     "P5"
-    ],
-    "quotes": [
-     "The review process may take longer than we expect, and regulators may impose conditions in connection with their approval, including requirements relating to capital maintenance, restrictions on dividends or intercompany transactions, or limitations on the conduct of business, any of which could reduce the anticipated benefits of the Acquisition or, if sufficiently adverse, permit HOA Holdco and the Reciprocal not to close."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items, with no evidence items effective after 2026-11-16T16:45:19Z",
-    "claim": "Statutory surplus sensitivity and potential stockholder dilution remain unchanged across share-settled acquisition consideration of up to $20.0 million in new shares and up to $50.0 million in Reciprocal-held shares, plus at-the-market agreements covering up to 5 million Company shares and up to 10 million Reciprocal shares.",
-    "facts": [
-     "P2",
-     "P5",
-     "P7"
-    ],
-    "quotes": [
-     "Regulatory factors could, and a sustained decline in the price of our common stock would, negatively impact the Reciprocal\u2019s statutory surplus, which may require it to raise additional funds to enable the Reciprocal to adhere to regulatory requirements and maintain its financial stability rating.",
-     "HOA Holdco may elect to satisfy up to $20.0 million of the amount payable at the closing of the Acquisition in shares of our common stock, which we expect would be newly issued from our authorized but unissued shares.",
-     "The Reciprocal may elect to satisfy up to $50.0 million of the deferred payments in shares of our common stock that it already holds, a significant portion of the value of which is treated as a non-admitted asset in the Reciprocal\u2019s statutory filings.",
-     "A decline in our share price would increase the number of shares required to satisfy a given dollar amount, increasing the potential dilution, and we cannot predict the number of shares that ultimately will be delivered.",
-     "On October 30, 2026, Porch Reciprocal Exchange (the \u201cReciprocal\u201d) and Porch Group, Inc. (the \u201cCompany\u201d or \u201cPorch\u201d) entered into a distribution agreement (the \u201cDistribution Agreement\u201d) with StoneX Financial Inc., acting as sales agent (the \u201cSales Agent\u201d), pursuant to which (i) the Reciprocal may offer and sell up to 10 million shares of the Company\u2019s common stock (the \u201cCommon Stock\u201d), par value $0.0001 per share (the \u201cReciprocal ATM Shares\u201d) it currently holds and (ii) the Company may offer, issue and sell up to 5 million shares of the Company\u2019s Common Stock (the \u201cCompany ATM Shares\u201d and, together with the Reciprocal ATM Shares, the \u201cShares\u201d), in each case from time to time through the Sales Agent."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items, with no evidence items effective after 2026-11-16T16:45:19Z",
-    "claim": "State insurance regulatory constraints on rate approvals, policy cancellations and non-renewals, risk-based capital, affiliate transactions, and captive or subsidiary dividend mobility remain unchanged.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "Regulations that limit policy cancellation and non-renewal may restrict the Reciprocal\u2019s ability to exit unprofitable markets.",
-     "\u2022Failure to maintain the Reciprocal\u2019s risk-based capital at the required levels could adversely affect its ability to maintain regulatory authority to conduct business.",
-     "Additionally, capital held by the captive cannot be used elsewhere within the Company without applicable regulatory pre-approval."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items, with no evidence items effective after 2026-11-16T16:45:19Z",
-    "claim": "Geographic expansion risk from the pending Allied Trust acquisition in unfamiliar markets such as Louisiana\u2014with different regulatory, catastrophe, and litigation environments where proprietary property data may be less predictive\u2014remains unchanged.",
-    "facts": [
-     "P5",
-     "P9"
-    ],
-    "quotes": [
-     "The acquired businesses underwrite and write insurance policies in states in which we do not currently operate, including Louisiana, which will require us to maintain licenses, build distribution, and price risks in markets where we have limited operating experience and where regulatory, catastrophe, and litigation environments differ from those in which we operate today.",
-     "Our proprietary property data may prove less predictive in those markets.",
-     "Louisiana represented almost half of Allied Trust\u2019s 2025 premiums and would be a new state for the Reciprocal."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items, with no evidence items effective after 2026-11-16T16:45:19Z",
-    "claim": "Dependence on third-party property and consumer data providers, exposure to privacy laws and regulations, and reliance on independent insurance agents and agencies remain unchanged.",
-    "facts": [
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "\u2022The processing, storage, use and disclosure of personal data is subject to a variety of federal and state laws and regulations and could give rise to liabilities and increased costs.",
-     "The Reciprocal is highly dependent on maintaining successful relationships with third-party independent agents and agencies.",
-     "If any events occurred that impaired the Reciprocal's ability to grow or sustain its financial condition, including but not limited to reduced financial strength ratings, disruption in the independent agency relationships, significant catastrophe losses, or products not meeting customer demands, the Reciprocal could find it more difficult to retain its existing business and attract new business."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items, with no evidence items effective after 2026-11-16T16:45:19Z",
-    "claim": "Historical net loss risk and seasonal weather volatility remain unchanged, with consolidated nine-month net loss at (3,201) (table in thousands) reflecting a (16,276) net loss attributable to the Reciprocal (table in thousands).",
-    "facts": [
-     "F2",
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "Net income (loss) | 9,013 | (982) | (3,201) | 11,001",
-     "Less: Net income (loss) attributable to the Reciprocal | (3,172) | 9,875 | (16,276) | 10,884",
-     "Property insurance claims fluctuate with seasonal weather; the highest exposure to catastrophic weather for the Reciprocal has historically occurred in the first half of the year.",
-     "\u2022Prior to the fourth quarter of fiscal 2024, we had a history of losses, and we may be unable to sustain profitability."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items, with no evidence items effective after 2026-11-16T16:45:19Z",
-    "claim": "Reserve adequacy risk at the Reciprocal and Porch's captive reinsurer remains unchanged, as inflated material costs, labor costs, or catastrophe demand surges can push actual claims above reserve estimates.",
-    "facts": [
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "\u2022The Reciprocal\u2019s and our insurance captive\u2019s loss reserves may be inadequate to cover actual losses.",
-     "Claims costs may be adversely affected by increases in costs of home repair as a result of inflated material costs, supply chain shortages, increases in labor costs, and demand surge during catastrophic events.",
-     "Although the Reciprocal believes that the balance of these reserves is adequate, such liabilities are necessarily dependent on estimates, the ultimate expense may be more or less than the amounts presented."
-    ],
-    "support": "supported"
-   }
-  ],
-  "unresolved_questions": [
-   {
-    "basis": "Stated in P4, P5, and P9 that the acquisition remains subject to regulatory approvals and closing conditions with a termination date.",
-    "claim": "Will the Texas Department of Insurance and other applicable insurance regulators approve the pending Allied Trust acquisition without restrictive conditions, and will closing occur before the termination deadline?",
-    "facts": [
-     "P4",
-     "P5",
-     "P9"
-    ],
-    "quotes": [
-     "Completion of the Acquisition is subject to conditions, including the receipt of required approvals from the Texas Department of Insurance and other applicable insurance regulators, the absence of any legal restraint, and the accuracy of representations and the performance of covenants by the parties.",
-     "If the Acquisition has not been completed by April 1, 2027, as such date may be extended, either party may terminate the Purchase Agreement, and the Purchase Agreement may also be terminated by mutual consent, following an uncured breach, or upon a final and non-appealable legal restraint."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P5 that stock elections are capped at these amounts while P4 notes purchase price adjustments based on statutory surplus at closing, and the full Purchase Agreement is omitted from the packet.",
-    "claim": "What are the total purchase price, statutory surplus adjustments, and exact mix of cash versus up to $20.0 million in newly issued shares at closing and up to $50.0 million in Reciprocal-held shares for deferred payments in the Allied Trust acquisition?",
-    "facts": [
-     "P4",
-     "P5",
-     "P9"
-    ],
-    "quotes": [
-     "HOA Holdco may elect to satisfy up to $20.0 million of the amount payable at the closing of the Acquisition in shares of our common stock, which we expect would be newly issued from our authorized but unissued shares.",
-     "The Reciprocal may elect to satisfy up to $50.0 million of the deferred payments in shares of our common stock that it already holds, a significant portion of the value of which is treated as a non-admitted asset in the Reciprocal\u2019s statutory filings."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P7 that the agreement was entered on October 30, 2026 with no obligation to sell shares, and no actual sales results are in the packet.",
-    "claim": "How many of the up to 10 million Reciprocal ATM shares and up to 5 million Company ATM shares have been or will be sold under the StoneX Financial Inc. distribution agreement, at what prices, and for what net proceeds?",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "Neither the Company nor the Reciprocal has an obligation to sell any of the Shares.",
-     "The Company will not receive any proceeds from the sale of the Reciprocal ATM Shares."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in F1, P2, P3, and P6; the debt footnote detailing individual tranches, terms, and maturities as of September 30, 2026 is omitted from the packet.",
-    "claim": "What specific debt instruments, principal balances, interest rates, maturity dates, and covenants comprise the 12,376 (table in thousands) of current debt and 391,879 (table in thousands) of long-term debt on the balance sheet?",
+    "basis": "inferred from the consolidated statements in F1 and F3 and the cash split in P6; no attribution of operating cash flow is stated",
+    "claim": "Nine-month operating cash flow was 113,810 (table in thousands), including a 34,142 deferred revenue inflow, and consolidated cash of 230,542 includes 143,387 held by the Reciprocal. How much of the operating cash flow is available to Porch shareholders rather than tied to the Reciprocal?",
     "facts": [
      "F1",
-     "P2",
-     "P3",
+     "F3",
      "P6"
     ],
-    "quotes": [
-     "The indenture governing our 2028 Notes contains, and instruments governing any future indebtedness of ours would likely contain, restrictions that may limit our flexibility in operating our business, and any default on our 2028 Notes or other future secured indebtedness could result in foreclosure by our secured debtholders on our assets.",
-     "The increase from June 30, 2026, was primarily driven by Adjusted EBITDA (Excluding Reciprocal)1 of $44.5 million, partially offset by the $7.8 million repayment of the 0.75% Convertible Senior Unsecured Notes due September 2026 (the \u201c2026 Notes\u201d)."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P2, P4, and P7 that share-price declines and affiliate stock limitations affect statutory surplus, while P3 only reports statutory surplus as of December 31, 2025.",
-    "claim": "What are the Reciprocal's current statutory surplus and risk-based capital levels, how much of its 16.2 million Porch shares is non-admitted, and what share-price decline would trigger regulatory requirements or additional capital support from Porch?",
-    "facts": [
-     "P2",
-     "P3",
-     "P4",
-     "P7"
-    ],
-    "quotes": [
-     "The Reciprocal currently holds approximately 16.2 million shares of Porch Common Stock, a significant portion of which constitutes a non-admitted asset or is subject to statutory investment limitations applicable to affiliate holdings under Texas insurance law.",
-     "Regulatory factors could, and a sustained decline in the price of our common stock would, negatively impact the Reciprocal\u2019s statutory surplus, which may require it to raise additional funds to enable the Reciprocal to adhere to regulatory requirements and maintain its financial stability rating."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in F2, P2, and P6; the surplus note contractual terms and regulatory payment conditions are not disclosed in the packet.",
-    "claim": "What are the maturity, subordination, and regulatory approval terms governing interest and principal repayment on the $106 million of surplus notes held by Porch, given the Reciprocal's net loss of (3,172) (table in thousands) in the latest quarter and (16,276) (table in thousands) for the year-to-date period?",
-    "facts": [
-     "F2",
-     "P2",
-     "P6"
-    ],
-    "quotes": [
-     "Porch also holds $106 million surplus notes from the Reciprocal, which are eliminated in consolidation.",
-     "The growth and financial health of the Reciprocal directly affect our operating revenue and the payment of interest and principal on surplus notes we hold is uncertain."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P1, P2, P4, and P6; exact fee rates, captive quota-share percentages, and captive restricted capital amounts are omitted from the packet.",
-    "claim": "What are the contractual management fee and commission rates between Porch and the Reciprocal underlying the 55,066 (table in thousands) of quarterly revenue eliminations, and what are the quota-share terms, reserve liabilities, and restricted capital balance of Porch's captive reinsurer?",
-    "facts": [
-     "P1",
-     "P2",
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "If the management fee rate retained by Porch\u2019s insurance services businesses is reduced or if there is a significant decrease in the amount of gross premiums written by the Reciprocal, revenues and profitability of the Company could be materially adversely affected.",
-     "Additionally, capital held by the captive cannot be used elsewhere within the Company without applicable regulatory pre-approval."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P3 and P5; current-year reinsurance renewal terms and prospective combined-entity terms are not disclosed in the packet.",
-    "claim": "What are the attachment points, limits, retention, and cost of the Reciprocal's current reinsurance program compared with the prior $25.0 million per-occurrence attachment up to $410.0 million and 7.5% quota share, and how will adding Allied Trust's Gulf Coast exposure alter renewal terms?",
-    "facts": [
-     "P3",
-     "P5"
-    ],
-    "quotes": [
-     "As of April 1, 2025, coverage for excess of loss catastrophe reinsurance starts at $25.0 million per occurrence up to a loss of $410.0 million.",
-     "Additionally, the third-party quota share reinsurance contracts start immediately at 7.5% of property and casualty (\u201cP&C\u201d) losses, which includes catastrophe events, bringing the effective retention for the Reciprocal from $25.0 million per occurrence to $23.1 million per occurrence.",
-     "The combined policyholder count and geographic concentration may cause reinsurers to require higher premiums, higher attachment points or retentions, reduced limits, or less favorable terms when existing programs are renewed or new programs are placed for the combined operations, and reinsurance may not be available on acceptable terms or at all."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in F1 and P3; the goodwill footnote is omitted from the packet and the annual test date falls after the September 30, 2026 balance sheet date.",
-    "claim": "How is the 191,907 (table in thousands) of goodwill allocated across Porch's reportable segments, and did the annual impairment test indicate any impairment or reduced headroom?",
-    "facts": [
-     "F1",
-     "P3"
-    ],
-    "quotes": [
-     "We have selected October 1 as the date to perform our annual impairment test."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Inferred from the balance sheet reference in F1 and mention of increased legal expenses in P3; Note 16 is omitted from the packet.",
-    "claim": "What material legal proceedings, loss contingencies, or off-balance-sheet commitments are disclosed in the commitments and contingencies footnote of the quarterly financial statements?",
-    "facts": [
-     "F1",
-     "P3"
-    ],
-    "quotes": [
-     "Commitments and contingencies (Note 16)"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in F2, P3, P5, and P7; the EPS and equity footnotes explaining dilutive securities and share count changes are omitted from the packet.",
-    "claim": "What instruments account for the difference between 113,526 (table in thousands) basic and 126,298 (table in thousands) diluted weighted-average shares, and what caused the Reciprocal's holdings of Porch shares to decrease from 18.3 million to approximately 16.2 million?",
-    "facts": [
-     "F2",
-     "P3",
-     "P5",
-     "P7"
-    ],
-    "quotes": [
-     "Following the sale, HOA became a wholly owned subsidiary of the Reciprocal and, as part of the transaction, subsequently transferred certain economics to the Reciprocal following Texas Department of Insurance (\u201cTDI\u201d) approval, including the 18.3 million Porch shares held by HOA.",
-     "Shares held by the Reciprocal are treated as treasury shares for accounting purposes and are not considered outstanding under Delaware law for quorum or voting purposes; however, shares delivered to the seller would become outstanding shares held by an unaffiliated third party.",
-     "The Reciprocal currently holds approximately 16.2 million shares of Porch Common Stock, a significant portion of which constitutes a non-admitted asset or is subject to statutory investment limitations applicable to affiliate holdings under Texas insurance law."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in F2 and F3; the Income Taxes footnote explaining cash tax payments, valuation allowances, and tax allocation between Porch and the Reciprocal is omitted from the packet.",
-    "claim": "Why did cash income taxes paid rise to $ 13,516 (table in thousands) compared with $ 451 (table in thousands) in the prior-year period, while GAAP income tax expense was (1,395) (table in thousands) on a pre-tax loss of (1,806) (table in thousands)?",
-    "facts": [
-     "F2",
-     "F3"
-    ],
-    "quotes": [
-     "Income taxes paid | $ 13,516 | $ 451"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P4 and P6, where large portions of MD&A and the segment and cash flow tables are omitted from the packet.",
-    "claim": "What were the year-to-date segment results, standalone Porch-Owned Segments cash flows, and current-year Reciprocal loss ratios omitted from the quarterly MD&A and earnings release?",
-    "facts": [
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "The following tables provide certain details of cash flows of Porch and cash flows of the Reciprocal Segment for the three months ended September 30, 2026 and 2025."
-    ],
+    "quotes": [],
     "support": "supported"
    }
   ]
