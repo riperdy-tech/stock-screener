@@ -2,7 +2,7 @@
  "count": 296,
  "effort": "high",
  "fill_complete": false,
- "generated_at": "2026-12-23T00:40:36Z",
+ "generated_at": "2026-12-23T00:41:07Z",
  "list_covered": 155,
  "list_names": 159,
  "model": "glm-5.3-flash",
@@ -7202,30 +7202,47 @@
   "ECO": {
    "alpha_pts": null,
    "analysis": "complete",
-   "claims": 70,
-   "claims_supported": 61,
-   "date": "2026-11-17T18:49:39Z",
+   "based_on": {
+    "accepted": "2026-08-04T20:31:58.000Z",
+    "accepted_utc": "2026-08-05T00:31:58Z",
+    "accession": "0001104659-26-090429",
+    "decision_time": "2026-12-23T00:33:36Z",
+    "form": "6-K",
+    "period": "2026-06-30"
+   },
+   "claims": 87,
+   "claims_supported": 79,
+   "date": "2026-12-23T00:33:36Z",
    "family": "commodity",
    "flags": [
-    "The board declared a dividend of 7.00 per common share, with payment still to come after the announcement.",
-    "The company reported third-quarter 2026 results with revenues of $501.5 million versus $90.6 million a year earlier, and profit of $299.6 million versus $24.1 million.",
-    "With its second-quarter 2026 results, the board declared a dividend of $5.25 per common share."
+    "The company completed a registered direct offering of new common shares, raising gross proceeds of $115 million, used as partial consideration for two Suezmax acquisitions.",
+    "The company received delivery of the newly acquired Suezmax vessels Nissos Piperi and Nissos Serifopoula, purchased for $97.0 million each.",
+    "The company agreed to buy two further newbuilding Suezmax vessels at $99.3 million each. The 20-F expected delivery in the second quarter of 2026."
    ],
    "in_code_book": false,
    "ke": null,
    "model": "claude-sonnet-5-5",
    "news_count": 1,
-   "no_value_reason": "a required figure is not filed (capex or working capital)",
+   "no_value_reason": "too little filed history (fewer than 3 fiscal years, or no revenue in SEC's company facts)",
    "pending_offer": null,
    "qwen_book": null,
    "rate_band_verdicts": null,
-   "screener_commit": "c11d60fc02dd794e7de6a1f1d58b97de3498a8a4",
+   "reading": {
+    "date": "2026-12-23T00:33:36Z",
+    "model": "claude-sonnet-5-5 via the Claude Code command line",
+    "reused": false,
+    "run_dir": "cache/m3m_sonnet/runs/ECO_20261223T003336Z_0d88796fa3f0_1"
+   },
+   "release_truncated": [
+    "0001104659-26-090429"
+   ],
+   "screener_commit": "5cb6ea88450c7289b0cbd47c4435228fbb2aa450",
    "source": "screener list refresh",
    "under_review": null,
    "valued": false,
    "verdict": "NO_CALL",
    "verdict_depends_on_rate": null,
-   "verdict_reason": "a required figure is not filed (capex or working capital)"
+   "verdict_reason": "too little filed history (fewer than 3 fiscal years, or no revenue in SEC's company facts)"
   },
   "ECPG": {
    "alpha_pts": 27.371011269003954,
@@ -16955,24 +16972,24 @@
    "verdict_reason": "expected return -20.9 points a year against the required return over 3 years"
   },
   "RNR": {
-   "alpha_pts": 26.24123001356492,
+   "alpha_pts": 25.83986720081913,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-10-28T20:24:13.000Z",
     "accepted_utc": "2026-10-29T00:24:13Z",
     "accession": "0000913144-26-000098",
-    "decision_time": "2026-12-22T18:15:57Z",
+    "decision_time": "2026-12-23T00:40:44Z",
     "form": "10-Q",
     "period": "2026-09-30"
    },
    "claims": 60,
    "claims_supported": 48,
-   "date": "2026-12-22T18:15:57Z",
+   "date": "2026-12-23T00:40:44Z",
    "decided": {
     "method": "decided.v1",
-    "version": "decided.fin.v4 2026-12-23 audit"
+    "version": "decided.fin.v5 2026-12-23 audit"
    },
-   "equity_value": 23065428809.80466,
+   "equity_value": 22878401998.34571,
    "family": "financial",
    "far_from_price": false,
    "filed_shares": 40576229.0,
@@ -16981,7 +16998,7 @@
     "The company repurchased $310.1 million of common shares in Q3 and a further $143.8 million between October 1 and October 23."
    ],
    "in_code_book": false,
-   "ke": 0.07832070234716138,
+   "ke": 0.07872070234716139,
    "market_cap_at_publish": 13148355407,
    "model": "claude-sonnet-5-5",
    "news_count": 0,
@@ -16989,38 +17006,64 @@
    "pending_offer": null,
    "price_at_publish": 325.38,
    "qwen_book": null,
-   "rate_band_verdicts": null,
+   "rate": {
+    "beta": {
+     "beta_own": 0.12609754146128196,
+     "beta_se": 0.03983131958993975,
+     "beta_used": 0.5,
+     "beta_used_unclamped": 0.13783089821120817,
+     "days": 1260,
+     "first_day": "2021-12-13",
+     "last_day": "2026-12-18",
+     "sector_loading": 0.8773900000000001,
+     "source": "own_vasicek",
+     "tau2": 0.1,
+     "ticker": "RNR",
+     "version": "m3q.beta.v3",
+     "weight_own": 0.9843824377357017,
+     "why": null
+    },
+    "closure_erp": 0.057041404694322756,
+    "ke": 0.07872070234716139,
+    "loading_adjusted": 0.8773900000000001,
+    "rf": 0.0502,
+    "version": "m3q.coe.v4"
+   },
+   "rate_band_verdicts": {
+    "high": "BUY",
+    "low": "BUY"
+   },
    "reading": {
     "date": "2026-12-22T18:15:57Z",
     "model": "claude-sonnet-5-5 via the Claude Code command line",
-    "reused": false,
+    "reused": true,
     "run_dir": "cache/m3m_sonnet/runs/RNR_20261222T181557Z_f77d21f57f2a_1"
    },
    "release_truncated": [
     "0000913144-26-000096"
    ],
-   "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
+   "screener_commit": "5cb6ea88450c7289b0cbd47c4435228fbb2aa450",
    "seed_base": {
-    "1000": 516.7120032345126,
-    "3000": 620.1816597919188
+    "1000": 512.777180280835,
+    "3000": 614.8979419364472
    },
    "seeds_agree": true,
    "share_unit_note": null,
    "source": "on request (method_changed)",
    "under_review": null,
-   "upside": 0.7542443975559825,
-   "value_base": 568.4468315132158,
-   "value_bear": 419.9906191785276,
-   "value_bull": 944.8081567651121,
+   "upside": 0.7400200473867302,
+   "value_base": 563.837561108641,
+   "value_bear": 417.766908202983,
+   "value_bull": 933.3172326765298,
    "value_per_filed_share": {
-    "base": 568.4468315132158,
-    "bear": 419.9906191785276,
-    "bull": 944.8081567651121
+    "base": 563.837561108641,
+    "bear": 417.766908202983,
+    "bull": 933.3172326765298
    },
    "valued": true,
    "verdict": "BUY",
-   "verdict_depends_on_rate": null,
-   "verdict_reason": "expected return +26.2 points a year against the required return over 3 years"
+   "verdict_depends_on_rate": false,
+   "verdict_reason": "expected return +25.8 points a year against the required return over 3 years"
   },
   "RNW": {
    "alpha_pts": null,
