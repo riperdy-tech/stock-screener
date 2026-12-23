@@ -1,18 +1,18 @@
 {
- "alpha_pts": 36.48672912211154,
+ "alpha_pts": 36.010047471750944,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-11-06T18:00:48.000Z",
   "accepted_utc": "2026-11-06T23:00:48Z",
   "accession": "0001193125-26-451363",
-  "decision_time": "2026-12-22T18:22:54Z",
+  "decision_time": "2026-12-23T00:41:46Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
  "claims": 88,
  "claims_supported": 87,
- "date": "2026-12-22T18:22:54Z",
+ "date": "2026-12-23T00:41:46Z",
  "decided": {
   "flags": [
    "situation_unclear",
@@ -22,21 +22,59 @@
    "run 1000: shares_at_the_interim: 30,949,899 to 29,689,724, 26,253,000 paid for it since the base year",
    "run 3000: base_year_not_representative",
    "run 3000: confidence_low",
-   "run 3000: quotes_verified: 12 of 12",
+   "run 3000: quotes_verified: 11 of 12",
    "run 3000: shares_at_the_interim: 30,949,899 to 29,689,724, 26,253,000 paid for it since the base year"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "roe 0.2794, growth 0.0375, r 0.0783, F 10",
+  "old_defaults_inputs": "roe 0.2794, growth 0.0375, r 0.0787, F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 0.46044931238375825,
+    "beta_se": 0.058276461598153924,
+    "beta_used": 0.5,
+    "beta_used_unclamped": 0.47414413074738465,
+    "days": 1260,
+    "first_day": "2021-12-13",
+    "last_day": "2026-12-18",
+    "sector_loading": 0.8773900000000001,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "HRTG",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9671540370839717,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.07872070234716139,
+   "loading_adjusted": 0.8773900000000001,
+   "rf": 0.0502,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.09868519399017435,
+   "ke_low": 0.05875621070414842,
+   "values_high": {
+    "base": 43.559590657334766,
+    "bear": 32.25407898399274,
+    "bull": 73.1686626012312
+   },
+   "values_low": {
+    "base": 113.68335742569838,
+    "bear": 55.81649744543415,
+    "bull": 322.24988468916564
+   }
+  },
   "route": "financial",
-  "run_gap": 0.09636020823868148,
+  "run_gap": 0.09627134639629359,
   "runs": {
    "1000": {
     "confidence": "low",
     "diagnostics": {
-     "equity_value": 1699545444.6638536,
-     "implied_pb": 3.568518911728882,
+     "equity_value": 1683970804.4328194,
+     "implied_pb": 3.537383797513108,
      "seam_ratio": 1.1108571428571439,
-     "tv_share": 0.5783772310506269
+     "tv_share": 0.5757223019645888
     },
     "flags": [
      "base_year_not_representative",
@@ -63,7 +101,7 @@
      ],
      "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "roe 0.2794, growth 0.0375, r 0.0783, F 10",
+    "old_defaults_inputs": "roe 0.2794, growth 0.0375, r 0.0787, F 10",
     "prior_read_claims": {
      "dropped_unsupported": 1,
      "kept": 87
@@ -81,6 +119,44 @@
       0.02,
       0.04
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.46044931238375825,
+      "beta_se": 0.058276461598153924,
+      "beta_used": 0.5,
+      "beta_used_unclamped": 0.47414413074738465,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.8773900000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "HRTG",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9671540370839717,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.07872070234716139,
+     "loading_adjusted": 0.8773900000000001,
+     "rf": 0.0502,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.09868519399017435,
+     "ke_low": 0.05875621070414842,
+     "values_high": {
+      "base": 41.3070035223185,
+      "bear": 31.421128043610384,
+      "bull": 70.1913829099164
+     },
+     "values_low": {
+      "base": 106.12768619059516,
+      "bear": 56.09628971086742,
+      "bull": 285.635692439254
+     }
     },
     "reasons": {
      "book_growth": {
@@ -204,25 +280,25 @@
      "roe_position": "The 2025 return on opening equity of 0.6726 is far above the long-run level. It reflects a very light catastrophe year, $13.5 million of favorable prior-year reserve development, falling reinsurance cost, and a small opening equity base after losses in 2021-22. 2026 is still very strong (36.1% annualized year to date) but is helped by cheaper catastrophe reinsurance, reserve releases and low catastrophe losses. These tailwinds should fade, and Florida hurricane exposure can reverse earnings quickly.",
      "why": "The base year is not representative: the record runs from -0.45 to 0.67 over five years, and 2025 is the peak. Growth in book equity is driven by retained earnings less buybacks of about $50 million a year, and no dividends are shown. Statutory surplus of $392.5 million against net earned premium of roughly $800 million could limit payouts. The evidence does not show holding-company cash or subsidiary dividend capacity, so I cannot say whether capital binds."
     },
-    "value_at_old_defaults": 107.64278756851147,
+    "value_at_old_defaults": 106.6508626746373,
     "values": {
-     "base": 60.72800638597817,
-     "bear": 39.953942831631366,
-     "bull": 122.36065701057801
+     "base": 60.19815815995108,
+     "bear": 39.74086095184517,
+     "bull": 120.80318621279717
     }
    },
    "3000": {
     "confidence": "low",
     "diagnostics": {
-     "equity_value": 1869134443.3813243,
-     "implied_pb": 3.9297881255014233,
+     "equity_value": 1851821690.6291285,
+     "implied_pb": 3.8951540083699667,
      "seam_ratio": 1.054699999999999,
-     "tv_share": 0.5484268647970291
+     "tv_share": 0.5454467985248211
     },
     "flags": [
      "base_year_not_representative",
      "confidence_low",
-     "quotes_verified: 12 of 12",
+     "quotes_verified: 11 of 12",
      "shares_at_the_interim: 30,949,899 to 29,689,724, 26,253,000 paid for it since the base year"
     ],
     "inputs": {
@@ -244,7 +320,7 @@
      ],
      "terminal_growth": 0.035
     },
-    "old_defaults_inputs": "roe 0.2794, growth 0.0375, r 0.0783, F 10",
+    "old_defaults_inputs": "roe 0.2794, growth 0.0375, r 0.0787, F 10",
     "prior_read_claims": {
      "dropped_unsupported": 1,
      "kept": 87
@@ -262,6 +338,44 @@
       0.025,
       0.045
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.46044931238375825,
+      "beta_se": 0.058276461598153924,
+      "beta_used": 0.5,
+      "beta_used_unclamped": 0.47414413074738465,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.8773900000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "HRTG",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9671540370839717,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.07872070234716139,
+     "loading_adjusted": 0.8773900000000001,
+     "rf": 0.0502,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.09868519399017435,
+     "ke_low": 0.05875621070414842,
+     "values_high": {
+      "base": 45.81217779235102,
+      "bear": 33.0870299243751,
+      "bull": 76.145942292546
+     },
+     "values_low": {
+      "base": 121.23902866080161,
+      "bear": 55.53670518000088,
+      "bull": 358.8640769390773
+     }
     },
     "reasons": {
      "book_growth": {
@@ -331,10 +445,6 @@
      "terminal_growth": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Cost of equity r 0.0783; long-run nominal growth anchor g_anchor 0.0375."
-       },
-       {
         "id": "P4",
         "quote": "Our rates are now adequate in nearly all of our territories which are currently open for new business."
        }
@@ -392,20 +502,20 @@
      "roe_position": "The 2025 and 2026 return on equity is far above any normal level. It comes from a very low combined ratio (73.1% in 2025, 72.9% year to date in 2026) after years of rate increases and re-underwriting, light catastrophe losses, Florida legal reform, a sharp cut in reinsurance cost, and favorable reserve releases that management says will moderate. The 2020-2022 losses show how volatile a coastal property insurer is. Also, the opening equity base is small ($505.3M), which inflates the ratio.",
      "why": "Heritage earned a 67% return on opening equity in 2025 on a base rebuilt from $131.0M in 2022, so the base year is a peak, not a through-cycle figure. Equity grew 37% in a year while the company repurchased only $27.9M of stock, so earnings are retained far faster than they are returned. Combined statutory surplus was $392.5M at year-end 2025, and 2026 year-end surplus is not in the packet, so the constraint looks loose but is not verified. Growth in equity will slow as buybacks continue and the return fades toward a cat-exposed through-cycle level."
     },
-    "value_at_old_defaults": 107.64278756851147,
+    "value_at_old_defaults": 106.6508626746373,
     "values": {
-     "base": 66.87597972273907,
-     "bear": 40.70672004925925,
-     "bull": 134.38668817871329
+     "base": 66.28658649312247,
+     "bear": 40.51682327991818,
+     "bull": 132.5694117363654
     }
    }
   },
   "situation_unclear": true,
-  "value_at_old_defaults": 107.64278756851147,
-  "value_at_old_defaults_quoted": 107.64278756851147,
-  "version": "decided.fin.v4 2026-12-23 audit"
+  "value_at_old_defaults": 106.6508626746373,
+  "value_at_old_defaults_quoted": 106.6508626746373,
+  "version": "decided.fin.v5 2026-12-23 audit"
  },
- "equity_value": 1894263564.4338243,
+ "equity_value": 1877648579.4801147,
  "family": "financial",
  "far_from_price": true,
  "filed_shares": 29689724.0,
@@ -415,7 +525,7 @@
   "The company and the President of subsidiary Narragansett Bay Insurance Company determined that he will depart effective year-end 2026, as a termination without cause."
  ],
  "in_code_book": false,
- "ke": 0.07832070234716138,
+ "ke": 0.07872070234716139,
  "market_cap_at_publish": 915641617,
  "model": "claude-sonnet-5-5",
  "news": [
@@ -470,18 +580,21 @@
  "pending_offer": null,
  "price_at_publish": 30.9,
  "qwen_book": null,
- "rate_band_verdicts": null,
+ "rate_band_verdicts": {
+  "high": "BUY",
+  "low": "BUY"
+ },
  "reading": {
   "date": "2026-12-22T18:22:54Z",
   "model": "claude-sonnet-5-5 via the Claude Code command line",
-  "reused": false,
+  "reused": true,
   "run_dir": "cache/m3m_sonnet/runs/HRTG_20261222T182254Z_038608f1713d_1"
  },
  "release_truncated": [],
- "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
+ "screener_commit": "5cb6ea88450c7289b0cbd47c4435228fbb2aa450",
  "seed_base": {
-  "1000": 60.72800638597817,
-  "3000": 66.87597972273907
+  "1000": 60.19815815995108,
+  "3000": 66.28658649312247
  },
  "seeds_agree": false,
  "share_unit_note": null,
@@ -1508,18 +1621,18 @@
  },
  "ticker": "HRTG",
  "under_review": null,
- "upside": 1.0687827303439663,
+ "upside": 1.0506370010048536,
  "valuation": null,
- "value_base": 63.80199305435862,
- "value_bear": 40.330331440445306,
- "value_bull": 128.37367259464565,
+ "value_base": 63.242372326536774,
+ "value_bear": 40.128842115881675,
+ "value_bull": 126.68629897458129,
  "value_per_filed_share": {
-  "base": 63.80199305435862,
-  "bear": 40.330331440445306,
-  "bull": 128.37367259464565
+  "base": 63.242372326536774,
+  "bear": 40.128842115881675,
+  "bull": 126.68629897458129
  },
  "valued": true,
  "verdict": "BUY",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return +36.5 points a year against the required return over 3 years"
+ "verdict_depends_on_rate": false,
+ "verdict_reason": "expected return +36.0 points a year against the required return over 3 years"
 }
