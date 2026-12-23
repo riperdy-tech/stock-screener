@@ -1,66 +1,102 @@
 {
- "alpha_pts": 3.107067178071116,
+ "alpha_pts": 5.917322223892995,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-10-30T12:18:26.000Z",
   "accepted_utc": "2026-10-30T16:18:26Z",
   "accession": "0001628280-26-068450",
-  "decision_time": "2026-12-22T18:51:08Z",
+  "decision_time": "2026-12-23T00:54:17Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
  "claims": 61,
  "claims_supported": 51,
- "date": "2026-12-22T18:51:08Z",
+ "date": "2026-12-23T00:54:17Z",
  "decided": {
   "flags": [
    "run 1000: base_year_not_representative",
-   "run 1000: confidence_low",
-   "run 1000: quotes_verified: 9 of 9",
+   "run 1000: quotes_verified: 14 of 14",
    "run 3000: roe_outside_filed_record: roe.y1 0.0350 (filed 0.0380 to 0.2318)",
    "run 3000: base_year_not_representative",
    "run 3000: confidence_low",
-   "run 3000: quotes_verified: 10 of 11"
+   "run 3000: quotes_verified: 8 of 11"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "roe 0.0907, growth 0.0375, r 0.1041, F 10",
+  "old_defaults_inputs": "roe 0.0907, growth 0.0375, r 0.1045, F 10",
+  "rate": {
+   "beta": {
+    "beta_own": 0.9539940396192002,
+    "beta_se": 0.04127043787986914,
+    "beta_used": 0.9527111331399704,
+    "beta_used_unclamped": 0.9527111331399704,
+    "days": 1260,
+    "first_day": "2021-12-13",
+    "last_day": "2026-12-18",
+    "sector_loading": 0.8773900000000001,
+    "source": "own_vasicek",
+    "tau2": 0.1,
+    "ticker": "OPY",
+    "version": "m3q.beta.v3",
+    "weight_own": 0.9832527568310092,
+    "why": null
+   },
+   "closure_erp": 0.057041404694322756,
+   "ke": 0.10454398130222387,
+   "loading_adjusted": 0.8773900000000001,
+   "rf": 0.0502,
+   "version": "m3q.coe.v4"
+  },
+  "rate_band": {
+   "half_width": 0.019964491643012963,
+   "ke_high": 0.12450847294523683,
+   "ke_low": 0.0845794896592109,
+   "values_high": {
+    "base": 62.925467637079976,
+    "bear": 60.39555209140306,
+    "bull": 81.29384242091194
+   },
+   "values_low": {
+    "base": 136.4717496627506,
+    "bear": 97.38648639227097,
+    "bull": 226.23978587632354
+   }
+  },
   "route": "financial",
-  "run_gap": 0.14117486659160272,
+  "run_gap": 0.01774616806859393,
   "runs": {
    "1000": {
-    "confidence": "low",
+    "confidence": "medium",
     "diagnostics": {
-     "equity_value": 813783784.5418664,
-     "implied_pb": 0.9025886146605777,
-     "seam_ratio": 1.1410714285714265,
-     "tv_share": 0.5120183505807449
+     "equity_value": 912858161.0830604,
+     "implied_pb": 1.0141480990887195,
+     "seam_ratio": 1.3352499999999996,
+     "tv_share": 0.5968599364997399
     },
     "flags": [
      "base_year_not_representative",
-     "confidence_low",
-     "quotes_verified: 9 of 9"
+     "quotes_verified: 14 of 14"
     ],
     "inputs": {
      "book_growth": [
-      0.03,
-      0.065,
-      0.075,
-      0.07,
-      0.065
+      0.05,
+      0.085,
+      0.09,
+      0.09,
+      0.09
      ],
      "fade_years": 10,
-     "long_run_roe": 0.095,
+     "long_run_roe": 0.1,
      "roe": [
-      0.04,
-      0.095,
+      0.05,
       0.105,
-      0.105,
-      0.1
+      0.11,
+      0.11,
+      0.11
      ],
      "terminal_growth": 0.035
     },
-    "old_defaults_inputs": "roe 0.0907, growth 0.0375, r 0.1041, F 10",
+    "old_defaults_inputs": "roe 0.0907, growth 0.0375, r 0.1045, F 10",
     "prior_read_claims": {
      "dropped_unsupported": 10,
      "kept": 51
@@ -68,154 +104,217 @@
     "ranges": {
      "book_growth_y3": [
       0.05,
-      0.095
+      0.115
      ],
      "long_run_roe": [
       0.08,
-      0.115
+      0.125
      ],
      "terminal_growth": [
-      0.03,
-      0.04
+      0.02,
+      0.05
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.9539940396192002,
+      "beta_se": 0.04127043787986914,
+      "beta_used": 0.9527111331399704,
+      "beta_used_unclamped": 0.9527111331399704,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.8773900000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "OPY",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9832527568310092,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.10454398130222387,
+     "loading_adjusted": 0.8773900000000001,
+     "rf": 0.0502,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.12450847294523683,
+     "ke_low": 0.0845794896592109,
+     "values_high": {
+      "base": 61.718371669773646,
+      "bear": 61.047233194445916,
+      "bull": 80.37155358586732
+     },
+     "values_low": {
+      "base": 136.67898001296638,
+      "bear": 99.75682461193317,
+      "bull": 245.92062605416427
+     }
     },
     "reasons": {
      "book_growth": {
       "quotes": [
        {
         "id": "P7",
-        "quote": "Stockholders' equity (1) reached a record $991.1 million at September 30, 2026"
+        "quote": "The Board of Directors announced a quarterly dividend of $0.20 per share payable on November 27, 2026 to holders of Class A non-voting and Class B voting common stock of record on November 13, 2026"
        },
        {
-        "id": "P7",
-        "quote": "The Board of Directors announced a quarterly dividend of $0.20 per share"
+        "id": "P3",
+        "quote": "Our solid operating results and capital position allowed us to return additional value to shareholders in the form of a $1.00 per share special dividend in early January 2026."
+       },
+       {
+        "id": "F3",
+        "quote": "Employee share plan issuance | 14,618 | 10,587"
        }
       ],
-      "quotes_given": 2,
-      "why": "Equity was $983.8 million at the 2025 year end and $991.1 million at 30 September 2026, so year 1 growth is low after the $1.00 special dividend and weak earnings. In later years retained earnings grow book at roughly 6 to 7 percent. Payouts are modest, a $0.20 quarterly dividend, and there are no buybacks."
+      "quotes_given": 3,
+      "why": "Book growth tracks ROE less a small regular dividend ($0.20 per quarter) plus occasional specials, partly replenished by employee share plan issuance ($14.6 million in nine months 2026). History shows growth running just under ROE (2025: ROE 0.1745, growth 0.1569), so I set growth roughly 1.5-2 points below the ROE path: 0.05 in year 1 and 0.085-0.09 in years 2-5."
      },
      "fade_years": {
       "quotes": [
        {
+        "id": "REC",
+        "quote": "Return on opening common equity over the years above: min 0.0380, p25 0.0393, median 0.0907, p75 0.1745, max 0.2318, last 0.1745."
+       },
+       {
         "id": "P7",
-        "quote": "Regulatory excess net capital (2) | $441.5 | $351.7"
+        "quote": "Our Wealth Management business benefited from record high AUM levels, which drove increased advisory fee revenues, although reduced retail trading activity resulted in lower transaction-based revenues."
        }
       ],
-      "quotes_given": 1,
-      "why": "The return on equity is cyclical and sits near the cost of equity. A ten-year fade from the 2028-2030 mid-cycle level to the long-run return is a moderate choice. Regulatory excess net capital is ample at the broker-dealer, so there is no near-term capital cliff."
+      "quotes_given": 2,
+      "why": "The ROE record swings from 0.0380 to 0.2318 with markets, so convergence to a mid-cycle 0.10 should be gradual: a 10-year fade lets the advisory build-out (AUM at a record $59.6 billion) offset the fading sweep margin before the terminal level binds."
      },
      "long_run_roe": {
       "quotes": [
        {
-        "id": "P7",
-        "quote": "The Company changed the program formula beginning in 2026 to reduce the number of grants awarded"
+        "id": "REC",
+        "quote": "Return on opening common equity over the years above: min 0.0380, p25 0.0393, median 0.0907, p75 0.1745, max 0.2318, last 0.1745."
        },
        {
-        "id": "REC",
-        "quote": "Cost of equity r 0.1041; long-run nominal growth anchor g_anchor 0.0375"
+        "id": "P3",
+        "quote": "Bank deposit sweep income for the year ended December 31, 2025 decreased $24.0 million or 17.3% from the prior year due to lower average cash sweep balances and lower short-term interest rates"
+       },
+       {
+        "id": "P5",
+        "quote": "We are focused on growing our wealth management business through strategic additions of experienced financial advisors in our existing branch system and employment of experienced money management personnel in our asset management business as well as deploying our capital for expansion through targeted acquisitions or new branch openings."
        }
       ],
-      "quotes_given": 2,
-      "why": "Wealth Management is the stable profit anchor, but Capital Markets is cyclical and stock-linked compensation is a persistent drag. Management says the program formula change will take years to reduce that expense. I fade to just under the cost of equity of 0.1041, consistent with the median historical return of 0.0907."
+      "quotes_given": 3,
+      "why": "The durable ROE sits below the record years: the five-year history centers on a 0.0907 median, and the high-margin sweep income keeps shrinking while advisory fees on record AUM compound. A long-run 0.10 lies just under the 0.1045 cost of equity, so terminal retained growth adds little value \u2014 appropriate for a broker-dealer whose compensation ratio runs 62-69% and whose Capital Markets segment can swing to losses."
      },
      "roe": {
       "quotes": [
        {
-        "id": "F2",
-        "quote": "a $70 million expense related to the settlement of the"
-       },
-       {
-        "id": "P7",
-        "quote": "Pre-tax income (loss) | $(9,885) | $12,289"
+        "id": "REC",
+        "quote": "2025-12-31 | $983.8 million | $0.0 million | $983.8 million | $148.4 million | 0.1745 | 0.1569"
        },
        {
         "id": "REC",
         "quote": "Return on opening common equity over the years above: min 0.0380, p25 0.0393, median 0.0907, p75 0.1745, max 0.2318, last 0.1745."
+       },
+       {
+        "id": "F2",
+        "quote": "Included in other expenses for the nine months ended September 30, 2026 was a $70 million expense related to the settlement of the \u201ccash sweep\u201d program litigation. See Note 13."
+       },
+       {
+        "id": "P7",
+        "quote": "For the nine months ended September 30, 2026, adjusted net income (a), which also excludes the $70 million pre-tax legal accrual related to the settlement of the Company's \"cash sweep\" litigation recorded in the first quarter of 2026, was $114.1 million or $10.68 adjusted basic earnings per share (a), compared with $88.1 million or $8.39 adjusted basic earnings per share (a) for the same period in 2025."
        }
       ],
-      "quotes_given": 3,
-      "why": "Year 1 (2026) is depressed because nine-month net income was $12.2 million after a $70 million one-off settlement and heavy stock-linked compensation. Q3 Capital Markets lost money. I assume a rebound to a mid-cycle return of about 0.10 as deal flow and the settlement charge normalise, against a history that runs from 0.038 to 0.2318."
+      "quotes_given": 4,
+      "why": "Year 1 (2026) GAAP ROE is held to ~0.05: nine-month income to common was only $12.2 million after the $70 million settlement, and Q4 must rebuild from a weak Q3 (pre-tax $8.8 million). Years 2-5 normalize to ~0.105-0.11, between the 2024 outcome (0.0907) and record 2025 (0.1745), reflecting a growing advisory annuity on record AUM against cyclical capital markets, falling sweep income and a ~62-69% compensation ratio."
      },
      "terminal_growth": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Cost of equity r 0.1041; long-run nominal growth anchor g_anchor 0.0375"
+        "quote": "Cost of equity r 0.1045; long-run nominal growth anchor g_anchor 0.0375. Growth of book equity adds value only where the return on equity is above r."
+       },
+       {
+        "id": "P3",
+        "quote": "The Company's long-term growth plan is to continue to expand existing offices by hiring experienced professionals as well as expand through the purchase of operating branch offices from other broker-dealers or the opening of new branch offices in attractive locations, and to continue to grow and develop the existing trading, investment banking, investment advisory and other businesses."
        }
       ],
-      "quotes_given": 1,
-      "why": "The firm's growth rests on advisor hiring, selective acquisitions and AUM growth, so I set terminal book growth just under the long-run nominal anchor of 0.0375. With a return near the cost of equity, growth adds little value either way."
+      "quotes_given": 2,
+      "why": "Forever-after book growth of 0.035 sits just under the 0.0375 nominal anchor: the firm retains most earnings, but special dividends, cash-settled SAR payouts and its stated appetite for acquisitions will recycle capital rather than compound book at the full retention rate."
      }
     },
     "risks": [
      {
-      "bear_value": 0.07,
-      "input_hit": "long_run_roe",
-      "risk": "Equity markets and deal activity weaken, so Capital Markets stays loss-making and retail trading stays soft, which keeps mid-cycle returns at the 2022-2023 level of about 0.04."
-     },
-     {
-      "bear_value": 0.06,
+      "bear_value": 0.04,
       "input_hit": "roe",
-      "risk": "Uncommitted secured bank lines are cut, or margin credit losses hit a very concentrated book, which forces deleveraging and weaker returns."
+      "risk": "Legal/regulatory charges recur: the $70 million cash-sweep settlement shows industry-wide sweep scrutiny can hit GAAP income again at a firm facing intense regulatory oversight"
      },
      {
-      "bear_value": 0.03,
+      "bear_value": 0.055,
+      "input_hit": "roe",
+      "risk": "The deal and retail-trading downturn persists and Capital Markets keeps posting pre-tax losses (a $9.9 million loss in Q3 2026) while sticky compensation (69.3% of Q3 revenue) blocks margin recovery"
+     },
+     {
+      "bear_value": -0.03,
       "input_hit": "book_growth",
-      "risk": "Further litigation or regulatory costs, or a rising share price that raises stock appreciation right expense, repeat the 2026 earnings drag."
+      "risk": "A funding squeeze: uncommitted, collateralized bank call loans ($222.3 million, up $145.5 million in 2029 months with operating cash flow of negative $112.7 million) are withdrawn, forcing balance-sheet shrinkage and equity contraction, amplified by margin-loan concentration (two accounts = 47.8% of margin loans)"
+     },
+     {
+      "bear_value": 0.08,
+      "input_hit": "long_run_roe",
+      "risk": "Sweep income and margin yields structurally erode as balances fall and rates decline, and advisory fees cannot fully replace them"
      }
     ],
     "route": "financial",
     "scenarios": {
      "bear": {
       "book_growth": [
-       0.0050000000000000044,
-       0.04000000000000001,
-       0.05,
+       0.010000000000000009,
        0.04500000000000001,
-       0.04000000000000001
+       0.05,
+       0.05,
+       0.05
       ],
       "long_run_roe": 0.08,
-      "terminal_growth": 0.03
+      "terminal_growth": 0.02
      },
      "bull": {
       "book_growth": [
-       0.05,
-       0.085,
-       0.095,
-       0.09000000000000001,
-       0.085
+       0.07500000000000001,
+       0.11000000000000001,
+       0.115,
+       0.115,
+       0.115
       ],
-      "long_run_roe": 0.115,
-      "terminal_growth": 0.04
+      "long_run_roe": 0.125,
+      "terminal_growth": 0.05
      }
     },
     "situation": {
      "base_year_representative": "no",
      "capital_constrained": "no",
      "institution": "other",
-     "roe_position": "Oppenheimer is a middle-market broker-dealer and investment bank, so its return on equity swings with markets and deal flow rather than with a credit cycle. It was 0.038 in 2023, 0.091 in 2024 and 0.1745 in 2025, which was a record year. 2026 is depressed by a $70 million 'cash sweep' litigation settlement, by stock-price-linked appreciation-right expense, and by weak Q3 investment banking. Nine-month net income was only $12.2 million.",
-     "why": "2025 was a peak year with record revenue and strong underwriting, so a 0.1745 return overstates mid-cycle earnings. The mid-cycle return is nearer 0.09 to 0.10. The broker-dealer subsidiary holds large excess net capital and payouts are modest, so book growth is set by retained earnings rather than by a regulatory cap. Short-term funding is uncommitted, but it is not binding on growth."
+     "roe_position": "Return on common equity is set by market cycles, not credit or underwriting reserves: 2025 was a record (ROE 0.1745) on broad strength in brokerage, advisory and investment banking, while 2022-2023 produced only ~0.04 as deal flow and trading fell. FY2026 GAAP income is depressed by a $70 million cash-sweep litigation settlement and by stock-appreciation-rights expense that rises with OPY's own share price, even as advisory fees on record AUM keep growing.",
+     "why": "OPY is a middle-market investment bank and full-service broker-dealer, not a deposit-taker or insurer, so its ROE follows fee and trading cycles. The base year 2025 was a record (ROE 0.1745 versus a 0.0907 median since 2021), so I forecast from a mid-cycle view, with year 1 (2026) starting from settlement-depressed GAAP earnings. Regulatory capital is not the constraint: the broker-dealer subsidiary reports $441.5 million of excess net capital against $991.1 million of parent equity, so book growth is set by retained earnings, stock-plan issuance and occasional special dividends, not by capital rules."
     },
-    "value_at_old_defaults": 75.22097687137203,
+    "value_at_old_defaults": 74.8150678060964,
     "values": {
-     "base": 78.0083208859001,
-     "bear": 69.56641517845983,
-     "bull": 100.08570092436528
+     "base": 87.65010886968571,
+     "bear": 75.7639072879933,
+     "bull": 130.7887168894777
     }
    },
    "3000": {
     "confidence": "low",
     "diagnostics": {
-     "equity_value": 936242829.0392443,
-     "implied_pb": 1.0396890067003177,
+     "equity_value": 929067195.1743897,
+     "implied_pb": 1.0323064623850464,
      "seam_ratio": 1.2115833333333286,
-     "tv_share": 0.5573594423510331
+     "tv_share": 0.555407849703543
     },
     "flags": [
      "roe_outside_filed_record: roe.y1 0.0350 (filed 0.0380 to 0.2318)",
      "base_year_not_representative",
      "confidence_low",
-     "quotes_verified: 10 of 11"
+     "quotes_verified: 8 of 11"
     ],
     "inputs": {
      "book_growth": [
@@ -236,7 +335,7 @@
      ],
      "terminal_growth": 0.035
     },
-    "old_defaults_inputs": "roe 0.0907, growth 0.0375, r 0.1041, F 10",
+    "old_defaults_inputs": "roe 0.0907, growth 0.0375, r 0.1045, F 10",
     "prior_read_claims": {
      "dropped_unsupported": 10,
      "kept": 51
@@ -254,6 +353,44 @@
       0.025,
       0.04
      ]
+    },
+    "rate": {
+     "beta": {
+      "beta_own": 0.9539940396192002,
+      "beta_se": 0.04127043787986914,
+      "beta_used": 0.9527111331399704,
+      "beta_used_unclamped": 0.9527111331399704,
+      "days": 1260,
+      "first_day": "2021-12-13",
+      "last_day": "2026-12-18",
+      "sector_loading": 0.8773900000000001,
+      "source": "own_vasicek",
+      "tau2": 0.1,
+      "ticker": "OPY",
+      "version": "m3q.beta.v3",
+      "weight_own": 0.9832527568310092,
+      "why": null
+     },
+     "closure_erp": 0.057041404694322756,
+     "ke": 0.10454398130222387,
+     "loading_adjusted": 0.8773900000000001,
+     "rf": 0.0502,
+     "version": "m3q.coe.v4"
+    },
+    "rate_band": {
+     "half_width": 0.019964491643012963,
+     "ke_high": 0.12450847294523683,
+     "ke_low": 0.0845794896592109,
+     "values_high": {
+      "base": 64.1325636043863,
+      "bear": 59.74387098836021,
+      "bull": 82.21613125595658
+     },
+     "values_low": {
+      "base": 136.2645193125348,
+      "bear": 95.01614817260875,
+      "bull": 206.55894569848283
+     }
     },
     "reasons": {
      "book_growth": {
@@ -287,10 +424,6 @@
      "long_run_roe": {
       "quotes": [
        {
-        "id": "REC",
-        "quote": "Cost of equity r 0.1041; long-run nominal growth anchor g_anchor 0.0375"
-       },
-       {
         "id": "P7",
         "quote": "The pre-tax loss was $9.9 million compared with pre-tax income of $12.3 million in the prior year period."
        }
@@ -314,10 +447,6 @@
      },
      "terminal_growth": {
       "quotes": [
-       {
-        "id": "REC",
-        "quote": "Cost of equity r 0.1041; long-run nominal growth anchor g_anchor 0.0375"
-       },
        {
         "id": "P7",
         "quote": "Pre-tax income was $55.6 million in the current quarter, a decrease of 11.0% compared with the prior year period."
@@ -376,20 +505,20 @@
      "roe_position": "Oppenheimer is a broker-dealer and investment bank, and its return on equity swings with markets. 2025 (17.5%) was a record year with strong deal flow, high AUM and rising asset values. 2026 is depressed by a $70 million 'cash sweep' litigation accrual, stock-price-linked appreciation-rights expense, a weak Q3 in Capital Markets, and falling sweep income. Over 2021-2025 the return ranged from 3.8% to 23.2%, so 2025 is a peak-ish year and not a clean base.",
      "why": "The 2025 base year of 17.45% was a cyclical high, and 2026 year to date is a trough, so the right level lies between them. The broker-dealer subsidiary reports $441.5 million of excess net capital, and the regular dividend is small, so regulatory capital does not limit book growth. Book equity grows with retained earnings, and a special dividend is the main payout swing."
     },
-    "value_at_old_defaults": 75.22097687137203,
+    "value_at_old_defaults": 74.8150678060964,
     "values": {
-     "base": 89.85754123069763,
-     "bear": 73.38521253472693,
-     "bull": 124.70652448563357
+     "base": 89.21948766283093,
+     "bear": 73.0718304774324,
+     "bull": 123.61828065263386
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": 75.22097687137203,
-  "value_at_old_defaults_quoted": 75.22097687137203,
-  "version": "decided.fin.v4 2026-12-23 audit"
+  "value_at_old_defaults": 74.8150678060964,
+  "value_at_old_defaults_quoted": 74.8150678060964,
+  "version": "decided.fin.v5 2026-12-23 audit"
  },
- "equity_value": 955428698.14007,
+ "equity_value": 1006674533.0164025,
  "family": "financial",
  "far_from_price": false,
  "filed_shares": 11383240.0,
@@ -397,9 +526,9 @@
   "The company recorded a $70 million expense for the settlement of the \"cash sweep\" program litigation. The 10-Q income statement includes it in other expenses, and the earnings release says it was booked in the first quarter and excluded from adjusted results."
  ],
  "in_code_book": false,
- "ke": 0.10414398130222385,
+ "ke": 0.10454398130222387,
  "market_cap_at_publish": 866643617,
- "model": "claude-sonnet-5-5",
+ "model": "glm-5.3-flash",
  "news": [
   {
    "day": "2026-12-16",
@@ -433,18 +562,21 @@
  "pending_offer": null,
  "price_at_publish": 80.91,
  "qwen_book": null,
- "rate_band_verdicts": null,
+ "rate_band_verdicts": {
+  "high": "AVOID",
+  "low": "BUY"
+ },
  "reading": {
   "date": "2026-12-22T18:51:08Z",
   "model": "claude-sonnet-5-5 via the Claude Code command line",
-  "reused": false,
+  "reused": true,
   "run_dir": "cache/m3m_sonnet/runs/OPY_20261222T185108Z_4985e9697016_1"
  },
  "release_truncated": [],
- "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
+ "screener_commit": "5cb6ea88450c7289b0cbd47c4435228fbb2aa450",
  "seed_base": {
-  "1000": 78.0083208859001,
-  "3000": 89.85754123069763
+  "1000": 87.65010886968571,
+  "3000": 89.21948766283093
  },
  "seeds_agree": true,
  "share_unit_note": null,
@@ -1196,18 +1328,18 @@
  },
  "ticker": "OPY",
  "under_review": null,
- "upside": 0.10244704905046342,
+ "upside": 0.16157843116774773,
  "valuation": null,
- "value_base": 83.93293105829886,
- "value_bear": 71.47581385659339,
- "value_bull": 112.39611270499942,
+ "value_base": 88.43479826625833,
+ "value_bear": 74.41786888271285,
+ "value_bull": 127.20349877105579,
  "value_per_filed_share": {
-  "base": 83.93293105829886,
-  "bear": 71.47581385659339,
-  "bull": 112.39611270499942
+  "base": 88.43479826625833,
+  "bear": 74.41786888271285,
+  "bull": 127.20349877105579
  },
  "valued": true,
  "verdict": "WATCH",
- "verdict_depends_on_rate": null,
- "verdict_reason": "expected return +3.1 points a year against the required return over 3 years (BUY needs 4 or more)"
+ "verdict_depends_on_rate": true,
+ "verdict_reason": "expected return +5.9 points a year against the required return over 3 years; the two runs do not both reach BUY"
 }

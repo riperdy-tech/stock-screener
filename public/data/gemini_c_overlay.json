@@ -2,10 +2,10 @@
  "count": 296,
  "effort": "high",
  "fill_complete": false,
- "generated_at": "2026-12-23T00:57:03Z",
+ "generated_at": "2026-12-23T00:59:58Z",
  "list_covered": 155,
  "list_names": 159,
- "model": "claude-sonnet-5-5",
+ "model": "glm-5.3-flash",
  "note": "Gemini reading of SEC filings in the place of the local model; values per share from code using Gemini's choices, where both seeds agree. Paper only, not investment advice.",
  "schema": "gemini_c_site_v1",
  "tickers": {
@@ -15080,24 +15080,24 @@
    "verdict_reason": "a required figure is not filed (capex or working capital)"
   },
   "OPY": {
-   "alpha_pts": 3.107067178071116,
+   "alpha_pts": 5.917322223892995,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-10-30T12:18:26.000Z",
     "accepted_utc": "2026-10-30T16:18:26Z",
     "accession": "0001628280-26-068450",
-    "decision_time": "2026-12-22T18:51:08Z",
+    "decision_time": "2026-12-23T00:54:17Z",
     "form": "10-Q",
     "period": "2026-09-30"
    },
    "claims": 61,
    "claims_supported": 51,
-   "date": "2026-12-22T18:51:08Z",
+   "date": "2026-12-23T00:54:17Z",
    "decided": {
     "method": "decided.v1",
-    "version": "decided.fin.v4 2026-12-23 audit"
+    "version": "decided.fin.v5 2026-12-23 audit"
    },
-   "equity_value": 955428698.14007,
+   "equity_value": 1006674533.0164025,
    "family": "financial",
    "far_from_price": false,
    "filed_shares": 11383240.0,
@@ -15105,44 +15105,70 @@
     "The company recorded a $70 million expense for the settlement of the \"cash sweep\" program litigation. The 10-Q income statement includes it in other expenses, and the earnings release says it was booked in the first quarter and excluded from adjusted results."
    ],
    "in_code_book": false,
-   "ke": 0.10414398130222385,
+   "ke": 0.10454398130222387,
    "market_cap_at_publish": 866643617,
-   "model": "claude-sonnet-5-5",
+   "model": "glm-5.3-flash",
    "news_count": 1,
    "no_value_reason": null,
    "pending_offer": null,
    "price_at_publish": 80.91,
    "qwen_book": null,
-   "rate_band_verdicts": null,
+   "rate": {
+    "beta": {
+     "beta_own": 0.9539940396192002,
+     "beta_se": 0.04127043787986914,
+     "beta_used": 0.9527111331399704,
+     "beta_used_unclamped": 0.9527111331399704,
+     "days": 1260,
+     "first_day": "2021-12-13",
+     "last_day": "2026-12-18",
+     "sector_loading": 0.8773900000000001,
+     "source": "own_vasicek",
+     "tau2": 0.1,
+     "ticker": "OPY",
+     "version": "m3q.beta.v3",
+     "weight_own": 0.9832527568310092,
+     "why": null
+    },
+    "closure_erp": 0.057041404694322756,
+    "ke": 0.10454398130222387,
+    "loading_adjusted": 0.8773900000000001,
+    "rf": 0.0502,
+    "version": "m3q.coe.v4"
+   },
+   "rate_band_verdicts": {
+    "high": "AVOID",
+    "low": "BUY"
+   },
    "reading": {
     "date": "2026-12-22T18:51:08Z",
     "model": "claude-sonnet-5-5 via the Claude Code command line",
-    "reused": false,
+    "reused": true,
     "run_dir": "cache/m3m_sonnet/runs/OPY_20261222T185108Z_4985e9697016_1"
    },
    "release_truncated": [],
-   "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
+   "screener_commit": "5cb6ea88450c7289b0cbd47c4435228fbb2aa450",
    "seed_base": {
-    "1000": 78.0083208859001,
-    "3000": 89.85754123069763
+    "1000": 87.65010886968571,
+    "3000": 89.21948766283093
    },
    "seeds_agree": true,
    "share_unit_note": null,
    "source": "on request (method_changed)",
    "under_review": null,
-   "upside": 0.10244704905046342,
-   "value_base": 83.93293105829886,
-   "value_bear": 71.47581385659339,
-   "value_bull": 112.39611270499942,
+   "upside": 0.16157843116774773,
+   "value_base": 88.43479826625833,
+   "value_bear": 74.41786888271285,
+   "value_bull": 127.20349877105579,
    "value_per_filed_share": {
-    "base": 83.93293105829886,
-    "bear": 71.47581385659339,
-    "bull": 112.39611270499942
+    "base": 88.43479826625833,
+    "bear": 74.41786888271285,
+    "bull": 127.20349877105579
    },
    "valued": true,
    "verdict": "WATCH",
-   "verdict_depends_on_rate": null,
-   "verdict_reason": "expected return +3.1 points a year against the required return over 3 years (BUY needs 4 or more)"
+   "verdict_depends_on_rate": true,
+   "verdict_reason": "expected return +5.9 points a year against the required return over 3 years; the two runs do not both reach BUY"
   },
   "OUT": {
    "alpha_pts": -21.72087454493628,
