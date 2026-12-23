@@ -1,22 +1,26 @@
 {
- "alpha_pts": -23.214572756591632,
+ "alpha_pts": -22.83021344738788,
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
   "accepted": "2026-11-06T21:20:42.000Z",
   "accepted_utc": "2026-11-07T02:20:42Z",
   "accession": "0001193125-26-451881",
-  "decision_time": "2026-12-22T20:02:55Z",
+  "decision_time": "2026-12-23T01:06:37Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
  "claims": 94,
  "claims_supported": 81,
- "date": "2026-12-22T20:02:55Z",
+ "date": "2026-12-23T01:06:37Z",
  "decided": {
   "flags": [
-   "run 1000: debt_level_representative_no: The filed base-year debt of $1,670.9 million is not the level GEO will keep: it redeemed the $650 million 8.625% notes with Adelanto proceeds, leaving $625 million of corporate debt and guided net leverage of 0.92-0.96x.",
-   "run 1000: quotes_verified: 19 of 19",
+   "run 1000: base_year_not_representative",
+   "run 1000: tax_rate_representative_no: The base-year rate is 0.2555, but management guides about 28% for 2026, so a somewhat higher rate is likely.",
+   "run 1000: debt_level_representative_no: Base-year debt of $1,670.9 million is being cut sharply by the Adelanto sale proceeds, with guided year-end net debt near $525-550 million.",
+   "run 1000: confidence_low",
+   "run 1000: quotes_verified: 11 of 11",
+   "run 1000: non_operating_material_zeroed: -235,720,118",
    "run 1000: shares_issued_proceeds_read_figure_failed_its_check_dropped",
    "run 1000: acquisitions_paid_not_filed_taken_as_0",
    "run 1000: shares_issued_proceeds_not_filed_taken_as_0",
@@ -34,17 +38,17 @@
    "run 3000: shares_from_latest_interim"
   ],
   "method": "decided.v1",
-  "old_defaults_inputs": "year 1 growth 0.1427 and margin 0.1335, margin 0.1129 (persist), growth 0.0375, terminal RONIC 0.0852 (equity return r 0.1014), F 10",
+  "old_defaults_inputs": "year 1 growth 0.1427 and margin 0.1335, margin 0.1129 (persist), growth 0.0375, terminal RONIC 0.0854 (equity return r 0.1018), F 10",
   "rate": {
    "beta": {
     "beta_own": 0.9050496220587401,
     "beta_se": 0.05565868974028229,
-    "beta_used": 0.905184849605116,
-    "beta_used_unclamped": 0.905184849605116,
+    "beta_used": 0.9052049817934021,
+    "beta_used_unclamped": 0.9052049817934021,
     "days": 1260,
     "first_day": "2021-12-13",
     "last_day": "2026-12-18",
-    "sector_loading": 0.9095500000000001,
+    "sector_loading": 0.91022,
     "source": "own_vasicek",
     "tau2": 0.1,
     "ticker": "GEO",
@@ -53,27 +57,27 @@
     "why": null
    },
    "closure_erp": 0.057041404694322756,
-   "ke": 0.1014330153294951,
-   "loading_adjusted": 0.9095500000000001,
-   "rf": 0.0498,
+   "ke": 0.10183416369779452,
+   "loading_adjusted": 0.91022,
+   "rf": 0.0502,
    "version": "m3q.coe.v4"
   },
   "rate_band": {
    "half_width": 0.019964491643012963,
-   "ke_high": 0.12139750697250806,
-   "ke_low": 0.08146852368648214,
+   "ke_high": 0.12179865534080749,
+   "ke_low": 0.08186967205478156,
    "values_high": {
-    "base": 12.910993051965944,
-    "bear": 9.68445316426291,
-    "bull": 17.941937233439127
+    "base": 13.146958466920335,
+    "bear": 9.158823992778888,
+    "bull": 18.809372854773542
    },
    "values_low": {
-    "base": 21.11276915250165,
-    "bear": 13.59471840748186,
-    "bull": 35.2573999544521
+    "base": 21.500282115073915,
+    "bear": 12.468755828066794,
+    "bull": 36.855463654107226
    }
   },
-  "run_gap": 0.14908150598184233,
+  "run_gap": 0.10351169726335624,
   "runs": {
    "1000": {
     "adjustments": {
@@ -120,7 +124,7 @@
       "flags": [],
       "gross_events": 87937000.0,
       "interim_end": "2026-09-30",
-      "market_cap": 4529030285.0,
+      "market_cap": 4473750045.0,
       "net_effect_on_excess_cash": -85531000.0,
       "shares": {
        "after": 134402628.0,
@@ -129,11 +133,11 @@
        "dilution": 2033000.0,
        "dilution_source": "from_interim_quarter",
        "explained_range": [
-        -5041208.950886371,
-        -1260302.2377215927
+        -5103501.029714622,
+        -1275875.2574286554
        ],
        "interim": 132369628.0,
-       "price_used": 34.41,
+       "price_used": 33.99,
        "replaced": true,
        "source": "xbrl"
       },
@@ -158,7 +162,7 @@
      "cash_not_free": null,
      "excess_cash_after": -16536000.0,
      "excess_cash_before": 68995000.0,
-     "k0_after": 156021000.0,
+     "k0_after": 160521000.0,
      "k0_before": -75199117.72489959,
      "k0_interest": 160521000.0,
      "non_operating": {
@@ -167,70 +171,51 @@
        "k_recur": 0.0,
        "rate_band": {
         "half_width": 0.019964491643012963,
-        "ke_high": 0.12139750697250806,
-        "ke_low": 0.08146852368648214,
+        "ke_high": 0.12179865534080749,
+        "ke_low": 0.08186967205478156,
         "values_high": {
-         "base": 11.715888984273855,
-         "bear": 8.913954909004309,
-         "bull": 16.693423365001973
+         "base": 12.481195169067753,
+         "bear": 8.116564500101745,
+         "bull": 18.78196082799355
         },
         "values_low": {
-         "base": 19.04577118623774,
-         "bear": 12.524792703515404,
-         "bull": 33.24180401874539
+         "base": 20.360915681968386,
+         "bear": 10.672787407114237,
+         "bull": 37.25549834110811
         }
        },
        "rule": "zero: the series swings around zero",
        "values": {
-        "base": 14.436710431513745,
-        "bear": 10.355510859654444,
-        "bull": 22.245324561327788
+        "base": 15.355894702786948,
+        "bear": 9.14375064666004,
+        "bull": 24.994600949258135
        },
        "values_alt": null
       },
       "explanation": {
-       "id": "F2",
-       "quote": "Gain (loss) on asset divestiture/impairment | 0 | 232,381 | (673) | 232,381"
+       "id": "P1",
+       "quote": "The sale resulted in a gain of approximately $228 million."
       },
-      "flags": [],
-      "items": [
-       {
-        "amount": 4500000.0,
-        "category": "equity_method",
-        "printed": 4.5,
-        "quotes": [
-         {
-          "id": "REC",
-          "quote": "2025-12-31 | $-235.7 million | $4.5 million | $-8.4 million | $10.7 million"
-         },
-         {
-          "id": "F2",
-          "quote": "Equity in earnings of affiliates, net of income tax provision of $299, $219, $744 and $618, respectively | 816 | 759 | 2,114 | 3,764"
-         }
-        ],
-        "quotes_given": 2,
-        "scale": "millions",
-        "sign": "income",
-        "tag": "nonop_equity_method",
-        "what": "Equity in earnings of affiliates (unconsolidated JV income, mainly GEOAmey)"
-       }
+      "flags": [
+       "non_operating_material_zeroed: -235,720,118"
       ],
+      "items": [],
       "k_other0": -235720117.7248996,
-      "k_recur": -4500000.0,
-      "mode": "itemized",
+      "k_recur": 0.0,
+      "mode": "zero",
       "profile": {
        "flagged": true,
        "flips": true,
        "high": 84578761.95840001,
-       "impact_median_prior": 0.433975617101484,
-       "impact_zero": 0.4402305220478676,
+       "impact_median_prior": 0.4377365491864234,
+       "impact_zero": 0.44404566057154266,
        "k_other0": -235720117.7248996,
        "low": -235720117.7248996,
        "mad_prior": 17383151.258654974,
        "median": -7512496.975502009,
        "median_prior": -3349170.1653510057,
        "op": null,
-       "price": 34.41,
+       "price": 33.99,
        "same_sign": false,
        "short": false,
        "sign_changes": 2,
@@ -239,11 +224,11 @@
        "value_basis": "record_neutral",
        "years": 5
       },
-      "rationale": "The base year's -$235.7 million non-operating swing was dominated by the one-off Lawton divestiture gain plus debt-extinguishment and small items that swing around zero; the only steady recurring stream is JV equity income (~$4.5 million in 2025, $2.1 million in nine months 2026), which I hold recurring.",
+      "rationale": "The base-year non-operating line is dominated by the Lawton sale gain, and the history swings around zero with asset disposals and debt extinguishment losses. These are one-offs, so none is held going forward.",
       "value_affine": true,
-      "value_slope": -6.656587108430756e-08
+      "value_slope": -6.887015290848453e-08
      },
-     "nonop_taken_out": -231220117.7248996,
+     "nonop_taken_out": -235720117.7248996,
      "stamps": [
       "non_operating_held_from_read",
       "ronic0_not_readjusted",
@@ -255,21 +240,25 @@
      ],
      "w_after": 0.1117205113794195,
      "w_before": 0.1117205113794195,
-     "x0_after": 82467096.89592063,
+     "x0_after": 79116864.10487223,
      "x0_before": 254609590.3074841
     },
-    "confidence": "medium",
+    "confidence": "low",
     "diagnostics": {
      "da_rule": "vintages",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 1817533049.7592225,
-     "seam_ratio": 1.0183937500886486,
-     "tv_share": 0.32087883217614793,
-     "wedge_rate_5": 0.0036563419082460327
+     "equity_value": 1892149740.689901,
+     "seam_ratio": 1.007881509735853,
+     "tv_share": 0.31663299658379496,
+     "wedge_rate_5": -0.0012428392626384795
     },
     "flags": [
-     "debt_level_representative_no: The filed base-year debt of $1,670.9 million is not the level GEO will keep: it redeemed the $650 million 8.625% notes with Adelanto proceeds, leaving $625 million of corporate debt and guided net leverage of 0.92-0.96x.",
-     "quotes_verified: 19 of 19",
+     "base_year_not_representative",
+     "tax_rate_representative_no: The base-year rate is 0.2555, but management guides about 28% for 2026, so a somewhat higher rate is likely.",
+     "debt_level_representative_no: Base-year debt of $1,670.9 million is being cut sharply by the Adelanto sale proceeds, with guided year-end net debt near $525-550 million.",
+     "confidence_low",
+     "quotes_verified: 11 of 11",
+     "non_operating_material_zeroed: -235,720,118",
      "shares_issued_proceeds_read_figure_failed_its_check_dropped",
      "acquisitions_paid_not_filed_taken_as_0",
      "shares_issued_proceeds_not_filed_taken_as_0",
@@ -277,42 +266,42 @@
      "shares_from_latest_interim"
     ],
     "inputs": {
-     "capex_to_revenue": 0.055,
+     "capex_to_revenue": 0.04,
      "fade_years": 10,
-     "long_run_op_margin": 0.125,
+     "long_run_op_margin": 0.12,
      "op_margin": [
-      0.134,
+      0.133,
       0.135,
-      0.134,
-      0.132,
-      0.13
+      0.13,
+      0.128,
+      0.125
      ],
-     "return_on_new_investment_long_run": 0.09,
+     "return_on_new_investment_long_run": 0.11,
      "rev_growth": [
       0.14,
-      0.085,
-      0.05,
+      0.14,
       0.04,
-      0.035
+      0.03,
+      0.03
      ],
-     "terminal_growth": 0.025
+     "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "year 1 growth 0.1427 and margin 0.1335, margin 0.1129 (persist), growth 0.0375, terminal RONIC 0.0852 (equity return r 0.1014), F 10",
+    "old_defaults_inputs": "year 1 growth 0.1427 and margin 0.1335, margin 0.1129 (persist), growth 0.0375, terminal RONIC 0.0854 (equity return r 0.1018), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 13,
      "kept": 81
     },
     "ranges": {
      "long_run_op_margin": [
-      0.105,
-      0.145
+      0.09,
+      0.14
      ],
      "rev_growth_y3": [
-      0.015,
-      0.095
+      -0.02,
+      0.09
      ],
      "terminal_growth": [
-      0.01,
+      0.02,
       0.04
      ]
     },
@@ -320,12 +309,12 @@
      "beta": {
       "beta_own": 0.9050496220587401,
       "beta_se": 0.05565868974028229,
-      "beta_used": 0.905184849605116,
-      "beta_used_unclamped": 0.905184849605116,
+      "beta_used": 0.9052049817934021,
+      "beta_used_unclamped": 0.9052049817934021,
       "days": 1260,
       "first_day": "2021-12-13",
       "last_day": "2026-12-18",
-      "sector_loading": 0.9095500000000001,
+      "sector_loading": 0.91022,
       "source": "own_vasicek",
       "tau2": 0.1,
       "ticker": "GEO",
@@ -334,24 +323,24 @@
       "why": null
      },
      "closure_erp": 0.057041404694322756,
-     "ke": 0.1014330153294951,
-     "loading_adjusted": 0.9095500000000001,
-     "rf": 0.0498,
+     "ke": 0.10183416369779452,
+     "loading_adjusted": 0.91022,
+     "rf": 0.0502,
      "version": "m3q.coe.v4"
     },
     "rate_band": {
      "half_width": 0.019964491643012963,
-     "ke_high": 0.12139750697250806,
-     "ke_low": 0.08146852368648214,
+     "ke_high": 0.12179865534080749,
+     "ke_low": 0.08186967205478156,
      "values_high": {
-      "base": 11.962372255943038,
-      "bear": 9.144377204728901,
-      "bull": 16.962472829219585
+      "base": 12.481195169067753,
+      "bear": 8.116564500101745,
+      "bull": 18.78196082799355
      },
      "values_low": {
-      "base": 19.434621667894632,
-      "bear": 12.863635334725553,
-      "bull": 33.717104671442534
+      "base": 20.360915681968386,
+      "bear": 10.672787407114237,
+      "bull": 37.25549834110811
      }
     },
     "reasons": {
@@ -362,48 +351,36 @@
         "quote": "We expect total unreimbursed capital expenditures for the full year 2026 to be between $140 million and $150 million."
        },
        {
-        "id": "F3",
-        "quote": "Right-of-use assets obtained from operating lease liabilities | 65,362 | 9,793"
-       },
-       {
-        "id": "REC",
-        "quote": "Pooled over those years: capital expenditure / revenue 0.0420; depreciation (without amortization of acquired intangibles) / revenue 0.0481."
+        "id": "P6",
+        "quote": "Under all three contracts, ICE will reimburse GEO for the capital expenditures needed to reactivate these four facilities"
        }
       ],
-      "quotes_given": 3,
-      "why": "Guided unreimbursed 2026 capex of $140-150 million is ~4.8-5.0% of guided revenue, above the 4.2% five-year pooled ratio, and lease additions add to it: GEO obtained $65.4 million of ROU assets in nine months 2026, including the new Big Horn lease. I hold 5.5% of revenue."
+      "quotes_given": 2,
+      "why": "Unreimbursed 2026 capex is guided at $140-150 million, about 4.8% of revenue, and ICE reimburses the activation capital. The 5-year pooled ratio is 0.0420. I use 0.04 for maintenance plus technology plus modest growth spending."
      },
      "fade_years": {
       "quotes": [
        {
         "id": "P6",
         "quote": "The new 10-year contract is expected to generate approximately $140 million in annual revenues for GEO and continue through October 27, 2036."
-       },
-       {
-        "id": "P6",
-        "quote": "We expect to continue providing support services under our existing contract with ICE for the Adelanto Complex, which has a full term effective through December 19, 2034."
        }
       ],
-      "quotes_given": 2,
-      "why": "Ten years: the current contracts carry long tails (Northwest 10 years through October 27, 2036; Adelanto services through December 19, 2034; Big Spring a 10-year IGSA), so growth fades gradually to terminal rather than snapping to it."
+      "quotes_given": 1,
+      "why": "The activation ramp ends by 2027 and the contracts run 5 to 10 years, so the fade to steady state is gradual. A 10-year fade reflects the long contract terms with policy uncertainty."
      },
      "long_run_op_margin": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "2025-12-31 | $2,631.5 million | 0.0858 | 0.0978"
-       },
-       {
-        "id": "P3",
-        "quote": "U.S. Secure Services | $1,407,622 | 77.0% | $1,215,784 | 75.8% | $191,838 | 15.8%"
+        "quote": "2022-12-31 | $2,376.7 million | 0.0532 | 0.1615"
        },
        {
         "id": "P2",
-        "quote": "would impose an annual tax equal to 50% of the gross receipts of private detention facility operators beginning on January 1, 2027, if enacted into law"
+        "quote": "would impose an annual tax equal to 50% of the gross receipts of private detention facility operators beginning on January 1, 2027"
        }
       ],
-      "quotes_given": 3,
-      "why": "The five-year median filed margin is ~12.8% and the current run-rate ~13.4%, so the ordinary-company rule (about half the gap persisting) points near 13%. I take 12.5% to allow for wage and medical inflation and policy/tax tails such as AB1633, with a wide 10.5-14.5% band."
+      "quotes_given": 2,
+      "why": "The 2022 to 2024 margins were 0.1615, 0.1460 and 0.1279, and 2025 was 0.0978. A long-run 12% sits between the depressed base year and the stronger recent years. The range is wide because policy, a possible California gross-receipts tax and competition for contracts could push it down."
      },
      "op_margin": {
       "quotes": [
@@ -412,34 +389,22 @@
         "quote": "Operating income | 102,389 | 40,700 | 293,391 | 173,657"
        },
        {
-        "id": "P3",
-        "quote": "During 2025, we incurred a non-cash contingent litigation reserve of $37.6 million in connection with a legal case in the State of Washington, Nwauzor v. GEO Group."
-       },
-       {
         "id": "P6",
-        "quote": "Guidance for FY26 Adjusted EBITDA Increased to $568-$573 Million"
+        "quote": "We increased our fourth quarter 2026 Adjusted EBITDA guidance to a range of $149 million to $154 million."
        }
       ],
-      "quotes_given": 3,
-      "why": "Nine-month 2026 operating margin is 13.3% against a 2025 filed 9.78% that carried the $37.6 million Nwauzor reserve; guided Adjusted EBITDA of $568-573 million on ~$3.0 billion revenue implies a full-year GAAP margin near 13.4%. I hold 13.4-13.5% through 2027 as start-up costs normalize, then fade to 13.0% for labor/medical cost pressure and possible repricing of contracts on sold facilities."
+      "quotes_given": 2,
+      "why": "The nine-month 2026 operating margin is about 13.3% (293,391 on 2,198,347), and Q4 guidance implies a similar level. I hold it roughly flat in 2027, then fade it as start-up costs, labor and medical inflation, and per-diem pressure take effect. The long-run level of 12% is near the 2017-2025 range."
      },
      "return_on_new_investment_long_run": {
       "quotes": [
        {
         "id": "REC",
-        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0852."
-       },
-       {
-        "id": "P6",
-        "quote": "Under all three contracts, ICE will reimburse GEO for the capital expenditures needed to reactivate these four facilities, as well as provide funding for start-up expenses during the activation period."
-       },
-       {
-        "id": "P1",
-        "quote": "The combined annual carrying cost of these idle facilities in 2026 is estimated to be $23.4 million, including depreciation expense of $12.0 million."
+        "quote": "Return on new investment at which growth adds no value (code, after the company's leverage): 0.0850."
        }
       ],
-      "quotes_given": 3,
-      "why": "The code's break-even is 8.52% and the filed base-year return on tangible capital is 17.64%; I set 9%, just above break-even, because ICE reimburses reactivation capex and start-up costs (raising marginal returns) while idle beds carry $23.4 million of annual cost with no revenue (dragging it down)."
+      "quotes_given": 1,
+      "why": "Base-year return on tangible capital is 0.1764, but ICE reimburses reactivation capital and this will not persist for ever. I set the long-run return modestly above the 0.085 no-value-added level, since new facilities earn contract returns but face competition and re-bid risk."
      },
      "rev_growth": {
       "quotes": [
@@ -449,101 +414,83 @@
        },
        {
         "id": "P6",
-        "quote": "entering into new or expanded contracts with an overall value of approximately $500 million in incremental annual revenues"
-       },
-       {
-        "id": "P6",
-        "quote": "GEO will provide support services at the Big Spring Complex, which is expected to generate approximately $200 million in annual revenues for GEO in the first full year of operations."
+        "quote": "which is expected to generate approximately $200 million in annual revenues for GEO in the first full year of operations"
        }
       ],
-      "quotes_given": 3,
-      "why": "FY2026 guidance of $2.975-$3.025 billion implies 13-15% growth on the filed $2,631.5 million base; the 2026 award wave (~$500 million of incremental annual revenues, including Big Spring ~$200 million, Northwest ~$140 million, Big Horn ~$85 million and Rivers ~$80 million) annualizes mostly in 2027, so year 1 is 14% and year 2 8.5%. Thereafter growth fades to 3.5% as the wave is absorbed, remaining idle capacity is limited, and no further awards are in evidence."
+      "quotes_given": 2,
+      "why": "Year 1 (2026) follows guidance of about $3.0 billion, roughly 14% above 2025. Year 2 adds the full-year effect and ramp of the Big Horn, Rivers and Big Spring activations, which are said to reach normal operations in early to mid 2027. After that, growth is tied to ICE demand and idle-bed contracts, which I expect to slow to a low single-digit pace."
      },
      "terminal_growth": {
       "quotes": [
        {
-        "id": "P2",
-        "quote": "Expectations about the growth in the utilization of detention beds by the federal government may not be realized, which may adversely impact our stock price."
-       },
-       {
-        "id": "P2",
-        "quote": "It is possible future administrations could issue executive orders or directives relating to federal criminal justice policies and immigration policies which may impact the federal government's use of public-private partnerships with respect to correctional and detention needs"
+        "id": "REC",
+        "quote": "Cost of equity r 0.1011; long-run nominal growth anchor g_anchor 0.0375."
        }
       ],
-      "quotes_given": 2,
-      "why": "Revenue sits under long government contracts with escalators, but demand is set by immigration enforcement policy that can reverse with administrations; I use 2.5% terminal growth, well below the 3.75% nominal anchor, with a 1-4% band."
+      "quotes_given": 1,
+      "why": "Beyond the contract ramp, growth should track nominal growth in government detention and services spending. I set it slightly below the 3.75% anchor because revenue is concentrated in a few customers and exposed to policy."
      }
     },
     "risks": [
      {
-      "bear_value": -0.02,
+      "bear_value": 0.02,
       "input_hit": "rev_growth",
-      "risk": "Federal immigration-policy reversal or loss of ICE contracts: nearly all 2026 growth awards are with one customer (ICE), and the filings name customer concentration and detention-demand expectations as risks; growth could turn negative instead of fading to ~3.5%."
+      "risk": "Federal immigration policy or budget shifts, or loss or non-renewal of a major ICE contract, cut revenue growth"
      },
      {
-      "bear_value": 0.07,
-      "input_hit": "op_margin",
-      "risk": "California AB1633, a 50% gross-receipts tax on private detention operators from 2027, is enacted; a tax on gross receipts of California facilities could cut several points off the consolidated margin."
+      "bear_value": 0.09,
+      "input_hit": "long_run_op_margin",
+      "risk": "California gross-receipts tax (AB1633), cost inflation, or start-up overruns compress margins"
      },
      {
-      "bear_value": 0.115,
-      "input_hit": "op_margin",
-      "risk": "The Nwauzor Supreme Court appeal forces additional accruals on top of the $37.6 million reserve (about 1.4% of revenue); a larger accrual would hit operating income directly."
-     },
-     {
-      "bear_value": 0.03,
-      "input_hit": "rev_growth",
-      "risk": "Big Spring, Big Horn and Rivers activations slip or start-up costs overrun, delaying the 2027 revenue ramp that carries most of the year-2 growth."
-     },
-     {
-      "bear_value": 0.04,
+      "bear_value": 0.06,
       "input_hit": "capex_to_revenue",
-      "risk": "Post-ASR liquidity squeeze if further facility sales to ICE stall: the ~$600 million liquidity figure predates the $500 million ASR payment on November 30, 2026, and no additional sale has a definitive agreement; constrained funding would cut capital spending and growth."
+      "risk": "Unreimbursed capital needs rise if ICE reimbursement stops or new facilities must be self-funded"
      }
     ],
     "scenarios": {
      "bear": {
-      "long_run_op_margin": 0.105,
+      "long_run_op_margin": 0.09,
       "rev_growth": [
-       0.10500000000000001,
-       0.05,
-       0.015,
-       0.0049999999999999975,
-       0.0
+       0.08000000000000002,
+       0.08000000000000002,
+       -0.019999999999999997,
+       -0.03,
+       -0.03
       ],
-      "terminal_growth": 0.01
+      "terminal_growth": 0.02
      },
      "bull": {
-      "long_run_op_margin": 0.145,
+      "long_run_op_margin": 0.14,
       "rev_growth": [
-       0.185,
-       0.13,
-       0.095,
-       0.08499999999999999,
-       0.08
+       0.19,
+       0.19,
+       0.09,
+       0.07999999999999999,
+       0.07999999999999999
       ],
       "terminal_growth": 0.04
      }
     },
     "situation": {
-     "base_year_representative": "yes",
+     "base_year_representative": "no",
      "cyclical": "no",
      "debt_level_representative": {
       "answer": "no",
-      "why": "The filed base-year debt of $1,670.9 million is not the level GEO will keep: it redeemed the $650 million 8.625% notes with Adelanto proceeds, leaving $625 million of corporate debt and guided net leverage of 0.92-0.96x."
+      "why": "Base-year debt of $1,670.9 million is being cut sharply by the Adelanto sale proceeds, with guided year-end net debt near $525-550 million."
      },
-     "margin_position": "The filed 2025 operating margin of 9.78% sits below the ~12.8% median of the last five filed years because it carries the $37.6 million Nwauzor litigation reserve and heavy start-up/staffing costs ahead of contract activations; through nine months of 2026 the margin is 13.3% ($293,391 on $2,198,347) on record occupancy and new ICE activations, slightly above that median. Cost inflation in the dominant U.S. Secure Services segment (opex 77.0% of segment revenue in 2025 vs 75.8% in 2024) caps how much further margins can expand.",
+     "margin_position": "The 2025 operating margin of 0.0978 is below the 2022-2024 range of 0.128 to 0.1615. It carries a $37.6 million litigation reserve, staffing costs ahead of new activations, and higher G&A. The 2026 nine-month margin is about 0.133 as new ICE contracts fill beds and fixed costs are spread over more revenue.",
      "tax_rate_representative": {
-      "answer": "yes",
-      "why": "Guidance is based on an effective tax rate of approximately 28 percent, close to the filed base-year rate of 0.2555, a normal level for this payer."
+      "answer": "no",
+      "why": "The base-year rate is 0.2555, but management guides about 28% for 2026, so a somewhat higher rate is likely."
      },
-     "why": "GEO's demand is set by government policy and appropriations - above all ICE detention and enforcement - not by the economic cycle, and 2026 is a policy-driven boom: guidance is $2.975-$3.025 billion of revenue with roughly $500 million of incremental annual revenues contracted during 2026. At the same time the company is selling owned facilities to the federal government while keeping the operating contracts (Adelanto $950 million gross, Northwest $453 million), redeemed its $650 million 8.625% notes, and launched a $500 million ASR, so the filed 2025 debt of about $1.7 billion overstates go-forward leverage. The base-year margin was depressed by a one-off reserve and start-up costs, which my year-1 margin corrects; nine-month operating cash flow was flattered by working-capital swings, so I treat part of the improvement as timing."
+     "why": "The base year is depressed by a one-off reserve and pre-activation costs, and its non-operating line holds a $232 million asset-sale gain. Revenue is already running well ahead: FY26 guidance is $2.975-$3.025 billion against $2.63 billion in 2025. The business is driven by federal contract awards rather than a commodity cycle, so year 1 should sit near the 2026 run-rate. Margins should then drift back toward the historical 12-13% area as start-up and policy risks play out."
     },
-    "value_at_old_defaults": 26.967555600671094,
+    "value_at_old_defaults": 26.870475829967056,
     "values": {
-     "base": 14.736256851393087,
-     "bear": 10.62852520644906,
-     "bull": 22.58489449585888
+     "base": 15.355894702786948,
+     "bear": 9.14375064666004,
+     "bull": 24.994600949258135
     }
    },
    "3000": {
@@ -591,7 +538,7 @@
       "flags": [],
       "gross_events": 87937000.0,
       "interim_end": "2026-09-30",
-      "market_cap": 4529030285.0,
+      "market_cap": 4473750045.0,
       "net_effect_on_excess_cash": -85531000.0,
       "shares": {
        "after": 134402628.0,
@@ -600,11 +547,11 @@
        "dilution": 2033000.0,
        "dilution_source": "from_interim_quarter",
        "explained_range": [
-        -5041208.950886371,
-        -1260302.2377215927
+        -5103501.029714622,
+        -1275875.2574286554
        ],
        "interim": 132369628.0,
-       "price_used": 34.41,
+       "price_used": 33.99,
        "replaced": true,
        "source": "xbrl"
       },
@@ -638,24 +585,24 @@
        "k_recur": 0.0,
        "rate_band": {
         "half_width": 0.019964491643012963,
-        "ke_high": 0.12139750697250806,
-        "ke_low": 0.08146852368648214,
+        "ke_high": 0.12179865534080749,
+        "ke_low": 0.08186967205478156,
         "values_high": {
-         "base": 13.85961384798885,
-         "bear": 10.22452912379692,
-         "bull": 18.92140163765867
+         "base": 13.812721764772917,
+         "bear": 10.201083485456033,
+         "bull": 18.836784881553537
         },
         "values_low": {
-         "base": 22.790916637108666,
-         "bear": 14.32580148023817,
-         "bull": 36.79769523746166
+         "base": 22.639648548179444,
+         "bear": 14.264724249019348,
+         "bull": 36.45542896710634
         }
        },
        "rule": "zero: the series swings around zero",
        "values": {
-        "base": 17.11010893730711,
-        "bear": 11.832221649471379,
-        "bull": 24.9386813236786
+        "base": 17.032166284730458,
+        "bear": 11.796453646520458,
+        "bull": 24.78584516414146
        },
        "values_alt": null
       },
@@ -674,15 +621,15 @@
        "flagged": true,
        "flips": true,
        "high": 84578761.95840001,
-       "impact_median_prior": 0.433975617101484,
-       "impact_zero": 0.4402305220478676,
+       "impact_median_prior": 0.4377365491864234,
+       "impact_zero": 0.44404566057154266,
        "k_other0": -235720117.7248996,
        "low": -235720117.7248996,
        "mad_prior": 17383151.258654974,
        "median": -7512496.975502009,
        "median_prior": -3349170.1653510057,
        "op": null,
-       "price": 34.41,
+       "price": 33.99,
        "same_sign": false,
        "short": false,
        "sign_changes": 2,
@@ -693,7 +640,7 @@
       },
       "rationale": "The base-year non-operating total is dominated by the Lawton divestiture gain, and earlier years swing around zero on debt extinguishment and disposals. These are one-offs, so zero going forward.",
       "value_affine": true,
-      "value_slope": -7.08402670191255e-08
+      "value_slope": -7.051585740583733e-08
      },
      "nonop_taken_out": -235720117.7248996,
      "stamps": [
@@ -714,9 +661,9 @@
     "diagnostics": {
      "da_rule": "vintages",
      "depreciation_kept_rate": 0.0,
-     "equity_value": 2107893798.822524,
+     "equity_value": 2097057783.2092688,
      "seam_ratio": 1.0074006527393893,
-     "tv_share": 0.32223148778400046,
+     "tv_share": 0.32033330256491815,
      "wedge_rate_5": -0.002128947401811642
     },
     "flags": [
@@ -752,7 +699,7 @@
      ],
      "terminal_growth": 0.03
     },
-    "old_defaults_inputs": "year 1 growth 0.1427 and margin 0.1335, margin 0.1129 (persist), growth 0.0375, terminal RONIC 0.0852 (equity return r 0.1014), F 10",
+    "old_defaults_inputs": "year 1 growth 0.1427 and margin 0.1335, margin 0.1129 (persist), growth 0.0375, terminal RONIC 0.0854 (equity return r 0.1018), F 10",
     "prior_read_claims": {
      "dropped_unsupported": 13,
      "kept": 81
@@ -775,12 +722,12 @@
      "beta": {
       "beta_own": 0.9050496220587401,
       "beta_se": 0.05565868974028229,
-      "beta_used": 0.905184849605116,
-      "beta_used_unclamped": 0.905184849605116,
+      "beta_used": 0.9052049817934021,
+      "beta_used_unclamped": 0.9052049817934021,
       "days": 1260,
       "first_day": "2021-12-13",
       "last_day": "2026-12-18",
-      "sector_loading": 0.9095500000000001,
+      "sector_loading": 0.91022,
       "source": "own_vasicek",
       "tau2": 0.1,
       "ticker": "GEO",
@@ -789,24 +736,24 @@
       "why": null
      },
      "closure_erp": 0.057041404694322756,
-     "ke": 0.1014330153294951,
-     "loading_adjusted": 0.9095500000000001,
-     "rf": 0.0498,
+     "ke": 0.10183416369779452,
+     "loading_adjusted": 0.91022,
+     "rf": 0.0502,
      "version": "m3q.coe.v4"
     },
     "rate_band": {
      "half_width": 0.019964491643012963,
-     "ke_high": 0.12139750697250806,
-     "ke_low": 0.08146852368648214,
+     "ke_high": 0.12179865534080749,
+     "ke_low": 0.08186967205478156,
      "values_high": {
-      "base": 13.85961384798885,
-      "bear": 10.22452912379692,
-      "bull": 18.92140163765867
+      "base": 13.812721764772917,
+      "bear": 10.201083485456033,
+      "bull": 18.836784881553537
      },
      "values_low": {
-      "base": 22.790916637108666,
-      "bear": 14.32580148023817,
-      "bull": 36.79769523746166
+      "base": 22.639648548179444,
+      "bear": 14.264724249019348,
+      "bull": 36.45542896710634
      }
     },
     "reasons": {
@@ -953,20 +900,20 @@
      },
      "why": "The 2025 base year carries a one-off litigation reserve and a $232 million divestiture gain below the operating line, so its margin is low and its non-operating items are a spike. 2026 revenue is guided up about 14% on new ICE contracts. Policy-driven contract demand is volatile but not cyclical in the commodity sense."
     },
-    "value_at_old_defaults": 26.967555600671094,
+    "value_at_old_defaults": 26.870475829967056,
     "values": {
-     "base": 17.11010893730711,
-     "bear": 11.832221649471379,
-     "bull": 24.9386813236786
+     "base": 17.032166284730458,
+     "bear": 11.796453646520458,
+     "bull": 24.78584516414146
     }
    }
   },
   "situation_unclear": false,
-  "value_at_old_defaults": 26.967555600671094,
-  "value_at_old_defaults_quoted": 26.967555600671094,
+  "value_at_old_defaults": 26.870475829967056,
+  "value_at_old_defaults_quoted": 26.870475829967056,
   "version": "decided.v3.9 2026-12-23 audit"
  },
- "equity_value": 2140117627.1252997,
+ "equity_value": 2176520256.2733073,
  "family": "operating",
  "far_from_price": true,
  "filed_shares": 134402628.0,
@@ -976,7 +923,7 @@
   "GEO entered into an Amended and Restated Credit Agreement that extends the maturity of its $550 million revolving credit facility and increases restricted payments capacity, including for share repurchases."
  ],
  "in_code_book": false,
- "ke": 0.1014330153294951,
+ "ke": 0.10183416369779452,
  "market_cap_at_publish": 4473750045,
  "model": "glm-5.3-flash",
  "news": [
@@ -1131,10 +1078,10 @@
   "run_dir": "cache/m3m_sonnet/runs/GEO_20261215T081903Z_5f7dcf4282ec_1"
  },
  "release_truncated": [],
- "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
+ "screener_commit": "5cb6ea88450c7289b0cbd47c4435228fbb2aa450",
  "seed_base": {
-  "1000": 14.736256851393087,
-  "3000": 17.11010893730711
+  "1000": 15.355894702786948,
+  "3000": 17.032166284730458
  },
  "seeds_agree": true,
  "share_unit_note": null,
@@ -2231,18 +2178,18 @@
  },
  "ticker": "GEO",
  "under_review": null,
- "upside": -0.5216278053984797,
+ "upside": -0.5134908668610458,
  "valuation": null,
- "value_base": 15.923182894350099,
- "value_bear": 11.23037342796022,
- "value_bull": 23.761787909768742,
+ "value_base": 16.194030493758703,
+ "value_bear": 10.47010214659025,
+ "value_bull": 24.890223056699796,
  "value_per_filed_share": {
-  "base": 15.923182894350099,
-  "bear": 11.23037342796022,
-  "bull": 23.761787909768742
+  "base": 16.194030493758703,
+  "bear": 10.47010214659025,
+  "bull": 24.890223056699796
  },
  "valued": true,
  "verdict": "AVOID",
  "verdict_depends_on_rate": false,
- "verdict_reason": "expected return -23.2 points a year against the required return over 3 years"
+ "verdict_reason": "expected return -22.8 points a year against the required return over 3 years"
 }
