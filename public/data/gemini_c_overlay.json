@@ -2,7 +2,7 @@
  "count": 296,
  "effort": "high",
  "fill_complete": false,
- "generated_at": "2026-12-23T00:29:54Z",
+ "generated_at": "2026-12-23T00:39:05Z",
  "list_covered": 155,
  "list_names": 159,
  "model": "glm-5.3-flash",
@@ -7202,24 +7202,24 @@
    "verdict_reason": "a required figure is not filed (capex or working capital)"
   },
   "ECPG": {
-   "alpha_pts": 15.245284097769076,
+   "alpha_pts": 27.371011269003954,
    "analysis": "complete",
    "based_on": {
     "accepted": "2026-11-04T22:19:42.000Z",
     "accepted_utc": "2026-11-05T03:19:42Z",
     "accession": "0001084961-26-000070",
-    "decision_time": "2026-12-22T18:04:14Z",
+    "decision_time": "2026-12-23T00:33:47Z",
     "form": "10-Q",
     "period": "2026-09-30"
    },
    "claims": 78,
    "claims_supported": 72,
-   "date": "2026-12-22T18:04:14Z",
+   "date": "2026-12-23T00:33:47Z",
    "decided": {
     "method": "decided.v1",
-    "version": "decided.fin.v4 2026-12-23 audit"
+    "version": "decided.fin.v5 2026-12-23 audit"
    },
-   "equity_value": 2957838361.846394,
+   "equity_value": 3591703822.4194236,
    "family": "financial",
    "far_from_price": false,
    "filed_shares": 21757343.0,
@@ -7229,44 +7229,70 @@
     "The company repurchased about $27 million of its common stock in Q3 2026 and about $73 million in the first nine months of 2026."
    ],
    "in_code_book": false,
-   "ke": 0.09715356448585086,
+   "ke": 0.09755356448585087,
    "market_cap_at_publish": 2067645873,
-   "model": "claude-sonnet-5-5",
+   "model": "glm-5.3-flash",
    "news_count": 0,
    "no_value_reason": null,
    "pending_offer": null,
    "price_at_publish": 99.09,
    "qwen_book": null,
-   "rate_band_verdicts": null,
+   "rate": {
+    "beta": {
+     "beta_own": 0.8287681663346824,
+     "beta_se": 0.05431093001354422,
+     "beta_used": 0.8301612616241181,
+     "beta_used_unclamped": 0.8301612616241181,
+     "days": 1260,
+     "first_day": "2021-12-09",
+     "last_day": "2026-12-16",
+     "sector_loading": 0.8773900000000001,
+     "source": "own_vasicek",
+     "tau2": 0.1,
+     "ticker": "ECPG",
+     "version": "m3q.beta.v3",
+     "weight_own": 0.9713483596890898,
+     "why": null
+    },
+    "closure_erp": 0.057041404694322756,
+    "ke": 0.09755356448585087,
+    "loading_adjusted": 0.8773900000000001,
+    "rf": 0.0502,
+    "version": "m3q.coe.v4"
+   },
+   "rate_band_verdicts": {
+    "high": "WATCH",
+    "low": "WATCH"
+   },
    "reading": {
     "date": "2026-12-22T18:04:14Z",
     "model": "claude-sonnet-5-5 via the Claude Code command line",
-    "reused": false,
+    "reused": true,
     "run_dir": "cache/m3m_sonnet/runs/ECPG_20261222T180414Z_78cec616cf18_1"
    },
    "release_truncated": [],
-   "screener_commit": "275e242cc6f898a81acaf2ed9d70557543aeb8c7",
+   "screener_commit": "5cb6ea88450c7289b0cbd47c4435228fbb2aa450",
    "seed_base": {
-    "1000": 140.4983474744643,
-    "3000": 131.394995554268
+    "1000": 199.50724590737684,
+    "3000": 130.65290484443358
    },
-   "seeds_agree": true,
+   "seeds_agree": false,
    "share_unit_note": null,
    "source": "on request (method_changed)",
    "under_review": null,
-   "upside": 0.4305343098017027,
-   "value_base": 135.94667151436616,
-   "value_bear": 97.81718017197569,
-   "value_bull": 215.89787013925792,
+   "upside": 0.7370981507622141,
+   "value_base": 165.0800753759052,
+   "value_bear": 105.71909037129183,
+   "value_bull": 337.11376243668303,
    "value_per_filed_share": {
-    "base": 135.94667151436616,
-    "bear": 97.81718017197569,
-    "bull": 215.89787013925792
+    "base": 165.0800753759052,
+    "bear": 105.71909037129183,
+    "bull": 337.11376243668303
    },
    "valued": true,
-   "verdict": "BUY",
-   "verdict_depends_on_rate": null,
-   "verdict_reason": "expected return +15.2 points a year against the required return over 3 years"
+   "verdict": "WATCH",
+   "verdict_depends_on_rate": false,
+   "verdict_reason": "expected return +27.4 points a year against the required return over 3 years; the two runs are 41.7% apart (BUY needs 20% or less)"
   },
   "EEFT": {
    "alpha_pts": 17.082559704883874,
@@ -22240,9 +22266,9 @@
  "valued_count": 189,
  "verdict_counts": {
   "AVOID": 99,
-  "BUY": 48,
+  "BUY": 47,
   "NO_CALL": 118,
-  "WATCH": 31
+  "WATCH": 32
  },
  "verdict_rule": "Expected value = the bear, base and bull values weighted by the valuation's probabilities. BUY: its return over 3 years is 4 points a year or more above the required return, in both runs, which lie within 20% of each other. WATCH: above zero. AVOID: zero or less. NO_CALL: not valued."
 }
