@@ -88,7 +88,7 @@ export function QwenPanel({ ticker, live }: { ticker: string; live: number | nul
 
             {q.valued ? (
                 <p className="mt-1 font-mono text-[12px] text-ink-2">
-                    {fill(t('pgQwValue'), { bear: money(q.value_bear), base: money(q.value_base), bull: money(q.value_bull), price: money(price) })}
+                    {fill(t(q.chance_above_price != null ? 'pgPctValue' : 'pgQwValue'), { bear: money(q.value_bear), base: money(q.value_base), bull: money(q.value_bull), price: money(price) })}
                     {upside != null && <span className={upside >= 0 ? ' text-pos' : ' text-neg'}> {pct(upside)}</span>}
                 </p>
             ) : (
