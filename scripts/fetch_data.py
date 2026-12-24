@@ -133,6 +133,7 @@ class StockData:
     def __init__(self, ticker):
         self.ticker = ticker
         self.market_cap = 0.0
+        self.market_cap_carried = False
         self.price = 0.0
         self.revenue_growth_ttm = 0.0
         self.revenue_growth_qtr_yoy = 0.0
@@ -278,6 +279,23 @@ _CARRY_INFO_KEYS = {
     "dividendYield": "Dividend_Yield",
     "payoutRatio": "Payout_Ratio",
 }
+
+def carry_market_cap(data, prev_row):
+    """A quote that arrives without a market value never overwrites a known one with 0 (2026-12-23: 91 names in one run).
+    The previous figure is kept, moved by the price since, and stamped on the row (`marketCapCarried`); P/S moves with it.
+    A price move beyond 1.5x either way may be a split, so the figure is then kept unscaled."""
+    old = safe_float(prev_row.get("marketCap"), 0.0)
+    if data.market_cap or not old:
+        return
+    p_old = safe_float(prev_row.get("price"), 0.0)
+    ratio = data.price / p_old if data.price and p_old else 1.0
+    if not (1 / 1.5 <= ratio <= 1.5):
+        ratio = 1.0
+    data.market_cap = round(old * ratio)
+    data.market_cap_carried = True
+    old_ps = (prev_row.get("metrics") or {}).get("psRatio")
+    if data.price_to_sales == 100.0 and old_ps not in (None, 100.0):   # 100.0 is the "no figure" default, never a ratio to scale
+        data.price_to_sales = old_ps * ratio
 
 def pseudo_info(ticker_symbol, cached_detail):
     """Stand-in for yf .info on non-slot bulk days: live price/mcap/shares/EPS
@@ -484,6 +502,9 @@ def process_stock(ticker_symbol):
         
         data.peg_ratio = safe_float(info.get('pegRatio'), peg_fallback(trailing_pe, rev_growth))
         data.price_to_sales = safe_float(info.get('priceToSalesTrailing12Months'), 100.0)
+        prev_row = EXISTING_DATA_REF.get(ticker_symbol) or {}
+        carry_market_cap(data, prev_row)
+        mcap = data.market_cap
         data.insider_ownership = safe_float(info.get('heldPercentInsiders'), 0.0) 
         data.float_shares = safe_float(info.get('floatShares'), float('inf'))
         data.gross_margin = safe_float(info.get('grossMargins'), 0.0)
@@ -1092,6 +1113,8 @@ def main():
                     "consecutiveGrowth": sec_growth["Consecutive_YoY_EPS_Growth"] if sec_growth["Consecutive_YoY_EPS_Growth"] is not None else 0
                 }
             }
+            if result.market_cap_carried:
+                result_obj["marketCapCarried"] = True
             result_obj["metrics"].update(carry_adv_stamps((EXISTING_DATA_REF.get(ticker) or {}).get("metrics"), result.adv_20d_usd))
             if detail and detail.get("Monthly_Close_Months"):
                 result_obj["metrics"]["monthlyCloseMonths"] = list(detail["Monthly_Close_Months"])
