@@ -59,8 +59,8 @@ export interface OurValue {
     base: number;
     low: number | null;
     high: number | null;
-    /** `scenarios`: low and high are the read's bear and bull; `range`: Claude's fair-value range; `runs`: the lowest and highest of the code's runs. */
-    kind: 'scenarios' | 'range' | 'runs';
+    /** `percentiles`: low and high are the 25th and 75th percentile of the value over similar companies' cases (reports with a chance); `scenarios`: the read's bear and bull; `range`: Claude's fair-value range; `runs`: the lowest and highest of the code's runs. */
+    kind: 'percentiles' | 'scenarios' | 'range' | 'runs';
     source: AiSource;
     date: string | null;
     /** The source itself marked the value as far from the market price. */
@@ -91,7 +91,7 @@ export function ourValue(r: Pick<DeskRow, 'geminiC' | 'opus'>): OurValue | null 
     if (!g || !g.valued || !num(g.value_base)) return null;
     return {
         base: g.value_base, low: num(g.value_bear) ? g.value_bear : null, high: num(g.value_bull) ? g.value_bull : null,
-        kind: 'scenarios', source: a.source, date: day(g.date), far: g.far_from_price === true, currency: 'USD',
+        kind: num(g.chance_above_price) ? 'percentiles' : 'scenarios', source: a.source, date: day(g.date), far: g.far_from_price === true, currency: 'USD',
     };
 }
 

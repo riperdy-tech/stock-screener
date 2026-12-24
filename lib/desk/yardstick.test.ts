@@ -50,6 +50,8 @@ test('analystTarget: none when neither carries a target', () => {
 test('ourValue: the read gives bear, base and bull', () => {
     const v = ourValue({ geminiC: gem({ value_base: 10, value_bear: 6, value_bull: 14, far_from_price: true, model: 'claude-sonnet-5-5' }), opus: opus({ verdict: 'AVOID' }) });
     assert.deepEqual(v, { base: 10, low: 6, high: 14, kind: 'scenarios', source: 'sonnet', date: '2026-11-17', far: true, currency: 'USD' });
+    // a report with a chance holds percentiles; a chance of 0 is a value
+    assert.equal(ourValue({ geminiC: gem({ value_base: 10, value_bear: 6, value_bull: 14, chance_above_price: 0 }) })?.kind, 'percentiles');
 });
 
 test('ourValue: Claude quick valuation gives its range midpoint, else the code median', () => {

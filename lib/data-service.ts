@@ -515,6 +515,9 @@ export interface QwenReport {
     family: string | null;
     value_base?: number; value_bear?: number; value_bull?: number;
     price_at_publish?: number; upside?: number; far_from_price?: boolean; seeds_agree?: boolean; share_unit_note?: string | null;
+    /** Decided v4.0 (2026-12-24): the share of similar companies' cases worth more than the price at publish, the price at which that share is 65%, and the
+     *  share worth nothing. With these, value_bear and value_bull are the 25th and 75th percentile; an older report without them holds the read's bear and bull. */
+    chance_above_price?: number | null; price_at_buy_chance?: number | null; share_worth_nothing?: number | null;
     tasks: Record<string, QwenClaim[]>;
     valuation: { annotations?: string[]; unknowns?: string[] | null; departures?: { input: string; driver: string; evidence: string[] }[];
                  evidence?: Record<string, { text: string; kind: string; period: string | null }> } | null;

@@ -9,7 +9,7 @@ import React from 'react';
 import { useLanguage } from '@/components/LanguageContext';
 import type { GeminiCRow, OpusVerdict } from '@/lib/data-service';
 import { aiVerdict, type AiSource } from '@/lib/desk/aiVerdict';
-import { fmtMoney } from '@/lib/desk/format';
+import { fmtMoney, fmtPct } from '@/lib/desk/format';
 import { OPUS_VERDICT_COLOR, opusMoney, opusNoCallText } from '@/lib/desk/opusText';
 import { plainNoValueReason } from '@/lib/desk/qwenText';
 import { signedPct } from '@/lib/desk/rowText';
@@ -76,7 +76,7 @@ function StripRow({ label, children, scale, price, bar, mark, color, thin = fals
 function oursText(t: T, v: OurValue): string {
     const m = (x: number | null) => opusMoney(x, v.currency);
     if (v.low == null || v.high == null) return m(v.base);
-    return fill(t(v.kind === 'scenarios' ? 'stOursScen' : v.kind === 'range' ? 'stOursRange' : 'stOursRuns'), { base: m(v.base), low: m(v.low), high: m(v.high) });
+    return fill(t(v.kind === 'percentiles' ? 'stOursPct' : v.kind === 'scenarios' ? 'stOursScen' : v.kind === 'range' ? 'stOursRange' : 'stOursRuns'), { base: m(v.base), low: m(v.low), high: m(v.high) });
 }
 
 export function VerdictCard({ geminiC, opus, live, priceDate, target }: {
@@ -142,6 +142,7 @@ export function VerdictCard({ geminiC, opus, live, priceDate, target }: {
                     >
                         <span className="text-ink">{oursText(t, ours)}</span>
                         {vs(oursUp, upColor(oursUp, ours.far))}
+                        {ours.kind === 'percentiles' && <span>{fill(t('stChance'), { p: fmtPct(geminiC?.chance_above_price, 0) })}</span>}
                         <span>{fill(t('stSrcDate'), { src: sourceName(t, ours.source), d: ours.date ?? t('stDateUnknown') })}</span>
                     </StripRow>
                 ) : (

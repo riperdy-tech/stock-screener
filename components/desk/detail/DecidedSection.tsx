@@ -7,7 +7,7 @@
 import React, { useState } from 'react';
 import { useLanguage } from '@/components/LanguageContext';
 import type { DecidedValuation, OpusVerdictCode, QwenReport } from '@/lib/data-service';
-import { fmtMoney } from '@/lib/desk/format';
+import { fmtMoney, fmtPct } from '@/lib/desk/format';
 import { ffoViews, groupFlags, humanise, inputName, inputRows, isFinancialRun, lossLine, mergedAdjustments, mergedRisks, oldDefaultsValue, pct1, riskValue, runSeeds, situationItems, SUBJECT_WHAT, taxLine, yearsShape, type AdjustmentView, type FfoView, type InputRow, type NoteView, type SitItem } from '@/lib/desk/decidedText';
 import { newsCauses, runFacts, scenarioRows } from '@/lib/desk/reportFields';
 import { fill } from '@/lib/desk/text';
@@ -93,6 +93,7 @@ export function DecidedSection({ q, d, price }: { q: QwenReport & { verdict?: st
     const ffo = ffoViews(d);
     const unclearKey = isFinancialRun(runs[0]) ? 'dcUnclearFin' : 'dcUnclear';
     const scen = scenarioRows(d);
+    const pct = q.chance_above_price != null;   // the low and high are percentiles (v4.0), not the read's bear and bull
     const facts = runFacts(d);
     const causes = newsCauses(d);
 
@@ -155,9 +156,16 @@ export function DecidedSection({ q, d, price }: { q: QwenReport & { verdict?: st
         <div className="mt-3 border-t border-rule-14 pt-3">
             <b className="text-[13px] font-semibold">{t('dcTitle')}</b>
             <p className="mt-1 font-mono text-[12px] text-ink-2">
-                {fill(t('pgQwValue'), { bear: money(q.value_bear), base: money(q.value_base), bull: money(q.value_bull), price: money(price) })}
+                {fill(t(pct ? 'pgPctValue' : 'pgQwValue'), { bear: money(q.value_bear), base: money(q.value_base), bull: money(q.value_bull), price: money(price) })}
                 {q.verdict && <> <OpusChip o={{ verdict: q.verdict as OpusVerdictCode }} /></>}
             </p>
+            {pct && (
+                <p className="font-mono text-[12px] text-ink-2">
+                    {fill(t('stChance'), { p: fmtPct(q.chance_above_price, 0) })}
+                    {q.share_worth_nothing != null && <><br />{fill(t('stZero'), { p: fmtPct(q.share_worth_nothing, 0) })}</>}
+                </p>
+            )}
+            {pct && <p className="mt-1 text-[12px] text-ink-3">{t('stPctNote')}</p>}
             {old != null && <p className="font-mono text-[12px] text-ink-2">{fill(t('dcOldDefaults'), { v: money(old) })}</p>}
 
             <div className="mt-3">
@@ -201,10 +209,10 @@ export function DecidedSection({ q, d, price }: { q: QwenReport & { verdict?: st
 
             {scen.length > 0 && (
                 <div className="mt-3">
-                    <b className="text-[12px] font-semibold">{t('dcScenTitle')}</b>
+                    <b className="text-[12px] font-semibold">{t(pct ? 'dcOwnTitle' : 'dcScenTitle')}</b>
                     {scen.map((r, i) => (
                         <p key={i} className="mt-1 break-words font-mono text-[12px] text-ink-2">
-                            {fill(t('dcScenLine'), { scenario: r.scenario === 'bear' ? t('dcCaseBear') : r.scenario === 'bull' ? t('dcCaseBull') : humanise(r.scenario),
+                            {fill(t('dcScenLine'), { scenario: r.scenario === 'bear' ? t(pct ? 'dcOwnLow' : 'dcCaseBear') : r.scenario === 'bull' ? t(pct ? 'dcOwnHigh' : 'dcCaseBull') : humanise(r.scenario),
                                                      run: runNo(r.run), growth: r.growth, margin: r.margin, terminal: r.terminal })}
                             {r.other && `; ${r.other}`}
                         </p>
@@ -240,7 +248,7 @@ export function DecidedSection({ q, d, price }: { q: QwenReport & { verdict?: st
                 {facts.map((f) => (
                     <React.Fragment key={f.run}>
                         {(f.bear != null || f.base != null || f.bull != null) && (
-                            <p className="font-mono text-[12px] text-ink-2">{fill(t('dcRunValues'), { run: runNo(f.run), bear: money(f.bear), base: money(f.base), bull: money(f.bull) })}</p>
+                            <p className="font-mono text-[12px] text-ink-2">{fill(t(pct ? 'dcPctRunValues' : 'dcRunValues'), { run: runNo(f.run), bear: money(f.bear), base: money(f.base), bull: money(f.bull) })}</p>
                         )}
                         {f.tvShare != null && <p className="font-mono text-[12px] text-ink-2">{fill(t('dcTvShare'), { run: runNo(f.run), share: pct1(f.tvShare) })}</p>}
                         {f.kept != null && <p className="font-mono text-[12px] text-ink-2">{fill(t('dcPrior'), { run: runNo(f.run), kept: f.kept, dropped: f.dropped ?? 0 })}</p>}

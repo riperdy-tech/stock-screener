@@ -179,8 +179,12 @@ export function EnglishHelpBody() {
 
                 <SubHeading>The AI analyst&apos;s value and range</SubHeading>
                 <p>
-                    Where code can compute a value from the AI analyst&apos;s choices, the stock page shows a bear, base and bull value
-                    against today&apos;s price. A value far from the price is labelled, because the inputs may be wrong: read
+                    Where code can compute a value from the AI analyst&apos;s choices, the stock page shows three values against
+                    today&apos;s price: the value on the forecast itself (the middle), and a 25th and a 75th percentile. Code
+                    gets the percentiles by applying to the forecast what happened to several hundred similar companies in the
+                    past: a quarter of those cases end below the low value and a quarter above the high one. From the same cases
+                    comes the chance that the value is above the price. BUY needs a return at least 4 points a year above the
+                    required return and a chance of 65% or more; AVOID means the value is not above the price. A value far from the price is labelled, because the inputs may be wrong: read
                     the analysis first. Some companies cannot be valued yet, and the reason is shown instead of a number.
                     The price shown is the one the screener scored, and it is dated by the trading session it is for.
                 </p>
@@ -386,7 +390,7 @@ export function EnglishHelpBody() {
                     fallback. For each name on the screener&apos;s list it reads the company&apos;s SEC filings and writes
                     claims by topic, such as business model, financial health, competitive position, growth and risks. Code
                     checks each claim against the filing text, and the stock page shows how many claims were confirmed. Where
-                    the filings are complete enough, code computes a bear, base and bull value from the AI analyst&apos;s choices, but
+                    the filings are complete enough, code computes a middle value with a 25th and 75th percentile from the AI analyst&apos;s choices, but
                     only when two runs of the AI analyst agree; otherwise no value is shown and the reason is given. A value far from
                     the price is labelled: read the analysis before the number. The AI analyst&apos;s analysis is research material,
                     not a call to buy or sell, and it has not been graded on returns. A name can also be requested on the
