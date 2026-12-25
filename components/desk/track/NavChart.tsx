@@ -30,7 +30,7 @@ export interface SeriesToggle { key: string; label: string; color: string; width
 /** Benchmarks beyond the three the page compares against sit behind the "+ more" chip. */
 const EXTRA_BENCHES = ['SOXX'];
 
-const BOOK_LABEL = { ai_book: 'trkSerAiBook', equal: 'trkSerControl', mine: 'trkSerMine' } as const;
+const BOOK_LABEL = { ai_book: 'trkSerAiBook', ai_book_limits: 'trkSerAiLimits', equal: 'trkSerControl', mine: 'trkSerMine' } as const;
 
 export function NavChart({ curve, visible, onToggle, commission, costBps, onCostBps, resetDate }: {
     curve: Curve;
