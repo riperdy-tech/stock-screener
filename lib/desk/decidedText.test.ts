@@ -4,7 +4,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import type { DecidedRun, DecidedValuation } from '../data-service';
-import { compactAmount, ffoViews, groupFlags, humanise, inputName, inputRows, inputText, isFinancialRun, lossLine, mergedAdjustments, mergedRisks, oldDefaultsValue, parseFlag, pct1, pctList, riskValue, runSeeds, situationItems, taxLine, withRange, yearsShape } from './decidedText';
+import { compactAmount, countryLine, ffoViews, groupFlags, humanise, inputName, inputRows, inputText, isFinancialRun, lossLine, mergedAdjustments, mergedRisks, oldDefaultsValue, parseFlag, pct1, pctList, riskValue, runSeeds, situationItems, taxLine, withRange, yearsShape } from './decidedText';
 
 const run = (g: number): DecidedRun => ({
     inputs: { rev_growth: [g, 0.05, 0.04, 0.03, 0.02], op_margin: [0.2, 0.19, 0.18, 0.17, 0.16], long_run_op_margin: 0.15, terminal_growth: 0.025, fade_years: 8,
@@ -304,4 +304,13 @@ test('an unknown input key is a row of its own, after the known ones, under its 
     assert.deepEqual(sit.slice(-2).map((i) => (i.kind === 'word' ? [i.name, i.value, i.why] : [i.name, i.text])), [['some new view', 'Steady demand.'], ['some new answer', 'maybe', 'Unsure.']]);
     assert.deepEqual(inputRows({ runs: {} }), []);
     assert.deepEqual(situationItems(undefined), []);
+});
+
+test('countryLine: the points and the places that make most of them; none where the filing gives no places or the charge rounds to nothing', () => {
+    const rows = [{ place: 'United States', share: 0.6, premium: 0, points: 0 }, { place: 'Brazil', share: 0.3, premium: 0.029, points: 0.0087 }, { place: 'Argentina', share: 0.1, premium: 0.093, points: 0.0093 }];
+    assert.deepEqual(countryLine({ rate: { country: { points: 0.018, why: null, basis: 'customers', rows } } }), { points: '1.8', places: 'Argentina 10% × 9.3, Brazil 30% × 2.9', basis: 'customers' });
+    assert.deepEqual(countryLine({ rate: { country: { points: 0, why: 'not_stated', rows: [] } } }), { points: null });
+    assert.equal(countryLine({ rate: { country: { points: 0, why: null, rows: rows.slice(0, 1) } } }), null);
+    assert.equal(countryLine({ rate: {} }), null);
+    assert.equal(countryLine({}), null);
 });

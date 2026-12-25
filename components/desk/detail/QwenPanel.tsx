@@ -9,7 +9,7 @@ import { useLanguage } from '@/components/LanguageContext';
 import { fetchGeminiCReport, type OpusVerdictCode, type QwenReport } from '@/lib/data-service';
 import { fmtMoney } from '@/lib/desk/format';
 import { plainNoValueReason } from '@/lib/desk/qwenText';
-import { pct1 } from '@/lib/desk/decidedText';
+import { countryLine, pct1 } from '@/lib/desk/decidedText';
 import { basedOn } from '@/lib/desk/reportFields';
 import { fill } from '@/lib/desk/text';
 import { OpusChip } from '../rankings/DeskParts';
@@ -55,6 +55,7 @@ export function QwenPanel({ ticker, live }: { ticker: string; live: number | nul
     if (q === undefined) return null;
     if (q === null) return null;   // there is no "none on file" text: the page only mounts it for a name with a row
     const price = live ?? q.price_at_publish ?? null;
+    const country = countryLine(q);
     const upside = q.valued && q.value_base != null && price ? q.value_base / price - 1 : null;
     return (
         <section className="mt-4 border-l-2 border-accent px-4 py-3 text-[13px] leading-relaxed text-ink">
@@ -65,6 +66,11 @@ export function QwenPanel({ ticker, live }: { ticker: string; live: number | nul
             </div>
             {q.verdict_reason && <p className="mt-1 text-[12px] text-ink-2">{q.verdict_reason}</p>}
             {q.ke != null && <p className="font-mono text-[11px] text-ink-3">{fill(t('pgGcKe'), { ke: pct1(q.ke) })}</p>}
+            {country && (
+                <p className="font-mono text-[11px] text-ink-3">
+                    {country.points === null ? t('pgGcCountryNone') : fill(t(country.basis === 'assets' ? 'pgGcCountryAssets' : country.basis === 'work_done' ? 'pgGcCountryWork' : 'pgGcCountry'), { p: country.points, places: country.places })}
+                </p>
+            )}
             {basedOn(q) && <p className="font-mono text-[11px] text-ink-3">{fill(t('pgGcBasedOn'), basedOn(q)!)}</p>}
             {q.pending_offer?.claim && (
                 <p className="mt-1 text-[12px] text-warn">{fill(t('pgGcOffer'), { date: q.pending_offer.date ?? DASH, claim: q.pending_offer.claim })}</p>

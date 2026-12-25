@@ -524,6 +524,9 @@ export interface QwenReport {
     authority: string;
     /** The decided valuation (rs2-local tools/site/decided_value.py): present only for a name valued by it; then `valuation` is null. */
     decided?: DecidedValuation | null;
+    /** The required return's parts; `country`: the points a year for the countries its sales come from (rs2-local qwen_c/value/country.py), or why there are none. */
+    rate?: { country?: { points?: number | null; why?: string | null; basis?: string | null; period?: string | null;
+                         rows?: { place: string; share: number; premium: number; points: number }[] } | null } | null;
     /** A statutory tax-rate fallback: the value at a second rate. `value_alt` is per quoted share. */
     tax_range?: { label?: string; rate?: number | null; rate_alt?: number | null; value_alt?: { bear?: number; base?: number; bull?: number } | null; status_alt?: string | null } | null;
     /** Why a thin profit record is thin (rs2-local tools/site/why_losses.py); `label` is null when it could not be explained. */

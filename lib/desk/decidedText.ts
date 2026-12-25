@@ -174,6 +174,17 @@ export function taxLine(q: Pick<QwenReport, 'tax_range' | 'value_base'>): { rate
     return { rate: pct1(tr.rate), value: fmtMoney(q.value_base), rateAlt: pct1(tr.rate_alt), valueAlt: fmtMoney(tr.value_alt.base) };
 }
 
+/** What the required return holds for the countries the sales come from: its points and the places that make most of it; `points` null where the filing gave no places
+ *  (no charge then). Null without the figure (a report made before it) and where the charge rounds to nothing. */
+export function countryLine(q: Pick<QwenReport, 'rate'>): { points: string; places: string; basis: string | null } | { points: null } | null {
+    const c = q.rate?.country;
+    if (!c) return null;
+    if (c.why) return { points: null };
+    if (!isNum(c.points) || c.points < 0.0005) return null;
+    const rows = (c.rows ?? []).filter((r) => r.points > 0).sort((a, b) => b.points - a.points).slice(0, 4);
+    return { points: (c.points * 100).toFixed(1), places: rows.map((r) => `${r.place} ${fmtPct(r.share, 0)} × ${(r.premium * 100).toFixed(1)}`).join(', '), basis: c.basis ?? null };
+}
+
 /** The "why the profit record is thin" line: the label and its explanation; null when the row has none (or the AI could not explain it). */
 export function lossLine(q: Pick<QwenReport, 'loss_record'>): { label: string; explanation: string } | null {
     const lr = q.loss_record;
