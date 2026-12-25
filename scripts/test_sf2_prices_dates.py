@@ -122,6 +122,23 @@ def test_a_batch_on_the_right_session_is_written_with_its_stamp(tmp_path, monkey
         "the request must carry explicit dates, not period='5d'"
 
 
+def test_delisted_names_without_a_price_do_not_stop_the_nights_close(tmp_path, monkeypatch):
+    """15 of 100 names left the exchange a month ago and return nothing: every name still listed is priced, so the close is written.
+    The same 15 missing while still listed stop it, and so does a listing feed that has said nothing for weeks."""
+    now = "2026-11-11T01:36:00"
+
+    def run(gone_since, others="2026-11-11"):
+        rows = _rows()
+        for i, r in enumerate(rows):
+            r["last_listed"] = gone_since if i < 15 else others
+        bars = {k: v for k, v in _bars(rows, "2026-11-10").items() if k not in {r["symbol"] for r in rows[:15]}}
+        path, before, code, _ = _run(tmp_path, monkeypatch, rows, bars, now)
+        return code, path.read_bytes() != before
+    assert run("2026-10-01") == (None, True)
+    assert run("2026-11-11") == (3, False)
+    assert run("2026-10-01", others="2026-10-20") == (3, False)
+
+
 def test_a_straggler_keeps_its_stored_price_and_a_marker(tmp_path, monkeypatch):
     rows = _rows()
     old = {r["symbol"] for r in rows[:5]}

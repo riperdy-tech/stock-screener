@@ -14,9 +14,9 @@ Two call sites:
     RS2 review all see the actual closing prices
 
 ATOMIC BY DESIGN: cross-sectional percentile ranks only distort when price
-timestamps MIX, so this either overlays >= MIN_COVERAGE of the universe or
-changes nothing at all. A partial overlay is worse than a stale-but-consistent
-snapshot and never happens.
+timestamps MIX, so this either overlays >= MIN_COVERAGE of the names still listed
+(tradability.days_unlisted; a delisted name can have no price) or changes nothing at all.
+A partial overlay is worse than a stale-but-consistent snapshot and never happens.
 
 DATED, NOT "LAST BAR": each name's close is read with its bar date. The session this run
 is for is the last COMPLETED New York session at run time, taken from a reference series
@@ -54,6 +54,8 @@ import sys
 import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+
+import tradability
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -274,8 +276,13 @@ def main():
     bars = fetch_bars(symbols, (d_session - timedelta(days=ADV_WINDOW_DAYS)).isoformat(),
                       (d_session + timedelta(days=1)).isoformat(), volumes=vols)
     live = {s: b[-1][1] for s, b in bars.items()}
-    coverage = len(live) / len(symbols) if symbols else 0
-    print(f"live prices: {len(live)} / {len(symbols)} ({coverage:.1%})")
+    # Delisted names stay in the file for good, so a share of ALL names falls a little with every delisting: on 2026-12-25 it
+    # reached 89.7% with nothing wrong and the night's close was never written. When the listing feed itself has stopped, no
+    # name counts as listed and the run is refused.
+    listed = {r["symbol"] for r in rows if isinstance(r, dict) and r.get("symbol")
+              and (tradability.days_unlisted(r, today) or 0) <= tradability.DEFAULT_GRACE_DAYS}
+    coverage = len(listed & live.keys()) / len(listed) if listed else 0
+    print(f"live prices: {len(live)} / {len(symbols)}; of the {len(listed)} still listed {coverage:.1%}")
 
     if coverage < MIN_COVERAGE:
         # A partial overlay would mix price timestamps across the cross-section
