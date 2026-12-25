@@ -32,6 +32,8 @@ export const BOOKS: { key: string; color: string; width: number; dash?: string }
     // Strong solid lines for the two books; labels come from i18n (see NavChart).
     // ai_book (operator 2026-11-27): every stock the AI analyst rates BUY, equal weight.
     { key: 'ai_book', color: 'var(--pos)', width: 2.4 },
+    // ai_book_limits (operator 2026-12-25): the same BUY list under the limits set for real money; paper only.
+    { key: 'ai_book_limits', color: 'var(--pos)', width: 1.8, dash: '6 3' },
     { key: 'equal', color: 'var(--accent)', width: 2 },
     // Operator 2026-11-30: the old AI book (rn_depth) and Equal + risk dial (equal_dial) are no longer drawn.
     { key: 'mine', color: 'var(--ink-3)', width: 1.6, dash: '12 3' },

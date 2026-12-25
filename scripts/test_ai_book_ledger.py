@@ -168,3 +168,37 @@ def test_one_share_class_for_each_company():
     assert pick(m={}) == pick(m=None) == {"TESTA", "TESTB", "TESTE"}                       # no map: every ticker is its own company
     r["tickers"]["TESTB"]["verdict"] = "WATCH"
     assert pick("TESTB") == {"TESTA", "TESTE"}
+
+
+# ---- the AI book under the limits set for real money (operator 2026-12-25), paper only ----------------------------------------------------
+
+def _limits(rows):
+    """rows: {ticker: (chance, sector, industry, family, market value, daily value)}"""
+    read_tk = {t: {"verdict": "BUY", "chance_above_price": r[0], "alpha_pts": 10.0, "family": r[3]} for t, r in rows.items()}
+    stocks = {t: {"sector": r[1], "industry": r[2], "marketCap": r[4], "metrics": {"adv_20d_usd": r[5]}} for t, r in rows.items()}
+    return tp.limits_targets({t: 1.0 for t in rows}, read_tk, stocks)
+
+
+def test_the_limits_take_the_best_ranked_names_while_their_sector_and_cluster_have_room():
+    big = (1e9, 5e6)
+    rows = {f"P{i}": (0.90 - i / 100, "Financial Services", "Insurance - Reinsurance" if i % 2 else "Insurance - Property & Casualty", "financial", *big) for i in range(3)}
+    rows |= {f"L{i}": (0.86 - i / 100, "Financial Services", "Credit Services", "financial", *big) for i in range(3)}
+    rows |= {f"N{i}": (0.80 - i / 100, "Financial Services", "Credit Services", "operating", *big) for i in range(4)}
+    rows |= {f"T{i}": (0.70 - i / 1000, f"Sector {i // 6}", "x", "operating", *big) for i in range(30)}
+    got, left = _limits(rows)
+    assert len(got) == 25 and set(got.values()) == {4.0}
+    assert {"P0", "P1", "L0", "L1", "N0", "N1"} <= set(got) and left["P2"] == "property insurers" and left["L2"] == "consumer lenders" and left["N2"] == "Financial Services"
+    assert "T18" in got and left["T19"] == "rank"
+
+
+def test_the_limits_leave_out_small_and_thinly_traded_names_and_keep_the_rest_in_cash():
+    ok = ("Technology", "x", "operating")
+    got, left = _limits({"A": (0.7, *ok, 300e6, 2e6), "B": (0.9, *ok, 299e6, 9e6), "C": (0.9, *ok, 9e9, 1.9e6), "D": (0.9, *ok, None, 9e6), "E": (0.9, *ok, 9e9, None)})
+    assert got == {"A": 4.0} and left == {"B": "market value", "C": "trading value", "D": "market value", "E": "trading value"}
+
+
+def test_main_keeps_the_limits_book_beside_the_ai_book_and_no_broker_may_follow_it(tmp_path, monkeypatch):
+    book = _run(tmp_path, monkeypatch, "2026-11-27", read())                      # the names of this fixture have no market value on file: nothing passes
+    assert set(_ai(book)["state"]["holdings"]) == {"TESTA", "TESTE"} and book["ledgers"][tp.LIMITS_LEDGER]["state"]["holdings"] == {}
+    from kis import ledger_policy
+    assert tp.LIMITS_LEDGER not in ledger_policy.KIS_REAL_LEDGERS and ledger_policy.ledger_refusals(tp.LIMITS_LEDGER, "real", {})

@@ -75,6 +75,7 @@ export function PaperBooks({ ledgers, loggedIn }: {
     const { t } = useLanguage();
     const books = ledgers.ledgers ?? {};
     const aiBook = bookStats(books.ai_book);     // operator 2026-11-27: every BUY stock, equal weight; absent until its first run
+    const limits = bookStats(books.ai_book_limits);   // operator 2026-12-25: the AI book under the limits set for real money, paper only; absent until its first run
     const control = bookStats(books.equal);
     const mine = bookStats(books.mine);
     const v4 = bookStats(books.rn_v4);           // engine v2.1, paper-only, experimental and unpromoted (failed gate 2b); absent until its first run
@@ -87,6 +88,11 @@ export function PaperBooks({ ledgers, loggedIn }: {
                 {aiBook && (
                     <Column title={t('trkAiBookTitle')} note={t('trkAiBookNote')} since={bookStart(books.ai_book)}>
                         <StatGrid s={aiBook} />
+                    </Column>
+                )}
+                {limits && (
+                    <Column title={t('trkAiLimitsTitle')} note={t('trkAiLimitsNote')} since={bookStart(books.ai_book_limits)}>
+                        <StatGrid s={limits} />
                     </Column>
                 )}
                 {v4 && (

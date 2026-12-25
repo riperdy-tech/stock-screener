@@ -9,6 +9,7 @@ record what happens. Live books:
   rn_depth — equal-weight basket of research_now/watchlist names carrying an
              "undervalued" RS2 depth verdict (depth_overlay.json). The AI book.
   ai_book  — equal-weight basket of every stock the AI analyst's filings read gives BUY
+  ai_book_limits — the AI book under the limits set for real money (operator 2026-12-25); paper only
              (gemini_c_overlay.json), whether or not it is on the screener list today.
              It changes when a verdict changes. Started 2026-11-27 (operator). Paper only.
   mine     — the user's actual holdings (public/data/my_portfolio.json, written
@@ -237,6 +238,45 @@ def ai_book_targets(read: dict, held=frozenset(), cik=None) -> dict:
         return {}
     weight = 100.0 / max(len(names), MIN_EQUAL_NAMES)
     return {t: weight for t in names}
+
+
+# The limits any real money that follows the AI book would be held to (operator 2026-12-25), tracked on paper first. Nothing here trades: the ledger is on no
+# real-money list (kis/ledger_policy.py).
+LIMITS_LEDGER = "ai_book_limits"
+LIMIT_NAMES, LIMIT_SECTOR, LIMIT_CLUSTER = 25, 6, 2       # positions of 4% each (24% a sector, 8% a cluster); what the rules leave empty stays in cash
+LIMIT_MARKET_CAP, LIMIT_DAILY_VALUE = 300e6, 2e6          # USD: market value, and the 20-session average value traded in a day
+
+
+def limit_cluster(rec: dict, read_row: dict):
+    """The group one bad event hits together, or None: property, casualty and catastrophe insurers, shipping, and lenders to consumers (credit services
+    valued as a balance-sheet business; payment networks and card makers are not)."""
+    industry = rec.get("industry") or ""
+    if industry in ("Insurance - Property & Casualty", "Insurance - Reinsurance"):
+        return "property insurers"
+    if industry == "Marine Shipping":
+        return "shipping"
+    return "consumer lenders" if industry == "Credit Services" and (read_row or {}).get("family") == "financial" else None
+
+
+def limits_targets(targets: dict, read_tk: dict, stocks: dict) -> tuple:
+    """({ticker: weight_pct}, {ticker left out: why}) of the AI book's own targets under the limits: ranked by the chance that the value is above the price, then
+    by the expected return; a name is taken while its sector and its cluster have room. A size or a trading value that is not known does not pass."""
+    rank = lambda t: (-(read_tk[t].get("chance_above_price") or 0.0), -(read_tk[t].get("alpha_pts") or 0.0), t)      # noqa: E731
+    taken, left, count = [], {}, collections.Counter()
+    for t in sorted(targets, key=rank):
+        rec = stocks.get(t) or {}
+        groups = [(rec.get("sector") or "unknown", LIMIT_SECTOR), (limit_cluster(rec, read_tk[t]), LIMIT_CLUSTER)]
+        full = next((g for g, most in groups if g and count[g] >= most), None)
+        if (rec.get("marketCap") or 0) < LIMIT_MARKET_CAP:
+            left[t] = "market value"
+        elif ((rec.get("metrics") or {}).get("adv_20d_usd") or 0) < LIMIT_DAILY_VALUE:
+            left[t] = "trading value"
+        elif full or len(taken) >= LIMIT_NAMES:
+            left[t] = full or "rank"
+        else:
+            taken.append(t)
+            count.update(g for g, _ in groups if g)
+    return {t: 100.0 / LIMIT_NAMES for t in taken}, left
 
 
 def depth_targets(factor: dict, depth: dict) -> dict:
@@ -1400,7 +1440,7 @@ def main():
     # are NO LONGER computed or seeded on new books. Pre-existing books keep their frozen
     # history (setdefault never removes). The live books are `equal` + `rn_depth`.
     # code_book / qwen_book (the monthly formation books) stopped 2026-11-27 (operator): history kept, no longer advanced.
-    for _k in ("rn_depth", "rn_gemini", "rn_opus", "rn_opus_watch", "ai_book", "rn_v4", "rn_v4_low", "rn_v4_abs", DIAL_LEDGER):
+    for _k in ("rn_depth", "rn_gemini", "rn_opus", "rn_opus_watch", "ai_book", LIMITS_LEDGER, "rn_v4", "rn_v4_low", "rn_v4_abs", DIAL_LEDGER):
         book["ledgers"].setdefault(_k, empty_ledger())  # add to pre-existing books
     book["ledgers"].pop("mine", None)  # mine is per-user now (user_mine_ledgers)
     book.setdefault("config", {})["benchmarks"] = BENCHMARKS
@@ -1609,6 +1649,19 @@ def main():
             print(f"  · ai_book: {len(ai_targets)} BUY name(s) of {len(read_tk)} read"
                   + (f"; not entered while under review: {waiting}" if waiting else ""), file=sys.stderr)
 
+        # ── ai_book_limits: the same BUY list under the limits set for real money, PAPER ONLY (operator 2026-12-25) ──
+        if as_of >= AI_BOOK_START:
+            led = ledgers[LIMITS_LEDGER]
+            held_l = led["state"]["holdings"]
+            wanted = ai_book_targets(read_raw, held=frozenset(held_l), cik=(load_json(CIK_MAP_JSON, {}) or {}).get("map"))
+            targets_l, left = limits_targets(wanted, read_tk, {s["symbol"]: s for s in stocks if isinstance(s, dict) and s.get("symbol")})
+            nav_l, stale_l = run_or_hold(LIMITS_LEDGER, targets_l, "rank", unknown={t for t in held_l if t not in read_tk},
+                                         source_ok=bool(read_tk), why="gemini_c_overlay.json missing or empty")
+            rows = led["nav_series"]
+            finalize_ledger(led, nav_l, stale_l, benches, as_of, rows[0]["date"] if rows else as_of)
+            backfill_benches(led)
+            print(f"  · {LIMITS_LEDGER}: {len(targets_l)} of {len(wanted)} BUY name(s); left out: {left}", file=sys.stderr)
+
         # ── plan3 · bold (momentum sleeve): RETIRED 2026-08-27 ──────────────────
         # No longer computed. run_plan3_ledger + the kill-switch machinery stay defined
         # (still exercised by test_plan3_guards.py); main() simply no longer advances the
@@ -1653,7 +1706,7 @@ def main():
 
     print(f"Paper ledgers @ {as_of}{' (--mine-only)' if args.mine_only else ''}:")
     if not args.mine_only:
-        for name in ("equal", DIAL_LEDGER, "rn_depth", "rn_gemini", "rn_opus", "rn_opus_watch", "ai_book", "rn_v4", "rn_v4_low", "rn_v4_abs"):
+        for name in ("equal", DIAL_LEDGER, "rn_depth", "rn_gemini", "rn_opus", "rn_opus_watch", "ai_book", LIMITS_LEDGER, "rn_v4", "rn_v4_low", "rn_v4_abs"):
             if not ledgers.get(name, {}).get("nav_series"):
                 continue
             s = ledgers[name]["summary"]
