@@ -43,12 +43,12 @@ def test_targets_are_the_buy_names_with_no_screener_gate():
     assert tp.ai_book_targets({}) == {} and tp.ai_book_targets(None) == {} and tp.ai_book_targets({"tickers": {}}) == {}
 
 
-def _run(tmp_path, monkeypatch, session, overlay, seed=None, start="2026-11-27"):
+def _run(tmp_path, monkeypatch, session, overlay, seed=None, start="2026-11-27", stocks=None):
     monkeypatch.setattr(tp, "AI_BOOK_START", start)
     d = tmp_path / "data"
     d.mkdir(parents=True, exist_ok=True)
     sp = d / "stocks.json"
-    sp.write_text(json.dumps([{"symbol": t, "price": 10.0, "Last_Updated": f"{session} 18:00"} for t in NAMES]), encoding="utf-8")
+    sp.write_text(json.dumps(stocks or [{"symbol": t, "price": 10.0, "Last_Updated": f"{session} 18:00"} for t in NAMES]), encoding="utf-8")
     factor = {"generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "scored_count": len(ON_LIST),
               "tickers": {t: {"fct_rank": i + 1, "fct_band": "research_now", "fct_veto": None, "fct_llm_veto": None} for i, t in enumerate(ON_LIST)}}
     (d / "factor_scores.json").write_text(json.dumps(factor), encoding="utf-8")
@@ -202,3 +202,13 @@ def test_main_keeps_the_limits_book_beside_the_ai_book_and_no_broker_may_follow_
     assert set(_ai(book)["state"]["holdings"]) == {"TESTA", "TESTE"} and book["ledgers"][tp.LIMITS_LEDGER]["state"]["holdings"] == {}
     from kis import ledger_policy
     assert tp.LIMITS_LEDGER not in ledger_policy.KIS_REAL_LEDGERS and ledger_policy.ledger_refusals(tp.LIMITS_LEDGER, "real", {})
+
+
+def test_a_scan_on_the_day_after_the_session_is_no_alarm_while_the_price_stamp_names_that_session(tmp_path, monkeypatch):
+    def alarms(name, stamped_at):
+        rows = [{"symbol": t, "price": 10.0, "Last_Updated": "2026-12-25 15:36"} for t in NAMES]      # a market holiday
+        rows[0]["_meta"] = {"price_asof": "2026-12-24", "price_refresh_at": stamped_at}
+        book = _run(tmp_path / name, monkeypatch, "2026-12-24", read(), stocks=rows)
+        return [a["kind"] for a in book.get("alerts", []) if a["kind"] == "snapshot_ahead"]
+    assert alarms("closes", "2026-12-25T15:57:10Z") == []
+    assert alarms("fetched_after_the_stamp", "2026-12-25T15:00:00Z") == ["snapshot_ahead"]

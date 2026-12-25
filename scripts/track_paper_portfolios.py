@@ -1423,7 +1423,9 @@ def main():
         behind = sum(1 for d in asof_map.values() if d < snapshot_date)
         print(f"  · price snapshot {snapshot_date}: {behind}/{len(asof_map)} ticker(s) "
               f"carry an older mark and are untradable this run", file=sys.stderr)
-        if snapshot_date > as_of:
+        # The scan's calendar day may follow the session (a market holiday, or a run on the next day): the marks are still that
+        # session's closes when the price stamp says so. Only a date given by hand can be older than the marks.
+        if snapshot_date > as_of and price_session(stocks)[0] != as_of:
             print(f"  ! price snapshot {snapshot_date} is AHEAD of as_of {as_of} — "
                   f"marks postdate the ledger date", file=sys.stderr)
             alerts.append({"date": as_of, "severity": "error", "scope": "prices",
@@ -1678,10 +1680,11 @@ def main():
         # ones kept for the site banner. Cleared entries older than the window so a
         # one-off stale day stops showing once it recovers.
         # snapshot_ahead alerts dated before 2026-11-07 were false: fetch_data.py stamped Last_Updated in the
-        # self-hosted runner's local time (KST), a day ahead of the UTC as_of. The stamp is UTC from then on.
+        # self-hosted runner's local time (KST), a day ahead of the UTC as_of. The stamp is UTC from then on. Those up to
+        # 2026-12-24 were false too: the scan ran on the day after the session its prices are the closes of.
         prior = [a for a in (book.get("alerts") or [])
                  if a.get("date") != as_of
-                 and not (a.get("kind") == "snapshot_ahead" and a["date"] < "2026-11-07")
+                 and not (a.get("kind") == "snapshot_ahead" and a["date"] <= "2026-12-24")
                  and (date.fromisoformat(as_of) - date.fromisoformat(a["date"])).days <= ALERT_RETENTION_DAYS]
         book["alerts"] = prior + alerts
 
