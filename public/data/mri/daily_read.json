@@ -1,41 +1,49 @@
 {
   "schema": "mri.daily_read.v1",
-  "as_of": "2026-12-23",
-  "built_at": "2026-12-23T21:34:45Z",
+  "as_of": "2026-12-24",
+  "built_at": "2026-12-24T21:34:49Z",
   "status": "fresh",
   "changes": "additive artifact; it explains and moves no number; no score, anchor, table or other output reads it or is changed by it",
-  "summary": "News read (2026-12-23): Prices show a broad rally (SPY +6.7% in 5 sessions) led by communication services and technology, with staples lagging the index by 8.6 points over 21 sessions and 2-year and 10-year yields both up 18 basis points in 5 sessions. The news items cover chip export controls, Iran and oil, and housing, but none explains the staples weakness or the size of the rally, and the one item on the 'turnaround' (N49) has only a title. Prices say: sector_led:consumer_staples.",
+  "summary": "News read (2026-12-24): Prices are calm, with the index up 2.9% over 5 sessions and no price driver flagged, and the news items do not name a single cause. The items point to a mix of the U.S.-China trade truce extension, the AI chip export bill that weighed on chip stocks, and a hot inflation reading, but none ties directly to the move. Prices say: none.",
   "read": {
     "driver": "unclear",
-    "why": "Prices show a broad rally (SPY +6.7% in 5 sessions) led by communication services and technology, with staples lagging the index by 8.6 points over 21 sessions and 2-year and 10-year yields both up 18 basis points in 5 sessions. The news items cover chip export controls, Iran and oil, and housing, but none explains the staples weakness or the size of the rally, and the one item on the 'turnaround' (N49) has only a title.",
-    "changed_since_previous": "The rally and the rise in yields have both extended (SPY +6.7% vs +5.8% in 5 sessions, 10-year yield at 5.02%), and the new items add only a Trump comment of 'no immediate plan' for new Iran action (N58) and the Cramer turnaround item (N49), neither of which explains the move.",
+    "why": "Prices are calm, with the index up 2.9% over 5 sessions and no price driver flagged, and the news items do not name a single cause. The items point to a mix of the U.S.-China trade truce extension, the AI chip export bill that weighed on chip stocks, and a hot inflation reading, but none ties directly to the move.",
+    "changed_since_previous": "The 5-session index gain slowed to +2.9% from +6.7% and the 5-session yield rise shrank to 3-4 basis points from 18, while the trade truce extension was reported (N19, N37).",
     "exposed": [
       {
-        "what": "Chip makers and AI hardware companies",
+        "what": "Semiconductor and AI hardware companies",
         "direction": "hurt",
-        "reason": "Congress passed AI chip export restrictions and chip stocks fell on the news"
+        "reason": "the AI chip export bill tightens controls and risks a Chinese rare earth response"
       },
       {
-        "what": "Oil producers and energy companies",
+        "what": "Homebuilders and housing-linked companies",
+        "direction": "hurt",
+        "reason": "new home sales fell to their lowest level since 2022 on high costs"
+      },
+      {
+        "what": "Companies exposed to U.S.-China trade",
         "direction": "helped",
-        "reason": "Brent rose to $94 amid the Iran and Hormuz headlines"
+        "reason": "the trade truce was extended by six months"
       },
       {
-        "what": "Homebuilders and housing-related companies",
+        "what": "Rate-sensitive companies",
         "direction": "hurt",
-        "reason": "new-home purchase applications fell 11% in November while long-term yields are above 5%"
-      },
-      {
-        "what": "Consumer staples companies",
-        "direction": "hurt",
-        "reason": "they lag the index by 8.6 points, though no news item explains why"
+        "reason": "a hot core inflation reading and higher yields keep borrowing costs elevated"
       }
     ],
     "agrees_with_prices": "partly"
   },
   "quotes": [
     {
-      "item": "N8",
+      "item": "N19",
+      "text": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+      "source": "cnbc_tech",
+      "source_url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+      "published_at": "2026-12-23T22:12:49Z"
+    },
+    {
+      "item": "N11",
       "text": "Chip stocks fall after House passes bill tightening AI export controls",
       "title": "Chip stocks fall after House passes bill tightening AI export controls",
       "source": "cnbc_tech",
@@ -43,41 +51,33 @@
       "published_at": "2026-12-22T21:20:19Z"
     },
     {
-      "item": "N7",
-      "text": "Brent Surges to $94 in Pre-Christmas Rally",
-      "title": "Brent Surges to $94 in Pre-Christmas Rally",
-      "source": "oilprice",
-      "source_url": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html",
-      "published_at": "2026-12-22T16:39:00Z"
+      "item": "N1",
+      "text": "Core inflation accelerated to a three-year high",
+      "title": "Core inflation accelerated to a three-year high, Fed\u2019s preferred measure shows",
+      "source": "cnbc_economy",
+      "source_url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "published_at": "2026-12-23T15:16:06Z"
     },
     {
-      "item": "N49",
-      "text": "the catalysts behind Wall Street\u2019s remarkable turnaround",
-      "title": "Jim Cramer breaks down the catalysts behind Wall Street\u2019s remarkable turnaround",
-      "source": "cnbc_tech",
-      "source_url": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
-      "published_at": "2026-12-21T23:25:01Z"
-    },
-    {
-      "item": "N24",
-      "text": "New-home purchase applications dropped 11% in November",
-      "title": "New-home purchase applications dropped 11% in November",
+      "item": "N21",
+      "text": "New home sales tumble to lowest level since 2022",
+      "title": "New home sales tumble to lowest level since 2022 as costs weigh heavily",
       "source": "housingwire",
-      "source_url": "https://www.housingwire.com/articles/mba-new-home-applications-drop/",
-      "published_at": "2026-12-21T14:35:36Z"
+      "source_url": "https://www.housingwire.com/articles/new-home-sales-november-2026-lowest-since-2022/",
+      "published_at": "2026-12-23T18:43:19Z"
     }
   ],
   "quotes_rejected": 0,
   "carried_from": null,
   "prices": {
-    "stress_step": "watch",
-    "driver": "sector_led:consumer_staples",
+    "stress_step": "calm",
+    "driver": "none",
     "backdrop": "sector_led:information_technology"
   },
   "agree": null,
   "model": "claude-sonnet-5-5",
   "prompt_version": 1,
-  "items_offered": 136,
+  "items_offered": 152,
   "detail": "claude: SUCCESS",
   "reasons": []
 }
