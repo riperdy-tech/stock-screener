@@ -172,11 +172,11 @@ def test_one_share_class_for_each_company():
 
 # ---- the AI book under the limits set for real money (operator 2026-12-25), paper only ----------------------------------------------------
 
-def _limits(rows):
+def _limits(rows, held=frozenset()):
     """rows: {ticker: (chance, sector, industry, family, market value, daily value)}"""
     read_tk = {t: {"verdict": "BUY", "chance_above_price": r[0], "alpha_pts": 10.0, "family": r[3]} for t, r in rows.items()}
     stocks = {t: {"sector": r[1], "industry": r[2], "marketCap": r[4], "metrics": {"adv_20d_usd": r[5]}} for t, r in rows.items()}
-    return tp.limits_targets({t: 1.0 for t in rows}, read_tk, stocks)
+    return tp.limits_targets({t: 1.0 for t in rows}, read_tk, stocks, held)
 
 
 def test_the_limits_take_the_best_ranked_names_while_their_sector_and_cluster_have_room():
@@ -195,6 +195,19 @@ def test_the_limits_leave_out_small_and_thinly_traded_names_and_keep_the_rest_in
     ok = ("Technology", "x", "operating")
     got, left = _limits({"A": (0.7, *ok, 300e6, 2e6), "B": (0.9, *ok, 299e6, 9e6), "C": (0.9, *ok, 9e9, 1.9e6), "D": (0.9, *ok, None, 9e6), "E": (0.9, *ok, 9e9, None)})
     assert got == {"A": 4.0} and left == {"B": "market value", "C": "trading value", "D": "market value", "E": "trading value"}
+
+
+def test_a_held_name_stays_on_the_lower_trading_value_and_a_new_one_needs_the_full_one():
+    ok = ("Technology", "x", "operating", 1e9)
+    rows = {"A": (0.9, *ok, 1.6e6), "B": (0.8, *ok, 1.6e6), "C": (0.7, *ok, 1.4e6)}
+    got, left = _limits(rows, held=frozenset({"A", "C"}))
+    assert set(got) == {"A"} and left == {"B": "trading value", "C": "trading value"}
+
+
+def test_a_lease_to_own_company_counts_with_the_consumer_lenders():
+    say = lambda text: tp.limit_cluster({"industry": "Rental & Leasing Services", "description": text}, {"family": "operating"})      # noqa: E731
+    assert say("A point-of-sale lease-to-own provider.") == say("It rents furniture, rent to own.") == "consumer lenders"
+    assert say("It leases aircraft to airlines.") is None and tp.limit_cluster({"industry": "Rental & Leasing Services"}, {}) is None
 
 
 def test_main_keeps_the_limits_book_beside_the_ai_book_and_no_broker_may_follow_it(tmp_path, monkeypatch):

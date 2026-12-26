@@ -49,6 +49,7 @@ import copy
 import json
 import math
 import os
+import re
 import sys
 import time
 from datetime import date, datetime, timezone
@@ -245,22 +246,28 @@ def ai_book_targets(read: dict, held=frozenset(), cik=None) -> dict:
 LIMITS_LEDGER = "ai_book_limits"
 LIMIT_NAMES, LIMIT_SECTOR, LIMIT_CLUSTER = 25, 6, 2       # positions of 4% each (24% a sector, 8% a cluster); what the rules leave empty stays in cash
 LIMIT_MARKET_CAP, LIMIT_DAILY_VALUE = 300e6, 2e6          # USD: market value, and the 20-session average value traded in a day
+LIMIT_DAILY_VALUE_HELD = 1.5e6                            # operator 2026-12-26: a name held stays while it trades this much; below it on two sessions in a row it is sold
+LEASE_TO_OWN = re.compile(r"\b(lease|rent)[- ]to[- ]own\b", re.I)
 
 
 def limit_cluster(rec: dict, read_row: dict):
     """The group one bad event hits together, or None: property, casualty and catastrophe insurers, shipping, and lenders to consumers (credit services
-    valued as a balance-sheet business; payment networks and card makers are not)."""
+    valued as a balance-sheet business; payment networks and card makers are not). A lease-to-own company, by its own description, is a lender to the same
+    customers whatever industry it is filed under (operator 2026-12-26)."""
     industry = rec.get("industry") or ""
     if industry in ("Insurance - Property & Casualty", "Insurance - Reinsurance"):
         return "property insurers"
     if industry == "Marine Shipping":
         return "shipping"
+    if LEASE_TO_OWN.search(rec.get("description") or ""):
+        return "consumer lenders"
     return "consumer lenders" if industry == "Credit Services" and (read_row or {}).get("family") == "financial" else None
 
 
-def limits_targets(targets: dict, read_tk: dict, stocks: dict) -> tuple:
+def limits_targets(targets: dict, read_tk: dict, stocks: dict, held=frozenset()) -> tuple:
     """({ticker: weight_pct}, {ticker left out: why}) of the AI book's own targets under the limits: ranked by the chance that the value is above the price, then
-    by the expected return; a name is taken while its sector and its cluster have room. A size or a trading value that is not known does not pass."""
+    by the expected return; a name is taken while its sector and its cluster have room. A size or a trading value that is not known does not pass. A name in `held`
+    passes on the lower trading value, so that one near the line is not bought and sold in turn."""
     rank = lambda t: (-(read_tk[t].get("chance_above_price") or 0.0), -(read_tk[t].get("alpha_pts") or 0.0), t)      # noqa: E731
     taken, left, count = [], {}, collections.Counter()
     for t in sorted(targets, key=rank):
@@ -269,7 +276,7 @@ def limits_targets(targets: dict, read_tk: dict, stocks: dict) -> tuple:
         full = next((g for g, most in groups if g and count[g] >= most), None)
         if (rec.get("marketCap") or 0) < LIMIT_MARKET_CAP:
             left[t] = "market value"
-        elif ((rec.get("metrics") or {}).get("adv_20d_usd") or 0) < LIMIT_DAILY_VALUE:
+        elif ((rec.get("metrics") or {}).get("adv_20d_usd") or 0) < (LIMIT_DAILY_VALUE_HELD if t in held else LIMIT_DAILY_VALUE):
             left[t] = "trading value"
         elif full or len(taken) >= LIMIT_NAMES:
             left[t] = full or "rank"
@@ -1656,7 +1663,7 @@ def main():
             led = ledgers[LIMITS_LEDGER]
             held_l = led["state"]["holdings"]
             wanted = ai_book_targets(read_raw, held=frozenset(held_l), cik=(load_json(CIK_MAP_JSON, {}) or {}).get("map"))
-            targets_l, left = limits_targets(wanted, read_tk, {s["symbol"]: s for s in stocks if isinstance(s, dict) and s.get("symbol")})
+            targets_l, left = limits_targets(wanted, read_tk, {s["symbol"]: s for s in stocks if isinstance(s, dict) and s.get("symbol")}, frozenset(held_l))
             nav_l, stale_l = run_or_hold(LIMITS_LEDGER, targets_l, "rank", unknown={t for t in held_l if t not in read_tk},
                                          source_ok=bool(read_tk), why="gemini_c_overlay.json missing or empty")
             rows = led["nav_series"]
