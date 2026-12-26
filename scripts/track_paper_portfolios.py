@@ -245,9 +245,23 @@ def ai_book_targets(read: dict, held=frozenset(), cik=None) -> dict:
 # real-money list (kis/ledger_policy.py).
 LIMITS_LEDGER = "ai_book_limits"
 LIMIT_NAMES, LIMIT_SECTOR, LIMIT_CLUSTER = 25, 6, 2       # positions of 4% each (24% a sector, 8% a cluster); what the rules leave empty stays in cash
+LIMIT_PAYMENTS = 3                                        # operator 2026-12-26: payment companies are a sector of their own, 12% at most
 LIMIT_MARKET_CAP, LIMIT_DAILY_VALUE = 300e6, 2e6          # USD: market value, and the 20-session average value traded in a day
 LIMIT_DAILY_VALUE_HELD = 1.5e6                            # operator 2026-12-26: a name held stays while it trades this much; below it on two sessions in a row it is sold
 LEASE_TO_OWN = re.compile(r"\b(lease|rent)[- ]to[- ]own\b", re.I)
+PAYMENTS = re.compile(r"\bpayments?\b", re.I)
+PAYMENT_INDUSTRIES = ("Credit Services", "Software - Infrastructure", "Information Technology Services", "Specialty Business Services")
+
+
+def limit_sector(rec: dict, read_row: dict):
+    """(the sector a name counts in, the most names of it). A company that moves payments or makes the cards, by the opening of its own description, holds no
+    loans or insurance reserves: it shares neither the risk of the banks, insurers and lenders it may be filed beside nor, whole, that of the software
+    companies, so payment companies count together. One valued as a balance-sheet business (it lends) stays in its sector, and so does one its description
+    does not show."""
+    if ((read_row or {}).get("family") != "financial" and rec.get("industry") in PAYMENT_INDUSTRIES
+            and PAYMENTS.search((rec.get("description") or "")[:200])):
+        return "payments", LIMIT_PAYMENTS
+    return rec.get("sector") or "unknown", LIMIT_SECTOR
 
 
 def limit_cluster(rec: dict, read_row: dict):
@@ -272,7 +286,7 @@ def limits_targets(targets: dict, read_tk: dict, stocks: dict, held=frozenset())
     taken, left, count = [], {}, collections.Counter()
     for t in sorted(targets, key=rank):
         rec = stocks.get(t) or {}
-        groups = [(rec.get("sector") or "unknown", LIMIT_SECTOR), (limit_cluster(rec, read_tk[t]), LIMIT_CLUSTER)]
+        groups = [limit_sector(rec, read_tk[t]), (limit_cluster(rec, read_tk[t]), LIMIT_CLUSTER)]
         full = next((g for g, most in groups if g and count[g] >= most), None)
         if (rec.get("marketCap") or 0) < LIMIT_MARKET_CAP:
             left[t] = "market value"

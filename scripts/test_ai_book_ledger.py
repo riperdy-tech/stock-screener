@@ -210,6 +210,21 @@ def test_a_lease_to_own_company_counts_with_the_consumer_lenders():
     assert say("It leases aircraft to airlines.") is None and tp.limit_cluster({"industry": "Rental & Leasing Services"}, {}) is None
 
 
+def test_payment_companies_are_a_sector_of_their_own():
+    where = lambda industry, text, family="operating", sector="Financial Services": tp.limit_sector({"sector": sector, "industry": industry, "description": text}, {"family": family})      # noqa: E731
+    assert where("Credit Services", "It makes payment cards for banks.") == where("Software - Infrastructure", "It processes payments.", sector="Technology") == ("payments", 3)
+    assert where("Credit Services", "It provides payment and lending solutions.", "financial") == ("Financial Services", 6)              # it lends
+    assert where("Insurance Brokers", "It audits medical bills and payment integrity.") == ("Financial Services", 6)
+    assert where("Software - Infrastructure", "It hosts websites. " + "x" * 200 + " It also takes payments.", sector="Technology") == ("Technology", 6)
+    assert tp.limit_sector({"industry": "Credit Services"}, None) == ("unknown", 6)
+    big = (1e9, 5e6)
+    rows = {f"F{i}": (0.9 - i / 100, "Financial Services", "Insurance - Life", "financial", *big) for i in range(7)} | {f"P{i}": (0.8 - i / 100, "Financial Services", "Credit Services", "operating", *big) for i in range(4)}
+    read_tk = {t: {"chance_above_price": r[0], "alpha_pts": 1.0, "family": r[3]} for t, r in rows.items()}
+    stocks = {t: {"sector": r[1], "industry": r[2], "marketCap": r[4], "metrics": {"adv_20d_usd": r[5]}, "description": "A payments company." if t[0] == "P" else ""} for t, r in rows.items()}
+    got, left = tp.limits_targets({t: 1.0 for t in rows}, read_tk, stocks)
+    assert set(got) == {"F0", "F1", "F2", "F3", "F4", "F5", "P0", "P1", "P2"} and left == {"F6": "Financial Services", "P3": "payments"}
+
+
 def test_main_keeps_the_limits_book_beside_the_ai_book_and_no_broker_may_follow_it(tmp_path, monkeypatch):
     book = _run(tmp_path, monkeypatch, "2026-11-27", read())                      # the names of this fixture have no market value on file: nothing passes
     assert set(_ai(book)["state"]["holdings"]) == {"TESTA", "TESTE"} and book["ledgers"][tp.LIMITS_LEDGER]["state"]["holdings"] == {}
