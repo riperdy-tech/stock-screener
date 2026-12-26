@@ -2,10 +2,10 @@
  "count": 343,
  "effort": "medium",
  "fill_complete": true,
- "generated_at": "2026-12-26T20:46:50Z",
+ "generated_at": "2026-12-26T20:47:25Z",
  "list_covered": 159,
  "list_names": 159,
- "model": "gemini-helium-medium",
+ "model": "claude-sonnet-5-6",
  "note": "Gemini reading of SEC filings in the place of the local model; values per share from code using Gemini's choices, where both seeds agree. Paper only, not investment advice.",
  "schema": "gemini_c_site_v1",
  "tickers": {
@@ -4262,42 +4262,68 @@
     "accepted": "2026-11-04T21:04:37.000Z",
     "accepted_utc": "2026-11-05T02:04:37Z",
     "accession": "0001628280-26-070112",
-    "decision_time": "2026-11-26T20:40:51Z",
+    "decision_time": "2026-12-26T20:41:34Z",
     "form": "10-Q",
     "period": "2026-09-30"
    },
    "chance_above_price": null,
-   "claims": 81,
-   "claims_supported": 75,
-   "date": "2026-11-26T20:40:51Z",
+   "claims": 118,
+   "claims_supported": 108,
+   "date": "2026-12-26T20:41:34Z",
    "family": "operating",
    "flags": [
-    "BioCryst completed its acquisition of Astria Therapeutics, Inc. via merger, with cash outflow net of cash acquired of (489,480) (table in thousands), common stock issued of 251,655 (table in thousands), and acquired in-process research and development expense of 697,761 (table in thousands).",
-    "BioCryst entered into the Blackstone Loan Agreement, under which lenders funded $400.0 million in initial secured term loans maturing on the fifth anniversary of the Closing Date.",
-    "BioCryst announced the Birmingham Closure Plan to discontinue its internal discovery programs and close its Discovery Center of Excellence facility in Birmingham, Alabama, expecting approximately $10 million in total cash costs and approximately $30 million to $35 million in annualized cost savings once fully realized."
+    "BioCryst completed its merger with Astria Therapeutics, acquiring the HAE drug candidate navenibart.",
+    "BioCryst entered into the Blackstone Loan Agreement, under which lenders funded secured term loans of $400.0 million.",
+    "BioCryst recorded a GAAP net loss for the first quarter because of a non-cash charge for acquired in-process research and development on navenibart, which was $697,761 (table in thousands) in the nine-month figures."
    ],
    "in_code_book": false,
    "interest_from_filing": {
     "fy0": "2025-12-31",
-    "kd_tagged": 0.5009829484642819,
-    "status": "cannot_tell",
+    "kd_tagged": 0.49052649254775627,
+    "kd_used": 0.49070063218909077,
+    "printed": "78.9",
+    "quote": "Interest expense for the year ended December 31, 2025 was $78.9 million compared to $98.5 million for the year ended December 31, 2024.",
+    "quotes": [
+     {
+      "id": "P3",
+      "quote": "Interest expense for the year ended December 31, 2025 was $78.9 million compared to $98.5 million for the year ended December 31, 2024."
+     },
+     {
+      "id": "P3",
+      "quote": "Interest expense is primarily comprised of non-cash interest expense due to the amortization of interest associated with the royalty financing obligations and interest expense associated with the borrowings under the Pharmakon Loan Agreement (as defined below), including the amortization of the deferred financing costs, associated with the borrowings under the Pharmakon Loan."
+     },
+     {
+      "id": "P6",
+      "quote": "Royalty financing obligation | 421,683 | 465,688"
+     }
+    ],
+    "scale": "millions",
+    "status": "used",
     "tagged_value": 78872000.0,
+    "value": 78900000.0,
     "version": "interest_from_filing.v1 2026-11-18 WO_NC8",
-    "why": "The tagged 2025 interest expense of $78,872,000 ($78.9 million in the 10-K MD&A) combines non-cash interest expense on the company's royalty financing obligations ($465,688 thousand on the December 31, 2025 balance sheet) with interest expense and deferred financing cost amortization on the Pharmakon term loan prior to its October 8, 2025 payoff, and the provided filings do not break out the borrowing-only interest amount."
+    "what": "Interest expense",
+    "why": "The figure is mainly interest on the royalty financing obligations and the Pharmakon loan (including deferred financing cost amortization, not shown separately), while the year-end debt used by code (2,753,000) evidently leaves out the royalty financing obligations (465,688 thousand at December 31, 2025) and reflects the Pharmakon loan having been paid off during 2025."
    },
    "ke": null,
-   "model": "gemini-4-hydrogen-high",
+   "model": "claude-sonnet-5-6",
    "news_count": 2,
    "no_value_reason": "implied borrowing cost outside the allowed range",
    "pending_offer": null,
    "price_at_buy_chance": null,
    "qwen_book": null,
    "rate_band_verdicts": null,
+   "reading": {
+    "date": "2026-12-26T20:41:34Z",
+    "model": "claude-sonnet-5-6 via the Claude Code command line",
+    "reused": false,
+    "run_dir": "cache/m3m_sonnet/runs/BCRX_20261226T204134Z_8f2522eed550_1"
+   },
    "release_truncated": [],
-   "screener_commit": "6e1ae39647d91b93fdd83ac4d160ef14b62b0d6c",
+   "screener_commit": "960e67e6a4a9afd7ab22c6ff2d77289c26bfce81",
    "share_jump": null,
    "share_worth_nothing": null,
-   "source": "on request (method_changed)",
+   "source": "screener list refresh",
    "under_review": null,
    "valued": false,
    "verdict": "NO_CALL",
