@@ -248,6 +248,7 @@ LIMIT_NAMES, LIMIT_SECTOR, LIMIT_CLUSTER = 25, 6, 2       # positions of 4% each
 LIMIT_PAYMENTS = 3                                        # operator 2026-12-26: payment companies are a sector of their own, 12% at most
 LIMIT_MARKET_CAP, LIMIT_DAILY_VALUE = 300e6, 2e6          # USD: market value, and the 20-session average value traded in a day
 LIMIT_MARKET_CAP_HELD, LIMIT_DAILY_VALUE_HELD = 250e6, 1.5e6      # operator 2026-12-26: a name held stays while it is worth and trades this much; below either on two sessions in a row it is sold
+FIRST_READER = "helium"                                   # reads new names as a first screen; its values run about 5% above the standard reader's
 LEASE_TO_OWN = re.compile(r"\b(lease|rent)[- ]to[- ]own\b", re.I)
 PAYMENTS = re.compile(r"\bpayments?\b", re.I)
 PAYMENT_INDUSTRIES = ("Credit Services", "Software - Infrastructure", "Information Technology Services", "Specialty Business Services")
@@ -281,14 +282,17 @@ def limit_cluster(rec: dict, read_row: dict):
 def limits_targets(targets: dict, read_tk: dict, stocks: dict, held=frozenset()) -> tuple:
     """({ticker: weight_pct}, {ticker left out: why}) of the AI book's own targets under the limits: ranked by the chance that the value is above the price, then
     by the expected return; a name is taken while its sector and its cluster have room. A size or a trading value that is not known does not pass. A name in `held`
-    passes on the lower market value and trading value, so that one near a line is not bought and sold in turn."""
+    passes on the lower market value and trading value, so that one near a line is not bought and sold in turn. A BUY that only the screening reader gave
+    (FIRST_READER) does not enter until the standard reader has read it too (operator 2026-12-26)."""
     rank = lambda t: (-(read_tk[t].get("chance_above_price") or 0.0), -(read_tk[t].get("alpha_pts") or 0.0), t)      # noqa: E731
     taken, left, count = [], {}, collections.Counter()
     for t in sorted(targets, key=rank):
         rec = stocks.get(t) or {}
         groups = [limit_sector(rec, read_tk[t]), (limit_cluster(rec, read_tk[t]), LIMIT_CLUSTER)]
         full = next((g for g, most in groups if g and count[g] >= most), None)
-        if (rec.get("marketCap") or 0) < (LIMIT_MARKET_CAP_HELD if t in held else LIMIT_MARKET_CAP):
+        if t not in held and FIRST_READER in (read_tk[t].get("model") or ""):
+            left[t] = "second read"
+        elif (rec.get("marketCap") or 0) < (LIMIT_MARKET_CAP_HELD if t in held else LIMIT_MARKET_CAP):
             left[t] = "market value"
         elif ((rec.get("metrics") or {}).get("adv_20d_usd") or 0) < (LIMIT_DAILY_VALUE_HELD if t in held else LIMIT_DAILY_VALUE):
             left[t] = "trading value"

@@ -211,6 +211,14 @@ def test_a_held_name_stays_on_the_lower_market_value_and_a_new_one_needs_the_ful
     assert set(got) == {"A"} and left == {"B": "market value", "C": "market value", "D": "market value"}
 
 
+def test_a_buy_only_the_screening_reader_gave_waits_for_the_second_read():
+    model = {"A": "gemini-helium-medium", "B": "claude-sonnet-5-6", "C": "gemini-helium-medium", "D": None}
+    read_tk = {t: {"chance_above_price": 0.9, "alpha_pts": 1.0, "family": "operating", "model": m} for t, m in model.items()}
+    stocks = {t: {"sector": "Technology", "industry": "x", "marketCap": 1e9, "metrics": {"adv_20d_usd": 9e6}} for t in model}
+    got, left = tp.limits_targets(dict.fromkeys(model, 1.0), read_tk, stocks, frozenset({"C"}))
+    assert set(got) == {"B", "C", "D"} and left == {"A": "second read"}          # a held name is never sold for its reader
+
+
 def test_a_lease_to_own_company_counts_with_the_consumer_lenders():
     say = lambda text: tp.limit_cluster({"industry": "Rental & Leasing Services", "description": text}, {"family": "operating"})      # noqa: E731
     assert say("A point-of-sale lease-to-own provider.") == say("It rents furniture, rent to own.") == "consumer lenders"
