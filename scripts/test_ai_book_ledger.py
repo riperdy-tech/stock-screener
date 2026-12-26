@@ -204,6 +204,13 @@ def test_a_held_name_stays_on_the_lower_trading_value_and_a_new_one_needs_the_fu
     assert set(got) == {"A"} and left == {"B": "trading value", "C": "trading value"}
 
 
+def test_a_held_name_stays_on_the_lower_market_value_and_a_new_one_needs_the_full_one():
+    ok = ("Technology", "x", "operating")
+    rows = {"A": (0.9, *ok, 250e6, 9e6), "B": (0.8, *ok, 299e6, 9e6), "C": (0.7, *ok, 249e6, 9e6), "D": (0.6, *ok, None, 9e6)}
+    got, left = _limits(rows, held=frozenset({"A", "C", "D"}))
+    assert set(got) == {"A"} and left == {"B": "market value", "C": "market value", "D": "market value"}
+
+
 def test_a_lease_to_own_company_counts_with_the_consumer_lenders():
     say = lambda text: tp.limit_cluster({"industry": "Rental & Leasing Services", "description": text}, {"family": "operating"})      # noqa: E731
     assert say("A point-of-sale lease-to-own provider.") == say("It rents furniture, rent to own.") == "consumer lenders"
