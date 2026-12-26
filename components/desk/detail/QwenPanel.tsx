@@ -79,7 +79,7 @@ export function QwenPanel({ ticker, live }: { ticker: string; live: number | nul
                 <p className="font-mono text-[11px] text-ink-3">{fill(t('pgGcTrunc'), { list: flat(q.release_truncated).join(', ') })}</p>
             )}
             {q.under_review && (
-                <p className="mt-1 text-[12px] text-warn">{fill(t('pgNwReview'), { date: q.under_review.since, why: q.under_review.why })}</p>
+                <p className="mt-1 text-[12px] text-warn">{fill(t(q.under_review.id.startsWith('event:') ? 'pgNwExpected' : 'pgNwReview'), { date: q.under_review.since, why: q.under_review.why })}</p>
             )}
             {(q.news_read?.in_value?.inputs ?? []).length > 0 && (
                 <p className="mt-1 text-[12px] text-warn">
