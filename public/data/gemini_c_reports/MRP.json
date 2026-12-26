@@ -6,23 +6,23 @@
   "accepted": "2026-11-04T21:15:48.000Z",
   "accepted_utc": "2026-11-05T02:15:48Z",
   "accession": "0001193125-26-447297",
-  "decision_time": "2026-11-26T14:19:46Z",
+  "decision_time": "2026-12-26T14:40:00Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
  "chance_above_price": null,
- "claims": 112,
- "claims_supported": 100,
- "date": "2026-11-26T14:19:46Z",
+ "claims": 106,
+ "claims_supported": 105,
+ "date": "2026-12-26T14:40:00Z",
  "family": "real_estate",
  "flags": [
-  "Millrose completed its spin-off from Lennar through a distribution of approximately 80% of its Common Stock, listed on the New York Stock Exchange under MRP, received approximately $5.5 billion in land assets (approximately 87,000 homesites) and approximately $1.0 billion in cash (including $585 million of option cash deposit liabilities), and entered into a Revolving Credit Agreement of up to $1.335 billion.",
-  "Millrose acquired 100% of the outstanding stock of RCH Holdings, Inc., a parent holding company of Rausch, gaining approximately 25,000 homesites for approximately $859 million in cash net of Lennar-funded option deposits and other holdbacks.",
-  "Following a commitment of up to $700 million to support New Home's acquisition of Landsea, Millrose funded $494.5 million in cash at closing to acquire $522.8 million in land assets comprising 4,186 homesites net of $28.3 million in option contract deposits."
+  "The board declared a quarterly cash dividend of $0.80 per share on Class A and Class B common stock, with payment still to come.",
+  "Millrose announced a capital allocation framework that targets debt-to-capitalization of approximately 33% and prioritizes earnings above a $0.80 per share quarterly dividend for share repurchases.",
+  "The board authorized a new $250 million share repurchase program."
  ],
  "in_code_book": false,
  "ke": null,
- "model": "gemini-4-hydrogen-high",
+ "model": "claude-sonnet-5-6",
  "news": [
   {
    "day": "2026-12-24",
@@ -67,255 +67,1219 @@
  "price_at_buy_chance": null,
  "qwen_book": null,
  "rate_band_verdicts": null,
+ "reading": {
+  "date": "2026-12-26T14:40:00Z",
+  "model": "claude-sonnet-5-6 via the Claude Code command line",
+  "reused": false,
+  "run_dir": "cache/m3m_sonnet/runs/MRP_20261226T144000Z_8667f9912344_1"
+ },
  "release_truncated": [
   "0001193125-26-432747"
  ],
- "screener_commit": "6e1ae39647d91b93fdd83ac4d160ef14b62b0d6c",
+ "screener_commit": "960e67e6a4a9afd7ab22c6ff2d77289c26bfce81",
  "share_jump": null,
  "share_worth_nothing": null,
- "source": "on request (method_changed)",
+ "source": "screener list refresh",
  "tasks": {
   "business_model": [
    {
-    "basis": "Stated in the FY 2025 10-K Item 1 (P1), Q3 2026 10-Q MD&A (P4), and Q3 2026 earnings release (P6).",
-    "claim": "Millrose purchases and develops residential land and sells finished homesites to homebuilders and developers through option contracts with predetermined takedown prices and schedules.",
+    "basis": "Stated in the cited items.",
+    "claim": "Millrose buys and develops residential land and sells finished homesites to homebuilders through option contracts with predetermined costs and takedown schedules.",
     "facts": [
      "P1",
-     "P4",
-     "P6"
+     "P4"
     ],
     "quotes": [
-     "Millrose purchases and develops residential land and sells finished homesites to homebuilders by way of option contracts with predetermined costs and takedown schedules.",
-     "Expanded Counterparty Base to 22 Homebuilder and Developer Relationships"
+     "Millrose purchases and develops residential land and sells finished homesites to homebuilders by way of option contracts with predetermined costs and takedown schedules."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the FY 2025 10-K Item 1 (P1), Item 1A (P2), and Item 7 (P3).",
-    "claim": "Under its option contracts, Millrose earns non-refundable option deposits at execution and recurring monthly cash option fees over the contract term while recycling takedown proceeds into new land acquisitions and development.",
+    "basis": "Stated in the cited items.",
+    "claim": "The main revenue source is recurring option fees, which were $209,480 of $211,004 total revenues in the third quarter (table in thousands).",
+    "facts": [
+     "F2",
+     "P1"
+    ],
+    "quotes": [
+     "Our option contracts provide for the payment of recurring cash option fees as compensation for the capital and operational solution delivered by the Millrose platform."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures stated; the link to the lower loan balance is inferred from the balance sheet.",
+    "claim": "Development loan interest is a minor second revenue source, at $1,524 in the third quarter against $8,934 a year earlier (table in thousands).",
+    "facts": [
+     "F2",
+     "F1",
+     "P1"
+    ],
+    "quotes": [
+     "To a lesser extent, we also provide development loans secured by property intended for residential use."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Price formula and recycling are stated; the split between capital return and income is inferred from them.",
+    "claim": "When a homebuilder takes down a homesite, it pays a pre-negotiated price equal to land acquisition cost plus the development budget Millrose funds, and Millrose recycles the proceeds into new land or development.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "As fully developed homesites are taken down by a homebuilder, our net proceeds are then recycled"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited items.",
+    "claim": "Option revenue is driven by Invested Capital, the balance on which monthly option fees are paid, which was $9,245,400 at September quarter-end (table in thousands).",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "Invested Capital is a non-GAAP financial measure that represents the balance on which monthly cash option fees are paid by counterparties."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Yields are stated; their role as a revenue driver follows from the company's run-rate calculation.",
+    "claim": "The yield on invested capital is the other main revenue driver, with a weighted average of 8.5% under the Lennar Master Program Agreement, 10.8% under Other Agreements and 9.3% in total.",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "On a total portfolio basis, the weighted average yield was 9.3% as of September 30, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures stated; the growth relationship follows from the roll-forward table.",
+    "claim": "Invested Capital grows when new funding exceeds takedown proceeds, and in the third quarter funding was $1,260,082 against takedown proceeds of $813,681 (table in thousands).",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Includes acquisitions of homesites under option contracts, net of option earnings deposits, preferred instruments and development loan funding for the three months ended September 30, 2026."
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Stated in the cited items.",
+    "claim": "Lennar is the largest counterparty, with Master Program Agreement Invested Capital of $5,874,229 against $3,371,171 under Other Agreements (table in thousands).",
+    "facts": [
+     "P2",
+     "P4"
+    ],
+    "quotes": [
+     "Lennar is currently our largest counterparty"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the earnings release.",
+    "claim": "The customer base has broadened to 21 counterparties outside Lennar.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "including the continued diversification of its builder base to 21 counterparties outside of Lennar."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K.",
+    "claim": "The company reported one reportable segment in its annual filing, deriving revenue primarily from homesites under option contracts.",
     "facts": [
      "P1",
-     "P2",
      "P3"
     ],
     "quotes": [
-     "Our option contracts provide for the payment of recurring cash option fees as compensation for the capital and operational solution delivered by the Millrose platform.",
-     "The option deposit is non-refundable and becomes fully earned, due, and payable upon execution of the applicable agreement.",
-     "As fully developed homesites are taken down by a homebuilder, our net proceeds are then recycled into either (i) future land acquisitions for homebuilders, subject to new option and development agreements, or (ii) capital funding for development on our existing homesites.",
-     "However, our counterparties are under no obligation to exercise their land purchase options and purchase the homesites, and they may decline to exercise them in the event of a significant downturn in the market."
+     "We have one reportable segment that derives revenue primarily from our portfolio of homesites under option contracts."
     ],
-    "support": "quote_not_found"
+    "support": "supported"
    },
    {
-    "basis": "Stated in the FY 2025 10-K Item 1 (P1) and Item 1A (P2).",
-    "claim": "Counterparties execute and guarantee Land Development and bear all cost overruns and home construction expenses, whereas Millrose funds development only up to predetermined budgets.",
+    "basis": "Stated in the risk factors.",
+    "claim": "Revenue depends on counterparties choosing to exercise their purchase options, which they are not obliged to do, because the recycled capital model relies on those takedowns.",
     "facts": [
-     "P1",
      "P2"
     ],
     "quotes": [
-     "Millrose is solely responsible for funding Land Development up to the predetermined budgets for each property as set forth in the relevant option agreement.",
-     "Counterparty is responsible for any cost overruns in excess of the maximum development cost agreed at closing.",
-     "Millrose is not responsible for funding any portion of the home construction on the homesite."
+     "The continued sustainability of Millrose\u2019s recycled capital business model, which is intended to generally provide Millrose with reliable, consistent and uninterrupted access to capital, is contingent on our counterparties electing to exercise their land purchase options."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the FY 2025 10-K Item 1 and Item 7 (P1, P3).",
-    "claim": "As of December 31, 2025, 96% of Millrose's portfolio investment balance was grouped into pooling arrangements under Multi-Party Cross Agreements.",
+    "basis": "Stated in the 10-K.",
+    "claim": "Non-refundable option deposits and pooled cross-termination terms protect the fee model, with 96% of the portfolio investment balance pooled at year-end.",
     "facts": [
-     "P1",
-     "P3"
+     "P1"
     ],
     "quotes": [
-     "As of December 31, 2025, 96% of our portfolio investment balance was pooled under these pooling arrangements.",
-     "Under these agreements, if the counterparty allows its option to expire with regard to a pooled property, it forfeits the option deposits for the entire pool and Millrose has the right, but not the obligation, to terminate the option on the other pooled assets."
+     "The option deposit is non-refundable and becomes fully earned, due, and payable upon execution of the applicable agreement.",
+     "As of December 31, 2025, 96% of our portfolio investment balance was pooled under these pooling arrangements."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the FY 2025 10-K Item 1A (P2) and Q3 2026 earnings release (P6).",
-    "claim": "Lennar is Millrose's largest counterparty, though pro forma for the October 2026 Dream Finders transaction approximately 42% of Millrose's asset base is invested outside the Lennar Master Program Agreement across 21 other counterparties.",
+    "basis": "Stated in the cited items.",
+    "claim": "Preferred instruments issued by Dream Finders are a newer income source, producing $996 in the third quarter (table in thousands), reported under other income.",
     "facts": [
-     "P2",
-     "P6"
+     "F2",
+     "P4"
     ],
     "quotes": [
-     "Lennar is currently our largest counterparty and our business was initially formed to engage in land bank transactions with Lennar as well as potential Lennar Related Ventures and Other Counterparties.",
-     "This capital growth of approximately $521 million compared to the prior quarter reflects the organic expansion of Millrose's business model, including the continued diversification of its builder base to 21 counterparties outside of Lennar.",
-     "Pro forma for the transaction, approximately 42% of Millrose\u2019s asset base is now invested outside the Lennar Master Program Agreement, underscoring the growing role Millrose's platform plays in enabling capital-efficient consolidation across the homebuilding industry."
+     "The funding was provided through the purchase of a preferred instrument issued by Dream Finders."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the FY 2025 10-K Item 1 (P1), Q3 2026 10-Q MD&A (P4), and Q3 2026 earnings release (P6).",
-    "claim": "In addition to single-family homesite options, Millrose provides residential development loans, holds preferred equity in Dream Finders carrying a 12% dividend, and added 1,233 single-family rental properties plus a JPI multifamily land banking partnership in the third quarter of 2026.",
+    "basis": "Stated in the earnings release.",
+    "claim": "After quarter-end, the Dream Finders support added preferred equity carrying a 12% dividend as well as land banking capital.",
     "facts": [
-     "P1",
+     "P6",
+     "P4"
+    ],
+    "quotes": [
+     "approximately $488 million (net of original issue discount) in preferred equity in Dream Finders carrying a 12% dividend"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited items.",
+    "claim": "Millrose also now owns single-family rental homes, having acquired 1,233 properties from Lennar for approximately $333 million.",
+    "facts": [
      "P4",
      "P6"
     ],
     "quotes": [
-     "To a lesser extent, we also provide development loans secured by property intended for single-family use to certain third-party counterparties and own a portfolio of single-family residential rental properties.",
-     "During the third quarter of 2026, the Company acquired 1,233 single-family residential properties from Lennar for approximately $333 million, inclusive of acquisition costs and capitalized property costs, which was financed with borrowings of approximately $213 million under our SFR Secured Credit Facility and cash on hand.",
-     "The arrangement is structured as approximately $580 million (net of option deposits received) in land banking capital across approximately 7,000 homesites, more than half of which are finished, with a weighted average life of approximately 2.5 years, and approximately $488 million (net of original issue discount) in preferred equity in Dream Finders carrying a 12% dividend, of which $171 million was funded on September 14, 2026 and $317 million at closing.",
-     "The land banking facility represents the Company\u2019s first multifamily land banking partnership, under which it will acquire and fund development of homesites and execute option agreements with JPI during the development period."
+     "During the third quarter of 2026, the Company acquired 1,233 single-family residential properties from Lennar for approximately $333 million, inclusive of acquisition costs and capitalized property costs"
     ],
     "support": "supported"
    },
    {
-    "basis": "Segment structure and U.S. scope stated in FY 2025 10-K Item 1 and Item 7 (P1, P3); 30-state footprint as of September 30, 2026 stated in Q3 2026 10-Q MD&A (P4).",
-    "claim": "Millrose operates as a single operating and reportable segment in the United States, holding homesite assets across 30 states as of September 30, 2026.",
+    "basis": "Stated; scaling with assets follows from the fee formula.",
+    "claim": "The main operating cost is the fee paid to the external manager, calculated as 1.25% of Tangible Assets, which was $30,264 in the third quarter (table in thousands).",
+    "facts": [
+     "P3",
+     "F2"
+    ],
+    "quotes": [
+     "The Management Fee is calculated as 1.25% of Tangible Assets (as defined in the Management Agreement)."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Amount stated; ranking and drivers inferred from the income statement and balance sheet.",
+    "claim": "Interest expense is the largest cost shown for the third quarter, at $47,093 (table in thousands).",
+    "facts": [
+     "F2",
+     "F1"
+    ],
+    "quotes": [
+     "Interest expense | (47,093) | (43,748) | (126,319) | (56,569)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Issuance and rates are stated; the effect on interest cost is inferred.",
+    "claim": "Interest cost is set to be affected by $1.0 billion of new senior notes issued after quarter-end at 6.500% and 6.750%, with proceeds also used to repay revolving borrowings.",
+    "facts": [
+     "P9",
+     "P4"
+    ],
+    "quotes": [
+     "The 2029 Notes bear interest at a rate of 6.500% per annum and the 2031 Notes bear interest at a rate of 6.750% per annum."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Tax structure and amount are stated; the 10-K ties the annual provision to subsidiary activities.",
+    "claim": "Income tax arises from taxable REIT subsidiaries and was $4,884 in the third quarter (table in thousands).",
     "facts": [
      "P1",
      "P3",
-     "P4"
+     "F2"
     ],
     "quotes": [
-     "We have a single operating and reportable segment in accordance with GAAP and our operations are conducted in the United States.",
-     "As of September 30, 2026, homesite assets consisted of 834 properties (also known as communities) in 30 states across the United States, totaling approximately 156,729 homesites, with an approximate aggregate value of $9.9 billion of homesites under option contracts."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the Q3 2026 10-Q statement of operations (F2) and FY 2025 10-K Item 7 (P3).",
-    "claim": "Option fee revenues are Millrose's primary revenue stream, totaling $ 590,180 (table in thousands) compared to 12,605 (table in thousands) of development loan income for the nine months ended September 30, 2026.",
-    "facts": [
-     "F2",
-     "P3"
-    ],
-    "quotes": [
-     "Our primary source of revenue is income generated from holding land under option contracts.",
-     "Option fee revenues | $ 209,480 | $ 170,326 | $ 590,180 | $ 391,491",
-     "Development loan income | 1,524 | 8,934 | 12,605 | 19,469"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the Q3 2026 10-Q MD&A (P4).",
-    "claim": "Option fee revenue is driven by the Invested Capital balance deployed and the portfolio weighted average yield, which stood at $9,245,400 (table in thousands) and 9.3% as of September 30, 2026.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "Management uses Invested Capital as a measure of the capital deployed and believes that the figure is useful to investors because it serves as the basis for generating option fees and other related income.",
-     "Total Invested Capital as of September 30, 2026 | $5,874,229 | $3,371,171 | $9,245,400",
-     "On a total portfolio basis, the weighted average yield was 9.3% as of September 30, 2026.",
-     "Based on average option rate and/or loan interest rate weighted by investment balance, assumes SOFR rate as of June 26, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the Q3 2026 10-Q balance sheet (F1), statement of operations (F2), and FY 2025 10-K Item 7 (P3).",
-    "claim": "Development loan income moves with outstanding loan balances and interest rates, falling as net development loan receivables declined from 328,999 (table in thousands) at December 31, 2025 to 53,014 (table in thousands) at September 30, 2026, while income from preferred instruments began at 996 (table in thousands) in the third quarter of 2026.",
-    "facts": [
-     "F1",
-     "F2",
-     "P3"
-    ],
-    "quotes": [
-     "We also derive development loan income from interest earned on the outstanding loan balance of development loans secured by residential property.",
-     "Development loan receivables, net | 53,014 | 328,999",
-     "Income from preferred instruments | 996 | 996"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the Q3 2026 10-Q statement of operations (F2) and FY 2025 10-K Item 1, Item 1A, and Item 7 (P1, P2, P3).",
-    "claim": "Millrose records no employee payroll expenses because its external manager, Kennedy Lewis Land and Residential Advisors LLC, employs all personnel and charges a Management Fee of 1.25% of Tangible Assets, which totaled 88,325 (table in thousands) for the nine months ended September 30, 2026.",
-    "facts": [
-     "F2",
-     "P1",
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "We are externally managed and advised by our Manager, Kennedy Lewis Land and Residential Advisors LLC, pursuant to the Management Agreement between Millrose and KL entered into on February 7, 2025.",
-     "The Management Fee is calculated as 1.25% of Tangible Assets (as defined in the Management Agreement).",
-     "All personnel are employed by the Manager or an affiliate of the Manager, and their salaries are paid by the Manager or affiliate, as relevant; therefore, we do not record personnel-related expenses, including salaries, benefits, and share-based compensation for any employees.",
-     "Management fee expense | 30,264 | 25,895 | 88,325 | 59,959",
-     "If the cost of these investments exceeds the Management Fee, our Manager may seek to renegotiate the Management Agreement."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the FY 2025 10-K Item 1A and Item 7 (P2, P3) and reflected in the Q3 2026 10-Q statement of operations (F2).",
-    "claim": "Expenses not covered by the Management Fee\u2014including offering costs, extraordinary litigation and M&A fees, Board RSU compensation, credit loss provisions, and certain land maintenance or environmental liabilities\u2014are borne directly by Millrose.",
-    "facts": [
-     "F2",
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "The Management Fee does not cover offering expenses, costs incurred for services in connection with extraordinary litigation and mergers and acquisitions and other events outside of Millrose\u2019s ordinary course of business, and, in some circumstances, costs associated with the ownership and maintenance of land.",
-     "Such costs would be incurred by Millrose directly, as they would not be paid for by our Manager pursuant to the Management Agreement."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the Q3 2026 10-Q balance sheet (F1), statement of operations (F2), and MD&A (P4), plus FY 2025 10-K Item 7 (P3).",
-    "claim": "Interest expense is Millrose's largest non-operating cost, recorded as (126,319) (table in thousands) for the nine months ended September 30, 2026 as debt obligations, net reached 3,127,456 (table in thousands) and the single-family residential secured credit facility, net reached 210,596 (table in thousands).",
-    "facts": [
-     "F1",
-     "F2",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "Interest expense | (47,093) | (43,748) | (126,319) | (56,569)",
-     "Debt obligations, net | 3,127,456 | 2,112,062",
-     "Single-family residential secured credit facility, net | 210,596 | 0",
-     "Net proceeds from the offering, together with borrowings under the DDTL Credit Facility (as defined below), were used for general corporate purposes, including the acquisition of homesites associated with Dream Finders\u2019 acquisition of Beazer Homes, and to repay borrowings outstanding under the Revolving Credit Facility."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the Q3 2026 10-Q statement of operations (F2) and FY 2025 10-K Item 1 and Item 7 (P1, P3).",
-    "claim": "Although Millrose intends to elect REIT tax status starting with its taxable year ended December 31, 2025, operations run primarily through taxable REIT subsidiaries such as MPH Parent that incur entity-level income tax expense, totaling 12,377 (table in thousands) for the nine months ended September 30, 2026.",
-    "facts": [
-     "F2",
-     "P1",
-     "P3"
-    ],
-    "quotes": [
-     "We intend to elect to be treated as a REIT for U.S. federal income tax purposes beginning with our taxable year ended December 31, 2025.",
-     "Accordingly, MPH Parent will be subject to full entity-level taxation in connection with its business operations.",
-     "Income tax expense | 4,884 | 5,862 | 12,377 | 15,009"
+     "Accordingly, MPH Parent will be subject to full entity-level taxation in connection with its business operations."
     ],
     "support": "supported"
    }
   ],
   "competitive_position": [
    {
-    "basis": "Stated directly in the 10-K Item 1 Business description contrasting Millrose with traditional land banking.",
-    "claim": "Millrose differentiates its platform from traditional private-market land banks by operating a permanent, self-funding capital vehicle that continuously recycles homesite takedown proceeds into new land acquisitions and development.",
+    "basis": "Stated in P1.",
+    "claim": "Millrose buys and develops residential land and sells finished homesites to homebuilders under option contracts that pay it recurring option fees, serving builders that want an asset-light strategy.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "Unlike private-market, traditional land bank solutions, we continuously recycle our capital to fund land acquisition and development for our counterparties on a consistent basis, rather than returning takedown proceeds to our external investors and re-initiating the capital raising process.",
-     "Prior iterations of land banking were often associated with high cost of capital and a fragmented capital pool funded by private capital, which can be particularly unreliable in more volatile market environments."
+     "We serve as a solution for homebuilders seeking to expand access to finished homesites while implementing an asset-light strategy."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 10-K Item 1 Business section and the Q3 2026 earnings release.",
-    "claim": "Millrose relies on a proprietary land banking data warehouse and ERP technology platform developed by its Manager to execute fast due diligence, analytics-driven acquisition decisions, and high-volume multi-geography asset management.",
+    "basis": "Company's own description in P1; no independent comparison is given.",
+    "claim": "The company says it differs from traditional land banks because it recycles takedown proceeds into new land and development instead of returning them to outside investors and raising capital again.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Unlike private-market, traditional land bank solutions, we continuously recycle our capital to fund land acquisition and development for our counterparties on a consistent basis, rather than returning takedown proceeds to our external investors and re-initiating the capital raising process."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Company's own assertion in P1; not independently verified.",
+    "claim": "The company presents its Manager's proprietary land banking data and ERP technology as central to its offering, enabling fast due diligence and high transaction volume.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Our technology uniquely empowers us to perform fast, accurate due diligence, process a high volume of transactions, and manage assets across diverse geographies."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P4 and P6.",
+    "claim": "The portfolio is large and geographically broad, at approximately 156,729 homesites across 834 communities in 30 states.",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "Millrose ended the quarter with 156,729 homesites across 834 communities in 30 states as of September 30, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in F2.",
+    "claim": "Quarterly total revenues rose to $211,004 from $179,260 a year earlier (table in thousands).",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P6.",
+    "claim": "The counterparty base has broadened beyond Lennar, with 21 other counterparties and approximately $521 million of quarterly capital growth under Other Agreements.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "This capital growth of approximately $521 million compared to the prior quarter reflects the organic expansion of Millrose's business model, including the continued diversification of its builder base to 21 counterparties outside of Lennar."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P4.",
+    "claim": "Capital placed outside the Lennar agreement carries a higher weighted average yield, 10.8% against 8.5% under the Lennar Master Program Agreement.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "On a total portfolio basis, the weighted average yield was 9.3% as of September 30, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P6 and P4; the counter is inferred from the structure.",
+    "claim": "Millrose provided capital for Dream Finders' acquisition of Beazer Homes, and says that pro forma for it approximately 42% of its asset base is outside the Lennar Master Program Agreement.",
+    "facts": [
+     "P6",
+     "P4"
+    ],
+    "quotes": [
+     "Pro forma for the transaction, approximately 42% of Millrose\u2019s asset base is now invested outside the Lennar Master Program Agreement, underscoring the growing role Millrose's platform plays in enabling capital-efficient consolidation across the homebuilding industry."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1; the counter is stated in P2.",
+    "claim": "Pooled option arrangements, covering 96% of portfolio investment balance at year-end 2025, discourage builders from walking away from weak communities.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "As of December 31, 2025, 96% of our portfolio investment balance was pooled under these pooling arrangements."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P9 and P4.",
+    "claim": "Millrose has added funding capacity, including a $1.0 billion senior notes offering completed in October 2026.",
+    "facts": [
+     "P9",
+     "P4"
+    ],
+    "quotes": [
+     "On October 6, 2026, Millrose Properties, Inc. (\u201cMillrose\u201d or the \u201cCompany\u201d) completed the offer and sale (the \u201cOffering\u201d) of $1.0 billion aggregate principal amount of senior notes in two separate tranches, one consisting of $500.0 million aggregate principal amount of 6.500% senior notes due 2029 (the \u201c2029 Notes\u201d) and the other consisting of $500.0 million aggregate principal amount of 6.750% senior notes due 2031 (the \u201c2031 Notes\u201d and, together with the 2029 Notes, the \u201cNotes\u201d)."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2 and P4.",
+    "claim": "Lennar concentration remains a major threat: the Lennar agreement held $5,874,229 of $9,245,400 Invested Capital (table in thousands), and Lennar is the largest counterparty.",
+    "facts": [
+     "P4",
+     "P2"
+    ],
+    "quotes": [
+     "Lennar is currently our largest counterparty and our business was initially formed to engage in land bank transactions with Lennar as well as potential Lennar Related Ventures and Other Counterparties."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2.",
+    "claim": "Lennar is not obliged to bring new business and Millrose has no exclusivity or priority on future Lennar opportunities.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "they do not provide us with exclusivity, rights of first refusal, first look, or other priorities for future opportunities.",
+     "Additionally, Lennar\u2019s existing land banking relationships with other providers could limit the number of opportunities available to us with respect to future property assets."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures stated in P6; reading them as a pressure point is inferred.",
+    "claim": "In the third quarter of 2026, Lennar homesite sale proceeds of $596 million exceeded the $546 million redeployed under the Lennar agreement.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "For the third quarter of 2026, Millrose received $596 million in net cash proceeds from homesite sales to Lennar and redeployed $546 million into new land acquisitions and development funding."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2; the termination record is in P3.",
+    "claim": "Counterparties may decline to exercise purchase options in a significant downturn, which would interrupt the recycled capital model.",
+    "facts": [
+     "P2",
+     "P3"
+    ],
+    "quotes": [
+     "However, our counterparties are under no obligation to exercise their land purchase options and purchase the homesites, and they may decline to exercise them in the event of a significant downturn in the market."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2; the counter is from P6.",
+    "claim": "Lennar's exclusive Founder's Rights may deter investors and other homebuilders from dealing with Millrose.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "may deter potential counterparties other than Lennar or Lennar Related Ventures from doing business with Millrose."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2.",
+    "claim": "The Lennar agreements bar third-party financing that would push debt-to-equity above 1:1 without Lennar's approval, which may limit funding offered to some counterparties.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "This restriction may limit our ability to provide funding to counterparties who prefer to structure their relationships with us through debt issuances."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2.",
+    "claim": "The company says its Lennar agreements were not negotiated at arm's length and may favor Lennar.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "As a result, the terms of these agreements may be more favorable to Lennar than if Lennar had negotiated with an unaffiliated third party"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3 and P2.",
+    "claim": "Geographic concentration is a risk, with approximately 50% of property assets in California, Florida and Texas at year-end 2025.",
+    "facts": [
+     "P3",
+     "P2"
+    ],
+    "quotes": [
+     "This geographic concentration may increase our exposure to market fluctuations and environmental risks, as discussed elsewhere in this \u201cRisk Factors\u201d section."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P7; treating it as a sign of slower growth emphasis is inferred.",
+    "claim": "Citing the current housing market, the company set a dividend level and said it will prioritize excess earnings for share repurchases rather than balance sheet expansion.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "The Company intends to prioritize earnings in excess of this level for share repurchases under its previously announced $250 million share repurchase authorization, rather than retaining earnings for the purpose of expanding its balance sheet."
+    ],
+    "support": "supported"
+   }
+  ],
+  "financial_health": [
+   {
+    "basis": "Stated in the cited release.",
+    "claim": "Liquidity at quarter-end was $0.8 billion, counting cash and availability under the revolving credit facility.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "As of September 30, 2026, Millrose had total assets of $10.6 billion, and total liquidity of $0.8 billion, including cash and availability under its revolving credit facility."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated; the reliance on credit is inferred from cash compared with the stated total liquidity.",
+    "claim": "Cash on the balance sheet was only 64,535 against total assets of 10,555,895 (table in thousands), so liquidity rests mainly on credit capacity.",
+    "facts": [
+     "F1",
+     "P6"
+    ],
+    "quotes": [
+     "Cash | 64,535 | 35,046"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q.",
+    "claim": "The company raised revolving commitments by $50 million to $1.385 billion through the credit agreement's accordion feature.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "under which the Company exercised the accordion feature under the Credit Agreement to increase the aggregate amount of commitments of the Revolving Credit Facility by $50 million to $1.385 billion."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the balance sheet.",
+    "claim": "Net debt obligations rose to 3,127,456 from 2,112,062 at the prior year-end, while total stockholders' equity was 5,850,915 (table in thousands).",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Debt obligations, net | 3,127,456 | 2,112,062"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the release and presentation.",
+    "claim": "The company reported debt-to-capitalization of 36% on corporate debt, which excludes the $213M limited-recourse rental financing.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Total corporate debt was $3.1 billion, with a debt-to-capitalization ratio of 36%.",
+     "Corporate debt excludes $213M limited recourse asset level financing."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Both ratios are stated; the comparison is inferred.",
+    "claim": "A later release cites a target debt-to-capitalization ratio of approximately 33%, below the 36% reported at quarter-end.",
+    "facts": [
+     "P7",
+     "P6"
+    ],
+    "quotes": [
+     "Based on its current earnings outlook and target debt-to-capitalization ratio of approximately 33%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K risk factors.",
+    "claim": "The Lennar agreements bar third-party financing that would take the combined debt-to-equity ratio above 1:1 without Lennar's approval.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Under the Lennar Agreements, Millrose may not enter into third-party financing arrangements that would cause the combined debt-to-equity ratio of Millrose and its affiliates to exceed 1:1 without Lennar\u2019s prior approval."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the income statement.",
+    "claim": "Third-quarter interest expense was 47,093 against income from operations of 180,451 (table in thousands).",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [
+     "Interest expense | (47,093) | (43,748) | (126,319) | (56,569)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated; the characterisation is inferred from the business model.",
+    "claim": "Nine-month operating cash flow was 2,558,409, of which 2,196,771 came from homesite takedowns net of builder deposit credits (table in thousands).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Takedowns of homesites under option contracts, net of builder deposit credits | 2,196,771 | 2,224,076"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated; the funding need is inferred.",
+    "claim": "Nine-month investment in homesites under option contracts, net of deposits, was 3,150,232, exceeding takedown cash of 2,196,771 (table in thousands).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Investments in homesites under option contracts, net of builder deposits | (3,150,232) | (3,787,431)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figure is stated; its role is inferred from the cash flow statement.",
+    "claim": "Nine-month financing activities supplied 840,282 (table in thousands), helping fund investment.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Net cash flows from financing activities | 840,282 | 2,097,121"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated; the implication is inferred.",
+    "claim": "Nine-month dividends paid of 378,522 were nearly equal to net income of 378,767 (table in thousands), leaving little retained earnings for funding.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Dividends paid to stockholders | (378,522) | (177,624)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated; the judgement of modesty is inferred.",
+    "claim": "Non-cash items in earnings were modest, including paid-in-kind interest of 12,605 against net income of 378,767 (table in thousands).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Interest paid-in-kind | (12,605) | (11,889)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Both figures are stated; the comparison is inferred.",
+    "claim": "Third-quarter AFFO, a non-GAAP measure, was $133.5 million, against a declared quarterly dividend of $131.2 million.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Adjusted Funds From Operations (AFFO): $133.5 million, or $0.80 per share."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the release.",
+    "claim": "The newly declared quarterly dividend is $0.80 per share, and earnings above that level are intended to go first to repurchases under a $250 million authorization.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "The Company intends to prioritize earnings in excess of this level for share repurchases under its previously announced $250 million share repurchase authorization, rather than retaining earnings for the purpose of expanding its balance sheet."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Risk stated in the 10-K; the effect on repayment is inferred.",
+    "claim": "Recycling of capital depends on counterparties choosing to exercise purchase options, which they are not obliged to do.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "However, our counterparties are under no obligation to exercise their land purchase options and purchase the homesites, and they may decline to exercise them in the event of a significant downturn in the market."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q.",
+    "claim": "After quarter-end the company provided an additional $896.9 million of funding for Dream Finders' acquisition of Beazer Homes.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Subsequent to the third quarter of 2026, upon the completion of Dream Finders' acquisition of Beazer Homes, the Company provided an additional $896.9 million funding through the purchase of a preferred instrument issued by Dream Finders"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q and 8-K.",
+    "claim": "After quarter-end the company issued $1.0 billion of senior notes, using proceeds with term loan borrowings for general purposes including the Beazer-related homesites and revolver repayment.",
+    "facts": [
+     "P4",
+     "P9"
+    ],
+    "quotes": [
+     "Net proceeds from the offering, together with borrowings under the DDTL Credit Facility (as defined below), were used for general corporate purposes, including the acquisition of homesites associated with Dream Finders\u2019 acquisition of Beazer Homes, and to repay borrowings outstanding under the Revolving Credit Facility."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 8-K.",
+    "claim": "The new notes comprise $500.0 million at 6.500% due 2029 and $500.0 million at 6.750% due 2031.",
+    "facts": [
+     "P9"
+    ],
+    "quotes": [
+     "The 2029 Notes mature on October 15, 2029 and the 2031 Notes mature on October 15, 2031."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K.",
+    "claim": "Earlier senior notes are $1.25 billion at 6.375% due 2030 and $750 million at 6.25% due 2032.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "On August 7, 2025, we issued $1.25 billion aggregate principal amount of 6.375% senior notes due 2030"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the presentation and 10-Q.",
+    "claim": "At quarter-end $635M was drawn on the revolver and $497M on the term loan, both under a credit agreement providing a four-year revolver.",
+    "facts": [
+     "P6",
+     "P4"
+    ],
+    "quotes": [
+     "$635M outstanding on revolving credit facility and $497M outstanding on term loan"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q.",
+    "claim": "The company also has agreements to buy 620 more rental homes for about $150.3 million, with an expected net investment of about $50 million after anticipated financing.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "The Company has entered into agreements with Lennar to acquire 620 additional single-family residential properties for an aggregate purchase price of approximately $150.3 million, with an expected net investment of approximately $50 million after anticipated asset-level limited recourse financing."
+    ],
+    "support": "supported"
+   }
+  ],
+  "growth_thesis": [
+   {
+    "basis": "Figures are stated in F2; the like-for-like caveat is inferred from the spin-off date in P4.",
+    "claim": "Driver: revenue growth has come mainly from option fees, which were $590,180 for the nine months to September 30, 2026 against $391,491 a year earlier (table in thousands).",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [
+     "Option fee revenues | $ 209,480 | $ 170,326 | $ 590,180 | $ 391,491"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1 and P6.",
+    "claim": "Driver: homesite sale proceeds are recycled into new land acquisitions and development, which keeps capital earning monthly option fees.",
     "facts": [
      "P1",
      "P6"
     ],
     "quotes": [
-     "Core to our value offering is our technology platform, a proprietary land banking data warehouse and enterprise resource planning (ERP) system developed and deployed by our Manager.",
-     "Our technology uniquely empowers us to perform fast, accurate due diligence, process a high volume of transactions, and manage assets across diverse geographies.",
-     "Unlike traditional land bankers, Millrose utilizes a proprietary technology platform that provides real-time feedback and data analytics to drive acquisition decisions."
+     "As Millrose sells fully developed homesites, capital is recycled into future land acquisitions for homebuilders, providing counterparties with durable access to community growth."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the Q3 2026 Form 10-Q MD&A.",
-    "claim": "Millrose has built substantial geographic and portfolio scale, holding 156,729 homesites across 834 properties in 30 states with an approximate aggregate value of $9.9 billion of homesites under option contracts.",
+    "basis": "Condition stated in P2; the protections are described in P1 and are not included in this claim's cited item.",
+    "claim": "Condition for recycling: counterparties must keep exercising their purchase options, which they are not obliged to do and may decline to do in a significant market downturn.",
     "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "The continued sustainability of Millrose\u2019s recycled capital business model, which is intended to generally provide Millrose with reliable, consistent and uninterrupted access to capital, is contingent on our counterparties electing to exercise their land purchase options."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Base and yield are stated in P6; the decline is inferred from the P6 roll-forward.",
+    "claim": "Driver: the Lennar Master Program Agreement supplies a large recurring base, with Invested Capital of approximately $5.9 billion at a weighted average yield of 8.5%.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "The Lennar relationship remains foundational to the Millrose platform, providing a stable base of recurring cash flow."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2.",
+    "claim": "Condition for the Lennar base: Lennar must keep bringing new business, although it is not obliged to enter into future transactions with Millrose.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "The Lennar Agreements do not have an expiration date; however, Lennar is not obligated to enter into future transactions with Millrose or provide any new business opportunities to Millrose, including referrals of Lennar Related Ventures."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P6.",
+    "claim": "Driver: expansion outside Lennar added approximately $521 million of Invested Capital in the third quarter, at a 10.8% weighted average yield on Other Agreements funding.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "This capital growth of approximately $521 million compared to the prior quarter reflects the organic expansion of Millrose's business model, including the continued diversification of its builder base to 21 counterparties outside of Lennar."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Item 1A text of P2.",
+    "claim": "Condition for expansion outside Lennar: Millrose must keep attracting and retaining other counterparties, while Lennar's Capital Priority Right limits the capital available to them.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Additionally, Lennar\u2019s Capital Priority Right limits the"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Amounts are stated in P6; the recurrence caveat is inferred.",
+    "claim": "Driver: the Dream Finders acquisition of Beazer Homes brought approximately $580 million of land banking capital and approximately $488 million of preferred equity carrying a 12% dividend, part of it funded after quarter-end.",
+    "facts": [
+     "P6",
+     "P4"
+    ],
+    "quotes": [
+     "Millrose finalized approximately $1.1 billion capital support in connection with Dream Finders Homes' acquisition of Beazer Homes, effective October 20, 2026, with the acquisition having closed on that date."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the structure described in P4 and P6.",
+    "claim": "Condition for the Dream Finders income: Dream Finders must perform on both the preferred instrument and the option agreements, which concentrates exposure in one counterparty.",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "The funding was provided through the purchase of a preferred instrument issued by Dream Finders."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Debt figures are stated in F1 and P9; the funding link is inferred from the F3 cash flows and P4 use of proceeds.",
+    "claim": "Driver: growth has been partly debt-funded, with net debt obligations rising from $2,112,062 to $3,127,456 (table in thousands) and $1.0 billion of senior notes issued after quarter-end.",
+    "facts": [
+     "F1",
+     "P9"
+    ],
+    "quotes": [
+     "Debt obligations, net | 3,127,456 | 2,112,062"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Ratios are stated in P6 and P7; limited headroom is inferred from comparing them.",
+    "claim": "Condition for further debt-funded growth: there must be leverage headroom, yet debt to capitalization was 36% at quarter-end against a later target of approximately 33%.",
+    "facts": [
+     "P6",
+     "P7"
+    ],
+    "quotes": [
+     "Based on its current earnings outlook and target debt-to-capitalization ratio of approximately 33%, Millrose believes that a quarterly dividend of $0.80 per share represents an appropriate level of distribution."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Intention is stated in P7; the funding implication is inferred.",
+    "claim": "Condition on future balance sheet growth: the company now intends to put earnings above the $0.80 quarterly dividend into share repurchases rather than balance sheet expansion, so asset growth would need other funding or recycled capital.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "The Company intends to prioritize earnings in excess of this level for share repurchases under its previously announced $250 million share repurchase authorization, rather than retaining earnings for the purpose of expanding its balance sheet."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P6.",
+    "claim": "Condition for per-share growth from repurchases: the Board must choose to buy, since the $250 million program does not oblige any repurchase and may be suspended.",
+    "facts": [
+     "P6",
+     "P7"
+    ],
+    "quotes": [
+     "The program does not obligate the Company to repurchase any specific number of shares and may be suspended or discontinued at any time."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Guidance is stated in P6; the housing market remark is in P7.",
+    "claim": "Driver: management raised its year-end AFFO quarterly run-rate guidance to $0.82 to $0.84 per share, after third-quarter AFFO of $0.80.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Raising guidance for year-end 2026 Adjusted Funds from Operations (AFFO) quarterly run rate to a range of $0.82 to $0.84 per share.1"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The assumption is stated in P4; sensitivity of income to rate changes is inferred.",
+    "claim": "Condition for the yield-based income run rate: realised yields must hold near the 9.3% portfolio average, which is calculated on an assumed SOFR rate.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Based on average option rate and/or loan interest rate weighted by investment balance, assumes SOFR rate as of June 26, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Transactions are stated in P4; their role as growth drivers is inferred.",
+    "claim": "Possible new driver: single-family rentals bought from Lennar and a first multifamily land banking partnership with JPI widen the asset types.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "The land banking facility represents the Company\u2019s first multifamily land banking partnership, under which it will acquire and fund development of homesites and execute option agreements with JPI during the development period."
+    ],
+    "support": "supported"
+   }
+  ],
+  "material_events": [
+   {
+    "basis": "stated in the cited item",
+    "claim": "The board declared a quarterly cash dividend of $0.80 per share on Class A and Class B common stock, with payment still to come.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "the Company\u2019s Board of Directors declared a quarterly cash dividend of $0.80 per share on the Company\u2019s Class A common stock and Class B common stock, payable on January 15, 2027"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Millrose announced a capital allocation framework that targets debt-to-capitalization of approximately 33% and prioritizes earnings above a $0.80 per share quarterly dividend for share repurchases.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "The Company intends to prioritize earnings in excess of this level for share repurchases under its previously announced $250 million share repurchase authorization, rather than retaining earnings for the purpose of expanding its balance sheet."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "The board authorized a new $250 million share repurchase program.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "authorized a new $250 million share repurchase program of the Company\u2019s Class A common stock, par value $0.01 per share."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Millrose reported third-quarter net income of $130.0 million and raised its AFFO quarterly run rate guidance to a range of $0.82 to $0.84 per share.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Net income attributable to Millrose common shareholders of $130.0 million, or $0.78 per share.",
+     "to a range of $0.82 to $0.84 per share"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "Millrose finalized approximately $1.1 billion of capital support for Dream Finders Homes' acquisition of Beazer Homes.",
+    "facts": [
+     "P6",
+     "P4"
+    ],
+    "quotes": [
+     "Millrose finalized approximately $1.1 billion capital support in connection with Dream Finders Homes' acquisition of Beazer Homes, effective October 20, 2026, with the acquisition having closed on that date."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Millrose completed an offering of $1.0 billion of senior notes in two tranches.",
+    "facts": [
+     "P9"
+    ],
+    "quotes": [
+     "completed the offer and sale (the \u201cOffering\u201d) of $1.0 billion aggregate principal amount of senior notes in two separate tranches"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Subsidiaries entered into a single-family residential secured credit facility with commitments of up to $235.0 million.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "On September 30, 2026, certain subsidiaries of the Company entered into the SFR Secured Credit Facility."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "The board declared a quarterly cash dividend of $0.79 per share, which the third-quarter release reports as paid.",
+    "facts": [
+     "P10",
+     "P6"
+    ],
+    "quotes": [
+     "The dividend was paid on October 15, 2026, to shareholders of record as of October 5, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Millrose increased its revolving credit commitments by $50 million to $1.385 billion.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "exercised the accordion feature under the Credit Agreement to increase the aggregate amount of commitments of the Revolving Credit Facility by $50 million to $1.385 billion."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "An amendment to the Credit Agreement reduced the loan interest rate by 0.25% per annum.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "reduce the rate at which the loans bear interest by 0.25% per annum."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Millrose announced the first acquisition in a land banking facility with JPI, its first multifamily land banking partnership.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "The land banking facility represents the Company\u2019s first multifamily land banking partnership"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Millrose acquired 1,233 single-family residential properties from Lennar for approximately $333 million.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "the Company acquired 1,233 single-family residential properties from Lennar for approximately $333 million"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Millrose has agreements to acquire 620 additional single-family residential properties from Lennar for approximately $150.3 million.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "The Company has entered into agreements with Lennar to acquire 620 additional single-family residential properties for an aggregate purchase price of approximately $150.3 million"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Millrose entered into a Credit Agreement providing a $1.335 billion revolving facility and a $500 million delayed draw term loan facility.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "On March 25, 2026, the Company entered into the Credit Agreement (as defined below)"
+    ],
+    "support": "supported"
+   }
+  ],
+  "risks": [
+   {
+    "basis": "Stated in P2; the counterevidence is from P1, P3 and P4.",
+    "claim": "Counterparties are not obliged to buy the homesites and may decline in a significant market downturn, which would interrupt the capital recycling the business model depends on.",
+    "facts": [
+     "P2",
+     "P1",
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "However, our counterparties are under no obligation to exercise their land purchase options and purchase the homesites, and they may decline to exercise them in the event of a significant downturn in the market."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2; diversification figure stated in P6.",
+    "claim": "Lennar is the largest counterparty, so anything that hurts Lennar's operations or capital, or its choice not to bring new business, could significantly affect Millrose.",
+    "facts": [
+     "P2",
+     "P6"
+    ],
+    "quotes": [
+     "Lennar is currently our largest counterparty and our business was initially formed to engage in land bank transactions with Lennar as well as potential Lennar Related Ventures and Other Counterparties."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the wording of P7 and the concentration risk in P2; no item states that growth will slow.",
+    "claim": "A weak housing market could limit growth and earnings: management cites current conditions in setting the dividend and now favors buybacks over balance sheet expansion for excess earnings.",
+    "facts": [
+     "P7",
+     "P6",
+     "P2"
+    ],
+    "quotes": [
+     "Given the current housing market environment, we believe it is prudent to establish a dividend level that reflects our assessment of the Company's earnings capacity while preserving the flexibility to respond to changing market conditions."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Debt levels and limit are stated; the liquidity risk is inferred.",
+    "claim": "Debt has risen quickly, from 2,112,062 to 3,127,456 (table in thousands) over the nine months to September 30, 2026, and further notes of $1.0 billion closed afterward.",
+    "facts": [
+     "F1",
+     "P9",
+     "P6",
+     "P2"
+    ],
+    "quotes": [
+     "Under the Lennar Agreements, Millrose may not enter into third-party financing arrangements that would cause the combined debt-to-equity ratio of Millrose and its affiliates to exceed 1:1 without Lennar\u2019s prior approval."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Investment stated in P6 and P4; the credit risk is inferred.",
+    "claim": "Millrose has taken preferred equity in Dream Finders, approximately $488 million net of original issue discount, adding exposure to that builder's credit beyond land ownership.",
+    "facts": [
+     "P6",
+     "P4",
+     "F1"
+    ],
+    "quotes": [
+     "approximately $488 million (net of original issue discount) in preferred equity in Dream Finders carrying a 12% dividend"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Obligation stated in P4; performance risk inferred.",
+    "claim": "The single-family rental pilot adds a new asset type with its own secured borrowing and a commitment to acquire more homes, with possible loss of deposits if Millrose declines.",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "In the event that the Company elects not to acquire some or all of the properties, the Company may incur certain payment obligations in connection there-with, including potential loss of deposits."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2; counterevidence from P6 and P3.",
+    "claim": "Agreements with Lennar were not negotiated at arm's length and give Lennar exclusive rights that may deter other counterparties and investors.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Because we lacked independent management prior to the Spin-Off, the agreements we entered into were not negotiated at arm\u2019s length, and we did not independently confirm that their terms were consistent with market standards."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Fee basis stated in P3; the incentive conflict is inferred.",
+    "claim": "The external manager's fee is 1.25% of Tangible Assets, which may reward asset growth independently of per-share returns.",
+    "facts": [
+     "P3",
+     "F2"
+    ],
+    "quotes": [
+     "The Management Fee is calculated as 1.25% of Tangible Assets (as defined in the Management Agreement)."
+    ],
+    "support": "supported"
+   }
+  ],
+  "thesis_change": [],
+  "unresolved_questions": [
+   {
+    "basis": "Inferred from comparing the October guidance with the December dividend release, which does not restate the guidance.",
+    "claim": "Does the earnings outlook behind the $0.80 quarterly dividend still support the earlier AFFO run-rate guidance of $0.82 to $0.84 per share?",
+    "facts": [
+     "P6",
+     "P7"
+    ],
+    "quotes": [
+     "Based on its current earnings outlook and target debt-to-capitalization ratio of approximately 33%, Millrose believes that a quarterly dividend of $0.80 per share represents an appropriate level of distribution."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: the items give the quarter-end ratio and the target but no post-transaction ratio.",
+    "claim": "Where did debt-to-capitalization stand after the October notes and Dream Finders funding, and how would the company reach its target of approximately 33% from the 36% reported at quarter end?",
+    "facts": [
+     "P4",
+     "P6",
+     "P7",
+     "P9"
+    ],
+    "quotes": [
+     "Total corporate debt was $3.1 billion, with a debt-to-capitalization ratio of 36%."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: the items give amounts and the dividend rate, not the protective terms.",
+    "claim": "What redemption, ranking, payment and cross-default terms protect the approximately $1.068 billion provided to Dream Finders, including preferred equity carrying a 12% dividend?",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "Total funding provided by the Company to Dream Finders was approximately $1.068 billion."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the stated option risk and the company's reference to a challenging housing market; the excerpts give no current termination or deferral data.",
+    "claim": "Are Lennar and other counterparties still exercising purchase options on the original schedules, and have any contracts been terminated, deferred or repriced in the current housing market?",
+    "facts": [
+     "P2",
+     "P3",
+     "P4",
+     "P6",
+     "P7"
+    ],
+    "quotes": [
+     "However, our counterparties are under no obligation to exercise their land purchase options and purchase the homesites, and they may decline to exercise them in the event of a significant downturn in the market."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from comparing year-end and quarter-end counts; the visible text gives no explanation.",
+    "claim": "Why did the property count go from 933 to 834 while homesites went from 142,139 to 156,729?",
+    "facts": [
+     "P3",
      "P4"
     ],
     "quotes": [
@@ -324,1322 +1288,38 @@
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the 10-K Item 1 Business section and Item 7 MD&A.",
-    "claim": "Millrose's option agreements embed structural downside protections including non-refundable option deposits, counterparty development completion and cost guarantees, and cross-termination pooling across 66 separate pools covering 96% of its portfolio investment balance.",
-    "facts": [
-     "P1",
-     "P3"
-    ],
-    "quotes": [
-     "Under these agreements, if the counterparty allows its option to expire with regard to a pooled property, it forfeits the option deposits for the entire pool and Millrose has the right, but not the obligation, to terminate the option on the other pooled assets.",
-     "Our counterparties oversee and execute Land Development and provide related completion and cost guarantees to Millrose.",
-     "As of December 31, 2025, 96% of our portfolio investment balance was pooled under these pooling arrangements.",
-     "As of December 31, 2025, we had 142,139 homesites with 15 counterparties which were included in 66 separate pools, in accordance with the applicable Multiparty Cross Agreements."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the Q3 2026 earnings release.",
-    "claim": "Millrose is actively diversifying beyond Lennar, expanding its builder base to 21 counterparties outside of Lennar and investing approximately 42% of its asset base outside the Lennar Master Program Agreement following the Dream Finders financing.",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "This capital growth of approximately $521 million compared to the prior quarter reflects the organic expansion of Millrose's business model, including the continued diversification of its builder base to 21 counterparties outside of Lennar.",
-     "With the completion of the Dream Finders financing, approximately 42% of our asset base is now invested outside the Lennar Master Program Agreement, reflecting what Millrose has always been: a comprehensive capital solutions platform for the homebuilding industry."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in the Q3 2026 Form 10-Q MD&A and Q3 2026 earnings release.",
-    "claim": "Non-Lennar Other Agreements earn a higher 10.8% weighted average yield than the 8.5% yield under the Lennar Master Program Agreement, and Millrose has broadened its capital solutions to fund approximately $1.068 billion for Dream Finders' acquisition of Beazer Homes, enter multifamily land banking with JPI, and acquire 1,233 single-family rental homes.",
+    "basis": "The agreement and possible obligations are stated; the amount of those obligations and the rental returns are not shown.",
+    "claim": "Will the company buy the 620 additional Lennar homes, what would declining cost it, and what returns does the rental portfolio earn?",
     "facts": [
      "P4",
      "P6"
     ],
     "quotes": [
-     "During the three months ended September 30, 2026, we funded $545.7 million for land acquisition and development and received $620.9 million in net takedown proceeds under the Master Program Agreement at a weighted average yield of 8.5%.",
-     "We funded $714.4 million for land acquisition and development and received $192.8 million in net takedown proceeds for Other Agreements during this period at a weighted average yield of 10.8%.",
-     "Total funding provided by the Company to Dream Finders was approximately $1.068 billion.",
-     "The land banking facility represents the Company\u2019s first multifamily land banking partnership, under which it will acquire and fund development of homesites and execute option agreements with JPI during the development period.",
-     "Millrose acquired an initial portfolio of 1,233 completed single-family homes from Lennar across 18 states for an aggregate cost basis of approximately $333 million, funded with approximately $120 million of balance sheet capital, net of $213 million of limited-recourse secured financing."
+     "In the event that the Company elects not to acquire some or all of the properties, the Company may incur certain payment obligations in connection there-with, including potential loss of deposits."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated directly in the Q3 2026 earnings release and Q3 2026 Form 10-Q MD&A.",
-    "claim": "Millrose maintains balance sheet capacity and capital-markets access to fund expansion, with $10.6 billion in total assets, $0.8 billion in total liquidity, a 36% debt-to-capitalization ratio, and an additional $1.0 billion senior notes offering closed after quarter-end.",
+    "basis": "Stated: the program is discretionary; no repurchases are reported in the items.",
+    "claim": "How much of the $250 million repurchase authorization will actually be used, and at what prices?",
     "facts": [
-     "P4",
-     "P6"
+     "P7",
+     "P8"
     ],
     "quotes": [
-     "As of September 30, 2026, Millrose had total assets of $10.6 billion, and total liquidity of $0.8 billion, including cash and availability under its revolving credit facility.",
-     "Total corporate debt was $3.1 billion, with a debt-to-capitalization ratio of 36%.",
-     "On September 22, 2026, the Company announced a private offering (the \u201cOctober 2026 Offering\u201d) of $1.0 billion aggregate principal amount of senior notes in two separate tranches, one consisting of $500.0 million aggregate principal amount of 6.500% senior notes due 2029 (the \u201c2029 Notes\u201d) and the other consisting of $500.0 million aggregate principal amount of 6.750% senior notes due 2031 (the \u201c2031 Notes\u201d and, together with the 2029 Notes, the \u201c2026 Senior Notes\u201d), which closed on October 6, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in 10-K Item 1A Risk Factors and Q3 2026 earnings release.",
-    "claim": "A key threat is heavy reliance on Lennar\u2014which accounts for approximately $5.9 billion of Invested Capital and remains Millrose's primary revenue source\u2014without any exclusivity, right of first refusal, or obligation for Lennar to bring future business to Millrose.",
-    "facts": [
-     "P2",
-     "P6"
-    ],
-    "quotes": [
-     "Since the Spin-Off, our primary business and source of revenues have been and will continue to be from Lennar pursuant to the Lennar Agreements.",
-     "While the Lennar Agreements contemplate an ongoing business relationship and grant Lennar a Capital Priority Right, they do not provide us with exclusivity, rights of first refusal, first look, or other priorities for future opportunities.",
-     "As a result, Lennar may choose not to offer us additional business for any reason, including utilizing traditional land banking arrangements, engaging other providers, or determining that the terms of the Lennar Agreements are not competitive.",
-     "As of September 30, 2026, the Lennar homesites under option contracts were $6.3 billion and the Lennar Invested Capital balance was approximately $5.9 billion with a weighted average yield of 8.5%."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in 10-K Item 1A Risk Factors.",
-    "claim": "Lennar's exclusive Founder's Rights\u2014including a Capital Priority Right and Enforcement Rights\u2014threaten growth by limiting capital available for non-Lennar builders, weakening negotiating leverage, and potentially deterring outside counterparties and investors.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Additionally, Lennar\u2019s Capital Priority Right limits the amount of capital Millrose has available for transactions with counterparties other than Lennar or Lennar Related Ventures, which may make it difficult to provide our homesite option platform to such counterparties.",
-     "Certain Lennar Agreements, including the Founder\u2019s Right Agreement, include rights exclusive to Lennar that we cannot offer to Other Counterparties, which may reduce our negotiating leverage with Other Counterparties.",
-     "If we refuse to sell homesites to Lennar after it exercises a purchase option, Lennar has an Enforcement Right by which it can compel us to sell and, if we fail to comply within a ten-day cure period, Lennar may immediately stop all monthly option payments on all properties covered by the Lennar Agreements without penalty or breach."
-    ],
-    "support": "quote_not_found"
-   },
-   {
-    "basis": "Stated directly in 10-K Item 1A Risk Factors.",
-    "claim": "Millrose's initial Lennar Agreements were not negotiated at arm's length and are difficult to amend without Lennar's consent, while Millrose may be unable to secure pooling or similarly favorable terms with non-Lennar counterparties.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Because we lacked independent management prior to the Spin-Off, the agreements we entered into were not negotiated at arm\u2019s length, and we did not independently confirm that their terms were consistent with market standards.",
-     "We may have limited ability to negotiate pooling conditions with Lennar or Lennar Related Ventures, and we may not be able to negotiate pooling terms at all with Other Counterparties.",
-     "Certain terms in the Lennar Agreements may hinder our ability to expand our business, attract new counterparties to use our homesite option platform, or negotiate competitive terms with counterparties other than Lennar."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in 10-K Item 1A Risk Factors.",
-    "claim": "Counterparty optionality threatens Millrose's recycled capital model because builders are not obligated to exercise purchase options and may walk away during a market downturn or enter bankruptcy, potentially leaving Millrose with unfinished homesites or unenforceable agreements.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "However, our counterparties are under no obligation to exercise their land purchase options and purchase the homesites, and they may decline to exercise them in the event of a significant downturn in the market.",
-     "If our counterparties default or do not exercise their purchase option on homesites with unfinished home construction, it may be difficult to sell those homesites to other buyers, who may be unwilling or unable to complete the work.",
-     "If we or any of our major counterparties, including Lennar, enter into bankruptcy, key agreements such as the Master Program Agreement or the Master Option Agreement may become unenforceable."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in 10-K Item 1A Risk Factors.",
-    "claim": "The Lennar Agreements prohibit third-party financing that would cause Millrose's combined debt-to-equity ratio to exceed 1:1 without Lennar's prior approval, threatening its ability to serve counterparties preferring debt-structured relationships.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Under the Lennar Agreements, Millrose may not enter into third-party financing arrangements that would cause the combined debt-to-equity ratio of Millrose and its affiliates to exceed 1:1 without Lennar\u2019s prior approval.",
-     "This restriction may limit our ability to provide funding to counterparties who prefer to structure their relationships with us through debt issuances."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in 10-K Item 1A Risk Factors and Item 7 MD&A.",
-    "claim": "Approximately 50% of Millrose's property assets are concentrated in California, Florida, and Texas\u2014including approximately 41% in Florida and Texas\u2014exposing its single-line homesite option model to regional housing downturns without offsetting business lines.",
-    "facts": [
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "Our Real Estate Portfolio is concentrated in three states (California, Florida and Texas), with a substantial portion located in Florida and Texas.",
-     "Because we do not intend to diversify beyond the homesite option platform and similar operations, we cannot offset these risks through other business lines.",
-     "Approximately 50% of the property assets are concentrated in three states (California, Florida, Texas) and approximately 41% are located in two strong housing market states: Florida and Texas (where we believe the market has healthy underlying demographic and/or economic trends primarily driven by generally steadily growing population)."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated directly in 10-K Item 1A Risk Factors.",
-    "claim": "Millrose lacks internal operating personnel from Lennar, depends on its external Manager, faces potential Management Agreement renegotiation if platform investment costs exceed the Management Fee, and has a limited standalone operating history.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "We do not benefit from administrative and support services from Lennar and instead rely on the Manager pursuant to the terms of the Management Agreement.",
-     "If the cost of these investments exceeds the Management Fee, our Manager may seek to renegotiate the Management Agreement.",
-     "Because we have limited operating history as an independent public company, you have a limited basis on which to evaluate our ability to achieve our business objectives and perform as a standalone and separate business."
-    ],
-    "support": "quote_not_found"
-   },
-   {
-    "basis": "Stated directly in 10-K Item 1A Risk Factors.",
-    "claim": "Millrose has not obtained independent real estate appraisals or Phase I environmental reports for its Spin-Off and Rausch assets and lacks Lennar's statutory environmental defenses, exposing it to potential valuation inaccuracies and remediation costs.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "We have not obtained independent appraisals or valuations for our real estate assets, including the assets acquired in the Spin-Off and the Rausch Transaction.",
-     "We have not obtained Phase I or similar environmental reports from independent consultants for our real estate assets, including those acquired in the Spin-Off from Lennar and in the Rausch Transaction.",
-     "While Lennar completed Phase I environmental reports for the assets we acquired in the Spin-Off and may have defenses under the All Appropriate Inquiries process, we do not have similar protections and could face significant environmental liabilities which could result in significant adverse impacts to our business, financial condition or results of operations."
-    ],
-    "support": "supported"
-   }
-  ],
-  "financial_health": [
-   {
-    "basis": "Stated in the Q3 2026 Form 10-Q balance sheet and Q3 2026 earnings release",
-    "claim": "As of September 30, 2026, Millrose held 64,535 in cash (table in thousands, up from 35,046 as of December 31, 2025) and $0.8 billion in total liquidity, consisting of cash and availability under its revolving credit facility.",
-    "facts": [
-     "F1",
-     "P6"
-    ],
-    "quotes": [
-     "Cash | 64,535 | 35,046",
-     "As of September 30, 2026, Millrose had total assets of $10.6 billion, and total liquidity of $0.8 billion, including cash and availability under its revolving credit facility."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in Q3 2026 Form 10-Q MD&A and Q3 2026 earnings presentation",
-    "claim": "As of September 30, 2026, Millrose had $1.385 billion in Revolving Credit Facility commitments ($635M drawn), a $500 million delayed-draw term loan facility ($497M outstanding), and $235.0 million in SFR Secured Credit Facility commitments ($213.1 million outstanding).",
-    "facts": [
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "under which the Company exercised the accordion feature under the Credit Agreement to increase the aggregate amount of commitments of the Revolving Credit Facility by $50 million to $1.385 billion.",
-     "(ii) a DDTL Credit Facility (as defined below) in an aggregate amount of $500 million that may be utilized during the first year following the Effective Date (as defined below)",
-     "$635M outstanding on revolving credit facility and $497M outstanding on term loan",
-     "The SFR Secured Credit Facility provides for a revolving credit facility with commitments in an aggregate amount of up to $235.0 million.",
-     "As of September 30, 2026, the Company had $213.1 million of outstanding borrowings under the SFR Secured Credit Facility."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in Q3 2026 Form 10-Q MD&A",
-    "claim": "Subsequent to September 30, 2026, Millrose closed a $1.0 billion senior notes offering on October 6, 2026 (with proceeds and DDTL borrowings used in part to repay Revolving Credit Facility borrowings) and provided an additional $896.9 million in funding for Dream Finders' acquisition of Beazer Homes.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "On September 22, 2026, the Company announced a private offering (the \u201cOctober 2026 Offering\u201d) of $1.0 billion aggregate principal amount of senior notes in two separate tranches, one consisting of $500.0 million aggregate principal amount of 6.500% senior notes due 2029 (the \u201c2029 Notes\u201d) and the other consisting of $500.0 million aggregate principal amount of 6.750% senior notes due 2031 (the \u201c2031 Notes\u201d and, together with the 2029 Notes, the \u201c2026 Senior Notes\u201d), which closed on October 6, 2026.",
-     "Net proceeds from the offering, together with borrowings under the DDTL Credit Facility (as defined below), were used for general corporate purposes, including the acquisition of homesites associated with Dream Finders\u2019 acquisition of Beazer Homes, and to repay borrowings outstanding under the Revolving Credit Facility.",
-     "the Company provided an additional $896.9 million funding through the purchase of a preferred instrument issued by Dream Finders for $316.9 million, net of original issue discount,"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in Q3 2026 Form 10-Q MD&A and Q3 2026 earnings release",
-    "claim": "Near-term capital commitments include agreements with Lennar to acquire 620 additional single-family homes for approximately $150.3 million (with an expected net investment of approximately $50 million after anticipated asset-level limited recourse financing) and an optional $250 million share repurchase authorization.",
-    "facts": [
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "The Company has entered into agreements with Lennar to acquire 620 additional single-family residential properties for an aggregate purchase price of approximately $150.3 million, with an expected net investment of approximately $50 million after anticipated asset-level limited recourse financing.",
-     "In October 2026, the Company\u2019s Board of Directors authorized a new $250 million share repurchase program, reflecting its confidence in the Company\u2019s strong financial performance and long-term prospects, while providing flexibility to opportunistically repurchase shares.",
      "The program does not obligate the Company to repurchase any specific number of shares and may be suspended or discontinued at any time."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the Q3 2026 Form 10-Q balance sheet, Q3 2026 earnings release, and Q3 2026 earnings presentation",
-    "claim": "As of September 30, 2026, Millrose carried 3,127,456 in net debt obligations and 210,596 on its single-family residential secured credit facility against 5,850,915 in total stockholders' equity and 10,555,895 in total assets (table in thousands), representing $3.1 billion of corporate debt and a 36% debt-to-capitalization ratio before the October 2026 notes offering.",
-    "facts": [
-     "F1",
-     "P6"
-    ],
-    "quotes": [
-     "Debt obligations, net | 3,127,456 | 2,112,062",
-     "Single-family residential secured credit facility, net | 210,596 | 0",
-     "Total stockholders' equity | 5,850,915 | 5,856,262",
-     "Total assets | 10,555,895 | 9,258,107",
-     "Total corporate debt was $3.1 billion, with a debt-to-capitalization ratio of 36%.",
-     "Corporate debt excludes $213M limited recourse asset level financing.",
-     "Does not include $1B senior notes offering which was consummated after 9/30/2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in FY 2025 Form 10-K Risk Factors and Q3 2026 Form 10-Q balance sheet",
-    "claim": "Under the Lennar Agreements, Millrose may not enter into third-party financing that causes the combined debt-to-equity ratio to exceed 1:1 without Lennar's prior approval, while its 4,704,980 of total liabilities at September 30, 2026 also included 1,003,209 of builder deposits and 100,000 of development guarantee holdback liability (table in thousands).",
-    "facts": [
-     "F1",
-     "P2"
-    ],
-    "quotes": [
-     "Under the Lennar Agreements, Millrose may not enter into third-party financing arrangements that would cause the combined debt-to-equity ratio of Millrose and its affiliates to exceed 1:1 without Lennar\u2019s prior approval.",
-     "Builder deposits | 1,003,209 | 927,004",
-     "Development guarantee holdback liability | 100,000 | 100,000",
-     "Total liabilities | 4,704,980 | 3,401,845"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the Q3 2026 Form 10-Q cash flow statement",
-    "claim": "In the nine months ended September 30, 2026, Millrose generated 2,558,409 in net cash flows from operating activities (compared with 2,535,829 in the prior-year period), while recording (3,369,202) in net cash used in investing activities and 840,282 in net cash flows from financing activities (table in thousands).",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [
-     "Net cash flows from operating activities | 2,558,409 | 2,535,829",
-     "Net cash used in investing activities | (3,369,202) | (4,390,372)",
-     "Net cash flows from financing activities | 840,282 | 2,097,121"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in Q3 2026 Form 10-Q cash flow statement and inferred from FY 2025 Form 10-K business model description",
-    "claim": "Operating cash flow quality is shaped by capital recycling classification, because 2,196,771 of nine-month 2026 operating cash inflow came from homesite takedowns net of builder deposit credits, whereas (3,150,232) in investments in homesites under option contracts net of builder deposits were classified in investing cash flows (table in thousands).",
-    "facts": [
-     "F3",
-     "P1"
-    ],
-    "quotes": [
-     "Takedowns of homesites under option contracts, net of builder deposit credits | 2,196,771 | 2,224,076",
-     "Investments in homesites under option contracts, net of builder deposits | (3,150,232) | (3,787,431)",
-     "As Millrose sells fully developed homesites, capital is recycled into future land acquisitions for homebuilders, providing counterparties with durable access to community growth."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "Stated in Q3 2026 Form 10-Q income statement, MD&A, and Q3 2026 earnings release",
-    "claim": "Underlying recurring earnings come from monthly cash option fees\u2014590,180 in nine-month 2026 option fee revenues (table in thousands) on $9,245,400 of Invested Capital (table in thousands) at a 9.3% weighted average yield\u2014supporting nine-month net income of 378,767 (table in thousands) and nine-month AFFO of $386,996 (table in thousands), or $2.33 per diluted share.",
-    "facts": [
-     "F2",
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "Option fee revenues | $ 209,480 | $ 170,326 | $ 590,180 | $ 391,491",
-     "Total Invested Capital as of September 30, 2026 | $5,874,229 | $3,371,171 | $9,245,400",
-     "Weighted Average Yield as of September 30, 2026 (5) | 8.5% | 10.8% | 9.3%",
-     "Net income | 130,002 | 105,060 | 378,767 | 257,626",
-     "AFFO attributable to Millrose Properties, Inc. common stockholders | $386,996 | $302,292",
-     "AFFO diluted earnings per share of Class A and Class B common stock | $2.33 | $1.82"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in Q3 2026 Form 10-Q income and cash flow statements",
-    "claim": "Cash generation quality faces offsets because all 12,605 of nine-month 2026 development loan income was non-cash interest paid-in-kind ((12,605) operating cash flow adjustment), cash paid for interest rose to 143,882 from 22,960, and dividends paid of (378,522) consumed nearly all net income (tables in thousands).",
-    "facts": [
-     "F2",
-     "F3"
-    ],
-    "quotes": [
-     "Development loan income | 1,524 | 8,934 | 12,605 | 19,469",
-     "Interest paid-in-kind | (12,605) | (11,889)",
-     "Cash paid for interest | 143,882 | 22,960",
-     "Dividends paid to stockholders | (378,522) | (177,624)"
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "Stated in FY 2025 Form 10-K Risk Factors, Q3 2026 Form 10-Q MD&A, and Q3 2026 earnings release",
-    "claim": "Recurring cash flow remains concentrated in Lennar\u2014which accounted for $5,874,229 of $9,245,400 in Invested Capital at September 30, 2026 (table in thousands), with approximately 42% of the asset base outside Lennar pro forma for Dream Finders\u2014while counterparties have no obligation to exercise options in a downturn and Lennar can stop all monthly option payments after a ten-day cure period under its Enforcement Rights.",
-    "facts": [
-     "P2",
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "Total Invested Capital as of September 30, 2026 | $5,874,229 | $3,371,171 | $9,245,400",
-     "With the completion of the Dream Finders financing, approximately 42% of our asset base is now invested outside the Lennar Master Program Agreement, reflecting what Millrose has always been: a comprehensive capital solutions platform for the homebuilding industry.",
-     "However, our counterparties are under no obligation to exercise their land purchase options and purchase the homesites, and they may decline to exercise them in the event of a significant downturn in the market.",
-     "If we refuse to sell homesites to Lennar after it exercises a purchase option, Lennar has an Enforcement Right by which it can compel us to sell and, if we fail to comply within a ten-day cure period, Lennar may immediately stop all monthly option payments on all properties covered by the Lennar Agreements without penalty or breach."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in FY 2025 Form 10-K Item 1 and Q3 2026 Form 10-Q MD&A",
-    "claim": "Millrose's senior notes have staggered maturities from 2029 to 2032, consisting of $500.0 million of 6.500% notes due 2029, $1.25 billion of 6.375% notes due 2030, $500.0 million of 6.750% notes due 2031, and $750 million of 6.25% notes due 2032.",
+    "basis": "Inferred: the items state an intention to elect and do not confirm that the election was made.",
+    "claim": "Has the company completed its REIT election and met the qualification requirements for the taxable year ended in 2025 and after?",
     "facts": [
      "P1",
-     "P4"
-    ],
-    "quotes": [
-     "On August 7, 2025, we issued $1.25 billion aggregate principal amount of 6.375% senior notes due 2030, using the net proceeds therefrom to repay $500 million principal amount outstanding under the DDTL Credit Facility and $450 million principal amount outstanding under the Revolving Credit Facility, and the remainder was used for general corporate purposes.",
-     "On September 11, 2025, we issued $750 million aggregate principal amount of 6.25% senior notes due 2032, using the net proceeds therefrom to repay the entire $500 million remaining principal amount outstanding under the DDTL Credit Facility, and related expenses.",
-     "On September 22, 2026, the Company announced a private offering (the \u201cOctober 2026 Offering\u201d) of $1.0 billion aggregate principal amount of senior notes in two separate tranches, one consisting of $500.0 million aggregate principal amount of 6.500% senior notes due 2029 (the \u201c2029 Notes\u201d) and the other consisting of $500.0 million aggregate principal amount of 6.750% senior notes due 2031 (the \u201c2031 Notes\u201d and, together with the 2029 Notes, the \u201c2026 Senior Notes\u201d), which closed on October 6, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in Q3 2026 Form 10-Q MD&A and FY 2025 Form 10-K Risk Factors",
-    "claim": "Beyond its senior notes, Millrose's March 25, 2026 Credit Agreement provides a four-year Revolving Credit Facility (with an uncommitted accordion up to $2.5 billion aggregate) and a first-year $500 million DDTL Credit Facility, and debt can be met through recurring portfolio income ($221 implied quarterly run rate, table in millions), homesite takedowns over a 3.3 years weighted average remaining life, liquidity, and debt-market refinancing subject to the 1:1 debt-to-equity limit.",
-    "facts": [
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "On March 25, 2026, the Company entered into the Credit Agreement (as defined below) that provides for (i) a four-year Revolving Credit Facility (as defined below) with commitments in an aggregate amount of $1.335 billion, (ii) a DDTL Credit Facility (as defined below) in an aggregate amount of $500 million that may be utilized during the first year following the Effective Date (as defined below), and (iii) an uncommitted accordion feature that allows the Company to seek additional loan commitments under the Credit Agreement in the future, subject to an aggregate maximum commitment amount of $2.5 billion.",
-     "Implied Quarterly Income Run Rate as of September 30, 2026 (6) | $128 | 93 | $221",
-     "Weighted Average Remaining Life as of September 30, 2026 (7) | 3.8 years | 2.4 years | 3.3 years",
-     "Under the Lennar Agreements, Millrose may not enter into third-party financing arrangements that would cause the combined debt-to-equity ratio of Millrose and its affiliates to exceed 1:1 without Lennar\u2019s prior approval."
-    ],
-    "support": "supported"
-   }
-  ],
-  "growth_thesis": [
-   {
-    "basis": "stated in P1 and P4",
-    "claim": "Millrose drives recurring option fee revenue by recycling net cash proceeds from homesite takedowns into new land acquisitions and development funding.",
-    "facts": [
-     "P1",
-     "P4"
-    ],
-    "quotes": [
-     "As Millrose sells fully developed homesites, capital is recycled into future land acquisitions for homebuilders, providing counterparties with durable access to community growth.",
-     "While we are continuously receiving and redeploying capital, we are earning current income in the form of monthly option payments from our counterparties, generating cash yield for stockholders."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2",
-    "claim": "Continued capital-recycling growth requires homebuilder counterparties to keep exercising their purchase options rather than forfeiting deposits during a housing downturn.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "The continued sustainability of Millrose\u2019s recycled capital business model, which is intended to generally provide Millrose with reliable, consistent and uninterrupted access to capital, is contingent on our counterparties electing to exercise their land purchase options.",
-     "However, our counterparties are under no obligation to exercise their land purchase options and purchase the homesites, and they may decline to exercise them in the event of a significant downturn in the market."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P6 and P4",
-    "claim": "Portfolio expansion and yield accretion are driven by growing Other Agreements outside Lennar to 21 counterparties and $3.4 billion of Invested Capital at a 10.8% weighted average yield.",
-    "facts": [
-     "P6",
-     "P4"
-    ],
-    "quotes": [
-     "Millrose funded an additional $714 million under Other Agreements at a weighted average yield of 10.8%, bringing homesites under option contracts and other related assets to $3.8 billion and Invested Capital net of realized homesite sales of $3.4 billion as of September 30, 2026.",
-     "This capital growth of approximately $521 million compared to the prior quarter reflects the organic expansion of Millrose's business model, including the continued diversification of its builder base to 21 counterparties outside of Lennar."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2",
-    "claim": "Sustaining non-Lennar builder growth requires attracting and retaining additional counterparties despite Lennar's Capital Priority Right and exclusive Founder's Rights.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Although we have diversified our counterparty base since the Spin-Off and intend to continue doing so, there is no assurance that we will successfully attract or retain additional counterparties in the near term.",
-     "Additionally, Lennar\u2019s Capital Priority Right limits the amount of capital Millrose has available for transactions with counterparties other than Lennar or Lennar Related Ventures, which may make it difficult to provide our homesite option platform to such counterparties."
-    ],
-    "support": "quote_not_found"
-   },
-   {
-    "basis": "stated in P1, P4, and P6",
-    "claim": "Millrose expands its asset base by financing homebuilder acquisitions, including $494.5 million for New Home's Landsea transaction and approximately $1.068 billion for Dream Finders' acquisition of Beazer Homes.",
-    "facts": [
-     "P1",
-     "P4",
      "P6"
     ],
     "quotes": [
-     "On June 25, 2025, New Home completed the acquisition of Landsea and we funded land banking capital of $494.5 million at closing, acquiring a portfolio of homesites, subject to option agreements with New Home.",
-     "Total funding provided by the Company to Dream Finders was approximately $1.068 billion.",
-     "Pro forma for the transaction, approximately 42% of Millrose\u2019s asset base is now invested outside the Lennar Master Program Agreement, underscoring the growing role Millrose's platform plays in enabling capital-efficient consolidation across the homebuilding industry."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred from the leverage cap in P2 and M&A funding sources in P4",
-    "claim": "Continuing to grow through large M&A financing deals requires ongoing industry consolidation demand and enough borrowing headroom under the 1:1 debt-to-equity limit.",
-    "facts": [
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "Additionally, our ability to obtain additional debt financing is subject to the Debt-to-Equity Ratio Limit, which may restrict the level of financing we can obtain.",
-     "Under the Lennar Agreements, Millrose may not enter into third-party financing arrangements that would cause the combined debt-to-equity ratio of Millrose and its affiliates to exceed 1:1 without Lennar\u2019s prior approval."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P4 and P6",
-    "claim": "Millrose is expanding into new residential verticals through its first Class A multifamily land banking facility with JPI and the acquisition of 1,233 single-family rental homes for approximately $333 million, with agreements for 620 more.",
-    "facts": [
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "The land banking facility represents the Company\u2019s first multifamily land banking partnership, under which it will acquire and fund development of homesites and execute option agreements with JPI during the development period.",
-     "During the third quarter of 2026, the Company acquired 1,233 single-family residential properties from Lennar for approximately $333 million, inclusive of acquisition costs and capitalized property costs, which was financed with borrowings of approximately $213 million under our SFR Secured Credit Facility and cash on hand.",
-     "The Company has entered into agreements with Lennar to acquire 620 additional single-family residential properties for an aggregate purchase price of approximately $150.3 million, with an expected net investment of approximately $50 million after anticipated asset-level limited recourse financing."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred from P4's third-party service provider and SFR facility disclosures and P2's operational structure",
-    "claim": "Scaling the single-family rental and multifamily verticals depends on effective third-party property and asset management and continued availability of asset-level financing.",
-    "facts": [
-     "P4",
-     "P2"
-    ],
-    "quotes": [
-     "The Company has engaged a third-party service provider to support property management, real estate development, and asset management activities for these properties.",
-     "The SFR Secured Credit Facility provides for a revolving credit facility with commitments in an aggregate amount of up to $235.0 million."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P6 and P4",
-    "claim": "The Lennar Master Program Agreement anchors recurring cash flow with approximately $5.9 billion of Invested Capital earning an 8.5% weighted average yield.",
-    "facts": [
-     "P6",
-     "P4"
-    ],
-    "quotes": [
-     "The Lennar relationship remains foundational to the Millrose platform, providing a stable base of recurring cash flow.",
-     "As of September 30, 2026, the Lennar homesites under option contracts were $6.3 billion and the Lennar Invested Capital balance was approximately $5.9 billion with a weighted average yield of 8.5%."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2",
-    "claim": "Continued growth from Lennar requires Lennar to keep offering new transactions voluntarily, because Lennar has no contractual obligation to bring Millrose future business.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "The Lennar Agreements do not have an expiration date; however, Lennar is not obligated to enter into future transactions with Millrose or provide any new business opportunities to Millrose, including referrals of Lennar Related Ventures."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P4",
-    "claim": "Expanding debt facilities\u2014including raising Revolving Credit Facility commitments to $1.385 billion and closing $1.0 billion of senior notes\u2014supplies growth capital beyond retained earnings.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "On September 21, 2026, the Company and the guarantors entered into the Commitment and Acceptance, by and among the Company, the guarantors, JPMorgan Chase Bank, N.A., as administrative agent for the lenders, and Flagstar Bank, N.A., under which the Company exercised the accordion feature under the Credit Agreement to increase the aggregate amount of commitments of the Revolving Credit Facility by $50 million to $1.385 billion.",
-     "On September 22, 2026, the Company announced a private offering (the \u201cOctober 2026 Offering\u201d) of $1.0 billion aggregate principal amount of senior notes in two separate tranches, one consisting of $500.0 million aggregate principal amount of 6.500% senior notes due 2029 (the \u201c2029 Notes\u201d) and the other consisting of $500.0 million aggregate principal amount of 6.750% senior notes due 2031 (the \u201c2031 Notes\u201d and, together with the 2029 Notes, the \u201c2026 Senior Notes\u201d), which closed on October 6, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2 for the leverage cap and inferred from P4 coupon rates and P6 debt metrics",
-    "claim": "Debt-funded portfolio growth can continue only while Millrose accesses credit at spreads below asset yields and remains within the 1:1 debt-to-equity limit or secures Lennar's consent.",
-    "facts": [
-     "P2",
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "Under the Lennar Agreements, Millrose may not enter into third-party financing arrangements that would cause the combined debt-to-equity ratio of Millrose and its affiliates to exceed 1:1 without Lennar\u2019s prior approval.",
-     "Total corporate debt was $3.1 billion, with a debt-to-capitalization ratio of 36%."
-    ],
-    "support": "supported"
-   }
-  ],
-  "material_events": [
-   {
-    "basis": "stated in the cited item (10-K Item 1 Business)",
-    "claim": "Millrose completed its spin-off from Lennar through a distribution of approximately 80% of its Common Stock, listed on the New York Stock Exchange under MRP, received approximately $5.5 billion in land assets (approximately 87,000 homesites) and approximately $1.0 billion in cash (including $585 million of option cash deposit liabilities), and entered into a Revolving Credit Agreement of up to $1.335 billion.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "The Spin-Off was completed on February 7, 2025, at which time we became an independent, publicly traded company and our Class A common stock was listed on the New York Stock Exchange under the symbol \u201cMRP\u201d.",
-     "On February 7, 2025, we completed our Spin-Off from Lennar through a distribution of approximately 80% of our Common Stock to holders of Lennar common stock as of the close of business on January 21, 2025.",
-     "In connection with the Spin-Off, we received a contribution from Lennar of approximately $5.5 billion in land assets, representing approximately 87,000 homesites, and cash of approximately $1.0 billion, which included $585 million of cash deposit liabilities related to option contracts with Lennar.",
-     "In addition, Millrose entered into the Revolving Credit Agreement with a commitment amount of up to $1.335 billion (together with the Revolving Credit Agreement, the \u201cRevolving Credit Facility\u201d) that is scheduled to mature on February 7, 2028."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (10-K Item 1 Business)",
-    "claim": "Millrose acquired 100% of the outstanding stock of RCH Holdings, Inc., a parent holding company of Rausch, gaining approximately 25,000 homesites for approximately $859 million in cash net of Lennar-funded option deposits and other holdbacks.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "On February 10, 2025, we acquired approximately 25,000 homesites through the acquisition of 100% of the outstanding stock of RCH Holdings, Inc., a newly formed parent holding company of Rausch, for approximately $859 million in cash, which is net of option deposits funded by Lennar and other holdbacks."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (10-K Item 1 Business)",
-    "claim": "Following a commitment of up to $700 million to support New Home's acquisition of Landsea, Millrose funded $494.5 million in cash at closing to acquire $522.8 million in land assets comprising 4,186 homesites net of $28.3 million in option contract deposits.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "On May 12, 2025, we entered into a commitment with the New Home Company (\u201cNew Home\u201d) for Millrose to provide land banking capital of up to $700 million to support New Home\u2019s acquisition of Landsea Homes (\u201cLandsea\u201d).",
-     "As a result of the transaction, we acquired $522.8 million in land assets, consisting of 4,186 homesites, for $494.5 million in cash, which is net of deposits of $28.3 million related to the option contracts."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (10-K Item 1 Business)",
-    "claim": "Millrose entered into a $1.0 billion delayed draw term loan facility (DDTL Credit Agreement) to fund the New Home transaction and later terminated the agreement with all obligations repaid in full.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "In connection with the New Home transaction, on June 24, 2025, Millrose entered into the DDTL Credit Agreement that provided for a delayed draw term loan facility (the \u201cDDTL Credit Facility\u201d) with commitments in the aggregate amount of $1.0 billion that was scheduled to mature on June 23, 2026.",
-     "On September 11, 2025, the DDTL Credit Agreement was terminated and all obligations thereunder were repaid in full."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (10-K Item 1 Business)",
-    "claim": "Millrose issued $1.25 billion aggregate principal amount of 6.375% senior notes due 2030, using net proceeds to repay $500 million under the DDTL Credit Facility and $450 million under the Revolving Credit Facility, with the remainder for general corporate purposes.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "On August 7, 2025, we issued $1.25 billion aggregate principal amount of 6.375% senior notes due 2030, using the net proceeds therefrom to repay $500 million principal amount outstanding under the DDTL Credit Facility and $450 million principal amount outstanding under the Revolving Credit Facility, and the remainder was used for general corporate purposes."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (10-K Item 1 Business)",
-    "claim": "Millrose issued $750 million aggregate principal amount of 6.25% senior notes due 2032, using net proceeds to repay the remaining $500 million principal amount under the DDTL Credit Facility and related expenses.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "On September 11, 2025, we issued $750 million aggregate principal amount of 6.25% senior notes due 2032, using the net proceeds therefrom to repay the entire $500 million remaining principal amount outstanding under the DDTL Credit Facility, and related expenses."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (10-K Item 1 Business)",
-    "claim": "Lennar completed an exchange offer of 8,049,594 Lennar Class A shares for 33,298,754 Millrose Class A shares, leaving Lennar with a de minimis amount of Millrose Common Stock.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "On November 26, 2025, Lennar announced the results of the Exchange Offer through which Lennar accepted an aggregate of 8,049,594 shares of Lennar Class A common stock in exchange for 33,298,754 shares of Class A Common Stock of Millrose.",
-     "The Exchange Offer was completed on November 28, 2025.",
-     "As a result, Lennar now owns a de minimis amount of Common Stock following the completion of the Exchange Offer."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (10-Q MD&A)",
-    "claim": "Millrose entered into a new Credit Agreement providing a $1.335 billion four-year Revolving Credit Facility, a $500 million DDTL Credit Facility, and an uncommitted accordion up to $2.5 billion total commitments, releasing liens under its prior secured revolving credit facility.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "On March 25, 2026, the Company entered into the Credit Agreement (as defined below) that provides for (i) a four-year Revolving Credit Facility (as defined below) with commitments in an aggregate amount of $1.335 billion, (ii) a DDTL Credit Facility (as defined below) in an aggregate amount of $500 million that may be utilized during the first year following the Effective Date (as defined below), and (iii) an uncommitted accordion feature that allows the Company to seek additional loan commitments under the Credit Agreement in the future, subject to an aggregate maximum commitment amount of $2.5 billion.",
-     "Upon the Effective Date, the liens securing the loans under the Company\u2019s prior secured revolving credit facility were released."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (10-Q MD&A)",
-    "claim": "Millrose announced the closing of the initial acquisition in a new Class A multifamily land banking facility established with JPI and Kennedy Lewis Investment Management, marking its initial multifamily land banking partnership.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "On July 30, 2026, the Company announced the closing of the first acquisition in a new land banking facility established by JPI, a premier developer of multifamily communities and subsidiary of Sumitomo Forestry Co., Ltd., and Kennedy Lewis Investment Management, to fund Class A multifamily land acquisition and development across JPI\u2019s target markets.",
-     "The land banking facility represents the Company\u2019s first multifamily land banking partnership, under which it will acquire and fund development of homesites and execute option agreements with JPI during the development period."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (10-Q MD&A)",
-    "claim": "Millrose amended the Credit Agreement to reduce the interest rate on the loans by 0.25% per annum.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "On August 5, 2026, the Company entered into Amendment No. 1 to the Credit Agreement.",
-     "The Credit Agreement was amended pursuant to Amendment No.1 to, among other things, reduce the rate at which the loans bear interest by 0.25% per annum."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (10-Q MD&A)",
-    "claim": "Millrose exercised the accordion feature under the Credit Agreement to increase aggregate Revolving Credit Facility commitments by $50 million to $1.385 billion.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "On September 21, 2026, the Company and the guarantors entered into the Commitment and Acceptance, by and among the Company, the guarantors, JPMorgan Chase Bank, N.A., as administrative agent for the lenders, and Flagstar Bank, N.A., under which the Company exercised the accordion feature under the Credit Agreement to increase the aggregate amount of commitments of the Revolving Credit Facility by $50 million to $1.385 billion."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (8-K earnings release)",
-    "claim": "Millrose declared and paid a quarterly dividend of $131.2 million, or $0.79 per share of Class A and Class B common stock.",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "On September 23, 2026, Millrose declared a quarterly dividend of $131.2 million, or $0.79 per share of Class A and Class B common stock.",
-     "The dividend was paid on October 15, 2026, to shareholders of record as of October 5, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (10-Q MD&A)",
-    "claim": "Millrose acquired 1,233 single-family residential rental properties from Lennar for approximately $333 million, financed with approximately $213 million of borrowings under the SFR Secured Credit Facility and cash on hand.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "During the third quarter of 2026, the Company acquired 1,233 single-family residential properties from Lennar for approximately $333 million, inclusive of acquisition costs and capitalized property costs, which was financed with borrowings of approximately $213 million under our SFR Secured Credit Facility and cash on hand."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (10-Q MD&A)",
-    "claim": "Millrose entered into agreements with Lennar to acquire 620 additional single-family residential properties for an aggregate purchase price of approximately $150.3 million.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "The Company has entered into agreements with Lennar to acquire 620 additional single-family residential properties for an aggregate purchase price of approximately $150.3 million, with an expected net investment of approximately $50 million after anticipated asset-level limited recourse financing."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (10-Q MD&A)",
-    "claim": "Millrose subsidiaries entered into the SFR Secured Credit Facility providing up to $235.0 million in revolving commitments with $213.1 million of borrowings outstanding.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "On September 30, 2026, certain subsidiaries of the Company entered into the SFR Secured Credit Facility.",
-     "The SFR Secured Credit Facility provides for a revolving credit facility with commitments in an aggregate amount of up to $235.0 million.",
-     "As of September 30, 2026, the Company had $213.1 million of outstanding borrowings under the SFR Secured Credit Facility."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (10-Q MD&A)",
-    "claim": "Millrose closed a $1.0 billion private senior notes offering in two tranches\u2014$500.0 million of 6.500% senior notes due 2029 and $500.0 million of 6.750% senior notes due 2031\u2014for general corporate purposes including Dream Finders homesite acquisitions and Revolving Credit Facility repayment.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "On September 22, 2026, the Company announced a private offering (the \u201cOctober 2026 Offering\u201d) of $1.0 billion aggregate principal amount of senior notes in two separate tranches, one consisting of $500.0 million aggregate principal amount of 6.500% senior notes due 2029 (the \u201c2029 Notes\u201d) and the other consisting of $500.0 million aggregate principal amount of 6.750% senior notes due 2031 (the \u201c2031 Notes\u201d and, together with the 2029 Notes, the \u201c2026 Senior Notes\u201d), which closed on October 6, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items (10-Q MD&A and 8-K earnings release)",
-    "claim": "Millrose provided approximately $1.068 billion in total capital support for Dream Finders' acquisition of Beazer Homes, comprising $170.6 million of preferred instrument funding during the third quarter followed by $896.9 million at closing ($316.9 million in a preferred instrument and $580.0 million in homesites under option agreements).",
-    "facts": [
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "During the third quarter of 2026, the Company provided acquisition funding of $170.6 million to support Dream Finders\u2019 acquisition of Beazer Homes USA, Inc. (\u201cBeazer Homes\u201d).",
-     "Subsequent to the third quarter of 2026, upon the completion of Dream Finders' acquisition of Beazer Homes, the Company provided an additional $896.9 million funding through the purchase of a preferred instrument issued by Dream Finders for $316.9 million, net of original issue discount, and through the acquisition of homesites subject to option agreements with Dream Finders for $580.0 million.",
-     "Total funding provided by the Company to Dream Finders was approximately $1.068 billion.",
-     "Millrose finalized approximately $1.1 billion capital support in connection with Dream Finders Homes' acquisition of Beazer Homes, effective October 20, 2026, with the acquisition having closed on that date."
-    ],
-    "support": "quote_not_found"
-   },
-   {
-    "basis": "stated in the cited item (8-K earnings release)",
-    "claim": "Millrose's Board of Directors authorized a new $250 million share repurchase program.",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "In October 2026, the Company\u2019s Board of Directors authorized a new $250 million share repurchase program, reflecting its confidence in the Company\u2019s strong financial performance and long-term prospects, while providing flexibility to opportunistically repurchase shares."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item (8-K earnings release)",
-    "claim": "Millrose raised its fourth quarter Adjusted Funds From Operations (AFFO) quarterly run-rate outlook to a range of $0.82 to $0.84 per share.",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "Third Quarter AFFO of $0.80 Per Share, the Sixth Consecutive Quarterly AFFO Increase; Raises Fourth Quarter AFFO Outlook to $0.82 to $0.84 Per Share"
-    ],
-    "support": "supported"
-   }
-  ],
-  "risks": [
-   {
-    "basis": "stated in P2 and reaffirmed in P5; mitigating contract structures and takedown activity stated in P1, P3, P4, and F3",
-    "claim": "Millrose's recycled capital business model depends on counterparties electing to exercise land purchase options that they are under no obligation to exercise.",
-    "facts": [
-     "P2",
-     "P1",
-     "P3",
-     "P4",
-     "P5",
-     "F3"
-    ],
-    "quotes": [
-     "The continued sustainability of Millrose\u2019s recycled capital business model, which is intended to generally provide Millrose with reliable, consistent and uninterrupted access to capital, is contingent on our counterparties electing to exercise their land purchase options.",
-     "However, our counterparties are under no obligation to exercise their land purchase options and purchase the homesites, and they may decline to exercise them in the event of a significant downturn in the market."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2 and reaffirmed in P5; operating status stated in P3, P4, and P6",
-    "claim": "Lennar holds exclusive Enforcement Rights under non-arm's-length agreements that allow it to compel homesite sales and stop all monthly option payments on covered properties during a dispute.",
-    "facts": [
-     "P2",
-     "P3",
-     "P4",
-     "P5",
-     "P6"
-    ],
-    "quotes": [
-     "If we refuse to sell homesites to Lennar after it exercises a purchase option, Lennar has an Enforcement Right by which it can compel us to sell and, if we fail to comply within a ten-day cure period, Lennar may immediately stop all monthly option payments on all properties covered by the Lennar Agreements without penalty or breach.",
-     "Because we lacked independent management prior to the Spin-Off, the agreements we entered into were not negotiated at arm\u2019s length, and we did not independently confirm that their terms were consistent with market standards."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2 and reaffirmed in P5; diversification figures stated in P4 and P6",
-    "claim": "Millrose derives its primary business and revenues from Lennar, which has no obligation to provide future transactions and holds a Capital Priority Right that can limit capital for other counterparties.",
-    "facts": [
-     "P2",
-     "P4",
-     "P5",
-     "P6"
-    ],
-    "quotes": [
-     "Since the Spin-Off, our primary business and source of revenues have been and will continue to be from Lennar pursuant to the Lennar Agreements.",
-     "The Lennar Agreements do not have an expiration date; however, Lennar is not obligated to enter into future transactions with Millrose or provide any new business opportunities to Millrose, including referrals of Lennar Related Ventures.",
-     "Additionally, Lennar\u2019s Capital Priority Right limits the amount of capital Millrose has available for transactions with counterparties other than Lennar or Lennar Related Ventures, which may make it difficult to provide our homesite option platform to such counterparties."
-    ],
-    "support": "quote_not_found"
-   },
-   {
-    "basis": "stated in P2 and reaffirmed in P5; portfolio diversification and capitalization stated in P3 and P6",
-    "claim": "A bankruptcy filing by Lennar or another major counterparty could render key option agreements unenforceable, recharacterize them, or force Millrose into bankruptcy.",
-    "facts": [
-     "P2",
-     "P3",
-     "P5",
-     "P6"
-    ],
-    "quotes": [
-     "If we or any of our major counterparties, including Lennar, enter into bankruptcy, key agreements such as the Master Program Agreement or the Master Option Agreement may become unenforceable.",
-     "In the event of a bankruptcy filing, whether voluntary or involuntary, these agreements could be recharacterized as secured financing arrangements, leases, or executory contracts and may be amended or rejected by the bankruptcy court.",
-     "Given the significance of our agreements with Lennar to our operations, if Lennar entered into bankruptcy it would likely have a severe adverse impact on our business and could force us into bankruptcy unless we are able to quickly establish relationships with other Lennar Related Ventures or additional counterparties."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "debt limit stated in P2 and P5; balances, cash flows, liquidity, and commitments stated in F1, F2, F3, P4, and P6",
-    "claim": "Millrose is restricted by a 1:1 combined debt-to-equity ratio limit without Lennar's prior approval and faces higher debt obligations alongside substantial new funding commitments.",
-    "facts": [
-     "P2",
-     "F1",
-     "F2",
-     "F3",
-     "P4",
-     "P5",
-     "P6"
-    ],
-    "quotes": [
-     "Under the Lennar Agreements, Millrose may not enter into third-party financing arrangements that would cause the combined debt-to-equity ratio of Millrose and its affiliates to exceed 1:1 without Lennar\u2019s prior approval.",
-     "Additionally, our ability to obtain additional debt financing is subject to the Debt-to-Equity Ratio Limit, which may restrict the level of financing we can obtain.",
-     "The Company has entered into agreements with Lennar to acquire 620 additional single-family residential properties for an aggregate purchase price of approximately $150.3 million, with an expected net investment of approximately $50 million after anticipated asset-level limited recourse financing."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2 and reaffirmed in P5",
-    "claim": "Millrose did not obtain independent appraisals or environmental reports from independent consultants on its Spin-Off and Rausch real estate assets and directly bears environmental remediation and compliance costs.",
-    "facts": [
-     "P2",
-     "P5"
-    ],
-    "quotes": [
-     "We have not obtained independent appraisals or valuations for our real estate assets, including the assets acquired in the Spin-Off and the Rausch Transaction.",
-     "We have not obtained Phase I or similar environmental reports from independent consultants for our real estate assets, including those acquired in the Spin-Off from Lennar and in the Rausch Transaction.",
-     "Such costs would be incurred by Millrose directly, as they would not be paid for by our Manager pursuant to the Management Agreement."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "concentration risk stated in P2 and reaffirmed in P5; state concentration percentages stated in P3; geographic footprint stated in P4 and P6",
-    "claim": "Approximately 50% of Millrose's property assets are concentrated in California, Florida, and Texas, with approximately 41% located in Florida and Texas.",
-    "facts": [
-     "P2",
-     "P3",
-     "P4",
-     "P5",
-     "P6"
-    ],
-    "quotes": [
-     "Our Real Estate Portfolio is concentrated in three states (California, Florida and Texas), with a substantial portion located in Florida and Texas.",
-     "Approximately 50% of the property assets are concentrated in three states (California, Florida, and Texas) and approximately 41% are located in two strong housing market states: Florida and Texas (where we believe the market has healthy underlying demographic and/or economic trends primarily driven by generally steadily growing population)."
-    ],
-    "support": "quote_not_found"
-   },
-   {
-    "basis": "stated in P2 and reaffirmed in P5; fee terms and operating performance stated in P1, P3, F2, and P6",
-    "claim": "Millrose has no employees or infrastructure carryover from Lennar and depends entirely on its external Manager, Kennedy Lewis Land and Residential Advisors LLC, which could alter strategies or seek to renegotiate the Management Agreement.",
-    "facts": [
-     "P1",
-     "P2",
-     "P3",
-     "P5",
-     "P6",
-     "F2"
-    ],
-    "quotes": [
-     "The Spin-Off did not include the carryover of any existing operations, personnel or other infrastructure.",
-     "We do not benefit from administrative and support services from Lennar and instead rely on the Manager pursuant to the terms of the Management Agreement.",
-     "If the cost of these investments exceeds the Management Fee, our Manager may seek to renegotiate the Management Agreement.",
-     "KL may decide to execute on different business strategies and make business decisions different than those made in the past, which may lead to outcomes that do not achieve anticipated objectives and may adversely affect our financial performance."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2 and reaffirmed in P5; counterparty development and insurance obligations stated in P1",
-    "claim": "Counterparties are not obligated to complete home construction they begin on Millrose homesites, and Millrose has no monetary remedies if they stop vertical construction.",
-    "facts": [
-     "P1",
-     "P2",
-     "P5"
-    ],
-    "quotes": [
-     "While the counterparty construction agreements are guaranteed by our counterparties and require specific performance for Land Development, the counterparty agreements do not obligate them to complete home construction.",
-     "As a result, we would have no remedies or monetary penalties if our counterparties stop home construction.",
-     "If our counterparties default or do not exercise their purchase option on homesites with unfinished home construction, it may be difficult to sell those homesites to other buyers, who may be unwilling or unable to complete the work."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2, P4, P5, P6, and F1",
-    "claim": "Millrose has a limited operating history as an independent company and has expanded into single-family rental properties and preferred equity, including pending rental purchase agreements carrying potential deposit loss.",
-    "facts": [
-     "P2",
-     "P4",
-     "P5",
-     "P6",
-     "F1"
-    ],
-    "quotes": [
-     "Because we have limited operating history as an independent public company, you have a limited basis on which to evaluate our ability to achieve our business objectives and perform as a standalone and separate business.",
-     "In the event that the Company elects not to acquire some or all of the properties, the Company may incur certain payment obligations in connection there-with, including potential loss of deposits."
-    ],
-    "support": "quote_not_found"
-   }
-  ],
-  "thesis_change": [
-   {
-    "basis": "stated in F2 and P4; no evidence items became effective after the prior analysis",
-    "claim": "Option fee revenues rose from $ 391,491 (table in thousands) to $ 590,180 (table in thousands) across the nine-month periods, with Total Invested Capital reaching $9,245,400 (table in thousands) at a 9.3% weighted average yield, and no newer evidence alters this.",
-    "facts": [
-     "F2",
-     "P4"
-    ],
-    "quotes": [
-     "Option fee revenues | $ 209,480 | $ 170,326 | $ 590,180 | $ 391,491",
-     "Total Invested Capital as of September 30, 2026 | $5,874,229 | $3,371,171 | $9,245,400",
-     "On a total portfolio basis, the weighted average yield was 9.3% as of September 30, 2026."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1 and P2; no evidence items became effective after the prior analysis",
-    "claim": "Sustaining Millrose's recycled capital business model remains contingent on counterparties electing to exercise land purchase options that they have no obligation to exercise, with no newer evidence altering this.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "The continued sustainability of Millrose\u2019s recycled capital business model, which is intended to generally provide Millrose with reliable, consistent and uninterrupted access to capital, is contingent on our counterparties electing to exercise their land purchase options.",
-     "However, our counterparties are under no obligation to exercise their land purchase options and purchase the homesites, and they may decline to exercise them in the event of a significant downturn in the market.",
-     "Pursuant to the option agreements, our counterparties have the right but not the obligation to purchase finished homesites at predetermined takedown prices and on predetermined takedown schedules."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3, P4, and P6; no evidence items became effective after the prior analysis",
-    "claim": "Millrose expanded its counterparty base from 15 counterparties to 22 homebuilder and developer relationships, growing Invested Capital under Other Agreements to $3,371,171 (table in thousands) at a 10.8% weighted average yield versus 8.5% under the Master Program Agreement, unchanged by any newer evidence.",
-    "facts": [
-     "P3",
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "As of December 31, 2025, we had 142,139 homesites with 15 counterparties which were included in 66 separate pools, in accordance with the applicable Multiparty Cross Agreements.",
-     "Expanded Counterparty Base to 22 Homebuilder and Developer Relationships",
-     "Total Invested Capital as of September 30, 2026 | $5,874,229 | $3,371,171 | $9,245,400",
-     "Weighted Average Yield as of September 30, 2026 (5) | 8.5% | 10.8% | 9.3%"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1 and P4; no evidence items became effective after the prior analysis",
-    "claim": "Millrose funded $494.5 million in land banking capital for New Home's acquisition of Landsea and approximately $1.068 billion in total funding for Dream Finders' acquisition of Beazer Homes, with no newer evidence altering this.",
-    "facts": [
-     "P1",
-     "P4"
-    ],
-    "quotes": [
-     "On June 25, 2025, New Home completed the acquisition of Landsea and we funded land banking capital of $494.5 million at closing, acquiring a portfolio of homesites, subject to option agreements with New Home.",
-     "Total funding provided by the Company to Dream Finders was approximately $1.068 billion."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2 and P4; no evidence items became effective after the prior analysis",
-    "claim": "Funding acquisitions and portfolio growth relies on obtaining debt financing without exceeding the 1:1 combined debt-to-equity ratio limit under the Lennar Agreements without Lennar's prior approval, unchanged by any newer evidence.",
-    "facts": [
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "In addition to our existing debt obligations under the Revolving Credit Facility, 2030 Notes, and 2032 Notes, we may pursue additional debt financing to support our business growth initiatives.",
-     "Under the Lennar Agreements, Millrose may not enter into third-party financing arrangements that would cause the combined debt-to-equity ratio of Millrose and its affiliates to exceed 1:1 without Lennar\u2019s prior approval.",
-     "Net proceeds from the offering, together with borrowings under the DDTL Credit Facility (as defined below), were used for general corporate purposes, including the acquisition of homesites associated with Dream Finders\u2019 acquisition of Beazer Homes, and to repay borrowings outstanding under the Revolving Credit Facility."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P4; no evidence items became effective after the prior analysis",
-    "claim": "Millrose closed its first multifamily land banking acquisition with JPI and acquired 1,233 single-family residential properties from Lennar for approximately $333 million, with agreements for 620 additional properties, unchanged by any newer evidence.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "On July 30, 2026, the Company announced the closing of the first acquisition in a new land banking facility established by JPI, a premier developer of multifamily communities and subsidiary of Sumitomo Forestry Co., Ltd., and Kennedy Lewis Investment Management, to fund Class A multifamily land acquisition and development across JPI\u2019s target markets.",
-     "During the third quarter of 2026, the Company acquired 1,233 single-family residential properties from Lennar for approximately $333 million, inclusive of acquisition costs and capitalized property costs, which was financed with borrowings of approximately $213 million under our SFR Secured Credit Facility and cash on hand.",
-     "The Company has entered into agreements with Lennar to acquire 620 additional single-family residential properties for an aggregate purchase price of approximately $150.3 million, with an expected net investment of approximately $50 million after anticipated asset-level limited recourse financing."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1, P2, P3, and P4; no evidence items became effective after the prior analysis",
-    "claim": "Scaling new verticals and operations continues to depend on external management by Kennedy Lewis, a third-party service provider for rental properties, and anticipated asset-level limited recourse financing because Millrose has no internal employees or carryover infrastructure, with no newer evidence altering this.",
-    "facts": [
-     "P1",
-     "P2",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "We are externally managed and advised by our Manager, Kennedy Lewis Land and Residential Advisors LLC, pursuant to the Management Agreement between Millrose and KL entered into on February 7, 2025.",
-     "The Spin-Off did not include the carryover of any existing operations, personnel or other infrastructure.",
-     "All personnel are employed by the Manager or an affiliate of the Manager, and their salaries are paid by the Manager or affiliate, as relevant; therefore, we do not record personnel-related expenses, including salaries, benefits, and share-based compensation for any employees.",
-     "The Company has engaged a third-party service provider to support property management, real estate development, and asset management activities for these properties."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1, P4, and P6; no evidence items became effective after the prior analysis",
-    "claim": "Millrose grew its homesite portfolio from 142,139 to 156,729 homesites, increased Revolving Credit Facility commitments to $1.385 billion, and raised its fourth quarter AFFO per share outlook to $0.82 to $0.84, unchanged by any newer evidence.",
-    "facts": [
-     "P1",
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "As of December 31, 2025, we had 142,139 homesites in 933 properties (also known as communities) across 30 states.",
-     "As of September 30, 2026, homesite assets consisted of 834 properties (also known as communities) in 30 states across the United States, totaling approximately 156,729 homesites, with an approximate aggregate value of $9.9 billion of homesites under option contracts.",
-     "On September 21, 2026, the Company and the guarantors entered into the Commitment and Acceptance, by and among the Company, the guarantors, JPMorgan Chase Bank, N.A., as administrative agent for the lenders, and Flagstar Bank, N.A., under which the Company exercised the accordion feature under the Credit Agreement to increase the aggregate amount of commitments of the Revolving Credit Facility by $50 million to $1.385 billion.",
-     "Third Quarter AFFO of $0.80 Per Share, the Sixth Consecutive Quarterly AFFO Increase; Raises Fourth Quarter AFFO Outlook to $0.82 to $0.84 Per Share"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2; no evidence items became effective after the prior analysis",
-    "claim": "Sustaining portfolio scale continues to depend on Lennar choosing to bring new opportunities because Lennar has no obligation to enter into future transactions or grant Millrose exclusivity, with no newer evidence altering this.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "The Lennar Agreements do not have an expiration date; however, Lennar is not obligated to enter into future transactions with Millrose or provide any new business opportunities to Millrose, including referrals of Lennar Related Ventures.",
-     "While the Lennar Agreements contemplate an ongoing business relationship and grant Lennar a Capital Priority Right, they do not provide us with exclusivity, rights of first refusal, first look, or other priorities for future opportunities."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1 and P2; no evidence items became effective after the prior analysis",
-    "claim": "Millrose's recycled capital model remains dependent on counterparties electing to exercise land purchase options that they have no obligation to exercise, unchanged by any newer evidence.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "Pursuant to the option agreements, our counterparties have the right but not the obligation to purchase finished homesites at predetermined takedown prices and on predetermined takedown schedules.",
-     "However, our counterparties are under no obligation to exercise their land purchase options and purchase the homesites, and they may decline to exercise them in the event of a significant downturn in the market."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2; no evidence items became effective after the prior analysis",
-    "claim": "Lennar remains Millrose's primary business and revenue source while having no obligation to provide future transactions or exclusivity, with no newer evidence altering this.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Since the Spin-Off, our primary business and source of revenues have been and will continue to be from Lennar pursuant to the Lennar Agreements.",
-     "The Lennar Agreements do not have an expiration date; however, Lennar is not obligated to enter into future transactions with Millrose or provide any new business opportunities to Millrose, including referrals of Lennar Related Ventures."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2; no evidence items became effective after the prior analysis",
-    "claim": "Lennar holds exclusive Founder's Rights and Enforcement Rights under agreements not negotiated at arm's length, enabling it to compel homesite sales and stop monthly option payments after a ten-day cure period, unchanged by any newer evidence.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Lennar, as the original parent company of Millrose and the initial contributor of assets transferred to Millrose in connection with the Spin-Off, has certain Founder\u2019s Rights, which are exclusive to Lennar, including the Management Succession Consent Right, the Effective Equity Price Protection Right, the Enforcement Rights, the Applicable Rate Adjustment Right, the Capital Priority Right, the Secured Financing Collateral Consent Right, and the Pause Period Designation Right, among others.",
-     "Because we lacked independent management prior to the Spin-Off, the agreements we entered into were not negotiated at arm\u2019s length, and we did not independently confirm that their terms were consistent with market standards.",
-     "If we refuse to sell homesites to Lennar after it exercises a purchase option, Lennar has an Enforcement Right by which it can compel us to sell and, if we fail to comply within a ten-day cure period, Lennar may immediately stop all monthly option payments on all properties covered by the Lennar Agreements without penalty or breach."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2; no evidence items became effective after the prior analysis",
-    "claim": "A bankruptcy filing by Lennar or another major counterparty could render key option agreements unenforceable or cause them to be recharacterized by a bankruptcy court, with no newer evidence altering this.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "If we or any of our major counterparties, including Lennar, enter into bankruptcy, key agreements such as the Master Program Agreement or the Master Option Agreement may become unenforceable.",
-     "In the event of a bankruptcy filing, whether voluntary or involuntary, these agreements could be recharacterized as secured financing arrangements, leases, or executory contracts and may be amended or rejected by the bankruptcy court."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F1, P2, and P4; no evidence items became effective after the prior analysis",
-    "claim": "Debt obligations, net stood at 3,127,456 (table in USD thousands) prior to the $1.0 billion senior notes offering, while Lennar Agreements cap the combined debt-to-equity ratio at 1:1 without Lennar's prior approval, unchanged by any newer evidence.",
-    "facts": [
-     "F1",
-     "P2",
-     "P4"
-    ],
-    "quotes": [
-     "Debt obligations, net | 3,127,456 | 2,112,062",
-     "On September 22, 2026, the Company announced a private offering (the \u201cOctober 2026 Offering\u201d) of $1.0 billion aggregate principal amount of senior notes in two separate tranches, one consisting of $500.0 million aggregate principal amount of 6.500% senior notes due 2029 (the \u201c2029 Notes\u201d) and the other consisting of $500.0 million aggregate principal amount of 6.750% senior notes due 2031 (the \u201c2031 Notes\u201d and, together with the 2029 Notes, the \u201c2026 Senior Notes\u201d), which closed on October 6, 2026.",
-     "Under the Lennar Agreements, Millrose may not enter into third-party financing arrangements that would cause the combined debt-to-equity ratio of Millrose and its affiliates to exceed 1:1 without Lennar\u2019s prior approval."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2 and P3; no evidence items became effective after the prior analysis",
-    "claim": "Approximately 50% of Millrose's property assets are concentrated in California, Florida, and Texas, with approximately 41% in Florida and Texas, unchanged by any newer evidence.",
-    "facts": [
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "Approximately 50% of the property assets are concentrated in three states (California, Florida, Texas) and approximately 41% are located in two strong housing market states: Florida and Texas (where we believe the market has healthy underlying demographic and/or economic trends primarily driven by generally steadily growing population).",
-     "Our Real Estate Portfolio is concentrated in three states (California, Florida and Texas), with a substantial portion located in Florida and Texas."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2; no evidence items became effective after the prior analysis",
-    "claim": "Millrose did not obtain independent appraisals or Phase I environmental reports for Spin-Off and Rausch real estate assets and remains directly exposed to statutory and regulatory environmental liabilities, unchanged by any newer evidence.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "We have not obtained independent appraisals or valuations for our real estate assets, including the assets acquired in the Spin-Off and the Rausch Transaction.",
-     "We have not obtained Phase I or similar environmental reports from independent consultants for our real estate assets, including those acquired in the Spin-Off from Lennar and in the Rausch Transaction.",
-     "Under various laws, property owners may be required to investigate, clean up, and remove hazardous substances and may be held liable for property damage or personal injuries caused by such substances.",
-     "Such costs would be incurred by Millrose directly, as they would not be paid for by our Manager pursuant to the Management Agreement."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2; no evidence items became effective after the prior analysis",
-    "claim": "Counterparties are not contractually obligated to complete vertical home construction started on Millrose-owned homesites, creating resale and removal cost exposure upon default, with no newer evidence altering this.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "While the counterparty construction agreements are guaranteed by our counterparties and require specific performance for Land Development, the counterparty agreements do not obligate them to complete home construction.",
-     "If our counterparties default or do not exercise their purchase option on homesites with unfinished home construction, it may be difficult to sell those homesites to other buyers, who may be unwilling or unable to complete the work.",
-     "If the partially completed construction must be removed before a sale, we could incur significant additional costs that we may not have the financial capacity to cover, which could adversely affect our operations and limit our ability to maintain sufficient capital reserves for future property asset acquisitions."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1, P2, and P3; no evidence items became effective after the prior analysis",
-    "claim": "Millrose has a limited standalone operating history with no carryover personnel or infrastructure and relies on external management by Kennedy Lewis, unchanged by any newer evidence.",
-    "facts": [
-     "P1",
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "We are externally managed and advised by our Manager, Kennedy Lewis Land and Residential Advisors LLC, pursuant to the Management Agreement between Millrose and KL entered into on February 7, 2025.",
-     "Because we have limited operating history as an independent public company, you have a limited basis upon which to evaluate our ability to achieve our business objectives and perform as a standalone and separate business.",
-     "The Spin-Off did not include the carryover of any existing operations, personnel or other infrastructure."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P4; no evidence items became effective after the prior analysis",
-    "claim": "Millrose faces potential payment obligations and deposit losses if it elects not to acquire some or all of the 620 additional single-family residential properties from Lennar under agreements totaling approximately $150.3 million, unchanged by any newer evidence.",
-    "facts": [
-     "P4"
-    ],
-    "quotes": [
-     "The Company has entered into agreements with Lennar to acquire 620 additional single-family residential properties for an aggregate purchase price of approximately $150.3 million, with an expected net investment of approximately $50 million after anticipated asset-level limited recourse financing.",
-     "In the event that the Company elects not to acquire some or all of the properties, the Company may incur certain payment obligations in connection there-with, including potential loss of deposits."
-    ],
-    "support": "supported"
-   }
-  ],
-  "unresolved_questions": [
-   {
-    "basis": "stated in the cited items: P1 states intent to elect REIT status, P6 defines AFFO as excluding non-TRS tax expense post-election, and F2 reports ongoing quarterly income tax expense without separating TRS from REIT-level tax",
-    "claim": "Did Millrose formally complete its REIT election and qualification, and how much of its 4,884 (table in thousands) third-quarter income tax expense reflects ongoing taxable REIT subsidiary taxes?",
-    "facts": [
-     "P1",
-     "P6",
-     "F2"
-    ],
-    "quotes": [
-     "We intend to elect to be treated as a REIT for U.S. federal income tax purposes beginning with our taxable year ended December 31, 2025.",
-     "Defined as Adjusted Funds From Operations, which are calculated as the net income (computed in accordance with GAAP), excluding gains (or losses) from sales of property, plus real estate depreciation, adjusted to eliminate the impact of non-recurring items that are not reflective of ongoing operations and certain non-cash items that reduce or increase net income (loss) in accordance with GAAP, and also adjusted for income tax expense (other than income tax expenses of our TRSs) that will not be incurred following our election and qualification to be subject to tax as a REIT for U.S. federal income tax purposes."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P4 and P6, which summarize the funding amounts and 12% dividend while deferring full instrument terms to omitted Note 6 and Note 18",
-    "claim": "What are the redemption, maturity, covenant, and original issue discount terms on the $170.6 million third-quarter and $316.9 million post-quarter preferred instruments issued by Dream Finders carrying a 12% dividend?",
-    "facts": [
-     "P4",
-     "P6",
-     "F1"
-    ],
-    "quotes": [
-     "During the third quarter of 2026, the Company provided acquisition funding of $170.6 million to support Dream Finders\u2019 acquisition of Beazer Homes USA, Inc. (\u201cBeazer Homes\u201d).",
-     "Subsequent to the third quarter of 2026, upon the completion of Dream Finders' acquisition of Beazer Homes, the Company provided an additional $896.9 million funding through the purchase of a preferred instrument issued by Dream Finders for $316.9 million, net of original issue discount, and through the acquisition of homesites subject to option agreements with Dream Finders for $580.0 million.",
-     "The arrangement is structured as approximately $580 million (net of option deposits received) in land banking capital across approximately 7,000 homesites, more than half of which are finished, with a weighted average life of approximately 2.5 years, and approximately $488 million (net of original issue discount) in preferred equity in Dream Finders carrying a 12% dividend, of which $171 million was funded on September 14, 2026 and $317 million at closing."
-    ],
-    "support": "quote_not_found"
-   },
-   {
-    "basis": "stated in F1 (referencing omitted Note 12) and P4 (describing pending SFR acquisition agreements and the new JPI multifamily facility without total commitment caps)",
-    "claim": "What off-balance-sheet commitments, contingencies, and capital commitments under the JPI multifamily land banking facility or the 620 additional single-family property agreements totaling $150.3 million exist beyond the balance sheet?",
-    "facts": [
-     "F1",
-     "P4"
-    ],
-    "quotes": [
-     "Commitments and contingencies (See Note 12)",
-     "The Company has entered into agreements with Lennar to acquire 620 additional single-family residential properties for an aggregate purchase price of approximately $150.3 million, with an expected net investment of approximately $50 million after anticipated asset-level limited recourse financing.",
-     "The land banking facility represents the Company\u2019s first multifamily land banking partnership, under which it will acquire and fund development of homesites and execute option agreements with JPI during the development period."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F1, P4, and P6 for the asset balance and acquisition, while F2 displays only option fee revenues and development loan income without separate rental revenue or property expense lines",
-    "claim": "What rental revenues, operating expenses, occupancy rates, and depreciation are generated by the 1,233 single-family residential properties carried at 332,651 (table in thousands), and where are they recorded in the income statement?",
-    "facts": [
-     "F1",
-     "F2",
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "During the third quarter of 2026, the Company acquired 1,233 single-family residential properties from Lennar for approximately $333 million, inclusive of acquisition costs and capitalized property costs, which was financed with borrowings of approximately $213 million under our SFR Secured Credit Facility and cash on hand.",
-     "The acquisition was underwritten as a standalone rental investment, independent of any future path-to-homeownership initiative."
-    ],
-    "support": "quote_not_found"
-   },
-   {
-    "basis": "stated in P2 and P4; quarter-end debt and liquidity in F1 and P6 predate the October 6, 2026 notes closing, DDTL draw, revolver paydown, and Dream Finders closing",
-    "claim": "After closing the $1.0 billion senior notes offering and funding the additional $896.9 million Dream Finders transaction post-quarter, what are Millrose's resulting total debt, revolver availability, debt maturities, and headroom under its 1:1 debt-to-equity limit?",
-    "facts": [
-     "F1",
-     "P2",
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "On September 22, 2026, the Company announced a private offering (the \u201cOctober 2026 Offering\u201d) of $1.0 billion aggregate principal amount of senior notes in two separate tranches, one consisting of $500.0 million aggregate principal amount of 6.500% senior notes due 2029 (the \u201c2029 Notes\u201d) and the other consisting of $500.0 million aggregate principal amount of 6.750% senior notes due 2031 (the \u201c2031 Notes\u201d and, together with the 2029 Notes, the \u201c2026 Senior Notes\u201d), which closed on October 6, 2026.",
-     "Net proceeds from the offering, together with borrowings under the DDTL Credit Facility (as defined below), were used for general corporate purposes, including the acquisition of homesites associated with Dream Finders\u2019 acquisition of Beazer Homes, and to repay borrowings outstanding under the Revolving Credit Facility.",
-     "Under the Lennar Agreements, Millrose may not enter into third-party financing arrangements that would cause the combined debt-to-equity ratio of Millrose and its affiliates to exceed 1:1 without Lennar\u2019s prior approval."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2 and P3, which name the rights and fee rate while referring to omitted Item 1 subsections and contract definitions",
-    "claim": "What are the specific triggers, duration, and mechanics of Lennar's exclusive Founder's Rights, and what are the termination or renegotiation terms of the Management Agreement with its 1.25% fee?",
-    "facts": [
-     "P1",
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "Lennar, as the original parent company of Millrose and the initial contributor of assets transferred to Millrose in connection with the Spin-Off, has certain Founder\u2019s Rights, which are exclusive to Lennar, including the Management Succession Consent Right, the Effective Equity Price Protection Right, the Enforcement Rights, the Applicable Rate Adjustment Right, the Capital Priority Right, the Secured Financing Collateral Consent Right, and the Pause Period Designation Right, among others.",
-     "If the cost of these investments exceeds the Management Fee, our Manager may seek to renegotiate the Management Agreement.",
-     "The Management Fee is calculated as 1.25% of Tangible Assets (as defined in the Management Agreement)."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P6; no subsequent repurchase activity, expiration date, or Class A versus Class B eligibility appears in the packet",
-    "claim": "What are the expiration date and share-class scope of the $250 million share repurchase program, and have any shares been repurchased since its authorization?",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "In October 2026, the Company\u2019s Board of Directors authorized a new $250 million share repurchase program, reflecting its confidence in the Company\u2019s strong financial performance and long-term prospects, while providing flexibility to opportunistically repurchase shares.",
-     "The program does not obligate the Company to repurchase any specific number of shares and may be suspended or discontinued at any time."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P6 and F2, which show share counts and equal EPS across classes without disclosing voting power per share or conversion rights",
-    "claim": "What are the voting rights, conversion provisions, and holder concentration distinguishing the 154,228,116 Class A common shares from the 11,819,811 Class B common shares?",
-    "facts": [
-     "F1",
-     "F2",
-     "P1",
-     "P6"
-    ],
-    "quotes": [
-     "Class A common stock, $0.01 par value, 275,000,000 shares authorized, 154,228,116 shares issued at September 30, 2026 | 1,542 | 1,542",
-     "Class B common stock, $0.01 par value, 175,000,000 shares authorized, 11,819,811 shares issued at September 30, 2026 | 118 | 118",
-     "As a result, Lennar now owns a de minimis amount of Common Stock following the completion of the Exchange Offer."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P4 and P6, while the corresponding state-by-state table and pool summary provided for year-end 2025 in P3 are omitted for September 30, 2026 in P4",
-    "claim": "What are the expected total takedown prices, remaining estimated development costs, state-level distribution, and counterparty concentration or termination counts across the 834 properties, 156,729 homesites, and 21 non-Lennar counterparties?",
-    "facts": [
-     "P3",
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "As of September 30, 2026, homesite assets consisted of 834 properties (also known as communities) in 30 states across the United States, totaling approximately 156,729 homesites, with an approximate aggregate value of $9.9 billion of homesites under option contracts.",
-     "This capital growth of approximately $521 million compared to the prior quarter reflects the organic expansion of Millrose's business model, including the continued diversification of its builder base to 21 counterparties outside of Lennar."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P4 (indicating SOFR-based rate assumptions in yield disclosures) and P2 (describing counterparty option flexibility), with no rate-sensitivity or modification schedule in the packet",
-    "claim": "What portion of Millrose's option agreements and debt facilities are floating-rate linked to SOFR versus fixed-rate, and have any counterparties amended takedown schedules or exercised pause periods?",
-    "facts": [
-     "P2",
-     "P4",
-     "F2"
-    ],
-    "quotes": [
-     "However, our counterparties are under no obligation to exercise their land purchase options and purchase the homesites, and they may decline to exercise them in the event of a significant downturn in the market.",
-     "Based on average option rate and/or loan interest rate weighted by investment balance, assumes SOFR rate as of June 26, 2026."
+     "We intend to elect to be treated as a REIT for U.S. federal income tax purposes beginning with our taxable year ended December 31, 2025."
     ],
     "support": "supported"
    }
