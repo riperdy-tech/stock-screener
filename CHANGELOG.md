@@ -3,6 +3,41 @@
 User-facing changes are mirrored in the header version button (Cockpit), sourced
 from `lib/changelog.ts` — keep the two in sync.
 
+## [0.6.0] — 2026-12-29
+
+### A simpler site
+
+- The list is now one table: price, our value, the gap between them, the label
+  and the analysts' target. Click a column to sort it; the boxes above it show
+  one label at a time.
+- Each stock page has five tabs. The first shows the label, the three prices,
+  the price chart with our value on it, the main points and risks, and a table
+  of key numbers.
+- The reasons behind our numbers are still there, one click away: "Why" next to
+  a forecast, "Source" next to a finding.
+- Search is in the header on every page and finds a stock by ticker or company
+  name.
+- Track record, Portfolio, Macro, the request page and the Help text are shorter
+  and use the same layout. Portfolio shows our value and label beside each
+  holding.
+- Fixed: Portfolio said the AI book was in cash; the Chinese text mixed
+  Simplified and Traditional characters.
+
+## [0.5.2] — 2026-12-28
+
+### Stocks are labelled by value, not as a buy
+
+- BUY, WATCH and AVOID are gone. Each stock is now Significantly undervalued,
+  Undervalued, Fairly valued, Overvalued or Not valued.
+- The label compares our value with the price: fairly valued is within 15% of it.
+  Significantly undervalued also passes a stricter test, and the AI book holds
+  those stocks as before.
+- The expected yearly return and the chance that the value is above the price are
+  no longer shown.
+- **Why:** tested on past years, a bigger gap between our kind of value and the
+  price did not lead to better returns. The site shows what we think a stock is
+  worth and makes no buy call.
+
 ## [0.5.1] — 2026-12-28
 
 ### The AI no longer reads Trend leader stocks again

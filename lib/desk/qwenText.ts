@@ -23,7 +23,7 @@ const isTechnical = (s: string): boolean =>
 /** The reason as one plain clause; null when there is none. Plain reasons pass through unchanged. */
 export function plainNoValueReason(raw: string | null | undefined): string | null {
     if (raw == null) return null;
-    const s = raw.trim();
+    const s = raw.trim().replace(/ \(on the value alone: .*\)$/, '');   // the internal verdict and yearly return are not shown (operator 2026-12-28)
     if (s === '') return null;
     if (!isTechnical(s)) return s;
     return REFUSALS.find((r) => r.match.test(s))?.text ?? GENERIC;

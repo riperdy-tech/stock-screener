@@ -3,7 +3,9 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import type { DeskRow } from './rankings';
-import { aiCounts, analystTarget, ourValue, stripPos, stripScale, upside } from './yardstick';
+import { labelWhy } from './labelText';
+import { plainNoValueReason } from './qwenText';
+import { aiCounts, analystTarget, ourValue, stripPos, stripScale, upside, valueLabel } from './yardstick';
 
 type Opus = NonNullable<DeskRow['opus']>;
 type Gem = NonNullable<DeskRow['geminiC']>;
@@ -99,16 +101,56 @@ test('stripScale: one number sits in the middle; no number gives no scale; 0 is 
     assert.equal(stripScale([null, undefined, NaN]), null);
 });
 
-test('aiCounts: list names only, counted from aiVerdict; a no call is not a verdict', () => {
+test('valueLabel: 15% either side is fair; the strict label needs the read\'s own BUY as well as the gap', () => {
+    const label = (verdict: Gem['verdict'], value: number, price: number | null = 100) =>
+        valueLabel({ geminiC: gem({ verdict, value_base: value, price_at_publish: 100 }), opus: undefined }, price)?.label;
+    assert.equal(label('BUY', 130), 'significantly_undervalued');
+    assert.equal(label('WATCH', 130), 'undervalued');
+    assert.equal(label('AVOID', 116), 'undervalued');         // the gap decides, not the old verdict
+    assert.equal(label('WATCH', 115), 'fairly_valued');
+    assert.equal(label('AVOID', 85), 'fairly_valued');
+    assert.equal(label('AVOID', 84), 'overvalued');
+    assert.equal(label('AVOID', 0), 'overvalued');            // a value of 0 is a value
+    assert.equal(label('BUY', 130, 125), 'fairly_valued');    // the price moved up to the value since the read
+    assert.equal(label('BUY', 130, null), 'significantly_undervalued');   // no live price: the price of the valuation
+});
+
+test('valueLabel: no value, no reading, and Claude\'s quick valuation', () => {
+    assert.deepEqual(valueLabel({ geminiC: gem({ verdict: 'NO_CALL', value_base: 200 }), opus: undefined }, 100), { label: 'not_valued', gap: null });
+    assert.equal(valueLabel({ geminiC: undefined, opus: undefined }, 100), null);
+    assert.equal(valueLabel({ geminiC: undefined, opus: opus({ verdict: 'BUY', value: { median: 200, low: null, high: null } as Opus['value'] }) }, 100)?.label, 'undervalued');   // never the strict label
+});
+
+test('labelWhy: the gap in words, and what kept an undervalued stock from the strict label', () => {
+    const t = (k: string) => (k === 'lbWhyFair' ? k : `${k} {x}`);
+    const why = (patch: Partial<Gem>) => {
+        const r = { geminiC: gem({ price_at_publish: 100, ...patch }), opus: undefined };
+        return labelWhy(t, r, valueLabel(r, 100)!);
+    };
+    assert.equal(why({ verdict: 'BUY', value_base: 130 }), 'lbWhySig 30%');
+    assert.equal(why({ verdict: 'WATCH', value_base: 130, alpha_pts: 9, chance_above_price: 0.59 }), 'lbWhySpread 30%');
+    assert.equal(why({ verdict: 'WATCH', value_base: 130, alpha_pts: 9, chance_above_price: 0.7 }), 'lbWhyRuns 30%');
+    assert.equal(why({ verdict: 'AVOID', value_base: 100 }), 'lbWhyFair');
+    assert.equal(why({ verdict: 'AVOID', value_base: 60 }), 'lbWhyOver 40%');
+    assert.equal(why({ verdict: 'NO_CALL' }), null);
+});
+
+test('plainNoValueReason: the internal verdict and yearly return are cut from a reason', () => {
+    assert.equal(plainNoValueReason('an offer is pending (on the value alone: BUY, expected return +27.6 points a year; in 78% of similar cases (BUY needs 65% or more))'), 'an offer is pending');
+    assert.equal(plainNoValueReason('its debt is left out (1.2% of the debt)'), 'its debt is left out (1.2% of the debt)');
+});
+
+test('aiCounts: every row given, by label; a name nobody read is not valued, so the labels add up', () => {
+    const at = (band: string, patch: Partial<DeskRow>) => row('X', band, { info: { price: 100 } as DeskRow['info'], ...patch });
     const rows = [
-        row('AAA', 'research_now', { geminiC: gem({ verdict: 'BUY', date: '2026-11-16T00:00:00Z' }) }),
-        row('BBB', 'watchlist', { geminiC: gem({ verdict: 'NO_CALL', valued: false, date: '2026-11-17T09:00:00Z' }), opus: opus({ verdict: 'WATCH' }) }),
-        row('CCC', 'watchlist', { opus: opus({ verdict: 'AVOID' }) }),
-        row('DDD', 'research_now', { geminiC: gem({ verdict: 'NO_CALL', valued: false, analysis: 'not run', date: '2026-11-18T00:00:00Z' }) }),
-        row('EEE', 'watchlist'),
-        row('GGG', 'watchlist', { geminiC: gem({ verdict: 'NO_CALL', valued: false, date: '2026-11-10T00:00:00Z' }) }),
-        row('FFF', 'pass', { geminiC: gem({ verdict: 'BUY', date: '2026-11-19T00:00:00Z' }) }),
+        at('research_now', { geminiC: gem({ verdict: 'BUY', value_base: 130 }) }),
+        at('watchlist', { geminiC: gem({ verdict: 'NO_CALL', valued: false }), opus: opus({ verdict: 'WATCH', value: { median: 130, low: null, high: null } as Opus['value'] }) }),
+        at('watchlist', { opus: opus({ verdict: 'AVOID', value: { median: 60, low: null, high: null } as Opus['value'] }) }),
+        at('watchlist', { geminiC: gem({ verdict: 'NO_CALL', valued: false }) }),
+        at('watchlist', {}),
+        at('pass', { geminiC: gem({ verdict: 'BUY', value_base: 130 }) }),
     ];
-    assert.deepEqual(aiCounts(rows), { list: 6, buy: 1, watch: 1, avoid: 1, noCall: 1, verdicts: 3, newestRead: '2026-11-17' });
-    assert.deepEqual(aiCounts([]), { list: 0, buy: 0, watch: 0, avoid: 0, noCall: 0, verdicts: 0, newestRead: null });
+    const none = { significantly_undervalued: 0, undervalued: 0, fairly_valued: 0, overvalued: 0, not_valued: 0 };
+    assert.deepEqual(aiCounts(rows), { all: 6, labels: { ...none, significantly_undervalued: 2, undervalued: 1, overvalued: 1, not_valued: 2 }, valued: 4 });
+    assert.deepEqual(aiCounts([]), { all: 0, labels: none, valued: 0 });
 });

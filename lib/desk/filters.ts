@@ -1,19 +1,20 @@
 // Desk filters and the URL state of the Desk (?step=3&how=1&verdict=…&door=…&sector=…&q=…).
 // Pure functions, no React. The router's other params (tab, …) are never touched here.
 
-import type { OpusVerdictCode } from '@/lib/data-service';
 import type { DeskRow } from './rankings';
 import { doorOf, type DoorKind } from './doors';
 import { isNotUsable, rebuiltVerdict } from './verdict';
 import { onList } from './sections';
-import { aiVerdict } from './aiVerdict';
+import { parseSort, sortParam, type DeskSort } from './deskList';
+import { livePrice } from './rowText';
+import { VALUE_LABELS, valueLabel, type ValueLabel } from './yardstick';
 
 export type VerdictWord = 'undervalued' | 'fair' | 'overvalued' | 'not_usable' | 'blocked' | 'awaiting';
 
 export const VERDICT_WORDS: VerdictWord[] = ['undervalued', 'fair', 'overvalued', 'not_usable', 'blocked', 'awaiting'];
 export const DOOR_FILTERS: DoorKind[] = ['compounder', 'value_gap', 'double', 'trend', 'steady', 'held_over'];
-/** The verdicts the AI filter offers; a name with neither a Gemini nor a Claude verdict matches none of them. */
-export const AI_FILTERS: OpusVerdictCode[] = ['BUY', 'WATCH', 'AVOID', 'NO_CALL'];
+/** The words of links saved before the labels (operator 2026-12-28), and the label each opens now. */
+const OLD_AI: Record<string, ValueLabel> = { BUY: 'significantly_undervalued', WATCH: 'undervalued', AVOID: 'overvalued', NO_CALL: 'not_valued' };
 
 /**
  * The verdict word a row shows. Null for a row that has no verdict and is not awaiting one
@@ -31,7 +32,7 @@ export interface DeskFilters {
     verdict: VerdictWord | 'all';
     door: DoorKind | 'all';
     sector: string;   // 'all' or an exact sector name
-    ai: OpusVerdictCode[];   // empty = no AI filter; several = any of them
+    ai: ValueLabel[];   // empty = no filter on the label; several = any of them; a name nobody read is "Not valued"
     q: string;
 }
 
@@ -47,8 +48,7 @@ export function applyDeskFilters(rows: DeskRow[], f: DeskFilters): DeskRow[] {
         if (f.door !== 'all' && doorOf(r.fct.fct_nominated_doors) !== f.door) return false;
         if (f.sector !== 'all' && r.info?.sector !== f.sector) return false;
         if (f.ai.length > 0) {
-            const a = aiVerdict(r);
-            if (!a || !f.ai.includes(a.verdict)) return false;
+            if (!f.ai.includes(valueLabel(r, livePrice(r))?.label ?? 'not_valued')) return false;
         }
         if (q && !r.ticker.includes(q) && !(r.info?.name ?? '').toUpperCase().includes(q)) return false;
         return true;
@@ -62,6 +62,7 @@ export type FunnelStep = 1 | 2 | 3 | 4 | 5;
 export interface DeskUrlState {
     step: FunnelStep;
     how: boolean;
+    sort: DeskSort | null;
     filters: DeskFilters;
 }
 
@@ -73,12 +74,13 @@ export function parseDeskUrl(p: { get(name: string): string | null }): DeskUrlSt
     const step = (Number.isInteger(n) && n >= 1 && n <= 5 ? n : DEFAULT_STEP) as FunnelStep;
     const verdict = p.get('verdict') as VerdictWord | null;
     const door = p.get('door') as DoorKind | null;
-    // `ai=BUY,WATCH`; the older single-value `opus=BUY` is still read when `ai` is absent.
-    const aiRaw = p.get('ai') ?? p.get('opus') ?? '';
-    const ai = AI_FILTERS.filter((v) => aiRaw.split(',').includes(v));
+    // `ai=undervalued,overvalued`; the older `ai=BUY,WATCH` and single-value `opus=BUY` are still read.
+    const asked = (p.get('ai') ?? p.get('opus') ?? '').split(',').map((v) => OLD_AI[v] ?? v);
+    const ai = VALUE_LABELS.filter((v) => asked.includes(v));
     return {
         step,
         how: p.get('how') === '1',
+        sort: parseSort(p.get('sort')),
         filters: {
             verdict: verdict && VERDICT_WORDS.includes(verdict) ? verdict : 'all',
             door: door && DOOR_FILTERS.includes(door) ? door : 'all',
@@ -94,6 +96,7 @@ export function writeDeskUrl(params: URLSearchParams, s: DeskUrlState): void {
     const put = (k: string, v: string | null) => (v == null || v === '' ? params.delete(k) : params.set(k, v));
     put('step', s.step === DEFAULT_STEP ? null : String(s.step));
     put('how', s.how ? '1' : null);
+    put('sort', sortParam(s.sort));
     put('verdict', s.filters.verdict === 'all' ? null : s.filters.verdict);
     put('door', s.filters.door === 'all' ? null : s.filters.door);
     put('sector', s.filters.sector === 'all' ? null : s.filters.sector);

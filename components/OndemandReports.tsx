@@ -6,20 +6,23 @@
 
 import React, { useEffect, useState } from 'react';
 import clsx from 'clsx';
-import { Shell } from '@/components/desk/Shell';
-import { Micro } from '@/components/desk/primitives';
 import Link from 'next/link';
-import { plainNoValueReason } from '@/lib/desk/qwenText';
+import { Shell } from '@/components/desk/Shell';
+import { useLanguage } from '@/components/LanguageContext';
+import { fill } from '@/lib/desk/text';
 import { fetchGeminiCOverlay, type GeminiCOverlayPayload, type OndemandQueueRow } from '@/lib/data-service';
+
+const FIRST = 50;
 
 const money = (v: number | null | undefined) =>
     v == null ? '—' : Math.abs(v) >= 100 ? `$${Math.round(v)}` : `$${v.toFixed(2)}`;
 
-// Desk form tokens (MyPortfolio precedent) — rules and whitespace, no cards.
-const field = 'border border-rule-24 bg-transparent px-2.5 py-1.5 font-mono text-[11px] text-ink outline-none focus:border-accent';
-const actionBtn = 'border border-accent/60 px-3 py-1.5 text-[12px] font-bold text-accent hover:bg-accent/[0.12] disabled:opacity-40';
+const FIELD = 'h-9 rounded-ctl border border-rule-24 bg-transparent px-3 text-[14px] text-ink outline-none focus:border-accent';
+const HEAD = 'px-2 pb-2 text-[13px] font-normal text-ink-3';
+const CELL = 'px-2 py-2.5 text-[14px]';
 
 function RequestForm({ onSubmitted }: { onSubmitted: () => void }) {
+    const { t } = useLanguage();
     const [ticker, setTicker] = useState('');
     const [password, setPassword] = useState('');
     const [busy, setBusy] = useState(false);
@@ -27,7 +30,7 @@ function RequestForm({ onSubmitted }: { onSubmitted: () => void }) {
 
     const submit = async () => {
         if (!ticker.trim() || !password) {
-            setNote({ ok: false, text: 'Ticker and password required.' });
+            setNote({ ok: false, text: t('odNeed') });
             return;
         }
         setBusy(true); setNote(null);
@@ -42,7 +45,7 @@ function RequestForm({ onSubmitted }: { onSubmitted: () => void }) {
             setNote({ ok, text: data.message ?? data.error ?? 'Unknown response' });
             if (ok) { setTicker(''); setPassword(''); onSubmitted(); }
         } catch (e: any) {
-            setNote({ ok: false, text: `Request failed: ${e.message ?? e}` });
+            setNote({ ok: false, text: fill(t('odFail'), { e: String(e.message ?? e) }) });
         } finally {
             setBusy(false);
         }
@@ -51,76 +54,65 @@ function RequestForm({ onSubmitted }: { onSubmitted: () => void }) {
     const onKey = (e: React.KeyboardEvent) => { if (e.key === 'Enter') submit(); };
 
     return (
-        <div className="mt-6 border-t border-rule-22 pt-5">
-            <Micro className="font-semibold text-ink">Request an analysis</Micro>
-            <Micro className="mt-0.5 block text-ink-3">
-                The AI analyst reads the company&apos;s SEC filings. The result appears on the stock page.
-            </Micro>
-            <div className="mt-3 flex flex-wrap items-center gap-2">
+        <>
+            <div className="mt-4 flex flex-wrap items-center gap-2">
                 <input
                     value={ticker} onChange={(e) => setTicker(e.target.value.toUpperCase())}
-                    onKeyDown={onKey} placeholder="TICKER" maxLength={10}
-                    className={clsx(field, 'w-28 uppercase')}
+                    onKeyDown={onKey} placeholder={t('pfTicker')} aria-label={t('pfTicker')} maxLength={10}
+                    className={clsx(FIELD, 'w-28')}
                 />
                 <input
                     value={password} onChange={(e) => setPassword(e.target.value)}
-                    onKeyDown={onKey} placeholder="Password" type="password"
-                    className={clsx(field, 'w-36')}
+                    onKeyDown={onKey} placeholder={t('odPassword')} aria-label={t('odPassword')} type="password"
+                    className={clsx(FIELD, 'w-36')}
                 />
-                <button onClick={submit} disabled={busy} className={actionBtn}>
-                    {busy ? 'Queuing…' : 'Analyze'}
+                <button
+                    onClick={submit} disabled={busy}
+                    className="h-9 rounded-ctl border border-ink bg-ink px-4 text-[14px] font-semibold text-surface hover:opacity-85 disabled:opacity-40"
+                >
+                    {t(busy ? 'odBusy' : 'odGo')}
                 </button>
             </div>
-            {note && (
-                <Micro className={clsx('mt-2 block', note.ok ? 'text-pos' : 'text-neg')}>
-                    {note.text}
-                </Micro>
-            )}
-        </div>
+            {note && <p className={clsx('mt-2 text-[14px]', note.ok ? 'text-pos' : 'text-neg')}>{note.text}</p>}
+        </>
     );
 }
 
 function QueueStrip({ queue }: { queue: OndemandQueueRow[] }) {
     if (queue.length === 0) return null;
     return (
-        <div className="mt-4">
+        <ul className="mt-4 divide-y divide-rule-10 text-[14px]">
             {queue.map((q) => (
-                <div key={q.id} className="flex flex-wrap items-baseline gap-x-4 border-b border-rule-14 py-1.5">
-                    <span className="w-16 font-mono text-[11px] font-bold text-ink">{q.ticker}</span>
-                    <span className={clsx('font-mono text-[11px]',
-                        q.status === 'handled' ? 'text-pos'
-                            : q.status === 'failed' ? 'text-neg' : 'text-warn')}>
-                        {q.status}
-                    </span>
-                    <Micro className="font-mono">{q.requested_at?.slice(0, 16).replace('T', ' ')}</Micro>
-                    {q.message && <Micro className="text-ink-3">{q.message}</Micro>}
-                </div>
+                <li key={q.id} className="flex flex-wrap items-baseline gap-x-4 py-2">
+                    <span className="w-16 font-semibold text-ink">{q.ticker}</span>
+                    <span className={q.status === 'handled' ? 'text-pos' : q.status === 'failed' ? 'text-neg' : 'text-warn'}>{q.status}</span>
+                    <span className="text-[13px] text-ink-3">{q.requested_at?.slice(0, 16).replace('T', ' ')}</span>
+                    {q.message && <span className="text-[13px] text-ink-3">{q.message}</span>}
+                </li>
             ))}
-        </div>
+        </ul>
     );
 }
 
 function Row({ ticker, r }: { ticker: string; r: GeminiCOverlayPayload['tickers'][string] }) {
-    const ran = r.analysis !== 'not run';
+    const { t } = useLanguage();
     return (
-        <Link href={`/t/${encodeURIComponent(ticker)}`}
-            className="flex w-full flex-wrap items-baseline gap-x-5 gap-y-1 border-b border-rule-14 px-1 py-3 text-left hover:bg-track-12">
-            <span className="w-16 font-mono text-[13px] font-bold text-ink">{ticker}</span>
-            <Micro className="w-36 font-mono">{r.date.slice(0, 16).replace('T', ' ')}</Micro>
-            <span className={clsx('font-mono text-[11px]', ran ? 'text-ink-2' : 'text-warn')}>
-                {ran ? `${r.claims_supported ?? 0}/${r.claims ?? 0} claims supported` : 'not run'}
-            </span>
-            <span className="font-mono text-[11.5px] text-ink-q">
-                {r.valued ? `value ${money(r.value_base)} (${money(r.value_bear)} to ${money(r.value_bull)})` : (plainNoValueReason(r.no_value_reason) ?? 'not valued')}
-            </span>
-            <Micro className="ml-auto text-ink-3">{r.source}</Micro>
-        </Link>
+        <tr className="relative border-t border-rule-10 hover:bg-hover">
+            <td className={CELL}>
+                <Link href={`/t/${encodeURIComponent(ticker)}`} className="font-semibold text-accent after:absolute after:inset-0">{ticker}</Link>
+            </td>
+            <td className={clsx(CELL, 'text-ink-2')}>{r.date.slice(0, 10)}</td>
+            <td className={clsx(CELL, 'text-right tabular-nums', r.valued ? 'text-ink' : 'text-off')}>{r.valued ? money(r.value_base) : t('lbNone')}</td>
+            <td className={clsx(CELL, 'hidden text-right tabular-nums text-ink-2 sm:table-cell')}>{r.valued ? `${money(r.value_bear)} – ${money(r.value_bull)}` : ''}</td>
+        </tr>
     );
 }
 
 export function OndemandReports() {
+    const { t } = useLanguage();
     const [overlay, setOverlay] = useState<GeminiCOverlayPayload | null>(null);
     const [loaded, setLoaded] = useState(false);
+    const [all, setAll] = useState(false);
     const [queue, setQueue] = useState<OndemandQueueRow[]>([]);
 
     const loadQueue = () => {
@@ -137,37 +129,43 @@ export function OndemandReports() {
         return () => clearInterval(iv);
     }, []);
 
-    // Worker results (requests and the list refresh), newest first; formation names are on the Track page's books.
+    // Worker results (requests and the list refresh), newest first.
     const rows = Object.entries(overlay?.tickers ?? {})
         .filter(([, r]) => r.source.startsWith('on request'))
         .sort(([, a], [, b]) => b.date.localeCompare(a.date));
 
     return (
         <Shell tab={null}>
-            <div className="pt-8">
-                <h1 className="text-[16px] font-extrabold uppercase tracking-section">On-Demand Analyses</h1>
-                <Micro className="mt-1 block max-w-2xl text-ink-3">
-                    The AI analyst&apos;s reading of any ticker&apos;s SEC filings, on request, plus its rolling refresh of the
-                    screener&apos;s research-now and watchlist names. Paper only; on-demand names never join a paper book.
-                </Micro>
+            <div className="pt-6">
+            <h1 className="text-[26px] font-bold tracking-head text-ink">{t('odTitle')}</h1>
+            <p className="mt-0.5 text-[14px] text-ink-2">{t('odSub')}</p>
 
-                <RequestForm onSubmitted={loadQueue} />
-                <QueueStrip queue={queue} />
+            <RequestForm onSubmitted={loadQueue} />
+            <QueueStrip queue={queue} />
 
-                {!loaded && <p className="mt-8 text-[12px] text-ink-3">Loading…</p>}
+            {loaded && rows.length === 0 && <p className="mt-8 text-[14px] text-ink-2">{t('odEmpty')}</p>}
 
-                {loaded && rows.length === 0 && (
-                    <p className="mt-8 text-[12.5px] text-ink-q">
-                        No AI analyses on request yet: request one with the form above, or{' '}
-                        <span className="font-mono">/analyze TICKER</span> on Telegram.
-                    </p>
-                )}
-
-                {rows.length > 0 && (
-                    <div className="mt-6 border-t border-rule-22">
-                        {rows.map(([ticker, r]) => <Row key={ticker} ticker={ticker} r={r} />)}
-                    </div>
-                )}
+            {rows.length > 0 && (
+                <>
+                    <h2 className="mt-8 text-[17px] font-semibold text-ink">{t('odLatest')}</h2>
+                    <table className="mt-3 w-full max-w-[720px]">
+                        <thead>
+                            <tr>
+                                <th scope="col" className={clsx(HEAD, 'text-left')}>{t('pfTicker')}</th>
+                                <th scope="col" className={clsx(HEAD, 'text-left')}>{t('odReadOn')}</th>
+                                <th scope="col" className={clsx(HEAD, 'text-right')}>{t('uiColValue')}</th>
+                                <th scope="col" className={clsx(HEAD, 'hidden text-right sm:table-cell')}>{t('uiMiddleHalf')}</th>
+                            </tr>
+                        </thead>
+                        <tbody>{(all ? rows : rows.slice(0, FIRST)).map(([ticker, r]) => <Row key={ticker} ticker={ticker} r={r} />)}</tbody>
+                    </table>
+                    {!all && rows.length > FIRST && (
+                        <button type="button" onClick={() => setAll(true)} className="mt-3 text-[14px] text-accent hover:underline">
+                            {fill(t('uiShowAll'), { n: rows.length })}
+                        </button>
+                    )}
+                </>
+            )}
             </div>
         </Shell>
     );

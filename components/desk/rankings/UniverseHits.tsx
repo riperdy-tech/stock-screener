@@ -1,8 +1,8 @@
 'use client';
 
 // Hits from searchUniverse (lib/desk/funnel.ts): ticker, company name, and what the screen said about
-// the name. Shared by the funnel's search box (steps 1-2) and the Desk filter row, so a company that
-// is not on the list (e.g. NVDA, which cleared no door) can still be found and read.
+// the name. For the funnel's search box (steps 1-2), so a company that
+// is not on the list (one that cleared no door) can still be found and read.
 
 import React, { useMemo } from 'react';
 import Link from 'next/link';
@@ -32,27 +32,24 @@ function hitLine(t: Tr, c: UniverseHit['check']): string {
 }
 
 /**
- * The matches for `query`, one line each. `exclude` drops symbols the page already shows elsewhere.
- * With no match it prints the "nothing matches" line (unless `quietWhenEmpty`).
+ * The matches for `query`, one line each. With no match it prints the "nothing matches" line.
  */
-export function UniverseHits({ factor, stockInfo, query, exclude, quietWhenEmpty = false }: {
+export function UniverseHits({ factor, stockInfo, query }: {
     factor: FactorScoresPayload | null;
     stockInfo: Record<string, StockInfo> | null;
     query: string;
-    exclude?: ReadonlySet<string>;
-    quietWhenEmpty?: boolean;
 }) {
     const { t } = useLanguage();
     const stockLink = useStockHref();
     const hits = useMemo(
-        () => searchUniverse(factor, stockInfo, query, 12).filter((h) => !exclude?.has(h.symbol)).slice(0, 6),
-        [factor, stockInfo, query, exclude],
+        () => searchUniverse(factor, stockInfo, query, 6),
+        [factor, stockInfo, query],
     );
     const asked = query.trim().length > 0 && factor != null;
     if (!asked) return null;
-    if (hits.length === 0) return quietWhenEmpty ? null : <p className="font-mono text-[12px] text-ink-2">{fill(t('srchUnknown'), { t: query.trim() })}</p>;
+    if (hits.length === 0) return <p className="font-mono text-[13px] text-ink-2">{fill(t('srchUnknown'), { t: query.trim() })}</p>;
     return (
-        <div className="space-y-1 font-mono text-[12px] text-ink-2">
+        <div className="space-y-1 font-mono text-[13px] text-ink-2">
             {hits.map((h) => (
                 <p key={h.symbol} className="flex flex-wrap items-baseline gap-x-3">
                     <Link href={stockLink(h.symbol)} className="font-semibold text-accent hover:text-ink">{h.symbol}</Link>

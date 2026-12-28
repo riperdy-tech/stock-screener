@@ -13,7 +13,7 @@ export function Section({ id, title, children }: {
     return (
         <section id={id} className="scroll-mt-6 border-t border-ink pt-3.5">
             <h2 className="text-[14px] font-semibold text-ink">{title}</h2>
-            <div className="mt-2.5 space-y-3 text-[13.5px] leading-[1.55] text-ink-q">
+            <div className="mt-2.5 space-y-3 text-[14.5px] leading-[1.55] text-ink-q">
                 {children}
             </div>
         </section>
@@ -22,7 +22,7 @@ export function Section({ id, title, children }: {
 
 export function SubHeading({ id, children }: { id?: string; children: React.ReactNode }) {
     return (
-        <h3 id={id} className="scroll-mt-6 pt-2 text-[13px] font-semibold text-ink">{children}</h3>
+        <h3 id={id} className="scroll-mt-6 pt-2 text-[14px] font-semibold text-ink">{children}</h3>
     );
 }
 
@@ -45,7 +45,7 @@ export function Callout({ kind, children }: { kind: 'tip' | 'warn' | 'info'; chi
         info: 'border-off bg-page',
     }[kind];
     return (
-        <div className={`border-l-2 px-3.5 py-2.5 text-[13px] leading-[1.55] text-ink-q ${styles}`}>
+        <div className={`border-l-2 px-3.5 py-2.5 text-[14px] leading-[1.55] text-ink-q ${styles}`}>
             {children}
         </div>
     );
@@ -67,7 +67,7 @@ const KEY_SWATCH = [
 /** The colour key as a table: swatch and name, then what it means. `rows` follows KEY_SWATCH. */
 export function ColourKey({ rows }: { rows: { name: string; text: React.ReactNode }[] }) {
     return (
-        <table className="w-full border-t border-rule-14 text-left text-[13px]">
+        <table className="w-full border-t border-rule-14 text-left text-[14px]">
             <tbody>
                 {rows.map((r, i) => (
                     <tr key={i} className="border-b border-rule-10 align-baseline">
@@ -92,8 +92,8 @@ export function GateReasons() {
         <dl className="border-t border-rule-14">
             {Object.entries(GATE_REASON_LABEL).map(([code, label]) => (
                 <div key={code} className="grid grid-cols-1 gap-x-4 border-b border-rule-10 py-1.5 sm:grid-cols-[minmax(0,250px)_minmax(0,1fr)]">
-                    <dt className="break-words font-mono text-[11px] leading-[1.7] text-ink-2">{code}</dt>
-                    <dd className="text-[13px] text-ink-q">{label}</dd>
+                    <dt className="break-words font-mono text-[12px] leading-[1.7] text-ink-2">{code}</dt>
+                    <dd className="text-[14px] text-ink-q">{label}</dd>
                 </div>
             ))}
         </dl>

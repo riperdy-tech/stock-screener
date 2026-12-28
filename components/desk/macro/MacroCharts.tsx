@@ -40,7 +40,7 @@ function tickIndices(n: number, count: number): number[] {
 function XAxis({ dates, count }: { dates: (string | null | undefined)[]; count: number }) {
     const n = dates.length;
     return (
-        <div className="relative mt-1 h-4 font-mono text-[10px] text-ink-3" aria-hidden>
+        <div className="relative mt-1 h-4 font-mono text-[11px] text-ink-3" aria-hidden>
             {tickIndices(n, count).map((i) => (
                 <span
                     key={i}
@@ -56,7 +56,7 @@ function XAxis({ dates, count }: { dates: (string | null | undefined)[]; count: 
 
 /** The line under a chart that says what the pointer is on. Kept at a fixed height so the page does not jump. */
 function Readout({ children }: { children?: React.ReactNode }) {
-    return <p className="mt-1 min-h-[16px] break-words font-mono text-[11px] text-ink-2">{children}</p>;
+    return <p className="mt-1 min-h-[16px] break-words font-mono text-[12px] text-ink-2">{children}</p>;
 }
 
 // ── Growth by inflation quadrant ──────────────────────────────────────────────────────────────────
@@ -86,7 +86,7 @@ export function QuadrantMap({ growth, inflation, trail, regime }: {
                 <div
                     key={q.id}
                     className={clsx(
-                        'absolute flex h-1/2 w-1/2 p-1.5 font-mono text-[10px] uppercase tracking-[.05em]',
+                        'absolute flex h-1/2 w-1/2 p-1.5 font-mono text-[11px] uppercase tracking-[.05em]',
                         q.id.startsWith('t') ? 'top-0 items-start' : 'bottom-0 items-end',
                         q.id.endsWith('l') ? 'left-0 justify-start' : 'right-0 justify-end',
                         q.regime === regime ? 'font-bold text-ink' : 'text-ink-3',
@@ -190,7 +190,7 @@ export function ProbabilityHistory({ points }: { points: MriTimelinePoint[] }) {
 
 export function RegimeLegend() {
     return (
-        <ul className="mt-1 flex flex-wrap gap-x-4 gap-y-1 font-mono text-[11px] text-ink-2">
+        <ul className="mt-1 flex flex-wrap gap-x-4 gap-y-1 font-mono text-[12px] text-ink-2">
             {[...REGIME_STACK].reverse().map((r) => (
                 <li key={r} className="flex items-center gap-1.5">
                     <span aria-hidden className="h-2.5 w-2.5" style={{ background: regimeColor(r) }} />
@@ -210,7 +210,7 @@ export function MiniLine({ points }: { points: { date?: string | null; value?: n
     const values = points.filter((p): p is { date?: string | null; value: number } => typeof p.value === 'number');
     const n = values.length;
     const { index, bind } = useHoverIndex(n);
-    if (n < 2) return <p className="font-mono text-[11px] text-off">{t('mcNotAvailable')}</p>;
+    if (n < 2) return <p className="font-mono text-[12px] text-off">{t('mcNotAvailable')}</p>;
     const W = 200;
     const H = 70;
     const mid = H / 2;
@@ -247,15 +247,15 @@ export function MiniLine({ points }: { points: { date?: string | null; value?: n
 
 export function DivergingBars({ rows }: { rows: { key: string; label: string; value: number; note?: string }[] }) {
     const { t } = useLanguage();
-    if (rows.length === 0) return <p className="font-mono text-[11px] text-off">{t('mcNotAvailable')}</p>;
+    if (rows.length === 0) return <p className="font-mono text-[12px] text-off">{t('mcNotAvailable')}</p>;
     const max = rows.reduce((m, r) => Math.max(m, Math.abs(r.value)), 0) || 1;
     return (
         <ul className="space-y-1.5">
             {rows.map((r) => (
-                <li key={r.key} className="grid grid-cols-[minmax(0,110px)_minmax(0,1fr)_52px] items-center gap-x-3 text-[13px] sm:grid-cols-[minmax(0,170px)_minmax(0,1fr)_56px]">
+                <li key={r.key} className="grid grid-cols-[minmax(0,110px)_minmax(0,1fr)_52px] items-center gap-x-3 text-[14px] sm:grid-cols-[minmax(0,170px)_minmax(0,1fr)_56px]">
                     <span className="min-w-0 break-words text-ink-2">
                         {r.label}
-                        {r.note && <span className="block font-mono text-[10.5px] text-off">{r.note}</span>}
+                        {r.note && <span className="block font-mono text-[11.5px] text-off">{r.note}</span>}
                     </span>
                     <span aria-hidden className="relative h-3.5 bg-track-12">
                         <span className="absolute left-1/2 top-0 h-full w-px bg-rule-24" />
@@ -268,7 +268,7 @@ export function DivergingBars({ rows }: { rows: { key: string; label: string; va
                             }}
                         />
                     </span>
-                    <span className="text-right font-mono text-[11px] text-ink">{signed(r.value)}</span>
+                    <span className="text-right font-mono text-[12px] text-ink">{signed(r.value)}</span>
                 </li>
             ))}
         </ul>
@@ -286,7 +286,7 @@ export interface SlopeRow { id: string; label: string; from: number; to: number;
  */
 export function SlopeChart({ rows }: { rows: SlopeRow[] }) {
     const { t } = useLanguage();
-    if (rows.length === 0) return <p className="font-mono text-[11px] text-off">{t('mcNotAvailable')}</p>;
+    if (rows.length === 0) return <p className="font-mono text-[12px] text-off">{t('mcNotAvailable')}</p>;
     const step = 24;
     const top = 16;
     const width = 560;
@@ -356,7 +356,7 @@ export function RegimeRibbon({ points, recessions = [] }: { points: MriTimelineP
             </Readout>
             <RegimeLegend />
             {recessions.length > 0 && (
-                <p className="mt-1 flex items-center gap-1.5 font-mono text-[11px] text-ink-2">
+                <p className="mt-1 flex items-center gap-1.5 font-mono text-[12px] text-ink-2">
                     <span aria-hidden className="h-1.5 w-4 bg-ink" />
                     {t('mcrNber')}
                 </p>

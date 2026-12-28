@@ -22,11 +22,11 @@ import { DivergingBars, MiniLine, ProbabilityHistory, QuadrantMap, RegimeRibbon 
 
 export function Section({ title, sub, right, children }: { title: string; sub?: string; right?: React.ReactNode; children: React.ReactNode }) {
     return (
-        <section className="border-t border-ink pt-3">
+        <section className="min-w-0 rounded-card border border-rule-14 p-4 sm:p-5">
             <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
-                <h2 className="text-[14px] font-semibold text-ink">
+                <h2 className="text-[16px] font-semibold text-ink">
                     {title}
-                    {sub && <span className="ml-2 text-[12px] font-normal text-ink-2">{sub}</span>}
+                    {sub && <span className="ml-2 text-[13px] font-normal text-ink-2">{sub}</span>}
                 </h2>
                 {right}
             </div>
@@ -36,18 +36,18 @@ export function Section({ title, sub, right, children }: { title: string; sub?: 
 }
 
 export const Note = ({ children }: { children: React.ReactNode }) => (
-    <p className="mt-2 text-[12.5px] leading-relaxed text-ink-2">{children}</p>
+    <p className="mt-2 text-[13.5px] leading-relaxed text-ink-2">{children}</p>
 );
 
 /** One label and value line, with the label wrapping and the value kept on its own side. */
 export function Row({ label, sub, value }: { label: React.ReactNode; sub?: React.ReactNode; value: React.ReactNode }) {
     return (
-        <li className="flex items-baseline justify-between gap-x-4 border-b border-rule-10 py-1.5 text-[13px] last:border-b-0">
+        <li className="flex items-baseline justify-between gap-x-4 border-b border-rule-10 py-1.5 text-[14px] last:border-b-0">
             <span className="min-w-0 text-ink-2">
                 {label}
-                {sub && <span className="block font-mono text-[11px] text-off">{sub}</span>}
+                {sub && <span className="block font-mono text-[12px] text-off">{sub}</span>}
             </span>
-            <span className="min-w-0 break-words text-right font-mono text-[12px] text-ink">{value}</span>
+            <span className="min-w-0 break-words text-right font-mono text-[13px] text-ink">{value}</span>
         </li>
     );
 }
@@ -57,20 +57,20 @@ export function Metric({ label, value, sub }: { label: React.ReactNode; value: R
         <div className="min-w-0">
             <Micro className="block">{label}</Micro>
             <p className="mt-1 font-mono text-[19px] font-semibold leading-tight text-ink">{value}</p>
-            {sub && <p className="mt-1 font-mono text-[11px] text-ink-2">{sub}</p>}
+            {sub && <p className="mt-1 font-mono text-[12px] text-ink-2">{sub}</p>}
         </div>
     );
 }
 
 const NotAvailable = () => {
     const { t } = useLanguage();
-    return <p className="mt-3 font-mono text-[11px] text-off">{t('mcNotAvailable')}</p>;
+    return <p className="mt-3 font-mono text-[12px] text-off">{t('mcNotAvailable')}</p>;
 };
 
 /** A panel whose file did not load yet or at all: "loading" until its request settles, then "not available". */
 export function Gate({ loaded, ok, children }: { loaded: boolean; ok: boolean; children: React.ReactNode }) {
     const { t } = useLanguage();
-    if (!ok) return loaded ? <NotAvailable /> : <p className="mt-3 font-mono text-[11px] text-off">{t('mcLoading')}</p>;
+    if (!ok) return loaded ? <NotAvailable /> : <p className="mt-3 font-mono text-[12px] text-off">{t('mcLoading')}</p>;
     return <>{children}</>;
 }
 
@@ -83,11 +83,11 @@ export function ReadingLines({ panels }: { panels: MacroPanelData }) {
     return (
         <>
             {months !== null && months >= 1 && (
-                <p className="mt-1 text-[13px] text-ink-2">
+                <p className="mt-1 text-[14px] text-ink-2">
                     {fill(t(months === 1 ? 'mcUnchangedOne' : 'mcUnchanged'), { n: months })}
                 </p>
             )}
-            <p className="mt-1.5 max-w-3xl text-[12.5px] leading-relaxed text-ink-2">{t('mcEvRegime')}</p>
+            <p className="mt-1.5 max-w-3xl text-[13.5px] leading-relaxed text-ink-2">{t('mcEvRegime')}</p>
         </>
     );
 }
@@ -152,7 +152,7 @@ export function RiskDialPanel({ risk, loaded }: { risk: MriRiskState | null; loa
         >
             <Note>{t('mcDialShadow')}</Note>
             <Gate loaded={loaded} ok={risk !== null}>
-                {(risk?.reasons ?? []).map((r, i) => <p key={i} className="mt-1 break-words font-mono text-[11px] text-warn">· {r}</p>)}
+                {(risk?.reasons ?? []).map((r, i) => <p key={i} className="mt-1 break-words font-mono text-[12px] text-warn">· {r}</p>)}
                 <div className="mt-3 grid grid-cols-1 gap-x-6 gap-y-3 sm:grid-cols-3">
                     <Metric
                         label={t('mcDialToday')}
@@ -234,16 +234,16 @@ export function DirectionPanel({ regime, loaded }: { regime: MriRegime | null; l
         return fill(t(c.reason.key as Parameters<typeof t>[0]), c.reason.vars);
     };
     const cell = (c: DirectionCell) => (
-        <td className="px-2 py-1.5 text-right align-top font-mono text-[12px] text-ink">
+        <td className="px-2 py-1.5 text-right align-top font-mono text-[13px] text-ink">
             {cellText(c)}
-            {reasonText(c) && <span className="mt-0.5 block text-right font-sans text-[10.5px] font-normal leading-snug text-off">{reasonText(c)}</span>}
+            {reasonText(c) && <span className="mt-0.5 block text-right font-sans text-[11.5px] font-normal leading-snug text-off">{reasonText(c)}</span>}
         </td>
     );
     return (
         <Section title={t('mcDirection')} sub={asOf ? fill(t('mcAsOf'), { d: asOf.slice(0, 7) }) : undefined}>
             <Note>{t('mcDirectionLine')}</Note>
             <Gate loaded={loaded} ok={rows.length > 0}>
-                {fieldMissing && <p className="mt-2 font-mono text-[11px] text-warn">{t('mcdNoField')}</p>}
+                {fieldMissing && <p className="mt-2 font-mono text-[12px] text-warn">{t('mcdNoField')}</p>}
                 <div className="mt-3 overflow-x-auto">
                     <table className="w-full min-w-[520px] border-collapse text-left">
                         <thead>
@@ -258,7 +258,7 @@ export function DirectionPanel({ regime, loaded }: { regime: MriRegime | null; l
                         <tbody>
                             {rows.map((r) => (
                                 <tr key={r.id} className="border-b border-rule-10 last:border-b-0">
-                                    <td className="px-2 py-1.5 align-top text-[13px] text-ink-2">{dimensionLabel(t, r.id)}</td>
+                                    <td className="px-2 py-1.5 align-top text-[14px] text-ink-2">{dimensionLabel(t, r.id)}</td>
                                     {cell(r.level)}
                                     {cell(r.d3)}
                                     {cell(r.d6)}
@@ -372,15 +372,15 @@ export function SectorsTab({ panels }: { panels: MacroPanelData }) {
     const active = inSection.find((r) => r.horizon === horizonPick) ?? inSection[0];
     const spread = active?.top_minus_bottom_spread;
     return (
-        <div className="space-y-6">
+        <div className="space-y-4">
             {panels.ranking?.status === 'retired_no_skill' && panels.ranking.status_note && (
-                <p className="text-[13px] leading-relaxed text-warn">{panels.ranking.status_note}</p>
+                <p className="text-[14px] leading-relaxed text-warn">{panels.ranking.status_note}</p>
             )}
             <Section title={t('mcSectorRanking')} right={<Tag>{t('mcContextOnly')}</Tag>}>
                 <Note>{t('mcEvSector')}</Note>
                 <Gate loaded={panels.loaded.ranking} ok={rows.length > 0}>
                     <details className="mt-3 group">
-                        <summary className="cursor-pointer font-mono text-[11px] text-ink-2 hover:text-ink">{t('mcShowRanking')}</summary>
+                        <summary className="cursor-pointer font-mono text-[12px] text-ink-2 hover:text-ink">{t('mcShowRanking')}</summary>
                         <div className="mt-3 overflow-x-auto">
                             <table className="w-full min-w-[420px] border-collapse text-left">
                                 <thead>
@@ -405,11 +405,11 @@ export function SectorsTab({ panels }: { panels: MacroPanelData }) {
                                                 onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); choose(); } }}
                                                 className={clsx('cursor-pointer border-b border-rule-10 last:border-b-0 hover:bg-track-12', on && 'bg-track-12')}
                                             >
-                                                <td className="px-2 py-1.5 font-mono text-[12px] text-ink-2">{r.rank ?? i + 1}</td>
-                                                <td className={clsx('px-2 py-1.5 text-[13px]', on ? 'font-semibold text-ink' : 'text-ink-2')}>{sectorName(r)}</td>
-                                                <td className="px-2 py-1.5 font-mono text-[12px] text-ink-2">{r.proxy_ticker ?? DASH}</td>
-                                                <td className="px-2 py-1.5 text-right font-mono text-[12px] text-ink">{signed(r.raw_sector_score)}</td>
-                                                <td className="px-2 py-1.5 text-right font-mono text-[12px] text-ink">{signed(r.confidence_adjusted_score)}</td>
+                                                <td className="px-2 py-1.5 font-mono text-[13px] text-ink-2">{r.rank ?? i + 1}</td>
+                                                <td className={clsx('px-2 py-1.5 text-[14px]', on ? 'font-semibold text-ink' : 'text-ink-2')}>{sectorName(r)}</td>
+                                                <td className="px-2 py-1.5 font-mono text-[13px] text-ink-2">{r.proxy_ticker ?? DASH}</td>
+                                                <td className="px-2 py-1.5 text-right font-mono text-[13px] text-ink">{signed(r.raw_sector_score)}</td>
+                                                <td className="px-2 py-1.5 text-right font-mono text-[13px] text-ink">{signed(r.confidence_adjusted_score)}</td>
                                             </tr>
                                         );
                                     })}
@@ -502,9 +502,9 @@ export function WarningsPanel({ panels }: { panels: MacroPanelData }) {
         <Section title={t('mcWarningsTitle')} sub={panels.daily ? fill(t('mcWarningsCount'), { e: errors.length, w: warnings.length }) : undefined}>
             <Gate loaded={panels.loaded.daily} ok={panels.daily !== null}>
                 {errors.length + warnings.length === 0
-                    ? <p className="mt-3 font-mono text-[11px] text-ink-2">{t('mcNone')}</p>
+                    ? <p className="mt-3 font-mono text-[12px] text-ink-2">{t('mcNone')}</p>
                     : (
-                        <ul className="mt-3 space-y-1 font-mono text-[11px] text-ink-2">
+                        <ul className="mt-3 space-y-1 font-mono text-[12px] text-ink-2">
                             {errors.map((e, i) => <li key={`e${i}`} className="break-words text-neg">· {e}</li>)}
                             {warnings.map((w, i) => <li key={`w${i}`} className="break-words">· {w}</li>)}
                         </ul>
@@ -554,18 +554,18 @@ const GLOSSARY: { term: K; def: K }[] = [
 export function MethodologyTab() {
     const { t } = useLanguage();
     return (
-        <div className="max-w-3xl space-y-6">
-            <p className="text-[13.5px] leading-relaxed text-ink-2">{t('mmIntro')}</p>
-            <p className="text-[13.5px] leading-relaxed text-ink-2">{t('mcTMethod')}</p>
+        <div className="max-w-3xl space-y-4">
+            <p className="text-[14.5px] leading-relaxed text-ink-2">{t('mmIntro')}</p>
+            <p className="text-[14.5px] leading-relaxed text-ink-2">{t('mcTMethod')}</p>
             {METHOD_SECTIONS.map((s) => (
                 <Section key={s.title} title={t(s.title)}>
-                    <ul className="mt-3 list-disc space-y-1.5 pl-5 text-[13px] leading-relaxed text-ink-2">
+                    <ul className="mt-3 list-disc space-y-1.5 pl-5 text-[14px] leading-relaxed text-ink-2">
                         {s.lines.map((l) => <li key={l}>{t(l)}</li>)}
                     </ul>
                 </Section>
             ))}
             <Section title={t('mmGlossaryTitle')}>
-                <dl className="mt-3 space-y-2.5 text-[13px] leading-relaxed">
+                <dl className="mt-3 space-y-2.5 text-[14px] leading-relaxed">
                     {GLOSSARY.map((g) => (
                         <div key={g.term}>
                             <dt className="font-semibold text-ink">{t(g.term)}</dt>
@@ -574,7 +574,7 @@ export function MethodologyTab() {
                     ))}
                 </dl>
             </Section>
-            <p className="font-mono text-[11px] leading-relaxed text-off">{t('mmDisclaimer')}</p>
+            <p className="font-mono text-[12px] leading-relaxed text-off">{t('mmDisclaimer')}</p>
         </div>
     );
 }

@@ -2,7 +2,7 @@
 
 // The stock page's left column (handoff 5.2): the verdict, the band, the crux, the numbers, the
 // timing, what would prove it wrong, what we are watching, the evidence, the thesis and the run
-// transcripts. A name with no rebuilt verdict gets only its header (NO VERDICT / VETOED).
+// transcripts. A name with no rebuilt verdict gets only its header (NO VERDICT), a vetoed one the reason it was removed.
 
 import React, { useMemo, useState } from 'react';
 import clsx from 'clsx';
@@ -52,12 +52,12 @@ function Header({ row, d, mode, blocked, bundleRuns }: { row: DeskRow; d: DeskVe
         });
         return (
             <div>
-                <p className="break-words font-mono text-[11px] tracking-[.03em] text-off">{kicker}</p>
+                <p className="break-words font-mono text-[12px] tracking-[.03em] text-off">{kicker}</p>
                 <div className="mt-1.5 flex flex-wrap items-baseline gap-x-3 gap-y-1">
                     <span className="text-[28px] font-bold leading-tight" style={{ color: blocked ? TONE_COLORS.MUTED : tone.color }}>
                         {t(verdictWordKey(d))}
                     </span>
-                    <span className="text-[13px] text-ink-2">{sublineKeys(d).map((k) => t(k)).join(' · ')}</span>
+                    <span className="text-[14px] text-ink-2">{sublineKeys(d).map((k) => t(k)).join(' · ')}</span>
                 </div>
             </div>
         );
@@ -66,22 +66,18 @@ function Header({ row, d, mode, blocked, bundleRuns }: { row: DeskRow; d: DeskVe
         const code = vetoCodeOf({ fct_veto: row.fct.fct_veto, fct_llm_veto: (row.fct as { fct_llm_veto?: string | null }).fct_llm_veto });
         const key = code ? vetoKey(code) : null;
         return (
-            <div>
-                <p className="font-mono text-[11px] tracking-[.03em] text-off">{t('pgKickerVetoed')}</p>
-                <div className="mt-1.5 flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                    <span className="text-[28px] font-bold leading-tight text-off">{t('pgVetoed')}</span>
-                    <span className="text-[13px] text-ink-2">{code ? (key ? t(key) : vetoFallback(code)) : DASH} {'·'} {t('pgNeverUnderwritten')}</span>
-                </div>
-            </div>
+            <p className="rounded-ctl border border-rule-14 bg-hover px-4 py-3 text-[14px] text-ink">
+                {fill(t('pgRemovedWhy'), { why: code ? (key ? t(key) : vetoFallback(code)) : DASH })}
+            </p>
         );
     }
     const a = awaitingSubline(row);
     return (
         <div>
-            <p className="font-mono text-[11px] tracking-[.03em] text-off">{t('pgKickerNone')}</p>
+            <p className="font-mono text-[12px] tracking-[.03em] text-off">{t('pgKickerNone')}</p>
             <div className="mt-1.5 flex flex-wrap items-baseline gap-x-3 gap-y-1">
                 <span className="text-[28px] font-bold leading-tight text-ink-2">{t('pgNoVerdict')}</span>
-                <span className="text-[13px] text-ink-2">
+                <span className="text-[14px] text-ink-2">
                     {a.listed ? t('pgQwenAbove') : `${t('pgQwenAbove')} · ${t('pgNotOnList')}`}
                 </span>
             </div>
@@ -107,9 +103,9 @@ function Stats({ row, d, blocked }: { row: DeskRow; d: DeskVerdict; blocked: boo
 
     const cell = (label: string, value: React.ReactNode, sub: React.ReactNode, color?: string) => (
         <div className="min-w-0">
-            <div className="font-mono text-[11px] text-off">{label}</div>
+            <div className="font-mono text-[12px] text-off">{label}</div>
             <div className="mt-1 font-mono text-[22px] font-semibold leading-none text-ink" style={color ? { color } : undefined}>{value}</div>
-            <div className="mt-1.5 font-mono text-[11px] text-ink-2">{sub}</div>
+            <div className="mt-1.5 font-mono text-[12px] text-ink-2">{sub}</div>
         </div>
     );
 
@@ -178,13 +174,13 @@ function ProveWrong({ d }: { d: DeskVerdict }) {
         <Sec title={t('pgProveWrong')} sub={fill(t('pgThesisStatus'), { s: d.thesis_status ?? t('xUnknown') })} className="mt-6">
             {triggers.length > 0 ? (
                 <div className="mt-3 space-y-2">
-                    {triggers.map((tr, i) => <p key={i} className="break-words text-[13px] leading-relaxed text-ink">{tr}</p>)}
+                    {triggers.map((tr, i) => <p key={i} className="break-words text-[14px] leading-relaxed text-ink">{tr}</p>)}
                 </div>
-            ) : <p className="mt-3 text-[13px] text-ink-2">{t('pgNoTriggers')}</p>}
+            ) : <p className="mt-3 text-[14px] text-ink-2">{t('pgNoTriggers')}</p>}
 
             {rules.length > 0 && (
                 <div className="mt-4">
-                    <div className="hidden grid-cols-[minmax(0,1.2fr)_90px_minmax(0,1.3fr)_minmax(0,0.9fr)] gap-x-3 border-b border-rule-18 pb-1.5 font-mono text-[11px] text-off sm:grid">
+                    <div className="hidden grid-cols-[minmax(0,1.2fr)_90px_minmax(0,1.3fr)_minmax(0,0.9fr)] gap-x-3 border-b border-rule-18 pb-1.5 font-mono text-[12px] text-off sm:grid">
                         <span>{t('pgColRule')}</span><span>{t('pgColThreshold')}</span><span>{t('pgColWindow')}</span><span>{t('pgColNow')}</span>
                     </div>
                     {rules.map((r, i) => {
@@ -193,7 +189,7 @@ function ProveWrong({ d }: { d: DeskVerdict }) {
                         const check = thesisCheckFor(r, d.thesis_checks);
                         const cur = check?.current_value;
                         return (
-                            <div key={i} className="grid grid-cols-2 gap-x-3 gap-y-1 border-b border-rule-10 py-2 text-[12px] sm:grid-cols-[minmax(0,1.2fr)_90px_minmax(0,1.3fr)_minmax(0,0.9fr)]">
+                            <div key={i} className="grid grid-cols-2 gap-x-3 gap-y-1 border-b border-rule-10 py-2 text-[13px] sm:grid-cols-[minmax(0,1.2fr)_90px_minmax(0,1.3fr)_minmax(0,0.9fr)]">
                                 <span className="min-w-0 break-words text-ink">{v.metricMono ? <span className="font-mono">{v.metric}</span> : v.metric}</span>
                                 <span className="min-w-0 break-words font-mono text-ink">{r.comparator ?? DASH} {v.threshold}</span>
                                 <span className="min-w-0 break-words text-ink-2"><span className="text-off sm:hidden">{t('pgColWindow')}: </span>{v.window ?? DASH}</span>
@@ -225,18 +221,18 @@ function Watching({ d }: { d: DeskVerdict }) {
                     {items.map((w, i) => (
                         <li key={w.id ?? i} className="min-w-0 py-2.5">
                             <p className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
-                                <span className="border border-rule-24 px-1.5 py-0.5 font-mono text-[11px] text-ink-2">
+                                <span className="border border-rule-24 px-1.5 py-0.5 font-mono text-[12px] text-ink-2">
                                     {w.statusKey ? t(w.statusKey) : w.status}
                                 </span>
-                                {w.side && <span className="font-mono text-[11px] text-ink-2">{w.sideKey ? t(w.sideKey) : w.side}</span>}
-                                {w.text && <span className="min-w-0 break-words text-[13px] text-ink">{w.text}</span>}
+                                {w.side && <span className="font-mono text-[12px] text-ink-2">{w.sideKey ? t(w.sideKey) : w.side}</span>}
+                                {w.text && <span className="min-w-0 break-words text-[14px] text-ink">{w.text}</span>}
                             </p>
                             {w.quote && (
-                                <blockquote className="mt-1.5 break-words border-l-2 border-rule-14 pl-3 text-[13px] leading-relaxed text-ink-q">
+                                <blockquote className="mt-1.5 break-words border-l-2 border-rule-14 pl-3 text-[14px] leading-relaxed text-ink-q">
                                     {'“'}{w.quote}{'”'}
                                 </blockquote>
                             )}
-                            <p className="mt-1 break-words font-mono text-[11px] text-ink-2">
+                            <p className="mt-1 break-words font-mono text-[12px] text-ink-2">
                                 {[w.source, w.date].filter(Boolean).join(' · ') || DASH}
                                 {' · '}
                                 <span className={w.verified ? 'text-pos' : 'text-off'}>{w.verified ? `✓ ${t('wiVerified')}` : t('wiUnverified')}</span>
@@ -247,7 +243,7 @@ function Watching({ d }: { d: DeskVerdict }) {
                 </ul>
             )}
             {paused.state !== 'none' && (
-                <p className="mt-2.5 break-words font-mono text-[11px] text-ink-2">
+                <p className="mt-2.5 break-words font-mono text-[12px] text-ink-2">
                     {paused.state === 'free' ? t('fuNotPaused')
                         : paused.state === 'unknown' ? t('fuPausedUnknown') : t('fuPaused')}
                     {paused.reasons.length > 0 && ` · ${paused.reasons.join(', ')}`}
@@ -310,14 +306,14 @@ function Thesis({ bundle, blocked }: { bundle: DepthReportBundle | null | undefi
         <Disclosure title={t('pgThesis')}>
             {headline ? (
                 <div className="border-l-2 border-rule-14 bg-page px-4 py-3">
-                    <ul className="space-y-1.5 text-[13px] leading-relaxed text-ink-q">
+                    <ul className="space-y-1.5 text-[14px] leading-relaxed text-ink-q">
                         {headline.bullets.map((b, i) => <li key={i} className="break-words">{b}</li>)}
                     </ul>
                     {!blocked && headline.action && (
-                        <p className="mt-2.5 break-words text-[13px] font-semibold text-ink">{t('pgAction')}: {headline.action}</p>
+                        <p className="mt-2.5 break-words text-[14px] font-semibold text-ink">{t('pgAction')}: {headline.action}</p>
                     )}
                 </div>
-            ) : <p className="text-[13px] text-ink-2">{t('pgNoThesis')}</p>}
+            ) : <p className="text-[14px] text-ink-2">{t('pgNoThesis')}</p>}
         </Disclosure>
     );
 }
@@ -359,7 +355,7 @@ export function StockLeft({ row, d, mode, bundle, live, atVerdict, blocked }: {
                                 <TranscriptViewer bundle={bundle ?? null} activeTab={sample} onTabChange={setSample} bare />
                             </Disclosure>
                         ) : bundle === null ? (
-                            <Sec title={t('pgTranscripts')}><p className="mt-3 text-[13px] text-ink-2">{t('pgNoTranscripts')}</p></Sec>
+                            <Sec title={t('pgTranscripts')}><p className="mt-3 text-[14px] text-ink-2">{t('pgNoTranscripts')}</p></Sec>
                         ) : null}
                     </div>
                 </>

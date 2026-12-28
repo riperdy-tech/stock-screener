@@ -29,11 +29,11 @@ export function MacroEventsPanel({ p, ticker, sector }: { p: MacroEventsPayload 
     if (!p || items.length === 0) return null;
     const stale = macroEventsStale(p);
     return (
-        <section className="mt-4 border-l-2 border-rule-14 px-4 py-3 text-[13px] leading-relaxed text-ink">
+        <section className="mt-4 border-l-2 border-rule-14 px-4 py-3 text-[14px] leading-relaxed text-ink">
             <div className="flex flex-wrap items-baseline gap-x-3">
                 <b className="font-semibold">{t('pgEvTitle')}</b>
-                <span className="font-mono text-[11px] text-ink-3">{fill(t('pgEvAsOf'), { date: p.register_as_of_date ?? DASH })}</span>
-                {stale && <span className="font-mono text-[11px] text-warn">{t('pgEvStale')}</span>}
+                <span className="font-mono text-[12px] text-ink-3">{fill(t('pgEvAsOf'), { date: p.register_as_of_date ?? DASH })}</span>
+                {stale && <span className="font-mono text-[12px] text-warn">{t('pgEvStale')}</span>}
             </div>
             <ul className="mt-1 space-y-2">
                 {items.map(({ tier, c }) => {
@@ -42,7 +42,7 @@ export function MacroEventsPanel({ p, ticker, sector }: { p: MacroEventsPayload 
                     return (
                         <li key={c.candidate_id}>
                             <div>{c.title ?? DASH}</div>
-                            <div className="font-mono text-[11px] text-ink-3">
+                            <div className="font-mono text-[12px] text-ink-3">
                                 {[
                                     day(c.onset),
                                     t(TIER_KEY[tier]),
@@ -52,13 +52,13 @@ export function MacroEventsPanel({ p, ticker, sector }: { p: MacroEventsPayload 
                                 ].filter(Boolean).join(' · ')}
                             </div>
                             {scored.length > 0 && (
-                                <div className="font-mono text-[11px] text-ink-2">
+                                <div className="font-mono text-[12px] text-ink-2">
                                     {t('pgEvMarket')}{' '}
                                     {scored.map((m) => `${theme(m.theme_id)}: ${t(RESULT_KEY[m.result] ?? 'pgEvResNoData')}${m.provisional ? ` (${t('pgEvProvisional')})` : ''}`).join('; ')}
                                 </div>
                             )}
                             {company && (
-                                <div className="font-mono text-[11px] text-ink-2">
+                                <div className="font-mono text-[12px] text-ink-2">
                                     {fill(t('pgEvCompany'), {
                                         bench: company.benchmark ?? DASH,
                                         res: t(RESULT_KEY[company.result] ?? 'pgEvResNoData'),
@@ -70,7 +70,7 @@ export function MacroEventsPanel({ p, ticker, sector }: { p: MacroEventsPayload 
                     );
                 })}
             </ul>
-            <p className="mt-2 text-[12px] text-ink-3">{t('pgEvNote')}</p>
+            <p className="mt-2 text-[13px] text-ink-3">{t('pgEvNote')}</p>
         </section>
     );
 }

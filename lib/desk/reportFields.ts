@@ -11,8 +11,8 @@ type Where = 'shown' | 'raw';
 
 export const REPORT_FIELDS: Record<string, Record<string, Where>> = {
     report: {
-        ticker: 'shown', date: 'shown', source: 'shown', model: 'shown', analysis: 'shown', verdict: 'shown', verdict_reason: 'shown',
-        alpha_pts: 'shown',                   // the verdict reason states it
+        ticker: 'shown', date: 'shown', source: 'shown', model: 'shown', analysis: 'shown', verdict: 'shown',
+        verdict_reason: 'raw', alpha_pts: 'raw',   // the page says the label and why in its own words (lib/desk/labelText.ts, operator 2026-12-28)
         ke: 'shown', based_on: 'shown', pending_offer: 'shown', release_truncated: 'shown', interest_from_filing: 'shown',
         valued: 'shown', no_value_reason: 'shown', value_bear: 'shown', value_base: 'shown', value_bull: 'shown', price_at_publish: 'shown',
         upside: 'shown', far_from_price: 'shown', seeds_agree: 'shown', share_unit_note: 'shown', flags: 'shown', claims: 'shown',
@@ -21,7 +21,7 @@ export const REPORT_FIELDS: Record<string, Record<string, Where>> = {
         // bookkeeping and the arithmetic's raw amounts: in the raw report
         authority: 'raw', screener_commit: 'raw', in_code_book: 'raw', qwen_book: 'raw', family: 'raw', equity_value: 'raw',
         filed_shares: 'raw', market_cap_at_publish: 'raw', seed_base: 'raw', value_per_filed_share: 'raw',
-        chance_above_price: 'shown', share_worth_nothing: 'shown', price_at_buy_chance: 'raw', share_jump: 'raw',
+        chance_above_price: 'raw', share_worth_nothing: 'raw', price_at_buy_chance: 'raw', share_jump: 'raw',
         verdict_depends_on_rate: 'shown', rate_band_verdicts: 'raw', reading: 'raw', retry: 'raw',
     },
     claim: { claim: 'shown', support: 'shown', quotes: 'shown', basis: 'shown', facts: 'shown' },

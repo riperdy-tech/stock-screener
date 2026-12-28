@@ -28,21 +28,21 @@ const BAND_LABEL: Record<string, [string, string, string]> = {
 function BandChip({ row }: { row: DeskRow }) {
     const band = row.vetoed ? 'vetoed' : (row.fct.fct_band ?? 'pass');
     const [label, cls, help] = BAND_LABEL[band] ?? [band, 'text-ink-3', ''];
-    return <span className={clsx('text-[12px]', cls)} title={help}>{label}</span>;
+    return <span className={clsx('text-[13px]', cls)} title={help}>{label}</span>;
 }
 
 /** "UNDERVALUED · +37% · FULL" — the depth verdict compressed into one cell. */
 function CompactVerdict({ row }: { row: DeskRow }) {
     const d = row.depth;
-    if (!d) return <span className="block font-mono text-[11px] text-ink-3">not depth-analyzed</span>;
+    if (!d) return <span className="block font-mono text-[12px] text-ink-3">not depth-analyzed</span>;
     const tone = verdictTone(d.direction);
     const size = sizeTone(d.size_hint, d.n_basis);
     const blocked = isBlocked(d);
     return (
-        <span className="block truncate text-[11px]">
+        <span className="block truncate text-[12px]">
             <span className="font-bold" style={{ color: blocked ? TONE_COLORS.MUTED : tone.color }}>{tone.label}{blocked ? ' · BLOCKED' : ''}</span>
             {d.mos_vs_median_pct != null && <span className="ml-1.5 font-mono text-ink-2">{fmtSignedPct(d.mos_vs_median_pct)}</span>}
-            {!blocked && d.size_hint && <span className="ml-1.5 font-mono text-[11px]" style={{ color: size.color }}>{size.label}</span>}
+            {!blocked && d.size_hint && <span className="ml-1.5 font-mono text-[12px]" style={{ color: size.color }}>{size.label}</span>}
         </span>
     );
 }
@@ -83,7 +83,7 @@ export function QuantLens({ rows, onOpen, limit, onMore }: {
                         className={clsx(GRID, 'hidden cursor-pointer border-b border-rule-10 py-3 hover:bg-hover lg:grid',
                             r.vetoed && 'opacity-65')}
                     >
-                        <span className="font-mono text-[12px] text-ink-3">{r.fct.fct_rank ?? '—'}</span>
+                        <span className="font-mono text-[13px] text-ink-3">{r.fct.fct_rank ?? '—'}</span>
                         <StockCell row={r} />
                         <span className="block text-right font-mono text-[14px] font-semibold text-ink">
                             {r.fct.fct_composite != null ? r.fct.fct_composite.toFixed(1) : '—'}
@@ -104,9 +104,9 @@ export function QuantLens({ rows, onOpen, limit, onMore }: {
                     >
                         <div className="flex items-baseline justify-between gap-3">
                             <span className="min-w-0 truncate">
-                                <span className="font-mono text-[11px] text-ink-3">{r.fct.fct_rank ?? '—'}</span>
+                                <span className="font-mono text-[12px] text-ink-3">{r.fct.fct_rank ?? '—'}</span>
                                 <span className="ml-2 text-[16px] font-extrabold text-ink">{r.ticker}</span>
-                                <span className="ml-1.5 text-[11px] text-ink-2">{r.info?.name ?? ''}</span>
+                                <span className="ml-1.5 text-[12px] text-ink-2">{r.info?.name ?? ''}</span>
                             </span>
                             <span className="shrink-0 font-mono text-[14px] font-semibold text-ink">
                                 {r.fct.fct_composite != null ? r.fct.fct_composite.toFixed(1) : '—'}
@@ -115,7 +115,7 @@ export function QuantLens({ rows, onOpen, limit, onMore }: {
                         <div className="mt-2"><FactorMix contributions={r.fct.fct_contributions} width={160} /></div>
                         <div className="mt-2 flex items-baseline justify-between gap-3">
                             <span className="flex items-baseline gap-2"><BandChip row={r} /><WhyListed row={r} /></span>
-                            <span className="font-mono text-[11px] text-ink-2">{fmtMoney(r.info?.price)} · {fmtMcap(r.info?.marketCap)}</span>
+                            <span className="font-mono text-[12px] text-ink-2">{fmtMoney(r.info?.price)} · {fmtMcap(r.info?.marketCap)}</span>
                         </div>
                         <div className="mt-1.5"><CompactVerdict row={r} /></div>
                     </div>
@@ -123,11 +123,11 @@ export function QuantLens({ rows, onOpen, limit, onMore }: {
             ))}
 
             {rows.length === 0 && (
-                <p className="border-b border-rule-10 py-5 text-[12px] text-ink-3">No stocks at this step with these filters.</p>
+                <p className="border-b border-rule-10 py-5 text-[13px] text-ink-3">No stocks at this step with these filters.</p>
             )}
 
             {rows.length > limit && (
-                <button onClick={onMore} className="mt-4 font-mono font-semibold text-[11px] uppercase tracking-[.05em] text-ink-2 hover:text-ink">
+                <button onClick={onMore} className="mt-4 font-mono font-semibold text-[12px] uppercase tracking-[.05em] text-ink-2 hover:text-ink">
                     Show more — {rows.length - limit} remaining
                 </button>
             )}

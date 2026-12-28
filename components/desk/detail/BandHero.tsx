@@ -37,7 +37,7 @@ export function BandHero({ d, runIvs, live, atVerdict, blocked }: {
 }) {
     const { t } = useLanguage();
     const g = heroView(d, runIvs, live, atVerdict);
-    if (!g) return <p className="mt-4 text-[12px] text-ink-2">{t('pgNoBand')}</p>;
+    if (!g) return <p className="mt-4 text-[13px] text-ink-2">{t('pgNoBand')}</p>;
 
     const tone = verdictTone(d.direction);
     // A blocked verdict is never styled as a recommendation: its band is grey. The scenario markers
@@ -66,7 +66,7 @@ export function BandHero({ d, runIvs, live, atVerdict, blocked }: {
     const bullFacesRight = !bearLeft;
     const sideLabel = (pos: number, facesRight: boolean, text: string, c: string, row: number) => (
         <span
-            className="absolute whitespace-nowrap font-mono text-[11px]"
+            className="absolute whitespace-nowrap font-mono text-[12px]"
             style={{ left: `${pos}%`, top: TRACK_TOP + 2 + row * 18, color: c, transform: facesRight ? 'translateX(4px)' : 'translateX(calc(-100% - 4px))' }}
         >
             {text}
@@ -96,7 +96,7 @@ export function BandHero({ d, runIvs, live, atVerdict, blocked }: {
                     <>
                         <span className="absolute" style={{ left: `${sfLowAt}%`, width: `${Math.max(0.6, sfHighAt - sfLowAt)}%`, top: 16, height: 4, background: '#cfd6df' }} />
                         <span
-                            className="absolute whitespace-nowrap font-mono text-[11px] text-off"
+                            className="absolute whitespace-nowrap font-mono text-[12px] text-off"
                             style={{ left: `${sfLowAt}%`, top: 0, transform: TRANSFORM[labelAnchor(sfLowAt) === 'right' ? 'right' : 'left'] }}
                         >
                             {fill(t('hrStreet'), { range: `$${g.streetLow!.toFixed(2)}–${g.streetHigh!.toFixed(2)}` })}
@@ -151,7 +151,7 @@ export function BandHero({ d, runIvs, live, atVerdict, blocked }: {
                 {/* Labels below */}
                 {priceAt != null && (
                     <span
-                        className="absolute whitespace-nowrap font-mono text-[11px] leading-[14px] text-ink"
+                        className="absolute whitespace-nowrap font-mono text-[12px] leading-[14px] text-ink"
                         style={{ left: `${priceAt}%`, top: LABEL_TOP, transform: priceAnchor === 'right' ? 'translateX(calc(-100% + 1px))' : 'translateX(-1px)' }}
                     >
                         {live != null && <span className="block font-semibold">{fill(t('hrToday'), { v: live.toFixed(2) })}</span>}
@@ -160,7 +160,7 @@ export function BandHero({ d, runIvs, live, atVerdict, blocked }: {
                 )}
                 {medAt != null && d.median_iv != null && (
                     <span
-                        className="absolute whitespace-nowrap font-mono text-[11px] leading-[14px]"
+                        className="absolute whitespace-nowrap font-mono text-[12px] leading-[14px]"
                         style={{ left: `${medAt}%`, top: LABEL_TOP + medLine * LINE_H, color: 'var(--ink)', transform: TRANSFORM[labelAnchor(medAt)] }}
                     >
                         {fill(t(g.single ? 'hrOneRun' : 'hrMed'), { v: d.median_iv.toFixed(2) })}

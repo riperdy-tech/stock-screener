@@ -23,7 +23,7 @@ export function BandChartHero({ verdict, runIvs }: { verdict: DepthVerdict; runI
     });
     if (!g.ok) {
         return (
-            <p className="mt-5 text-[12px] text-ink-3">
+            <p className="mt-5 text-[13px] text-ink-3">
                 No band was computed for this name — every run was rejected by the plausibility guards.
             </p>
         );
@@ -41,13 +41,13 @@ export function BandChartHero({ verdict, runIvs }: { verdict: DepthVerdict; runI
             {/* band-end labels sit above the track ends */}
             <div className="relative mt-6 h-[58px] bg-track-12">
                 <span
-                    className="absolute font-mono text-[11px] text-ink-2"
+                    className="absolute font-mono text-[12px] text-ink-2"
                     style={{ left: `${g.bandLeft}%`, top: -2, transform: 'translate(-50%,-100%)' }}
                 >
                     {verdict.iv_band_low != null ? money(verdict.iv_band_low) : ''}
                 </span>
                 <span
-                    className="absolute font-mono text-[11px] text-ink-2"
+                    className="absolute font-mono text-[12px] text-ink-2"
                     style={{ left: `${g.bandLeft + g.bandWidth}%`, top: -2, transform: 'translate(-50%,-100%)' }}
                 >
                     {verdict.iv_band_high != null ? money(verdict.iv_band_high) : ''}
@@ -81,7 +81,7 @@ export function BandChartHero({ verdict, runIvs }: { verdict: DepthVerdict; runI
             <div className="relative mt-1.5 h-4">
                 {g.priceAt !== null && (
                     <span
-                        className="absolute whitespace-nowrap font-mono text-[11px] font-semibold text-ink"
+                        className="absolute whitespace-nowrap font-mono text-[12px] font-semibold text-ink"
                         style={{ left: `${g.priceAt}%`, transform: 'translateX(-50%)' }}
                     >
                         {verdict.price != null ? money(verdict.price) : ''} TODAY
@@ -89,7 +89,7 @@ export function BandChartHero({ verdict, runIvs }: { verdict: DepthVerdict; runI
                 )}
                 {g.medianAt !== null && (
                     <span
-                        className="absolute whitespace-nowrap font-mono text-[11px]"
+                        className="absolute whitespace-nowrap font-mono text-[12px]"
                         style={{ left: `${g.medianAt}%`, transform: 'translateX(-50%)', color: tone.color }}
                     >
                         MED {verdict.median_iv != null ? money(verdict.median_iv) : ''}

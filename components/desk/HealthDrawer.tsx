@@ -18,9 +18,9 @@ function Section({ title, sub, children }: { title: string; sub?: string; childr
         <section className="mt-5 border-t border-ink pt-3">
             <h3 className="text-[14px] font-semibold text-ink">
                 {title}
-                {sub && <span className="ml-2 text-[12px] font-normal text-ink-2">{sub}</span>}
+                {sub && <span className="ml-2 text-[13px] font-normal text-ink-2">{sub}</span>}
             </h3>
-            <div className="mt-2.5 space-y-1.5 font-mono text-[11px] text-ink-2">{children}</div>
+            <div className="mt-2.5 space-y-1.5 font-mono text-[12px] text-ink-2">{children}</div>
         </section>
     );
 }
@@ -28,7 +28,7 @@ function Section({ title, sub, children }: { title: string; sub?: string; childr
 function Row({ label, children }: { label: string; children: React.ReactNode }) {
     return (
         <div className="grid grid-cols-[110px_minmax(0,1fr)] items-baseline gap-x-3">
-            <span className="font-sans text-[12px] text-ink-2">{label}</span>
+            <span className="font-sans text-[13px] text-ink-2">{label}</span>
             <span className="min-w-0 break-words">{children}</span>
         </div>
     );
@@ -83,9 +83,9 @@ export function HealthDrawer({ status, fresh, onClose }: {
             >
                 <div className="flex items-baseline justify-between gap-4">
                     <h2 id="health-title" className="text-[16px] font-bold tracking-head text-ink">{t('hdTitle')}</h2>
-                    <button onClick={onClose} className="font-mono text-[11px] text-ink-2 hover:text-ink">✕ {t('hdClose')}</button>
+                    <button onClick={onClose} className="font-mono text-[12px] text-ink-2 hover:text-ink">✕ {t('hdClose')}</button>
                 </div>
-                <p className="mt-3 text-[13px] text-ink-2">{t('hdSub')}</p>
+                <p className="mt-3 text-[14px] text-ink-2">{t('hdSub')}</p>
 
                 <Section title={t('hdFreshness')}>
                     <Row label={t('fsPrices')}>

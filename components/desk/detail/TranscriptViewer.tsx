@@ -57,13 +57,13 @@ export function TranscriptViewer({
                     <Micro className="font-bold uppercase tracking-wider text-ink">
                         AI UNDERWRITING RECORD
                     </Micro>
-                    <span className="font-mono text-[11px] text-ink-3">
+                    <span className="font-mono text-[12px] text-ink-3">
                         · {samples.length} Independent Seed{samples.length === 1 ? '' : 's'} Executed
                     </span>
                 </div>
                 <button
                     onClick={toggle}
-                    className="font-mono text-[11px] text-ink-3 hover:text-ink flex items-center gap-1.5 transition-colors"
+                    className="font-mono text-[12px] text-ink-3 hover:text-ink flex items-center gap-1.5 transition-colors"
                 >
                     <span>{open ? '▾ HIDE MEMORANDA' : '▸ EXPAND MEMORANDA'}</span>
                 </button>
@@ -73,7 +73,7 @@ export function TranscriptViewer({
                 <div className={bare ? undefined : 'mt-4'}>
                     {/* Sample Selector Tabs */}
                     <div className="flex flex-wrap items-center gap-2 border-b border-rule-14 pb-3">
-                        <span className="font-mono text-[11px] uppercase tracking-wider text-ink-3 mr-1">
+                        <span className="font-mono text-[12px] uppercase tracking-wider text-ink-3 mr-1">
                             Sample Runs:
                         </span>
                         {samples.map((s, i) => {
@@ -84,7 +84,7 @@ export function TranscriptViewer({
                                     key={s.sample}
                                     onClick={() => setTab(i)}
                                     className={clsx(
-                                        'border px-3 py-1.5 font-mono text-[11px] transition-colors rounded-xs',
+                                        'border px-3 py-1.5 font-mono text-[12px] transition-colors rounded-xs',
                                         i === tab
                                             ? 'border-accent bg-accent/15 font-bold text-accent'
                                             : isFailed
@@ -95,14 +95,14 @@ export function TranscriptViewer({
                                     <div className="flex items-center gap-2">
                                         <span className="font-bold">Run #{s.sample}</span>
                                         {s.iv != null && <span className="font-semibold">{fmtMoney(s.iv)}</span>}
-                                        {isFailed && <span className="text-[11px] text-warn">(Token Limit)</span>}
+                                        {isFailed && <span className="text-[12px] text-warn">(Token Limit)</span>}
                                         {sc?.conviction_score != null && (
-                                            <span className="text-[11px] text-ink-3">
+                                            <span className="text-[12px] text-ink-3">
                                                 · {sc.conviction_score}/15
                                             </span>
                                         )}
                                         {s.secs != null && (
-                                            <span className="text-[11px] text-ink-3">
+                                            <span className="text-[12px] text-ink-3">
                                                 · {Math.round(s.secs / 60)}m
                                             </span>
                                         )}
@@ -110,7 +110,7 @@ export function TranscriptViewer({
                                 </button>
                             );
                         })}
-                        <span className="ml-auto font-mono text-[11px] text-ink-3">
+                        <span className="ml-auto font-mono text-[12px] text-ink-3">
                             {isEarlyStop ? 'Stopped early (≤15% spread tolerance satisfied)' : spread != null ? `Escalated run (Spread ${spread.toFixed(1)}%)` : ''}
                         </span>
                     </div>
@@ -122,16 +122,16 @@ export function TranscriptViewer({
                                 <div className="p-6 border border-warn/40 bg-warn/[0.04] rounded-sm">
                                     <div className="flex items-center gap-2">
                                         <span className="inline-block w-2.5 h-2.5 rounded-full bg-warn animate-pulse" />
-                                        <span className="font-mono text-[13px] font-bold text-warn uppercase tracking-wider">
+                                        <span className="font-mono text-[14px] font-bold text-warn uppercase tracking-wider">
                                             Run #{cur.sample} Execution Guard Intercept
                                         </span>
                                     </div>
-                                    <p className="mt-3 text-[12.5px] text-ink-2 leading-relaxed">
+                                    <p className="mt-3 text-[13.5px] text-ink-2 leading-relaxed">
                                         {cur.reasons && cur.reasons.length > 0
                                             ? `Run rejected: ${cur.reasons.join('; ')}.`
                                             : 'Run rejected by the guards.'}
                                     </p>
-                                    <div className="mt-4 flex flex-wrap items-center gap-6 font-mono text-[11px] text-ink-3 border-t border-rule-14 pt-3">
+                                    <div className="mt-4 flex flex-wrap items-center gap-6 font-mono text-[12px] text-ink-3 border-t border-rule-14 pt-3">
                                         <span>Plausibility Guard: <b className="text-warn">REJECTED (Plausible = False)</b></span>
                                         <span>Consensus Valuation: <b className="text-ink">Excluded from Median IV</b></span>
                                         <span>Compute Time: <b className="text-ink-2">{cur.secs ? `${Math.round(cur.secs / 60)}m` : 'Timed Out'}</b></span>
@@ -158,7 +158,7 @@ export function TranscriptViewer({
                                         if (!hasOverride) return null;
 
                                         return (
-                                            <div className="mb-3.5 border border-warn/40 bg-warn/[0.05] p-3.5 rounded-xs font-mono text-[11px]">
+                                            <div className="mb-3.5 border border-warn/40 bg-warn/[0.05] p-3.5 rounded-xs font-mono text-[12px]">
                                                 <div className="flex items-center gap-2 text-warn font-bold uppercase tracking-wider">
                                                     <span className="inline-block w-2 h-2 rounded-full bg-warn animate-pulse" />
                                                     <span>Multi-Seed Deliberation Audit · Fiduciary Override</span>
@@ -172,12 +172,12 @@ export function TranscriptViewer({
                                     })()}
 
                                     {!cur.plausible && cur.reasons && cur.reasons.length > 0 && (
-                                        <p className="mb-3 text-[11px] text-warn">
+                                        <p className="mb-3 text-[12px] text-warn">
                                             Rejected by plausibility guards: {cur.reasons.join('; ')} — excluded from consensus median.
                                         </p>
                                     )}
 
-                                    <pre className="scroll-dark wrap-anywhere mt-2 max-h-[460px] min-w-0 overflow-y-auto border border-rule-18 bg-page px-4 py-3.5 font-mono text-[11px] leading-[1.7] text-ink-q lg:max-h-[520px] lg:px-6 lg:py-5 lg:text-[12px]">
+                                    <pre className="scroll-dark wrap-anywhere mt-2 max-h-[460px] min-w-0 overflow-y-auto border border-rule-18 bg-page px-4 py-3.5 font-mono text-[12px] leading-[1.7] text-ink-q lg:max-h-[520px] lg:px-6 lg:py-5 lg:text-[13px]">
                                         {cur.report}
                                     </pre>
                                 </>

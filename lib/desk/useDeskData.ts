@@ -29,6 +29,8 @@ export interface StockInfo {
     name: string;
     sector: string;
     industry: string;
+    /** What the company does, from the screener file; empty when it has none. */
+    description: string;
     price: number;
     marketCap: number;
     /** Screener metrics for the Key financials panel. Sparse — roughly 49–99%
@@ -167,7 +169,7 @@ async function loadBag(): Promise<Omit<DeskData, 'ledgers'> & { ledgers: any }> 
     for (const row of ((s?.data ?? []) as any[])) {
         if (row.symbol) {
             stockInfo[row.symbol] = {
-                name: row.name, sector: row.sector, industry: row.industry,
+                name: row.name, sector: row.sector, industry: row.industry, description: row.description ?? '',
                 // The engine's price file wins; the CSV price is kept only for a name it does not carry (or when it did not load).
                 price: ep?.rows[row.symbol]?.price ?? row.price, marketCap: row.marketCap,
                 priceOlderThan: ep?.rows[row.symbol]?.olderThan ?? null,
@@ -237,10 +239,12 @@ export interface DeskStatus {
     pricesAsOf: string | null;
     /** When the post-close price refresh last ran, null when the file does not say. */
     pricesRefreshedAt: string | null;
+    /** Company names by ticker, for the header's search; null until the file is in. */
+    names: Record<string, { name: string | null }> | null;
 }
 
 const EMPTY_STATUS: DeskStatus = {
-    factor: null, depth: null, geminiC: null, ledgers: null, manifest: null, regime: null, market: null, anchor: null, pricesAsOf: null, pricesRefreshedAt: null,
+    factor: null, depth: null, geminiC: null, ledgers: null, manifest: null, regime: null, market: null, anchor: null, pricesAsOf: null, pricesRefreshedAt: null, names: null,
 };
 
 /**
@@ -267,7 +271,10 @@ export function useDeskStatus(): DeskStatus {
                 cached('stocks', () => fetchStocks('US')),
                 cached('enginePrices', fetchEnginePrices).catch(() => null),
             ])
-                .then(([s, ep]) => put(priceStamps(s?.data as { lastUpdated?: string }[] | undefined, ep)))
+                .then(([s, ep]) => {
+                    const rows = (s?.data ?? []) as { symbol?: string; name?: string; lastUpdated?: string }[];
+                    put({ ...priceStamps(rows, ep), names: Object.fromEntries(rows.filter((r) => r.symbol).map((r) => [r.symbol, { name: r.name ?? null }])) });
+                })
                 .catch(() => { });
         };
         run();

@@ -4,9 +4,10 @@
 // data bag to whichever view is showing. Every panel lives under components/desk.
 // The four legacy lenses live unchanged at /lenses.
 
-import { useEffect, useState } from 'react';
-import { useRouter, useSearchParams } from 'next/navigation';
+import { useEffect, useMemo, useState } from 'react';
+import { useSearchParams } from 'next/navigation';
 import { AuthModal } from './AuthModal';
+import { buildRows } from '@/lib/desk/rankings';
 import { useDeskData } from '@/lib/desk/useDeskData';
 import { Shell } from './desk/Shell';
 import { RankingsView } from './desk/rankings/RankingsView';
@@ -18,7 +19,6 @@ export default function CockpitDashboard() {
     const [tab, setTab] = useState<TabId>('rankings');
     // The shell's nav links carry ?tab=…, so the header works identically from
     // every desk surface (including the ticker pages) without prop drilling.
-    const router = useRouter();
     const searchParams = useSearchParams();
     const urlTab = searchParams.get('tab');
     useEffect(() => {
@@ -27,31 +27,32 @@ export default function CockpitDashboard() {
     // Every payload (and the private `mine` ledger merge) comes from one cached hook so
     // navigating to a ticker page and back never refetches the 16 MB of static JSON/CSV.
     const {
-        factor, valuations, overlay, depth, opus, opusMeta, geminiC, geminiCMeta, analystTargets,
+        factor, valuations, overlay, depth, opus, opusMeta, geminiC, analystTargets,
         ledgers, stockInfo, loading, reload, auth,
     } = useDeskData();
-    // Ticker pages are routes now, so a detail view is shareable and the browser's
-    // own Back button works. `from` tells the page which surface to return to.
-    const openTicker = (ticker: string, from: 'ai' | 'quant' | 'port') =>
-        router.push(`/t/${encodeURIComponent(ticker)}?from=${from}`);
+    const rows = useMemo(
+        () => buildRows({ factor, depth, valuations, overlay, stockInfo })
+            .map((r) => (opus[r.ticker] ? { ...r, opus: opus[r.ticker] } : r))
+            .map((r) => (geminiC[r.ticker] ? { ...r, geminiC: geminiC[r.ticker] } : r)),
+        [factor, depth, valuations, overlay, stockInfo, opus, geminiC],
+    );
+    const sources = useMemo(
+        () => ({ targets: analystTargets, overlayAsOf: opusMeta?.analyst_as_of, overlaySource: opusMeta?.analyst_source }),
+        [analystTargets, opusMeta],
+    );
     const [showAuth, setShowAuth] = useState(false);
 
     return (
         <Shell tab={tab} loading={loading} onReload={reload}>
             <div className="pt-6">
                 {tab === 'rankings' && (
-                    <RankingsView
-                        factor={factor} depth={depth} valuations={valuations}
-                        overlay={overlay} stockInfo={stockInfo} opus={opus} opusMeta={opusMeta} geminiC={geminiC} geminiCMeta={geminiCMeta} analystTargets={analystTargets}
-                    />
+                    <RankingsView rows={rows} factor={factor} stockInfo={stockInfo} sources={sources} />
                 )}
 
                 {tab === 'portfolio' && (
                     <div className="pb-4">
                         <MyPortfolio
-                            factor={factor?.tickers ?? {}} depth={depth}
-                            ledgers={ledgers} stockInfo={stockInfo}
-                            onSelect={(t) => openTicker(t, 'port')}
+                            rows={rows} sources={sources} ledgers={ledgers}
                             user={auth.user} onRequireLogin={() => setShowAuth(true)}
                         />
                     </div>

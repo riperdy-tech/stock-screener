@@ -6,7 +6,7 @@ import type { AnalystTargetRow, OpusVerdict } from '@/lib/data-service';
 import type { DeskRow } from './rankings';
 import { aiVerdict, type AiSource } from './aiVerdict';
 import { opusClaudeRange } from './opusText';
-import { onList } from './sections';
+import { livePrice } from './rowText';
 
 const num = (v: unknown): v is number => typeof v === 'number' && Number.isFinite(v);
 const day = (iso: string | null | undefined): string | null => (iso ? iso.slice(0, 10) : null);
@@ -101,6 +101,31 @@ export function upside(value: number | null | undefined, price: number | null | 
     return value / price - 1;
 }
 
+// ── The label ───────────────────────────────────────────────────────────────
+
+/** How our value compares with the price, in the words valuation sites use (operator 2026-12-28; the site showed BUY, WATCH and AVOID before). */
+export type ValueLabel = 'significantly_undervalued' | 'undervalued' | 'fairly_valued' | 'overvalued' | 'not_valued';
+export const VALUE_LABELS: ValueLabel[] = ['significantly_undervalued', 'undervalued', 'fairly_valued', 'overvalued', 'not_valued'];
+
+/** A value within this many percent of the price, on either side, is fair. Compared in whole percent, as the page prints the gap, so "+15%" is always fair. */
+export const FAIR_PCT = 15;
+
+/**
+ * The label of a row and the gap it rests on: the same value and price the page shows. `significantly_undervalued` also needs the read's
+ * internal BUY (a large gap, most cases above the price, both runs agreeing), so it holds the stocks of the AI book; Claude's quick
+ * valuation has no such test and never gets it. Without a live price the price of the valuation is used. Null when nobody valued the name.
+ */
+export function valueLabel(r: Pick<DeskRow, 'geminiC' | 'opus'>, price: number | null | undefined): { label: ValueLabel; gap: number | null } | null {
+    const a = aiVerdict(r);
+    if (!a) return null;
+    const quick = a.source === 'claude';
+    const gap = upside(ourValue(r)?.base, price ?? (quick ? r.opus?.price : r.geminiC?.price_at_publish));
+    if (gap === null) return { label: 'not_valued', gap };
+    const pct = Math.round(gap * 100);
+    if (pct > FAIR_PCT) return { label: !quick && a.verdict === 'BUY' ? 'significantly_undervalued' : 'undervalued', gap };
+    return { label: pct >= -FAIR_PCT ? 'fairly_valued' : 'overvalued', gap };
+}
+
 // ── The comparison strip's scale ────────────────────────────────────────────
 
 export interface StripScale { lo: number; hi: number }
@@ -120,35 +145,20 @@ export function stripPos(v: number, s: StripScale): number {
     return Math.min(100, Math.max(0, ((v - s.lo) / (s.hi - s.lo)) * 100));
 }
 
-// ── The Desk's one status line ──────────────────────────────────────────────
+// ── The Desk's counts ──────────────────────────────────────────────
 
 export interface AiCounts {
-    /** List names (research-now and watchlist bands) among the rows. */
-    list: number;
-    buy: number;
-    watch: number;
-    avoid: number;
-    noCall: number;
-    /** BUY + WATCH + AVOID: a no call is not a verdict. */
-    verdicts: number;
-    /** The day of the newest filings read that ran, `YYYY-MM-DD`; null when no list name has one. */
-    newestRead: string | null;
+    /** All rows given. */
+    all: number;
+    /** A name nobody read counts as `not_valued`, so the labels add up to `all`. */
+    labels: Record<ValueLabel, number>;
+    /** The names with a value: every label but `not_valued`. */
+    valued: number;
 }
 
-/** What the status line says, counted over the list names from `aiVerdict`. */
+/** How many of the rows have each label. */
 export function aiCounts(rows: DeskRow[]): AiCounts {
-    const c: AiCounts = { list: 0, buy: 0, watch: 0, avoid: 0, noCall: 0, verdicts: 0, newestRead: null };
-    for (const r of rows) {
-        if (!onList(r)) continue;
-        c.list += 1;
-        const v = aiVerdict(r)?.verdict;
-        if (v === 'BUY') c.buy += 1;
-        else if (v === 'WATCH') c.watch += 1;
-        else if (v === 'AVOID') c.avoid += 1;
-        else if (v === 'NO_CALL') c.noCall += 1;
-        const d = r.geminiC && r.geminiC.analysis !== 'not run' ? day(r.geminiC.date) : null;
-        if (d && (c.newestRead === null || d > c.newestRead)) c.newestRead = d;
-    }
-    c.verdicts = c.buy + c.watch + c.avoid;
-    return c;
+    const labels = { significantly_undervalued: 0, undervalued: 0, fairly_valued: 0, overvalued: 0, not_valued: 0 };
+    for (const r of rows) labels[valueLabel(r, livePrice(r))?.label ?? 'not_valued'] += 1;
+    return { all: rows.length, labels, valued: rows.length - labels.not_valued };
 }

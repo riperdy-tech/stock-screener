@@ -33,7 +33,7 @@ function CloudNote({ file, ctx }: { file: string; ctx: CloudCtx }) {
     const date = cloudDate(ctx.cloud.manifest, file);
     const age = cloudAgeDays(date, ctx.now);
     return (
-        <p className="mt-2 font-mono text-[11px] text-off">
+        <p className="mt-2 font-mono text-[12px] text-off">
             {date ? fill(t('mcCloudFrom'), { d: date }) : t('mcCloudNoDate')}
             {cloudStale(date, ctx.now) && (
                 <span className="text-warn"> · ● {fill(t('mcCloudOld'), { n: age ?? DASH, limit: CLOUD_STALE_DAYS })}</span>
@@ -117,8 +117,8 @@ export function DataHealthPanel({ ctx }: { ctx: CloudCtx }) {
                 )}
                 {(daily?.warnings?.length || daily?.errors?.length) ? (
                     <details className="mt-3">
-                        <summary className="cursor-pointer font-mono text-[11px] text-ink-2 hover:text-ink">{t('mchdShowWarnings')}</summary>
-                        <ul className="mt-2 space-y-1 font-mono text-[11px] text-ink-2">
+                        <summary className="cursor-pointer font-mono text-[12px] text-ink-2 hover:text-ink">{t('mchdShowWarnings')}</summary>
+                        <ul className="mt-2 space-y-1 font-mono text-[12px] text-ink-2">
                             {(daily?.errors ?? []).map((e, i) => <li key={`e${i}`} className="break-words text-neg">· {e}</li>)}
                             {(daily?.warnings ?? []).map((w, i) => (
                                 <li key={`w${i}`} className="break-words">· {w.warning}{(w.count ?? 1) > 1 ? ` × ${w.count}` : ''}</li>
@@ -180,14 +180,14 @@ export function LowConfidencePanel({ ctx }: { ctx: CloudCtx }) {
             <CloudNote file="news_score_report.json" ctx={ctx} />
             <Gate loaded={ctx.cloud.loaded.newsScores} ok={report !== null}>
                 {items.length === 0
-                    ? <p className="mt-3 font-mono text-[11px] text-ink-2">{t('mcNone')}</p>
+                    ? <p className="mt-3 font-mono text-[12px] text-ink-2">{t('mcNone')}</p>
                     : (
                         <ul className="mt-3">
                             {items.map((item, i) => (
-                                <li key={`${item.news_id}-${i}`} className="flex items-start justify-between gap-x-4 border-b border-rule-10 py-2 text-[13px] last:border-b-0">
+                                <li key={`${item.news_id}-${i}`} className="flex items-start justify-between gap-x-4 border-b border-rule-10 py-2 text-[14px] last:border-b-0">
                                     <span className="min-w-0">
                                         <span className="block break-words text-ink">{item.title ?? DASH}</span>
-                                        {item.summary && <span className="mt-0.5 block break-words text-[12px] text-ink-2">{item.summary}</span>}
+                                        {item.summary && <span className="mt-0.5 block break-words text-[13px] text-ink-2">{item.summary}</span>}
                                     </span>
                                     <Tag className="shrink-0">{fill(t('mcnConf'), { c: item.confidence == null ? DASH : item.confidence.toFixed(2) })}</Tag>
                                 </li>
@@ -254,7 +254,7 @@ export function NewsSourcesPanel({ ctx }: { ctx: CloudCtx }) {
                                     const name = prettyId(s.name ?? '');
                                     return href
                                         ? (
-                                            <a key={i} href={href} target="_blank" rel="noopener noreferrer" className="border border-rule-24 px-2 py-1 font-mono text-[11px] text-ink-2 hover:text-ink">
+                                            <a key={i} href={href} target="_blank" rel="noopener noreferrer" className="border border-rule-24 px-2 py-1 font-mono text-[12px] text-ink-2 hover:text-ink">
                                                 {name}
                                             </a>
                                         )
@@ -277,7 +277,7 @@ export function NewsSourceHealthPanel({ ctx }: { ctx: CloudCtx }) {
         <Section title={t('mcuSourceHealth')}>
             <CloudNote file="cloud_daily_diagnostic_summary.json" ctx={ctx} />
             <Gate loaded={ctx.cloud.loaded.cloudDaily} ok={sources.length > 0}>
-                <p className="mt-3 font-mono text-[11px] text-ink-2">
+                <p className="mt-3 font-mono text-[12px] text-ink-2">
                     {fill(t('mcshStatus'), { s: health?.status ?? DASH })}
                     {(health?.reasons ?? []).length > 0 && ` · ${(health?.reasons ?? []).join(', ')}`}
                 </p>
@@ -295,13 +295,13 @@ export function NewsSourceHealthPanel({ ctx }: { ctx: CloudCtx }) {
                         <tbody>
                             {sources.map((s, i) => (
                                 <tr key={`${s.source_id}-${i}`} className="border-b border-rule-10 last:border-b-0">
-                                    <td className="px-2 py-1.5 font-mono text-[12px] text-ink-2">{s.source_id ?? DASH}</td>
-                                    <td className={clsx('px-2 py-1.5 text-[13px]', s.dead ? 'text-warn' : 'text-ink-2')}>
+                                    <td className="px-2 py-1.5 font-mono text-[13px] text-ink-2">{s.source_id ?? DASH}</td>
+                                    <td className={clsx('px-2 py-1.5 text-[14px]', s.dead ? 'text-warn' : 'text-ink-2')}>
                                         {s.status ?? DASH}{s.dead ? ` (${t('mcshDead')})` : ''}
                                     </td>
-                                    <td className="px-2 py-1.5 text-right font-mono text-[12px] text-ink">{s.items_new ?? DASH}</td>
-                                    <td className="px-2 py-1.5 font-mono text-[12px] text-ink-2">{s.last_new_at ? s.last_new_at.slice(0, 16).replace('T', ' ') : t('mcshNever')}</td>
-                                    <td className="px-2 py-1.5 text-right font-mono text-[12px] text-ink">{s.consecutive_bad_runs ?? DASH}</td>
+                                    <td className="px-2 py-1.5 text-right font-mono text-[13px] text-ink">{s.items_new ?? DASH}</td>
+                                    <td className="px-2 py-1.5 font-mono text-[13px] text-ink-2">{s.last_new_at ? s.last_new_at.slice(0, 16).replace('T', ' ') : t('mcshNever')}</td>
+                                    <td className="px-2 py-1.5 text-right font-mono text-[13px] text-ink">{s.consecutive_bad_runs ?? DASH}</td>
                                 </tr>
                             ))}
                         </tbody>
@@ -327,9 +327,9 @@ export function ReadinessPanel({ ctx }: { ctx: CloudCtx }) {
             <Gate loaded={ctx.cloud.loaded.accumulation} ok={a !== null}>
                 <ol className="mt-3 grid grid-cols-2 gap-px border border-rule-18 bg-rule-18 sm:grid-cols-4">
                     {READINESS_STEPS.map((s) => (
-                        <li key={s.id} className={clsx('bg-surface px-3 py-2 text-[12.5px]', s.id === step.id ? 'font-bold text-ink' : 'text-ink-3')} aria-current={s.id === step.id ? 'step' : undefined}>
+                        <li key={s.id} className={clsx('bg-surface px-3 py-2 text-[13.5px]', s.id === step.id ? 'font-bold text-ink' : 'text-ink-3')} aria-current={s.id === step.id ? 'step' : undefined}>
                             {t(s.label)}
-                            <span className="block font-mono text-[10.5px] font-normal text-off">{t(s.range)}</span>
+                            <span className="block font-mono text-[11.5px] font-normal text-off">{t(s.range)}</span>
                         </li>
                     ))}
                 </ol>
@@ -373,12 +373,12 @@ export function CoveragePanel({ ctx }: { ctx: CloudCtx }) {
             <Gate loaded={ctx.cloud.loaded.cloudDaily} ok={rows.length > 0}>
                 <ul className="mt-3 space-y-1.5">
                     {rows.map((r) => (
-                        <li key={r.id} className="grid grid-cols-[minmax(0,110px)_minmax(0,1fr)_40px] items-center gap-x-3 text-[13px] sm:grid-cols-[minmax(0,170px)_minmax(0,1fr)_40px_80px]">
+                        <li key={r.id} className="grid grid-cols-[minmax(0,110px)_minmax(0,1fr)_40px] items-center gap-x-3 text-[14px] sm:grid-cols-[minmax(0,170px)_minmax(0,1fr)_40px_80px]">
                             <span className="min-w-0 break-words text-ink-2">{prettyId(r.id)}</span>
                             <span aria-hidden className="h-3.5 bg-track-12">
                                 <span className="block h-full" style={{ width: `${r.total ? (r.ok / r.total) * 100 : 0}%`, background: 'var(--accent)' }} />
                             </span>
-                            <span className="text-right font-mono text-[11px] text-ink">{r.ok}/{r.total}</span>
+                            <span className="text-right font-mono text-[12px] text-ink">{r.ok}/{r.total}</span>
                             <span className="col-span-3 sm:col-span-1">{r.uncovered && <Tag className="border-warn/60 text-warn">{t('mccvUncovered')}</Tag>}</span>
                         </li>
                     ))}
@@ -428,7 +428,7 @@ export function RunHistoryPanel({ ctx }: { ctx: CloudCtx }) {
             <CloudNote file="history_index.json" ctx={ctx} />
             <Gate loaded={ctx.cloud.loaded.history} ok={history !== null}>
                 {rows.length === 0
-                    ? <p className="mt-3 font-mono text-[11px] text-ink-2">{t('mcrhNone')}</p>
+                    ? <p className="mt-3 font-mono text-[12px] text-ink-2">{t('mcrhNone')}</p>
                     : (
                         <div className="mt-3 overflow-x-auto">
                             <table className="w-full min-w-[480px] border-collapse text-left">
@@ -444,17 +444,17 @@ export function RunHistoryPanel({ ctx }: { ctx: CloudCtx }) {
                                 <tbody>
                                     {rows.map((r, i) => (
                                         <tr key={`${r.run_id}-${i}`} className={clsx('border-b border-rule-10 last:border-b-0', r.run_mode === 'replay' && 'text-off')}>
-                                            <td className="px-2 py-1.5 align-top font-mono text-[12px] text-ink-2">
+                                            <td className="px-2 py-1.5 align-top font-mono text-[13px] text-ink-2">
                                                 {r.run_date ?? DASH}
                                                 {runTimeUtc(r.run_id) && <span className="text-off"> {runTimeUtc(r.run_id)}</span>}
                                             </td>
-                                            <td className="px-2 py-1.5 align-top text-[13px] text-ink-2">{r.run_mode === 'replay' ? t('mcrhReplay') : r.run_mode ?? t('mcrhDaily')}</td>
-                                            <td className="px-2 py-1.5 align-top text-[13px] text-ink-2">
+                                            <td className="px-2 py-1.5 align-top text-[14px] text-ink-2">{r.run_mode === 'replay' ? t('mcrhReplay') : r.run_mode ?? t('mcrhDaily')}</td>
+                                            <td className="px-2 py-1.5 align-top text-[14px] text-ink-2">
                                                 {r.macro_regime ? titleCase(r.macro_regime) : DASH}
                                                 <span className="text-off"> · {(r.top_combined_sectors ?? []).slice(0, 2).map((s) => labelOf(s, sectorLabels(ctx.panels.ranking))).join(', ') || DASH}</span>
                                             </td>
-                                            <td className={clsx('px-2 py-1.5 align-top text-[13px]', r.guardrail_status === 'passed' ? 'text-ink-2' : 'text-warn')}>{r.guardrail_status ?? DASH}</td>
-                                            <td className="px-2 py-1.5 text-right align-top font-mono text-[12px] text-ink">{r.warning_count ?? 0}</td>
+                                            <td className={clsx('px-2 py-1.5 align-top text-[14px]', r.guardrail_status === 'passed' ? 'text-ink-2' : 'text-warn')}>{r.guardrail_status ?? DASH}</td>
+                                            <td className="px-2 py-1.5 text-right align-top font-mono text-[13px] text-ink">{r.warning_count ?? 0}</td>
                                         </tr>
                                     ))}
                                 </tbody>
@@ -486,7 +486,7 @@ export function NberPanel({ ctx }: { ctx: CloudCtx }) {
                     />
                 </div>
                 <Note>{t('mcnbNote')}</Note>
-                {n?.disclaimer && <p className="mt-2 font-mono text-[11px] leading-relaxed text-off">{n.disclaimer}</p>}
+                {n?.disclaimer && <p className="mt-2 font-mono text-[12px] leading-relaxed text-off">{n.disclaimer}</p>}
             </Gate>
         </Section>
     );

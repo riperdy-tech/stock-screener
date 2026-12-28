@@ -30,8 +30,8 @@ const instrument = Instrument_Sans({
 });
 
 export const metadata: Metadata = {
-    title: "Stockpeak — Institutional Underwriting Desk",
-    description: "A quant screen narrows the US market to a shortlist; an AI analyst values each name; code checks every verdict before it counts. Research, not investment advice.",
+    title: "Stockpeak — Stock values and research",
+    description: "Our value for each stock on the list, beside its price and the analysts' targets. Research, not investment advice.",
 };
 
 export default function RootLayout({

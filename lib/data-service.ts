@@ -617,7 +617,7 @@ export async function fetchGeminiCReport(ticker: string): Promise<GeminiCReport 
     return fetchJson<GeminiCReport>(`/data/gemini_c_reports/${encodeURIComponent(reportStem(ticker))}.json`);
 }
 
-export type GeminiCRow = QwenOverlayRow & { verdict: OpusVerdictCode; verdict_reason: string; model?: string; verdict_depends_on_rate?: boolean | null };
+export type GeminiCRow = QwenOverlayRow & { verdict: OpusVerdictCode; verdict_reason: string; alpha_pts?: number | null; model?: string; verdict_depends_on_rate?: boolean | null };
 
 export interface GeminiCOverlayPayload {
     schema: string;

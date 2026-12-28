@@ -16,15 +16,15 @@ export function DriverFlagsPanel({ p, ticker }: { p: StockDriverFlags | null; ti
     const flags = driverFlagsFor(p, ticker);
     if (flags === null) return null;
     return (
-        <section className="mt-4 border-l-2 border-rule-14 px-4 py-3 text-[13px] leading-relaxed text-ink">
+        <section className="mt-5 border-t border-rule-14 pt-3 text-[14px] leading-relaxed text-ink">
             <div className="flex flex-wrap items-baseline gap-x-3">
                 <b className="font-semibold">{t('pgDfTitle')}</b>
-                <span className="font-mono text-[11px] text-ink-3">{fill(t('pgDfAsOf'), { date: p?.as_of ?? DASH })}</span>
+                <span className="font-mono text-[12px] text-ink-3">{fill(t('pgDfAsOf'), { date: p?.as_of ?? DASH })}</span>
             </div>
             {flags.length === 0
                 ? <p className="mt-1 text-ink-2">{t('pgDfNone')}</p>
                 : <ul className="mt-1 space-y-2">{flags.map((f, i) => <li key={i}>{f}</li>)}</ul>}
-            <p className="mt-2 text-[12px] text-off">{t('pgDfNote')}</p>
+            <p className="mt-2 text-[13px] text-off">{t('pgDfNote')}</p>
         </section>
     );
 }

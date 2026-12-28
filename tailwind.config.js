@@ -37,6 +37,8 @@ module.exports = {
         borderRadius: {
             none: '0', sm: '0', DEFAULT: '0', md: '0', lg: '0',
             xl: '0', '2xl': '0', '3xl': '0', full: '0',
+            // The desk's own corners (2026-12-29); the names above stay square for the legacy pages.
+            ctl: '6px', card: '10px', pill: '999px',
         },
         boxShadow: {
             none: 'none', sm: 'none', DEFAULT: 'none', md: 'none',

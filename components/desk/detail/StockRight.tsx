@@ -1,8 +1,8 @@
 'use client';
 
-// The stock page's lower sections (handoff 5.2's right column): how the name got here, the market's expectations, the
-// price chart, key financials, verdict history and book membership. These blocks show for every
-// name, with or without a rebuilt verdict. Each is a disclosure, closed by default (WO_ST2).
+// The key numbers table of the Overview tab, and the More tab's sections: how the name got here, the market's
+// expectations, verdict history and book membership. They show for every name, with or without a verdict; each
+// section is a disclosure, closed by default (WO_ST2).
 
 import React from 'react';
 import { useLanguage } from '@/components/LanguageContext';
@@ -21,7 +21,6 @@ import {
 import type { DeskVerdict } from '@/lib/desk/verdict';
 import { DoorMark } from '../rankings/DeskParts';
 import { plainWords } from '../rankings/Funnel';
-import { PriceChart } from './PriceChart';
 import { DASH, Row, Sec } from './stockParts';
 
 const PILLAR_LABEL = { quality: 'phQuality', momentum: 'phMomentum', revisions: 'phRevisions', value: 'phValue', exp_gap: 'phExpGap' } as const;
@@ -35,7 +34,7 @@ function PillarRows({ z }: { z: DeskRow['fct']['fct_z'] | undefined }) {
                 const v = z?.[p.key];
                 const bar = pillarBar(v);
                 return (
-                    <li key={p.key} className="grid grid-cols-[76px_minmax(0,1fr)_64px] items-center gap-x-3 text-[12px]">
+                    <li key={p.key} className="grid grid-cols-[76px_minmax(0,1fr)_64px] items-center gap-x-3 text-[13px]">
                         <span className="text-ink-2">{t(PILLAR_LABEL[p.family])}</span>
                         <span className="relative block h-[10px] bg-track-12" aria-hidden>
                             {bar ? (
@@ -48,7 +47,7 @@ function PillarRows({ z }: { z: DeskRow['fct']['fct_z'] | undefined }) {
                             )}
                             <span className="absolute inset-y-0 w-px bg-ink" style={{ left: '50%' }} />
                         </span>
-                        <span className="text-right font-mono text-[11px] text-ink">{bar ? `${signedNum(v, 1)} σ` : t('phMissing')}</span>
+                        <span className="text-right font-mono text-[12px] text-ink">{bar ? `${signedNum(v, 1)} σ` : t('phMissing')}</span>
                     </li>
                 );
             })}
@@ -91,23 +90,23 @@ function HowItGotHere({ row, d, mode, blocked }: { row: DeskRow; d: DeskVerdict 
     return (
         <Sec collapsible title={t('pgHow')} className="min-w-0">
             {row.vetoed && (
-                <p className="mt-3 break-words border-l-2 border-off bg-page px-3 py-2 text-[13px] font-semibold text-ink">
+                <p className="mt-3 break-words border-l-2 border-off bg-page px-3 py-2 text-[14px] font-semibold text-ink">
                     {'✕'} {vetoText}
                 </p>
             )}
             <ul className="mt-3 space-y-1.5">
                 {lines.map((l, i) => (
-                    <li key={i} className="flex gap-2.5 text-[13px] text-ink">
+                    <li key={i} className="flex gap-2.5 text-[14px] text-ink">
                         <span aria-hidden className="w-3 shrink-0 text-ink-2">{l.glyph}</span>
                         <span className="min-w-0 break-words">{l.node}</span>
                     </li>
                 ))}
             </ul>
             {!row.vetoed && door && (
-                <p className="mt-3 text-[13px] leading-relaxed text-ink-2 first-letter:uppercase">{plainWords(t, row)}</p>
+                <p className="mt-3 text-[14px] leading-relaxed text-ink-2 first-letter:uppercase">{plainWords(t, row)}</p>
             )}
             <PillarRows z={f.fct_z} />
-            <p className="mt-3 break-words text-[12px] text-ink-2">
+            <p className="mt-3 break-words text-[13px] text-ink-2">
                 <span className="text-off">{t('xFlags')}: </span>
                 {flags.length ? flags.map(flagText).join(' · ') : t('xNone')}
             </p>
@@ -123,8 +122,8 @@ function Expectations({ val }: { val: (ValuationModel & { gap_basis?: string | n
     const { t } = useLanguage();
     if (!val || val.implied_growth == null) {
         return (
-            <Sec collapsible title={t('pgExpect')} className="mt-6">
-                <p className="mt-3 text-[13px] leading-relaxed text-ink-2">
+            <Sec collapsible title={t('pgExpect')} className="mt-5">
+                <p className="mt-3 text-[14px] leading-relaxed text-ink-2">
                     {fill(t('exNoModel'), { reason: val ? (val.reason ?? t('exNoGrowth')) : t('exMissing') })}
                 </p>
             </Sec>
@@ -139,42 +138,38 @@ function Expectations({ val }: { val: (ValuationModel & { gap_basis?: string | n
     const named = bases.find(([k, v]) => k === val.gap_basis && v != null);
     const used = named ?? bases.find(([, v]) => v != null);
     return (
-        <Sec collapsible title={t('pgExpect')} className="mt-6">
-            <p className="mt-3 text-[13px] leading-relaxed text-ink">
+        <Sec collapsible title={t('pgExpect')} className="mt-5">
+            <p className="mt-3 text-[14px] leading-relaxed text-ink">
                 {fill(t('exSentence'), { g: pct1(val.implied_growth), y: val.assumptions?.stage1_years ?? DASH })}
                 {' '}
                 {used ? fill(t('exDelivered'), { d: pct1(used[1] as number), basis: t(used[2]) }) : t('exNoDelivered')}
                 {val.implied_growth_clamped ? ` ${t('exClamped')}` : ''}
             </p>
-            {val.verdict && <p className="mt-2 break-words text-[13px] leading-relaxed text-ink-2">{val.verdict}</p>}
+            {val.verdict && <p className="mt-2 break-words text-[14px] leading-relaxed text-ink-2">{val.verdict}</p>}
         </Sec>
     );
 }
 
-// ── 4-6 ─────────────────────────────────────────────────────────────────────
+// ── Key numbers ─────────────────────────────────────────────────────────────────────
 
-function KeyFinancialsBlock({ row }: { row: DeskRow }) {
+/** The company's key numbers as a two-column table; `range` is the lowest and highest close of the last year. */
+export function KeyNumbers({ row, range }: { row: DeskRow; range: [number, number] | null }) {
     const { t } = useLanguage();
     const k = keyFinancials(row);
+    const line = (label: string, text: string) => (
+        <div key={label} className="flex items-baseline justify-between gap-3 border-b border-rule-10 py-2">
+            <dt className="text-[13px] text-ink-2">{label}</dt>
+            <dd className="text-right text-[14px] font-semibold tabular-nums text-ink">{text}</dd>
+        </div>
+    );
     return (
-        <Sec collapsible title={t('kfTitle')} className="mt-6">
-            <dl className="mt-3 grid grid-cols-[minmax(0,1fr)_auto] gap-x-4 gap-y-1.5">
-                {k.cells.map((c) => (
-                    <React.Fragment key={c.labelKey}>
-                        <dt className="text-[12px] text-ink-2">{t(c.labelKey)}</dt>
-                        <dd className="text-right font-mono text-[12px] text-ink">{c.text}</dd>
-                    </React.Fragment>
-                ))}
+        <>
+            <dl className="grid grid-cols-2 gap-x-6 lg:grid-cols-1">
+                {k.cells.map((c) => line(t(c.labelKey), c.text.replace(' %', '%')))}
+                {range && line(t('uiYearRange'), `${fmtMoney(range[0])} – ${fmtMoney(range[1])}`)}
             </dl>
-            <p className="mt-3 break-words text-[12px] text-ink-2">
-                <span className="text-off">{t('kfForensic')}: </span>
-                {k.forensic.length > 0
-                    ? <span className="text-warn">{k.forensic.join(' · ')}</span>
-                    : t('kfNoForensic')}
-                <span className="text-off"> ({t('kfWarningsOnly')})</span>
-            </p>
-            {k.notes.length > 0 && <p className="mt-1 break-words text-[11px] text-ink-2">{t('kfNotes')}: {k.notes.join(' · ')}</p>}
-        </Sec>
+            {k.forensic.length > 0 && <p className="mt-3 break-words text-[13px] text-warn">{t('uiAccounting')}: {k.forensic.join(' · ')}</p>}
+        </>
     );
 }
 
@@ -182,13 +177,13 @@ function History({ d }: { d: DeskVerdict | undefined }) {
     const { t } = useLanguage();
     const lines = verdictHistory(d);
     return (
-        <Sec collapsible title={t('pgHistory')} className="mt-6">
+        <Sec collapsible title={t('pgHistory')} className="mt-5">
             {lines.length === 0 ? (
-                <p className="mt-3 font-mono text-[12px] text-ink-2">{t('pgNoHistory')}</p>
+                <p className="mt-3 font-mono text-[13px] text-ink-2">{t('pgNoHistory')}</p>
             ) : (
                 <ul className="mt-3 space-y-1.5">
                     {lines.map((l, i) => (
-                        <li key={i} className="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5 font-mono text-[12px]" style={{ color: l.blocked ? 'var(--off)' : 'var(--ink)' }}>
+                        <li key={i} className="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5 font-mono text-[13px]" style={{ color: l.blocked ? 'var(--off)' : 'var(--ink)' }}>
                             {l.kind === 'earlier' ? (
                                 <span>{fill(t('pgEarlier'), { v: l.priorIv != null ? l.priorIv.toFixed(2) : DASH })}</span>
                             ) : (
@@ -196,7 +191,7 @@ function History({ d }: { d: DeskVerdict | undefined }) {
                                     <span>{l.date ?? DASH}</span>
                                     <span className="font-semibold">{l.wordKey ? t(l.wordKey) : DASH}</span>
                                     {l.kind === 'rebuilt' && <span>{'·'} {t(l.blocked ? 'dvBlocked' : 'pgActionable').toLowerCase()}</span>}
-                                    <span className="text-[11px]">{l.kind === 'rebuilt' ? t('pgRebuiltTag') : t('pgOldTag')}</span>
+                                    <span className="text-[12px]">{l.kind === 'rebuilt' ? t('pgRebuiltTag') : t('pgOldTag')}</span>
                                 </>
                             )}
                         </li>
@@ -211,15 +206,15 @@ function Books({ ledgers, ticker, live }: { ledgers: LedgersLike | null; ticker:
     const { t } = useLanguage();
     const held = bookMembership(ledgers, ticker, live);
     return (
-        <Sec collapsible title={t('pgBooks')} className="mt-6">
+        <Sec collapsible title={t('pgBooks')} className="mt-5">
             {held.length === 0 ? (
-                <p className="mt-3 font-mono text-[12px] text-ink-2">{t('pgNotHeld')}</p>
+                <p className="mt-3 font-mono text-[13px] text-ink-2">{t('pgNotHeld')}</p>
             ) : (
                 <ul className="mt-3 space-y-2">
                     {held.map((h) => (
-                        <li key={h.book} className="text-[12px]">
+                        <li key={h.book} className="text-[13px]">
                             <span className="font-semibold text-ink">{t(h.labelKey)}</span>
-                            <span className="block break-words font-mono text-[12px] text-ink-2">
+                            <span className="block break-words font-mono text-[13px] text-ink-2">
                                 {fill(t('bkEntry'), { date: h.entryDate ?? DASH, price: h.entryPrice != null ? fmtMoney(h.entryPrice) : DASH })}
                                 {' · '}
                                 <span style={{ color: h.pnlPct == null ? undefined : h.pnlPct > 0 ? TONE_COLORS.POS : h.pnlPct < 0 ? TONE_COLORS.NEG : undefined }}>
@@ -249,8 +244,6 @@ export function StockRight({ row, d, mode, blocked, ledgers, live }: {
         <div className="min-w-0">
             <HowItGotHere row={row} d={d} mode={mode} blocked={blocked} />
             <Expectations val={row.val} />
-            <Sec collapsible title={t('pgChart')} className="mt-6"><PriceChart ticker={row.ticker} d={d} blocked={blocked} /></Sec>
-            <KeyFinancialsBlock row={row} />
             <History d={historyRow} />
             <Books ledgers={ledgers} ticker={row.ticker} live={live} />
         </div>

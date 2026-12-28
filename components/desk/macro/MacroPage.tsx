@@ -5,6 +5,7 @@
 // always renders. Nothing here is a call on the market.
 
 import React, { useEffect, useMemo, useState } from 'react';
+import clsx from 'clsx';
 import { useLanguage } from '@/components/LanguageContext';
 import { pctText } from '@/lib/desk/health';
 import {
@@ -14,13 +15,12 @@ import {
 import { driverPhrase, isWarnStep, marketStale, stepKey } from '@/lib/desk/marketState';
 import { fill } from '@/lib/desk/text';
 import { invalidateDeskCache, useMacroCloudData, useMacroData, useMacroPanelData } from '@/lib/desk/useDeskData';
-import { Chip } from '../primitives';
 import { Shell } from '../Shell';
 import {
     DimensionsPanel, DirectionPanel, IndicatorsPanel, LatestRunPanel, MacroStatsPanel, MethodologyTab, ProbabilityHistoryPanel,
     QuadrantPanel, ReadingLines, RibbonPanel, RiskDialPanel, Section, SectorsTab, SourceHealthPanel, WarningsPanel,
 } from './MacroPanels';
-import { TodaySection, useDriverText } from './TodayPanels';
+import { MovesBlock, TodaySection, useDriverText } from './TodayPanels';
 import {
     ClassifyPanel, CloudExportRows, CombinedPanel, CoveragePanel, DataHealthPanel, LowConfidencePanel, NberPanel, NewsSourceHealthPanel,
     NewsSourcesPanel, NewsThemesPanel, ReadinessPanel, RunHistoryPanel, type CloudCtx,
@@ -100,190 +100,174 @@ export function MacroPage() {
             <div className="pb-6 pt-6">
                 {live ? (
                     <>
-                        <p className="font-mono text-[11px] uppercase tracking-[.03em] text-off">
+                        <p className="text-[13px] text-off">
                             {fill(t('mcTKicker'), { date: ms.asof ?? DASH, built: localMdHm(ms.built_at) })}
                             {marketStale(ms.asof, now) && <span className="text-warn"> · ● {t('mcStale')}</span>}
                         </p>
-                        <h1 className={`mt-1.5 text-[22px] font-bold leading-tight tracking-head sm:text-[24px] ${isWarnStep(ms.step) ? 'text-warn' : 'text-ink'}`}>
+                        <h1 className={`mt-0.5 text-[24px] font-bold leading-tight tracking-head sm:text-[26px] ${isWarnStep(ms.step) ? 'text-warn' : 'text-ink'}`}>
                             {[
                                 t(stepK),
-                                ms.since ? fill(t('mcTSince'), { date: ms.since }) : null,
-                                ms.driver ? driverText(driverPhrase(ms.driver)) : null,
+                                ms.since && !ms.summary ? fill(t('mcTSince'), { date: ms.since }) : null,
+                                ms.driver && ms.driver !== 'none' ? driverText(driverPhrase(ms.driver)) : null,
                             ].filter(Boolean).join(' · ')}
                         </h1>
-                        {ms.summary && <p className="mt-1.5 text-[13.5px] text-ink-2">{ms.summary}</p>}
+                        {ms.summary && <p className="mt-1.5 text-[14.5px] text-ink-2">{ms.summary}</p>}
                     </>
                 ) : (
                     <>
-                        <p className="font-mono text-[11px] uppercase tracking-[.03em] text-off">
+                        <p className="text-[13px] text-off">
                             {fill(t('mcKicker'), { date: regime?.date ? regime.date.slice(0, 7) : DASH, built: localMdHm(regime?.built_at) })}
                             {regimeStale && <span className="text-warn"> · ● {t('mcStale')}</span>}
                         </p>
-                        <h1 className="mt-1.5 text-[22px] font-bold leading-tight tracking-head text-ink sm:text-[24px]">
+                        <h1 className="mt-0.5 text-[24px] font-bold leading-tight tracking-head text-ink sm:text-[26px]">
                             {title.head === null
                                 ? DASH
                                 : <>{title.head}{title.strength && <> — {t(title.strength)}</>}</>}
                         </h1>
-                        <p className="mt-1.5 text-[13.5px] text-ink-2">
+                        <p className="mt-1.5 text-[14.5px] text-ink-2">
                             {fill(t('mcSub'), { c: confidenceText(regime?.confidence) })}
                         </p>
                     </>
                 )}
                 {missing.length > 0 && (
-                    <p className="mt-2 font-mono text-[11px] text-warn">
+                    <p className="mt-2 font-mono text-[12px] text-warn">
                         {fill(t('mcFileMissing'), { file: missing.join(', ') })}
                     </p>
                 )}
                 {!allLoaded && missing.length === 0 && (
-                    <p className="mt-2 font-mono text-[11px] text-off">{t('mcLoading')}</p>
+                    <p className="mt-2 font-mono text-[12px] text-off">{t('mcLoading')}</p>
                 )}
                 {!live && <ReadingLines panels={panels} />}
 
-                <div className="mt-5 flex gap-1.5 overflow-x-auto pb-1" role="tablist" aria-label={t('mcTabsAria')}>
+                <div className="no-scrollbar mt-4 flex gap-x-1 overflow-x-auto overflow-y-hidden border-b border-rule-14" role="tablist" aria-label={t('mcTabsAria')}>
                     {TABS.map((x) => (
-                        <Chip key={x.id} role="tab" aria-selected={tab === x.id} active={tab === x.id} className="shrink-0" onClick={() => selectTab(x.id)}>
+                        <button key={x.id} type="button" role="tab" aria-selected={tab === x.id} onClick={() => selectTab(x.id)}
+                            className={clsx('-mb-px whitespace-nowrap border-b-2 px-3 py-2.5 text-[15px]', tab === x.id ? 'border-accent font-semibold text-ink' : 'border-transparent text-ink-2 hover:text-ink')}>
                             {t(x.key)}
-                        </Chip>
+                        </button>
                     ))}
                 </div>
 
-                {tab === 'overview' && <div className="mt-6 grid grid-cols-1 gap-x-8 gap-y-6 lg:grid-cols-[minmax(0,1fr)_340px]">
-                    <div className="min-w-0 space-y-6">
+                {tab === 'overview' && <div className="mt-5 grid grid-cols-1 gap-4 lg:grid-cols-[minmax(0,1fr)_340px]">
+                    <div className="min-w-0 space-y-4">
                         <TodaySection
-                            market={panels.market} economy={panels.economy} exposures={panels.exposures} dailyRead={panels.dailyRead}
+                            market={panels.market} economy={panels.economy} dailyRead={panels.dailyRead}
                             loaded={panels.loaded.dailyRead}
                         />
 
-                        <Section title={t('mcTSlowTitle')}>
-                            <p className="mt-2 text-[12.5px] text-ink-2">{t('mcTSlowSub')}</p>
-                            {live && (
-                                <>
-                                    <p className="mt-2 text-[13.5px] font-semibold text-ink">
-                                        {title.head === null ? DASH : <>{title.head}{title.strength && <> — {t(title.strength)}</>}</>}
-                                        <span className="ml-2 font-normal text-ink-2">{fill(t('mcSub'), { c: confidenceText(regime?.confidence) })}</span>
-                                    </p>
-                                    <ReadingLines panels={panels} />
-                                </>
-                            )}
-                            {bars.length === 0
-                                ? <p className="mt-3 font-mono text-[11px] text-off">{DASH}</p>
-                                : (
-                                    <ul className="mt-3 space-y-2">
-                                        {bars.map((b) => (
-                                            <li key={b.key} className="grid grid-cols-[84px_minmax(0,1fr)_52px] items-center gap-x-3 text-[13px] sm:grid-cols-[110px_minmax(0,1fr)_56px]">
-                                                <span className={b.leader ? 'font-semibold text-ink' : 'text-ink-2'}>{b.name}</span>
-                                                <span aria-hidden className="h-3.5 bg-track">
-                                                    <span
-                                                        className="block h-full"
-                                                        style={{ width: `${(b.p / scale) * 100}%`, background: b.leader ? 'var(--accent)' : '#aeb8c5' }}
-                                                    />
-                                                </span>
-                                                <span className="text-right font-mono text-[11px] text-ink">{(b.p * 100).toFixed(1)} %</span>
-                                            </li>
-                                        ))}
-                                    </ul>
-                                )}
-                        </Section>
-
-                        <div className="grid grid-cols-1 gap-x-8 gap-y-6 md:grid-cols-2">
-                            <QuadrantPanel regime={regime} panels={panels} />
-                            <DimensionsPanel panels={panels} />
-                        </div>
-
-                        <RiskDialPanel risk={panels.risk} loaded={panels.loaded.risk} />
-
-                        <DataHealthPanel ctx={ctx} />
-
-                        <Section title={t('mcWhy')}>
-                            {why.length === 0
-                                ? <p className="mt-3 font-mono text-[11px] text-off">{DASH}</p>
-                                : (
-                                    <ul className="mt-3 space-y-1.5 text-[13px] text-ink-2">
-                                        {why.map((w, i) => (
-                                            <li key={i} className="break-words">
-                                                {w.kind === 'plain'
-                                                    ? w.raw
-                                                    : fill(t(w.kind === 'supported' ? 'mcSupported' : 'mcOpposed'), { dim: w.dim, c: w.contribution })}
-                                            </li>
-                                        ))}
-                                    </ul>
-                                )}
-                        </Section>
-
-                        <Section title={t('mcShocks')}>
-                            <div className="mt-3 space-y-1.5 font-mono text-[11px] text-ink-2">
-                                {shocks === null && <p>{DASH}</p>}
-                                {shocks?.length === 0 && <p>{fill(t('mcNoShocks'), { date: regime?.date ?? DASH })}</p>}
-                                {shocks?.map((s) => (
-                                    <p key={s} className="break-words">
-                                        <span aria-hidden className="text-warn">■ </span>
-                                        {fill(t('mcShockActive'), { name: shockName(s), date: regime?.date ?? DASH })}
-                                    </p>
-                                ))}
-                            </div>
-                        </Section>
-
-                        <Section
-                            title={t('mcDataHealth')}
-                            sub={warnings === null ? undefined
-                                : warnings.length === 0 ? t('mcNoWarnings')
-                                    : warnings.length === 1 ? t('mcWarningsOne') : fill(t('mcWarnings'), { n: warnings.length })}
-                        >
-                            <ul className="mt-3 space-y-1 font-mono text-[11px] text-ink-2">
-                                {warnings === null && <li>{DASH}</li>}
-                                {warnings?.map((w, i) => <li key={i} className="break-words">· {w}</li>)}
-                            </ul>
-                        </Section>
                     </div>
 
-                    <aside className="min-w-0 space-y-6">
+                    <aside className="min-w-0 space-y-4">
                         <Section title={t('mcCoC')}>
                             <div className="mt-3 grid grid-cols-2 gap-x-4">
                                 <div>
-                                    <p className="font-mono text-[11px] text-off">{t('mcErp')}</p>
+                                    <p className="font-mono text-[12px] text-off">{t('mcErp')}</p>
                                     <p className="mt-1 font-mono text-[26px] font-semibold leading-none text-ink">{pctText(anchor?.implied_erp, 2)}</p>
-                                    <p className="mt-1.5 font-mono text-[11px] text-ink-2">
+                                    <p className="mt-1.5 font-mono text-[12px] text-ink-2">
                                         {anchor?.erp_percentile_vs_history == null
                                             ? DASH
                                             : fill(t('mcPercentile'), { n: ordinalPercentile(anchor.erp_percentile_vs_history) })}
                                     </p>
                                 </div>
                                 <div>
-                                    <p className="font-mono text-[11px] text-off">{t('mcCoE')}</p>
+                                    <p className="font-mono text-[12px] text-off">{t('mcCoE')}</p>
                                     <p className="mt-1 font-mono text-[26px] font-semibold leading-none text-ink">{pctText(anchor?.implied_cost_of_equity, 2)}</p>
-                                    <p className={`mt-1.5 font-mono text-[11px] ${anchor?.degraded === true ? 'text-warn' : 'text-ink-2'}`}>
+                                    <p className={`mt-1.5 font-mono text-[12px] ${anchor?.degraded === true ? 'text-warn' : 'text-ink-2'}`}>
                                         {anchor?.degraded == null ? DASH : anchor.degraded ? `● ${t('mcDegraded')}` : t('mcNotDegraded')}
                                     </p>
                                 </div>
                             </div>
-                            <p className="mt-3 font-mono text-[11px] text-ink-2">
+                            <p className="mt-3 font-mono text-[12px] text-ink-2">
                                 {anchor?.asof ? fill(t('mcAnchorAsOf'), { d: anchor.asof }) : DASH}
                                 {anchorStale && <span className="text-warn"> · ● {t('mcStale')}</span>}
                             </p>
-                            <p className="mt-3 text-[13px] text-ink-2">{t('mcAnchorLine')}</p>
+                            <p className="mt-3 text-[14px] text-ink-2">{t('mcAnchorLine')}</p>
                         </Section>
 
                         <Section title={t('mcUses')}>
-                            <ul className="mt-3 space-y-2.5 text-[13px] text-ink-2">
+                            <ul className="mt-3 space-y-2.5 text-[14px] text-ink-2">
                                 <li>
-                                    {tilt.state === 'off' && <><b className="font-mono text-[11px] text-ink">{t('mcOff')}</b> · {t('mcSectorTilt')}. {t('mcTiltReason')}</>}
+                                    {tilt.state === 'off' && <><b className="font-semibold text-ink">{t('mcSectorTilt')}: {t('mcOff')}.</b> {t('mcTiltReason')}</>}
                                     {tilt.state === 'other' && fill(t('mcTiltOther'), { v: tilt.raw })}
                                     {tilt.state === 'unknown' && (loaded.factor ? t('mcTiltUnknown') : DASH)}
                                 </li>
                                 {MACRO_STATIC_USES.turbulenceFlagOn && (
-                                    <li><b className="font-mono text-[11px] text-ink">{t('mcInfo')}</b> · {t('mcTurbulence')}</li>
+                                    <li>{t('mcTurbulence')}</li>
                                 )}
                                 {MACRO_STATIC_USES.regimeFactsOn && (
-                                    <li><b className="font-mono text-[11px] text-ink">{t('mcInfo')}</b> · {t('mcRegimeFacts')}</li>
+                                    <li>{t('mcRegimeFacts')}</li>
                                 )}
                             </ul>
-                            <p className="mt-4 font-mono text-[11px] leading-relaxed text-off">{regime?.disclaimer ?? DASH}</p>
+                            <p className="mt-4 font-mono text-[12px] leading-relaxed text-off">{regime?.disclaimer ?? DASH}</p>
                         </Section>
                     </aside>
                 </div>}
 
                 {tab === 'macro' && (
-                    <div className="mt-6 max-w-4xl space-y-6">
+                    <div className="mt-5 max-w-4xl space-y-4">
+                    <Section title={t('mcTSlowTitle')}>
+                        <p className="mt-2 text-[13.5px] text-ink-2">{t('mcTSlowSub')}</p>
+                        {live && (
+                            <>
+                                <p className="mt-2 text-[14.5px] font-semibold text-ink">
+                                    {title.head === null ? DASH : <>{title.head}{title.strength && <> — {t(title.strength)}</>}</>}
+                                    <span className="ml-2 font-normal text-ink-2">{fill(t('mcSub'), { c: confidenceText(regime?.confidence) })}</span>
+                                </p>
+                                <ReadingLines panels={panels} />
+                            </>
+                        )}
+                        {bars.length === 0
+                            ? <p className="mt-3 font-mono text-[12px] text-off">{DASH}</p>
+                            : (
+                                <ul className="mt-3 space-y-2">
+                                    {bars.map((b) => (
+                                        <li key={b.key} className="grid grid-cols-[84px_minmax(0,1fr)_52px] items-center gap-x-3 text-[14px] sm:grid-cols-[110px_minmax(0,1fr)_56px]">
+                                            <span className={b.leader ? 'font-semibold text-ink' : 'text-ink-2'}>{b.name}</span>
+                                            <span aria-hidden className="h-3.5 bg-track">
+                                                <span
+                                                    className="block h-full"
+                                                    style={{ width: `${(b.p / scale) * 100}%`, background: b.leader ? 'var(--accent)' : '#aeb8c5' }}
+                                                />
+                                            </span>
+                                            <span className="text-right font-mono text-[12px] text-ink">{(b.p * 100).toFixed(1)} %</span>
+                                        </li>
+                                    ))}
+                                </ul>
+                            )}
+                    </Section>
+
+                    <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
+                        <QuadrantPanel regime={regime} panels={panels} />
+                        <DimensionsPanel panels={panels} />
+                    </div>
+                    <Section title={t('mcWhy')}>
+                        {why.length === 0
+                            ? <p className="mt-3 font-mono text-[12px] text-off">{DASH}</p>
+                            : (
+                                <ul className="mt-3 space-y-1.5 text-[14px] text-ink-2">
+                                    {why.map((w, i) => (
+                                        <li key={i} className="break-words">
+                                            {w.kind === 'plain'
+                                                ? w.raw
+                                                : fill(t(w.kind === 'supported' ? 'mcSupported' : 'mcOpposed'), { dim: w.dim, c: w.contribution })}
+                                        </li>
+                                    ))}
+                                </ul>
+                            )}
+                    </Section>
+
+                    <Section title={t('mcShocks')}>
+                        <div className="mt-3 space-y-1.5 font-mono text-[12px] text-ink-2">
+                            {shocks === null && <p>{DASH}</p>}
+                            {shocks?.length === 0 && <p>{fill(t('mcNoShocks'), { date: regime?.date ?? DASH })}</p>}
+                            {shocks?.map((s) => (
+                                <p key={s} className="break-words">
+                                    <span aria-hidden className="text-warn">■ </span>
+                                    {fill(t('mcShockActive'), { name: shockName(s), date: regime?.date ?? DASH })}
+                                </p>
+                            ))}
+                        </div>
+                    </Section>
                         <MacroStatsPanel regime={regime} panels={panels} />
                         <DirectionPanel regime={regime} loaded={loaded.regime} />
                         <ProbabilityHistoryPanel panels={panels} />
@@ -291,9 +275,14 @@ export function MacroPage() {
                         <SourceHealthPanel panels={panels} />
                     </div>
                 )}
-                {tab === 'sectors' && <div className="mt-6 max-w-4xl"><SectorsTab panels={panels} /></div>}
+                {tab === 'sectors' && (
+                    <div className="mt-5 max-w-4xl space-y-4">
+                        {panels.exposures && <MovesBlock x={panels.exposures} />}
+                        <SectorsTab panels={panels} />
+                    </div>
+                )}
                 {tab === 'news' && (
-                    <div className="mt-6 max-w-4xl space-y-6">
+                    <div className="mt-5 max-w-4xl space-y-4">
                         <NewsThemesPanel ctx={ctx} />
                         <LowConfidencePanel ctx={ctx} />
                         <CombinedPanel ctx={ctx} />
@@ -302,7 +291,21 @@ export function MacroPage() {
                     </div>
                 )}
                 {tab === 'monitoring' && (
-                    <div className="mt-6 max-w-4xl space-y-6">
+                    <div className="mt-5 max-w-4xl space-y-4">
+                    <RiskDialPanel risk={panels.risk} loaded={panels.loaded.risk} />
+
+                    <DataHealthPanel ctx={ctx} />
+                    <Section
+                        title={t('mcDataHealth')}
+                        sub={warnings === null ? undefined
+                            : warnings.length === 0 ? t('mcNoWarnings')
+                                : warnings.length === 1 ? t('mcWarningsOne') : fill(t('mcWarnings'), { n: warnings.length })}
+                    >
+                        <ul className="mt-3 space-y-1 font-mono text-[12px] text-ink-2">
+                            {warnings === null && <li>{DASH}</li>}
+                            {warnings?.map((w, i) => <li key={i} className="break-words">· {w}</li>)}
+                        </ul>
+                    </Section>
                         <LatestRunPanel panels={panels} extra={<CloudExportRows ctx={ctx} />} />
                         <WarningsPanel panels={panels} />
                         <ReadinessPanel ctx={ctx} />
@@ -311,7 +314,7 @@ export function MacroPage() {
                     </div>
                 )}
                 {tab === 'history' && (
-                    <div className="mt-6 max-w-4xl space-y-6">
+                    <div className="mt-5 max-w-4xl space-y-4">
                         <RibbonPanel panels={panels} cloud={cloud} />
                         <RunHistoryPanel ctx={ctx} />
                         <NberPanel ctx={ctx} />

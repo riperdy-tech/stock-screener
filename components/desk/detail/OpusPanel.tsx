@@ -7,12 +7,13 @@
 import React from 'react';
 import { useLanguage } from '@/components/LanguageContext';
 import type { OpusVerdict } from '@/lib/data-service';
-import { OPUS_VERDICT_KEY, opusClaudeRange, opusFlagText, opusGap, opusMarketView, opusMoney, opusNoCallText, opusRangeEnds } from '@/lib/desk/opusText';
+import { oldWords, OPUS_VERDICT_KEY, opusClaudeRange, opusFlagText, opusGap, opusMarketView, opusMoney, opusNoCallText, opusRangeEnds } from '@/lib/desk/opusText';
 import { signedPct } from '@/lib/desk/rowText';
 import { fill } from '@/lib/desk/text';
 import { TONE_COLORS } from '@/lib/desk/tone';
-import { OpusChip } from '../rankings/DeskParts';
-import { DASH } from './stockParts';
+import { valueLabel } from '@/lib/desk/yardstick';
+import { LabelChip } from '../rankings/DeskParts';
+import { DASH, Disclosure } from './stockParts';
 
 const METHOD_KEY = {
     fcf_dcf: 'pgOpusMFcf', normalized_earnings: 'pgOpusMEarn', excess_return: 'pgOpusMExcess',
@@ -65,6 +66,7 @@ export function OpusPanel({ o, analystAsOf }: { o: OpusVerdict; analystAsOf?: st
     const rng = opusClaudeRange(o);
     const ends = rng ? opusRangeEnds(rng, o.currency) : null;
     const gap = opusGap(rng ? (rng[0] + rng[1]) / 2 : o.value?.median, o.price);
+    const label = valueLabel({ geminiC: undefined, opus: o }, o.price);
     const view = o.market_view ? opusMarketView(t, o.market_view) : null;
     // The analysts' consensus target, for comparison only (never shown to the analyst or the reviewer).
     const an = o.analyst?.target_mean != null ? o.analyst : null;
@@ -78,16 +80,16 @@ export function OpusPanel({ o, analystAsOf }: { o: OpusVerdict; analystAsOf?: st
     const ratePct = (v: number | null | undefined) => (v == null ? DASH : `${(v * 100).toFixed(1)}%`);
 
     return (
-        <section className="mt-4 border-l-2 border-rule-14 px-4 py-3 text-[13px] leading-relaxed text-ink">
+        <section className="max-w-[820px] rounded-card border border-rule-14 p-4 text-[14px] leading-relaxed text-ink sm:p-5">
             <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
                 <b className="font-semibold">{t('pgOpusTitle')}</b>
-                <OpusChip o={o} large title={reason ?? undefined} />
+                {label && <LabelChip label={label.label} large title={reason ?? undefined} />}
                 {o.verdict === 'NO_CALL' && (
                     <span className="text-ink-2">{fill(t('pgOpusNoCallWhy'), { reason: reason ?? DASH })}</span>
                 )}
             </div>
             {rv && (
-                <div className="mt-1.5 text-[12px] text-ink-2">
+                <div className="mt-1.5 text-[13px] text-ink-2">
                     <p>
                         <b className="font-semibold text-ink">{fill(t('opRvHead'), { date: rv.checked_on })}</b>{' '}
                         {rv.change !== 'same' && (
@@ -97,7 +99,7 @@ export function OpusPanel({ o, analystAsOf }: { o: OpusVerdict; analystAsOf?: st
                         )}
                         {rv.one_line}
                     </p>
-                    <p className="font-mono text-[11px] text-ink-3">
+                    <p className="font-mono text-[12px] text-ink-3">
                         {fill(t('opRvJudged'), {
                             sound: has(RV_SOUND, rv.soundness) ? t(RV_SOUND[rv.soundness]) : rv.soundness,
                             view: has(RV_VIEW, rv.value_view) ? t(RV_VIEW[rv.value_view]) : rv.value_view,
@@ -110,7 +112,7 @@ export function OpusPanel({ o, analystAsOf }: { o: OpusVerdict; analystAsOf?: st
                         </ul>
                     )}
                     {rv.events.length > 0 && (
-                        <ul className="mt-1 font-mono text-[11px] text-ink-3">
+                        <ul className="mt-1 font-mono text-[12px] text-ink-3">
                             {rv.events.map((e, i) => (
                                 <li key={i}>
                                     {e.date ?? DASH}{' · '}{e.fact ?? DASH}
@@ -121,10 +123,11 @@ export function OpusPanel({ o, analystAsOf }: { o: OpusVerdict; analystAsOf?: st
                             ))}
                         </ul>
                     )}
-                    <p className="mt-1.5 font-mono text-[11px] text-ink-3">{t('opRvCode')}</p>
+                    {oldWords([rv.one_line, ...rv.reasons].join(' ')) && <p className="mt-1.5 text-[12px] text-ink-3">{t('opRvWords')}</p>}
+                    <p className="mt-1.5 font-mono text-[12px] text-ink-3">{t('opRvCode')}</p>
                 </div>
             )}
-            <p className="mt-1.5 font-mono text-[13px] text-ink">
+            <p className="mt-1.5 font-mono text-[14px] text-ink">
                 {ends
                     ? fill(t('opPgHeadRange'), { low: ends[0], high: ends[1], price: money(o.price), date: o.price_date ?? DASH })
                     : fill(t('opPgHead'), { value: money(o.value?.median), price: money(o.price), date: o.price_date ?? DASH })}
@@ -134,7 +137,7 @@ export function OpusPanel({ o, analystAsOf }: { o: OpusVerdict; analystAsOf?: st
                 </span>
             </p>
             {an && (
-                <p className="text-[12px] text-ink-2">
+                <p className="text-[13px] text-ink-2">
                     {fill(t('opAnLine'), {
                         n: an.analysts ?? DASH, date: analystAsOf ?? DASH, mean: anMoney(an.target_mean),
                         low: anMoney(an.target_low), high: anMoney(an.target_high),
@@ -142,13 +145,24 @@ export function OpusPanel({ o, analystAsOf }: { o: OpusVerdict; analystAsOf?: st
                     {anVsClaude != null && <>{' '}{anVsClaude === 0 ? t('opAnSame') : fill(t(anVsClaude > 0 ? 'opAnAbove' : 'opAnBelow'), { x: Math.abs(anVsClaude) })}</>}
                 </p>
             )}
-            <p className="font-mono text-[11px] text-ink-3">
+            {view ? (
+                <dl className="mt-2 text-[13px]">
+                    {view.map(([label, text]) => (
+                        <React.Fragment key={label}>
+                            <dt className="font-mono text-[12px] text-ink-3">{label}</dt>
+                            <dd className="mb-1 text-ink-2">{text}</dd>
+                        </React.Fragment>
+                    ))}
+                </dl>
+            ) : o.market_view && <p className="mt-2 text-[13px] text-ink-2">{fill(t('pgOpusView'), { view: o.market_view })}</p>}
+            <div className="mt-4"><Disclosure title={t('uiDetails')}>
+            <p className="font-mono text-[12px] text-ink-3">
                 {rng
                     ? fill(t('opPgCode'), { median: money(o.value?.median), low: money(o.value?.low), high: money(o.value?.high), spread: pct(o.spread_pct) })
                     : fill(t('opPgRange'), { low: money(o.value?.low), high: money(o.value?.high), spread: pct(o.spread_pct) })}
             </p>
             {rate && sens && (
-                <p className="font-mono text-[11px] text-ink-3">
+                <p className="font-mono text-[12px] text-ink-3">
                     {fill(t(rate.source === 'sector_only' ? 'opRateLineSector' : 'opRateLine'), {
                         mid: ratePct(rate.ke_mid), beta: rate.beta_used == null ? DASH : rate.beta_used.toFixed(2), weeks: rate.weeks ?? DASH,
                         low: ratePct(rate.ke_low), vLow: money(sens.value_at_ke_low), high: ratePct(rate.ke_high), vHigh: money(sens.value_at_ke_high),
@@ -157,11 +171,11 @@ export function OpusPanel({ o, analystAsOf }: { o: OpusVerdict; analystAsOf?: st
                     {!sens.holds_across_band && <span className="text-warn">{' '}{t('opRateShifts')}</span>}
                 </p>
             )}
-            <p className="mt-1 font-mono text-[12px] text-ink-2">{fill(t('pgOpusMethod'), { method })}</p>
+            <p className="mt-1 font-mono text-[13px] text-ink-2">{fill(t('pgOpusMethod'), { method })}</p>
             {scenarios.length > 0 && (
-                <table className="mt-2 font-mono text-[12px] text-ink-2">
+                <table className="mt-2 font-mono text-[13px] text-ink-2">
                     <thead>
-                        <tr className="text-left text-[11px] text-ink-3">
+                        <tr className="text-left text-[12px] text-ink-3">
                             <th className="pr-6 font-normal">{t('pgOpusScenario')}</th>
                             <th className="pr-6 text-right font-normal">{t('pgOpusProb')}</th>
                             <th className="text-right font-normal">{t('pgOpusVal')}</th>
@@ -178,30 +192,21 @@ export function OpusPanel({ o, analystAsOf }: { o: OpusVerdict; analystAsOf?: st
                     </tbody>
                 </table>
             )}
-            {view ? (
-                <dl className="mt-2 text-[12px]">
-                    {view.map(([label, text]) => (
-                        <React.Fragment key={label}>
-                            <dt className="font-mono text-[11px] text-ink-3">{label}</dt>
-                            <dd className="mb-1 text-ink-2">{text}</dd>
-                        </React.Fragment>
-                    ))}
-                </dl>
-            ) : o.market_view && <p className="mt-2 text-[12px] text-ink-2">{fill(t('pgOpusView'), { view: o.market_view })}</p>}
             {/* A no-call with no checks on file says nothing about checks: "none failed" would be a claim the file does not make. */}
             {o.checks != null && (
-                <p className={`mt-1 font-mono text-[11px] ${failed.length > 0 ? 'text-warn' : 'text-ink-3'}`}>
+                <p className={`mt-1 font-mono text-[12px] ${failed.length > 0 ? 'text-warn' : 'text-ink-3'}`}>
                     {failed.length > 0 ? fill(t('pgOpusChecksFailed'), { checks: failed.join(', ') }) : t('pgOpusChecksNone')}
                 </p>
             )}
             {unread.length > 0 && (
-                <p className="font-mono text-[11px] text-ink-3">{fill(t('pgOpusChecksOther'), { checks: unread.join(', ') })}</p>
+                <p className="font-mono text-[12px] text-ink-3">{fill(t('pgOpusChecksOther'), { checks: unread.join(', ') })}</p>
             )}
             {(o.data_flags ?? []).length > 0 && (
-                <p className="font-mono text-[11px] text-warn">{fill(t('pgOpusFlags'), { flags: o.data_flags.map((f) => opusFlagText(t, f)).join(' · ') })}</p>
+                <p className="font-mono text-[12px] text-warn">{fill(t('pgOpusFlags'), { flags: o.data_flags.map((f) => opusFlagText(t, f)).join(' · ') })}</p>
             )}
-            <p className="mt-1 text-[12px] text-ink-3">{fill(t('opPgNotSeen'), { date: o.price_date ?? DASH })}</p>
-            <p className="text-[12px] text-ink-3">{t('pgOpusNote')}</p>
+            </Disclosure></div>
+            <p className="mt-1 text-[13px] text-ink-3">{fill(t('opPgNotSeen'), { date: o.price_date ?? DASH })}</p>
+            <p className="text-[13px] text-ink-3">{t('pgOpusNote')}</p>
         </section>
     );
 }
