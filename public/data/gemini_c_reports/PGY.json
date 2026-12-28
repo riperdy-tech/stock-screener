@@ -1,31 +1,1343 @@
 {
  "alpha_pts": null,
- "analysis": "not run",
+ "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
+ "based_on": {
+  "accepted": "2026-11-02T21:12:05.000Z",
+  "accepted_utc": "2026-11-03T02:12:05Z",
+  "accession": "0001883085-26-000066",
+  "decision_time": "2026-12-28T07:04:32Z",
+  "form": "10-Q",
+  "period": "2026-09-30"
+ },
  "chance_above_price": null,
- "claims": null,
- "claims_supported": null,
- "date": "2026-11-18T06:16:53Z",
- "family": null,
- "flags": [],
+ "claims": 96,
+ "claims_supported": 86,
+ "date": "2026-12-28T07:04:32Z",
+ "family": "operating",
+ "flags": [
+  "Pagaya US Holding Company LLC, a wholly-owned subsidiary, issued $500 million aggregate principal amount of 8.875% Senior Unsecured Notes due 2030.",
+  "The Company fully paid off the outstanding principal balance under the Credit Agreement using proceeds from the issuance of the 2030 Notes.",
+  "The Company refinanced its Revolving Credit Facility by terminating the Credit Agreement and entering into a new three-year revolving credit facility with committed borrowing capacity of $132 million."
+ ],
  "in_code_book": false,
  "ke": null,
- "model": "gemini-4-hydrogen-high",
+ "loss_record": {
+  "cause": "cannot_tell",
+  "explanation": "The packet contains no income statement breakdown for the 2021 and 2022 loss years, and for 2023\u20132025 the losses do not fit a single listed cause: 2023 had an operating loss alongside large credit/fair-value losses on loans and securities, whereas 2024 and 2025 had positive operating income weighed down primarily by recurring losses on investments in loans and securities (not non-recurring charges) plus other expenses, net (primarily interest and warrant liability changes).",
+  "label": "the filings in the packet do not say",
+  "loss_year_notes": [],
+  "loss_years_read": [
+   {
+    "accession": "0001883085-24-000060",
+    "form": "10-K",
+    "id": "L1",
+    "period": "2023-12-31"
+   },
+   {
+    "accession": "0001883085-23-000041",
+    "form": "20-F",
+    "id": "L2",
+    "period": "2022-12-31"
+   }
+  ],
+  "quotes": [
+   {
+    "id": "P3",
+    "quote": "Operating Income (Loss) | 263,827 | 66,840 | (24,400)"
+   },
+   {
+    "id": "P3",
+    "quote": "Gains and (losses) on investments in loans and securities (1) | (107,030) | (404,150) | (131,315)"
+   },
+   {
+    "id": "P3",
+    "quote": "Other expense, net (1) | (80,417) | (83,612) | (25,453)"
+   },
+   {
+    "id": "P3",
+    "quote": "Gains and (losses) on investments in loans and securities primarily reflects changes in fair value that management identifies as credit losses or reversals of previously recognized credit losses, including remeasurements of instruments accounted for under the fair value option and any gain or loss realized upon sale or termination of such instruments."
+   },
+   {
+    "id": "P3",
+    "quote": "Other expenses, net primarily consists of interest expenses from borrowings, change in the fair value of warrant liabilities and other non-recurring items."
+   },
+   {
+    "id": "F2",
+    "quote": "Gains and (losses) on investments in loans and securities | (43,400) | (19,557) | (123,714) | (62,832)"
+   }
+  ],
+  "version": "why_losses.v2 2026-12-06 loss years"
+ },
+ "model": "gemini-helium-medium",
  "news": [],
- "no_value_reason": "packet refused: PacketRefused: ticker_not_in_factor_profiles: PGY has no profile in public/data/factor_scores_dual_door.json at 66e779f8d7bd30fc478bb9b79d2d6b9992536096",
+ "no_value_reason": "the filings in the packet do not explain why the profit record is thin, so no value is given",
  "pending_offer": null,
  "price_at_buy_chance": null,
  "qwen_book": null,
  "rate_band_verdicts": null,
+ "reading": {
+  "date": "2026-12-28T07:04:32Z",
+  "model": "claude-sonnet-5-6 via the Claude Code command line",
+  "reused": false,
+  "run_dir": "cache/m3m_sonnet/runs/PGY_20261228T070432Z_e35cd345f20d_1"
+ },
+ "release_truncated": [
+  "0001883085-26-000062"
+ ],
+ "screener_commit": "95ecfd43d1e9ea76e225aa9a8d7d34534e1b1512",
  "share_jump": null,
  "share_worth_nothing": null,
- "source": "on request (tax fallback rerun)",
- "tasks": {},
+ "source": "screener list refresh",
+ "tasks": {
+  "business_model": [
+   {
+    "basis": "stated in P1",
+    "claim": "Pagaya operates an AI-powered network connecting financial institutions and their customers with investors across personal loans, auto loans, point-of-sale, and single-family rental.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "We have built and continue to enhance a network connecting financial institutions and their customers with investors, which is designed to facilitate greater access to financial products and services for consumers.",
+     "Our business began in personal loans and has expanded to auto loans, point-of-sale and single-family rental (\u201cSFR\u201d)."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1",
+    "claim": "Pagaya sells a suite of API-integrated lending products to Partners, including Decline Monetization, Dual Look, First Look, Affiliate Optimizer Engine, Direct Marketing Engine, and FastPass.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "We integrate with our Partners via APIs, requiring limited upfront investment and resulting in minimal latency in the processing of applications.",
+     "Our flagship product allows Partners to automatically send rejected loan applications to our network for a \"second look.\""
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P4",
+    "claim": "Assets originated by Partners with Pagaya's AI technology are eligible to be acquired by Financing Vehicles, which include investment funds, ABS vehicles, and forward flow SPVs.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "These assets originated by Partners with the assistance of Pagaya\u2019s AI technology are eligible to be acquired by (i) investment funds managed or advised by Pagaya or one of its affiliates, (ii) asset backed securitization (\u201cABS\u201d) vehicles sponsored or administered by Pagaya or one of its affiliates, (iii) special purpose vehicles established by third-party investors to facilitate the purchase of assets under forward flow agreements and (iv) other similar vehicles (\u201cFinancing Vehicles\u201d)."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3",
+    "claim": "Pagaya generates Revenue from fees through network AI fees (AI integration fees and capital markets execution fees) and contract fees.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Revenue from fees is comprised of network AI fees and contract fees.",
+     "Network AI fees can be further broken down into two fee streams: AI integration fees and capital markets execution fees."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3",
+    "claim": "AI integration fees are earned primarily for creating and delivering Network Volume assets, while capital markets execution fees are earned primarily from ABS vehicle sales and forward flow executions.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "We primarily earn AI integration fees for the creation and delivery of the assets that comprise our Network Volume.",
+     "Capital markets execution fees are primarily earned when a pre-funded, Pagaya-sponsored ABS vehicle is sold by underwriters, as well as upon the execution of forward flow transactions."
+    ],
+    "support": "quote_not_found"
+   },
+   {
+    "basis": "stated in P4",
+    "claim": "Pagaya also earns interest income from investments in loans and securities (including risk retention holdings and corporate cash balances) and investment income from ownership interests in certain funds and proprietary investments.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Additionally, we earn interest income from our investments in loans and securities, including risk retention holdings and additional investments we may make in our sponsored asset backed securitizations, and from our corporate cash balances."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F2",
+    "claim": "In the nine months ended September 30, 2026, Revenue from fees was $ 1,026,785, Interest income was 68,833, Investment loss, net was (140), and Total Revenue and Other Income was 1,095,478 (table in thousands).",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [
+     "Revenue from fees | [1] | $ 362,155 | $ 339,887 | $ 1,026,785 | $ 940,305"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F2",
+    "claim": "Related-party revenues from ABS securitization trusts and investment funds totaled $237.3 million for the three months ended September 30, 2026 and $627.5 million for the nine months ended September 30, 2026.",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [
+     "Includes related-party revenues from ABS securitization trusts and investment funds totaling $237.3 million and $159.3 million for the three months ended September 30, 2026 and 2025, and $627.5 million and $473.7 million for the nine months ended September 30, 2026 and 2025, respectively."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3 and P8",
+    "claim": "Revenues are primarily driven by Network Volume, which was 9,764 (table in millions) in the nine months ended September 30, 2026 compared to 7,850 (table in millions) in the prior-year period.",
+    "facts": [
+     "P3",
+     "P8"
+    ],
+    "quotes": [
+     "Pagaya\u2019s revenues are primarily derived from Network Volume.",
+     "Network Volume (in millions) 3,605 2,802 9,764 7,850"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3 and F2",
+    "claim": "Production costs compensate Partners for acquiring and originating assets, correlate closely with Network Volume, and totaled 611,977 (table in thousands) in the nine months ended September 30, 2026.",
+    "facts": [
+     "P3",
+     "F2"
+    ],
+    "quotes": [
+     "These costs, which we refer to as \u2018\u2018Production Costs,\u2019\u2019 compensate our Partners for acquiring and originating assets.",
+     "Accordingly, the amount and growth of our Production Costs are highly correlated to Network Volume.",
+     "Production costs | 215,701 | 200,574 | 611,977 | 559,122"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3 and F2",
+    "claim": "Excluding Production Costs, operating expenses are driven mainly by headcount, technology overhead, and R&D; for the nine months ended September 30, 2026, technology, data and product development was 50,640, sales and marketing was 30,733, and general and administrative was 103,776 (table in thousands).",
+    "facts": [
+     "P3",
+     "F2"
+    ],
+    "quotes": [
+     "Excluding Production Costs, headcount, technology overhead and research and development expenses represent the significant portion of our expenses.",
+     "Technology, data and product development | 17,352 | 18,236 | 50,640 | 56,135"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3 and F2",
+    "claim": "Below operating income, earnings are driven by losses on investments in loans and securities of (123,714) and other expenses, net of (62,044) (table in thousands) for the nine months ended September 30, 2026, reflecting credit-loss fair value changes and borrowing interest expense.",
+    "facts": [
+     "P3",
+     "F2"
+    ],
+    "quotes": [
+     "Other expenses, net primarily consists of interest expenses from borrowings, change in the fair value of warrant liabilities and other non-recurring items.",
+     "Gains and (losses) on investments in loans and securities | (43,400) | (19,557) | (123,714) | (62,832)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3 and P4",
+    "claim": "Availability and pricing of investor funding is a key driver of growth, with the top five ABS investors contributing approximately 46% of total ABS funding in fiscal 2025 compared to 54% in fiscal 2024.",
+    "facts": [
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "Regardless of market conditions, the availability and pricing of funding from investors is critical to our growth.",
+     "In the year ended December 31, 2025, our top 5 ABS investors contributed approximately 46% of our total ABS funding, compared to 54% in the year ended December 31, 2024."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P8",
+    "claim": "Higher benchmark rates compressed FRLPC as a percentage of Network Volume by 91 basis points year-over-year to 4.1% in the third quarter of 2026.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "FRLPC as a % of network volume (\u201cFRLPC %\u201d) contracted by 91 basis points year-over-year to 4.1%, driven by the short-term impact of higher benchmark rates."
+    ],
+    "support": "number_not_found"
+   }
+  ],
+  "competitive_position": [
+   {
+    "basis": "Application volume and model design are stated in the Q3 2026 10-Q MD&A (P4); the pricing-efficiency flywheel is management's assertion.",
+    "claim": "Pagaya reports a proprietary data network that has evaluated more than $4.6 trillion in application volume since inception, which it links to more efficient pricing and greater Network Volume.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Since inception, we have evaluated more than $4.6 trillion in application volume.",
+     "We have found, and we expect to continue to experience, that more data leads to more efficient pricing and greater Network Volume.",
+     "The machine learning models are static and do not have the ability to self-correct, self-improve, and/or learn over time."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated as management-identified competitive strengths in the FY2025 10-K Item 1 Business (P1).",
+    "claim": "Pagaya cites expansion to 30+ U.S. lenders, 100% historical Partner retention since inception, and API-based integration requiring limited upfront investment as key competitive strengths.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "A scalable product with significant growth potential and success to date, with expansion to 30+ U.S. lenders",
+     "Strong Partner relationships with 100% historical retention since inception",
+     "We integrate with our Partners via APIs, requiring limited upfront investment and resulting in minimal latency in the processing of applications."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the FY2025 10-K Item 1 Business (P1).",
+    "claim": "Pagaya has expanded beyond its flagship decline monetization product into a multi-product ecosystem across personal loans, auto loans, point-of-sale, and single-family rental.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "We have expanded our platform beyond our foundational decline monetization capability into a comprehensive, multi-product ecosystem.",
+     "Our business began in personal loans and has expanded to auto loans, point-of-sale and single-family rental (\u201cSFR\u201d)."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Q3 2026 8-K earnings release and shareholder letter (P8).",
+    "claim": "Pagaya onboarded Citizens Financial Group and First National Bank of Omaha, bringing total partners onboarded in the last 12 months to 7, and entered the fourth quarter with a 50% larger partner pipeline year-over-year.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "Onboarded Citizens Financial Group and First National Bank of Omaha for Personal Loans and Point-of-Sale, signaling Pagaya\u2019s strategic value to bank lenders and bringing the total number of partners onboarded in the last 12 months to 7.",
+     "We are entering the fourth quarter with a 50% larger partner pipeline year-over-year, supporting future growth."
+    ],
+    "support": "quote_not_found"
+   },
+   {
+    "basis": "Investor concentration is stated in the Q3 2026 10-Q MD&A (P4); the committed capital figure is stated in the Q3 2026 8-K earnings release (P8).",
+    "claim": "Pagaya's top 5 investors accounted for approximately 41% of total funding for the nine months ended September 30, 2026, down from 53% in the prior-year period, and it closed over $2 billion of longer-duration committed capital in the third quarter of 2026.",
+    "facts": [
+     "P4",
+     "P8"
+    ],
+    "quotes": [
+     "For the nine months ended September 30, 2026 and 2025, our top 5 investors collectively accounted for approximately 41% and 53%, respectively, of our total funding.",
+     "Closed over $2 billion of longer duration committed capital across an Auto Forward Flow, a Personal Loan Variable Funding Note (\u2018VFN\u2019) warehouse, and a revolving Personal Loan securitization, which is driving further funding diversification and capacity to support originations at scale through cycles."
+    ],
+    "support": "quote_not_found"
+   },
+   {
+    "basis": "Stated in the Q3 2026 8-K earnings release (P8); attributing the contraction to benchmark rates is management's statement.",
+    "claim": "Network volume reached $3.6 billion in the third quarter of 2026, up 29% year-over-year, while FRLPC as a percentage of network volume contracted by 91 basis points year-over-year to 4.1%.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "Record network volume of $3.6 billion in 3Q\u201926 (compared to the outlook of $3.425 billion to $3.625 billion), grew by 29% year-over-year, driven by growth in our Auto and Personal Loan verticals, while maintaining our focus on prudent underwriting.",
+     "FRLPC as a % of network volume (\u201cFRLPC %\u201d) contracted by 91 basis points year-over-year to 4.1%, driven by the short-term impact of higher benchmark rates."
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Stated in the FY2025 10-K Item 1 Business (P1) and referenced as a risk in Item 1A Risk Factors (P2).",
+    "claim": "Pagaya faces competition on multiple fronts: digital lending technology companies, second-look financing providers, capital-markets asset originators, and single-family rental operators.",
+    "facts": [
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "We compete with a variety of technology companies that seek to help financial services providers with the digital transformation of their businesses, particularly with respect to all-digital lending.",
+     "We also compete with various \u201csecond-look\u201d financing providers that offer lenders revenue when they approve applications that had otherwise been turned down.",
+     "In sourcing asset investors, we compete with asset originators that utilize capital markets for financing.",
+     "In our real estate business, we compete with companies that invest in single-family rental properties, including those that rely on the capital markets for financing."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the FY2025 10-K Item 1A Risk Factors (P2).",
+    "claim": "Pagaya warns that its AI technology has not been extensively tested during economic downturns, and that poor Financing Vehicle performance could deter future investor capital and trigger losses on its risk retention holdings.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Additionally, our AI technology has not been extensively tested during economic downturns.",
+     "Moreover, we have incurred and could experience additional losses related to our risk retention holdings as a result of poor investment performance by the Financing Vehicles.",
+     "Poor performance of the Financing Vehicles could make it more difficult for us to raise new capital."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Q3 2026 8-K risk disclosure summary (P8) and the FY2025 10-K Item 1A Risk Factors (P2).",
+    "claim": "Pagaya identifies reliance on a limited number of partners as a concentration risk for Network Volume and revenue, alongside sensitivity to higher risk-free interest rates constraining investor demand for consumer credit.",
+    "facts": [
+     "P8",
+     "P2"
+    ],
+    "quotes": [
+     "our reliance on a limited number of partners which presents concentration risk for Network Volume and Revenue",
+     "If the risk-free rate of return increases, investor demand for risk assets, such as consumer credit, may be impacted, which may constrain our ability to raise new funding for loan originations and have a negative impact on our results of operations."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the Q3 2026 8-K risk disclosure summary (P8).",
+    "claim": "Pagaya names regulatory and structural threats including regulation of AI technologies by the FTC, CFPB, and other agencies, the risk of being deemed the true lender for partner-originated loans, and conflicts of interest related to its Financing Vehicles.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "the regulation of AI technologies by the FTC, CFPB, and other governmental agencies",
+     "the risk that we would be deemed the true lender for loans originated by our partners",
+     "effectively managing conflicts of interest related to our financing vehicles"
+    ],
+    "support": "supported"
+   }
+  ],
+  "financial_health": [
+   {
+    "basis": "Stated directly in the unaudited Q3 2026 balance sheet [F1] and cash flow reconciliation [F3].",
+    "claim": "As of September 30, 2026, cash and cash equivalents were $ 247,115 (up from $ 235,329 at December 31, 2025) and restricted cash and cash equivalents were 58,445 (up from 53,020 at December 31, 2025), totaling 305,560 in cash, cash equivalents, and restricted cash (tables in thousands).",
+    "facts": [
+     "F1",
+     "F3"
+    ],
+    "quotes": [
+     "Cash and cash equivalents | $ 247,115 | $ 235,329",
+     "Restricted cash and cash equivalents | 58,445 | 53,020",
+     "Cash and cash equivalents, and restricted cash and cash equivalents, end of period | 305,560 | 264,767"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in the unaudited Q3 2026 balance sheet [F1].",
+    "claim": "Total borrowing lines on the balance sheet as of September 30, 2026 consisted of long-term debt of 472,333 (vs. 481,598 at year-end 2025), secured borrowing of 314,301 (vs. 193,892), exchangeable notes of 150,746 (vs. 148,782), and a revolving credit facility balance of 25,000 (vs. 0), alongside Total Liabilities of 1,101,563 and Total Equity of 666,563 (table in thousands).",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Revolving credit facility | 25,000 | 0",
+     "Secured borrowing | 314,301 | 193,892",
+     "Exchangeable notes | 150,746 | 148,782",
+     "Long-term debt | 472,333 | 481,598",
+     "Total Liabilities | 1,101,563 | 960,460",
+     "Total Equity | 666,563 | 555,351"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in the unaudited Q3 2026 balance sheet [F1].",
+    "claim": "Redeemable convertible preferred shares are carried at 30,103 as of both September 30, 2026 and December 31, 2025, with an aggregate liquidation preference of $60,814 (table in thousands), while Total Pagaya Technologies Ltd. shareholders\u2019 equity was 622,382 (table in thousands).",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "aggregate liquidation preference of $60,814 both as of September 30, 2026 and December 31, 2025.",
+     "Total Pagaya Technologies Ltd. shareholders\u2019 equity | 622,382 | 480,017"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in the unaudited Q3 2026 cash flow statement [F3].",
+    "claim": "For the nine months ended September 30, 2026, net cash provided by operating activities was 166,937 (compared with 158,823 in the prior-year period), despite net income including noncontrolling interests rising from $ 42,328 to $ 110,983 (table in thousands).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Net income including noncontrolling interests | $ 110,983 | $ 42,328",
+     "Net cash provided by operating activities | 166,937 | 158,823"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in the unaudited Q3 2026 cash flow statement [F3].",
+    "claim": "Operating cash flow quality reflects sizable non-cash adjustments\u2014principally losses on investments in loans and securities of 119,204, share-based compensation of 24,372, amortization of deferred costs of 19,516, depreciation and amortization of 12,034, and write-off of capitalized software and other assets of 11,276\u2014largely offset by operating asset outflows in fee receivables of (56,237), accrued interest on investments of (40,792), and other assets of (39,112) (table in thousands).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "(Gains) and losses on investments in loans and securities | 119,204 | 65,473",
+     "Share-based compensation | 24,372 | 44,982",
+     "Amortization of deferred costs | 19,516 | 8,250",
+     "Depreciation and amortization | 12,034 | 22,951",
+     "Write-off of capitalized software and other assets | 11,276 | 4,741",
+     "Fee receivables | (56,237) | (28,178)",
+     "Accrued interest on investments | (40,792) | (28,467)",
+     "Other assets | (39,112) | 1,438"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in footnote [1] of [F1] and footnote [1] of [F2].",
+    "claim": "A large share of revenue and receivables is tied to related-party ABS securitization trusts and investment funds, which accounted for $627.5 million of nine-month 2026 fee revenue (vs. $473.7 million in the prior-year period) and $138.3 million of fee receivables as of September 30, 2026 (vs. $106.9 million at December 31, 2025).",
+    "facts": [
+     "F1",
+     "F2"
+    ],
+    "quotes": [
+     "Includes related-party fee receivables from ABS securitization trusts and investment funds totaling $138.3 million and $106.9 million",
+     "Includes related-party revenues from ABS securitization trusts and investment funds totaling $237.3 million and $159.3 million for the three months ended September 30, 2026 and 2025, and $627.5 million and $473.7 million for the nine months ended September 30, 2026 and 2025, respectively."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in the unaudited Q3 2026 cash flow statement [F3].",
+    "claim": "Investing activities consumed (263,198) in cash during the nine months ended September 30, 2026 (vs. (209,531) in the prior-year period), driven primarily by purchases of investments in loans and securities of (782,989) partially offset by proceeds from maturities and prepayments of 510,790 and sales of 19,394, while purchases of property, equipment and software were only (9,907) (table in thousands).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Purchases of investments in loans and securities | (782,989) | (361,070)",
+     "Proceeds from the maturity and prepayment of investments in loans and securities | [1] | 510,790 | 146,809",
+     "Proceeds from the sales of investments in loans and securities | [1] | 19,394 | 31,387",
+     "Purchases of property, equipment and software | (9,907) | (10,816)",
+     "Net cash used in investing activities | (263,198) | (209,531)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in the unaudited Q3 2026 cash flow statement [F3].",
+    "claim": "Financing activities provided 112,330 in the nine months ended September 30, 2026 (vs. 86,910 in the prior-year period), reflecting secured borrowing proceeds of 324,595 and payments of (206,142), revolving credit facility proceeds of 139,700 and payments of (114,700), long-term debt repayments of (9,461), and distributions to noncontrolling interests of (23,558) (table in thousands).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Proceeds from secured borrowing | 324,595 | 263,484",
+     "Proceeds from revolving credit facility | 139,700 | 0",
+     "Distributions made to noncontrolling interests | (23,558) | (11,972)",
+     "Payments made to revolving credit facility | (114,700) | 0",
+     "Payments made to secured borrowing | (206,142) | (310,844)",
+     "Payments made to long-term debt | (9,461) | (347,643)",
+     "Net cash provided by financing activities | 112,330 | 86,910"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in [F2] and the Q3 2026 earnings release Non-GAAP reconciliation [P8].",
+    "claim": "For the nine months ended September 30, 2026, interest expenses were 61,843 (vs. 66,158 in the prior-year period), compared with GAAP operating income of 298,352 and Non-GAAP Adjusted EBITDA of 347,938 (tables in thousands).",
+    "facts": [
+     "F2",
+     "P8"
+    ],
+    "quotes": [
+     "Operating Income | 112,548 | 79,958 | 298,352 | 184,112",
+     "Interest expenses 22,483 21,858 61,843 66,158",
+     "Adjusted EBITDA $ 130,252 $ 107,038 $ 347,938 $ 272,904"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in the 2025 Form 10-K Item 1 [P1].",
+    "claim": "On July 28, 2025, Pagaya issued $500 million aggregate principal amount of 8.875% Senior Unsecured Notes due August 1, 2030, and subsequently repurchased approximately $6.9 million in December 2025 and an additional $7.4 million in February 2026 using balance sheet cash.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "On July 28, 2025, the Company, through Pagaya US Holding Company LLC (\u201cPagaya US\u201d), a wholly-owned subsidiary of the Company, issued $500 million aggregate principal amount of 8.875% Senior Unsecured Notes due 2030 (the \u201c2030 Notes\u201d).",
+     "The 2030 Notes will mature on August 1, 2030, unless earlier repurchased or redeemed.",
+     "In December 2025, the Company repurchased approximately $6.9 million in aggregate principal amount of the outstanding 2030 Notes in several open market transactions.",
+     "In February 2026, the Company repurchased additional $7.4 million aggregate principal amount of the outstanding 2030 Notes."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in the 2025 Form 10-K Item 1 [P1] and Q3 2026 balance sheet [F1].",
+    "claim": "On October 1, 2025, Pagaya entered into a three-year 2025 Revolving Credit Facility with a committed borrowing capacity of $132 million bearing interest at base rate (1.00% floor) plus 2.50% or adjusted term SOFR (1.00% floor) plus 3.50% (down from SOFR plus 7.50%), with a 0.25% unused commitment fee.",
+    "facts": [
+     "P1",
+     "F1"
+    ],
+    "quotes": [
+     "On October 1, 2025, the Company refinanced the Revolving Credit Facility by way of terminating the Credit Agreement and entering into a new three-year revolving credit facility (the \u201c2025 Revolving Credit Facility\u201d) with a syndicate of financial institutions.",
+     "The 2025 Revolving Credit Facility provides a committed borrowing capacity of $132 million.",
+     "A commitment fee accrues on any unused portion of the commitments under the 2025 Revolving Credit Facility at a rate per annum of 0.25% and is payable quarterly in arrears."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in the Q3 2026 shareholder letter included in Form 8-K [P8].",
+    "claim": "In Q3 2026, Pagaya closed over $2 billion of longer-duration committed funding capital for network originations: a $700 million auto forward flow, a $700 million Personal Loan Variable Funding Note, and a revolving Personal Loan securitization supporting $850 million of production.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "This quarter we closed three structures adding over $2 billion of committed capital: a $700 million auto forward flow with Neuberger Berman, our second such partnership; our inaugural $700 million Personal Loan Variable Funding Note; and a second revolving Personal Loan securitization supporting $850 million of production."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated directly in the 2025 Form 10-K Item 1A Risk Factors [P2].",
+    "claim": "Risk Factors warn of rollover risk, contingent liquidity outflows tied to financing facilities, growing risk retention exposure from ABS issuances, and prior redemption pressure in certain fund Financing Vehicles.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "successfully manage rollover risk, and contractual and contingent liquidity outflow risks related to our financing facilities;",
+     "As a result of ABS issuances during 2025, our risk retention holdings have increased during 2025.",
+     "In fact, over the last few years certain of our fund Financing Vehicles experienced a marked increase in redemption requests, which were satisfied with either cash or \u201cin kind,\u201d using participation interests, as permitted under the Financing Vehicle\u2019s organizational documents."
+    ],
+    "support": "supported"
+   }
+  ],
+  "growth_thesis": [
+   {
+    "basis": "Stated in the 3Q\u201926 earnings release (8-K Exhibit 99.1).",
+    "claim": "Network volume grew by 29% year-over-year to $3.6 billion in 3Q\u201926, driven by expansion in the Auto and Personal Loan verticals.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "Record network volume of $3.6 billion in 3Q\u201926 (compared to the outlook of $3.425 billion to $3.625 billion), grew by 29% year-over-year, driven by growth in our Auto and Personal Loan verticals, while maintaining our focus on prudent underwriting."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 2025 Form 10-K Item 1A.",
+    "claim": "Total revenue and other income reached $1,301.4 million in 2025, up from $1,032.2 million in 2024, a 26% growth rate.",
+    "facts": [
+     "P2",
+     "P3"
+    ],
+    "quotes": [
+     "Our revenue and other income was $1,301.4 million and $1,032.2 million for the years ended December 31, 2025 and December 31, 2024, respectively, representing a 26% growth rate."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 3Q\u201926 earnings release (8-K Exhibit 99.1).",
+    "claim": "Onboarding new bank and enterprise partners\u2014including Citizens Financial Group and First National Bank of Omaha\u2014brought total partners onboarded in the last 12 months to 7.",
+    "facts": [
+     "P8",
+     "P1"
+    ],
+    "quotes": [
+     "Onboarded Citizens Financial Group and First National Bank of Omaha for Personal Loans and Point-of-Sale, signaling Pagaya\u2019s strategic value to bank lenders and bringing the total number of partners onboarded in the last 12 months to 7."
+    ],
+    "support": "quote_not_found"
+   },
+   {
+    "basis": "Stated in the 3Q\u201926 shareholder letter (8-K Exhibit 99.2).",
+    "claim": "Pagaya entered the fourth quarter of 2026 with a 50% larger partner pipeline year-over-year to support future growth.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "We are entering the fourth quarter with a 50% larger partner pipeline year-over-year, supporting future growth."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 2025 Form 10-K Item 1 and 3Q\u201926 shareholder letter.",
+    "claim": "Product-led growth and cross-selling\u2014such as ramping Counter Offer and Dual Look across Auto partners and onboarding Personal Loan partners onto consumer credit marketplaces\u2014aim to transition single-product users to multi-product Partners.",
+    "facts": [
+     "P1",
+     "P8"
+    ],
+    "quotes": [
+     "We are focused on expanding our relationships with existing Partners by transitioning them from single-product users to multi-product Partners.",
+     "We onboarded two Personal Loan partners onto leading consumer credit marketplaces in the quarter, and continued ramping our Counter Offer and Dual Look product across our Auto partners, tapping into higher-quality new applicant pools."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 3Q\u201926 shareholder letter and 3Q\u201926 Form 10-Q MD&A.",
+    "claim": "Application volume grew $111 billion year-over-year to $377 billion, expanding a cumulative dataset of more than $4.6 trillion evaluated since inception.",
+    "facts": [
+     "P8",
+     "P4"
+    ],
+    "quotes": [
+     "Application volume grew $111 billion year-over-year to $377 billion while our average borrower income improved approximately 15% and 40% in Personal Loan and Auto, respectively, since 4Q\u201922.",
+     "Since inception, we have evaluated more than $4.6 trillion in application volume."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 3Q\u201926 earnings release and shareholder letter.",
+    "claim": "Closing over $2 billion of longer-duration committed capital across Auto and Personal Loan structures adds funding diversification and capacity to scale originations.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "Closed over $2 billion of longer duration committed capital across an Auto Forward Flow, a Personal Loan Variable Funding Note (\u2018VFN\u2019) warehouse, and a revolving Personal Loan securitization, which is driving further funding diversification and capacity to support originations at scale through cycles."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 3Q\u201926 earnings release and 3Q\u201926 Form 10-Q income statement.",
+    "claim": "Operating income grew 41% year-over-year to $113 million in 3Q\u201926, driven by network volume growth and stable operating expenses.",
+    "facts": [
+     "P8",
+     "F2"
+    ],
+    "quotes": [
+     "Record operating income of $113 million in 3Q\u201926 increased 41% year-over-year driven by network volume growth and stable operating expenses."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 3Q\u201926 Form 10-Q MD&A.",
+    "claim": "Continued growth requires cost-effective, diversified funding from investors; the top 5 investors accounted for approximately 41% of total funding in the first nine months of 2026, down from 53% a year earlier.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Regardless of market conditions, the availability and pricing of funding from investors is critical to our growth.",
+     "For the nine months ended September 30, 2026 and 2025, our top 5 investors collectively accounted for approximately 41% and 53%, respectively, of our total funding."
+    ],
+    "support": "quote_not_found"
+   },
+   {
+    "basis": "Stated in the 2025 Form 10-K Item 1A.",
+    "claim": "Financing Vehicles must deliver adequate credit performance to sustain investor demand and limit losses on Pagaya's risk retention holdings.",
+    "facts": [
+     "P2",
+     "P4"
+    ],
+    "quotes": [
+     "However, poor performance of the Financing Vehicles would likely cause a decline in our revenue, net income/loss and cash flow from such Financing Vehicles, and would likely negatively affect our ability to raise additional capital for the same or future Financing Vehicles, and would therefore have a negative effect on our performance and, in all likelihood, the returns on an investment in Pagaya Ordinary Shares."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 2025 Form 10-K Item 1 and 3Q\u201926 earnings release risk disclosures.",
+    "claim": "Pagaya must maintain existing Partner relationships (historically 100% retention since inception) and mitigate reliance on a limited number of Partners.",
+    "facts": [
+     "P1",
+     "P8"
+    ],
+    "quotes": [
+     "Strong Partner relationships with 100% historical retention since inception"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 3Q\u201926 Form 10-Q MD&A.",
+    "claim": "Growth depends on macroeconomic conditions, interest rates, inflation, and the conflict between Israel, the U.S., and Iran not severely impairing borrower repayment, credit demand, or investor appetite.",
+    "facts": [
+     "P4",
+     "P2"
+    ],
+    "quotes": [
+     "Central banks, including the Federal Reserve, have slightly raised interest rates during the third quarter of 2026 to combat inflationary trends, increasing borrowing costs and potentially straining borrowers\u2019 ability to service debt.",
+     "The ongoing conflict between Israel, the U.S., and Iran that erupted in February 2026 has resulted in volatility and disruption of global energy and financial markets, which has increased our cost of capital and may diminish investor appetite for risk assets."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 3Q\u201926 Form 10-Q MD&A footnote and text.",
+    "claim": "Because Pagaya's machine learning models are static and do not self-improve, sustaining underwriting and pricing performance depends on its R&D team making timely, governed model updates.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "The machine learning models are static and do not have the ability to self-correct, self-improve, and/or learn over time.",
+     "We are reliant on these experts\u2019 success in making these improvements to our technology over time."
+    ],
+    "support": "supported"
+   }
+  ],
+  "material_events": [
+   {
+    "basis": "stated in the cited item",
+    "claim": "Pagaya US Holding Company LLC, a wholly-owned subsidiary, issued $500 million aggregate principal amount of 8.875% Senior Unsecured Notes due 2030.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "On July 28, 2025, the Company, through Pagaya US Holding Company LLC (\u201cPagaya US\u201d), a wholly-owned subsidiary of the Company, issued $500 million aggregate principal amount of 8.875% Senior Unsecured Notes due 2030 (the \u201c2030 Notes\u201d)."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "The Company fully paid off the outstanding principal balance under the Credit Agreement using proceeds from the issuance of the 2030 Notes.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "In July 2025, the Company fully paid off the outstanding principal balance under the Credit Agreement using the proceeds from the issuance of 2030 Notes."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "The Company refinanced its Revolving Credit Facility by terminating the Credit Agreement and entering into a new three-year revolving credit facility with committed borrowing capacity of $132 million.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "On October 1, 2025, the Company refinanced the Revolving Credit Facility by way of terminating the Credit Agreement and entering into a new three-year revolving credit facility (the \u201c2025 Revolving Credit Facility\u201d) with a syndicate of financial institutions.",
+     "The 2025 Revolving Credit Facility provides a committed borrowing capacity of $132 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "The Company repurchased approximately $6.9 million in aggregate principal amount of the outstanding 2030 Notes in open market transactions in December 2025.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "In December 2025, the Company repurchased approximately $6.9 million in aggregate principal amount of the outstanding 2030 Notes in several open market transactions."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "The Company repurchased an additional $7.4 million aggregate principal amount of the outstanding 2030 Notes in February 2026.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "In February 2026, the Company repurchased additional $7.4 million aggregate principal amount of the outstanding 2030 Notes."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "The Company determined it no longer satisfied the criteria to be a foreign private issuer under SEC rules as of June 30, 2025.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "The Company was previously classified as a \u201cforeign private issuer\u201d (\u201cFPI\u201d) under SEC rules; however, as of June 30, 2025, the Company determined that it no longer satisfied the criteria to be an FPI."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "The Company became a large accelerated filer and ceased to be an emerging growth company as of December 31, 2025.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "As a result, we are considered a \u201clarge accelerated filer\u201d as defined in Rule 12b-2 under the Exchange Act and ceased to be an \u201cemerging growth company\u201d as of December 31, 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "During the third quarter of 2026, the Company closed three structures adding over $2 billion of committed capital: a $700 million auto forward flow with Neuberger Berman, a $700 million Personal Loan Variable Funding Note, and a revolving Personal Loan securitization supporting $850 million of production.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "This quarter we closed three structures adding over $2 billion of committed capital: a $700 million auto forward flow with Neuberger Berman, our second such partnership; our inaugural $700 million Personal Loan Variable Funding Note; and a second revolving Personal Loan securitization supporting $850 million of production."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Pagaya onboarded Citizens Financial Group and First National Bank of Omaha for Personal Loans and Point-of-Sale, bringing total partners onboarded in the last 12 months to 7.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "Onboarded Citizens Financial Group and First National Bank of Omaha for Personal Loans and Point- of-Sale, signaling Pagaya\u2019s strategic value to bank lenders and bringing the total number of partners onboarded in the last 12 months to 7."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "The Company recorded net impairment loss on certain investments of 111,280 (table in thousands) for the nine months ended September 30, 2026, and 36,932 (table in thousands) for the three months ended September 30, 2026.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "Impairment loss on certain investments, net 36,932 18,606 111,280 61,204"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Pagaya raised its full-year 2026 GAAP net income guidance to between $162 million and $182 million.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "Raises full-year GAAP net income guidance",
+     "GAAP Net Income Expected to be between $162 million and $182 million"
+    ],
+    "support": "supported"
+   }
+  ],
+  "risks": [
+   {
+    "basis": "stated in P2 for the risk mechanism and F1 and F2 for reported balances and losses",
+    "claim": "Losses on investments in loans and securities increased to (123,714) in the nine months ended September 30, 2026 from (62,832) in the prior-year period (table in thousands), while investments in loans and securities at fair value rose to 1,100,832 from 945,269 as of December 31, 2025 (table in thousands).",
+    "facts": [
+     "F1",
+     "F2",
+     "P2"
+    ],
+    "quotes": [
+     "Moreover, we have incurred and could experience additional losses related to our risk retention holdings as a result of poor investment performance by the Financing Vehicles.",
+     "Accordingly, the magnitude of potential losses has also increased."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2, P4, and P8",
+    "claim": "Pagaya depends on investor demand to fund network assets, with its top 5 investors accounting for approximately 41% of total funding in the nine months ended September 30, 2026 (down from 53% in the prior-year period), and certain fund Financing Vehicles previously experienced increased redemption requests.",
+    "facts": [
+     "P2",
+     "P4",
+     "P8"
+    ],
+    "quotes": [
+     "Regardless of market conditions, the availability and pricing of funding from investors is critical to our growth.",
+     "Poor performance of the Financing Vehicles could make it more difficult for us to raise new capital."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F1 and P1 for debt terms and balances; rollover risk inferred from liability structure",
+    "claim": "Total liabilities reached 1,101,563 as of September 30, 2026, including long-term debt of 472,333, secured borrowing of 314,301 (up from 193,892 at year-end 2025), exchangeable notes of 150,746, and revolving credit facility borrowings of 25,000 (table in thousands).",
+    "facts": [
+     "F1",
+     "P1"
+    ],
+    "quotes": [
+     "The 2030 Notes will accrue interest at a rate of 8.875% per annum, payable semi-annually in arrears on February 1 and August 1 of each year, beginning on February 1, 2026.",
+     "The 2030 Notes will mature on August 1, 2030, unless earlier repurchased or redeemed."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2, P4, P8, and P10",
+    "claim": "Elevated and rising interest rates strain borrower debt service and weigh on platform unit economics, with FRLPC as a % of network volume contracting by 91 basis points year-over-year to 4.1% in the third quarter of 2026.",
+    "facts": [
+     "P2",
+     "P4",
+     "P8",
+     "P10"
+    ],
+    "quotes": [
+     "Central banks, including the Federal Reserve, have slightly raised interest rates during the third quarter of 2026 to combat inflationary trends, increasing borrowing costs and potentially straining borrowers\u2019 ability to service debt.",
+     "For example, the personal loans acquired from our Partners are, for the most part, unsecured, and our Partners\u2019 customers may not prioritize repayment of those loans in an economic downcycle."
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "stated in P2, P3, and P4",
+    "claim": "Pagaya's machine learning models are static, require human intervention to change, and have not been extensively tested during economic downturns.",
+    "facts": [
+     "P2",
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "The machine learning models are static and do not have the ability to self-correct, self-improve, and/or learn over time.",
+     "Additionally, our AI technology has not been extensively tested during economic downturns."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2, P3, and P4",
+    "claim": "The ongoing conflict between Israel, the U.S., and Iran has disrupted global energy and financial markets, increased Pagaya's cost of capital, and poses operational uncertainty for its Tel Aviv team.",
+    "facts": [
+     "P2",
+     "P3",
+     "P4"
+    ],
+    "quotes": [
+     "The ongoing conflict between Israel, the U.S., and Iran that erupted in February 2026 has resulted in volatility and disruption of global energy and financial markets, which has increased our cost of capital and may diminish investor appetite for risk assets.",
+     "Although these regional dynamics remain a source of uncertainty, to date we have not experienced material impacts on our business from this conflict."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1, P2, and P8",
+    "claim": "Pagaya relies on a limited number of Partners, creating concentration risk for Network Volume and revenue.",
+    "facts": [
+     "P1",
+     "P2",
+     "P8"
+    ],
+    "quotes": [
+     "our reliance on a limited number of partners which presents concentration risk for Network Volume and Revenue;",
+     "Strong Partner relationships with 100% historical retention since inception"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P5 and P8",
+    "claim": "Pagaya faces regulatory exposure across AI oversight, consumer and fair lending laws, Investment Company Act exemptions, and potential true-lender classification.",
+    "facts": [
+     "P5",
+     "P8"
+    ],
+    "quotes": [
+     "the regulation of AI technologies by the FTC, CFPB, and other governmental agencies;",
+     "the risk that we would be deemed the true lender for loans originated by our partners;"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F1 and F2 footnotes; conflict-of-interest risk also noted in P8",
+    "claim": "A substantial portion of Pagaya's revenue and receivables comes from related-party ABS securitization trusts and investment funds, including $627.5 million of related-party revenue in the nine months ended September 30, 2026 and $138.3 million of related-party fee receivables as of September 30, 2026.",
+    "facts": [
+     "F1",
+     "F2"
+    ],
+    "quotes": [
+     "Includes related-party revenues from ABS securitization trusts and investment funds totaling $237.3 million and $159.3 million for the three months ended September 30, 2026 and 2025, and $627.5 million and $473.7 million for the nine months ended September 30, 2026 and 2025, respectively."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F3; funding reliance inferred from cash flow components",
+    "claim": "In the nine months ended September 30, 2026, purchases of investments in loans and securities of (782,989) drove net cash used in investing activities of (263,198), exceeding net cash provided by operating activities of 166,937 and requiring net financing cash inflows of 112,330 (table in thousands).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Net cash provided by operating activities | 166,937 | 158,823",
+     "Net cash used in investing activities | (263,198) | (209,531)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2 and P8",
+    "claim": "Pagaya warns that recent growth rates may slow and profitability may not be sustained, following a GAAP net loss of $(401.4) million in 2024 before turning to $81.4 million of net income in 2025.",
+    "facts": [
+     "P2",
+     "P8"
+    ],
+    "quotes": [
+     "Our revenue and FRLPC growth rate and financial performance in recent periods may not be indicative of future performance and such growth may slow over time.",
+     "For the years ended December 31, 2025 and 2024, we incurred U.S. generally accepted accounting principles (\u201cU.S. GAAP\u201d) net income (losses) of $81.4 million and $(401.4) million, respectively."
+    ],
+    "support": "supported"
+   }
+  ],
+  "thesis_change": [
+   {
+    "basis": "stated in the cited items; no newer filing evidence exists in the packet after the prior cutoff",
+    "claim": "No filing evidence became effective after the prior cutoff to update G1; the latest items still show network volume of $3.6 billion, up 29% year-over-year, and state that revenues are primarily derived from Network Volume.",
+    "facts": [
+     "P8",
+     "P3"
+    ],
+    "quotes": [
+     "Record network volume of $3.6 billion in 3Q\u201926 (compared to the outlook of $3.425 billion to $3.625 billion), grew by 29% year-over-year, driven by growth in our Auto and Personal Loan verticals, while maintaining our focus on prudent underwriting.",
+     "Pagaya\u2019s revenues are primarily derived from Network Volume."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item; no newer filing evidence exists in the packet after the prior cutoff",
+    "claim": "No filing evidence became effective after the prior cutoff to update G2; the latest income statement still reports nine-month revenue from fees of 1,026,785 versus 940,305 and total revenue and other income of 1,095,478 versus 966,552 (table in thousands).",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [
+     "Revenue from fees | [1] | $ 362,155 | $ 339,887 | $ 1,026,785 | $ 940,305",
+     "Total Revenue and Other Income | 390,492 | 350,165 | 1,095,478 | 966,552"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item; no newer filing evidence exists in the packet after the prior cutoff",
+    "claim": "No filing evidence became effective after the prior cutoff to update G3; the latest income statement still reports nine-month operating income of 298,352 versus 184,112 and total costs and operating expenses of 797,126 versus 782,440 (table in thousands).",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [
+     "Total Costs and Operating Expenses | 277,944 | 270,207 | 797,126 | 782,440",
+     "Operating Income | 112,548 | 79,958 | 298,352 | 184,112"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items; no newer filing evidence exists in the packet after the prior cutoff",
+    "claim": "No filing evidence became effective after the prior cutoff to update G4; the latest release still cites 7 partners onboarded, including Citizens Financial Group and First National Bank of Omaha, and the annual filing names product-led growth as the strategy.",
+    "facts": [
+     "P8",
+     "P1"
+    ],
+    "quotes": [
+     "Onboarded Citizens Financial Group and First National Bank of Omaha for Personal Loans and Point- of-Sale, signaling Pagaya\u2019s strategic value to bank lenders and bringing the total number of partners onboarded in the last 12 months to 7.",
+     "Our strategy for the next phase of our development is centered on product-led growth."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item; no newer filing evidence exists in the packet after the prior cutoff",
+    "claim": "No filing evidence became effective after the prior cutoff to update G7; the latest quarterly filing states the Federal Reserve slightly raised interest rates while funding ability remained intact despite higher cost of capital.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Central banks, including the Federal Reserve, have slightly raised interest rates during the third quarter of 2026 to combat inflationary trends, increasing borrowing costs and potentially straining borrowers\u2019 ability to service debt.",
+     "While our ability to raise funding remains intact, the cost of capital has risen, necessitating adjustments in conversion ratios to meet investor return expectations."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items; no newer filing evidence exists in the packet after the prior cutoff",
+    "claim": "No filing evidence became effective after the prior cutoff to update G8; nine-month losses on investments in loans and securities remain (123,714) versus (62,832) and holdings at fair value remain 1,100,832 versus 945,269 (table in thousands).",
+    "facts": [
+     "F2",
+     "F1",
+     "P2"
+    ],
+    "quotes": [
+     "Gains and (losses) on investments in loans and securities | (43,400) | (19,557) | (123,714) | (62,832)",
+     "Investments in loans and securities at fair value | 1,100,832 | 945,269",
+     "Moreover, we have incurred and could experience additional losses related to our risk retention holdings as a result of poor investment performance by the Financing Vehicles."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item; no newer filing evidence exists in the packet after the prior cutoff",
+    "claim": "No filing evidence became effective after the prior cutoff to update G9; nine-month related-party revenues remain $627.5 million versus $473.7 million within revenue from fees of 1,026,785 (table in thousands).",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [
+     "Includes related-party revenues from ABS securitization trusts and investment funds totaling $237.3 million and $159.3 million for the three months ended September 30, 2026 and 2025, and $627.5 million and $473.7 million for the nine months ended September 30, 2026 and 2025, respectively.",
+     "Revenue from fees | [1] | $ 362,155 | $ 339,887 | $ 1,026,785 | $ 940,305"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items; no newer filing evidence exists in the packet after the prior cutoff",
+    "claim": "No filing evidence became effective after the prior cutoff to update R1; the latest release still reports FRLPC % contracted by 91 basis points year-over-year to 4.1% and the quarterly filing cites conversion ratio adjustments due to higher cost of capital.",
+    "facts": [
+     "P8",
+     "P4"
+    ],
+    "quotes": [
+     "FRLPC as a % of network volume (\u201cFRLPC %\u201d) contracted by 91 basis points year-over-year to 4.1%, driven by the short-term impact of higher benchmark rates.",
+     "While our ability to raise funding remains intact, the cost of capital has risen, necessitating adjustments in conversion ratios to meet investor return expectations."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items; no newer filing evidence exists in the packet after the prior cutoff",
+    "claim": "No filing evidence became effective after the prior cutoff to update R2; nine-month investment losses remain (123,714) versus (62,832) and fair-value holdings remain 1,100,832 versus 945,269 (table in thousands), while the annual filing notes increased risk retention exposure.",
+    "facts": [
+     "F1",
+     "F2",
+     "P2"
+    ],
+    "quotes": [
+     "Gains and (losses) on investments in loans and securities | (43,400) | (19,557) | (123,714) | (62,832)",
+     "Investments in loans and securities at fair value | 1,100,832 | 945,269",
+     "As a result of ABS issuances during 2025, our risk retention holdings have increased during 2025. Accordingly, the magnitude of potential losses has also increased."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items; no newer filing evidence exists in the packet after the prior cutoff",
+    "claim": "No filing evidence became effective after the prior cutoff to update R3; the latest balance sheet still shows secured borrowing at 314,301 versus 193,892, revolving credit facility at 25,000, long-term debt at 472,333, exchangeable notes at 150,746, and cash at 247,115 (table in thousands).",
+    "facts": [
+     "F1",
+     "P2"
+    ],
+    "quotes": [
+     "Secured borrowing | 314,301 | 193,892",
+     "Revolving credit facility | 25,000 | 0",
+     "Cash and cash equivalents | $ 247,115 | $ 235,329",
+     "successfully manage rollover risk, and contractual and contingent liquidity outflow risks related to our financing facilities;"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items; no newer filing evidence exists in the packet after the prior cutoff",
+    "claim": "No filing evidence became effective after the prior cutoff to update R4; related-party revenue remains $627.5 million of 1,026,785 in nine-month fee revenue (table in thousands), and the release still lists partner concentration as a risk.",
+    "facts": [
+     "F2",
+     "P8"
+    ],
+    "quotes": [
+     "Includes related-party revenues from ABS securitization trusts and investment funds totaling $237.3 million and $159.3 million for the three months ended September 30, 2026 and 2025, and $627.5 million and $473.7 million for the nine months ended September 30, 2026 and 2025, respectively.",
+     "our reliance on a limited number of partners which presents concentration risk for Network Volume and Revenue;"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item; no newer filing evidence exists in the packet after the prior cutoff",
+    "claim": "No filing evidence became effective after the prior cutoff to update R5; the latest release still shows implied fourth-quarter network volume of $2.961 billion to $3.261 billion versus third-quarter $3.6 billion, and full-year GAAP net income guidance of $162 million to $182 million.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "Implied Fourth Quarter 2026 Outlook 4Q\u201926 Network Volume Expected to be between $2.961 billion and $3.261 billion",
+     "GAAP Net Income Expected to be between $162 million and $182 million"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items; no newer filing evidence exists in the packet after the prior cutoff",
+    "claim": "No filing evidence became effective after the prior cutoff to update R6; the latest quarterly filing still states that the Federal Reserve slightly raised interest rates and that the conflict between Israel, the U.S., and Iran has increased the cost of capital.",
+    "facts": [
+     "P4",
+     "P5"
+    ],
+    "quotes": [
+     "The ongoing conflict between Israel, the U.S., and Iran that erupted in February 2026 has resulted in volatility and disruption of global energy and financial markets, which has increased our cost of capital and may diminish investor appetite for risk assets.",
+     "There have been no material changes from the risk factors previously disclosed under Item 1A, \u201cRisk Factors,\u201d in the 2025 Annual Report on Form 10-K."
+    ],
+    "support": "supported"
+   }
+  ],
+  "unresolved_questions": [
+   {
+    "basis": "stated in the cited items (F1, F2, P2) that holdings and losses increased, while the underlying breakdown is omitted from the packet",
+    "claim": "What portion of the losses on investments in loans and securities of (123,714) for the nine months ended Sep. 30, 2026 (table in thousands) reflects credit deterioration versus discount-rate movements, and what loss assumptions apply to the 1,100,832 portfolio (table in thousands)?",
+    "facts": [
+     "F1",
+     "F2",
+     "P2"
+    ],
+    "quotes": [
+     "Investments in loans and securities at fair value | 1,100,832 | 945,269",
+     "Gains and (losses) on investments in loans and securities | (43,400) | (19,557) | (123,714) | (62,832)",
+     "As a result of ABS issuances during 2025, our risk retention holdings have increased during 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in footnotes [1] of F1 and F2, which explicitly refer to omitted Note 11",
+    "claim": "What are the fee terms, aging, collectability, and conflict-of-interest provisions for related-party fee receivables of $138.3 million, other related-party assets of $75.0 million, and related-party revenues of $627.5 million for the nine months ended September 30, 2026?",
+    "facts": [
+     "F1",
+     "F2"
+    ],
+    "quotes": [
+     "Includes related-party fee receivables from ABS securitization trusts and investment funds totaling $138.3 million and $106.9 million and other related-party assets from ABS securitization trusts and investment funds of $75.0 million and $42.6 million, as of September 30, 2026 and December 31, 2025, respectively.",
+     "Includes related-party revenues from ABS securitization trusts and investment funds totaling $237.3 million and $159.3 million for the three months ended September 30, 2026 and 2025, and $627.5 million and $473.7 million for the nine months ended September 30, 2026 and 2025, respectively.",
+     "Refer to Note 11, \u201cTransactions with Related Parties,\u201d for additional information regarding related-party transactions with ABS securitization trusts and investment funds."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P8; actual Q4 2026 results are not yet reported before the decision cutoff",
+    "claim": "Will Pagaya achieve its implied fourth-quarter 2026 outlook of $2.961 billion to $3.261 billion in Network Volume and $42 million to $62 million in GAAP Net Income, given that the Network Volume range sits below the $3.6 billion reported for Q3 2026?",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "4Q\u201926 Network Volume Expected to be between $2.961 billion and $3.261 billion",
+     "GAAP Net Income Expected to be between $42 million and $62 million",
+     "Record network volume of $3.6 billion in 3Q\u201926 (compared to the outlook of $3.425 billion to $3.625 billion), grew by 29% year-over-year, driven by growth in our Auto and Personal Loan verticals, while maintaining our focus on prudent underwriting."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P8 and P4; forward persistence cannot be established from the packet",
+    "claim": "Is the year-over-year contraction of 91 basis points in FRLPC % to 4.1% a temporary timing effect of higher benchmark rates, or a structural compression driven by product mix and investor return demands?",
+    "facts": [
+     "P8",
+     "P4"
+    ],
+    "quotes": [
+     "FRLPC as a % of network volume (\u201cFRLPC %\u201d) contracted by 91 basis points year-over-year to 4.1%, driven by the short-term impact of higher benchmark rates.",
+     "Central banks, including the Federal Reserve, have slightly raised interest rates during the third quarter of 2026 to combat inflationary trends, increasing borrowing costs and potentially straining borrowers\u2019 ability to service debt."
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "inferred from the omitted debt footnotes referenced in F1 and the earlier cutoff of P1",
+    "claim": "What are the maturity schedules, collateral pledges, covenants, and interest terms governing secured borrowing of 314,301, exchangeable notes of 150,746, and long-term debt of 472,333 (table in thousands), and were any 2030 Notes repurchased after February 2026?",
+    "facts": [
+     "F1",
+     "P1"
+    ],
+    "quotes": [
+     "Secured borrowing | 314,301 | 193,892",
+     "Exchangeable notes | 150,746 | 148,782",
+     "Long-term debt | 472,333 | 481,598",
+     "In February 2026, the Company repurchased additional $7.4 million aggregate principal amount of the outstanding 2030 Notes."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F1 and F2; Note 12 referenced by F2 is omitted from the packet",
+    "claim": "What conversion prices, dividend terms, and anti-dilution provisions govern the 2,027,147 redeemable convertible preferred shares, warrant liability, and exchangeable notes that contribute to the gap between basic (83,672,736) and diluted (98,474,463) weighted average shares?",
+    "facts": [
+     "F1",
+     "F2"
+    ],
+    "quotes": [
+     "Redeemable convertible preferred shares, no par value, 6,666,666 shares authorized, 2,027,147 shares issued and outstanding as of both September 30, 2026 and December 31, 2025; aggregate liquidation preference of $60,814 both as of September 30, 2026 and December 31, 2025.",
+     "Basic (in shares) | 83,672,736 | 78,539,137 | 83,142,891 | 77,086,125",
+     "Diluted (in shares) | 98,474,463 | 91,046,530 | 96,802,502 | 80,945,983"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P8 and P4; individual partner share and contract terms are not disclosed in the packet",
+    "claim": "What share of Network Volume and fee revenue is concentrated in Pagaya's largest lending Partners, and what minimum volume commitments or termination terms apply to the newly closed over $2 billion of committed capital structures?",
+    "facts": [
+     "P8",
+     "P4"
+    ],
+    "quotes": [
+     "our reliance on a limited number of partners which presents concentration risk for Network Volume and Revenue;",
+     "Closed over $2 billion of longer duration committed capital across an Auto Forward Flow, a Personal Loan Variable Funding Note (\u2018VFN\u2019) warehouse, and a revolving Personal Loan securitization, which is driving further funding diversification and capacity to support originations at scale through cycles.",
+     "September 30, 2026 and 2025, our top 5 investors collectively accounted for approximately 41% and 53%, respectively, of our total funding."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F2 and P3; the effective tax rate reconciliation is omitted from the packet",
+    "claim": "What discrete items, valuation allowances, or jurisdictional mix explain the income tax expense of 3,115 on pre-tax income of 114,098 for the nine months ended Sep. 30, 2026 (table in thousands), and how sustainable is that effective tax rate?",
+    "facts": [
+     "F2",
+     "P3"
+    ],
+    "quotes": [
+     "Income Before Income Taxes | 45,542 | 8,063 | 114,098 | 29,556",
+     "Income tax expense (benefit) | 1,054 | (15,210) | 3,115 | (12,772)",
+     "We are eligible for certain tax benefits in Israel under the Law for the Encouragement of Capital Investments or the Investment Law at a reduced tax rate of 12%."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P8 and F3; the narrative breakdown of the write-offs and non-recurring items is omitted",
+    "claim": "What specific events or projects caused the 8,834 in non-recurring expenses and 11,276 in write-offs of capitalized software and other assets ($ in thousands) for the nine months ended September 30, 2026, and are further write-offs likely?",
+    "facts": [
+     "P8",
+     "F3"
+    ],
+    "quotes": [
+     "Non-recurring expenses 3,925 30,547 8,834 36,453",
+     "Write-off of capitalized software and other assets 3,829 2,817 11,276 4,741"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P4; quantitative cost-of-capital impact and developments after November 4, 2026 are absent from the packet",
+    "claim": "To what extent has the conflict between Israel, the U.S., and Iran that erupted in February 2026 increased Pagaya's cost of capital or disrupted its Tel Aviv operations and ABS investor demand after September 30, 2026?",
+    "facts": [
+     "P4",
+     "P3"
+    ],
+    "quotes": [
+     "The ongoing conflict between Israel, the U.S., and Iran that erupted in February 2026 has resulted in volatility and disruption of global energy and financial markets, which has increased our cost of capital and may diminish investor appetite for risk assets."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2 for prior years; 2026 redemption volume and queue status are not provided",
+    "claim": "What is the current level and liquidity impact of investor redemption requests in Pagaya's fund Financing Vehicles during 2026?",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "In fact, over the last few years certain of our fund Financing Vehicles experienced a marked increase in redemption requests, which were satisfied with either cash or \u201cin kind,\u201d using participation interests, as permitted under the Financing Vehicle\u2019s organizational documents."
+    ],
+    "support": "number_not_listed"
+   }
+  ]
+ },
  "ticker": "PGY",
  "under_review": null,
  "valuation": null,
  "valued": false,
  "verdict": "NO_CALL",
  "verdict_depends_on_rate": null,
- "verdict_reason": "packet refused: PacketRefused: ticker_not_in_factor_profiles: PGY has no profile in public/data/factor_scores_dual_door.json at 66e779f8d7bd30fc478bb9b79d2d6b9992536096"
+ "verdict_reason": "the filings in the packet do not explain why the profit record is thin, so no value is given"
 }
