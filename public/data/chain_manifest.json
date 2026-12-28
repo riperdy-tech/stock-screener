@@ -3,17 +3,17 @@
     "stocks": 7098
   },
   "fetch_run": {
-    "newest_last_updated_age_days": 0.21,
+    "newest_last_updated_age_days": 0.78,
     "processed": 6513,
     "refreshed": 6513,
     "scan_logged_at": "2026-12-27 20:52:28",
     "skipped": 0,
     "skipped_share": 0.0
   },
-  "finished_at": "2026-12-27T17:02:01Z",
+  "finished_at": "2026-12-28T06:37:01Z",
   "invariants": [
     {
-      "detail": "newest row Last_Updated is 0.2 days old (max 8)",
+      "detail": "newest row Last_Updated is 0.8 days old (max 8)",
       "level": "soft",
       "name": "stocks_json_fresh",
       "ok": true
@@ -61,7 +61,7 @@
       "ok": true
     },
     {
-      "detail": "2773 stocks carry a Factor Lab score (min 500)",
+      "detail": "2771 stocks carry a Factor Lab score (min 500)",
       "level": "hard",
       "name": "factor_scored",
       "ok": true
@@ -79,13 +79,19 @@
       "ok": true
     },
     {
+      "detail": "door4_file_status=ok (asof=2026-12-28T05:46:14Z)",
+      "level": "soft",
+      "name": "door4_file",
+      "ok": true
+    },
+    {
       "detail": "65 research_now candidates",
       "level": "soft",
       "name": "factor_research_now",
       "ok": true
     },
     {
-      "detail": "2749/2773 scored names carry momentum (99.1%, min 95.0%)",
+      "detail": "2747/2771 scored names carry momentum (99.1%, min 95.0%)",
       "level": "soft",
       "name": "momentum_coverage",
       "ok": true
@@ -97,7 +103,7 @@
       "ok": true
     },
     {
-      "detail": "156 reverse-DCF models built",
+      "detail": "202 reverse-DCF models built",
       "level": "soft",
       "name": "valuation_models",
       "ok": true
@@ -117,50 +123,50 @@
   ],
   "ok": true,
   "price_asof": "2026-12-24",
-  "run_id": "20261227T165839Z",
+  "run_id": "20261228T063545Z",
   "steps": [
     {
-      "duration_s": 2.6,
+      "duration_s": 2.3,
       "name": "fetch_macro_state",
       "returncode": 0
     },
     {
-      "duration_s": 3.5,
+      "duration_s": 2.7,
       "name": "score_reverse",
       "returncode": 0
     },
     {
-      "duration_s": 1.4,
+      "duration_s": 1.2,
       "name": "filter_tier1_hygiene",
       "returncode": 0
     },
     {
-      "duration_s": 33.3,
+      "duration_s": 41.0,
       "name": "build_daily_price_history",
       "returncode": 0
     },
     {
-      "duration_s": 0.7,
+      "duration_s": 0.5,
       "name": "build_stock_driver_flags",
       "returncode": 0
     },
     {
-      "duration_s": 0.9,
+      "duration_s": 0.7,
       "name": "build_momentum_state",
       "returncode": 0
     },
     {
-      "duration_s": 5.2,
+      "duration_s": 4.5,
       "name": "score_factors_dual_door",
       "returncode": 0
     },
     {
-      "duration_s": 150.5,
+      "duration_s": 13.7,
       "name": "fetch_analyst_targets",
       "returncode": 0
     },
     {
-      "duration_s": 1.3,
+      "duration_s": 1.1,
       "name": "build_valuation_models",
       "returncode": 0
     },
@@ -170,7 +176,7 @@
       "returncode": 0
     },
     {
-      "duration_s": 2.2,
+      "duration_s": 7.6,
       "name": "track_paper_portfolios",
       "returncode": 0
     }
