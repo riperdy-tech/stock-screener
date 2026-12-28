@@ -10,6 +10,7 @@
 // ─────────────────────────────────────────────────────────────────────────────
 
 import { Term } from '@/components/GlossaryTerm';
+import { DOOR_COLOR } from '@/lib/desk/doors';
 import { FAMILY } from '@/lib/desk/tone';
 import { A, Callout, ColourKey, DoorCard, GateReasons, Section, SubHeading } from './help-ui';
 import { PipelineDiagram } from './WorkflowDiagram';
@@ -84,7 +85,7 @@ export function KoreanHelpBody() {
                     </li>
                     <li>
                         <b>스크리너 — 애널리스트가 읽을 종목.</b> 제출 서류, 주가, 애널리스트 전망이 들어옵니다. 안전
-                        필터가 아무도 합리적으로 살 수 없는 종목을 제거하고, 세 개의 <Term term="door" /> — 컴파운더,
+                        필터가 아무도 합리적으로 살 수 없는 종목을 제거하고, 네 개의 <Term term="door" /> — 컴파운더,
                         밸류 갭, 추세 주도주 — 가 남은 종목을 채점하며, 가장 좋은 사례가 명단에 오르고, 등급이 이를
                         나눕니다. 역할은 애널리스트의 한정된 시간을 어디에 쓸지 정하는 것입니다.{' '}
                         <A href="#screen">퀀트 스크린</A>과 <A href="#bands">등급, 베토, 경고</A>를 참조하세요.
@@ -280,11 +281,11 @@ export function KoreanHelpBody() {
             </Section>
 
             {/* 스크린 */}
-            <Section id="screen" title="퀀트 스크린 — 세 개의 도어">
+            <Section id="screen" title="퀀트 스크린 — 네 개의 도어">
                 <p>
                     스크린은 모든 것을 하나의 점수로 섞지 않습니다. 기업은 뛰어나서, 잘못 가격이 매겨져서, 또는 강하고
                     꾸준한 상승 추세에 있어서 관심을 받을 수 있는데, 이를 하나의 숫자로 평균 내면 어느 쪽도 잘
-                    설명하지 못합니다. 그래서 <Term term="door" />가 세 개 있습니다. 종목은 하나만 통과하면 됩니다.
+                    설명하지 못합니다. 그래서 <Term term="door" />가 네 개 있습니다. 종목은 하나만 통과하면 됩니다.
                     스크린의 역할은 애널리스트가 무엇을 읽을지 정하는 것이어서, 애널리스트의 시간이 가치 없는 회사에
                     쓰이는 일이 없습니다.
                 </p>
@@ -304,6 +305,12 @@ export function KoreanHelpBody() {
                         다른 두 도어가 놓칠 강하고 꾸준한 상승 추세입니다. 예를 들어 섹터 전체의 붐이 그렇습니다. 추가로
                         최대 20자리, 업종 그룹당 최대 5자리입니다. 후보는 흑자여야 하고 어느 정도 규모가 있어야 하며,
                         애널리스트 전망이 하향되고 있으면 안 되고, 운 좋은 한 달이 아니라 꾸준히 올라 왔어야 합니다.
+                    </DoorCard>
+                    <DoorCard color={DOOR_COLOR.steady} title="Door 4 — Steady value(안정 가치)">
+                        섹터에 비해 저렴하고 강한 주가 모멘텀은 없으며, 마진이 정점이 아니고 매출이 감소세가 아닌
+                        기업입니다. 관찰 목록에 최대 50자리를 추가하며 Research now에는 넣지 않습니다. 업종당 최대
+                        3자리, 섹터당 최대 10자리입니다. AI 애널리스트가 최근 회피로 판정했거나 판정하지 못한 종목은
+                        자리를 내놓습니다.
                     </DoorCard>
                 </div>
                 <SubHeading>도어들이 경쟁하는 방식</SubHeading>

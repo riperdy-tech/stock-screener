@@ -10,6 +10,7 @@
 // ─────────────────────────────────────────────────────────────────────────────
 
 import { Term } from '@/components/GlossaryTerm';
+import { DOOR_COLOR } from '@/lib/desk/doors';
 import { FAMILY } from '@/lib/desk/tone';
 import { A, Callout, ColourKey, DoorCard, GateReasons, Section, SubHeading } from './help-ui';
 import { PipelineDiagram } from './WorkflowDiagram';
@@ -78,7 +79,7 @@ export function ChineseHelpBody() {
                     </li>
                     <li>
                         <b>篩選器 — 決定分析師讀什麼。</b>申報文件、股價與分析師預測進來。安全過濾器剔除沒人能合理買進
-                        的股票，三道<Term term="door" />——複利成長、價值落差、趨勢領頭——為剩下的股票評分，最好的案例
+                        的股票，四道<Term term="door" />——複利成長、價值落差、趨勢領頭、穩健價值——為剩下的股票評分，最好的案例
                         進入名單，再由等級加以分類。它的工作是決定分析師有限的時間要花在哪裡。請見
                         <A href="#screen">量化篩選</A>與<A href="#bands">等級、否決與警告</A>。
                     </li>
@@ -255,10 +256,10 @@ export function ChineseHelpBody() {
             </Section>
 
             {/* 篩選 */}
-            <Section id="screen" title="量化篩選 — 三道門">
+            <Section id="screen" title="量化篩選 — 四道門">
                 <p>
                     篩選不會把一切混成單一分數。一家公司可以因為出色、因為被錯誤定價，或因為處於強勁而穩定的上升趨勢而
-                    值得注意——把這些平均成一個數字，哪一種都描述不好。所以有三道<Term term="door" />。股票只需通過一道。
+                    值得注意——把這些平均成一個數字，哪一種都描述不好。所以有四道<Term term="door" />。股票只需通過一道。
                     篩選的工作是決定分析師讀什麼，讓分析師的時間不會花在從來不值得的公司上。
                 </p>
                 <div className="space-y-3">
@@ -274,6 +275,11 @@ export function ChineseHelpBody() {
                     <DoorCard color={FAMILY.momentum} title="第 3 道門 — Trend（趨勢・趨勢領頭股）">
                         前兩道門會漏掉的強勁而穩定的上升趨勢——例如整個類股的榮景。最多 20 個額外名額，每個產業群組最多 5
                         個。候選股必須有獲利、規模合理，分析師預測不能在下滑，而且必須是穩定地攀升，而不是靠某一個幸運的月份。
+                    </DoorCard>
+                    <DoorCard color={DOOR_COLOR.steady} title="第 4 道門 — Steady value（穩健價值股）">
+                        相對所屬類股便宜，股價沒有強勁動能；利潤率不在高峰，營收未衰退。在觀察清單上最多增加 50
+                        個額外名額，不會列入立即研究；每個產業最多 3 個、每個類股最多 10 個。AI
+                        分析師近期判定應避開或無法判定的股票會讓出名額。
                     </DoorCard>
                 </div>
                 <SubHeading>各道門如何競爭</SubHeading>

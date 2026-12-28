@@ -466,6 +466,123 @@ def split_door3_bands(
     return [t for t in ranked if t in rn_set], [t for t in ranked if t not in rn_set]
 
 
+def _load_door4_config(config_path: Optional[Path] = None) -> Dict[str, float]:
+    """Door 4 "cheap and steady" constants (docs/SPEC_door4_2026-12-28.md)."""
+    d4 = _load_sifter_config(config_path).get("door4", {})
+    return {
+        "DOOR4_SLOTS": int(d4.get("DOOR4_SLOTS", 50)),
+        "DOOR4_ENTER_VALUE_Z": float(d4.get("DOOR4_ENTER_VALUE_Z", 0.75)),
+        "DOOR4_KEEP_VALUE_Z": float(d4.get("DOOR4_KEEP_VALUE_Z", 0.5)),
+        "DOOR4_MOMENTUM_FLOOR": float(d4.get("DOOR4_MOMENTUM_FLOOR", -1.5)),
+        "DOOR4_PER_INDUSTRY": int(d4.get("DOOR4_PER_INDUSTRY", 3)),
+        "DOOR4_SECTOR_MAX": int(d4.get("DOOR4_SECTOR_MAX", 10)),
+        "DOOR4_SLOW_SHARE": float(d4.get("DOOR4_SLOW_SHARE", 0.34)),
+        "DOOR4_AVOID_DAYS": int(d4.get("DOOR4_AVOID_DAYS", 90)),
+        "DOOR4_FILE_MAX_AGE_DAYS": int(d4.get("DOOR4_FILE_MAX_AGE_DAYS", 21)),
+    }
+
+
+DOOR4_TAG = "DOOR_4_STEADY_VALUE"
+
+
+def _door4_time(raw: Any) -> Optional[datetime]:
+    """An ISO date or time as UTC; None when absent or unparseable."""
+    try:
+        t = datetime.fromisoformat(str(raw).replace("Z", "+00:00"))
+    except ValueError:
+        return None
+    return t if t.tzinfo else t.replace(tzinfo=timezone.utc)
+
+
+def read_door4_file(path: Path, now: datetime, max_age_days: float) -> Tuple[List[Dict[str, Any]], str, Optional[str]]:
+    """(candidates in order, "ok" | "stale" | "missing", asof). Only an "ok" file gives candidates."""
+    try:
+        raw = load_json(path)
+        names, asof = list(raw["names"]), raw.get("asof")
+        if not all(isinstance(c, dict) and c.get("ticker") for c in names):
+            return [], "missing", None
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        return [], "missing", None
+    at = _door4_time(asof)
+    if at is None or (now - at).total_seconds() > max_age_days * 86400:
+        return [], "stale", asof
+    return names, "ok", asof
+
+
+def select_door4(candidates: List[Dict[str, Any]], held: Set[str], verdicts: Dict[str, Any],
+                 profiles: Dict[str, Dict[str, Any]], cfg: Dict[str, float], now: datetime) -> Dict[str, Any]:
+    """Who sits in Door 4. `candidates`: the PC file's names in order; `held`: Door-4 names of the previous
+    published list; `verdicts`: the AI overlay's tickers; `profiles`: scored profiles, with `door4_out` set on
+    a name that cannot take a seat (vetoed, not nominated, already on the list through Doors 1 to 3).
+    Held names come first and are bound by the keep floors only; free seats go in the file's order under
+    the entry floor and the industry, sector and slow caps, which count the held seats too."""
+    slots = cfg["DOOR4_SLOTS"]
+    slow_max = int(slots * cfg["DOOR4_SLOW_SHARE"])
+    retained: List[str] = []
+    new: List[str] = []
+    skipped: Dict[str, int] = {}
+    industries: Dict[Any, int] = {}
+    sectors: Dict[Any, int] = {}
+    slow_seats = 0
+
+    def barred(t: str, value_floor: float) -> Optional[str]:
+        p = profiles.get(t)
+        if p is None:
+            return "not_scored"
+        if p.get("door4_out"):
+            return p["door4_out"]
+        v = verdicts.get(t) or {}
+        if v.get("verdict") in ("AVOID", "NO_CALL"):
+            at = _door4_time(v.get("date"))
+            # an undated verdict cannot be shown to be old, so it counts as recent
+            if at is None or (now - at).total_seconds() < cfg["DOOR4_AVOID_DAYS"] * 86400:
+                return "recent_avoid_or_no_call"
+        value, momentum = p.get("z_value"), p.get("z_momentum")
+        if value is None or value < value_floor:
+            return "value_below_floor"
+        if momentum is not None and momentum < cfg["DOOR4_MOMENTUM_FLOOR"]:
+            return "momentum_below_floor"
+        return None
+
+    def seat(t: str, into: List[str]) -> None:
+        nonlocal slow_seats
+        p = profiles[t]
+        into.append(t)
+        industries[p.get("industry")] = industries.get(p.get("industry"), 0) + 1
+        sectors[p.get("sector")] = sectors.get(p.get("sector"), 0) + 1
+        slow_seats += "falling_knife" in (p.get("fct_flags") or [])
+
+    order = list(dict.fromkeys(c["ticker"] for c in candidates))
+    position = {t: i for i, t in enumerate(order)}
+    for t in sorted(held, key=lambda t: (position.get(t, len(position)), t)):
+        why = barred(t, cfg["DOOR4_KEEP_VALUE_Z"]) or ("no_free_seat" if len(retained) >= slots else None)
+        if why:
+            skipped[why] = skipped.get(why, 0) + 1
+        else:
+            seat(t, retained)
+
+    for t in order:
+        if t in held:
+            continue
+        why = barred(t, cfg["DOOR4_ENTER_VALUE_Z"])
+        if not why:
+            p = profiles[t]
+            if len(retained) + len(new) >= slots:
+                why = "no_free_seat"
+            elif industries.get(p.get("industry"), 0) >= cfg["DOOR4_PER_INDUSTRY"]:
+                why = "industry_cap"
+            elif sectors.get(p.get("sector"), 0) >= cfg["DOOR4_SECTOR_MAX"]:
+                why = "sector_cap"
+            elif "falling_knife" in (p.get("fct_flags") or []) and slow_seats >= slow_max:
+                why = "slow_cap"
+        if why:
+            skipped[why] = skipped.get(why, 0) + 1
+        else:
+            seat(t, new)
+
+    return {"names": retained + new, "retained": retained, "new": new, "skipped": skipped}
+
+
 def _load_veto_switches(config_path: Optional[Path] = None) -> Dict[str, bool]:
     cfg = _load_sifter_config(config_path)
     sw = cfg.get("veto_switches", {})
@@ -1530,6 +1647,7 @@ def main():
         prev_book = set()
         prev_door3: Set[str] = set()
         prev_door3_rn: Set[str] = set()
+        prev_door4: Set[str] = set()
         prev_floor_fills: Set[str] = set()
     else:
         has_previous = True
@@ -1542,6 +1660,7 @@ def main():
                       if "DOOR_3_TREND_LEADER" in (d.get("fct_nominated_doors") or [])}
         # WO_DS3 item 2: the Door-3 names that held a research_now slot, for split_door3_bands.
         prev_door3_rn = {t for t in prev_door3 if prev_tickers[t].get("fct_band") == "research_now"}
+        prev_door4 = {t for t, d in prev_tickers.items() if DOOR4_TAG in (d.get("fct_nominated_doors") or [])}
         # WO_DS3 item 4: the previous list's sector-floor fills, for core_slot_key.
         prev_floor_fills = previous_floor_fills(prev_tickers)
 
@@ -2707,7 +2826,8 @@ def main():
 
     # P3.5: Band Hysteresis — Door 1/2 only.
     rn_set, wl_set = apply_band_hysteresis(
-        all_ranked, rank_by_ticker, prev_rn, prev_book, rn_buffer_rank, book_buffer_rank,
+        # A Door-4 seat is not a place in the book that Door 1/2 hysteresis may hold on to.
+        all_ranked, rank_by_ticker, prev_rn, prev_book - prev_door4, rn_buffer_rank, book_buffer_rank,
     )
     # A name annotated as not nominated keeps its rank but takes no band, whatever its rank or its
     # previous band (hysteresis would otherwise hold it in the book).
@@ -2725,6 +2845,25 @@ def main():
     rn_set |= set(door3_rn_names)
     wl_set |= set(door3_wl_names)
     wl_set -= rn_set
+
+    # Door 4 "cheap and steady" (docs/SPEC_door4_2026-12-28.md): after Doors 1 to 3 are final, watchlist only,
+    # on top. It never moves a rank, a research_now name or another door's watchlist name.
+    now = datetime.now(timezone.utc)
+    door4_cfg = _load_door4_config(sifter_cfg_path)
+    door4_candidates, door4_file_status, door4_file_asof = read_door4_file(
+        DATA / "door4_candidates.json", now, door4_cfg["DOOR4_FILE_MAX_AGE_DAYS"])
+    door4_verdicts = (load_json(DATA / "gemini_c_overlay.json", {}) or {}).get("tickers", {})
+    door4_profiles = {}
+    for t, p in scored_profiles.items():
+        out = ("vetoed" if t in vetoes else "not_nominated" if t in not_nominated
+               else "on_list" if t in rn_set or t in wl_set else None)
+        door4_profiles[t] = {**p, "door4_out": out}
+    door4 = select_door4(door4_candidates, prev_door4, door4_verdicts, door4_profiles, door4_cfg, now)
+    for t in door4["names"]:
+        p = scored_profiles[t]
+        p["nominated_doors"] = [DOOR4_TAG] + (["HYSTERESIS_RETAINED"] if t in door4["retained"] else [])
+        all_nominated_map[t] = p
+    wl_set |= set(door4["names"])
 
     book_set = rn_set | wl_set
 
@@ -2752,6 +2891,13 @@ def main():
     summary["hysteresis_rn_buffer_rank"] = rn_buffer_rank
     summary["hysteresis_book_buffer_rank"] = book_buffer_rank
     summary["band_transitions"] = band_transitions
+    summary["door4_count"] = len(door4["names"])
+    summary["door4_names"] = door4["names"]
+    summary["door4_retained"] = door4["retained"]
+    summary["door4_new"] = door4["new"]
+    summary["door4_file_status"] = door4_file_status
+    summary["door4_file_asof"] = door4_file_asof
+    summary["door4_skipped"] = door4["skipped"]
     summary["nominated_count"] = len(nominated_pool)
     summary["nominated_tickers"] = nominated_pool
     summary["profiles"] = {t: all_nominated_map[t] for t in nominated_pool}
@@ -2840,6 +2986,9 @@ def main():
         "momentum_coverage": momentum_coverage,
         "z_method": z_method_chosen,
         "door2_momentum_floor": door2_momentum_floor,
+        # Door 4's input file, read by run_chain.py's soft invariant.
+        "door4_file_status": door4_file_status,
+        "door4_file_asof": door4_file_asof,
         "scored_count": eligible_count,
         "hysteresis": hysteresis_status,
         "hysteresis_retained": retained_by_hysteresis,
@@ -2860,6 +3009,8 @@ def main():
     print(f"  - Door 2 (Value Gaps):  {d2_count} picks")
     print(f"  - Double-Door Champions: {overlap_count} picks")
     print(f"  - Door 3 (Trend Leaders): {len(door3_final)} picks ({len(door3_rn_names)} research_now) | eligible {len(door3_candidates)}")
+    print(f"  - Door 4 (Steady Value): {len(door4['names'])} picks ({len(door4['retained'])} held, "
+          f"{len(door4['new'])} new) | file {door4_file_status}")
     print(f"  - Priority Queue: {len(rn_set)} research_now | {len(wl_set)} watchlist")
     print(f"Saved Dual-Door scores to: {OUT_JSON}")
     print(f"Saved compatible factor_scores to: {FACTOR_SCORES_COMPAT_JSON}")

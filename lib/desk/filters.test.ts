@@ -72,3 +72,10 @@ test('URL: legacy opus= is read as ai, ai wins when both, junk ignored, and the 
     assert.equal(p.get('ai'), 'BUY');
     assert.equal(p.has('opus'), false);
 });
+
+test('steady value door: filter, URL, and it comes after every other door', () => {
+    const d = (ticker: string, ...doors: string[]) => ({ ticker, fct: { fct_nominated_doors: doors } }) as unknown as DeskRow;
+    const list = [d('AAA', 'DOOR_4_STEADY_VALUE'), d('BBB', 'DOOR_4_STEADY_VALUE', 'HYSTERESIS_RETAINED'), d('CCC', 'DOOR_3_TREND_LEADER')];
+    assert.deepEqual(applyDeskFilters(list, f({ door: 'steady' })).map((r) => r.ticker), ['AAA', 'BBB']);
+    assert.equal(parseDeskUrl(new URLSearchParams('door=steady')).filters.door, 'steady');
+});

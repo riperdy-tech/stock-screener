@@ -43,9 +43,9 @@ const STEPS: Step[] = [
         id: 'screen',
         title: { en: 'Screener', ko: '스크리너', zh: '篩選器' },
         desc: {
-            en: <>Safety filters, then three <Term term="door">doors</Term> — compounder, value gap, trend leader — each <Term term="sector-neutral" />. The better door competes, a <Term term="champion" /> gets a small bonus, and <Term term="hysteresis" /> keeps the list steady. Bands sort the result.</>,
-            ko: <>안전 필터를 거친 뒤 세 개의 <Term term="door" /> — 컴파운더, 밸류 갭, 추세 주도주 — 가 각각 <Term term="sector-neutral" />로 채점합니다. 더 좋은 도어로 경쟁하고, <Term term="champion" />은 작은 가산점을 받으며, <Term term="hysteresis" />가 명단을 안정시킵니다. 결과는 등급으로 나뉩니다.</>,
-            zh: <>先經過安全過濾，再由三道<Term term="door" />——複利成長、價值落差、趨勢領頭——各自以<Term term="sector-neutral" />方式評分。以較好的門來競爭，<Term term="champion" />得到小加分，<Term term="hysteresis" />讓名單保持穩定。結果依等級分類。</>,
+            en: <>Safety filters, then four <Term term="door">doors</Term> — compounder, value gap, trend leader, steady value — each <Term term="sector-neutral" />. The better door competes, a <Term term="champion" /> gets a small bonus, and <Term term="hysteresis" /> keeps the list steady. Bands sort the result.</>,
+            ko: <>안전 필터를 거친 뒤 네 개의 <Term term="door" /> — 컴파운더, 밸류 갭, 추세 주도주, 안정 가치 — 가 각각 <Term term="sector-neutral" />로 채점합니다. 더 좋은 도어로 경쟁하고, <Term term="champion" />은 작은 가산점을 받으며, <Term term="hysteresis" />가 명단을 안정시킵니다. 결과는 등급으로 나뉩니다.</>,
+            zh: <>先經過安全過濾，再由四道<Term term="door" />——複利成長、價值落差、趨勢領頭、穩健價值——各自以<Term term="sector-neutral" />方式評分。以較好的門來競爭，<Term term="champion" />得到小加分，<Term term="hysteresis" />讓名單保持穩定。結果依等級分類。</>,
         },
         output: { en: 'the list · bands · ranks', ko: '명단 · 등급 · 순위', zh: '名單 · 等級 · 排名' },
     },

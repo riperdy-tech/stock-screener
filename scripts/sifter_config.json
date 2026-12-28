@@ -25,6 +25,18 @@
     "DOOR3_JUMP_RULE_MIN_RETURN": 0.50,
     "_note_jump_rule_min_return": "R1 (orchestrator refinement 2026-09-24) — the jump rule applies only when 12-1 >= 0.50 (a small total gain makes any single month look dominant — NVDA at +18% was excluded with jump_share 0.795)."
   },
+  "door4": {
+    "_note": "Door 4 'cheap and steady' (docs/SPEC_door4_2026-12-28.md, operator 2026-12-28): up to 50 watchlist seats on top of Doors 1 to 3 for names cheap for their sector without price momentum, in the order of public/data/door4_candidates.json (written weekly on the PC).",
+    "DOOR4_SLOTS": 50,
+    "DOOR4_ENTER_VALUE_Z": 0.75,
+    "DOOR4_KEEP_VALUE_Z": 0.5,
+    "DOOR4_MOMENTUM_FLOOR": -1.5,
+    "DOOR4_PER_INDUSTRY": 3,
+    "DOOR4_SECTOR_MAX": 10,
+    "DOOR4_SLOW_SHARE": 0.34,
+    "DOOR4_AVOID_DAYS": 90,
+    "DOOR4_FILE_MAX_AGE_DAYS": 21
+  },
   "mid_cycle_window": {
     "_note": "Window by cluster from measured 10-year owner-cash-flow margin swing |3y mean - 10y mean| vs all-cluster median 0.041. 8 years ONLY for commodity-driven clusters above median: energy_upstream (0.061), energy_services (0.085), energy_midstream_refining (0.054), mat_metals_mining (0.068). NOT freight (0.036), chemicals (0.032), construction materials (0.020).",
     "default_years": 3,

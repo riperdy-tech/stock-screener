@@ -11,7 +11,7 @@ import { aiVerdict } from './aiVerdict';
 export type VerdictWord = 'undervalued' | 'fair' | 'overvalued' | 'not_usable' | 'blocked' | 'awaiting';
 
 export const VERDICT_WORDS: VerdictWord[] = ['undervalued', 'fair', 'overvalued', 'not_usable', 'blocked', 'awaiting'];
-export const DOOR_FILTERS: DoorKind[] = ['compounder', 'value_gap', 'double', 'trend', 'held_over'];
+export const DOOR_FILTERS: DoorKind[] = ['compounder', 'value_gap', 'double', 'trend', 'steady', 'held_over'];
 /** The verdicts the AI filter offers; a name with neither a Gemini nor a Claude verdict matches none of them. */
 export const AI_FILTERS: OpusVerdictCode[] = ['BUY', 'WATCH', 'AVOID', 'NO_CALL'];
 

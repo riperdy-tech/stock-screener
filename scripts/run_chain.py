@@ -306,6 +306,10 @@ def main():
         add_invariant(invariants, "discount_rate_source", "soft",
                       discount_rate_source == "anchor",
                       f"discount_rate_source={discount_rate_source}")
+        # Door 4's candidate file is written weekly on the PC; a missing or old one only stops new seats.
+        door4_status = factor.get("door4_file_status")
+        add_invariant(invariants, "door4_file", "soft", door4_status == "ok",
+                      f"door4_file_status={door4_status} (asof={factor.get('door4_file_asof')})")
         research_now = factor.get("band_counts", {}).get("research_now", 0)
         add_invariant(invariants, "factor_research_now", "soft", research_now >= 10,
                       f"{research_now} research_now candidates")

@@ -21,7 +21,7 @@ export const REPORT_FIELDS: Record<string, Record<string, Where>> = {
         // bookkeeping and the arithmetic's raw amounts: in the raw report
         authority: 'raw', screener_commit: 'raw', in_code_book: 'raw', qwen_book: 'raw', family: 'raw', equity_value: 'raw',
         filed_shares: 'raw', market_cap_at_publish: 'raw', seed_base: 'raw', value_per_filed_share: 'raw',
-        chance_above_price: 'shown', share_worth_nothing: 'shown', price_at_buy_chance: 'raw',
+        chance_above_price: 'shown', share_worth_nothing: 'shown', price_at_buy_chance: 'raw', share_jump: 'raw',
         verdict_depends_on_rate: 'shown', rate_band_verdicts: 'raw', reading: 'raw', retry: 'raw',
     },
     claim: { claim: 'shown', support: 'shown', quotes: 'shown', basis: 'shown', facts: 'shown' },
@@ -34,7 +34,7 @@ export const REPORT_FIELDS: Record<string, Record<string, Where>> = {
         situation: 'shown', inputs: 'shown', ranges: 'shown', reasons: 'shown', risks: 'shown', confidence: 'shown', flags: 'shown',
         adjustments: 'shown', real_estate: 'shown', values: 'shown', scenarios: 'shown', diagnostics: 'shown', prior_read_claims: 'shown',
         news: 'shown', value_at_old_defaults: 'shown',
-        route: 'raw', old_defaults_inputs: 'raw', rate: 'raw', rate_band: 'raw', debt: 'raw', tax_path: 'raw',
+        route: 'raw', old_defaults_inputs: 'raw', rate: 'raw', rate_band: 'raw', debt: 'raw', tax_path: 'raw', new_shares: 'raw',
     },
     diagnostics: { tv_share: 'shown', equity_value: 'raw', seam_ratio: 'raw', da_rule: 'raw', depreciation_kept_rate: 'raw', wedge_rate_5: 'raw', implied_pb: 'raw' },
     news_read: { in_value: 'shown', rows: 'shown', rows_left_out: 'shown', evidence_file: 'raw', text_from: 'raw', warnings: 'raw' },

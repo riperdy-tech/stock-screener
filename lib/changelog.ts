@@ -2,7 +2,7 @@
 // version button (left of the "?" help button in the Cockpit). Newest first.
 // Keep this in sync with the root CHANGELOG.md.
 
-export const APP_VERSION = '0.4.0';
+export const APP_VERSION = '0.5.0';
 
 export interface ChangelogEntry {
     version: string;
@@ -12,6 +12,16 @@ export interface ChangelogEntry {
 }
 
 export const CHANGELOG: ChangelogEntry[] = [
+    {
+        version: '0.5.0',
+        date: '2026-12-28',
+        title: 'A fourth door: Steady value',
+        changes: [
+            'A fourth door, Steady value, lists stocks that are cheap for their sector without strong price momentum, with margins not at a peak and sales not in decline.',
+            'It adds up to 50 names to the watchlist, on top of the other three doors. Research now and the other doors do not change.',
+            'Why: the screen leaned towards stocks already rising, so many cheap, steady companies had no way onto the list.',
+        ],
+    },
     {
         version: '0.4.0',
         date: '2026-10-05',

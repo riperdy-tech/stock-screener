@@ -570,9 +570,9 @@ export const GLOSSARY: Record<string, TermDef> = {
     door: {
         term: 'Door',
         category: 'bands',
-        plain: 'One of three ways a stock can earn a place on the shortlist.',
+        plain: 'One of four ways a stock can earn a place on the shortlist.',
         definition:
-            'The screen does not blend everything into one score. A company can earn attention by being excellent, by being mispriced, or by being in a strong steady uptrend — so there are three doors. Door 1, the compounder door, rewards quality, momentum and rising analyst forecasts. Door 2, the value-gap door, rewards cheapness and a price that asks for less growth than the company has delivered. Door 3, the trend-leader door, adds up to 20 extra places for strong, steady uptrends. A stock needs to clear only one door.',
+            'The screen does not blend everything into one score. A company can earn attention by being excellent, by being mispriced, or by being in a strong steady uptrend — so there are four doors. Door 1, the compounder door, rewards quality, momentum and rising analyst forecasts. Door 2, the value-gap door, rewards cheapness and a price that asks for less growth than the company has delivered. Door 3, the trend-leader door, adds up to 20 extra places for strong, steady uptrends. Door 4, the steady-value door, adds up to 50 watchlist places for stocks that are cheap for their sector without strong price momentum, with margins not at a peak and sales not in decline. A stock needs to clear only one door.',
         related: ['champion', 'sector-quota', 'hysteresis'],
     },
     champion: {
@@ -799,7 +799,7 @@ export const GLOSSARY: Record<string, TermDef> = {
         category: 'data',
         plain: 'The ordered chain of steps from raw data to a graded record.',
         definition:
-            'The end-to-end chain: the macro backdrop → the screener (safety filters, three doors, bands) → the AI analyst → the gate → the daily follow-up (being rebuilt, not running) → grading and the paper books. The analyst step is the AI analyst reading filings; the gate belonged to the earlier verdict analyst, which is stopped. Each step hands the next only a data file. The scoring part runs in a fixed order with integrity checks, so stale or partial data cannot quietly corrupt the list.',
+            'The end-to-end chain: the macro backdrop → the screener (safety filters, four doors, bands) → the AI analyst → the gate → the daily follow-up (being rebuilt, not running) → grading and the paper books. The analyst step is the AI analyst reading filings; the gate belonged to the earlier verdict analyst, which is stopped. Each step hands the next only a data file. The scoring part runs in a fixed order with integrity checks, so stale or partial data cannot quietly corrupt the list.',
         related: ['github-actions', 'reverse-engine'],
     },
     'reverse-engine': {

@@ -3,6 +3,19 @@
 User-facing changes are mirrored in the header version button (Cockpit), sourced
 from `lib/changelog.ts` — keep the two in sync.
 
+## [0.5.0] — 2026-12-28
+
+### A fourth door: Steady value
+
+**What:** a fourth door onto the list.
+
+- **Steady value** lists stocks that are cheap for their sector without strong
+  price momentum, with margins not at a peak and sales not in decline.
+- It adds up to 50 names to the watchlist, on top of the other three doors.
+  Research now and the other doors do not change.
+- **Why:** the screen leaned towards stocks already rising, so many cheap, steady
+  companies had no way onto the list.
+
 ## [0.4.0] — 2026-10-05
 
 ### A new light Desk, a Track record page and a Macro page

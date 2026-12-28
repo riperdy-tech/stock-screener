@@ -9,6 +9,7 @@
 // ─────────────────────────────────────────────────────────────────────────────
 
 import { Term } from '@/components/GlossaryTerm';
+import { DOOR_COLOR } from '@/lib/desk/doors';
 import { FAMILY } from '@/lib/desk/tone';
 import { A, Callout, ColourKey, DoorCard, GateReasons, Section, SubHeading } from './help-ui';
 import { PipelineDiagram } from './WorkflowDiagram';
@@ -83,8 +84,8 @@ export function EnglishHelpBody() {
                     </li>
                     <li>
                         <b>Screener — what the analyst reads.</b> Filings, prices and analyst forecasts come in. Safety
-                        filters remove stocks nobody could sensibly buy, three <Term term="door">doors</Term> — compounder, value
-                        gap and trend leader — score what is left, the best cases make the list, and bands sort it. Its
+                        filters remove stocks nobody could sensibly buy, four <Term term="door">doors</Term> — compounder, value
+                        gap, trend leader and steady value — score what is left, the best cases make the list, and bands sort it. Its
                         job is to decide where the analyst&apos;s limited time goes. See{' '}
                         <A href="#screen">The quant screen</A> and <A href="#bands">Bands, vetoes &amp; warnings</A>.
                     </li>
@@ -279,11 +280,11 @@ export function EnglishHelpBody() {
             </Section>
 
             {/* Screen */}
-            <Section id="screen" title="The quant screen — three doors">
+            <Section id="screen" title="The quant screen — four doors">
                 <p>
                     The screen does not blend everything into one score. A company can deserve attention by being
                     excellent, by being mispriced, or by being in a strong, steady uptrend — and averaging those into one
-                    number describes none of them well. So there are three <Term term="door">doors</Term>. A stock needs to clear
+                    number describes none of them well. So there are four <Term term="door">doors</Term>. A stock needs to clear
                     only one. The screen&apos;s job is to decide what the analyst reads, so the analyst&apos;s time is
                     never spent on a company that was never worth it.
                 </p>
@@ -303,6 +304,11 @@ export function EnglishHelpBody() {
                         20 extra places, with at most 5 per industry group. A candidate must be profitable and reasonably
                         large, must not have falling analyst forecasts, and must have climbed steadily rather than in one
                         lucky month.
+                    </DoorCard>
+                    <DoorCard color={DOOR_COLOR.steady} title="Door 4 — Steady value">
+                        Cheap for its sector, without strong price momentum; margins not at a peak, sales not in decline.
+                        Up to 50 extra places on the watchlist, never in Research now, with at most 3 per industry and 10
+                        per sector. A name the AI analyst recently marked avoid or could not call gives up its place.
                     </DoorCard>
                 </div>
                 <SubHeading>How the doors compete</SubHeading>

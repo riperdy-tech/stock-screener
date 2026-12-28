@@ -6,6 +6,7 @@
 //   else DOOR_1_COMPOUNDER -> Compounder
 //   else DOOR_2_VALUE_GAP  -> Value gap
 //   else DOOR_3_TREND_LEADER -> Trend leader
+//   else DOOR_4_STEADY_VALUE -> Steady value
 // A name whose only door is HYSTERESIS_RETAINED shows `held over` and has no door colour.
 // GLOBAL_WILDCARD is how a place was won, not a door, and never decides the label.
 
@@ -13,11 +14,11 @@ import type { TRANSLATIONS } from '@/lib/i18n';
 
 type Key = keyof typeof TRANSLATIONS['en'];
 
-export type Door = 'double' | 'compounder' | 'value_gap' | 'trend';
+export type Door = 'double' | 'compounder' | 'value_gap' | 'trend' | 'steady';
 export type DoorKind = Door | 'held_over';
 
 /** Doors in the order the funnel's step 3 draws them. */
-export const DOORS: Door[] = ['compounder', 'value_gap', 'double', 'trend'];
+export const DOORS: Door[] = ['compounder', 'value_gap', 'double', 'trend', 'steady'];
 
 export function doorOf(doors: string[] | null | undefined): DoorKind | null {
     const d = doors ?? [];
@@ -25,6 +26,7 @@ export function doorOf(doors: string[] | null | undefined): DoorKind | null {
     if (d.includes('DOOR_1_COMPOUNDER')) return 'compounder';
     if (d.includes('DOOR_2_VALUE_GAP')) return 'value_gap';
     if (d.includes('DOOR_3_TREND_LEADER')) return 'trend';
+    if (d.includes('DOOR_4_STEADY_VALUE')) return 'steady';
     if (d.includes('HYSTERESIS_RETAINED')) return 'held_over';
     return null;
 }
@@ -34,6 +36,7 @@ export const DOOR_LABEL_KEY: Record<DoorKind, Key> = {
     value_gap: 'doorValueGap',
     double: 'doorDouble',
     trend: 'doorTrend',
+    steady: 'doorSteady',
     held_over: 'doorHeldOver',
 };
 
@@ -43,11 +46,12 @@ export const DOOR_COLOR: Record<Door, string> = {
     value_gap: '#149c82',
     double: '#374151',
     trend: '#fb9dbb',
+    steady: '#d9972b',
 };
 
 /** How many of `rows` fall in each door under the precedence rule; names with no door are not counted. */
 export function countDoors(rows: { fct: { fct_nominated_doors?: string[] | null } }[]): Record<Door, number> {
-    const out: Record<Door, number> = { compounder: 0, value_gap: 0, double: 0, trend: 0 };
+    const out: Record<Door, number> = { compounder: 0, value_gap: 0, double: 0, trend: 0, steady: 0 };
     for (const r of rows) {
         const k = doorOf(r.fct.fct_nominated_doors);
         if (k && k !== 'held_over') out[k] += 1;

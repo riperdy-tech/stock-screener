@@ -257,6 +257,7 @@ export function plainWords(t: T, r: DeskRow): string {
         }
         case 'double': return t('pwDouble');
         case 'trend': return t('pwTrend');
+        case 'steady': return t('pwSteady');
         case 'held_over': return t('pwHeldOver');
         default: return DASH;
     }
@@ -271,10 +272,10 @@ function Step3({ c, rows }: { c: FunnelCounts; rows: DeskRow[] }) {
     const shown = useMemo(() => listRows(rows, door), [rows, door]);
     const max = Math.max(...DOORS.map((d) => doors[d]), 0);
     const barLabel: Record<Door, string> = {
-        compounder: t('doorBarCompounder'), value_gap: t('doorBarValue'), double: t('doorBarDouble'), trend: t('doorBarTrend'),
+        compounder: t('doorBarCompounder'), value_gap: t('doorBarValue'), double: t('doorBarDouble'), trend: t('doorBarTrend'), steady: t('doorBarSteady'),
     };
     const chips: [Door | 'all', string][] = [
-        ['all', fill(t('d3All'), { n: list.length })], ['compounder', t('d3Door1')], ['value_gap', t('d3Door2')], ['double', t('d3Double')], ['trend', t('d3Door3')],
+        ['all', fill(t('d3All'), { n: list.length })], ['compounder', t('d3Door1')], ['value_gap', t('d3Door2')], ['double', t('d3Double')], ['trend', t('d3Door3')], ['steady', t('d3Door4')],
     ];
     return (
         <>

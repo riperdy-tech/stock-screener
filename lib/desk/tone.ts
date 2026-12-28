@@ -179,7 +179,7 @@ export function gateReasonsText(reasons?: string[] | null): string {
 /**
  * Why the screen put a stock on the list, in one or two plain words. The compounder door reads as
  * "Quality", the value-gap door as "Value", the trend-leader door as "Trend"; a champion is both of
- * the first two. Wildcard and held-over are how a place was won, not why — they are explained on the
+ * the first two; the steady-value door reads as "Steady value". Wildcard and held-over are how a place was won, not why — they are explained on the
  * stock page only. Null when the stock was not nominated.
  */
 export type Family = 'quality' | 'value' | 'momentum';
@@ -191,6 +191,7 @@ export function whyListed(doors: string[] | null | undefined): { label: string; 
     if (champ || d.includes('DOOR_1_COMPOUNDER')) parts.push(['Quality', 'a high-quality business with rising price and forecasts', 'quality']);
     if (champ || d.includes('DOOR_2_VALUE_GAP')) parts.push(['Value', 'cheap against the growth it has already delivered', 'value']);
     if (d.includes('DOOR_3_TREND_LEADER')) parts.push(['Trend', 'a strong, steady, profitable uptrend', 'momentum']);
+    if (d.includes('DOOR_4_STEADY_VALUE')) parts.push(['Steady value', 'cheap for its sector, without strong price momentum', 'value']);
     if (parts.length === 0) {
         return d.includes('HYSTERESIS_RETAINED')
             ? { label: 'Held over', help: 'already on the list; its rank slipped, but not far enough to drop it', parts: [] }
