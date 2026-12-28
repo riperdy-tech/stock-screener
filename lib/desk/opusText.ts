@@ -4,17 +4,14 @@
 import type { OpusVerdict } from '@/lib/data-service';
 import type { TRANSLATIONS } from '@/lib/i18n';
 import { fill } from './text';
-import { TONE_COLORS } from './tone';
 
 type Key = keyof typeof TRANSLATIONS['en'];
 type T = (k: Key) => string;
 
 const DASH = '—';
 
+/** What the code's rule said before the review, in words (OpusPanel). The label a page shows is `valueLabel`. */
 export const OPUS_VERDICT_KEY = { BUY: 'pgOpusBuy', WATCH: 'pgOpusWatch', AVOID: 'pgOpusAvoid', NO_CALL: 'pgOpusNoCall' } as const;
-export const OPUS_VERDICT_COLOR: Record<keyof typeof OPUS_VERDICT_KEY, string> = {
-    BUY: TONE_COLORS.POS, WATCH: TONE_COLORS.WARN, AVOID: TONE_COLORS.NEG, NO_CALL: TONE_COLORS.MUTED,
-};
 
 const has = <M extends object>(m: M, k: string | null | undefined): k is Extract<keyof M, string> =>
     k != null && Object.prototype.hasOwnProperty.call(m, k);
@@ -96,9 +93,5 @@ export function opusMarketView(t: T, s: string): [string, string][] | null {
     return [[label(m[1]), m[2]], [label(m[3]), m[4].trim()]];
 }
 
-/** The verdict chip's word and colour; an unknown verdict shows raw and muted. */
-export function opusChip(t: T, o: Pick<OpusVerdict, 'verdict'>): { text: string; color: string } {
-    return has(OPUS_VERDICT_KEY, o.verdict)
-        ? { text: t(OPUS_VERDICT_KEY[o.verdict]), color: OPUS_VERDICT_COLOR[o.verdict] }
-        : { text: String(o.verdict ?? DASH), color: TONE_COLORS.MUTED };
-}
+/** True when a stored text uses the words the site showed before 2026-12-28 (BUY, WATCH, AVOID). */
+export const oldWords = (s: string): boolean => /\b(BUY|WATCH|AVOID)\b/.test(s);

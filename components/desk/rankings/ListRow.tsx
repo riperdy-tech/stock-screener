@@ -1,26 +1,25 @@
 'use client';
 
-// One list row of the Desk (research-now and watchlist): company, price, the AI verdict with its source letter, our
-// value and its upside, the analysts' target and its upside, the door, the screen score (percentile). Our value is the value of the source that gave
-// the verdict (lib/desk/yardstick.ts); a no-call row says "no call" only, its reason is on the stock page. The row
+// One list row of the Desk (research-now and watchlist): company, price, the label (how our value
+// compares with the price), our value and its upside, the analysts' target and its upside, the door, the screen score (percentile). Our value is the value of the source that gave
+// the verdict (lib/desk/yardstick.ts); a name without a value says "Not valued" only, its reason is on the stock page. The row
 // opens the stock page. Below 640px it is a card that wraps instead of scrolling sideways.
 
 import React from 'react';
 import Link from 'next/link';
 import { useLanguage } from '@/components/LanguageContext';
 import type { AnalystTargetsPayload } from '@/lib/data-service';
-import { aiVerdict } from '@/lib/desk/aiVerdict';
 import { doorOf } from '@/lib/desk/doors';
 import { opusMoney } from '@/lib/desk/opusText';
 import type { DeskRow } from '@/lib/desk/rankings';
 import { livePrice, signedPct } from '@/lib/desk/rowText';
 import { TONE_COLORS } from '@/lib/desk/tone';
 import { useStockHref } from '@/lib/desk/useStockHref';
-import { analystTarget, ourValue, upside } from '@/lib/desk/yardstick';
-import { AiChip, DoorMark } from './DeskParts';
+import { analystTarget, ourValue, upside, valueLabel } from '@/lib/desk/yardstick';
+import { DoorMark, LabelChip } from './DeskParts';
 
 const DASH = '—';
-const GRID = 'grid items-center gap-x-3 grid-cols-[minmax(0,1.5fr)_64px_96px_minmax(0,1fr)_minmax(0,1fr)_44px_14px] lg:grid-cols-[minmax(0,1.6fr)_76px_104px_minmax(0,1fr)_minmax(0,1fr)_130px_44px_14px]';
+const GRID = 'grid items-center gap-x-3 grid-cols-[minmax(0,1.5fr)_64px_108px_minmax(0,1fr)_minmax(0,1fr)_44px_14px] lg:grid-cols-[minmax(0,1.6fr)_76px_112px_minmax(0,1fr)_minmax(0,1fr)_130px_44px_14px]';
 
 /** Whole units from 100 up, cents below; a dollar sign only for US dollars. */
 const money = (v: number, cur: string | null) => opusMoney(v, cur, v >= 100 ? 0 : 2);
@@ -84,13 +83,13 @@ export function ListRow({ r, sources }: { r: DeskRow; sources: TargetSources }) 
     const { t } = useLanguage();
     const stockLink = useStockHref();
     const c = cells(r, sources);
-    const ai = aiVerdict(r);
+    const label = valueLabel(r, livePrice(r))?.label;
     const door = doorOf(r.fct.fct_nominated_doors);
     const name = r.info?.name;
     const price = c.price != null ? `$${c.price.toFixed(2)}` : DASH;
     const pct = r.fct.fct_percentile;
     const score = pct == null ? DASH : pct.toFixed(0);
-    const chip = ai ? <span className="whitespace-nowrap"><AiChip a={ai} /></span> : <span className="font-mono text-[11px] text-off">{DASH}</span>;
+    const chip = label ? <span><LabelChip label={label} /></span> : <span className="font-mono text-[11px] text-off">{DASH}</span>;
     return (
         <Link href={stockLink(r.ticker)} className="block border-b border-rule-10 py-2 hover:bg-hover">
             <div className={`hidden sm:grid ${GRID}`}>

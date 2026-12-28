@@ -2,7 +2,7 @@
 // version button (left of the "?" help button in the Cockpit). Newest first.
 // Keep this in sync with the root CHANGELOG.md.
 
-export const APP_VERSION = '0.5.1';
+export const APP_VERSION = '0.5.2';
 
 export interface ChangelogEntry {
     version: string;
@@ -12,6 +12,17 @@ export interface ChangelogEntry {
 }
 
 export const CHANGELOG: ChangelogEntry[] = [
+    {
+        version: '0.5.2',
+        date: '2026-12-28',
+        title: 'Stocks are labelled by value, not as a buy',
+        changes: [
+            'BUY, WATCH and AVOID are gone. Each stock is now Significantly undervalued, Undervalued, Fairly valued, Overvalued or Not valued.',
+            'The label compares our value with the price: fairly valued is within 15% of it. Significantly undervalued also passes a stricter test, and the AI book holds those stocks as before.',
+            'The expected yearly return and the chance that the value is above the price are no longer shown.',
+            'Why: tested on past years, a bigger gap between our kind of value and the price did not lead to better returns. The site shows what we think a stock is worth and makes no buy call.',
+        ],
+    },
     {
         version: '0.5.1',
         date: '2026-12-28',

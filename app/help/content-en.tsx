@@ -37,8 +37,8 @@ export function EnglishHelpBody() {
                     <ul className="mt-1.5 list-disc space-y-1 pl-5">
                         <li>
                             The main paper book is the AI book. It holds, in equal weight, every stock the AI analyst
-                            currently rates BUY, including stocks analysed on request, not only the screener&apos;s list. A
-                            stock enters when its verdict becomes BUY and leaves when it stops being BUY. It started on 27
+                            currently labels Significantly undervalued, including stocks analysed on request, not only the
+                            screener&apos;s list. A stock enters when it gets that label and leaves when it loses it. It started on 27
                             November 2026. It is simulated; no real money is involved.
                         </li>
                         <li>
@@ -183,11 +183,24 @@ export function EnglishHelpBody() {
                     Where code can compute a value from the AI analyst&apos;s choices, the stock page shows three values against
                     today&apos;s price: the value on the forecast itself (the middle), and a 25th and a 75th percentile. Code
                     gets the percentiles by applying to the forecast what happened to several hundred similar companies in the
-                    past: a quarter of those cases end below the low value and a quarter above the high one. From the same cases
-                    comes the chance that the value is above the price. BUY needs a return at least 4 points a year above the
-                    required return and a chance of 65% or more; AVOID means the value is not above the price. A value far from the price is labelled, because the inputs may be wrong: read
-                    the analysis first. Some companies cannot be valued yet, and the reason is shown instead of a number.
+                    past: a quarter of those cases end below the low value and a quarter above the high one. A value far from the
+                    price is marked, because the inputs may be wrong: read the analysis first. Some companies cannot be valued yet, and the reason is shown instead of a number.
                     The price shown is the one the screener scored, and it is dated by the trading session it is for.
+                </p>
+                <p>The label compares the middle value with the price:</p>
+                <ul className="list-disc space-y-1 pl-5">
+                    <li>
+                        <b>Significantly undervalued</b> — undervalued, and it passes a stricter test: the gap is large, most of the
+                        cases are above the price too, and two separate valuation runs agree. The AI book holds these stocks.
+                    </li>
+                    <li><b>Undervalued</b> — our value is more than 15% above the price.</li>
+                    <li><b>Fairly valued</b> — our value is within 15% of the price.</li>
+                    <li><b>Overvalued</b> — our value is more than 15% below the price.</li>
+                    <li><b>Not valued</b> — no value could be computed.</li>
+                </ul>
+                <p>
+                    The label describes our estimate. It does not say that the price will move to our value, and it is not a call
+                    to buy or sell.
                 </p>
 
                 <SubHeading>The stock page</SubHeading>
@@ -303,12 +316,12 @@ export function EnglishHelpBody() {
                         Strong, steady uptrends that the other two doors would miss — for example a sector-wide boom. Up to
                         20 extra places, with at most 5 per industry group. A candidate must be profitable and reasonably
                         large, must not have falling analyst forecasts, and must have climbed steadily rather than in one
-                        lucky month. The AI analyst does not read these names again unless it rates them BUY.
+                        lucky month. The AI analyst does not read these names again unless it labels them Significantly undervalued.
                     </DoorCard>
                     <DoorCard color={DOOR_COLOR.steady} title="Door 4 — Steady value">
                         Cheap for its sector, without strong price momentum; margins not at a peak, sales not in decline.
                         Up to 50 extra places on the watchlist, never in Research now, with at most 3 per industry and 10
-                        per sector. A name the AI analyst recently marked avoid or could not call gives up its place.
+                        per sector. A name the AI analyst recently valued below its price or could not value gives up its place.
                     </DoorCard>
                 </div>
                 <SubHeading>How the doors compete</SubHeading>
@@ -629,8 +642,8 @@ export function EnglishHelpBody() {
                 <SubHeading>The paper books</SubHeading>
                 <ul className="list-disc space-y-2 pl-5">
                     <li>
-                        <b>AI book</b> — every stock the AI analyst currently rates BUY, at equal weight, including stocks analysed on
-                        request. A stock enters when its verdict becomes BUY and leaves when it stops being BUY. It started on 27
+                        <b>AI book</b> — every stock the AI analyst currently labels Significantly undervalued, at equal weight, including
+                        stocks analysed on request. A stock enters when it gets that label and leaves when it loses it. It started on 27
                         November 2026.
                     </li>
                     <li>
@@ -639,7 +652,7 @@ export function EnglishHelpBody() {
                     </li>
                     <li>
                         <b>Code baseline (engine v2.1)</b> — a comparison book from October,
-                        paper only. Its picks stopped updating in mid-October. The <b>Claude book (paper)</b> holds the BUY
+                        paper only. Its picks stopped updating in mid-October. The <b>Claude book (paper)</b> holds the undervalued
                         names of the Claude valuation run (an outside model reads pinned filings three times; code does the
                         arithmetic) at equal weight, paper only, and is not yet graded on returns.
                     </li>
@@ -663,8 +676,8 @@ export function EnglishHelpBody() {
                 <p>
                     Growth of 100 plots the books and the benchmarks (<Term term="qqq" />, <Term term="spy" />, <Term term="iwm" /> and a few
                     more) from the same start, with a window selector and a what-if cost box that re-costs every trade. The ledger
-                    lists the AI book&apos;s trades with a plain reason (for example &ldquo;entered when the verdict
-                    became BUY&rdquo;) and shows days with no trade as &ldquo;no changes&rdquo;.
+                    lists the AI book&apos;s trades with a plain reason (for example &ldquo;entered: became
+                    Significantly undervalued&rdquo;) and shows days with no trade as &ldquo;no changes&rdquo;.
                 </p>
                 <SubHeading>Honest rules</SubHeading>
                 <ul className="list-disc space-y-2 pl-5">
@@ -697,12 +710,12 @@ export function EnglishHelpBody() {
                     <li><b>✕ VETOED · reason</b> — a safety filter removed it.</li>
                     <li><b>NO ANALYSIS YET</b> — the earlier analyst never valued it.</li>
                     <li><b>BLOCKED · reason</b> — a verdict exists but fails the gate. It is never a signal.</li>
-                    <li><b>REDUCE (overvalued)</b>, <b>FAIR</b> and <b>BUY · size</b> — the verdict passes the gate and says overvalued, fair or undervalued.</li>
+                    <li><b>OVERVALUED</b>, <b>FAIR</b> and <b>UNDERVALUED · size</b> — the verdict passes the gate and says overvalued, fair or undervalued.</li>
                     <li><b>NO PLAUSIBLE RUN</b> — no run was usable.</li>
                 </ul>
                 <p>
                     Stances come from the earlier analyst&apos;s verdicts, and that analyst is stopped; the AI analyst&apos;s reading is on
-                    each stock page and is not part of the stance. BUY and REDUCE are the machine&apos;s labels on a
+                    each stock page and is not part of the stance. These are the machine&apos;s labels on a
                     research list, never advice to you. Where they exist, the thesis and follow-up status sit beside each
                     holding. The footer gives your total, your cash share, a warning if one sector is over the 25 % rule,
                     and what the old AI book holds today. Your holdings also feed My book on <A href="#track">Track record</A>.

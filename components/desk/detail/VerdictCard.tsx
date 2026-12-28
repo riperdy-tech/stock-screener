@@ -1,6 +1,6 @@
 'use client';
 
-// The top card of the stock page: the AI verdict (lib/desk/aiVerdict.ts) with its source, date and one-line reason; one
+// The top card of the stock page: the label (lib/desk/yardstick.ts `valueLabel`) with its source, date and one-line reason; one
 // comparison strip (the price, our value, the analysts' target on a single scale, each with its upside and date); at
 // most four points from the verdict's source; the warnings that source already produced. Every number names where it
 // comes from and when. Paper only.
@@ -10,14 +10,15 @@ import { useLanguage } from '@/components/LanguageContext';
 import type { GeminiCRow, OpusVerdict } from '@/lib/data-service';
 import { aiVerdict, type AiSource } from '@/lib/desk/aiVerdict';
 import { notReadAgain } from '@/lib/desk/doors';
-import { fmtMoney, fmtPct } from '@/lib/desk/format';
-import { OPUS_VERDICT_COLOR, opusMoney, opusNoCallText } from '@/lib/desk/opusText';
+import { fmtMoney } from '@/lib/desk/format';
+import { LABEL_COLOR, labelWhy } from '@/lib/desk/labelText';
+import { oldWords, opusMoney, opusNoCallText } from '@/lib/desk/opusText';
 import { plainNoValueReason } from '@/lib/desk/qwenText';
 import { signedPct } from '@/lib/desk/rowText';
 import { fill } from '@/lib/desk/text';
 import { TONE_COLORS } from '@/lib/desk/tone';
-import { ourValue, stripPos, stripScale, upside, type AnalystTarget, type OurValue, type StripScale } from '@/lib/desk/yardstick';
-import { OpusChip } from '../rankings/DeskParts';
+import { ourValue, stripPos, stripScale, upside, valueLabel, type AnalystTarget, type OurValue, type StripScale } from '@/lib/desk/yardstick';
+import { LabelChip } from '../rankings/DeskParts';
 import { DASH } from './stockParts';
 
 type T = ReturnType<typeof useLanguage>['t'];
@@ -94,18 +95,18 @@ export function VerdictCard({ geminiC, opus, live, priceDate, target, doors }: {
     const ai = aiVerdict({ geminiC, opus });
     const read = ai != null && ai.source !== 'claude';
     const ours = ourValue({ geminiC, opus });
+    const label = valueLabel({ geminiC, opus }, live);
 
     // The verdict's date and one-line reason, from the source that gave it.
     const date = !ai ? null : read ? geminiC?.date.slice(0, 10) : (opus?.review?.checked_on ?? opus?.captured_at?.slice(0, 10) ?? opus?.price_date);
     const noCallWhy = !ai ? t('stWhyNoAi')
         : read ? (plainNoValueReason(geminiC?.no_value_reason) ?? plainNoValueReason(geminiC?.verdict_reason))
             : opusNoCallText(t, opus?.no_call_reason);
-    // A no call's reason is said once, in the strip ("no value from us: ...").
-    const reason = !ai || ai.verdict === 'NO_CALL' ? null
-        : read ? plainNoValueReason(geminiC?.verdict_reason) : (opus?.review?.one_line ?? null);
+    // Why there is no value is said once, in the strip ("no value from us: ...").
+    const reason = label && labelWhy(t, { geminiC, opus }, label);
 
     // Up to four points and the warnings, as the source's own panel shows them.
-    const points = (!ai ? [] : read ? (geminiC?.flags ?? []) : (opus?.review?.reasons ?? [])).slice(0, MAX_POINTS);
+    const points = (!ai ? [] : read ? (geminiC?.flags ?? []) : (opus?.review?.reasons ?? []).filter((x) => !oldWords(x))).slice(0, MAX_POINTS);
     const m = ai && ai.source !== 'claude' ? t(SRC_KEY[ai.source]) : '';
     const warnings: string[] = [];
     if (read && geminiC?.valued && geminiC.far_from_price) warnings.push(t('pgQwFar'));
@@ -121,14 +122,14 @@ export function VerdictCard({ geminiC, opus, live, priceDate, target, doors }: {
         live, ours?.base, ours?.low, ours?.high,
         ...(target && target.comparable ? [target.mean, target.low, target.high] : []),
     ]);
-    const color = ai ? OPUS_VERDICT_COLOR[ai.verdict] : TONE_COLORS.MUTED;
+    const color = label ? LABEL_COLOR[label.label] : TONE_COLORS.MUTED;
     const vs = (u: number | null, c: string) => u != null && <span className="font-semibold" style={{ color: c }}>{fill(t('stVsPrice'), { x: signedPct(u * 100, 0) })}</span>;
 
     return (
         <section className="mt-4 min-w-0 border border-rule-14 px-4 py-3.5">
             <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
                 <span className="font-mono text-[11px] text-off">{t('stAiVerdict')}</span>
-                {ai ? <OpusChip o={ai} large /> : <span className="text-[13px] font-semibold text-ink-2">{t('stNoVerdict')}</span>}
+                {label ? <LabelChip label={label.label} large /> : <span className="text-[13px] font-semibold text-ink-2">{t('stNoVerdict')}</span>}
                 {ai && <span className="font-mono text-[11px] text-ink-2">{fill(t('stSrcDate'), { src: sourceName(t, ai.source), d: date ?? t('stDateUnknown') })}</span>}
             </div>
             {notReadAgain(doors, ai?.verdict) && <p className="mt-1.5 break-words text-[13px] leading-relaxed text-ink-2">{t(ai ? 'stNotReadAgain' : 'stNotRead')}</p>}
@@ -146,7 +147,6 @@ export function VerdictCard({ geminiC, opus, live, priceDate, target, doors }: {
                     >
                         <span className="text-ink">{oursText(t, ours)}</span>
                         {vs(oursUp, upColor(oursUp, ours.far))}
-                        {ours.kind === 'percentiles' && <span>{fill(t('stChance'), { p: fmtPct(geminiC?.chance_above_price, 0) })}</span>}
                         <span>{fill(t('stSrcDate'), { src: sourceName(t, ours.source), d: ours.date ?? t('stDateUnknown') })}</span>
                     </StripRow>
                 ) : (

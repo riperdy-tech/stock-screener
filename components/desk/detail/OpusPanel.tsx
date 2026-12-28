@@ -7,11 +7,12 @@
 import React from 'react';
 import { useLanguage } from '@/components/LanguageContext';
 import type { OpusVerdict } from '@/lib/data-service';
-import { OPUS_VERDICT_KEY, opusClaudeRange, opusFlagText, opusGap, opusMarketView, opusMoney, opusNoCallText, opusRangeEnds } from '@/lib/desk/opusText';
+import { oldWords, OPUS_VERDICT_KEY, opusClaudeRange, opusFlagText, opusGap, opusMarketView, opusMoney, opusNoCallText, opusRangeEnds } from '@/lib/desk/opusText';
 import { signedPct } from '@/lib/desk/rowText';
 import { fill } from '@/lib/desk/text';
 import { TONE_COLORS } from '@/lib/desk/tone';
-import { OpusChip } from '../rankings/DeskParts';
+import { valueLabel } from '@/lib/desk/yardstick';
+import { LabelChip } from '../rankings/DeskParts';
 import { DASH } from './stockParts';
 
 const METHOD_KEY = {
@@ -65,6 +66,7 @@ export function OpusPanel({ o, analystAsOf }: { o: OpusVerdict; analystAsOf?: st
     const rng = opusClaudeRange(o);
     const ends = rng ? opusRangeEnds(rng, o.currency) : null;
     const gap = opusGap(rng ? (rng[0] + rng[1]) / 2 : o.value?.median, o.price);
+    const label = valueLabel({ geminiC: undefined, opus: o }, o.price);
     const view = o.market_view ? opusMarketView(t, o.market_view) : null;
     // The analysts' consensus target, for comparison only (never shown to the analyst or the reviewer).
     const an = o.analyst?.target_mean != null ? o.analyst : null;
@@ -81,7 +83,7 @@ export function OpusPanel({ o, analystAsOf }: { o: OpusVerdict; analystAsOf?: st
         <section className="mt-4 border-l-2 border-rule-14 px-4 py-3 text-[13px] leading-relaxed text-ink">
             <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
                 <b className="font-semibold">{t('pgOpusTitle')}</b>
-                <OpusChip o={o} large title={reason ?? undefined} />
+                {label && <LabelChip label={label.label} large title={reason ?? undefined} />}
                 {o.verdict === 'NO_CALL' && (
                     <span className="text-ink-2">{fill(t('pgOpusNoCallWhy'), { reason: reason ?? DASH })}</span>
                 )}
@@ -121,6 +123,7 @@ export function OpusPanel({ o, analystAsOf }: { o: OpusVerdict; analystAsOf?: st
                             ))}
                         </ul>
                     )}
+                    {oldWords([rv.one_line, ...rv.reasons].join(' ')) && <p className="mt-1.5 text-[11px] text-ink-3">{t('opRvWords')}</p>}
                     <p className="mt-1.5 font-mono text-[11px] text-ink-3">{t('opRvCode')}</p>
                 </div>
             )}

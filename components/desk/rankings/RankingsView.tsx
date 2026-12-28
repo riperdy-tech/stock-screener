@@ -8,7 +8,7 @@ import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import clsx from 'clsx';
 import { useLanguage } from '@/components/LanguageContext';
-import type { AnalystTargetsPayload, DepthVerdict, FactorScoresPayload, GeminiCRow, OpusVerdict, OpusVerdictCode, ValuationModel } from '@/lib/data-service';
+import type { AnalystTargetsPayload, DepthVerdict, FactorScoresPayload, GeminiCRow, OpusVerdict, ValuationModel } from '@/lib/data-service';
 import type { DeskData, StockInfo } from '@/lib/desk/useDeskData';
 import { buildRows, sectorsOf } from '@/lib/desk/rankings';
 import { deskPhase } from '@/lib/desk/phase';
@@ -16,12 +16,12 @@ import { deskSections, onList, type DeskSections } from '@/lib/desk/sections';
 import { funnelCounts } from '@/lib/desk/funnel';
 import { DOOR_LABEL_KEY } from '@/lib/desk/doors';
 import {
-    AI_FILTERS, applyDeskFilters, DOOR_FILTERS, filtersActive, NO_FILTERS, parseDeskUrl, writeDeskUrl,
+    applyDeskFilters, DOOR_FILTERS, filtersActive, NO_FILTERS, parseDeskUrl, writeDeskUrl,
     type DeskFilters, type DeskUrlState, type FunnelStep,
 } from '@/lib/desk/filters';
 import { fill } from '@/lib/desk/text';
-import { OPUS_VERDICT_KEY } from '@/lib/desk/opusText';
-import { aiCounts } from '@/lib/desk/yardstick';
+import { LABEL_KEY } from '@/lib/desk/labelText';
+import { aiCounts, VALUE_LABELS, type ValueLabel } from '@/lib/desk/yardstick';
 import { DeskTable } from './DeskTable';
 import { targetOf } from './ListRow';
 
@@ -59,63 +59,48 @@ function FilterSelect({ label, value, shown, options, onChange }: {
     );
 }
 
-/** The AI filter: four real checkboxes (BUY, WATCH, AVOID, no call) that can be ticked together; none ticked filters nothing. */
-function AiFilter({ value, onChange }: { value: OpusVerdictCode[]; onChange: (v: OpusVerdictCode[]) => void }) {
+/** The label filter: one real checkbox a label, that can be ticked together; none ticked filters nothing. */
+function LabelFilter({ value, onChange }: { value: ValueLabel[]; onChange: (v: ValueLabel[]) => void }) {
     const { t } = useLanguage();
     const active = value.length > 0;
     return (
         <fieldset className={clsx('inline-flex flex-wrap items-center gap-x-3 gap-y-1 border px-2.5 py-1.5 font-mono text-[11px]', active ? 'border-ink text-ink' : 'border-rule-14 text-ink-2')}>
             <legend className="sr-only">{t('flAi')}</legend>
             <span aria-hidden>{t('flAi')}</span>
-            {AI_FILTERS.map((v) => (
+            {VALUE_LABELS.map((v) => (
                 <label key={v} className="inline-flex cursor-pointer items-center gap-1 hover:text-ink focus-within:outline focus-within:outline-1 focus-within:outline-offset-2 focus-within:outline-accent">
                     <input
                         type="checkbox"
                         checked={value.includes(v)}
-                        onChange={(e) => onChange(AI_FILTERS.filter((x) => (x === v ? e.target.checked : value.includes(x))))}
+                        onChange={(e) => onChange(VALUE_LABELS.filter((x) => (x === v ? e.target.checked : value.includes(x))))}
                         className="m-0 accent-[var(--accent)]"
                     />
-                    {t(OPUS_VERDICT_KEY[v])}
+                    {t(LABEL_KEY[v])}
                 </label>
             ))}
         </fieldset>
     );
 }
 
-/** "Opus valued … · 11 BUY · …" from the file's own totals; each count sets the AI filter. */
-function OpusSummary({ m, onPick }: { m: NonNullable<DeskData['opusMeta']>; onPick: (v: OpusVerdictCode) => void }) {
+/** "Claude valued … of … names" from the file's own totals. */
+function OpusSummary({ m }: { m: NonNullable<DeskData['opusMeta']> }) {
     const { t } = useLanguage();
-    const vc: Partial<Record<OpusVerdictCode, number>> = m.verdict_counts ?? {};
-    const valued = vc.BUY != null && vc.WATCH != null && vc.AVOID != null ? vc.BUY + vc.WATCH + vc.AVOID : '—';
-    const pick = (k: OpusVerdictCode, key: 'opLineBuy' | 'opLineWatch' | 'opLineAvoid' | 'opLineNoCall') => (
-        <button type="button" onClick={() => onPick(k)} className="text-accent hover:text-ink">{fill(t(key), { n: vc[k] ?? '—' })}</button>
-    );
+    const vc = m.verdict_counts;
+    const valued = vc?.BUY != null && vc.WATCH != null && vc.AVOID != null ? vc.BUY + vc.WATCH + vc.AVOID : '—';
     return (
         <p className="mt-1 font-mono text-[11px] font-semibold text-ink-2">
             {fill(t('opLine'), { v: valued, n: m.count ?? '—', d: m.generated_at ? m.generated_at.slice(0, 10) : '—' })}
-            {' · '}{pick('BUY', 'opLineBuy')}
-            {' · '}{pick('WATCH', 'opLineWatch')}
-            {' · '}{pick('AVOID', 'opLineAvoid')}
-            {' · '}{pick('NO_CALL', 'opLineNoCall')}
             {' · '}{t('opLinePaper')}
         </p>
     );
 }
 
-/** "Gemini analysed … · 11 BUY · …" from the file's own totals; each count sets the AI filter. */
-function GeminiCSummary({ m, onPick }: { m: NonNullable<DeskData['geminiCMeta']>; onPick: (v: OpusVerdictCode) => void }) {
+/** "Gemini + Claude analysed … names so far" from the file's own totals. */
+function GeminiCSummary({ m }: { m: NonNullable<DeskData['geminiCMeta']> }) {
     const { t } = useLanguage();
-    const vc: Partial<Record<OpusVerdictCode, number>> = m.verdict_counts ?? {};
-    const pick = (k: OpusVerdictCode, key: 'opLineBuy' | 'opLineWatch' | 'opLineAvoid' | 'opLineNoCall') => (
-        <button type="button" onClick={() => onPick(k)} className="text-accent hover:text-ink">{fill(t(key), { n: vc[k] ?? '—' })}</button>
-    );
     return (
         <p className="mt-1 font-mono text-[11px] font-semibold text-ink-2">
             {fill(t('gcLine'), { n: m.count ?? '—', v: m.valued_count ?? '—', d: m.generated_at ? m.generated_at.slice(0, 10) : '—' })}
-            {' · '}{pick('BUY', 'opLineBuy')}
-            {' · '}{pick('WATCH', 'opLineWatch')}
-            {' · '}{pick('AVOID', 'opLineAvoid')}
-            {' · '}{pick('NO_CALL', 'opLineNoCall')}
         </p>
     );
 }
@@ -196,8 +181,8 @@ export function RankingsView({ factor, depth, valuations, overlay, stockInfo, op
     const n = counts.actionable;
     const newest = Object.values(geminiC).reduce((m, r) => (r.analysis !== 'not run' && r.date > m ? r.date : m), '');
     const ai = useMemo(() => aiCounts(rows), [rows]);
-    const pick = (k: OpusVerdictCode, key: 'opLineBuy' | 'opLineWatch' | 'opLineAvoid', v: number) => (
-        <button type="button" onClick={() => setFilter({ ai: [k] })} className="text-accent hover:text-ink">{fill(t(key), { n: v })}</button>
+    const pick = (k: ValueLabel) => (
+        <button key={k} type="button" onClick={() => setFilter({ ai: [k] })} className="text-accent hover:text-ink">{fill(t('lbCount'), { n: ai.labels[k], label: t(LABEL_KEY[k]).toLowerCase() })}</button>
     );
     // Where each row's analysts' target comes from, and the source and date the note above the table names.
     const sources = { targets: analystTargets, overlayAsOf: opusMeta?.analyst_as_of, overlaySource: opusMeta?.analyst_source };
@@ -215,8 +200,8 @@ export function RankingsView({ factor, depth, valuations, overlay, stockInfo, op
             {factor != null && (
                 <p className="font-mono text-[11px] font-semibold text-ink-2">
                     {fill(t('stLineList'), { n: counts.list ?? '—' })}
-                    {' · '}{fill(t('stLineVerdicts'), { v: ai.verdicts })}
-                    {' ('}{pick('BUY', 'opLineBuy', ai.buy)}{' · '}{pick('WATCH', 'opLineWatch', ai.watch)}{' · '}{pick('AVOID', 'opLineAvoid', ai.avoid)}{')'}
+                    {' · '}{fill(t('stLineVerdicts'), { v: ai.valued })}
+                    {' ('}{pick('significantly_undervalued')}{' · '}{pick('undervalued')}{' · '}{pick('fairly_valued')}{' · '}{pick('overvalued')}{')'}
                     {' · '}{fill(t('stLineNewest'), { d: ai.newestRead ?? '—' })}
                     {' · '}{t('stLinePaper')}
                     {' · '}
@@ -233,14 +218,14 @@ export function RankingsView({ factor, depth, valuations, overlay, stockInfo, op
                             {fill(t('dqLine'), { a: counts.verdicts, n: counts.list ?? '—', v: n, d: newest ? newest.slice(5, 10) : '—' })}
                         </p>
                     )}
-                    {opusMeta && <OpusSummary m={opusMeta} onPick={(v) => setFilter({ ai: [v] })} />}
-                    {geminiCMeta && <GeminiCSummary m={geminiCMeta} onPick={(v) => setFilter({ ai: [v] })} />}
+                    {opusMeta && <OpusSummary m={opusMeta} />}
+                    {geminiCMeta && <GeminiCSummary m={geminiCMeta} />}
                 </div>
             )}
 
             {/* b/c. The funnel as one line, and the selected step's panel (closed by default) */}
             <div className="mt-3">
-                <FunnelLine counts={counts} withVerdict={factor != null ? ai.verdicts : null} step={step} onStep={setStep} />
+                <FunnelLine counts={counts} withVerdict={factor != null ? ai.valued : null} step={step} onStep={setStep} />
                 <FunnelPanel rows={rows} factor={factor} stockInfo={stockInfo} counts={counts} step={step} how={how} onToggle={toggleHow} />
             </div>
 
@@ -262,7 +247,7 @@ export function RankingsView({ factor, depth, valuations, overlay, stockInfo, op
                         options={[['all', t('flAll')], ...sectors.map((s) => [s, s] as [string, string])]}
                         onChange={(v) => setFilter({ sector: v })}
                     />
-                    <AiFilter value={filters.ai} onChange={(v) => setFilter({ ai: v })} />
+                    <LabelFilter value={filters.ai} onChange={(v) => setFilter({ ai: v })} />
                     <input
                         value={q}
                         onChange={(e) => { setQ(e.target.value); write({ ...urlState, filters: { ...urlState.filters, q: e.target.value } }, 'replace'); }}

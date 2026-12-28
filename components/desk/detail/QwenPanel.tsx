@@ -6,13 +6,15 @@
 
 import React, { useEffect, useState } from 'react';
 import { useLanguage } from '@/components/LanguageContext';
-import { fetchGeminiCReport, type OpusVerdictCode, type QwenReport } from '@/lib/data-service';
+import { fetchGeminiCReport, type GeminiCRow, type QwenReport } from '@/lib/data-service';
 import { fmtMoney } from '@/lib/desk/format';
+import { labelWhy } from '@/lib/desk/labelText';
 import { plainNoValueReason } from '@/lib/desk/qwenText';
 import { countryLine, pct1 } from '@/lib/desk/decidedText';
 import { basedOn } from '@/lib/desk/reportFields';
 import { fill } from '@/lib/desk/text';
-import { OpusChip } from '../rankings/DeskParts';
+import { valueLabel } from '@/lib/desk/yardstick';
+import { LabelChip } from '../rankings/DeskParts';
 import { DecidedSection } from './DecidedSection';
 import { DASH } from './stockParts';
 
@@ -37,7 +39,7 @@ const flat = (v: unknown): string[] => (Array.isArray(v) ? v.flatMap(flat) : v =
 
 const pct = (v: number) => `${v > 0 ? '+' : v < 0 ? '−' : ''}${Math.abs(v * 100).toFixed(0)}%`;
 
-/** The panel for the AI analyst's report (gemini_c_reports): its title and notes, its verdict and reason on top. */
+/** The panel for the AI analyst's report (gemini_c_reports): its title and notes, its label and reason on top. */
 export function QwenPanel({ ticker, live }: { ticker: string; live: number | null }) {
     const { t } = useLanguage();
     const [q, setQ] = useState<(QwenReport & Extra) | null | undefined>(undefined);
@@ -56,15 +58,18 @@ export function QwenPanel({ ticker, live }: { ticker: string; live: number | nul
     if (q === null) return null;   // there is no "none on file" text: the page only mounts it for a name with a row
     const price = live ?? q.price_at_publish ?? null;
     const country = countryLine(q);
+    const row = { geminiC: q as unknown as GeminiCRow, opus: undefined };
+    const label = valueLabel(row, price);
+    const why = q.verdict === 'NO_CALL' ? plainNoValueReason(q.verdict_reason) : label && labelWhy(t, row, label);
     const upside = q.valued && q.value_base != null && price ? q.value_base / price - 1 : null;
     return (
         <section className="mt-4 border-l-2 border-accent px-4 py-3 text-[13px] leading-relaxed text-ink">
             <div className="flex flex-wrap items-baseline gap-x-3">
                 <b className="font-semibold">{fill(t('pgGcTitle'), { m })}</b>
-                {q.verdict && <OpusChip o={{ verdict: q.verdict as OpusVerdictCode }} />}
+                {label && <LabelChip label={label.label} />}
                 <span className="font-mono text-[11px] text-ink-3">{fill(t('pgQwAsOf'), { date: q.date.slice(0, 10), source: q.source })}</span>
             </div>
-            {q.verdict_reason && <p className="mt-1 text-[12px] text-ink-2">{q.verdict_reason}</p>}
+            {why && <p className="mt-1 text-[12px] text-ink-2">{why}</p>}
             {q.ke != null && <p className="font-mono text-[11px] text-ink-3">{fill(t('pgGcKe'), { ke: pct1(q.ke) })}</p>}
             {country && (
                 <p className="font-mono text-[11px] text-ink-3">
@@ -102,7 +107,7 @@ export function QwenPanel({ ticker, live }: { ticker: string; live: number | nul
                     {fill(t(q.analysis === 'not run' ? 'pgGcNotRun' : 'pgQwNoValue'), { reason: plainNoValueReason(q.no_value_reason) ?? DASH, m })}
                 </p>
             )}
-            {q.decided && <DecidedSection q={q} d={q.decided} price={price} />}
+            {q.decided && <DecidedSection q={q} d={q.decided} price={price} label={label?.label} />}
             {q.valued && q.far_from_price && <p className="font-mono text-[11px] text-warn">{t('pgQwFar')}</p>}
             {q.valued && q.seeds_agree === false && <p className="font-mono text-[11px] text-ink-3">{fill(t('pgGcSeeds'), { m })}</p>}
             {q.share_unit_note && <p className="font-mono text-[11px] text-ink-3">{q.share_unit_note}</p>}

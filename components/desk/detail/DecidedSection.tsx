@@ -6,12 +6,13 @@
 
 import React, { useState } from 'react';
 import { useLanguage } from '@/components/LanguageContext';
-import type { DecidedValuation, OpusVerdictCode, QwenReport } from '@/lib/data-service';
-import { fmtMoney, fmtPct } from '@/lib/desk/format';
+import type { DecidedValuation, QwenReport } from '@/lib/data-service';
+import { fmtMoney } from '@/lib/desk/format';
 import { ffoViews, groupFlags, humanise, inputName, inputRows, isFinancialRun, lossLine, mergedAdjustments, mergedRisks, oldDefaultsValue, pct1, riskValue, runSeeds, situationItems, SUBJECT_WHAT, taxLine, yearsShape, type AdjustmentView, type FfoView, type InputRow, type NoteView, type SitItem } from '@/lib/desk/decidedText';
 import { newsCauses, runFacts, scenarioRows } from '@/lib/desk/reportFields';
 import { fill } from '@/lib/desk/text';
-import { OpusChip } from '../rankings/DeskParts';
+import type { ValueLabel } from '@/lib/desk/yardstick';
+import { LabelChip } from '../rankings/DeskParts';
 import { DASH } from './stockParts';
 
 const GRID = 'grid grid-cols-2 gap-x-3 gap-y-1 sm:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)_minmax(0,1fr)_auto]';
@@ -77,7 +78,7 @@ function InputLine({ row, runNo }: { row: InputRow; runNo: (i: number) => string
     );
 }
 
-export function DecidedSection({ q, d, price }: { q: QwenReport & { verdict?: string; verdict_differs_at_alt_tax_rate?: boolean | null }; d: DecidedValuation; price: number | null }) {
+export function DecidedSection({ q, d, price, label }: { q: QwenReport & { verdict_differs_at_alt_tax_rate?: boolean | null }; d: DecidedValuation; price: number | null; label: ValueLabel | undefined }) {
     const { t } = useLanguage();
     const seeds = runSeeds(d);
     const runs = seeds.map((s) => d.runs[s]);
@@ -157,14 +158,8 @@ export function DecidedSection({ q, d, price }: { q: QwenReport & { verdict?: st
             <b className="text-[13px] font-semibold">{t('dcTitle')}</b>
             <p className="mt-1 font-mono text-[12px] text-ink-2">
                 {fill(t(pct ? 'pgPctValue' : 'pgQwValue'), { bear: money(q.value_bear), base: money(q.value_base), bull: money(q.value_bull), price: money(price) })}
-                {q.verdict && <> <OpusChip o={{ verdict: q.verdict as OpusVerdictCode }} /></>}
+                {label && <> <LabelChip label={label} /></>}
             </p>
-            {pct && (
-                <p className="font-mono text-[12px] text-ink-2">
-                    {fill(t('stChance'), { p: fmtPct(q.chance_above_price, 0) })}
-                    {q.share_worth_nothing != null && <><br />{fill(t('stZero'), { p: fmtPct(q.share_worth_nothing, 0) })}</>}
-                </p>
-            )}
             {pct && <p className="mt-1 text-[12px] text-ink-3">{t('stPctNote')}</p>}
             {old != null && <p className="font-mono text-[12px] text-ink-2">{fill(t('dcOldDefaults'), { v: money(old) })}</p>}
 

@@ -14,6 +14,8 @@ import { plainNoValueReason } from '@/lib/desk/qwenText';
 import { doorOf } from '@/lib/desk/doors';
 import { verdictWord } from '@/lib/desk/filters';
 import { aiVerdict } from '@/lib/desk/aiVerdict';
+import { labelWhy } from '@/lib/desk/labelText';
+import { valueLabel } from '@/lib/desk/yardstick';
 import type { DeskSections } from '@/lib/desk/sections';
 import type { DeskRow } from '@/lib/desk/rankings';
 import { rebuiltVerdict, type DeskVerdict } from '@/lib/desk/verdict';
@@ -25,7 +27,7 @@ import { DATA_NOTES, FORENSIC_WARNINGS, gapColor, gateReasonsText, sizeTone, TON
 import { useStockHref } from '@/lib/desk/useStockHref';
 import { Skel } from '../primitives';
 import { BandStrip } from './cells';
-import { AiChip, DoorMark, PillarBars, PillarHeader, VerdictWordText } from './DeskParts';
+import { DoorMark, LabelChip, PillarBars, PillarHeader, VerdictWordText } from './DeskParts';
 import { opusClaudeRange, opusGap, opusMoney, opusNoCallText, opusRangeEnds } from '@/lib/desk/opusText';
 import { ListHeaders, ListRow, type TargetSources } from './ListRow';
 
@@ -217,9 +219,10 @@ function aiCells(t: T, r: DeskRow) {
     if (!g || !src || src === 'claude') return c;   // gemini and opus rows are both the filings read
     const price = livePrice(r);
     const upside = g.valued && g.value_base != null && price ? g.value_base / price - 1 : null;
+    const label = valueLabel(r, price);
     return {
         an: c?.an ?? DASH, anGap: c?.anGap ?? null,
-        title: g.verdict_reason,
+        title: (label && labelWhy(t, r, label)) ?? undefined,
         value: g.valued ? usd(g.value_base) : DASH,
         sub: g.valued ? `${usd(g.value_bear)} to ${usd(g.value_bull)}` : plainNoValueReason(g.no_value_reason),
         gap: upside == null ? DASH : signedPct(upside * 100, 0),
@@ -229,10 +232,10 @@ function aiCells(t: T, r: DeskRow) {
 
 /** The four AI grid cells; hidden below 1024px, where OpusLine carries them instead (app/globals.css .dk-op*). */
 function OpusGridCells({ c, r }: { c: ReturnType<typeof aiCells>; r: DeskRow }) {
-    const ai = aiVerdict(r);
+    const label = valueLabel(r, livePrice(r))?.label;
     return (
         <>
-            <span className="dk-opc">{ai ? <AiChip a={ai} title={c?.title} /> : <span className="font-mono text-[11px] text-off">{DASH}</span>}</span>
+            <span className="dk-opc">{label ? <LabelChip label={label} title={c?.title} /> : <span className="font-mono text-[11px] text-off">{DASH}</span>}</span>
             <span className="dk-opc min-w-0">
                 <span className="block truncate font-mono text-[12px] text-ink" title={c?.value}>{c?.value ?? DASH}</span>
                 {c?.sub && <span className="block truncate font-mono text-[10.5px] leading-tight text-ink-2" title={c.sub}>{c.sub}</span>}
@@ -249,11 +252,11 @@ function OpusGridCells({ c, r }: { c: ReturnType<typeof aiCells>; r: DeskRow }) 
 /** The Opus cells as one labelled line: under the grid row from 640 to 1023px, and in the narrow card. */
 function OpusLine({ c, r, className }: { c: ReturnType<typeof aiCells>; r: DeskRow; className: string }) {
     const { t } = useLanguage();
-    const ai = aiVerdict(r);
+    const label = valueLabel(r, livePrice(r))?.label;
     return (
         <div className={clsx('flex-wrap items-baseline gap-x-3 gap-y-1 font-mono text-[11px]', className)}>
             <span className="text-off">{t('opGrp')}</span>
-            {ai ? <AiChip a={ai} title={c?.title} /> : <span className="text-off">{DASH}</span>}
+            {label ? <LabelChip label={label} title={c?.title} /> : <span className="text-off">{DASH}</span>}
             <span className="text-ink">{c?.value ?? DASH}</span>
             <span style={{ color: c?.gapColor ?? TONE_COLORS.MUTED }}>{c?.gap ?? DASH}</span>
             {c?.sub && <span className="truncate text-[10.5px] text-ink-2">{c.sub}</span>}

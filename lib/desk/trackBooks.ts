@@ -72,6 +72,9 @@ const REASON_KEYS: Record<string, TKey> = {
     entered_rank: 'trkReasonEntered',
     rebalance_rank: 'trkReasonRebalance',
     entered_formation: 'trkReasonFormation',
+    entered_verdict: 'trkReasonInLabel',
+    left_verdict: 'trkReasonOutLabel',
+    rebalance_verdict: 'trkReasonEqual',
 };
 
 /** Translation key of a known reason code, else null. */

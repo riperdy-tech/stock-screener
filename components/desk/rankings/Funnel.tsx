@@ -91,7 +91,7 @@ export function FunnelRow({ counts, ready, phase, held, step, onStep }: {
  *  names with an AI verdict (a count only). A number that is not loaded yet reads "—", never a false 0. */
 export function FunnelLine({ counts, withVerdict, step, onStep }: {
     counts: FunnelCounts;
-    /** List names with a BUY, WATCH or AVOID from `aiVerdict`; null while the data is loading. */
+    /** List names with a value (every label but "Not valued"); null while the data is loading. */
     withVerdict: number | null;
     step: FunnelStep;
     onStep: (s: FunnelStep) => void;
