@@ -69,7 +69,7 @@ export function ValuationTriadHero({ verdict, bundle, runIvs }: ValuationTriadHe
                         Valuation Triad & Scenario Distribution
                     </Micro>
                 </div>
-                <div className="font-mono text-[11px] text-ink-3">
+                <div className="font-mono text-[12px] text-ink-3">
                     Axis: {fmtMoney(axisMin, 0)} — {fmtMoney(axisMax, 0)}
                 </div>
             </div>
@@ -140,23 +140,23 @@ export function ValuationTriadHero({ verdict, bundle, runIvs }: ValuationTriadHe
             </div>
 
             {/* Labels below the track */}
-            <div className="mt-4 grid grid-cols-2 sm:grid-cols-4 gap-3 font-mono text-[11px] pt-1">
+            <div className="mt-4 grid grid-cols-2 sm:grid-cols-4 gap-3 font-mono text-[12px] pt-1">
                 {/* Bear Case */}
                 <div className="p-2 border border-rule-10 bg-page rounded">
-                    <span className="block text-ink-3 text-[10px] uppercase tracking-wider">Bear Case IV</span>
+                    <span className="block text-ink-3 text-[11px] uppercase tracking-wider">Bear Case IV</span>
                     <span className={`text-[14px] font-bold ${blocked ? 'text-off' : 'text-neg'}`}>{fmtMoney(bearIv)}</span>
-                    <span className={`block text-[10px] mt-0.5 ${blocked ? 'text-off' : 'text-neg/80'}`}>
+                    <span className={`block text-[11px] mt-0.5 ${blocked ? 'text-off' : 'text-neg/80'}`}>
                         {fmtSignedPct(downsidePct)} vs price
                     </span>
                 </div>
 
                 {/* Market Price */}
                 <div className="p-2 border border-rule-18 bg-wash/[0.04] rounded">
-                    <span className="block text-ink-3 text-[10px] uppercase tracking-wider">Market Price</span>
+                    <span className="block text-ink-3 text-[11px] uppercase tracking-wider">Market Price</span>
                     <span className="text-[14px] font-bold text-ink">{fmtMoney(price)}</span>
-                    <span className="block text-[10px] text-ink-2 mt-0.5">Today&apos;s Quote</span>
+                    <span className="block text-[11px] text-ink-2 mt-0.5">Today&apos;s Quote</span>
                     {verdict.verdict_price != null && (
-                        <span className="block text-[10px] text-ink-3 mt-0.5">
+                        <span className="block text-[11px] text-ink-3 mt-0.5">
                             Price at verdict {fmtMoney(verdict.verdict_price)} on {verdict.date ?? '—'}
                         </span>
                     )}
@@ -164,35 +164,35 @@ export function ValuationTriadHero({ verdict, bundle, runIvs }: ValuationTriadHe
 
                 {/* Base Case IV */}
                 <div className={`p-2 border border-rule-14 rounded ${blocked ? 'bg-wash/[0.04]' : 'bg-pos/[0.04]'}`}>
-                    <span className="block text-ink-3 text-[10px] uppercase tracking-wider">Base Case IV</span>
+                    <span className="block text-ink-3 text-[11px] uppercase tracking-wider">Base Case IV</span>
                     <span className={`text-[14px] font-bold ${blocked ? '' : 'text-pos'}`} style={blocked ? { color: MUTED } : undefined}>{fmtMoney(baseIv)}</span>
-                    <span className={`block text-[10px] mt-0.5 ${blocked ? '' : 'text-pos/90'}`} style={blocked ? { color: MUTED } : undefined}>
+                    <span className={`block text-[11px] mt-0.5 ${blocked ? '' : 'text-pos/90'}`} style={blocked ? { color: MUTED } : undefined}>
                         {fmtSignedPct(mosPct)} Margin of Safety
                     </span>
                 </div>
 
                 {/* Bull Case */}
                 <div className="p-2 border border-rule-10 rounded">
-                    <span className="block text-ink-3 text-[10px] uppercase tracking-wider">Bull Case IV</span>
+                    <span className="block text-ink-3 text-[11px] uppercase tracking-wider">Bull Case IV</span>
                     <span className={`text-[14px] font-bold ${blocked ? 'text-off' : 'text-pos'}`}>{fmtMoney(bullIv)}</span>
-                    <span className={`block text-[10px] mt-0.5 ${blocked ? 'text-off' : 'text-pos/80'}`}>
+                    <span className={`block text-[11px] mt-0.5 ${blocked ? 'text-off' : 'text-pos/80'}`}>
                         {fmtSignedPct(bullUpsidePct)} Expansion
                     </span>
                 </div>
             </div>
 
             {/* Summary Skew Bar */}
-            <div className="mt-3.5 flex flex-wrap items-center justify-between gap-3 border-t border-rule-10 pt-3 text-[11px]">
+            <div className="mt-3.5 flex flex-wrap items-center justify-between gap-3 border-t border-rule-10 pt-3 text-[12px]">
                 <div className="flex items-center gap-2">
                     <span className="text-ink-3">Asymmetric Payoff Skew:</span>
-                    <span className="font-mono font-bold text-ink text-[12px]">
+                    <span className="font-mono font-bold text-ink text-[13px]">
                         {skew != null ? `${skew.toFixed(2)}x` : '—'}
                     </span>
-                    <span className="text-ink-3 text-[10px]">
+                    <span className="text-ink-3 text-[11px]">
                         ({skew != null && skew >= 2.0 ? 'Highly Asymmetric Reward/Risk' : skew != null && skew >= 1.0 ? 'Favorable Skew' : 'Symmetric / Unfavorable'})
                     </span>
                 </div>
-                <div className="text-ink-3 text-[10.5px]">
+                <div className="text-ink-3 text-[11.5px]">
                     Bear case value: {fmtMoney(bearIv)}
                 </div>
             </div>

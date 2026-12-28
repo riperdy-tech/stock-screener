@@ -16,7 +16,7 @@ export function TrackSection({ title, sub, className, children }: {
         <section className={clsx('mt-9', className)}>
             <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-0.5 border-t border-ink pt-3">
                 <h2 className="text-[14px] font-semibold text-ink">{title}</h2>
-                {sub && <span className="text-[12px] text-ink-2">{sub}</span>}
+                {sub && <span className="text-[13px] text-ink-2">{sub}</span>}
             </div>
             {children}
         </section>

@@ -31,7 +31,7 @@ const useWord = () => {
     return (w: string | null) => (w === null ? DASH : (econWordKey(w) ? t(econWordKey(w) as Key) : w));
 };
 
-const Off = ({ children }: { children: React.ReactNode }) => <p className="mt-3 font-mono text-[11px] text-off">{children}</p>;
+const Off = ({ children }: { children: React.ReactNode }) => <p className="mt-3 font-mono text-[12px] text-off">{children}</p>;
 
 function MarketBlock({ ms }: { ms: MriMarketState }) {
     const { t } = useLanguage();
@@ -49,11 +49,11 @@ function MarketBlock({ ms }: { ms: MriMarketState }) {
                     />
                 ))}
             </div>
-            <div className="mt-4 space-y-1.5 text-[13px] text-ink-2">
+            <div className="mt-4 space-y-1.5 text-[14px] text-ink-2">
                 <p><Micro className="mr-2">{t('mcTLeaders')}</Micro>{moves(leaders)}</p>
                 <p><Micro className="mr-2">{t('mcTLaggards')}</Micro>{moves(laggards)}</p>
             </div>
-            <p className="mt-2 font-mono text-[11px] text-off">{t('mcTVsIndex')}</p>
+            <p className="mt-2 font-mono text-[12px] text-off">{t('mcTVsIndex')}</p>
         </Section>
     );
 }
@@ -66,7 +66,7 @@ function NewsBlock({ dr, pricesDriver }: { dr: MriDailyRead | null; pricesDriver
         return (
             <Section title={t('mcTNews')}>
                 <Off>{t('mcTNoRead')}</Off>
-                {dr?.detail && <p className="mt-1 font-mono text-[11px] text-off">{dr.detail}</p>}
+                {dr?.detail && <p className="mt-1 font-mono text-[12px] text-off">{dr.detail}</p>}
             </Section>
         );
     }
@@ -76,16 +76,16 @@ function NewsBlock({ dr, pricesDriver }: { dr: MriDailyRead | null; pricesDriver
     const quotes = dr.quotes ?? [];
     return (
         <Section title={t('mcTNews')}>
-            {state === 'kept' && <p className="mt-3 font-mono text-[11px] text-warn">{fill(t('mcTKept'), { d: dr.carried_from ?? DASH })}</p>}
-            {read.why && <p className="mt-3 text-[13px] leading-relaxed text-ink">{read.why}</p>}
-            <p className="mt-3 font-mono text-[11px] text-ink-2">
-                {t('mcTNewsName')} {driverText(driverPhrase(read.driver))} · {t('mcTPricesName')} {driverText(driverPhrase(pricesDriver ?? dr.prices?.driver))} · {agree ? t(agree) : DASH}
+            {state === 'kept' && <p className="mt-3 font-mono text-[12px] text-warn">{fill(t('mcTKept'), { d: dr.carried_from ?? DASH })}</p>}
+            {read.why && <p className="mt-3 text-[14px] leading-relaxed text-ink">{read.why}</p>}
+            <p className="mt-3 font-mono text-[12px] text-ink-2">
+                {t('mcTNewsName')} {driverText(driverPhrase(read.driver))} · {t('mcTPricesName')} {driverText(driverPhrase(pricesDriver ?? dr.prices?.driver))}{agree && <> · {t(agree)}</>}
             </p>
             {read.changed_since_previous && (
-                <p className="mt-3 text-[13px] text-ink-2"><Micro className="mr-2">{t('mcTChanged')}</Micro>{read.changed_since_previous}</p>
+                <p className="mt-3 text-[14px] text-ink-2"><Micro className="mr-2">{t('mcTChanged')}</Micro>{read.changed_since_previous}</p>
             )}
             {exposed.length > 0 && (
-                <ul className="mt-3 space-y-1.5 text-[13px] text-ink-2">
+                <ul className="mt-3 space-y-1.5 text-[14px] text-ink-2">
                     {exposed.map((x, i) => {
                         const k = exposedKey(x.direction);
                         return (
@@ -99,20 +99,20 @@ function NewsBlock({ dr, pricesDriver }: { dr: MriDailyRead | null; pricesDriver
                 </ul>
             )}
             {quotes.length > 0 && (
-                <ul className="mt-3 space-y-1.5 text-[12.5px] text-ink-2">
+                <ul className="mt-3 space-y-1.5 text-[13.5px] text-ink-2">
                     {quotes.map((q, i) => {
                         const href = safeHttpUrl(q.source_url);
                         const text = `“${q.text ?? DASH}”`;
                         return (
                             <li key={i} className="break-words">
                                 {href ? <a href={href} target="_blank" rel="noopener noreferrer" className="underline decoration-rule-18 underline-offset-2 hover:text-ink">{text}</a> : text}
-                                <span className="font-mono text-[11px] text-off"> · {q.source ?? DASH} · {q.published_at ? q.published_at.slice(0, 10) : DASH}</span>
+                                <span className="font-mono text-[12px] text-off"> · {q.source ?? DASH} · {q.published_at ? q.published_at.slice(0, 10) : DASH}</span>
                             </li>
                         );
                     })}
                 </ul>
             )}
-            <p className="mt-3 font-mono text-[11px] leading-relaxed text-off">{dr.model ? `${dr.model} · ` : ''}{t('mcTNewsFoot')}</p>
+            <p className="mt-3 font-mono text-[12px] leading-relaxed text-off">{t('mcTNewsFoot')}</p>
         </Section>
     );
 }
@@ -122,7 +122,7 @@ function EconomyBlock({ es }: { es: MriEconomyState }) {
     const word = useWord();
     return (
         <Section title={t('mcTEconomy')}>
-            {es.summary && <p className="mt-3 text-[13px] leading-relaxed text-ink-2">{es.summary}</p>}
+            {es.summary && <p className="mt-3 text-[14px] leading-relaxed text-ink-2">{es.summary}</p>}
             <div className="mt-3 grid grid-cols-2 gap-x-4 gap-y-4 lg:grid-cols-4">
                 {economyRows(es).map((r) => (
                     <Metric
@@ -136,15 +136,15 @@ function EconomyBlock({ es }: { es: MriEconomyState }) {
     );
 }
 
-function MovesBlock({ x }: { x: MriDriverExposures }) {
+export function MovesBlock({ x }: { x: MriDriverExposures }) {
     const { t } = useLanguage();
     const drivers = driverMoveRows(x);
     const funds = fundRows(x);
     return (
         <Section title={t('mcTMoves')}>
-            {x.summary && <p className="mt-3 text-[13px] leading-relaxed text-ink-2">{x.summary}</p>}
+            {x.summary && <p className="mt-3 text-[14px] leading-relaxed text-ink-2">{x.summary}</p>}
             {drivers.length > 0 && (
-                <ul className="mt-3 space-y-1 font-mono text-[11px] text-ink-2">
+                <ul className="mt-3 space-y-1 font-mono text-[12px] text-ink-2">
                     {drivers.map((d) => (
                         <li key={d.id}>
                             {(['market', 'rates', 'oil'].includes(d.id) ? t(`mcTD${d.id}` as Key) : d.id)}: {d.change}
@@ -166,11 +166,11 @@ function MovesBlock({ x }: { x: MriDriverExposures }) {
                         </thead>
                         <tbody>
                             {funds.map((f) => (
-                                <tr key={f.id} className="border-b border-rule-10 text-[13px]">
+                                <tr key={f.id} className="border-b border-rule-10 text-[14px]">
                                     <td className="px-2 py-1.5 text-ink-2">{f.name}</td>
-                                    <td className="px-2 py-1.5 text-right font-mono text-[12px] text-ink">{sgn(f.realised)}</td>
-                                    <td className="px-2 py-1.5 text-right font-mono text-[12px] text-ink-2">{sgn(f.implied)}</td>
-                                    <td className="px-2 py-1.5 text-right font-mono text-[12px] text-ink-2">{sgn(f.unexplained)}</td>
+                                    <td className="px-2 py-1.5 text-right font-mono text-[13px] text-ink">{sgn(f.realised)}</td>
+                                    <td className="px-2 py-1.5 text-right font-mono text-[13px] text-ink-2">{sgn(f.implied)}</td>
+                                    <td className="px-2 py-1.5 text-right font-mono text-[13px] text-ink-2">{sgn(f.unexplained)}</td>
                                 </tr>
                             ))}
                         </tbody>
@@ -182,21 +182,16 @@ function MovesBlock({ x }: { x: MriDriverExposures }) {
     );
 }
 
-/** The four blocks, in order. A block whose file did not load is left out; the news block says "No news read today" instead. */
-export function TodaySection({ market, economy, exposures, dailyRead, loaded }: {
-    market: MriMarketState | null; economy: MriEconomyState | null; exposures: MriDriverExposures | null; dailyRead: MriDailyRead | null; loaded: boolean;
+/** The market, the news read and the economy, in order. A block whose file did not load is left out; the news block says "No news read today" instead. */
+export function TodaySection({ market, economy, dailyRead, loaded }: {
+    market: MriMarketState | null; economy: MriEconomyState | null; dailyRead: MriDailyRead | null; loaded: boolean;
 }) {
-    const { t } = useLanguage();
-    if (!market && !economy && !exposures && !dailyRead && !loaded) return null;
+    if (!market && !economy && !dailyRead && !loaded) return null;
     return (
-        <section>
-            <h2 className="text-[16px] font-bold text-ink">{t('mcTToday')}</h2>
-            <div className="mt-3 space-y-6">
+        <>
                 {market && <MarketBlock ms={market} />}
                 {loaded && <NewsBlock dr={dailyRead} pricesDriver={market?.driver} />}
                 {economy && <EconomyBlock es={economy} />}
-                {exposures && <MovesBlock x={exposures} />}
-            </div>
-        </section>
+        </>
     );
 }

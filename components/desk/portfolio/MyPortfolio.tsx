@@ -1,45 +1,77 @@
 'use client';
 
-// My Portfolio — the reader's actual holdings, stored in this browser, checked
-// against the machine. Saving a snapshot (Supabase, RLS-scoped) is what makes the
-// private `mine` ledger on Track Record possible. The stance column reads rebuilt-analyst
-// verdicts only (lib/desk/portfolio.ts holdingStance); old-analyst verdicts never show here.
+// My Portfolio: the reader's actual holdings, stored in this browser, each beside the Desk's own figures (price, our
+// value, the label). Saving a snapshot (Supabase, RLS-scoped) is what makes the private `mine` ledger on the Track
+// record page possible.
 
 import React, { useEffect, useMemo, useState } from 'react';
+import Link from 'next/link';
 import clsx from 'clsx';
 import { supabase } from '@/lib/supabase';
 import { Micro } from '../primitives';
-import { TONE_COLORS } from '@/lib/desk/tone';
+import { LabelChip } from '../rankings/DeskParts';
+import { Up, useRow, type TargetSources } from '../rankings/ListRow';
 import {
-    aiBookHoldings, holdingStance, loadPortfolio, parseBulkPortfolio, savePortfolio, SECTOR_LIMIT_PCT,
-    type Holding, type Stance, type StanceKind,
+    aiBookHoldings, loadPortfolio, parseBulkPortfolio, savePortfolio, SECTOR_LIMIT_PCT, type Holding,
 } from '@/lib/desk/portfolio';
+import type { DeskRow } from '@/lib/desk/rankings';
+import { stockHref } from '@/lib/desk/stockPage';
+import { livePrice } from '@/lib/desk/rowText';
 import { fill } from '@/lib/desk/text';
-import { vetoFallback, vetoKey } from '@/lib/desk/veto';
-import type { DepthVerdict, FactorEntry } from '@/lib/data-service';
-import type { StockInfo } from '@/lib/desk/useDeskData';
+import { valueLabel } from '@/lib/desk/yardstick';
 import { useLanguage } from '@/components/LanguageContext';
 
 interface Props {
-    factor: Record<string, FactorEntry>;
-    depth: Record<string, DepthVerdict>;
+    rows: DeskRow[];
+    sources: TargetSources;
     ledgers: unknown;
-    stockInfo: Record<string, StockInfo>;
-    onSelect: (t: string) => void;
     user: any;
     onRequireLogin: () => void;
 }
 
-const STANCE_COLOR: Record<StanceKind, string> = {
-    no_coverage: TONE_COLORS.MUTED, vetoed: TONE_COLORS.MUTED, no_analysis: 'var(--ink-2)',
-    blocked: TONE_COLORS.MUTED, reduce: TONE_COLORS.NEG, fair: TONE_COLORS.FAIR,
-    buy: TONE_COLORS.POS, no_run: TONE_COLORS.MUTED,
-};
+const CELL = 'px-2 py-2.5';
+const NUM = `${CELL} text-right tabular-nums whitespace-nowrap`;
 
-// Phone: ticker + weight + remove on line 1, stance and note stacked below. Tablet and up: four columns.
-const GRID = 'grid grid-cols-[minmax(0,1fr)_auto_24px] items-baseline gap-x-3 gap-y-1 sm:grid-cols-[96px_70px_minmax(0,1.4fr)_minmax(0,1fr)_24px] sm:gap-x-4';
+interface Held extends Holding { wt: number; row?: DeskRow }
 
-export function MyPortfolio({ factor, depth, ledgers, stockInfo, onSelect, user, onRequireLogin }: Props) {
+/** What the Desk shows for a holding it covers. */
+function DeskCells({ row, sources }: { row: DeskRow; sources: TargetSources }) {
+    const x = useRow(row, sources);
+    return (
+        <>
+            <td className={clsx(NUM, 'hidden sm:table-cell')}>{x.price}</td>
+            <td className={clsx(NUM, 'hidden sm:table-cell')}>{x.ours}</td>
+            <td className={NUM}><Up u={x.f.up} far={x.f.ours?.far} /></td>
+            <td className={clsx(CELL, 'hidden sm:table-cell')}><LabelChip label={x.label} />{x.note && <span className="block text-[12px] text-warn">{x.note}</span>}</td>
+        </>
+    );
+}
+
+function HoldingRow({ h, sources, onRemove }: { h: Held; sources: TargetSources; onRemove: () => void }) {
+    const { t } = useLanguage();
+    return (
+        <tr className="border-t border-rule-10">
+            <td className={clsx(CELL, 'min-w-0 pl-0')}>
+                {h.row ? <Link href={stockHref(h.ticker, '/?tab=portfolio')} className="font-semibold text-accent hover:text-ink">{h.ticker}</Link> : <span className="font-semibold">{h.ticker}</span>}
+                <span className="block max-w-[18ch] truncate text-[13px] text-ink-2 sm:max-w-[40ch]">{h.row?.info?.name}</span>
+                {h.row && <span className="mt-1 block sm:hidden"><LabelChip label={valueLabel(h.row, livePrice(h.row))?.label ?? 'not_valued'} /></span>}
+            </td>
+            <td className={NUM}>${h.value.toLocaleString()}<span className="block text-[13px] text-ink-2">{h.wt.toFixed(0)}%</span></td>
+            {h.row ? <DeskCells row={h.row} sources={sources} /> : (
+                <>
+                    <td className="hidden sm:table-cell" /><td className="hidden sm:table-cell" />
+                    <td className={clsx(NUM, 'text-[13px] text-off')}>{t('stNoCoverage')}</td>
+                    <td className="hidden sm:table-cell" />
+                </>
+            )}
+            <td className="py-2.5 pl-2 text-right">
+                <button type="button" onClick={onRemove} className="text-[13px] text-off hover:text-neg" aria-label={fill(t('pfRemove'), { ticker: h.ticker })}>✕</button>
+            </td>
+        </tr>
+    );
+}
+
+export function MyPortfolio({ rows: deskRows, sources, ledgers, user, onRequireLogin }: Props) {
     const { t } = useLanguage();
     const [holdings, setHoldings] = useState<Holding[]>([]);
     const [cash, setCash] = useState(0);
@@ -137,56 +169,30 @@ export function MyPortfolio({ factor, depth, ledgers, stockInfo, onSelect, user,
     const total = holdings.reduce((s, h) => s + h.value, 0) + cash;
 
     const { rows, sectorBreaches } = useMemo(() => {
+        const desk = new Map(deskRows.map((r) => [r.ticker, r]));
         const sectorWeights: Record<string, number> = {};
-        const out = holdings.map((h) => {
+        const out: Held[] = holdings.map((h) => {
             const wt = total > 0 ? (h.value / total) * 100 : 0;
-            const entry = factor[h.ticker];
-            const stance = holdingStance(entry, depth[h.ticker]);
-            const sector = stockInfo[h.ticker]?.sector || 'Unknown';
+            const row = desk.get(h.ticker);
+            const sector = row?.info?.sector || 'Unknown';
             sectorWeights[sector] = (sectorWeights[sector] || 0) + wt;
-            return { ...h, wt, entry, stance };
+            return { ...h, wt, row };
         });
-        return {
-            rows: out,
-            sectorBreaches: Object.entries(sectorWeights).filter(([, w]) => w > SECTOR_LIMIT_PCT),
-        };
-    }, [holdings, total, factor, depth, stockInfo]);
-
-    const stanceText = (st: Stance): string => {
-        switch (st.kind) {
-            case 'no_coverage': return t('stNoCoverage');
-            case 'no_analysis': return t('stNoAnalysis');
-            case 'vetoed': {
-                const key = st.vetoCode ? vetoKey(st.vetoCode) : null;
-                return `${t('stVetoed')} · ${key ? t(key) : vetoFallback(st.vetoCode ?? '')}`;
-            }
-            case 'blocked': return st.reasons ? `${t('stBlocked')} · ${st.reasons}` : t('stBlocked');
-            case 'reduce': return t('stReduce');
-            case 'fair': return t('stFair');
-            case 'buy': return st.size ? `${t('stBuy')} · ${st.size}` : t('stBuy');
-            case 'no_run': return t('stNoRun');
-        }
-    };
-    // Thesis status / follow-up status of the rebuilt verdict, else an em dash.
-    const noteText = (st: Stance): string => {
-        const parts = [
-            st.thesis ? fill(t('pfThesis'), { s: st.thesis.replace(/_/g, ' ') }) : null,
-            st.followup ? fill(t('pfFollowup'), { s: st.followup.replace(/_/g, ' ') }) : null,
-        ].filter((x): x is string => x !== null);
-        return parts.length ? parts.join(' · ') : '—';
-    };
+        return { rows: out, sectorBreaches: Object.entries(sectorWeights).filter(([, w]) => w > SECTOR_LIMIT_PCT) };
+    }, [holdings, total, deskRows]);
 
     const aiHolds = aiBookHoldings(ledgers);
     const aiHoldsText = aiHolds === null ? '—'
         : aiHolds === 0 ? t('pfCashWord') : aiHolds === 1 ? t('pfNameOne') : fill(t('pfNames'), { n: aiHolds });
 
-    const field = 'border border-rule-24 bg-transparent px-2.5 py-1.5 font-mono text-[11px] text-ink outline-none focus:border-accent';
+    const field = 'h-9 rounded-ctl border border-rule-24 bg-transparent px-3 text-[14px] text-ink outline-none focus:border-accent';
+    const button = 'h-9 rounded-ctl border border-rule-24 px-3.5 text-[14px] text-ink-2 hover:bg-hover hover:text-ink disabled:opacity-40';
     const cashPct = total > 0 ? (cash / total) * 100 : 0;
 
     return (
         <section>
-            <h1 className="text-[22px] font-bold tracking-head text-ink sm:text-[24px]">{t('portMine')}</h1>
-            <p className="mt-1 text-[13.5px] text-ink-2">{t('pfSub')}</p>
+            <h1 className="text-[26px] font-bold tracking-head text-ink">{t('portMine')}</h1>
+            <p className="mt-0.5 text-[14px] text-ink-2">{t('pfSub')}</p>
 
             <div className="mt-4 flex flex-wrap items-center gap-2">
                 <input
@@ -201,14 +207,14 @@ export function MyPortfolio({ factor, depth, ledgers, stockInfo, onSelect, user,
                     type="number" min="0" placeholder={t('pfValue')} aria-label="Market value"
                     className={clsx(field, 'w-28')}
                 />
-                <button onClick={addHolding} className="border border-ink bg-ink px-3.5 py-1.5 text-[12px] font-bold text-surface hover:opacity-85">
+                <button onClick={addHolding} className="h-9 rounded-ctl border border-ink bg-ink px-4 text-[14px] font-semibold text-surface hover:opacity-85">
                     {t('pfAdd')}
                 </button>
-                <button onClick={() => setShowBulk((v) => !v)} className="border border-rule-24 px-3.5 py-1.5 text-[12px] text-ink-2 hover:text-ink">
+                <button onClick={() => setShowBulk((v) => !v)} className={button}>
                     {t('pfPaste')}
                 </button>
                 <label className="flex items-center gap-2 sm:ml-2">
-                    <Micro>Cash $</Micro>
+                    <span className="text-[14px] text-ink-2">{t('pfCash')} $</span>
                     <input
                         value={cash ?? ''} onChange={(e) => setCash(parseFloat(e.target.value) || 0)}
                         type="number" min="0" aria-label="Cash"
@@ -219,7 +225,7 @@ export function MyPortfolio({ factor, depth, ledgers, stockInfo, onSelect, user,
                     onClick={saveSnapshot}
                     disabled={holdings.length === 0}
                     title="Saves your holdings to the cloud so the daily tracker measures your real portfolio in the 'mine' ledger"
-                    className="border border-rule-24 px-3 py-1.5 text-[12px] font-bold text-ink-2 hover:text-ink disabled:opacity-40"
+                    className={button}
                 >
                     {t('portSaveSnapshot')}
                 </button>
@@ -228,7 +234,7 @@ export function MyPortfolio({ factor, depth, ledgers, stockInfo, onSelect, user,
 
             {showBulk && (
                 <div className="mt-3 border border-rule-14 p-3">
-                    <p className="text-[12px] leading-relaxed text-ink-2">
+                    <p className="text-[13px] leading-relaxed text-ink-2">
                         One position per line: <span className="font-mono text-ink">TICKER value</span> — the <b>last number</b> on
                         each line is taken as market value, so broker rows with extra columns paste fine.
                         Separators: spaces, commas or tabs. <span className="font-mono text-ink">CASH 5000</span> sets cash.
@@ -237,13 +243,13 @@ export function MyPortfolio({ factor, depth, ledgers, stockInfo, onSelect, user,
                         value={bulkText} onChange={(e) => setBulkText(e.target.value)}
                         rows={6} placeholder={'NVDA 12500\nAAPL 8000\nINCY 5,250.75\nCASH 3000'}
                         aria-label="Bulk paste holdings"
-                        className="mt-2 w-full border border-rule-24 bg-transparent p-2 font-mono text-[11.5px] text-ink outline-none focus:border-accent"
+                        className="mt-2 w-full border border-rule-24 bg-transparent p-2 font-mono text-[12.5px] text-ink outline-none focus:border-accent"
                     />
                     <div className="mt-2 flex flex-wrap items-center gap-2">
-                        <button onClick={() => importBulk(false)} className="border border-ink bg-ink px-3 py-1.5 text-[12px] font-bold text-surface hover:opacity-85">
+                        <button onClick={() => importBulk(false)} className="border border-ink bg-ink px-3 py-1.5 text-[13px] font-bold text-surface hover:opacity-85">
                             Import (merge)
                         </button>
-                        <button onClick={() => importBulk(true)} className="border border-warn/50 px-3 py-1.5 text-[12px] font-bold text-warn hover:bg-warn/10">
+                        <button onClick={() => importBulk(true)} className="border border-warn/50 px-3 py-1.5 text-[13px] font-bold text-warn hover:bg-warn/10">
                             Replace all
                         </button>
                         {bulkStatus && <Micro className="normal-case tracking-normal">{bulkStatus}</Micro>}
@@ -251,69 +257,46 @@ export function MyPortfolio({ factor, depth, ledgers, stockInfo, onSelect, user,
                 </div>
             )}
 
-            {rows.length > 0 && (
+            {rows.length > 0 ? (
                 <>
-                    <div className={clsx('mt-5 hidden border-b border-ink pb-2 sm:grid', GRID)}>
-                        <span className="font-mono text-[11px] text-off">{t('pfHolding')}</span>
-                        <span className="font-mono text-[11px] text-off">{t('pfWeight')}</span>
-                        <span className="font-mono text-[11px] text-off">{t('pfStance')}</span>
-                        <span className="font-mono text-[11px] text-off">{t('pfNote')}</span>
-                        <span />
+                    <div className="mt-5 overflow-x-auto">
+                        <table className="w-full border-collapse text-[14px] text-ink">
+                            <thead>
+                                <tr className="text-[13px] text-ink-2">
+                                    <th scope="col" className="px-2 pb-2 pl-0 text-left font-normal">{t('uiColCompany')}</th>
+                                    <th scope="col" className="px-2 pb-2 text-right font-normal">{t('pfWeight')}</th>
+                                    <th scope="col" className="hidden px-2 pb-2 text-right font-normal sm:table-cell">{t('uiColPrice')}</th>
+                                    <th scope="col" className="hidden px-2 pb-2 text-right font-normal sm:table-cell">{t('stOurs')}</th>
+                                    <th scope="col" className="px-2 pb-2 text-right font-normal">{t('uiColUp')}</th>
+                                    <th scope="col" className="hidden px-2 pb-2 text-left font-normal sm:table-cell">{t('uiColLabel')}</th>
+                                    <th />
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {rows.map((h) => (
+                                    <HoldingRow key={h.ticker} h={h} sources={sources} onRemove={() => setHoldings((prev) => prev.filter((x) => x.ticker !== h.ticker))} />
+                                ))}
+                                {cash > 0 && (
+                                    <tr className="border-t border-rule-10">
+                                        <td className={clsx(CELL, 'pl-0 font-semibold')}>{t('pfCash')}</td>
+                                        <td className={NUM}>${cash.toLocaleString()}<span className="block text-[13px] text-ink-2">{cashPct.toFixed(0)}%</span></td>
+                                        <td colSpan={5} />
+                                    </tr>
+                                )}
+                            </tbody>
+                        </table>
                     </div>
-                    <div className="mt-4 border-t border-ink sm:hidden" />
-                    {rows.map((r) => (
-                        <div key={r.ticker} className={clsx(GRID, 'border-b border-rule-10 py-2.5')}>
-                            <button
-                                onClick={() => r.entry && onSelect(r.ticker)}
-                                className="text-left text-[13px] font-bold text-ink hover:text-accent"
-                            >
-                                {r.ticker}
-                            </button>
-                            <span className="text-right font-mono text-[11px] text-ink sm:text-left" title={`$${r.value.toLocaleString()}`}>
-                                {r.wt.toFixed(0)} %
-                            </span>
-                            <span
-                                className="order-last col-span-3 min-w-0 break-words font-mono text-[11px] font-semibold sm:order-none sm:col-span-1"
-                                style={{ color: STANCE_COLOR[r.stance.kind] }}
-                            >
-                                {stanceText(r.stance)}
-                            </span>
-                            <span className="order-last col-span-3 min-w-0 break-words text-[12px] text-ink-2 sm:order-none sm:col-span-1">
-                                {noteText(r.stance)}
-                            </span>
-                            <button
-                                onClick={() => setHoldings((prev) => prev.filter((h) => h.ticker !== r.ticker))}
-                                className="text-right font-mono text-[11px] text-ink-3 hover:text-neg"
-                                aria-label={fill(t('pfRemove'), { ticker: r.ticker })}
-                            >
-                                ✕
-                            </button>
-                        </div>
-                    ))}
-                    {cash > 0 && (
-                        <div className={clsx(GRID, 'border-b border-rule-10 py-2.5')}>
-                            <span className="text-[13px] font-bold text-ink">{t('pfCash')}</span>
-                            <span className="text-right font-mono text-[11px] text-ink sm:text-left">{cashPct.toFixed(0)} %</span>
-                        </div>
-                    )}
-
-                    <div className="mt-3 flex flex-wrap gap-x-5 gap-y-1.5 font-mono text-[11px] text-ink-2">
+                    <div className="mt-3 flex flex-wrap gap-x-5 gap-y-1.5 border-t border-rule-14 pt-3 text-[13px] text-ink-2">
                         <span>{t('pfTotal')} <b className="text-ink">${total.toLocaleString()}</b></span>
-                        <span>{t('pfCashPct')} <b className="text-ink">{cashPct.toFixed(1)} %</b></span>
                         {sectorBreaches.map(([sector, w]) => (
-                            <span key={sector} className="text-warn">● {fill(t('pfConc'), { sector, w: w.toFixed(0) })}</span>
+                            <span key={sector} className="text-warn">{fill(t('pfConc'), { sector, w: w.toFixed(0) })}</span>
                         ))}
-                        <span>{t('pfAiHolds')} <b className="text-ink">{aiHoldsText}</b></span>
                     </div>
                 </>
-            )}
-
-            {rows.length === 0 && (
-                <>
-                    <p className="mt-4 text-[12.5px] text-ink-2">{t('pfEmpty')}</p>
-                    <p className="mt-3 font-mono text-[11px] text-ink-2">{t('pfAiHolds')} <b className="text-ink">{aiHoldsText}</b></p>
-                </>
-            )}
+            ) : <p className="mt-6 text-[14px] text-ink-2">{t('pfEmpty')}</p>}
+            <p className="mt-3 text-[13px] text-ink-3">
+                {t('pfAiHolds')} {aiHoldsText}. <Link href="/track" className="text-accent hover:text-ink">{t('trackHeadline')}</Link>
+            </p>
         </section>
     );
 }

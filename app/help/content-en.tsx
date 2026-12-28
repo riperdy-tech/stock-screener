@@ -38,8 +38,8 @@ export function EnglishHelpBody() {
                         <li>
                             The main paper book is the AI book. It holds, in equal weight, every stock the AI analyst
                             currently labels Significantly undervalued, including stocks analysed on request, not only the
-                            screener&apos;s list. A stock enters when it gets that label and leaves when it loses it. It started on 27
-                            November 2026. It is simulated; no real money is involved.
+                            screener&apos;s list. A stock enters when it gets that label and leaves when it loses it. The present record
+                            started on 22 December 2026. It is simulated; no real money is involved.
                         </li>
                         <li>
                             The AI analyst reads the filings of the names on the screener&apos;s list. Its analysis is on each stock
@@ -49,12 +49,13 @@ export function EnglishHelpBody() {
                         </li>
                         <li>
                             The earlier verdict analyst, with its gate and its AI paper book, was stopped in October 2026
-                            after it was ruled invalid. Its record stays on the Track page, labelled as the stopped
+                            after it was ruled invalid. Its record stays on the Track record page, labelled as the stopped
                             analyst&apos;s. See <A href="#relaunch">What is live, stopped and next</A>.
                         </li>
                         <li>
-                            A daily follow-up of held names, reading new filings and news, is being rebuilt. It is not
-                            running yet. Real-money mirroring is halted; this site never trades.
+                            News on the stocks the AI analyst has read is checked every day, the AI book&apos;s stocks first, and news
+                            that could change a value leads to a new read. See <A href="#followup">Keeping the values current</A>.
+                            Real-money mirroring is halted; this site never trades.
                         </li>
                         <li>
                             Nothing here is proven yet. The AI book has run far too short a time to say anything, and the AI
@@ -101,9 +102,9 @@ export function EnglishHelpBody() {
                         is kept as the record. See <A href="#gate">The gate</A>.
                     </li>
                     <li>
-                        <b>Follow-up — watches daily.</b> A daily check of held names against new filings and news is
-                        being rebuilt. It only ever asks for a fresh look; it never sells.{' '}
-                        <b>Not running yet.</b> See <A href="#followup">The daily follow-up</A>.
+                        <b>Follow-up — watches daily.</b> New filings and news on the stocks already read are checked every day,
+                        and what matters leads to a new read. It never sells anything by itself. See{' '}
+                        <A href="#followup">Keeping the values current</A>.
                     </li>
                     <li>
                         <b>Grading — scores the record.</b> The paper AI book is marked every day
@@ -120,62 +121,21 @@ export function EnglishHelpBody() {
             </Section>
 
             {/* Desk */}
-            <Section id="desk" title="Reading the desk">
-                <p>The desk is the main page. From top to bottom:</p>
+            <Section id="desk" title="Reading the Stocks page">
+                <p>
+                    The Stocks page is one table: today&apos;s list from the screener, then the other stocks the AI analyst has read.
+                </p>
                 <ul className="list-disc space-y-2 pl-5">
-                    <li>
-                        <b>The freshness strip</b> — when prices, the book and the latest verdict were last updated, a
-                        health dot, and the macro read on the right. See <A href="#health">System health</A>.
-                    </li>
-                    <li>
-                        <b>A notice</b>, when something needs saying.
-                    </li>
-                    <li>
-                        <b>The status line</b> — one sentence: how many list names the AI analyst has read, how many have a value,
-                        and the date of the newest reading.
-                    </li>
-                    <li>
-                        <b>The funnel</b> — five counts: US stocks → pass safety → make the list → AI read → valued.
-                        Clicking a step only <i>selects</i> it: the summary below changes, and &ldquo;show
-                        how&rdquo; opens the detail. It does not filter the table. Where a step removes names, its detail
-                        panel says why.
-                    </li>
-                    <li>
-                        <b>One table</b> for the list, in the sections below, with filters for door, sector and search. A filter that hides rows always says &ldquo;showing k of n&rdquo;.
-                    </li>
-                </ul>
-
-                <SubHeading>The sections of the table</SubHeading>
-                <ul className="list-disc space-y-2 pl-5">
-                    <li>
-                        <b>Research now</b> — the screener&apos;s top names, roughly the first 50 to 60, in screen order. It
-                        is a list of names worth your research time, not a buy list.
-                    </li>
-                    <li>
-                        <b>Watchlist</b> — the next names on the screener&apos;s list, in screen order. This is the screen&apos;s
-                        own band name; it is not a verdict.
-                    </li>
-                    <li>
-                        <b>Disqualified</b> — on the list but removed by a safety filter. The reason is shown beside it.
-                    </li>
+                    <li><b>The boxes at the top</b> split the table by valuation label, each with its count. Click one to see only those stocks.</li>
+                    <li><b>The filters</b> narrow it by sector, by the screen that found the stock, or by name.</li>
+                    <li><b>A column heading</b> sorts the table by that column; a second click turns the order round.</li>
+                    <li><b>How the list is made</b> opens the steps from all US stocks to today&apos;s list. Where a step removes stocks, it says why.</li>
                 </ul>
                 <p>
-                    The AI analyst&apos;s reading sits beside each name. Verdicts from the <Term term="rebuilt-analyst">earlier analyst</Term> no
-                    longer place names; one quiet line counts them, and each stays on its stock page under verdict history.
-                </p>
-
-                <SubHeading>Reading a row</SubHeading>
-                <p>
-                    Each row shows the company, today&apos;s price and the screener&apos;s rank. The AI analyst&apos;s reading sits beside
-                    it: when it was read, the value and its range where one could be computed (otherwise the reason),
-                    the gap between that value and the price, and how many of the AI analyst&apos;s claims were checked against the
-                    filings. A large gap is a reason to read the analysis, not a signal: many values sit far from the
-                    price. The screener side shows the door that listed the name, and five small bars for the pillars Q M R V
-                    G — quality, momentum, revisions, value and expectations gap. A bar grows up when the stock is above its
-                    sector peers and down when below. A dashed empty bar means the pillar is <i>missing</i>, not zero.
-                </p>
-                <p>
-                    Opening a name leads to its stock page.
+                    A row shows the company, today&apos;s price, our value and how far it is above or below the price, the label, the
+                    analysts&apos; target, market value, sector, and the screen that found the stock. A stock outside today&apos;s list was read
+                    earlier or on request. A stock that a safety filter removed carries the reason. The list is a set of names worth your
+                    research time, not a buy list.
                 </p>
 
                 <SubHeading>The AI analyst&apos;s value and range</SubHeading>
@@ -204,15 +164,15 @@ export function EnglishHelpBody() {
                 </p>
 
                 <SubHeading>The stock page</SubHeading>
+                <ul className="list-disc space-y-2 pl-5">
+                    <li><b>Overview</b> — the label, the price beside our value and the analysts&apos; target, a price chart, the main points and risks, and key numbers.</li>
+                    <li><b>Valuation</b> — the forecast behind the value, year by year, for each of the two runs. &ldquo;Why&rdquo; opens the reason and the quotes from the filings.</li>
+                    <li><b>Analysis</b> — what the AI analyst found in the filings, by topic. &ldquo;Source&rdquo; opens the sentence it rests on.</li>
+                    <li><b>News</b> — headlines checked since the last read, and what each one touches in the analysis.</li>
+                    <li><b>More</b> — how the stock got on the list, what the price expects, earlier verdicts, the paper books that hold it, and the raw report.</li>
+                </ul>
                 <p>
-                    The page for one name opens with the AI analyst&apos;s analysis: when it was read, its claims by topic with how many
-                    were confirmed in the filings, and its value where there is one. A verdict from the earlier analyst, if the name has one, stays under verdict history.
-                    The right column shows how the stock got on the list, what the price expects, a 400-day price chart, key
-                    financials and which paper books hold it.
-                </p>
-                <p>
-                    Under <b>⋯ → On-demand</b> is the request form and the list of the AI analyst&apos;s readings on request, each linking to its
-                    stock page.
+                    <b>More → On-demand</b> in the header is the request form, with the list of stocks read on request.
                 </p>
 
                 <SubHeading>Colour key — one meaning per colour</SubHeading>
@@ -329,7 +289,7 @@ export function EnglishHelpBody() {
                     Each of the first two doors turns its score into a <Term term="percentile" />, and the better of the
                     two is what a stock competes on. A <Term term="champion" /> — a stock in the top 10% on both doors —
                     gets a small bonus of +2, because being excellent and cheap at once is rare. A falling knife cannot be
-                    a champion. On the desk the door that listed a name is shown as a coloured square and its name.
+                    a champion. On the Stocks page the &ldquo;Found by&rdquo; column shows the door that listed a stock.
                 </p>
                 <SubHeading>Staying power</SubHeading>
                 <p>
@@ -371,7 +331,7 @@ export function EnglishHelpBody() {
                     <li><b>RESEARCH NOW</b> — the top of the list, roughly the first 50 to 60 names. Worth your research time today.</li>
                     <li><b>WATCHLIST</b> — the rest of the list, which holds about 150 names in all. This is the screen&apos;s own band name; it is not a verdict.</li>
                     <li><b>PASS</b> — scored, but not on the list.</li>
-                    <li><b>VETOED</b> — removed by a safety filter. No band, and the reason is written beside it; on the desk it sits under Disqualified.</li>
+                    <li><b>VETOED</b> — removed by a safety filter. No band, and the reason is written under its name on the Stocks page.</li>
                 </ul>
                 <SubHeading>What removes a stock</SubHeading>
                 <p>
@@ -466,7 +426,7 @@ export function EnglishHelpBody() {
                 </p>
                 <Callout kind="warn">
                     <b>Current state.</b> The earlier analyst is stopped. Its verdicts were ruled invalid, they are kept off
-                    the desk, and none of this is a track record. No new verdicts of this kind are being made. See{' '}
+                    the Stocks page, and none of this is a track record. No new verdicts of this kind are being made. See{' '}
                     <Term term="rebuilt-analyst" />.
                 </Callout>
             </Section>
@@ -497,7 +457,7 @@ export function EnglishHelpBody() {
                 <p>
                     A call that cannot name a valid crux gets no direction: the verdict is held at FAIR, and the stock page
                     says &ldquo;No valid stated disagreement → verdict held at FAIR&rdquo;. The gate has its own reason for
-                    the same thing, <code className="font-mono text-[12px]">directional_without_valid_crux</code>.
+                    the same thing, <code className="font-mono text-[13px]">directional_without_valid_crux</code>.
                 </p>
                 <SubHeading>On the stock page</SubHeading>
                 <p>
@@ -517,16 +477,15 @@ export function EnglishHelpBody() {
                 <p>
                     After a verdict is written, code re-checks it every time the data are rebuilt. A verdict counts only if
                     it passes <Term term="gate">the gate</Term>. Every verdict is marked <Term term="actionable" /> (yes or
-                    no), and when the answer is no, the desk gives the <Term term="gate-reason">gate reasons</Term> in plain words. A
+                    no), and when the answer is no, the stock page gives the <Term term="gate-reason">gate reasons</Term> in plain words. A
                     verdict that fails is still published and shown, with its reasons, but it can never be a recommendation
                     and never enters the AI paper book.
                 </p>
-                <p>Every reason the gate can give, with the wording the desk uses:</p>
+                <p>Every reason the gate can give, with the wording the stock page uses:</p>
                 <GateReasons />
                 <p>
-                    A verdict can have more than one reason. The desk shows these reasons in English in every language, so
-                    the words match exactly. The Desk&apos;s funnel step &ldquo;pass the gate&rdquo; counts how many rows
-                    carry each reason.
+                    A verdict can have more than one reason. The site shows these reasons in English in every language, so
+                    the words match exactly.
                 </p>
                 <Callout kind="info">
                     A blocked verdict is not deleted. It stays visible under <i>Blocked by the gate</i> as a record of what
@@ -536,81 +495,44 @@ export function EnglishHelpBody() {
             </Section>
 
             {/* Follow-up */}
-            <Section id="followup" title="The daily follow-up — monitoring never sells">
-                <Callout kind="warn">
-                    <b>Being rebuilt; not running yet.</b> The design below was built in October and never switched on. A
-                    new daily follow-up for held names is being built from it, and nothing has run on real data yet. The
-                    steps below are the October design; the rebuilt version will differ in detail.
-                </Callout>
+            <Section id="followup" title="Keeping the values current">
+                <p>A stock the AI analyst has read is read again when one of these happens:</p>
+                <ul className="list-disc space-y-2 pl-5">
+                    <li><b>A new report.</b> The company files a new annual or quarterly report.</li>
+                    <li>
+                        <b>News that matters.</b> Headlines on every stock already read are checked each day, the AI book&apos;s stocks first.
+                        One that could change the value leads to a new read. The checked headlines are on the stock&apos;s News tab.
+                    </li>
+                    <li>
+                        <b>Time.</b> A stock is read again after about 30 days, or after 90 days if we found it overvalued and its price is still
+                        above our value.
+                    </li>
+                </ul>
                 <p>
-                    Every verdict ends with a watch-list: the things that would matter if they happened. Once the follow-up
-                    is live, it checks each held name and each buy candidate once a day (<Term term="follow-up" />):
-                </p>
-                <ol className="list-decimal space-y-2 pl-5">
-                    <li>
-                        <b>Gather.</b> New SEC filings and company news not seen before, and whether the latest closes sit
-                        inside or outside the verdict&apos;s value band. No GPU is needed.
-                    </li>
-                    <li>
-                        <b>The code floor.</b> Exact signals that always queue a re-analysis, whatever any model says: an
-                        earnings release; a filing of the bankruptcy, restatement, delisting or change-of-control kind; a
-                        thesis rule that has just become true; a safety veto appearing on a held name; two closes on the far
-                        side of the value band (<Term term="code-floor" />).
-                    </li>
-                    <li>
-                        <b>The local model&apos;s read.</b> It checks each watch item against the day&apos;s material and
-                        answers only &ldquo;re-analyse now&rdquo; or &ldquo;nothing new&rdquo;. It is never shown the
-                        verdict or any valuation figure, and every quote it cites must be found word for word in the named
-                        source, checked by code.
-                    </li>
-                    <li>
-                        <b>Effects.</b> A re-analysis jumps the queue (<Term term="reanalysis-queued" />). New buying can be
-                        paused (<Term term="buy-paused" />). And every name is re-analysed at least every 14 days.
-                    </li>
-                </ol>
-                <SubHeading>Monitoring never sells</SubHeading>
-                <p>
-                    The follow-up only asks for a fresh look. A held name is removed only by a new verdict. If a re-analysis
-                    of a held name fails, its last good verdict is carried for at most two failures or 21 days, and the desk
-                    labels it <Term term="held-carry">held — verdict being re-checked</Term>. Buy paused never means sell.
-                    If the follow-up data is older than 36 hours or missing, a name is treated as paused, never as buyable.
-                </p>
-                <p>
-                    On the site this becomes the <Term term="waiting" /> section of the desk, and &ldquo;What we&apos;re
-                    watching&rdquo; on each stock page: every watch item with its status (reported, not found, unclear),
-                    whether it would break or confirm the thesis, the quote, its source and date, and whether the quote was
-                    verified.
+                    The check itself never sells anything and never changes a label. Only a new read does, and the AI book follows the label.
                 </p>
             </Section>
 
             {/* Relaunch */}
             <Section id="relaunch" title="What is live, stopped and next">
-                <p>Where each part of the system stands on 27 November 2026:</p>
+                <p>Where each part of the system stands at the end of December 2026:</p>
                 <ul className="list-disc space-y-2 pl-5">
                     <li>
-                        <b>Live.</b> The screener and its daily scoring; the AI analyst&apos;s analysis on the stock pages; and the AI
-                        book, marked every day on paper from 27 November 2026.
+                        <b>Live.</b> The screener and its daily scoring; the AI analyst&apos;s reads; the daily check of news and new filings; and
+                        the AI book, marked every day on paper.
                     </li>
                     <li>
-                        <b>Stopped.</b> The earlier verdict analyst and its gate. Its AI paper book holds only cash. Its
-                        record is kept on the Track page, labelled as the stopped analyst&apos;s.
+                        <b>Stopped.</b> The earlier verdict analyst and its gate. Its record is at the foot of the Track record page.
                     </li>
+                    <li><b>Off.</b> Real-money mirroring is halted. The site never trades.</li>
                     <li>
-                        <b>Being rebuilt.</b> The <A href="#followup">daily follow-up</A> of held names. It is not running.
-                    </li>
-                    <li>
-                        <b>Off.</b> Real-money mirroring is halted. The site never trades.
-                    </li>
-                    <li>
-                        <b>Next.</b> The AI book changes as verdicts change: after the periodic refresh, a new filing, or a news
-                        warning that triggers a re-read. Whether it does better than the benchmarks has not been measured,
-                        and it cannot be read until the book has several months of marks.
+                        <b>Not known yet.</b> Whether the AI book does better than the benchmarks. That needs several months of record.
                     </li>
                 </ul>
                 <SubHeading>The earlier AI record</SubHeading>
                 <p>
                     The earlier analyst&apos;s record was not reset, because that analyst did not go live again. It stays on
-                    the Track page, labelled as the stopped analyst&apos;s, and it allows no conclusion
+                    the Track record page, folded and labelled, and it allows no conclusion
                     (<Term term="record-reset" />).
                 </p>
             </Section>
@@ -622,62 +544,44 @@ export function EnglishHelpBody() {
                     AI book every day with real prices and assumed <Term term="transaction-costs" />. If the system
                     is wrong, this page will say so. Every number on it is paper (simulated) and covers a short period.
                 </p>
-                <SubHeading>The earlier analyst&apos;s verdict scoreboard</SubHeading>
-                <p>
-                    It comes first, before any returns, and it is the stopped analyst&apos;s record, not the AI analyst&apos;s: nothing on
-                    this page grades the AI analyst. It shows three counts — verdicts graded from the valid analyst,
-                    verdicts graded from the old analyst (labelled legacy and inconclusive), and verdicts still pending
-                    (<Term term="graded-pending" />) — then four horizon tiles (30, 91, 182 and 365 days) with how many are
-                    gradeable at each. The method is printed under it: entry is the first close on or after the verdict
-                    date, the benchmark uses the same dates, a horizon is graded only after it has fully elapsed, and
-                    repeat verdicts on one name are correlated. The data file&apos;s own caveats are shown word for word.
-                    While the count from the valid analyst is zero, no average-excess or percent-beat headline is shown.
-                </p>
-                <SubHeading>The banner</SubHeading>
-                <p>
-                    A banner at the top says that every book on the page is paper, that the AI book
-                    began on 27 November 2026 and has run far too short a time to show anything, that the AI analyst has not been
-                    graded on returns, and that the scoreboard and the old AI book belong to the stopped analyst.
-                </p>
                 <SubHeading>The paper books</SubHeading>
                 <ul className="list-disc space-y-2 pl-5">
                     <li>
-                        <b>AI book</b> — every stock the AI analyst currently labels Significantly undervalued, at equal weight, including
-                        stocks analysed on request. A stock enters when it gets that label and leaves when it loses it. It started on 27
-                        November 2026.
+                        <b>AI book</b> — every stock labelled Significantly undervalued, at equal weight, including stocks read on request. A
+                        stock enters when it gets that label and leaves when it loses it. The present record started on 22 December 2026,
+                        after a change in how values are computed; the record before that is kept but not shown.
                     </li>
                     <li>
-                        <b>Old AI book (stopped)</b> — followed the earlier analyst&apos;s verdicts that passed the gate
-                        (<Term term="rn-depth" />). It holds only cash.
+                        <b>AI book with limits</b> — up to 25 of those stocks at 4% each, with limits on sector, size and trading volume.
                     </li>
                     <li>
-                        <b>Code baseline (engine v2.1)</b> — a comparison book from October,
-                        paper only. Its picks stopped updating in mid-October. The <b>Claude book (paper)</b> holds the undervalued
-                        names of the Claude valuation run (an outside model reads pinned filings three times; code does the
-                        arithmetic) at equal weight, paper only, and is not yet graded on returns.
+                        <b>Code baseline</b> — the screener&apos;s code alone, without AI. Its picks stopped updating in mid-October 2026.
                     </li>
                     <li>
-                        <b>Control book</b> — every Research now name, with no AI (<Term term="control-book" />), since June
-                        2026.
+                        <b>Control</b> — every stock the screener ranks Research now, with no AI (<Term term="control-book" />), since June 2026.
                     </li>
                     <li>
                         <b>My book</b> — your own saved holdings, tracked like a fund (<Term term="unitization" />) so that
-                        adding money never fakes performance. Signed out, it asks you to log in.
+                        adding money never fakes performance. It needs a login.
                     </li>
                 </ul>
                 <p>
-                    Each book shows its return, how it did against QQQ, its maximum drawdown, win rate, open positions and
-                    average hold. Under the return and the benchmark comparison is the number of{' '}
-                    <Term term="observations" /> behind it. <Term term="sharpe-ratio" /> and <Term term="cagr" /> are
-                    hidden while there are too few observations — the page says &ldquo;not meaningful at n
-                    observations&rdquo; — because annualised ratios on a few weeks of data are noise.
+                    The table gives each book&apos;s return, how it did against QQQ, its maximum drawdown, win rate, number of stocks and days on
+                    record. &ldquo;Rules&rdquo; opens a book&apos;s full rules. <Term term="sharpe-ratio" /> and <Term term="cagr" /> appear there
+                    only from 60 trading days (<Term term="observations" />), because yearly ratios on a few weeks of data are noise.
                 </p>
-                <SubHeading>Growth of 100, and the ledger</SubHeading>
+                <SubHeading>Growth of 100, holdings and trades</SubHeading>
                 <p>
-                    Growth of 100 plots the books and the benchmarks (<Term term="qqq" />, <Term term="spy" />, <Term term="iwm" /> and a few
-                    more) from the same start, with a window selector and a what-if cost box that re-costs every trade. The ledger
-                    lists the AI book&apos;s trades with a plain reason (for example &ldquo;entered: became
-                    Significantly undervalued&rdquo;) and shows days with no trade as &ldquo;no changes&rdquo;.
+                    The chart starts every line at 100 on the AI book&apos;s first day, so the book and the benchmarks
+                    (<Term term="qqq" />, <Term term="spy" />, <Term term="iwm" /> and a few more) can be compared. Pick a longer window to see
+                    more history; &ldquo;Chart options&rdquo; recalculates every trade at another cost. Below it are the AI book&apos;s holdings, every
+                    trade with its reason, and the closed trades.
+                </p>
+                <SubHeading>The earlier analyst&apos;s scoreboard</SubHeading>
+                <p>
+                    Folded at the foot of the page. It is the stopped analyst&apos;s record and says nothing about the AI analyst, which has not been
+                    graded on returns. It counts verdicts graded and still pending (<Term term="graded-pending" />). While no
+                    verdict comes from a valid analyst, it shows no average return.
                 </p>
                 <SubHeading>Honest rules</SubHeading>
                 <ul className="list-disc space-y-2 pl-5">
@@ -688,7 +592,7 @@ export function EnglishHelpBody() {
                 <SubHeading>How to read it</SubHeading>
                 <ul className="list-disc space-y-2 pl-5">
                     <li><b>Control vs QQQ</b> — the stock selection works only if the picks beat the <Term term="benchmark" />, QQQ.</li>
-                    <li><b>AI book vs the benchmarks and Control</b> — the AI analyst&apos;s filing check earns its keep only if the AI book beats the benchmarks (SPY, QQQ) and the Control book. This has not been measured: the book began on 27 November 2026.</li>
+                    <li><b>AI book vs the benchmarks and Control</b> — the AI analyst&apos;s filing check earns its keep only if the AI book beats the benchmarks (SPY, QQQ) and the Control book. This has not been measured: the present record began on 22 December 2026.</li>
                     <li><b>My book vs the others</b> — your own deviations show up as the <Term term="behavior-gap" />.</li>
                 </ul>
                 <Callout kind="info">
@@ -701,24 +605,13 @@ export function EnglishHelpBody() {
             <Section id="portfolio" title="My portfolio — checking your own holdings">
                 <p>
                     The Portfolio page is for your <b>actual</b> holdings. Add a ticker and a dollar value, or paste a
-                    broker export. They are saved only in this browser unless you log in. Each holding is checked against
-                    the machine, and the result is shown next to it as the machine&apos;s stance.
+                    broker export. They are saved only in this browser unless you log in.
                 </p>
-                <p>The stance words, and what they mean:</p>
-                <ul className="list-disc space-y-2 pl-5">
-                    <li><b>NO COVERAGE</b> — the stock is not in the screened universe.</li>
-                    <li><b>✕ VETOED · reason</b> — a safety filter removed it.</li>
-                    <li><b>NO ANALYSIS YET</b> — the earlier analyst never valued it.</li>
-                    <li><b>BLOCKED · reason</b> — a verdict exists but fails the gate. It is never a signal.</li>
-                    <li><b>OVERVALUED</b>, <b>FAIR</b> and <b>UNDERVALUED · size</b> — the verdict passes the gate and says overvalued, fair or undervalued.</li>
-                    <li><b>NO PLAUSIBLE RUN</b> — no run was usable.</li>
-                </ul>
                 <p>
-                    Stances come from the earlier analyst&apos;s verdicts, and that analyst is stopped; the AI analyst&apos;s reading is on
-                    each stock page and is not part of the stance. These are the machine&apos;s labels on a
-                    research list, never advice to you. Where they exist, the thesis and follow-up status sit beside each
-                    holding. The footer gives your total, your cash share, a warning if one sector is over the 25 % rule,
-                    and what the old AI book holds today. Your holdings also feed My book on <A href="#track">Track record</A>.
+                    Beside each holding are today&apos;s price, our value, the gap between them and the label, the same figures as on the Stocks page.
+                    &ldquo;Not covered&rdquo; means that neither the screener nor the AI analyst has the stock. A warning appears when one sector is
+                    over 25% of the total. &ldquo;Save and track&rdquo; needs a login and feeds My book on <A href="#track">Track record</A>. The labels
+                    describe our estimates; they are never advice to you.
                 </p>
                 <Callout kind="info">
                     There is no allocation plan on this page. The site does not build a portfolio for you — the older
@@ -730,10 +623,10 @@ export function EnglishHelpBody() {
             {/* Archive */}
             <Section id="lenses" title="The archive — retired pages kept for reference">
                 <p>
-                    Under <b>⋯ → Archive</b> are pages from older versions of the site, each marked retired: the{' '}
+                    Under <b>More → Archive</b> in the header are pages from older versions of the site, each marked retired: the{' '}
                     <A href="/lenses">legacy lenses</A> (the 100-bagger and Reverse screens), the AI archive and the
                     YouTube strategy. They are kept for reference. They are <b>not</b> the current system, and nothing on
-                    the desk is built from them. The desk itself has one view; the old Quant and Compare switches are gone.
+                    the Stocks page is built from them.
                 </p>
             </Section>
 

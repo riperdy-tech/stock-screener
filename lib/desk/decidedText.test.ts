@@ -4,7 +4,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import type { DecidedRun, DecidedValuation } from '../data-service';
-import { compactAmount, countryLine, ffoViews, groupFlags, humanise, inputName, inputRows, inputText, isFinancialRun, lossLine, mergedAdjustments, mergedRisks, oldDefaultsValue, parseFlag, pct1, pctList, riskValue, runSeeds, situationItems, taxLine, withRange, yearsShape } from './decidedText';
+import { compactAmount, countryLine, ffoViews, forecastKeys, forecastRows, groupFlags, humanise, inputName, inputRows, inputText, isFinancialRun, lossLine, mergedAdjustments, mergedRisks, oldDefaultsValue, parseFlag, pct1, pctList, riskValue, runSeeds, situationItems, taxLine, withRange, yearsShape } from './decidedText';
 
 const run = (g: number): DecidedRun => ({
     inputs: { rev_growth: [g, 0.05, 0.04, 0.03, 0.02], op_margin: [0.2, 0.19, 0.18, 0.17, 0.16], long_run_op_margin: 0.15, terminal_growth: 0.025, fade_years: 8,
@@ -313,4 +313,19 @@ test('countryLine: the points and the places that make most of them; none where 
     assert.equal(countryLine({ rate: { country: { points: 0, why: null, rows: rows.slice(0, 1) } } }), null);
     assert.equal(countryLine({ rate: {} }), null);
     assert.equal(countryLine({}), null);
+});
+
+test('forecastRows: a row a yearly path with its long run and both reasons; forecastKeys names what the table holds', () => {
+    const run = {
+        inputs: { rev_growth: [0.05, 0.04], op_margin: [0.2, 0.21], long_run_op_margin: 0.18, terminal_growth: 0, fade_years: 10 },
+        ranges: { long_run_op_margin: [0.15, 0.2] },
+        reasons: { rev_growth: { why: 'orders', quotes: [] }, terminal_growth: { why: 'inflation', quotes: [] }, op_margin: { why: '', quotes: [] } },
+    } as unknown as Parameters<typeof forecastRows>[0];
+    const rows = forecastRows(run);
+    assert.deepEqual(rows.map((r) => [r.label, r.years, r.longRun]), [['dcWhatGrowth', ['5.0%', '4.0%'], '0.0%'], ['dcWhatMargin', ['20.0%', '21.0%'], '18.0%']]);
+    assert.deepEqual(rows[0].whys.map((w) => w.text), ['orders', 'inflation']);
+    assert.equal(rows[0].note, null);
+    assert.ok(rows[1].note?.startsWith('18.0%') && rows[1].note !== '18.0%');
+    assert.deepEqual(forecastKeys(run), ['rev_growth', 'terminal_growth', 'op_margin', 'long_run_op_margin']);
+    assert.deepEqual(forecastRows(undefined), []);
 });

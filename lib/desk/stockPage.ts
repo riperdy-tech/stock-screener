@@ -8,9 +8,10 @@
 
 import type { TRANSLATIONS } from '@/lib/i18n';
 import type { DeskRow } from './rankings';
-import { deskSections, onList, type DeskSections } from './sections';
+import { onList } from './sections';
 import { fmtMcap } from './format';
 import { DATA_NOTES, FORENSIC_WARNINGS } from './tone';
+import { livePrice } from './rowText';
 import { rebuiltVerdict, type DeskVerdict, type RuleObject } from './verdict';
 import { makeAxis } from './band';
 
@@ -77,17 +78,6 @@ export type StockMode = 'verdict' | 'vetoed' | 'awaiting';
 export function stockMode(row: DeskRow): StockMode {
     if (rebuiltVerdict(row.depth)) return 'verdict';
     return row.vetoed ? 'vetoed' : 'awaiting';
-}
-
-const SECTION_KEY: Record<keyof DeskSections, Key> = {
-    researchNow: 'dsRn', waiting: 'dsWait', noEdge: 'dsNoEdge', blocked: 'dsBlocked', awaiting: 'dsAwaiting', disqualified: 'dsDisq', analysed: 'dsAnalysed',
-};
-
-/** The Desk section this name sits in (same rules as the Desk), as an i18n key; null when it is on none. */
-export function stockSectionKey(row: DeskRow): Key | null {
-    const s = deskSections([row]);
-    for (const k of Object.keys(SECTION_KEY) as (keyof DeskSections)[]) if (s[k].length) return SECTION_KEY[k];
-    return null;
 }
 
 /** Whether the name is on the screener's list. */
@@ -463,7 +453,7 @@ export interface FinCell { labelKey: Key; text: string }
 /** The existing metrics set; `—` where a value is not stored. Forensic tags are warnings only. */
 export function keyFinancials(row: DeskRow): { cells: FinCell[]; forensic: string[]; notes: string[] } {
     const m = row.info?.metrics;
-    const price = row.depth?.price ?? row.info?.price;
+    const price = livePrice(row);
     const mcap = row.info?.marketCap;
     const pe = m?.epsTtm != null && m.epsTtm > 0 && price ? price / m.epsTtm : null;
     const fwdPe = m?.forwardEpsEstimate != null && m.forwardEpsEstimate > 0 && price ? price / m.forwardEpsEstimate : null;
@@ -477,6 +467,7 @@ export function keyFinancials(row: DeskRow): { cells: FinCell[]; forensic: strin
     const flags = row.fct.fct_flags ?? [];
     return {
         cells: [
+            { labelKey: 'kfMcap', text: fmtMcap(mcap) },
             { labelKey: 'kfPe', text: pe != null ? pe.toFixed(1) : DASH },
             { labelKey: 'kfFwdPe', text: fwdPe != null ? fwdPe.toFixed(1) : DASH },
             { labelKey: 'kfPs', text: mult(m?.priceToSales) },
@@ -490,7 +481,6 @@ export function keyFinancials(row: DeskRow): { cells: FinCell[]; forensic: strin
             { labelKey: 'kfCashConv', text: pts(cashConv, 0) },
             { labelKey: 'kfAltman', text: m?.zScore != null ? m.zScore.toFixed(2) : DASH },
             { labelKey: 'kfInsider', text: pts(m?.insiderOwnership, 0) },
-            { labelKey: 'kfMcap', text: fmtMcap(mcap) },
         ],
         forensic: flags.filter((f) => f in FORENSIC_WARNINGS).map((f) => FORENSIC_WARNINGS[f]),
         notes: flags.filter((f) => f in DATA_NOTES).map((f) => DATA_NOTES[f]),

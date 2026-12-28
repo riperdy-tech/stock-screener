@@ -5,6 +5,7 @@ import type { DeskRow } from './rankings';
 import { doorOf, type DoorKind } from './doors';
 import { isNotUsable, rebuiltVerdict } from './verdict';
 import { onList } from './sections';
+import { parseSort, sortParam, type DeskSort } from './deskList';
 import { livePrice } from './rowText';
 import { VALUE_LABELS, valueLabel, type ValueLabel } from './yardstick';
 
@@ -31,7 +32,7 @@ export interface DeskFilters {
     verdict: VerdictWord | 'all';
     door: DoorKind | 'all';
     sector: string;   // 'all' or an exact sector name
-    ai: ValueLabel[];   // empty = no filter on the label; several = any of them; a name nobody valued matches none
+    ai: ValueLabel[];   // empty = no filter on the label; several = any of them; a name nobody read is "Not valued"
     q: string;
 }
 
@@ -47,8 +48,7 @@ export function applyDeskFilters(rows: DeskRow[], f: DeskFilters): DeskRow[] {
         if (f.door !== 'all' && doorOf(r.fct.fct_nominated_doors) !== f.door) return false;
         if (f.sector !== 'all' && r.info?.sector !== f.sector) return false;
         if (f.ai.length > 0) {
-            const v = valueLabel(r, livePrice(r));
-            if (!v || !f.ai.includes(v.label)) return false;
+            if (!f.ai.includes(valueLabel(r, livePrice(r))?.label ?? 'not_valued')) return false;
         }
         if (q && !r.ticker.includes(q) && !(r.info?.name ?? '').toUpperCase().includes(q)) return false;
         return true;
@@ -62,6 +62,7 @@ export type FunnelStep = 1 | 2 | 3 | 4 | 5;
 export interface DeskUrlState {
     step: FunnelStep;
     how: boolean;
+    sort: DeskSort | null;
     filters: DeskFilters;
 }
 
@@ -79,6 +80,7 @@ export function parseDeskUrl(p: { get(name: string): string | null }): DeskUrlSt
     return {
         step,
         how: p.get('how') === '1',
+        sort: parseSort(p.get('sort')),
         filters: {
             verdict: verdict && VERDICT_WORDS.includes(verdict) ? verdict : 'all',
             door: door && DOOR_FILTERS.includes(door) ? door : 'all',
@@ -94,6 +96,7 @@ export function writeDeskUrl(params: URLSearchParams, s: DeskUrlState): void {
     const put = (k: string, v: string | null) => (v == null || v === '' ? params.delete(k) : params.set(k, v));
     put('step', s.step === DEFAULT_STEP ? null : String(s.step));
     put('how', s.how ? '1' : null);
+    put('sort', sortParam(s.sort));
     put('verdict', s.filters.verdict === 'all' ? null : s.filters.verdict);
     put('door', s.filters.door === 'all' ? null : s.filters.door);
     put('sector', s.filters.sector === 'all' ? null : s.filters.sector);

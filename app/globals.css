@@ -56,26 +56,26 @@
         --wash: #ffffff;
     }
 
-    /* Stockpeak v3 "Institutional Light" (design_handoff_stockpeak_v3 README 3.1). Scoped: it is
+    /* The desk's light theme (design_handoff_stockpeak_v3 README 3.1; white canvas and clearer colours since 2026-12-29). Scoped: it is
        applied only to the outermost element of components/desk/Shell.tsx, so /admin and the legacy
        pages keep the dark :root values above. Door and pillar colours do not change. */
     .theme-light {
-        --bg: #fafbfc;
-        --surface: #fafbfc;      /* the app canvas: README "bg" */
-        --page: #eef1f5;         /* recessed panels (tooltips, transcript viewers): README "surf" */
-        --inset: #eef1f5;        /* README "surf" */
+        --bg: #ffffff;
+        --surface: #ffffff;      /* the app canvas */
+        --page: #f4f6f8;         /* recessed panels (tooltips, transcript viewers) */
+        --inset: #f4f6f8;
         --ink: #141a22;
         --ink-2: #374151;
         --ink-3: #5b6472;        /* between ink-2 and off; README has no faint tier (see step 1a report) */
         --ink-q: #1f2933;
-        --accent: oklch(0.50 0.06 245);
-        --list2: oklch(0.50 0.06 245);
-        --pos: oklch(0.50 0.07 165);
-        --warn: oklch(0.55 0.08 80);
-        --neg: oklch(0.52 0.10 35);
+        --accent: oklch(0.48 0.14 255);
+        --list2: oklch(0.48 0.14 255);
+        --pos: oklch(0.50 0.12 155);
+        --warn: oklch(0.55 0.11 70);
+        --neg: oklch(0.52 0.17 27);
         --fair: #374151;
         --off: #6b7280;
-        --link: oklch(0.50 0.06 245);
+        --link: oklch(0.48 0.14 255);
         --link-hover: #141a22;
         --rule-24: rgba(20, 26, 34, .24);
         --rule-22: rgba(20, 26, 34, .22);
@@ -85,7 +85,7 @@
         --rule-35: rgba(20, 26, 34, .35);
         --track: #e6eaf0;
         --track-18: #c9d1db;
-        --hover: #eef1f5;
+        --hover: #f4f6f8;
         --scroll-thumb: rgba(20, 26, 34, .28);
         --scroll-thumb-hover: rgba(20, 26, 34, .45);
         /* Chart benchmarks: five hues that never reuse pos / neg / warn, each with its own dash pattern (lib/desk/nav.ts) */
@@ -150,6 +150,17 @@
         font-variant-numeric: tabular-nums;
     }
 
+    /* The desk prints numbers and small labels in its one sans face, with tabular figures (operator 2026-12-29: the pages read as
+       a terminal beside other stock sites). Only raw output keeps a fixed-width face. */
+    .theme-light .font-mono {
+        font-family: var(--font-sans), system-ui, sans-serif;
+    }
+
+    .theme-light pre,
+    .theme-light code {
+        font-family: 'Geist Mono', ui-monospace, monospace;
+    }
+
     /* Range inputs (Track Record window sliders) take the accent. */
     input[type="range"] {
         accent-color: var(--accent);
@@ -200,6 +211,15 @@
 * {
     scrollbar-width: thin;
     scrollbar-color: var(--scroll-thumb) transparent;
+}
+
+/* A row of tabs scrolls sideways on a phone without a bar under it. */
+.no-scrollbar {
+    scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
 }
 
 /* Raw model output and long transcripts must wrap — never scroll horizontally. */

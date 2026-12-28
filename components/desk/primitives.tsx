@@ -1,13 +1,13 @@
 'use client';
 
 // Shared building blocks for the AI Research Desk.
-// House rules: radius 0, no cards, no shadows — rules and whitespace only.
-// Micro-labels are mono, uppercase, 11px/600, .04–.07em tracking (rev1 legibility pass).
+// House rules (2026-12-29): one sans face, thin borders, small radii (`rounded-ctl`, `rounded-card`), no shadows.
+// Micro-labels are 12px in sentence case.
 
 import React, { useCallback, useEffect, useRef } from 'react';
 import clsx from 'clsx';
 
-/** Mono uppercase micro-label — used for every column header and stat caption. */
+/** Micro-label — used for every column header and stat caption. */
 export function Micro({ className, children, as: As = 'span', ...rest }: {
     className?: string;
     children?: React.ReactNode;
@@ -15,7 +15,7 @@ export function Micro({ className, children, as: As = 'span', ...rest }: {
 } & React.HTMLAttributes<HTMLElement>) {
     return (
         <As
-            className={clsx('font-mono font-semibold text-[11px] uppercase leading-tight tracking-micro text-ink-2', className)}
+            className={clsx('text-[12px] leading-tight text-ink-2', className)}
             {...rest}
         >
             {children}
@@ -23,7 +23,7 @@ export function Micro({ className, children, as: As = 'span', ...rest }: {
     );
 }
 
-/** Section start: 2px light rule + uppercase 800 header, optional right micro-copy. */
+/** Section start: a header over a thin rule, optional right micro-copy. */
 export function SectionHead({ title, note, right, className, id }: {
     title: React.ReactNode;
     note?: React.ReactNode;
@@ -32,9 +32,9 @@ export function SectionHead({ title, note, right, className, id }: {
     id?: string;
 }) {
     return (
-        <div id={id} className={clsx('border-t-2 border-ink pt-3.5', className)}>
+        <div id={id} className={clsx('border-t border-rule-14 pt-5', className)}>
             <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-                <h2 className="text-[14px] font-extrabold uppercase tracking-section text-ink">{title}</h2>
+                <h2 className="text-[18px] font-semibold text-ink">{title}</h2>
                 {note && <Micro className="text-ink-3">{note}</Micro>}
                 {right}
             </div>
@@ -57,7 +57,7 @@ const CHIP_ON: Record<ChipTone, string> = {
     neg: 'border-neg/60 text-neg bg-neg/10 font-semibold',
 };
 
-/** Square chip. Active default chip is the inverted ink/surface pill from the design. */
+/** Chip. Active default chip is the inverted ink/surface pill from the design. */
 export function Chip({ active, tone = 'default', className, children, ...rest }: {
     active?: boolean;
     tone?: ChipTone;
@@ -68,7 +68,7 @@ export function Chip({ active, tone = 'default', className, children, ...rest }:
         <button
             type="button"
             className={clsx(
-                'border px-3.5 py-1.5 text-[12px] transition-colors',
+                'rounded-ctl border px-3.5 py-1.5 text-[13px] transition-colors',
                 active ? CHIP_ON[tone] : 'border-rule-24 bg-transparent text-ink-2 hover:text-ink',
                 className,
             )}
@@ -87,7 +87,7 @@ export function Tag({ className, style, children }: {
 }) {
     return (
         <span
-            className={clsx('inline-flex border border-rule-24 px-2.5 py-1 font-mono font-semibold text-[11px] uppercase tracking-[.06em] text-ink-2', className)}
+            className={clsx('inline-flex rounded-ctl border border-rule-24 px-2.5 py-1 text-[12px] text-ink-2', className)}
             style={style}
         >
             {children}
@@ -110,7 +110,7 @@ export function Stat({ label, value, sub, valueClass, subClass, className, size 
         <div className={className}>
             <div className={clsx('font-mono font-semibold leading-none', sizeClass, valueClass ?? 'text-ink')}>{value}</div>
             <Micro className="mt-1 block">{label}</Micro>
-            {sub && <div className={clsx('mt-1 text-[11px]', subClass ?? 'text-ink-3')}>{sub}</div>}
+            {sub && <div className={clsx('mt-1 text-[12px]', subClass ?? 'text-ink-3')}>{sub}</div>}
         </div>
     );
 }
@@ -133,7 +133,7 @@ export function Bar({ pct, color, track = 'var(--track)', height = 6, className 
 
 /**
  * Full-screen overlay with Escape-to-close and a focus trap — the legacy modals
- * had neither. Radius 0, 1px rule border, page-dark backdrop.
+ * had neither. 1px rule border, page-dark backdrop.
  */
 export function Modal({ onClose, labelledBy, className, children }: {
     onClose: () => void;
@@ -174,7 +174,7 @@ export function Modal({ onClose, labelledBy, className, children }: {
                 aria-labelledby={labelledBy}
                 tabIndex={-1}
                 onKeyDown={onKeyDown}
-                className={clsx('w-full max-w-3xl border border-rule-22 bg-surface outline-none', className)}
+                className={clsx('w-full max-w-3xl rounded-card border border-rule-22 bg-surface outline-none', className)}
             >
                 {children}
             </div>

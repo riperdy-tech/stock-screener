@@ -17,10 +17,10 @@ export function NoticeBanner({ notice }: { notice: DeskNotice | null }) {
     const { t } = useLanguage();
     if (!notice) return null;
     return (
-        <div className="mx-auto max-w-desk px-5 pt-3 sm:px-10">
+        <div className="mx-auto max-w-desk px-4 pt-3 sm:px-8">
             <p
                 role="status"
-                className="border-l-2 px-3.5 py-2.5 text-[13.5px] leading-snug text-ink"
+                className="border-l-2 px-3.5 py-2.5 text-[14.5px] leading-snug text-ink"
                 style={STYLE[notice.severity]}
             >
                 {t(notice.messageKey)}

@@ -2,7 +2,7 @@
 // version button (left of the "?" help button in the Cockpit). Newest first.
 // Keep this in sync with the root CHANGELOG.md.
 
-export const APP_VERSION = '0.5.2';
+export const APP_VERSION = '0.6.0';
 
 export interface ChangelogEntry {
     version: string;
@@ -12,6 +12,19 @@ export interface ChangelogEntry {
 }
 
 export const CHANGELOG: ChangelogEntry[] = [
+    {
+        version: '0.6.0',
+        date: '2026-12-29',
+        title: 'A simpler site',
+        changes: [
+            'The list is now one table: price, our value, the gap between them, the label and the analysts\' target. Click a column to sort it; the boxes above it show one label at a time.',
+            'Each stock page has five tabs. The first shows the label, the three prices, the price chart with our value on it, the main points and risks, and a table of key numbers.',
+            'The reasons behind our numbers are still there, one click away: "Why" next to a forecast, "Source" next to a finding.',
+            'Search is in the header on every page and finds a stock by ticker or company name.',
+            'Track record, Portfolio, Macro, the request page and the Help text are shorter and use the same layout. Portfolio shows our value and label beside each holding.',
+            'Fixed: Portfolio said the AI book was in cash; the Chinese text mixed Simplified and Traditional characters.',
+        ],
+    },
     {
         version: '0.5.2',
         date: '2026-12-28',

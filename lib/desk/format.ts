@@ -39,12 +39,12 @@ export function fmtDollars(v: number | null | undefined): string {
     return `$${Math.round(v).toLocaleString('en-US')}`;
 }
 
-/** 2026-08-21 → "AUG 21". Safe on null/garbage. */
+/** 2026-08-21 → "Aug 21". Safe on null/garbage. */
 export function fmtDateShort(iso: string | null | undefined): string {
     if (!iso) return '—';
     const d = new Date(`${iso.slice(0, 10)}T00:00:00`);
     if (Number.isNaN(d.getTime())) return iso;
-    return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' }).toUpperCase();
+    return d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
 }
 
 /** ISO timestamp → "2026-08-21 06:04 ET"-ish run stamp for the status strip. */

@@ -10,6 +10,7 @@
 import React, { useMemo, useRef, useState } from 'react';
 import clsx from 'clsx';
 import { Micro } from '../primitives';
+import { WhyButton } from '../detail/stockParts';
 import {
     BENCHMARKS, BENCH_DASH, BENCH_STYLE, BOOKS, commonBase, growthAt, windowReturn,
     type Curve,
@@ -23,7 +24,7 @@ const W = 640;
 const H = 210;
 const PLOT_H = 170;
 const BASE_Y = 186;   // leaves 24 units under the plot for the date labels
-const MIN_WINDOW = 5; // trading days
+const MIN_WINDOW = 2; // trading days
 
 export interface SeriesToggle { key: string; label: string; color: string; width: number; dash?: string }
 
@@ -32,8 +33,10 @@ const EXTRA_BENCHES = ['SOXX'];
 
 const BOOK_LABEL = { ai_book: 'trkSerAiBook', ai_book_limits: 'trkSerAiLimits', equal: 'trkSerControl', mine: 'trkSerMine' } as const;
 
-export function NavChart({ curve, visible, onToggle, commission, costBps, onCostBps, resetDate }: {
+export function NavChart({ curve, start, visible, onToggle, commission, costBps, onCostBps, resetDate }: {
     curve: Curve;
+    /** Index of the AI book's first day, where the chart opens; null when there is no such book. */
+    start: number | null;
     visible: Record<string, boolean>;
     onToggle: (key: string) => void;
     /** Percent per side (0.25), already parsed; what the curve was re-costed at. */
@@ -46,8 +49,10 @@ export function NavChart({ curve, visible, onToggle, commission, costBps, onCost
 }) {
     const { t } = useLanguage();
     const [showMore, setShowMore] = useState(false);
+    const [options, setOptions] = useState(false);
     const maxIdx = Math.max(0, curve.dates.length - 1);
-    const [range, setRange] = useState<[number, number]>([0, maxIdx]);
+    const [picked, setRange] = useState<[number, number] | null>(null);
+    const range = picked ?? [start ?? 0, maxIdx];
     const [hoverIdx, setHoverIdx] = useState<number | null>(null);
     const wrapRef = useRef<HTMLDivElement>(null);
 
@@ -102,7 +107,7 @@ export function NavChart({ curve, visible, onToggle, commission, costBps, onCost
     });
 
     const yTicks = [0, 1, 2, 3].map((k) => lo + ((hi - lo) * (k + 0.5)) / 4);
-    const xTicks = [0, 1, 2, 3, 4].map((k) => r0 + Math.round(((r1 - r0) * k) / 4));
+    const xTicks = Array.from(new Set([0, 1, 2, 3, 4].map((k) => r0 + Math.round(((r1 - r0) * k) / 4))));
 
     const onMove = (e: React.MouseEvent) => {
         const rect = wrapRef.current?.getBoundingClientRect();
@@ -118,41 +123,55 @@ export function NavChart({ curve, visible, onToggle, commission, costBps, onCost
         return i >= r0 && i <= r1 && r1 > r0 ? i : null;
     })();
 
-    // Analyst method releases (lib/desk/releases.ts), each a vertical rule with its version.
+    // Analyst method releases (lib/desk/releases.ts), each a vertical rule with its version; none on the window's first day, the chart's own edge.
     const releases = ANALYST_RELEASES
         .map((rel) => ({ ...rel, idx: releaseIdx(curve.dates, rel.date, r0, r1) }))
-        .filter((rel): rel is typeof rel & { idx: number } => rel.idx !== null);
+        .filter((rel): rel is typeof rel & { idx: number } => rel.idx !== null && rel.idx > r0);
 
     const hoverFrac = hoverIdx === null || r1 === r0 ? 0 : (hoverIdx - r0) / (r1 - r0);
     const tipShift = hoverFrac < 0.15 ? '0%' : hoverFrac > 0.8 ? '-100%' : '-50%';
 
-    const preset = (days: number) => setRange([Math.max(0, maxIdx - days), maxIdx]);
+    // The windows on offer; the AI book's own life comes first and is where the chart opens.
+    const spans: [string, number][] = [
+        ...(start !== null ? [[t('uiSinceAi'), start] as [string, number]] : []),
+        [t('uiR1M'), Math.max(0, maxIdx - 21)], [t('uiR3M'), Math.max(0, maxIdx - 63)], [t('uiR6M'), Math.max(0, maxIdx - 126)], [t('uiRAll'), 0],
+    ];
+    const current = r1 === maxIdx ? spans.find(([, from]) => from === range[0])?.[0] : undefined;
+    const traded = shown
+        .filter((s) => curve.tradedValue[s.key] > 0)
+        // Ledger trade values are NAV index points, same unit as the chart, so the cost of a commission rate is points too.
+        .map((s) => `${s.label} −${(curve.tradedValue[s.key] * commission / 100).toFixed(2)}`);
 
     return (
-        <div className="mt-6">
-            <div className="flex flex-wrap items-baseline justify-between gap-x-5 gap-y-3">
-                <div className="flex flex-wrap gap-x-2 gap-y-1.5">
-                    {chips.map((s) => (
-                        <button
-                            key={s.key}
-                            onClick={() => onToggle(s.key)}
-                            aria-pressed={!!visible[s.key]}
-                            className={clsx('border px-2.5 py-1 font-mono font-semibold text-[11px] tracking-[.04em]',
-                                visible[s.key] ? 'border-rule-24' : 'border-rule-24 text-ink-3')}
-                            style={visible[s.key] ? { color: s.color, borderColor: 'var(--rule-35)' } : undefined}
-                        >
-                            {visible[s.key] ? '●' : '○'} {s.label}
-                        </button>
-                    ))}
+        <div>
+            <div className="flex flex-wrap items-center justify-between gap-x-5 gap-y-3">
+                {/* Each chip is its line's key, its on/off switch and its return over the window. */}
+                <div className="flex flex-wrap gap-2">
+                    {chips.map((s) => {
+                        const on = !!visible[s.key];
+                        const ret = on ? windowReturn(curve.series[s.key], base, r1) : null;
+                        return (
+                            <button key={s.key} type="button" onClick={() => onToggle(s.key)} aria-pressed={on}
+                                className={clsx('flex items-baseline gap-1.5 rounded-pill border px-3 py-1 text-[13px]', on ? 'border-rule-24 text-ink' : 'border-rule-10 text-off')}>
+                                <span aria-hidden style={{ color: s.color }}>{on ? '●' : '○'}</span>
+                                {s.label}
+                                {on && <span className={clsx('tabular-nums', ret == null ? 'text-ink-3' : ret >= 0 ? 'text-pos' : 'text-neg')}>{fmtSignedPct(ret)}</span>}
+                            </button>
+                        );
+                    })}
                     {hasExtras && (
-                        <button
-                            onClick={() => setShowMore(!showMore)}
-                            aria-expanded={showMore}
-                            className="border border-rule-24 px-2.5 py-1 font-mono font-semibold text-[11px] tracking-[.04em] text-ink-2 hover:text-ink"
-                        >
+                        <button type="button" onClick={() => setShowMore(!showMore)} aria-expanded={showMore} className="px-1 text-[13px] text-accent hover:text-ink">
                             {showMore ? t('trkFewer') : t('trkMore')}
                         </button>
                     )}
+                </div>
+                <div role="group" aria-label={t('trackWindow')} className="flex gap-1">
+                    {spans.map(([label, from]) => (
+                        <button key={label} type="button" aria-pressed={current === label} onClick={() => setRange([from, maxIdx])}
+                            className={clsx('rounded-ctl px-2.5 py-1 text-[13px]', current === label ? 'bg-page font-semibold text-ink' : 'text-ink-2 hover:bg-hover')}>
+                            {label}
+                        </button>
+                    ))}
                 </div>
             </div>
 
@@ -184,7 +203,7 @@ export function NavChart({ curve, visible, onToggle, commission, costBps, onCost
                 {yTicks.map((v, i) => (
                     <span
                         key={i}
-                        className="pointer-events-none absolute left-0.5 font-mono font-semibold text-[11px] text-ink-3"
+                        className="pointer-events-none absolute left-0.5 font-mono font-semibold text-[12px] text-ink-3"
                         style={{ top: `${(CY(v) / H) * 100}%`, transform: 'translateY(-100%)', background: 'var(--surface)', paddingRight: 4 }}
                     >
                         {fmtIndex(v)}
@@ -195,10 +214,10 @@ export function NavChart({ curve, visible, onToggle, commission, costBps, onCost
                 {xTicks.map((i, k) => (
                     <span
                         key={i}
-                        className="pointer-events-none absolute bottom-0 whitespace-nowrap font-mono font-semibold text-[11px] text-ink-3"
+                        className="pointer-events-none absolute bottom-0 whitespace-nowrap font-mono font-semibold text-[12px] text-ink-3"
                         style={{
                             left: `${(CX(i) / W) * 100}%`,
-                            transform: `translateX(${k === 0 ? '0%' : k === 4 ? '-100%' : '-50%'})`,
+                            transform: `translateX(${k === 0 ? '0%' : k === xTicks.length - 1 ? '-100%' : '-50%'})`,
                         }}
                     >
                         {fmtDateShort(curve.dates[i])}
@@ -210,7 +229,7 @@ export function NavChart({ curve, visible, onToggle, commission, costBps, onCost
                         className="pointer-events-none absolute bottom-6 top-0 border-l border-dashed border-ink"
                         style={{ left: `${((resetIdx - r0) / (r1 - r0)) * 100}%` }}
                     >
-                        <span className="absolute left-1 top-0 whitespace-nowrap font-mono text-[11px] font-semibold text-ink">
+                        <span className="absolute left-1 top-0 whitespace-nowrap font-mono text-[12px] font-semibold text-ink">
                             {t('trkResetLabel')}
                         </span>
                     </span>
@@ -226,7 +245,7 @@ export function NavChart({ curve, visible, onToggle, commission, costBps, onCost
                             title={`${rel.version} · ${rel.date}`}
                         >
                             <span
-                                className={clsx('absolute top-0 whitespace-nowrap font-mono text-[11px] font-semibold text-pos',
+                                className={clsx('absolute top-0 whitespace-nowrap font-mono text-[12px] font-semibold text-pos',
                                     frac > 0.8 ? 'right-1 text-right' : 'left-1')}
                                 style={{ background: 'var(--surface)' }}
                             >
@@ -252,7 +271,7 @@ export function NavChart({ curve, visible, onToggle, commission, costBps, onCost
                                 const v = growthAt(curve.series[s.key], base, hoverIdx);
                                 if (v == null) return null;
                                 return (
-                                    <div key={s.key} className="mt-1 flex items-baseline justify-between gap-4 text-[11px]">
+                                    <div key={s.key} className="mt-1 flex items-baseline justify-between gap-4 text-[12px]">
                                         <span style={{ color: s.color }}>{s.label}</span>
                                         <span className="font-mono font-semibold text-ink">{fmtIndex(v)}</span>
                                     </div>
@@ -263,90 +282,47 @@ export function NavChart({ curve, visible, onToggle, commission, costBps, onCost
                 )}
             </div>
 
-            {/* window controls */}
-            <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-3">
-                <Micro>{t('trackWindow')}</Micro>
-                <div className="flex gap-2">
-                    {([['ALL', maxIdx], ['6M', 126], ['3M', 63], ['1M', 21]] as [string, number][]).map(([label, d]) => (
-                        <button
-                            key={label}
-                            onClick={() => preset(d)}
-                            className="border border-rule-24 px-2.5 py-1 font-mono text-[11px] text-ink-2 hover:text-ink"
-                        >
-                            {label}
-                        </button>
-                    ))}
-                </div>
-                <label className="flex items-center gap-2">
-                    <Micro>{t('trkFrom')}</Micro>
-                    <input
-                        type="range" min={0} max={maxIdx} value={r0}
-                        onChange={(e) => {
-                            const v = Number(e.target.value);
-                            setRange([Math.min(v, r1 - MIN_WINDOW), r1]);
-                        }}
-                        className="h-3.5 w-28"
-                        aria-label={t('trkWindowStart')}
-                    />
-                </label>
-                <label className="flex items-center gap-2">
-                    <Micro>{t('trkTo')}</Micro>
-                    <input
-                        type="range" min={0} max={maxIdx} value={r1}
-                        onChange={(e) => {
-                            const v = Number(e.target.value);
-                            setRange([r0, Math.max(v, r0 + MIN_WINDOW)]);
-                        }}
-                        className="h-3.5 w-28"
-                        aria-label={t('trkWindowEnd')}
-                    />
-                </label>
-                <Micro className="font-mono">
-                    {fmtDateShort(curve.dates[r0])} — {fmtDateShort(curve.dates[r1])}
-                </Micro>
-                <label className="flex items-baseline gap-2 sm:ml-auto">
-                    <Micro>{t('trkCostBps')}</Micro>
-                    <input
-                        type="number" min={0} max={100} step={5}
-                        value={costBps}
-                        onChange={(e) => onCostBps(e.target.value)}
-                        aria-label={t('trkCostAria')}
-                        className="w-[56px] border border-rule-24 bg-transparent px-2 py-0.5 font-mono text-[12px] font-semibold text-ink"
-                    />
-                    <Micro className="text-ink-3">{t('trkCostUnit')}</Micro>
-                </label>
-            </div>
-
-            {/* legend + fee line */}
-            <div className="mt-4 flex flex-wrap gap-x-6 gap-y-1.5">
-                {shown.map((s) => {
-                    const end = growthAt(curve.series[s.key], base, r1);
-                    const ret = windowReturn(curve.series[s.key], base, r1);
-                    return (
-                        <span key={s.key} className="font-mono text-[11px] text-ink-2">
-                            <span style={{ color: s.color }}>{s.dash ? '╌' : '━'} {s.label}</span>{' '}
-                            <span className="text-ink">{end != null ? fmtIndex(end) : '—'}</span>{' '}
-                            <span className={ret == null ? 'text-ink-3' : ret >= 0 ? 'text-pos' : 'text-neg'}>({fmtSignedPct(ret)})</span>
-                        </span>
-                    );
-                })}
-            </div>
-
-            <Micro className="mt-3 block text-ink-3">
+            <p className="mt-2 text-[12px] text-ink-3">
                 {fill(t('trkRebased'), { date: curve.dates[base] ?? '—' })}
-            </Micro>
-            <Micro className="mt-2 block text-ink-3">
-                {(() => {
-                    // Ledger trade values are NAV index points, same unit as the
-                    // chart, so the cost of a commission rate is points too.
-                    const traded = shown
-                        .filter((s) => curve.tradedValue[s.key] > 0)
-                        .map((s) => `${s.label} −${(curve.tradedValue[s.key] * commission / 100).toFixed(2)}`);
-                    return traded.length
-                        ? fill(t('trkFees'), { rate: costBps, list: traded.join(' · ') })
-                        : t('trkBenchOnly');
-                })()}
-            </Micro>
+                <WhyButton open={options} onClick={() => setOptions(!options)} label={t('uiChartOptions')} quiet />
+            </p>
+            {options && (
+                <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-3 text-[13px] text-ink-2">
+                    <label className="flex items-center gap-2">
+                        {t('trkFrom')}
+                        <input
+                            type="range" min={0} max={maxIdx} value={r0}
+                            onChange={(e) => setRange([Math.min(Number(e.target.value), r1 - MIN_WINDOW), r1])}
+                            className="h-3.5 w-28"
+                            aria-label={t('trkWindowStart')}
+                        />
+                    </label>
+                    <label className="flex items-center gap-2">
+                        {t('trkTo')}
+                        <input
+                            type="range" min={0} max={maxIdx} value={r1}
+                            onChange={(e) => setRange([r0, Math.max(Number(e.target.value), r0 + MIN_WINDOW)])}
+                            className="h-3.5 w-28"
+                            aria-label={t('trkWindowEnd')}
+                        />
+                    </label>
+                    <span>{fmtDateShort(curve.dates[r0])} – {fmtDateShort(curve.dates[r1])}</span>
+                    <label className="flex items-baseline gap-2">
+                        {t('trkCostBps')}
+                        <input
+                            type="number" min={0} max={100} step={5}
+                            value={costBps}
+                            onChange={(e) => onCostBps(e.target.value)}
+                            aria-label={t('trkCostAria')}
+                            className="w-[56px] rounded-ctl border border-rule-24 bg-transparent px-2 py-0.5 text-[13px] text-ink"
+                        />
+                        {t('trkCostUnit')}
+                    </label>
+                    <p className="w-full text-[12px] text-ink-3">
+                        {traded.length ? fill(t('trkFees'), { rate: costBps, list: traded.join(' · ') }) : t('trkBenchOnly')}
+                    </p>
+                </div>
+            )}
         </div>
     );
 }

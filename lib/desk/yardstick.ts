@@ -7,7 +7,6 @@ import type { DeskRow } from './rankings';
 import { aiVerdict, type AiSource } from './aiVerdict';
 import { opusClaudeRange } from './opusText';
 import { livePrice } from './rowText';
-import { onList } from './sections';
 
 const num = (v: unknown): v is number => typeof v === 'number' && Number.isFinite(v);
 const day = (iso: string | null | undefined): string | null => (iso ? iso.slice(0, 10) : null);
@@ -146,32 +145,20 @@ export function stripPos(v: number, s: StripScale): number {
     return Math.min(100, Math.max(0, ((v - s.lo) / (s.hi - s.lo)) * 100));
 }
 
-// ── The Desk's one status line ──────────────────────────────────────────────
+// ── The Desk's counts ──────────────────────────────────────────────
 
 export interface AiCounts {
-    /** List names (research-now and watchlist bands) among the rows. */
-    list: number;
+    /** All rows given. */
+    all: number;
+    /** A name nobody read counts as `not_valued`, so the labels add up to `all`. */
     labels: Record<ValueLabel, number>;
     /** The names with a value: every label but `not_valued`. */
     valued: number;
-    /** The day of the newest filings read that ran, `YYYY-MM-DD`; null when no list name has one. */
-    newestRead: string | null;
 }
 
-/** What the status line says, counted over the list names from `valueLabel`. */
+/** How many of the rows have each label. */
 export function aiCounts(rows: DeskRow[]): AiCounts {
     const labels = { significantly_undervalued: 0, undervalued: 0, fairly_valued: 0, overvalued: 0, not_valued: 0 };
-    const c: AiCounts = { list: 0, labels, valued: 0, newestRead: null };
-    for (const r of rows) {
-        if (!onList(r)) continue;
-        c.list += 1;
-        const v = valueLabel(r, livePrice(r));
-        if (v) {
-            labels[v.label] += 1;
-            if (v.label !== 'not_valued') c.valued += 1;
-        }
-        const d = r.geminiC && r.geminiC.analysis !== 'not run' ? day(r.geminiC.date) : null;
-        if (d && (c.newestRead === null || d > c.newestRead)) c.newestRead = d;
-    }
-    return c;
+    for (const r of rows) labels[valueLabel(r, livePrice(r))?.label ?? 'not_valued'] += 1;
+    return { all: rows.length, labels, valued: rows.length - labels.not_valued };
 }

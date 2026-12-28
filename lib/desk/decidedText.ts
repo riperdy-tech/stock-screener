@@ -90,6 +90,37 @@ export function inputRows(d: DecidedValuation): InputRow[] {
     }));
 }
 
+export interface ForecastRow {
+    key: string;
+    label: WhatKey;
+    years: string[];
+    longRun: string;
+    /** Why, for the yearly path and for the long-run figure; `note` is the long-run figure with the run's low and high. */
+    whys: { text: string; quotes: DecidedQuote[] }[];
+    note: string | null;
+}
+
+/** The yearly paths and the input each one ends at. */
+const PATHS = [
+    ['rev_growth', 'terminal_growth', 'dcWhatGrowth'], ['op_margin', 'long_run_op_margin', 'dcWhatMargin'],
+    ['roe', 'long_run_roe', 'dcWhatRoe'], ['book_growth', 'terminal_growth', 'dcWhatBook'],
+] as const;
+
+/** One run's forecast as a table: a row a yearly path, a cell a year, then the long run. */
+export function forecastRows(run: DecidedRun | undefined): ForecastRow[] {
+    const why = (k: string) => ({ text: run?.reasons?.[k]?.why ?? '', quotes: run?.reasons?.[k]?.quotes ?? [] });
+    return PATHS.filter(([k]) => Array.isArray(run?.inputs?.[k])).map(([key, end, label]) => ({
+        key, label, years: (run!.inputs![key] as unknown[]).map(pct1), longRun: pct1(run?.inputs?.[end]),
+        whys: [why(key), why(end)].filter((w) => w.text !== '' || w.quotes.length > 0),
+        note: run?.ranges?.[end] != null ? inputText(end, run) : null,
+    }));
+}
+
+/** The keys `forecastRows` shows for this run; the rest of the inputs are listed under the table. */
+export function forecastKeys(run: DecidedRun | undefined): string[] {
+    return PATHS.filter(([k]) => Array.isArray(run?.inputs?.[k])).flatMap(([k, end]) => [k, end]);
+}
+
 // ── risks ────────────────────────────────────────────────────────────────────
 
 /** A risk's bear value in the unit of the input it hits (years for the fade, a percent for a known fraction, a plain number otherwise); a list reads as a list. */

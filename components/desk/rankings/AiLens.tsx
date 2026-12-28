@@ -46,7 +46,7 @@ function DeskRowView({ row, rank, onOpen }: { row: DeskRow; rank: React.ReactNod
             className={clsx(GRID, 'cursor-pointer border-b border-rule-10 py-3 hover:bg-hover',
                 )}
         >
-            <span className="font-mono text-[12px] text-ink-3">{rank}</span>
+            <span className="font-mono text-[13px] text-ink-3">{rank}</span>
             <StockCell row={row} />
             <span className="min-w-0">
                 <VerdictCell row={row} />
@@ -86,11 +86,11 @@ function RowCard({ row, rank, onOpen }: { row: DeskRow; rank: React.ReactNode; o
         >
             <div className="flex items-baseline justify-between gap-3">
                 <span className="min-w-0 truncate">
-                    <span className="font-mono text-[11px] text-ink-3">{rank}</span>
+                    <span className="font-mono text-[12px] text-ink-3">{rank}</span>
                     <span className="ml-2 text-[16px] font-extrabold text-ink">{row.ticker}</span>
-                    <span className="ml-1.5 text-[11px] text-ink-2">{row.info?.name ?? ''}</span>
+                    <span className="ml-1.5 text-[12px] text-ink-2">{row.info?.name ?? ''}</span>
                 </span>
-                <span className="shrink-0 font-mono text-[13px] text-ink">{fmtMoney(d?.price ?? row.info?.price)}</span>
+                <span className="shrink-0 font-mono text-[14px] text-ink">{fmtMoney(d?.price ?? row.info?.price)}</span>
             </div>
 
             {/* Industry Pill Mobile */}
@@ -103,13 +103,13 @@ function RowCard({ row, rank, onOpen }: { row: DeskRow; rank: React.ReactNode; o
             )}
 
             <div className="mt-2 flex flex-wrap items-baseline justify-between gap-2">
-                <span className="text-[12px] font-extrabold" style={{ color: blocked ? TONE_COLORS.MUTED : tone.color }}>
+                <span className="text-[13px] font-extrabold" style={{ color: blocked ? TONE_COLORS.MUTED : tone.color }}>
                     {label}{blocked ? ' · BLOCKED' : ''}
                     {d?.mos_vs_median_pct != null && (
-                        <span className="ml-1.5 font-mono text-[11px]">({fmtSignedPct(d.mos_vs_median_pct)} MoS)</span>
+                        <span className="ml-1.5 font-mono text-[12px]">({fmtSignedPct(d.mos_vs_median_pct)} MoS)</span>
                     )}
                 </span>
-                <span className="flex items-center gap-2.5 font-mono text-[11px]">
+                <span className="flex items-center gap-2.5 font-mono text-[12px]">
                     {row.moat != null && <span className="text-ink">★ {row.moat.toFixed(1)}/5</span>}
                     {row.conviction != null && <span className="text-ink">C:{row.conviction}/15</span>}
                     {!blocked && row.kelly != null && row.kelly > 0 && <span className="text-pos font-semibold">{row.kelly.toFixed(1)}% Cap</span>}
@@ -117,7 +117,7 @@ function RowCard({ row, rank, onOpen }: { row: DeskRow; rank: React.ReactNode; o
             </div>
 
             {d && (
-                <div className="mt-2 flex items-center justify-between text-[11px] font-mono text-ink-3">
+                <div className="mt-2 flex items-center justify-between text-[12px] font-mono text-ink-3">
                     <span className="flex items-center gap-1.5">
                         <span className="border border-rule-24 px-1 py-0.2 rounded-xs text-ink-2">
                             {n} RUNS {spread != null ? `· ${spread.toFixed(0)}% SPREAD` : ''}
@@ -147,7 +147,7 @@ function Section({ title, note, rows, rankOf, onOpen, empty }: {
                 <div className="min-w-[980px]">
                     <HeaderRow />
                     {rows.length === 0
-                        ? <p className="border-b border-rule-10 py-5 text-[12px] text-ink-3">{empty}</p>
+                        ? <p className="border-b border-rule-10 py-5 text-[13px] text-ink-3">{empty}</p>
                         : rows.map((r, i) => (
                             <DeskRowView key={r.ticker} row={r} rank={rankOf(r, i)} onOpen={onOpen} />
                         ))}
@@ -157,7 +157,7 @@ function Section({ title, note, rows, rankOf, onOpen, empty }: {
             {/* Mobile Card View */}
             <div className="block lg:hidden">
                 {rows.length === 0
-                    ? <p className="border-b border-rule-10 py-5 text-[12px] text-ink-3">{empty}</p>
+                    ? <p className="border-b border-rule-10 py-5 text-[13px] text-ink-3">{empty}</p>
                     : rows.map((r, i) => (
                         <RowCard key={r.ticker} row={r} rank={rankOf(r, i)} onOpen={onOpen} />
                     ))}
@@ -223,11 +223,11 @@ export function AiLens({ sections, onOpen }: { sections: AiSections; onOpen: (t:
                             onKeyDown={(e) => { if (e.key === 'Enter') onOpen(r.ticker); }}
                             className="grid cursor-pointer grid-cols-[26px_minmax(180px,240px)_1fr] items-baseline gap-x-3 py-3 opacity-65 hover:opacity-90"
                         >
-                            <span className="font-mono text-[12px] text-ink-3">—</span>
+                            <span className="font-mono text-[13px] text-ink-3">—</span>
                             <span className="text-[15px] font-extrabold text-ink">{r.ticker}
-                                <span className="ml-1.5 text-[11px] font-normal text-ink-2">{r.info?.name ?? ''}</span>
+                                <span className="ml-1.5 text-[12px] font-normal text-ink-2">{r.info?.name ?? ''}</span>
                             </span>
-                            <span className="text-[11.5px] text-ink-2">
+                            <span className="text-[12.5px] text-ink-2">
                                 <span className="font-bold text-off">✕ VETOED</span>
                                 {' · '}{r.vetoReason ?? 'hard avoid'}
                             </span>

@@ -28,7 +28,7 @@ function NumberLine({ e }: { e: CruxEntryView }) {
     const { t } = useLanguage();
     const label = (at: number, text: string, top: number, color: string) => (
         <span
-            className="absolute whitespace-nowrap font-mono text-[11px]"
+            className="absolute whitespace-nowrap font-mono text-[12px]"
             style={{ left: `${at}%`, top, color, transform: TRANSFORM[labelAnchor(at)] }}
         >
             {text}
@@ -44,7 +44,7 @@ function NumberLine({ e }: { e: CruxEntryView }) {
                 </>
             )}
             {e.impliedText == null && (
-                <span className="absolute left-0 top-1 font-mono text-[11px] text-ink-2">
+                <span className="absolute left-0 top-1 font-mono text-[12px] text-ink-2">
                     {fill(t('cxPriceImplies'), { v: t('cxNotReachable') })}
                 </span>
             )}
@@ -66,36 +66,36 @@ export function CruxPanel({ d }: { d: DeskVerdict }) {
     return (
         <Sec title={t('cxTitle')} sub={t('cxSub')} className="mt-6">
             {c.none ? (
-                <p className="mt-3 text-[13px] text-ink-2">{t('cxNone')}</p>
+                <p className="mt-3 text-[14px] text-ink-2">{t('cxNone')}</p>
             ) : (
                 <div className="mt-3 bg-page px-3.5 py-3.5">
                     {c.entries.map((e, i) => (
                         <div key={e.input} className={i > 0 ? 'mt-4 border-t border-rule-14 pt-4' : undefined}>
                             <div className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
                                 <h3 className="min-w-0 break-words text-[15px] font-semibold text-ink">
-                                    {e.labelKey ? t(e.labelKey) : <span className="font-mono text-[13px]">{e.input}</span>}
+                                    {e.labelKey ? t(e.labelKey) : <span className="font-mono text-[14px]">{e.input}</span>}
                                 </h3>
                                 {(c.valid || e.atDefault) && (
-                                    <span className="font-mono text-[11px] text-ink-2">
+                                    <span className="font-mono text-[12px] text-ink-2">
                                         {[c.valid ? t('cxValid') : null, e.atDefault ? t('cxAtDefault') : null].filter(Boolean).join(' · ')}
                                     </span>
                                 )}
                             </div>
                             <NumberLine e={e} />
                             {e.reason && (
-                                <blockquote className="mt-2 break-words border-l-2 border-rule-14 pl-3 text-[13px] leading-relaxed text-ink-q">
+                                <blockquote className="mt-2 break-words border-l-2 border-rule-14 pl-3 text-[14px] leading-relaxed text-ink-q">
                                     {'“'}{e.reason}{'”'}
                                 </blockquote>
                             )}
                         </div>
                     ))}
                     {c.otherUnreachable.length > 0 && (
-                        <p className="mt-3.5 break-words font-mono text-[11px] leading-relaxed text-ink-2">
+                        <p className="mt-3.5 break-words font-mono text-[12px] leading-relaxed text-ink-2">
                             {fill(t('cxOthers'), { list })}
                         </p>
                     )}
                     {c.invalid && (
-                        <p className="mt-3.5 break-words font-mono text-[12px] font-semibold text-warn">{t('cxInvalid')}</p>
+                        <p className="mt-3.5 break-words font-mono text-[13px] font-semibold text-warn">{t('cxInvalid')}</p>
                     )}
                 </div>
             )}

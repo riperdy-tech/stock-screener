@@ -1,6 +1,6 @@
 'use client';
 
-// Mono 11px strip under the masthead: prices as of, book scored, latest verdict, health dot, and
+// One line in the footer: prices as of, book scored, latest verdict, health dot, and
 // (only when the MRI file loaded) the macro chip, which links to /macro. A stale stamp turns warn with a leading dot.
 // Handoff README 4.2.
 
@@ -39,8 +39,8 @@ export function FreshnessStrip({ fresh, health, regime, market, anchor, onOpenHe
     const step = stepKey(market?.step);
 
     return (
-        <div className="border-b border-rule-10">
-            <div className="mx-auto flex max-w-desk flex-wrap items-baseline gap-x-[18px] gap-y-1 px-5 py-2 font-mono text-[11px] text-ink-2 sm:px-10">
+        <div className="border-t border-rule-14 pt-3">
+            <div className="flex flex-wrap items-baseline gap-x-[18px] gap-y-1 text-[12px] text-ink-2">
                 <Stamp label={t('fsPrices')} value={fmtMdHm(fresh.pricesAsOf)} stale={fresh.pricesStale} />
                 <Stamp label={t('fsBook')} value={fmtMd(fresh.bookScoredAt)} stale={fresh.bookStale} />
                 {fresh.phase === 'A'

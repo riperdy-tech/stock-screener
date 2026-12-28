@@ -48,8 +48,8 @@ function StepButton({ n, label, drop, selected, onSelect }: {
             <span className={clsx('block font-mono text-[24px] font-semibold leading-none', n === 0 ? 'text-ink-2' : 'text-ink')} style={{ letterSpacing: '-.02em' }}>
                 {num(n)}
             </span>
-            <span className="mt-1 block text-[12px] text-ink-2">{label}</span>
-            {drop && <span className="mt-0.5 block font-mono text-[11px] text-off">{drop}</span>}
+            <span className="mt-1 block text-[13px] text-ink-2">{label}</span>
+            {drop && <span className="mt-0.5 block font-mono text-[12px] text-off">{drop}</span>}
         </button>
     );
 }
@@ -103,7 +103,7 @@ export function FunnelLine({ counts, withVerdict, step, onStep }: {
         { s: 3, n: counts.list, label: t('stFnList') },
     ];
     return (
-        <ol className="flex flex-wrap items-baseline gap-x-2 gap-y-1 font-mono text-[12px] text-ink-2">
+        <ol className="flex flex-wrap items-baseline gap-x-2 gap-y-1 font-mono text-[13px] text-ink-2">
             {items.map((it) => (
                 <li key={it.s} className="flex items-baseline gap-x-2">
                     <button
@@ -126,7 +126,7 @@ export function FunnelLine({ counts, withVerdict, step, onStep }: {
 
 function Chip({ color, children }: { color?: string; children: React.ReactNode }) {
     return (
-        <span className="inline-flex items-baseline gap-1.5 font-mono text-[11px] text-ink-2">
+        <span className="inline-flex items-baseline gap-1.5 font-mono text-[12px] text-ink-2">
             {color && <span aria-hidden className="inline-block shrink-0" style={{ width: 7, height: 7, background: color }} />}
             {children}
         </span>
@@ -189,7 +189,7 @@ function TickerSearch({ factor, stockInfo }: { factor: FactorScoresPayload | nul
                 onChange={(e) => setQ(e.target.value)}
                 placeholder={t('srchPlaceholder')}
                 aria-label={t('srchPlaceholder')}
-                className="w-full max-w-[240px] border border-rule-24 bg-surface px-2.5 py-1.5 font-mono text-[12px] text-ink placeholder:text-off sm:w-60"
+                className="w-full max-w-[240px] border border-rule-24 bg-surface px-2.5 py-1.5 font-mono text-[13px] text-ink placeholder:text-off sm:w-60"
             />
             <div role="status" className="w-full">
                 <UniverseHits factor={factor} stockInfo={stockInfo} query={q} />
@@ -201,11 +201,11 @@ function TickerSearch({ factor, stockInfo }: { factor: FactorScoresPayload | nul
 function BarRow({ label, count, max, color }: { label: string; count: number; max: number; color: string }) {
     return (
         <div className="grid grid-cols-[minmax(0,150px)_minmax(0,1fr)_56px] items-center gap-x-3 sm:grid-cols-[minmax(0,230px)_minmax(0,1fr)_56px]">
-            <span className="font-mono text-[12px] text-ink-2">{label}</span>
+            <span className="font-mono text-[13px] text-ink-2">{label}</span>
             <span className="block bg-track-12" style={{ height: 8 }}>
                 <span className="block h-full" style={{ width: `${max > 0 ? (count / max) * 100 : 0}%`, background: color }} />
             </span>
-            <span className="text-right font-mono text-[12px] text-ink">{num(count)}</span>
+            <span className="text-right font-mono text-[13px] text-ink">{num(count)}</span>
         </div>
     );
 }
@@ -214,8 +214,8 @@ function Step1({ c, factor, stockInfo }: { c: FunnelCounts; factor: FactorScores
     const { t } = useLanguage();
     return (
         <>
-            <p className="font-mono text-[12px] text-ink-2">{fill(t('d1Total'), { n: num(c.universe) })}</p>
-            <p className="mt-2 font-mono text-[12px] text-ink-2">{t('d1Refresh')}</p>
+            <p className="font-mono text-[13px] text-ink-2">{fill(t('d1Total'), { n: num(c.universe) })}</p>
+            <p className="mt-2 font-mono text-[13px] text-ink-2">{t('d1Refresh')}</p>
             <TickerSearch factor={factor} stockInfo={stockInfo} />
         </>
     );
@@ -228,14 +228,14 @@ function Step2({ c, factor, stockInfo }: { c: FunnelCounts; factor: FactorScores
     const total = groups.reduce((s, g) => s + g.count, 0);
     return (
         <>
-            <p className="mb-3 font-mono text-[12px] text-off">{t('d2Caption')}</p>
+            <p className="mb-3 font-mono text-[13px] text-off">{t('d2Caption')}</p>
             <div className="space-y-2">
                 {groups.map((g) => {
                     const k = vetoKey(g.code);
                     return <BarRow key={g.code} label={k ? t(k) : vetoFallback(g.code)} count={g.count} max={max} color={NEUTRAL_BAR} />;
                 })}
             </div>
-            <p className="mt-3 font-mono text-[12px] text-ink-2">{fill(t('d2Total'), { n: num(groups.length ? total : c.vetoed) })}</p>
+            <p className="mt-3 font-mono text-[13px] text-ink-2">{fill(t('d2Total'), { n: num(groups.length ? total : c.vetoed) })}</p>
             <TickerSearch factor={factor} stockInfo={stockInfo} />
         </>
     );
@@ -280,7 +280,7 @@ function Step3({ c, rows }: { c: FunnelCounts; rows: DeskRow[] }) {
     return (
         <>
             <div className="flex flex-col gap-4 md:flex-row md:items-center">
-                <div className="shrink-0 border border-rule-24 px-3.5 py-2.5 text-center font-mono text-[12px] text-ink">
+                <div className="shrink-0 border border-rule-24 px-3.5 py-2.5 text-center font-mono text-[13px] text-ink">
                     {fill(t('d3Scored'), { n: num(c.scored) })}
                 </div>
                 <span aria-hidden className="hidden text-off md:inline">{'→'}</span>
@@ -291,15 +291,15 @@ function Step3({ c, rows }: { c: FunnelCounts; rows: DeskRow[] }) {
                 </div>
                 <span aria-hidden className="hidden text-off md:inline">{'→'}</span>
                 <div className="flex shrink-0 gap-2 md:flex-col">
-                    <span className="border border-rule-24 px-3 py-1.5 font-mono text-[12px] text-ink">{fill(t('d3Rn'), { n: num(c.researchNowBand) })}</span>
-                    <span className="border border-rule-24 px-3 py-1.5 font-mono text-[12px] text-ink">{fill(t('d3Wl'), { n: num(c.watchlistBand) })}</span>
+                    <span className="border border-rule-24 px-3 py-1.5 font-mono text-[13px] text-ink">{fill(t('d3Rn'), { n: num(c.researchNowBand) })}</span>
+                    <span className="border border-rule-24 px-3 py-1.5 font-mono text-[13px] text-ink">{fill(t('d3Wl'), { n: num(c.watchlistBand) })}</span>
                 </div>
             </div>
-            <p className="mt-3 font-mono text-[12px] text-ink-2">{fill(t('d3NoDoor'), { n: num(c.noDoor) })}</p>
+            <p className="mt-3 font-mono text-[13px] text-ink-2">{fill(t('d3NoDoor'), { n: num(c.noDoor) })}</p>
 
             <div className="mt-5 border-t border-rule-10 pt-4">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
-                    <h3 className="text-[13px] font-semibold text-ink">{t('d3Who')}</h3>
+                    <h3 className="text-[14px] font-semibold text-ink">{t('d3Who')}</h3>
                     <div className="flex flex-wrap gap-1.5" role="group" aria-label={t('d3Who')}>
                         {chips.map(([k, label]) => (
                             <button
@@ -307,7 +307,7 @@ function Step3({ c, rows }: { c: FunnelCounts; rows: DeskRow[] }) {
                                 type="button"
                                 aria-pressed={door === k}
                                 onClick={() => setDoor(k)}
-                                className={clsx('border px-2.5 py-1 font-mono text-[11px]', door === k ? 'border-ink bg-ink text-surface' : 'border-rule-24 text-ink-2 hover:text-ink')}
+                                className={clsx('border px-2.5 py-1 font-mono text-[12px]', door === k ? 'border-ink bg-ink text-surface' : 'border-rule-24 text-ink-2 hover:text-ink')}
                             >
                                 {label}
                             </button>
@@ -315,17 +315,17 @@ function Step3({ c, rows }: { c: FunnelCounts; rows: DeskRow[] }) {
                     </div>
                 </div>
                 <div className="mt-3 max-h-[320px] overflow-y-auto">
-                    <div className="hidden grid-cols-[70px_150px_minmax(0,1fr)_130px] gap-x-3 pb-1 font-mono text-[11px] text-off sm:grid">
+                    <div className="hidden grid-cols-[70px_150px_minmax(0,1fr)_130px] gap-x-3 pb-1 font-mono text-[12px] text-off sm:grid">
                         <span>{t('d3Ticker')}</span><span>{t('d3Route')}</span><span>{t('d3Words')}</span><span>{t('d3Band')}</span>
                     </div>
                     {shown.map((r) => {
                         const band = r.fct.fct_band === 'research_now' ? t('bandResearchNow') : t('bandWatchlist');
                         return (
                             <div key={r.ticker} className="grid grid-cols-[70px_minmax(0,1fr)] gap-x-3 gap-y-0.5 border-t border-rule-10 py-1.5 sm:grid-cols-[70px_150px_minmax(0,1fr)_130px]">
-                                <Link href={stockLink(r.ticker)} className="text-[13px] font-semibold text-ink hover:text-accent">{r.ticker}</Link>
+                                <Link href={stockLink(r.ticker)} className="text-[14px] font-semibold text-ink hover:text-accent">{r.ticker}</Link>
                                 <DoorMark door={doorOf(r.fct.fct_nominated_doors)} />
-                                <span className="col-span-2 text-[12px] text-ink-2 sm:col-span-1">{plainWords(t, r)}</span>
-                                <span className="col-span-2 font-mono text-[11px] text-ink-2 sm:col-span-1">{band}{r.fct.fct_rank != null ? ` #${r.fct.fct_rank}` : ''}</span>
+                                <span className="col-span-2 text-[13px] text-ink-2 sm:col-span-1">{plainWords(t, r)}</span>
+                                <span className="col-span-2 font-mono text-[12px] text-ink-2 sm:col-span-1">{band}{r.fct.fct_rank != null ? ` #${r.fct.fct_rank}` : ''}</span>
                             </div>
                         );
                     })}
@@ -342,19 +342,19 @@ function Step4({ c, rows }: { c: FunnelCounts; rows: DeskRow[] }) {
     const pct = c.list ? (c.verdicts / c.list) * 100 : 0;
     return (
         <>
-            <p className="font-mono text-[12px] text-ink">{fill(t('d4Progress'), { n: num(c.verdicts), m: num(c.list) })}</p>
+            <p className="font-mono text-[13px] text-ink">{fill(t('d4Progress'), { n: num(c.verdicts), m: num(c.list) })}</p>
             <span className="mt-2 block bg-track-12" style={{ height: 8 }}>
                 <span className="block h-full" style={{ width: `${Math.min(100, pct)}%`, background: 'var(--accent)' }} />
             </span>
-            <p className="mt-3 font-mono text-[12px] text-ink-2">{t('d4Note')}</p>
+            <p className="mt-3 font-mono text-[13px] text-ink-2">{t('d4Note')}</p>
             {top.length > 0 && (
                 <div className="mt-4">
-                    <p className="font-mono text-[11px] text-off">{t('d4Next')}</p>
+                    <p className="font-mono text-[12px] text-off">{t('d4Next')}</p>
                     {top.map((r) => (
-                        <div key={r.ticker} className="mt-1.5 flex flex-wrap items-baseline gap-x-3 text-[12px]">
-                            <Link href={stockLink(r.ticker)} className="w-[70px] text-[13px] font-semibold text-ink hover:text-accent">{r.ticker}</Link>
+                        <div key={r.ticker} className="mt-1.5 flex flex-wrap items-baseline gap-x-3 text-[13px]">
+                            <Link href={stockLink(r.ticker)} className="w-[70px] text-[14px] font-semibold text-ink hover:text-accent">{r.ticker}</Link>
                             <span className="text-ink-2">{r.info?.name ?? DASH}</span>
-                            <span className="font-mono text-[11px] text-off">{r.fct.fct_rank != null ? fill(t('dkQueue'), { rank: r.fct.fct_rank }) : t('dkQueued')}</span>
+                            <span className="font-mono text-[12px] text-off">{r.fct.fct_rank != null ? fill(t('dkQueue'), { rank: r.fct.fct_rank }) : t('dkQueued')}</span>
                         </div>
                     ))}
                 </div>
@@ -374,25 +374,25 @@ function Step5({ rows }: { rows: DeskRow[] }) {
     const more = known.filter((c) => !shown.some((s) => s.code === c)).length;
     return (
         <>
-            <p className="text-[13px] text-ink-2">{t('d5Intro')}</p>
+            <p className="text-[14px] text-ink-2">{t('d5Intro')}</p>
             {shown.length === 0 ? (
-                <p className="mt-3 font-mono text-[12px] text-ink-2">{t('d5Empty')}</p>
+                <p className="mt-3 font-mono text-[13px] text-ink-2">{t('d5Empty')}</p>
             ) : (
                 <div className="mt-3">
-                    <div className="grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)_56px] gap-x-3 pb-1 font-mono text-[11px] text-off">
+                    <div className="grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)_56px] gap-x-3 pb-1 font-mono text-[12px] text-off">
                         <span>{t('d5Plain')}</span><span>{t('d5Code')}</span><span className="text-right">{t('d5Count')}</span>
                     </div>
                     {shown.map((s) => (
                         <div key={s.code} className="grid grid-cols-[minmax(0,1fr)_minmax(0,1fr)_56px] gap-x-3 border-t border-rule-10 py-1.5">
-                            <span className="text-[12px] text-ink">{gateReasonLabel(s.code)}</span>
-                            <span className="break-all font-mono text-[11px] text-ink-2">{s.code}</span>
-                            <span className="text-right font-mono text-[12px] text-ink">{s.count}</span>
+                            <span className="text-[13px] text-ink">{gateReasonLabel(s.code)}</span>
+                            <span className="break-all font-mono text-[12px] text-ink-2">{s.code}</span>
+                            <span className="text-right font-mono text-[13px] text-ink">{s.count}</span>
                         </div>
                     ))}
                 </div>
             )}
             {more > 0 && (
-                <p className="mt-3 text-[12px]">
+                <p className="mt-3 text-[13px]">
                     <Link href="/help" className="text-accent hover:text-ink">{fill(t('d5More'), { k: more })}</Link>
                 </p>
             )}
@@ -402,45 +402,28 @@ function Step5({ rows }: { rows: DeskRow[] }) {
 
 // ── The selected step's panel ───────────────────────────────────────────────
 
-export function FunnelPanel({ rows, factor, stockInfo, counts, step, how, onToggle }: {
+export function FunnelPanel({ rows, factor, stockInfo, counts, step }: {
     rows: DeskRow[];
     factor: FactorScoresPayload | null;
     stockInfo: Record<string, StockInfo> | null;
     counts: FunnelCounts;
     step: FunnelStep;
-    how: boolean;
-    onToggle: () => void;
 }) {
     const { t } = useLanguage();
     const doors = useMemo(() => countDoors(listRows(rows)), [rows]);
     const sum = summaryOf(t, step, counts, doors, rows, factor);
     return (
         <div className="mt-4">
-            <div
-                role="button"
-                tabIndex={0}
-                aria-expanded={how}
-                aria-controls="funnel-detail"
-                onClick={onToggle}
-                onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onToggle(); } }}
-                className="cursor-pointer bg-page px-3.5 py-3"
-            >
-                <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-                    <span className="text-[14px] font-bold text-ink">{sum.title}</span>
-                    <span className="font-mono text-[11px] text-ink-2">{sum.sub}</span>
-                    <span className="ml-auto font-mono text-[11px] text-accent">{how ? t('spCollapse') : t('spShow')}</span>
-                </div>
-                {sum.chips.length > 0 && <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1">{sum.chips}</div>}
+            <p className="text-[15px] font-semibold text-ink">{sum.title}</p>
+            <p className="text-[13px] text-ink-2">{sum.sub}</p>
+            {sum.chips.length > 0 && <div className="mt-2 flex flex-wrap gap-x-4 gap-y-1">{sum.chips}</div>}
+            <div className="mt-4 border-t border-rule-10 pt-4">
+                {step === 1 && <Step1 c={counts} factor={factor} stockInfo={stockInfo} />}
+                {step === 2 && <Step2 c={counts} factor={factor} stockInfo={stockInfo} />}
+                {step === 3 && <Step3 c={counts} rows={rows} />}
+                {step === 4 && <Step4 c={counts} rows={rows} />}
+                {step === 5 && <Step5 rows={rows} />}
             </div>
-            {how && (
-                <div id="funnel-detail" className="border border-t-0 border-rule-10 px-4 py-3.5">
-                    {step === 1 && <Step1 c={counts} factor={factor} stockInfo={stockInfo} />}
-                    {step === 2 && <Step2 c={counts} factor={factor} stockInfo={stockInfo} />}
-                    {step === 3 && <Step3 c={counts} rows={rows} />}
-                    {step === 4 && <Step4 c={counts} rows={rows} />}
-                    {step === 5 && <Step5 rows={rows} />}
-                </div>
-            )}
         </div>
     );
 }

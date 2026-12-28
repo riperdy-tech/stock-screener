@@ -54,12 +54,12 @@ const STEPS: Step[] = [
         title: { en: 'Analyst', ko: '애널리스트', zh: '分析師' },
         desc: {
             en: <>The AI analyst, a cloud AI, reads each company&apos;s filings and writes claims by topic; code checks each claim against the filing and, where the filings allow, computes a value from the AI analyst&apos;s choices. The AI analyst has not been graded on returns.</>,
-            ko: <>AI가 리서치하고 모든 입력값을 고르며, 파이썬이 모든 계산을 하고, 코드가 답을 검증합니다. 판정은 주가가 <Term term="iv-band" />에 대해 어디에 있는가이고, <Term term="crux" />은 주가가 틀린 단 하나의 입력값입니다.</>,
-            zh: <>AI 負責研究並選定每一項輸入，Python 做每一項計算，程式碼再檢查答案。判定就是股價相對於<Term term="iv-band" />的位置；<Term term="crux" />則是股價錯估的那一個輸入。</>,
+            ko: <>클라우드 AI인 AI 애널리스트가 회사의 공시를 읽고 주제별로 내용을 적습니다. 코드가 각 내용을 공시와 대조하고, 공시로 가능한 경우 AI 애널리스트의 선택으로 가치를 계산합니다. AI 애널리스트는 아직 수익률로 평가된 적이 없습니다.</>,
+            zh: <>AI 分析師是雲端 AI，它閱讀每家公司的申報文件，並依主題寫出重點；程式碼逐一與申報文件核對，並在申報文件許可時，用 AI 分析師的選擇計算出價值。AI 分析師尚未以報酬評分。</>,
         },
-        output: { en: 'analysis · value where computable', ko: '판정 · 가치 밴드 · 핵심 쟁점', zh: '判定 · 價值區間 · 關鍵分歧' },
+        output: { en: 'analysis · value where computable', ko: '분석 · 계산 가능한 경우 가치', zh: '分析 · 可計算時的價值' },
         status: {
-            text: { en: 'live · analysis on stock pages', ko: '첫 판정 게시 중 · 게이트 통과 없음', zh: '正在發布第一批判定 · 無一通過閘門' },
+            text: { en: 'live · analysis on stock pages', ko: '가동 중 · 종목 페이지에 분석 표시', zh: '運作中 · 分析顯示在個股頁面' },
             warn: true,
         },
     },
@@ -68,8 +68,8 @@ const STEPS: Step[] = [
         title: { en: 'Gate', ko: '게이트', zh: '閘門' },
         desc: {
             en: <>Marked each verdict of the earlier analyst <Term term="actionable" /> or not, with the <Term term="gate-reason">gate reasons</Term>. <Term term="blocked">Blocked</Term> verdicts stay visible as a record and are never a recommendation. Stopped with that analyst.</>,
-            ko: <>각 판정에 <Term term="actionable" /> 여부를 표시하고 사유(<Term term="gate-reason" />)를 붙입니다. <Term term="blocked" /> 판정은 기록으로 계속 보이며 추천이 아닙니다.</>,
-            zh: <>為每個判定標示是否<Term term="actionable" />，並附上<Term term="gate-reason" />。<Term term="blocked" />的判定仍作為紀錄保持可見，絕非建議。</>,
+            ko: <>이전 애널리스트의 각 판정에 <Term term="actionable" /> 여부를 표시하고 사유(<Term term="gate-reason" />)를 붙입니다. <Term term="blocked" /> 판정은 기록으로 계속 보이며 추천이 아닙니다. 이전 애널리스트의 점검이었으며 그와 함께 중단되었습니다.</>,
+            zh: <>為先前分析師的每個判定標示是否<Term term="actionable" />，並附上<Term term="gate-reason" />。<Term term="blocked" />的判定仍作為紀錄保持可見，絕非建議。已隨該分析師一起停止。</>,
         },
         output: { en: 'actionable · reasons', ko: '실행 가능 · 사유', zh: '可執行 · 原因' },
     },
@@ -77,20 +77,20 @@ const STEPS: Step[] = [
         id: 'followup',
         title: { en: 'Follow-up', ko: '후속 점검', zh: '跟進' },
         desc: {
-            en: <>A daily check of held names against new filings and news is being rebuilt. It only asks for a fresh look, and it never sells.</>,
-            ko: <>매일 하나만 결정합니다. 지금 재분석할지, 새로운 것이 없는지. <Term term="buy-paused" />과 14일 갱신을 설정하며, 절대 매도하지 않습니다.</>,
-            zh: <>每天只決定一件事：現在重新分析，或沒有新消息。它會設定<Term term="buy-paused" />與 14 天的更新，而且絕不賣出。</>,
+            en: <>New filings and news on the stocks already read are checked every day. What matters leads to a new read; nothing is sold by the check itself.</>,
+            ko: <>이미 읽은 종목의 새 공시와 뉴스를 매일 점검합니다. 중요한 것이 있으면 다시 읽으며, 점검 자체로는 아무것도 팔지 않습니다.</>,
+            zh: <>已讀過的股票，每天都會檢查新的申報文件與新聞。重要的內容會促成重新閱讀；檢查本身絕不賣出任何東西。</>,
         },
-        output: { en: 'watch items · buy paused · re-analysis queue', ko: '관찰 항목 · 매수 중지 · 재분석 대기열', zh: '觀察項目 · 暫停買進 · 重新分析佇列' },
-        status: { text: { en: 'being rebuilt · not running', ko: '구축됨 · 아직 가동 전', zh: '已建好 · 尚未上線' }, warn: true },
+        output: { en: 'checked news · stocks to read again', ko: '점검한 뉴스 · 다시 읽을 종목', zh: '已檢查的新聞 · 待重讀的股票' },
+        status: { text: { en: 'runs every day', ko: '매일 실행', zh: '每日執行' }, warn: false },
     },
     {
         id: 'grading',
         title: { en: 'Grading', ko: '평가', zh: '評分' },
         desc: {
             en: <>The paper AI book is marked every day against QQQ, <Term term="spy" /> and <Term term="iwm" />, beside the <Term term="control-book" /> and yours, with real prices and assumed costs. The earlier analyst&apos;s verdicts were graded at 30, 91, 182 and 365 days.</>,
-            ko: <>각 판정은 30일, 91일, 182일, 365일 뒤 <Term term="iwm" />, <Term term="spy" />, QQQ와 비교해 평가됩니다. 세 개의 페이퍼 북 — AI 북, <Term term="control-book" />, 내 북 — 이 실제 가격과 가정한 비용으로 매일 거래합니다.</>,
-            zh: <>每個判定會在 30、91、182 與 365 天後對照<Term term="iwm" />、<Term term="spy" />與 QQQ 評分。三個紙上帳本——AI 帳本、<Term term="control-book" />與你自己的帳本——每天以真實價格與假設成本交易。</>,
+            ko: <>페이퍼 AI 북을 매일 QQQ, <Term term="spy" />, <Term term="iwm" />과 비교하며, <Term term="control-book" />과 내 북도 나란히 보여 줍니다. 실제 가격과 가정한 비용을 씁니다. 이전 애널리스트의 판정은 30일, 91일, 182일, 365일 뒤에 평가되었습니다.</>,
+            zh: <>紙上的 AI 帳本每天與 QQQ、<Term term="spy" />和<Term term="iwm" />比較，旁邊並列<Term term="control-book" />與你自己的帳本，使用真實價格與假設成本。先前分析師的判定在 30、91、182 與 365 天後評分。</>,
         },
         output: { en: 'scoreboard · paper records', ko: '성적표 · 페이퍼 기록', zh: '成績單 · 紙上紀錄' },
     },
@@ -114,27 +114,27 @@ export function PipelineDiagram() {
     return (
         <figure className="border-t border-rule-14 pt-2.5">
             <figcaption className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1">
-                <span className="font-mono text-[11px] font-semibold uppercase tracking-[.05em] text-off">{TEXT.head[lang]}</span>
-                <span className="text-[12px] text-ink-2">
-                    <span className="font-mono text-[11px] uppercase tracking-[.05em] text-off">{TEXT.inputs[lang]}: </span>
+                <span className="font-mono text-[12px] font-semibold uppercase tracking-[.05em] text-off">{TEXT.head[lang]}</span>
+                <span className="text-[13px] text-ink-2">
+                    <span className="font-mono text-[12px] uppercase tracking-[.05em] text-off">{TEXT.inputs[lang]}: </span>
                     <Term term="sec-filings" /> · <Term term="yahoo-finance" /> · <Term term="fred" />
                 </span>
             </figcaption>
             <ol className="mt-2">
                 {STEPS.map((s, i) => (
                     <li key={s.id} className="grid grid-cols-[22px_minmax(0,1fr)] gap-x-2 border-t border-rule-10 py-2.5 md:grid-cols-[22px_120px_minmax(0,1fr)_200px]">
-                        <span className="font-mono text-[11px] leading-[1.9] text-off">{i + 1}</span>
+                        <span className="font-mono text-[12px] leading-[1.9] text-off">{i + 1}</span>
                         <div className="min-w-0 md:contents">
                             <div>
-                                <p className="text-[13px] font-semibold text-ink">{s.title[lang]}</p>
+                                <p className="text-[14px] font-semibold text-ink">{s.title[lang]}</p>
                                 {s.status && (
-                                    <p className={`mt-0.5 font-mono text-[11px] leading-snug ${s.status.warn ? 'text-warn' : 'text-ink-2'}`}>
+                                    <p className={`mt-0.5 font-mono text-[12px] leading-snug ${s.status.warn ? 'text-warn' : 'text-ink-2'}`}>
                                         {s.status.warn ? '● ' : ''}{s.status.text[lang]}
                                     </p>
                                 )}
                             </div>
-                            <p className="mt-1 text-[12.5px] leading-[1.5] text-ink-2 md:mt-0">{s.desc[lang]}</p>
-                            <p className="mt-1 font-mono text-[11px] leading-snug text-off md:mt-0 md:text-right">
+                            <p className="mt-1 text-[13.5px] leading-[1.5] text-ink-2 md:mt-0">{s.desc[lang]}</p>
+                            <p className="mt-1 font-mono text-[12px] leading-snug text-off md:mt-0 md:text-right">
                                 <span aria-hidden>→ </span>
                                 <span className="sr-only">{TEXT.output[lang]}: </span>
                                 {s.output[lang]}
@@ -143,7 +143,7 @@ export function PipelineDiagram() {
                     </li>
                 ))}
             </ol>
-            <p className="border-t border-rule-10 pt-2 text-[12px] text-ink-2">{TEXT.footer[lang]}</p>
+            <p className="border-t border-rule-10 pt-2 text-[13px] text-ink-2">{TEXT.footer[lang]}</p>
         </figure>
     );
 }

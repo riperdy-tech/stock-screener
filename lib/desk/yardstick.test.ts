@@ -140,18 +140,17 @@ test('plainNoValueReason: the internal verdict and yearly return are cut from a 
     assert.equal(plainNoValueReason('its debt is left out (1.2% of the debt)'), 'its debt is left out (1.2% of the debt)');
 });
 
-test('aiCounts: list names only, counted by label; a name without a value is not counted as valued', () => {
+test('aiCounts: every row given, by label; a name nobody read is not valued, so the labels add up', () => {
     const at = (band: string, patch: Partial<DeskRow>) => row('X', band, { info: { price: 100 } as DeskRow['info'], ...patch });
     const rows = [
-        at('research_now', { geminiC: gem({ verdict: 'BUY', value_base: 130, date: '2026-11-16T00:00:00Z' }) }),
-        at('watchlist', { geminiC: gem({ verdict: 'NO_CALL', valued: false, date: '2026-11-17T09:00:00Z' }), opus: opus({ verdict: 'WATCH', value: { median: 130, low: null, high: null } as Opus['value'] }) }),
+        at('research_now', { geminiC: gem({ verdict: 'BUY', value_base: 130 }) }),
+        at('watchlist', { geminiC: gem({ verdict: 'NO_CALL', valued: false }), opus: opus({ verdict: 'WATCH', value: { median: 130, low: null, high: null } as Opus['value'] }) }),
         at('watchlist', { opus: opus({ verdict: 'AVOID', value: { median: 60, low: null, high: null } as Opus['value'] }) }),
-        at('research_now', { geminiC: gem({ verdict: 'NO_CALL', valued: false, analysis: 'not run', date: '2026-11-18T00:00:00Z' }) }),
+        at('watchlist', { geminiC: gem({ verdict: 'NO_CALL', valued: false }) }),
         at('watchlist', {}),
-        at('watchlist', { geminiC: gem({ verdict: 'NO_CALL', valued: false, date: '2026-11-10T00:00:00Z' }) }),
-        at('pass', { geminiC: gem({ verdict: 'BUY', value_base: 130, date: '2026-11-19T00:00:00Z' }) }),
+        at('pass', { geminiC: gem({ verdict: 'BUY', value_base: 130 }) }),
     ];
     const none = { significantly_undervalued: 0, undervalued: 0, fairly_valued: 0, overvalued: 0, not_valued: 0 };
-    assert.deepEqual(aiCounts(rows), { list: 6, labels: { ...none, significantly_undervalued: 1, undervalued: 1, overvalued: 1, not_valued: 1 }, valued: 3, newestRead: '2026-11-17' });
-    assert.deepEqual(aiCounts([]), { list: 0, labels: none, valued: 0, newestRead: null });
+    assert.deepEqual(aiCounts(rows), { all: 6, labels: { ...none, significantly_undervalued: 2, undervalued: 1, overvalued: 1, not_valued: 2 }, valued: 4 });
+    assert.deepEqual(aiCounts([]), { all: 0, labels: none, valued: 0 });
 });

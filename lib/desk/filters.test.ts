@@ -52,22 +52,31 @@ test('label filter: empty means all, one label, several labels together', () => 
     assert.deepEqual(shown(f({ ai: [] })), ['SIG', 'UND', 'FAI', 'OVE', 'NOV', 'EEE']);
     assert.deepEqual(shown(f({ ai: ['significantly_undervalued'] })), ['SIG']);
     assert.deepEqual(shown(f({ ai: ['significantly_undervalued', 'undervalued'] })), ['SIG', 'UND']);
-    assert.deepEqual(shown(f({ ai: ['overvalued', 'not_valued'] })), ['OVE', 'NOV']);
+    assert.deepEqual(shown(f({ ai: ['overvalued', 'not_valued'] })), ['OVE', 'NOV', 'EEE']);
 });
 
-test('label filter: a name nobody read matches no ticked box', () => {
-    assert.deepEqual(shown(f({ ai: VALUE_LABELS })), ['SIG', 'UND', 'FAI', 'OVE', 'NOV']);
+test('label filter: a name nobody read is "Not valued", so the labels together show every name', () => {
+    assert.deepEqual(shown(f({ ai: VALUE_LABELS })), shown(NO_FILTERS));
 });
 
 test('URL: ai round trip, empty omitted, canonical order', () => {
     const p = new URLSearchParams('tab=rankings');
-    writeDeskUrl(p, { step: 3, how: false, filters: f({ ai: ['significantly_undervalued', 'fairly_valued'] }) });
+    writeDeskUrl(p, { step: 3, how: false, sort: null, filters: f({ ai: ['significantly_undervalued', 'fairly_valued'] }) });
     assert.equal(p.get('ai'), 'significantly_undervalued,fairly_valued');
     assert.equal(p.get('tab'), 'rankings');
     assert.deepEqual(parseDeskUrl(p).filters.ai, ['significantly_undervalued', 'fairly_valued']);
-    writeDeskUrl(p, { step: 3, how: false, filters: NO_FILTERS });
+    writeDeskUrl(p, { step: 3, how: false, sort: null, filters: NO_FILTERS });
     assert.equal(p.has('ai'), false);
     assert.deepEqual(parseDeskUrl(new URLSearchParams('ai=overvalued,undervalued')).filters.ai, ['undervalued', 'overvalued']);
+});
+
+test('URL: the sort round trip, omitted when none', () => {
+    const p = new URLSearchParams();
+    writeDeskUrl(p, { step: 3, how: false, sort: { key: 'upside', dir: 'desc' }, filters: NO_FILTERS });
+    assert.equal(p.get('sort'), '-upside');
+    assert.deepEqual(parseDeskUrl(p).sort, { key: 'upside', dir: 'desc' });
+    writeDeskUrl(p, { step: 3, how: false, sort: null, filters: NO_FILTERS });
+    assert.equal(p.has('sort'), false);
 });
 
 test('URL: links saved with BUY, WATCH, AVOID and opus= still open; ai wins when both, junk ignored, the old words go on write', () => {
