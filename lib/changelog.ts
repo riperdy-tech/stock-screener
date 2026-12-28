@@ -2,7 +2,7 @@
 // version button (left of the "?" help button in the Cockpit). Newest first.
 // Keep this in sync with the root CHANGELOG.md.
 
-export const APP_VERSION = '0.5.0';
+export const APP_VERSION = '0.5.1';
 
 export interface ChangelogEntry {
     version: string;
@@ -12,6 +12,15 @@ export interface ChangelogEntry {
 }
 
 export const CHANGELOG: ChangelogEntry[] = [
+    {
+        version: '0.5.1',
+        date: '2026-12-28',
+        title: 'The AI no longer reads Trend leader stocks again',
+        changes: [
+            'Stocks that only the Trend leader door lists stay on the list with their last rating and its date. Their pages say the AI no longer reads them again.',
+            'Why: of the 15 with a rating, none was a BUY. The reads go to the new door and to BUY-rated stocks that are not on the list.',
+        ],
+    },
     {
         version: '0.5.0',
         date: '2026-12-28',

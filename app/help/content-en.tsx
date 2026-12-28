@@ -303,7 +303,7 @@ export function EnglishHelpBody() {
                         Strong, steady uptrends that the other two doors would miss — for example a sector-wide boom. Up to
                         20 extra places, with at most 5 per industry group. A candidate must be profitable and reasonably
                         large, must not have falling analyst forecasts, and must have climbed steadily rather than in one
-                        lucky month.
+                        lucky month. The AI analyst does not read these names again unless it rates them BUY.
                     </DoorCard>
                     <DoorCard color={DOOR_COLOR.steady} title="Door 4 — Steady value">
                         Cheap for its sector, without strong price momentum; margins not at a peak, sales not in decline.

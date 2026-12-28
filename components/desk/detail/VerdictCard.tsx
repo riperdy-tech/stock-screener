@@ -9,6 +9,7 @@ import React from 'react';
 import { useLanguage } from '@/components/LanguageContext';
 import type { GeminiCRow, OpusVerdict } from '@/lib/data-service';
 import { aiVerdict, type AiSource } from '@/lib/desk/aiVerdict';
+import { notReadAgain } from '@/lib/desk/doors';
 import { fmtMoney, fmtPct } from '@/lib/desk/format';
 import { OPUS_VERDICT_COLOR, opusMoney, opusNoCallText } from '@/lib/desk/opusText';
 import { plainNoValueReason } from '@/lib/desk/qwenText';
@@ -79,13 +80,15 @@ function oursText(t: T, v: OurValue): string {
     return fill(t(v.kind === 'percentiles' ? 'stOursPct' : v.kind === 'scenarios' ? 'stOursScen' : v.kind === 'range' ? 'stOursRange' : 'stOursRuns'), { base: m(v.base), low: m(v.low), high: m(v.high) });
 }
 
-export function VerdictCard({ geminiC, opus, live, priceDate, target }: {
+export function VerdictCard({ geminiC, opus, live, priceDate, target, doors }: {
     geminiC: GeminiCRow | undefined;
     opus: OpusVerdict | undefined;
     live: number | null;
     /** The session the price is for (`YYYY-MM-DD`); null when the price file does not say. */
     priceDate: string | null;
     target: AnalystTarget | null;
+    /** The screen's doors that list the name; a Trend leader name is no longer read again and says so. */
+    doors: string[] | null | undefined;
 }) {
     const { t } = useLanguage();
     const ai = aiVerdict({ geminiC, opus });
@@ -128,6 +131,7 @@ export function VerdictCard({ geminiC, opus, live, priceDate, target }: {
                 {ai ? <OpusChip o={ai} large /> : <span className="text-[13px] font-semibold text-ink-2">{t('stNoVerdict')}</span>}
                 {ai && <span className="font-mono text-[11px] text-ink-2">{fill(t('stSrcDate'), { src: sourceName(t, ai.source), d: date ?? t('stDateUnknown') })}</span>}
             </div>
+            {notReadAgain(doors, ai?.verdict) && <p className="mt-1.5 break-words text-[13px] leading-relaxed text-ink-2">{t(ai ? 'stNotReadAgain' : 'stNotRead')}</p>}
             {reason && <p className="mt-1.5 break-words text-[13px] leading-relaxed text-ink">{reason}</p>}
 
             <div className="mt-3 border-t border-rule-10 pt-1">

@@ -3,6 +3,15 @@
 User-facing changes are mirrored in the header version button (Cockpit), sourced
 from `lib/changelog.ts` — keep the two in sync.
 
+## [0.5.1] — 2026-12-28
+
+### The AI no longer reads Trend leader stocks again
+
+- Stocks that only the Trend leader door lists stay on the list with their last
+  rating and its date. Their pages say the AI no longer reads them again.
+- **Why:** of the 15 with a rating, none was a BUY. The reads go to the new door
+  and to BUY-rated stocks that are not on the list.
+
 ## [0.5.0] — 2026-12-28
 
 ### A fourth door: Steady value

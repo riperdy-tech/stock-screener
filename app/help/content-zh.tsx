@@ -275,6 +275,7 @@ export function ChineseHelpBody() {
                     <DoorCard color={FAMILY.momentum} title="第 3 道門 — Trend（趨勢・趨勢領頭股）">
                         前兩道門會漏掉的強勁而穩定的上升趨勢——例如整個類股的榮景。最多 20 個額外名額，每個產業群組最多 5
                         個。候選股必須有獲利、規模合理，分析師預測不能在下滑，而且必須是穩定地攀升，而不是靠某一個幸運的月份。
+                        除非評為買進，AI 分析師不會再重新閱讀這些股票。
                     </DoorCard>
                     <DoorCard color={DOOR_COLOR.steady} title="第 4 道門 — Steady value（穩健價值股）">
                         相對所屬類股便宜，股價沒有強勁動能；利潤率不在高峰，營收未衰退。在觀察清單上最多增加 50

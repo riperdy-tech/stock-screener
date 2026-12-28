@@ -170,7 +170,7 @@ export function StockDetail({ ticker, from }: { ticker: string; from?: string })
             </div>
 
             {/* The AI verdict and the comparison strip */}
-            <VerdictCard geminiC={gem} opus={op} live={live} priceDate={row.info?.priceOlderThan ?? data.priceSession} target={target} />
+            <VerdictCard doors={row.fct.fct_nominated_doors} geminiC={gem} opus={op} live={live} priceDate={row.info?.priceOlderThan ?? data.priceSession} target={target} />
 
             {/* A vetoed name says so in the open (the header only) */}
             {mode === 'vetoed' && (

@@ -31,6 +31,10 @@ export function doorOf(doors: string[] | null | undefined): DoorKind | null {
     return null;
 }
 
+/** True for a name only the Trend leader door lists: the AI no longer reads it again (operator 2026-12-28). A stock it rates BUY is still read, because the
+ *  AI book holds it. The worker's own rule is `not_read` in rs2-local tools/site/gemini_ondemand.py. */
+export const notReadAgain = (doors: string[] | null | undefined, verdict: string | null | undefined) => doorOf(doors) === 'trend' && verdict !== 'BUY';
+
 export const DOOR_LABEL_KEY: Record<DoorKind, Key> = {
     compounder: 'doorCompounder',
     value_gap: 'doorValueGap',
