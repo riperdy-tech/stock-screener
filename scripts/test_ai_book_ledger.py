@@ -53,7 +53,7 @@ def _run(tmp_path, monkeypatch, session, overlay, seed=None, start="2026-11-27",
               "tickers": {t: {"fct_rank": i + 1, "fct_band": "research_now", "fct_veto": None, "fct_llm_veto": None} for i, t in enumerate(ON_LIST)}}
     (d / "factor_scores.json").write_text(json.dumps(factor), encoding="utf-8")
     monkeypatch.setattr(tp, "FACTOR_SCORES_JSON", d / "factor_scores.json")
-    for name in ("DEPTH_OVERLAY_JSON", "GEMINI_OVERLAY_JSON", "OPUS_OVERLAY_JSON", "V4_PAPER_OVERLAY_JSON", "DIVIDENDS_JSON", "MY_PORTFOLIO_JSON", "RISK_STATE_JSON", "CIK_MAP_JSON"):
+    for name in ("DEPTH_OVERLAY_JSON", "OPUS_OVERLAY_JSON", "V4_PAPER_OVERLAY_JSON", "DIVIDENDS_JSON", "MY_PORTFOLIO_JSON", "RISK_STATE_JSON", "CIK_MAP_JSON"):
         monkeypatch.setattr(tp, name, d / f"absent_{name}.json")
     op = d / "gemini_c_overlay.json"
     if overlay is None:
@@ -117,14 +117,19 @@ def test_the_restart_keeps_the_old_record_and_starts_a_new_book_from_cash(tmp_pa
     assert nxt["ledgers"][tp.AI_BOOK_OLD] == _ai(before) and [r["date"] for r in _ai(nxt)["nav_series"]] == [start, "2026-12-23"]
 
 
-def test_the_monthly_books_are_no_longer_seeded_or_advanced(tmp_path, monkeypatch):
+def test_the_stopped_books_are_no_longer_seeded_or_advanced_and_raise_no_alarm(tmp_path, monkeypatch):
     fresh = _run(tmp_path / "a", monkeypatch, "2026-11-27", read())
-    assert "code_book" not in fresh["ledgers"] and "qwen_book" not in fresh["ledgers"] and not hasattr(tp, "M3O_BOOKS_JSON")
+    stopped = ("code_book", "qwen_book", "rn_gemini")
+    assert not set(stopped) & set(fresh["ledgers"]) and not hasattr(tp, "M3O_BOOKS_JSON")
+    assert not [a for a in fresh["alerts"] if a["scope"] == "rn_gemini"]
     old = copy.deepcopy(fresh)
     frozen = {"nav_series": [{"date": "2026-11-24", "nav": 101.0}], "state": {"holdings": {"TESTD": {"shares": 1.0}}}, "trades": []}
-    old["ledgers"]["code_book"], old["ledgers"]["qwen_book"] = copy.deepcopy(frozen), copy.deepcopy(frozen)
+    old["ledgers"].update({k: copy.deepcopy(frozen) for k in stopped})
+    kept = {"date": "2026-11-27", "scope": "rn_opus", "kind": "held", "severity": "error", "detail": "x"}
+    old["alerts"] = [kept, dict(kept, scope="rn_gemini")]
     book = _run(tmp_path / "b", monkeypatch, "2026-11-30", read(), seed=old)
-    assert book["ledgers"]["code_book"] == frozen and book["ledgers"]["qwen_book"] == frozen       # history kept, untouched
+    assert all(book["ledgers"][k] == frozen for k in stopped)                                     # history kept, untouched
+    assert kept in book["alerts"] and not [a for a in book["alerts"] if a["scope"] == "rn_gemini"]      # a live book's alarm stays
     assert _ai(book)["nav_series"][-1]["date"] == "2026-11-30"
 
 

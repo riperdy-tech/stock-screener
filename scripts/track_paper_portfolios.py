@@ -18,7 +18,8 @@ record what happens. Live books:
              fakes performance. "Did I beat my own system?"
 
   RETIRED (frozen in paper_ledgers.json, no longer computed): code_book / qwen_book
-  (the monthly formation books, stopped 2026-11-27 by the operator), plan / plan2 (the
+  (the monthly formation books, stopped 2026-11-27 by the operator), rn_gemini (October's interim
+  Gemini book; its verdict file was removed 2026-11-16 by the operator), plan / plan2 (the
   Kelly plan books, retired 2026-08-27), plan3 (momentum sleeve,
   retired 2026-08-27), and the *_llm overlay lane (plan_llm / plan2_llm /
   equal_llm, retired 2026-08-26 in the depth migration).
@@ -65,7 +66,6 @@ DATA = ROOT / "public" / "data"
 STOCKS_JSON = DATA / "stocks.json"
 FACTOR_SCORES_JSON = DATA / "factor_scores.json"
 DEPTH_OVERLAY_JSON = DATA / "depth_overlay.json"             # RS2 depth verdicts — rn_depth ledger targets
-GEMINI_OVERLAY_JSON = DATA / "gemini_overlay.json"           # interim Gemini verdicts — rn_gemini ledger targets (paper only)
 CIK_MAP_JSON = DATA / "cik_map.json"                         # {ticker: the SEC's company number}: two share classes, one company
 GEMINI_C_OVERLAY_JSON = DATA / "gemini_c_overlay.json"       # the filings read by Gemini and Claude Opus (rs2-local gemini_ondemand): the Claude books follow it once it covers the list
 OPUS_OVERLAY_JSON = DATA / "opus_overlay.json"               # Opus valuation verdicts (SPEC opus_v1) — rn_opus ledger targets (paper only)
@@ -1466,8 +1466,9 @@ def main():
     # plan / plan2 / plan3 (retired 2026-08-27) and the *_llm lane (retired 2026-08-26)
     # are NO LONGER computed or seeded on new books. Pre-existing books keep their frozen
     # history (setdefault never removes). The live books are `equal` + `rn_depth`.
-    # code_book / qwen_book (the monthly formation books) stopped 2026-11-27 (operator): history kept, no longer advanced.
-    for _k in ("rn_depth", "rn_gemini", "rn_opus", "rn_opus_watch", "ai_book", LIMITS_LEDGER, "rn_v4", "rn_v4_low", "rn_v4_abs", DIAL_LEDGER):
+    # code_book / qwen_book (the monthly formation books) stopped 2026-11-27 (operator): history kept, no longer advanced. So did rn_gemini
+    # (2026-12-29): its verdict file was removed 2026-11-16, and the missing file raised an error at every run, which kept the site's health dot red.
+    for _k in ("rn_depth", "rn_opus", "rn_opus_watch", "ai_book", LIMITS_LEDGER, "rn_v4", "rn_v4_low", "rn_v4_abs", DIAL_LEDGER):
         book["ledgers"].setdefault(_k, empty_ledger())  # add to pre-existing books
     book["ledgers"].pop("mine", None)  # mine is per-user now (user_mine_ledgers)
     book.setdefault("config", {})["benchmarks"] = BENCHMARKS
@@ -1593,23 +1594,8 @@ def main():
         finalize_ledger(ledgers["rn_depth"], nav_rn, stale_rn, benches, as_of, book["inception"])
         backfill_benches(ledgers["rn_depth"])
 
-        # ── rn_gemini: interim Gemini verdicts, PAPER ONLY (operator decision 2026-10-13) ──
-        # Same gate and equal weighting as rn_depth, but from gemini_overlay.json, so the
-        # two analysts are graded side by side. It is a separate ledger on purpose: the
-        # real-money KIS mirror copies rn_depth (KIS_LEDGER), and kis/targets.py refuses
-        # to mirror rn_gemini at all. Held when the Gemini file is missing or empty.
-        gem_tk = (load_json(GEMINI_OVERLAY_JSON, {}) or {}).get("tickers", {})
-        gem_targets = depth_targets(factor, gem_tk)
-        gem_ok = bool(gem_tk) and fct_ok
-        gem_why = fct_why if not fct_ok else ("gemini_overlay.json missing or empty" if not gem_tk else "")
-        unknown_gem = {t for t in ledgers["rn_gemini"]["state"]["holdings"] if t not in gem_tk}
-        nav_gm, stale_gm = run_or_hold("rn_gemini", gem_targets, "rank", unknown=unknown_gem,
-                                       source_ok=gem_ok, why=gem_why)
-        finalize_ledger(ledgers["rn_gemini"], nav_gm, stale_gm, benches, as_of, book["inception"])
-        backfill_benches(ledgers["rn_gemini"])
-
         # ── rn_opus: the Opus valuation run's BUY names (direction "undervalued"), PAPER ONLY (SPEC opus_v1) ──
-        # Built exactly as rn_gemini: same gate, same equal weighting, held when opus_overlay.json is missing or
+        # Built exactly as rn_depth: same gate, same equal weighting, held when opus_overlay.json is missing or
         # empty. A separate ledger; kis/ledger_policy.py lists it as model-derived, and it is on no real-money list.
         opus_tk = ai_verdicts((load_json(OPUS_OVERLAY_JSON, {}) or {}).get("tickers", {}),
                               load_json(GEMINI_C_OVERLAY_JSON, {}) or {})
@@ -1710,6 +1696,7 @@ def main():
         prior = [a for a in (book.get("alerts") or [])
                  if a.get("date") != as_of
                  and not (a.get("kind") == "snapshot_ahead" and a["date"] <= "2026-12-24")
+                 and a.get("scope") != "rn_gemini"          # a stopped book has no alarm
                  and (date.fromisoformat(as_of) - date.fromisoformat(a["date"])).days <= ALERT_RETENTION_DAYS]
         book["alerts"] = prior + alerts
 
@@ -1734,7 +1721,7 @@ def main():
 
     print(f"Paper ledgers @ {as_of}{' (--mine-only)' if args.mine_only else ''}:")
     if not args.mine_only:
-        for name in ("equal", DIAL_LEDGER, "rn_depth", "rn_gemini", "rn_opus", "rn_opus_watch", "ai_book", LIMITS_LEDGER, "rn_v4", "rn_v4_low", "rn_v4_abs"):
+        for name in ("equal", DIAL_LEDGER, "rn_depth", "rn_opus", "rn_opus_watch", "ai_book", LIMITS_LEDGER, "rn_v4", "rn_v4_low", "rn_v4_abs"):
             if not ledgers.get(name, {}).get("nav_series"):
                 continue
             s = ledgers[name]["summary"]
