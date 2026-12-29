@@ -6,23 +6,23 @@
   "accepted": "2026-11-05T13:03:42.000Z",
   "accepted_utc": "2026-11-05T18:03:42Z",
   "accession": "0001366868-26-000046",
-  "decision_time": "2026-11-26T23:28:28Z",
+  "decision_time": "2026-12-29T04:53:25Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
  "chance_above_price": null,
- "claims": 71,
- "claims_supported": 61,
- "date": "2026-11-26T23:28:28Z",
+ "claims": 99,
+ "claims_supported": 96,
+ "date": "2026-12-29T04:53:25Z",
  "family": "operating",
  "flags": [
-  "Globalstar signed a merger agreement under which Amazon and its acquisition subsidiaries will acquire the company; closing is expected in 2027 and remains subject to closing conditions, including regulatory approvals.",
-  "Because of the pending Amazon transaction, Globalstar will not hold earnings conference calls or update forward-looking guidance. The release calls this a continued suspension.",
-  "The FCC Space Bureau approved Amazon's application to acquire Globalstar's FCC licensing, a step toward completing the merger."
+  "Globalstar entered into a merger agreement under which Amazon has agreed to acquire it, with closing expected in 2027 subject to conditions including regulatory approvals.",
+  "The merger condition requiring stockholder approval was satisfied through delivery of a written consent.",
+  "The HSR Act waiting period for the mergers expired."
  ],
  "in_code_book": false,
  "ke": null,
- "model": "claude-sonnet-5-5",
+ "model": "claude-sonnet-5-6",
  "news": [
   {
    "day": "2026-12-15",
@@ -50,116 +50,191 @@
  ],
  "no_value_reason": "debt is filed but interest expense is not",
  "pending_offer": {
-  "claim": "Globalstar signed a merger agreement under which Amazon and its acquisition subsidiaries will acquire the company; closing is expected in 2027 and remains subject to closing conditions, including regulatory approvals.",
+  "claim": "Globalstar entered into a merger agreement under which Amazon has agreed to acquire it, with closing expected in 2027 subject to conditions including regulatory approvals.",
   "date": "April 13, 2026"
  },
  "price_at_buy_chance": null,
  "qwen_book": null,
  "rate_band_verdicts": null,
+ "reading": {
+  "date": "2026-12-29T04:53:25Z",
+  "model": "claude-sonnet-5-6 via the Claude Code command line",
+  "reused": false,
+  "run_dir": "cache/m3m_sonnet/runs/GSAT_20261229T045325Z_e26f2c191885_1"
+ },
  "release_truncated": [],
- "screener_commit": "6e1ae39647d91b93fdd83ac4d160ef14b62b0d6c",
+ "screener_commit": "0b5ea61e2dbded11e61cea09e3b9fc54170da9e5",
  "share_jump": null,
  "share_worth_nothing": null,
- "source": "on request (method_changed)",
+ "source": "screener list refresh",
  "tasks": {
   "business_model": [
    {
-    "basis": "stated in the cited items' business description",
-    "claim": "Globalstar earns money by selling mobile satellite services (voice and data, including Commercial IoT, SPOT and Duplex) over its own satellite network, and by selling wholesale satellite capacity.",
+    "basis": "Stated in P4.",
+    "claim": "Globalstar sells mobile satellite voice and data services to retail, business and government customers, plus wholesale satellite capacity, over its own satellites, ground stations and licensed spectrum.",
     "facts": [
-     "P1",
      "P4"
     ],
     "quotes": [
-     "Wholesale satellite capacity services include satellite network access and related services over the Globalstar System."
+     "We offer these services over our network of in-orbit satellites and ground stations (\"gateways\") pursuant to our spectrum licenses, which we refer to collectively as the Globalstar System."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P4; the counter is stated in the risk factors in P2 and P1",
-    "claim": "One wholesale customer, identified as Apple Inc., supplies most of the revenue: 64% of total revenue for the nine months ended September 30, 2026, against 63% a year earlier.",
+    "basis": "Categories stated in P3; figures from F2.",
+    "claim": "Revenue is reported as service revenue and subscriber equipment sales, with service revenue of $192,085 and equipment sales of 13,654 out of total revenue of $205,739 (table in thousands).",
     "facts": [
-     "P4",
-     "P1"
+     "F2",
+     "P3"
     ],
     "quotes": [
-     "the Customer under the Updated Services Agreements was responsible for 64% and 63%, respectively, of our total revenue."
+     "Our revenue is categorized as service revenue and subscriber equipment sales."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items",
-    "claim": "Payments under the Updated Services Agreements combine a fixed service fee, reimbursement of operating expenses and capital expenditures, fees for expanded services, and potential bonus payments tied to licensing and service criteria.",
+    "basis": "Stated in P4.",
+    "claim": "Apple is the dominant customer, responsible for 64% of total revenue, and no other customer exceeded 10%.",
     "facts": [
-     "P1",
      "P4"
     ],
     "quotes": [
-     "payments to us include a fixed service fee, fees relating to certain service-related operating expenses and capital expenditures, additional fees related to expanded services, and potential bonus payments subject to satisfaction of certain licensing, service and related criteria."
+     "No other customer was responsible for more than 10% of our revenue."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the operating-metrics table in P6 and the income statement in F2",
-    "claim": "Wholesale capacity services is the largest revenue line. For the nine months it was 130,984 of 192,085 total service revenue, within total revenue of 205,739 (table in thousands).",
+    "basis": "Definition stated in P3; figure from P6.",
+    "claim": "Wholesale capacity services, the largest revenue line at $130,984 (table in thousands), is revenue from providing network access and related services to Apple.",
     "facts": [
      "P6",
-     "F2"
+     "P3",
+     "P4"
     ],
-    "quotes": [],
+    "quotes": [
+     "Wholesale capacity services revenue reflects revenue from providing satellite network access and related services to the Customer under the Updated Services Agreement."
+    ],
     "support": "supported"
    },
    {
-    "basis": "stated in P6; the ARPU comparison is inferred from the operating-metrics table in P6",
-    "claim": "Subscriber-driven revenue is moving in different directions. Average Commercial IoT subscribers rose to 591,114 from 542,715 in the third quarter, while SPOT fell to 202,952 from 220,609 and Duplex to 14,673 from 20,220.",
+    "basis": "Payment components stated in P4; the mechanism is inferred from them.",
+    "claim": "Apple's payments include a fixed service fee, fees tied to service-related operating and capital spending, fees for expanded services, and potential bonuses.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "potential bonus payments subject to satisfaction of certain licensing, service and related criteria."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P6 for the quarterly and year-to-date changes.",
+    "claim": "Wholesale revenue moves with the timing of network-related costs and their reimbursement fees, and with performance bonuses.",
     "facts": [
      "P6"
     ],
     "quotes": [
-     "Declines in Duplex and SPOT service revenue, primarily due to subscriber churn over the last twelve months, also contributed to the decrease in service revenue."
+     "primarily due to higher wholesale capacity services resulting from additional service fees associated with the reimbursement of network-related costs and performance incentive bonuses."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P6",
-    "claim": "Third-quarter service revenue fell to 65,386 from 69,635 (table in thousands), mainly because wholesale revenue depends on when network-related costs are incurred and reimbursed.",
+    "basis": "Stated in P4.",
+    "claim": "The company keeps 15% of current and future network capacity for its other customers, including its own subscribers.",
     "facts": [
-     "F2",
+     "P4"
+    ],
+    "quotes": [
+     "We retain 15% of our current and future network capacity to support our other customers, including our existing and future Commercial IoT, SPOT and Duplex subscribers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Products described in P4; figures from P6.",
+    "claim": "Subscriber services consist of Commercial IoT asset-tracking data at 22,656, SPOT messaging devices at 25,853 and Duplex voice and data at 8,574 (table in thousands).",
+    "facts": [
+     "P6",
+     "P4"
+    ],
+    "quotes": [
+     "communication and data transmissions using our SPOT family of mobile devices that transmit messages and the location of the device (\"SPOT\"); and"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures from P6; the relative weight of subscribers over ARPU is inferred from them.",
+    "claim": "Commercial IoT growth is driven mainly by more subscribers, with the average rising to 576,532 from 531,559 and monthly ARPU at $4.37 against $4.28.",
+    "facts": [
      "P6"
     ],
     "quotes": [
-     "Service revenue decreased $4.2 million during the third quarter of 2026 compared to the prior year's third quarter"
+     "Partially offsetting these decreases was an increase in Commercial IoT service revenue due to growth in the subscriber base during the third quarter of 2026."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P6 and F2; the link between device sales and later service revenue is inferred",
-    "claim": "Subscriber equipment sales are a smaller, growing line led by Commercial IoT devices. Third-quarter revenue was 5,517 against a cost of 4,159 (table in thousands), and revenue rose 31%.",
+    "basis": "Figures from P6; causes stated in P3 for the prior fiscal year.",
+    "claim": "SPOT and Duplex revenue is under pressure from a shrinking base, with average subscribers falling to 206,460 from 225,236 for SPOT and to 15,704 from 21,569 for Duplex.",
     "facts": [
-     "F2",
-     "P6"
-    ],
-    "quotes": [
-     "Revenue from subscriber equipment sales increased 31% compared to the prior year's third quarter primarily due to a higher volume of Commercial IoT device sales."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P6 and F2",
-    "claim": "The main cost driver is cost of services, which rose to 71,974 from 60,310 over nine months (table in thousands). It reflects network operating costs for the ground-network build-out, a significant portion of which is reimbursed and recognized as revenue.",
-    "facts": [
-     "F2",
      "P6",
      "P3"
     ],
     "quotes": [
-     "higher cost of services resulted primarily from network operating costs to support the build out of our next-generation ground network infrastructure, a significant portion of which are reimbursed to us and recognized as revenue."
+     "lower service revenue due to fewer Duplex and SPOT subscribers."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P6 and F2",
-    "claim": "Marketing, general and administrative expense rose to 14,775 from 11,347 in the third quarter (table in thousands), driven mainly by legal and professional fees for the pending Amazon transaction.",
+    "basis": "Stated in P6.",
+    "claim": "Equipment sales rose 23% on higher volumes of Commercial IoT devices.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "due to a higher volume of Commercial IoT device sales."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Composition stated in P1 and P3; figures from P6.",
+    "claim": "Government and other services, at 4,018 against 3,078 (table in thousands), covers governmental and engineering contracts such as the Parsons agreement, as well as terrestrial spectrum and network solutions.",
+    "facts": [
+     "P6",
+     "P3",
+     "P1"
+    ],
+    "quotes": [
+     "Terrestrial spectrum and network solutions revenue is included in \"Government and Other Services\" within the service revenue category of our results of operations."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P4 and P6.",
+    "claim": "The company also seeks to monetize terrestrial spectrum, with licenses in 13 countries, and XCOM RAN private wireless technology, where costs are running ahead of significant revenue.",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "we have incurred costs, primarily for personnel, in advance of significant revenue."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures from F2; driver stated in P6.",
+    "claim": "Cost of services rose to 71,974 from 60,310 (table in thousands), mainly from operating costs for the next-generation ground network build-out, much of which is reimbursed and booked as revenue.",
+    "facts": [
+     "F2",
+     "P6"
+    ],
+    "quotes": [
+     "a significant portion of which are reimbursed to us and recognized as revenue."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The merger-fee driver is stated for the third quarter; applying it to the nine months is inferred, supported by transaction costs in P6.",
+    "claim": "Marketing, general and administrative expense rose to 52,628 from 32,619 (table in thousands), with Amazon merger legal and professional fees a main driver.",
     "facts": [
      "F2",
      "P6"
@@ -170,13 +245,23 @@
     "support": "supported"
    },
    {
-    "basis": "stated in P3, P6, F3 and F1; the counter is inferred from the cash flow and balance sheet figures",
-    "claim": "Customer prepayments fund the network build. They are recorded as deferred revenue and used to pay for Extended MSS Network capital expenditures. In the nine months, operating cash flow was 296,873 against investing outflow of 414,226 (table in thousands), with $209.6 million received under the Infrastructure Prepayment.",
+    "basis": "Stated in P6; figures from F2.",
+    "claim": "Lower depreciation, amortization and accretion (52,134 from 66,980) and stock-based compensation (7,912 from 17,812) partly offset higher operating costs (table in thousands).",
     "facts": [
-     "P3",
+     "F2",
+     "P6"
+    ],
+    "quotes": [
+     "Higher MG&A expenses and cost of services more than offset lower stock-based compensation and depreciation expense."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Amount stated in P6; accounting treatment stated in P3.",
+    "claim": "Network expansion is financed largely by Apple prepayments, with $209.6 million received, which are recorded as deferred revenue and used to fund capital spending.",
+    "facts": [
      "P6",
-     "F3",
-     "F1"
+     "P3"
     ],
     "quotes": [
      "these receipts are recorded as deferred revenue and used to fund capital expenditures for the Extended MSS Network, typically in the quarter following the receipt of funds."
@@ -184,8 +269,8 @@
     "support": "supported"
    },
    {
-    "basis": "stated in P6 and F2; the cash-interest detail is from F3",
-    "claim": "Reported profit is pushed below operating income by financing costs. Net interest expense was 64,384 against 26,402 a year earlier, producing a net loss of 57,039 (table in thousands) despite positive operating income.",
+    "basis": "Figures from F2; cause stated in P6 for the third quarter.",
+    "claim": "Interest expense rose to 64,384 from 26,402 (table in thousands), which the company links mainly, for the latest quarter, to non-cash imputed interest on the prepayment.",
     "facts": [
      "F2",
      "P6"
@@ -194,85 +279,89 @@
      "Net loss was impacted primarily by higher interest expense resulting from our recognition of non-cash imputed interest related to the 2024 Prepayment Agreement."
     ],
     "support": "supported"
-   },
-   {
-    "basis": "stated in the cited items",
-    "claim": "Government and other services, which includes terrestrial spectrum and network solutions, is a very small revenue line at 4,018 for nine months against 3,078 a year earlier (table in thousands). The company holds terrestrial licenses in 13 countries.",
-    "facts": [
-     "P6",
-     "P1",
-     "P4"
-    ],
-    "quotes": [
-     "Terrestrial spectrum and network solutions revenue is included in",
-     "We have terrestrial licenses in 13 countries"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P4 and P1; the effect on growth is inferred",
-    "claim": "The company keeps 15% of its network capacity for its own customers (Commercial IoT, SPOT and Duplex subscribers), which limits how much capacity is left for its own subscriber and other wholesale growth.",
-    "facts": [
-     "P4",
-     "P1"
-    ],
-    "quotes": [
-     "We retain 15% of our current and future network capacity to support our other customers, including our existing and future Commercial IoT, SPOT and Duplex subscribers."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P4, P5 and P6",
-    "claim": "The business is operating under a pending acquisition by Amazon, expected to close in 2027. The company has stopped earnings calls and guidance updates, which limits visibility into how it expects revenue and costs to develop.",
-    "facts": [
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "The Mergers are expected to close in 2027",
-     "In connection with the pending transaction with Amazon, Globalstar does not intend to hold future earnings conference calls or provide updates to forward-looking guidance."
-    ],
-    "support": "supported"
    }
   ],
   "competitive_position": [
    {
-    "basis": "Stated in the 10-Q MD&A; the 10-K gives the same dependence for full-year 2025.",
-    "claim": "Globalstar's position rests heavily on one wholesale customer, Apple, which accounted for 64% of total revenue in the first nine months of 2026, against 63% in the comparable 2025 period.",
+    "basis": "Stated in P4.",
+    "claim": "Globalstar provides mobile satellite services over its own system of in-orbit satellites, ground gateways and spectrum licenses, including to areas underserved by terrestrial networks.",
     "facts": [
-     "P4",
-     "P1"
+     "P4"
     ],
     "quotes": [
-     "the Customer under the Updated Services Agreements was responsible for 64% and 63%, respectively, of our total revenue."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "Stated in the 10-K risk factors.",
-    "claim": "The risk factors say the Customer can terminate the Updated Services Agreements and is not barred from using another satellite provider, so this anchor position is not locked in.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "the Updated Services Agreements do not prevent the Customer from allowing their devices to use another network provider's satellite services"
+     "We offer these services over our network of in-orbit satellites and ground stations (\"gateways\") pursuant to our spectrum licenses, which we refer to collectively as the Globalstar System."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the earnings release and its operating metrics schedule.",
-    "claim": "Wholesale capacity services is the largest revenue line. It was 130,984 for nine months 2026 against 126,440 a year earlier (table in thousands), out of total service revenue of 192,085. In the third quarter it fell to 44,603 from 47,346.",
+    "basis": "Agreement terms are stated in P4; calling Apple the anchor customer is inferred from its revenue share.",
+    "claim": "Apple is the anchor wholesale customer, under agreements that expand services over a new network with a new constellation, more ground infrastructure and more global licensing.",
     "facts": [
-     "P6"
+     "P4"
     ],
     "quotes": [
-     "primarily due to a decrease in wholesale capacity service revenue resulting from the timing of incurring network-related costs and receipt of the associated service fees for the reimbursement of such costs."
+     "In October 2024, we agreed to make certain amendments to the Service Agreements and entered into other related agreements with the Customer"
     ],
-    "support": "number_not_listed"
+    "support": "supported"
    },
    {
-    "basis": "Stated in the earnings release schedule and text.",
-    "claim": "In its own subscriber business, Commercial IoT is growing while SPOT and Duplex are shrinking. Third-quarter 2026 average subscribers were 591,114 for Commercial IoT against 542,715, 202,952 for SPOT against 220,609, and 14,673 for Duplex against 20,220.",
+    "basis": "Stated in P4.",
+    "claim": "The customer accounted for 64% of total revenue in the first nine months of 2026, against 63% a year earlier, and no other customer exceeded 10%.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "No other customer was responsible for more than 10% of our revenue."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3.",
+    "claim": "Customer prepayments had funded all of the $708.6 million incurred, out of a $1.5 billion projected spend, on the Extended MSS Network at the end of 2025.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "As of December 31, 2025, we have incurred $708.6 million of the $1.5 billion projected spend for the Extended MSS Network, all of which to date has been funded with prepayments from the Customer."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P4; the growth capacity is management's belief.",
+    "claim": "The company keeps 15% of current and future network capacity for other customers and believes this can support a substantially larger subscriber base of its own.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "We retain 15% of our current and future network capacity to support our other customers"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Coverage is stated in P4, the risks in P2; the opportunity is management's belief.",
+    "claim": "Its terrestrial spectrum licenses cover 13 countries and about 12.1 billion MHz-POPs, which the company sees as a substantial opportunity with prospective partners.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "We have terrestrial licenses in 13 countries, resulting in approximately 12.1 billion MHz-POPs"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P4.",
+    "claim": "The customer agreements broadened the device ecosystem for the company's terrestrial band by enabling it in certain of the customer's devices.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "The Updated Services Agreements significantly enhanced the device ecosystem for Band 53/n53 by enabling access to our terrestrial spectrum band in certain of the Customer's devices."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P6.",
+    "claim": "Commercial IoT is growing, with average subscribers of 591,114 in the third quarter of 2026 against 542,715 a year earlier and monthly ARPU of $4.34 against $4.22.",
     "facts": [
      "P6"
     ],
@@ -282,122 +371,191 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-Q and the 10-K; the claim that capacity can support a substantial increase in subscribers is management's belief.",
-    "claim": "Globalstar retains 15% of its network capacity for its own customers, which it says could support a substantial increase in its own subscriber base. This is the capacity available to compete outside the Apple arrangement.",
+    "basis": "Subscriber figures are stated in P6; causes are stated in P3 for 2025.",
+    "claim": "SPOT and Duplex are shrinking, with third-quarter average subscribers falling from 220,609 to 202,952 and from 20,220 to 14,673 respectively.",
     "facts": [
-     "P4",
-     "P1"
+     "P6",
+     "P3"
     ],
     "quotes": [
-     "We retain 15% of our current and future network capacity to support our other customers"
+     "The decline in average subscribers is due to continued competitive pressure"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-Q; the contrast with revenue is inferred from the earnings release table.",
-    "claim": "The company holds a terrestrial spectrum portfolio across 13 countries, about 12.1 billion MHz-POPs, including Band 53/n53, which the Customer's devices can access.",
+    "basis": "Partnership is stated in P4; the revenue line, in P6, also includes other items.",
+    "claim": "The company reports an exclusive partnership with Parsons to use its system for a government communications resilience solution.",
     "facts": [
      "P4"
     ],
     "quotes": [
-     "We have terrestrial licenses in 13 countries, resulting in approximately 12.1 billion MHz-POPs"
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "Stated in the 10-K risk factors.",
-    "claim": "The named competitors are other mobile satellite service operators, SpaceX's Starlink in direct-to-cellular, terrestrial wireless providers and other spectrum holders. The company says many competitors have greater resources, name recognition and newer technologies.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "Many of these companies have greater resources, more name recognition and newer technologies than we do.",
-     "SpaceX has launched its Starlink constellation and has announced a partnership with a major U.S. wireless network operator to provide direct-to-cellular service.",
-     "In the United States, our terrestrial spectrum efforts will also compete with other terrestrial spectrum holders including Anterix, Nextwave and holders of CBRS licenses."
+     "We have an exclusive partnership with Parsons Corporation (\"Parsons\"), a governmental services company"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K risk factors, the 10-Q MD&A and the earnings release.",
-    "claim": "Satellite network continuity is a competitive dependency. The first set of replacement satellites was launched, and the second set is scheduled for a later launch after earlier delivery delays. A satellite failure in the first quarter of 2025 produced a $7.0 million loss, and second-generation satellites are uninsured against in-orbit failure after an initial period.",
+    "basis": "Differentiation is management's belief in P4; the cost timing is stated in P6.",
+    "claim": "XCOM wireless technology is positioned as a differentiator for private networks, but costs are being incurred ahead of significant revenue.",
     "facts": [
      "P4",
-     "P2",
      "P6"
     ],
     "quotes": [
-     "We do not insure our second-generation satellites against in-orbit failures after an initial period of six months, whether the failures are caused by internal or external factors.",
+     "we have incurred costs, primarily for personnel, in advance of significant revenue"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P4; the earlier delay is stated in P2.",
+    "claim": "The network is being renewed: a first set of replacement satellites launched in August 2026 and a second set was scheduled to launch in December 2026.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
      "The launch of the first set of replacement satellites occurred in August 2026, and the launch of the second set of replacement satellites is scheduled in December 2026."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K MD&A and the 10-Q balance sheet.",
-    "claim": "The Extended MSS Network build is funded mainly by Customer prepayments rather than by Globalstar's own balance sheet. The 10-K reports 708.6 million of the 1.5 billion projected spend incurred as of year-end 2025, all prepaid. Noncurrent deferred revenue was 1,168,695 at September 30, 2026 (table in thousands).",
+    "basis": "Stated in P4 as an expectation.",
+    "claim": "A ground expansion for the new network is expected to add about 90 antennas across 35 ground stations in 25 countries.",
     "facts": [
-     "P3",
-     "F1"
+     "P4"
     ],
     "quotes": [
-     "all of which to date has been funded with prepayments from the Customer"
+     "This global expansion initiative is expected to include approximately 90 new antennas across 35 ground stations in 25 countries."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-Q statements and the earnings release; the link to the competitive position is inferred.",
-    "claim": "Reported profitability is thin. Nine-month 2026 revenue was 205,739 against 201,025 and income from operations was 11,006. After 64,384 of net interest expense, net loss was (57,039) (table in thousands). Cash fell to 329,935 from 447,471.",
+    "basis": "Stated in P2.",
+    "claim": "Named satellite competitors include Iridium, Thuraya, Viasat and ORBCOMM, and the company says many competitors have greater resources, name recognition and newer technologies.",
     "facts": [
-     "F2",
-     "F1",
-     "P6"
+     "P2"
     ],
     "quotes": [
-     "Net loss was impacted primarily by higher interest expense resulting from our recognition of non-cash imputed interest related to the 2024 Prepayment Agreement."
+     "Many of these companies have greater resources, more name recognition and newer technologies than we do."
     ],
-    "support": "number_not_listed"
+    "support": "supported"
    },
    {
-    "basis": "Stated in the 10-Q risk factors, the 10-Q MD&A and the earnings release.",
-    "claim": "The pending acquisition by Amazon shapes the company's position. Closing is expected in 2027, subject to remaining regulatory approvals and satellite milestones. A termination fee of approximately $420 million could be owed to Amazon in some circumstances, and the merger agreement restricts how the business is run.",
+    "basis": "Stated in P2.",
+    "claim": "Its direct-to-cellular service faces rival satellite providers, including SpaceX's Starlink, which has announced a partnership with a major U.S. wireless operator.",
     "facts": [
-     "P4",
-     "P5",
-     "P6"
+     "P2"
     ],
     "quotes": [
-     "the Company could owe a termination fee of approximately $420 million to Amazon under certain circumstances;"
+     "SpaceX has launched its Starlink constellation and has announced a partnership with a major U.S. wireless network operator to provide direct-to-cellular service."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2.",
+    "claim": "Expanding terrestrial wireless coverage and spectrum deals, such as those of EchoStar with SpaceX and AT&T, threaten market share and revenue.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "We could lose market share and revenue for such products as a result of increasing competition from land-based communication service providers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2.",
+    "claim": "The customer can terminate the agreements on advance notice and can let its devices use another satellite provider.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Further, the Updated Services Agreements do not prevent the Customer from allowing their devices to use another network provider's satellite services"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2 and, for the counter, P3.",
+    "claim": "Satellite failure, debris, space weather and launch problems threaten service; one second-generation satellite was rendered inoperable in 2025.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "For example, during the first quarter of 2025 one of our second-generation satellites experienced a power control anomaly, rendering the satellite inoperable."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2.",
+    "claim": "Rapid technological change, including more capable competitor satellites and better terrestrial wireless, could make the system obsolete or less competitive.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "New technology could render our system obsolete or less competitive by satisfying consumer demand in more attractive ways or through the introduction of incompatible standards."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P4 and P5.",
+    "claim": "Amazon agreed to acquire Globalstar, with closing expected in 2027 subject to conditions that include regulatory approvals and replacement-satellite milestones.",
+    "facts": [
+     "P4",
+     "P5"
+    ],
+    "quotes": [
+     "The Mergers are expected to close in 2027, subject to satisfaction of certain closing conditions in the Merger Agreement, including required regulatory approvals"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5.",
+    "claim": "While the merger is pending, contractual restrictions may keep the company from some acquisitions, capital spending, new agreements or other opportunities.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "the Merger Agreement places certain restrictions on the conduct of the Company's business prior to completion of the Mergers"
     ],
     "support": "supported"
    }
   ],
   "financial_health": [
    {
-    "basis": "stated in the balance sheet, the cash flow statement and the earnings release",
-    "claim": "Cash fell over the nine months to the latest quarter-end. Cash and cash equivalents were 329,935 against 447,471 at the prior year-end (balance sheet in thousands). The cash flow statement shows a net decrease in cash of (117,536) (table in thousands).",
-    "facts": [
-     "F1",
-     "F3",
-     "P6"
-    ],
-    "quotes": [
-     "As of September 30, 2026, we held cash and cash equivalents of $329.9 million, compared to $447.5 million as of December 31, 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the balance sheet",
-    "claim": "Current assets exceed current liabilities. Total current assets were 382,695 and total current liabilities were 240,862 (balance sheet in thousands). Cash is the largest current asset.",
+    "basis": "Stated in the balance sheet.",
+    "claim": "Cash and cash equivalents fell to $ 329,935 at the third-quarter end from $ 447,471 at the prior year-end (table in thousands).",
     "facts": [
      "F1"
     ],
-    "quotes": [],
+    "quotes": [
+     "Cash and cash equivalents | $ 329,935 | $ 447,471"
+    ],
     "support": "supported"
    },
    {
-    "basis": "stated in the earnings release and the balance sheet",
-    "claim": "Debt principal is about $414.7 million, up from $410.0 million at the prior year-end. On the balance sheet, 59,100 is classed as current and 293,750 as long-term (table in thousands).",
+    "basis": "Stated balance sheet totals; the comparison is inferred.",
+    "claim": "Total current assets of 382,695 exceeded total current liabilities of 240,862 at the third-quarter end (table in thousands).",
     "facts": [
-     "F1",
+     "F1"
+    ],
+    "quotes": [
+     "Total current assets | 382,695 | 496,728",
+     "Total current liabilities | 240,862 | 205,486"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated by management.",
+    "claim": "Management said in the annual report that it expects cash on hand, operating cash flows, Funding Agreement proceeds and the customer's Infrastructure Prepayment to meet short-term and long-term liquidity needs.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "We expect these liquidity sources to meet our short-term and long-term liquidity needs for funding our operating costs, capital expenditures, including related to the Extended MSS Network and other growth opportunities, and financing obligations, including scheduled recoupments under the 2021 and 2023 Funding Agreements and 2024 Debt Repayment as well as dividends on our Series A Preferred Stock."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the earnings release.",
+    "claim": "Debt principal was $414.7 million at the third-quarter end, compared with $410.0 million at the prior year-end, as a new Funding Agreement draw exceeded recoupments.",
+    "facts": [
      "P6"
     ],
     "quotes": [
@@ -406,38 +564,81 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the balance sheet",
-    "claim": "Total liabilities far exceed equity, and equity fell. Total liabilities were 2,224,010 against total stockholders' equity of 277,201, down from 355,729 at the prior year-end (balance sheet in thousands). Non-current deferred revenue of 1,168,695 is the largest liability item.",
+    "basis": "Stated in the balance sheet.",
+    "claim": "On the balance sheet, the current portion of long-term debt rose to 59,100 from 31,835, while long-term debt fell to 293,750 from 451,953 (table in thousands).",
     "facts": [
-     "F1"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 10-K MD&A for the prior year-end; the settlement-by-service reading is inferred",
-    "claim": "Deferred revenue is mainly an obligation to perform services over many years, not a near-term cash repayment. At the prior year-end it totaled $869.0 million, most of it to be earned over more than five years.",
-    "facts": [
-     "P3",
      "F1"
     ],
     "quotes": [
+     "Current portion of long-term debt | 59,100 | 31,835",
+     "Long-term debt | 293,750 | 451,953"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures stated; the characterisation is inferred.",
+    "claim": "The balance sheet is heavily liability-funded, with total liabilities of 2,224,010 against total stockholders\u2019 equity of 277,201, which fell from 355,729 (table in thousands).",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Total liabilities | 2,224,010 | 1,970,536",
+     "Total stockholders\u2019 equity | 277,201 | 355,729"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Balance stated; the earning pattern is stated as of the prior year-end.",
+    "claim": "Non-current deferred revenue grew to 1,168,695 from 806,930 (table in thousands), an obligation that the company expects to earn largely through future services.",
+    "facts": [
+     "F1",
+     "P3"
+    ],
+    "quotes": [
+     "Deferred revenue, net | 1,168,695 | 806,930",
      "At December 31, 2025, our deferred revenue, net, totaled $869.0 million, of which the majority is expected to be earned over a period in excess of five years as we perform services under the Updated Services Agreements."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cash flow statement; the link to prepayments is inferred from the deferred revenue line and P6",
-    "claim": "Operating cash flow was 296,873 for the nine months against 445,762 a year earlier (table in thousands), despite a net loss of (57,039). The cash flow statement shows a deferred revenue inflow of 213,947 (table in thousands).",
+    "basis": "Stated in the income statement; the counterpoint is from F3.",
+    "claim": "Net interest expense for the nine months rose to (64,384) from (26,402) (table in thousands), while nine-month income from operations was 11,006.",
     "facts": [
-     "F3"
+     "F2"
     ],
-    "quotes": [],
+    "quotes": [
+     "Interest income and expense, net of amounts capitalized | (23,910) | (11,029) | (64,384) | (26,402)",
+     "Income from operations | 7,611 | 10,156 | 11,006 | 7,801"
+    ],
     "support": "supported"
    },
    {
-    "basis": "stated in the earnings release; characterisation as underlying cash generation is inferred from the measure's definition",
-    "claim": "The company's own adjusted free cash flow measure fell to $66.8 million from $133.3 million. This measure strips out customer prepayments and capital spending reimbursed under the Updated Services Agreements, so it is a better gauge of underlying cash generation than operating cash flow.",
+    "basis": "Stated in the cash flow statement.",
+    "claim": "Nine-month operating cash flow was 296,873, down from 445,762 (table in thousands).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Net cash provided by operating activities | 296,873 | 445,762"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures stated; the dependence is inferred from their size relative to operating cash flow.",
+    "claim": "Operating cash flow depends largely on customer prepayments: deferred revenue contributed 213,947 (table in thousands) despite a net loss, and $209.6 million was received under the Infrastructure Prepayment.",
+    "facts": [
+     "F3",
+     "P6"
+    ],
+    "quotes": [
+     "Deferred revenue | 213,947 | 340,163",
+     "Operating cash flows during the first nine months of 2026 included $209.6 million received in connection with the Infrastructure Prepayment, $22.5 million in accelerated service fee payments from the Customer pursuant to the Updated Services Agreements as well as other cash flows generated from the business."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the earnings release.",
+    "claim": "The company's non-GAAP adjusted free cash flow, which excludes the prepayments and reimbursable network purchases, fell to $66.8 million from $133.3 million.",
     "facts": [
      "P6"
     ],
@@ -447,203 +648,120 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the income statement and the earnings release",
-    "claim": "Earnings are thin relative to financing costs. Nine-month income from operations was 11,006 and net interest expense was (64,384), giving a net loss of (57,039) (table in thousands). Adjusted EBITDA was $89.7 million against $103.7 million a year earlier.",
-    "facts": [
-     "F2",
-     "P6"
-    ],
-    "quotes": [
-     "Adjusted EBITDA was $89.7 million during the first nine months of 2026, compared to $103.7 million during the same period in 2025."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cash flow statement and its footnote",
-    "claim": "Cash interest outflow was small. Cash paid for interest was 4,125, all of it capitalized (table in thousands). Noncash interest and accretion expense was 72,840 (table in thousands).",
+    "basis": "Stated in the cash flow statement; the comparison is inferred.",
+    "claim": "Investing outflows of (414,226) exceeded operating cash flow of 296,873 over the nine months (table in thousands), and cash declined.",
     "facts": [
      "F3"
     ],
     "quotes": [
-     "During the nine months ended September 30, 2026, the Company capitalized the entire amount of interest paid during the period."
+     "Net cash used in investing activities | (414,226) | (485,885)",
+     "Net decrease in cash and cash equivalents | (117,536) | (44,871)"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cash flow statement and the 10-K MD&A",
-    "claim": "Heavy network investment is the main use of cash. Net cash used in investing was (414,226), including (355,436) for the Extended MSS Network (table in thousands). Management says this spend is funded mainly by Customer prepayments.",
+    "basis": "Stated in the cash flow statement and release.",
+    "claim": "Debt is serviced partly through scheduled recoupments, with nine-month principal payments of (6,250) and (9,000) under two Funding Agreements (table in thousands).",
     "facts": [
      "F3",
-     "P3"
-    ],
-    "quotes": [
-     "We expect to continue to fund future milestone payments under the 2025 satellite procurement agreement using the Infrastructure Prepayment."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cash flow statement",
-    "claim": "Financing flows were close to neutral. Net cash used in financing was (457) (table in thousands). It reflects a 2023 Funding Agreement draw of 19,920, dividends on Series A Preferred Stock of (7,932), and principal payments of (6,250) and (9,000) (table in thousands).",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the balance sheet, the 10-K MD&A and the earnings release; the coverage comparison is inferred",
-    "claim": "Near-term debt service is visible on the balance sheet. The current portion of long-term debt rose to 59,100 from 31,835 (table in thousands), against cash of 329,935. The stated sources for meeting obligations are cash, operating cash flow, the 2023 Funding Agreement and the Infrastructure Prepayment.",
-    "facts": [
-     "F1",
-     "P3",
      "P6"
     ],
     "quotes": [
-     "Our principal sources of liquidity include cash on hand, cash flows from operations and proceeds from the 2023 Funding Agreement and Infrastructure Prepayment (each term defined below)."
+     "Principal payments of Funding Agreement | (6,250) | (25,950)",
+     "the final recoupment during the first quarter of 2026 of $6.3 million under the 2021 Funding Agreement."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-K MD&A; the characterisation of the maturity structure is inferred from the absence of other instruments in the packet",
-    "claim": "The debt is described as carrying fees at a weighted average stated rate up to 9% at the prior year-end. Debt service is therefore tied to Funding Agreement recoupment terms, not to a conventional bond maturity wall visible in this packet.",
+    "basis": "Stated as of the prior year-end.",
+    "claim": "Large network commitments remain: at the prior year-end, $708.6 million of a projected $1.5 billion Extended MSS Network spend had been incurred, all of it funded by customer prepayments.",
     "facts": [
      "P3"
     ],
     "quotes": [
-     "At December 31, 2025, the principal amount of our debt totaled $410.0 million, which accrues fees at a weighted average stated rate up to 9%."
+     "As of December 31, 2025, we have incurred $708.6 million of the $1.5 billion projected spend for the Extended MSS Network, all of which to date has been funded with prepayments from the Customer."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 10-Q risk factors, MD&A and earnings release",
-    "claim": "Refinancing and liquidity are shaped by the pending Amazon merger. Closing is expected in 2027. The company could owe a termination fee of approximately $420 million, and the merger agreement restricts certain capital expenditures and new material agreements.",
-    "facts": [
-     "P4",
-     "P5",
-     "P6"
-    ],
-    "quotes": [
-     "the Company could owe a termination fee of approximately $420 million to Amazon under certain circumstances"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 10-Q MD&A and the 10-K risk factors",
-    "claim": "Cash generation depends heavily on one customer. The Customer under the Updated Services Agreements accounted for 64% of total revenue in the nine months, against 63% a year earlier.",
+    "basis": "Stated; the link to funding risk is inferred.",
+    "claim": "The funding sources are concentrated: one customer provided 64% of nine-month revenue and may terminate the service agreements at any time on advance notice.",
     "facts": [
      "P4",
      "P2"
     ],
     "quotes": [
      "For the nine months ended September 30, 2026 and 2025, the Customer under the Updated Services Agreements was responsible for 64% and 63%, respectively, of our total revenue.",
-     "are terminable by the Customer at any time upon advance notice or force majeure event, or by either party upon the occurrence of certain events of default"
+     "are terminable by the Customer at any time upon advance notice or force majeure event"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the risk factors.",
+    "claim": "The pending Amazon merger restricts the company's conduct before closing and could require it to pay a termination fee of approximately $420 million in certain circumstances.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "the Company could owe a termination fee of approximately $420 million to Amazon under certain circumstances;"
     ],
     "support": "supported"
    }
   ],
   "growth_thesis": [
    {
-    "basis": "Stated in the Q3 2026 earnings release and the selected operating metrics table.",
-    "claim": "Wholesale capacity services for the Customer (Apple) are the largest revenue line and the main source of nine-month growth: $130,984 against $126,440 (table in thousands). The third quarter was lower, at $44,603 against $47,346 (table in thousands).",
+    "basis": "Stated in P6 and P4; the quarterly figures are from the P6 table.",
+    "claim": "Wholesale capacity services for Apple are the largest revenue source and grew from $126,440 to $130,984 (table in thousands) in the nine-month comparison, helped by network-cost reimbursement fees and performance bonuses.",
     "facts": [
      "P6",
-     "P3"
+     "P4"
     ],
     "quotes": [
-     "primarily due to higher wholesale capacity services resulting from additional service fees associated with the reimbursement of network-related costs and performance incentive bonuses"
+     "Service revenue increased $2.2 million during the first nine months of 2026, compared to the same period in 2025, primarily due to higher wholesale capacity services resulting from additional service fees associated with the reimbursement of network-related costs and performance incentive bonuses."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-Q MD&A and the 10-K risk factors.",
-    "claim": "For wholesale growth to continue, the Customer relationship must stay in force. The Customer was 64% of nine-month revenue in 2026 and 63% in 2025, and the agreements are terminable by the Customer on notice.",
+    "basis": "Stated in P2 as a risk; the revenue share is stated in P4.",
+    "claim": "For wholesale revenue to continue, Globalstar must meet its obligations and fee conditions, and Apple must not terminate the agreements, which it can do at any time on advance notice.",
     "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "The Updated Services Agreements impose a number of substantial obligations on us, provide for certain of our fees to be payable only upon satisfaction of the conditions therein and are terminable by the Customer at any time upon advance notice or force majeure event, or by either party upon the occurrence of certain events of default."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Network purpose is stated in P4; treating it as a future growth driver is inferred.",
+    "claim": "The Extended MSS Network, a new constellation with expanded ground infrastructure, is the basis for expanded services to Apple.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "to deliver expanded services over a new MSS network, including a new satellite constellation, expanded ground infrastructure, and increased global MSS licensing"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Funding and delay risk are stated; their role as growth conditions is inferred.",
+    "claim": "The network expansion requires the third-generation satellites, their launches and the ground stations to be delivered, with Apple prepayments continuing to fund approved capital spending.",
+    "facts": [
+     "P3",
      "P4",
      "P2"
     ],
     "quotes": [
-     "For the nine months ended September 30, 2026 and 2025, the Customer under the Updated Services Agreements was responsible for 64% and 63%, respectively, of our total revenue.",
-     "terminable by the Customer at any time upon advance notice or force majeure event, or by either party upon the occurrence of certain events of default"
+     "the Updated Services Agreements provide for prepayments from the Customer for approved capital expenditures associated with the Extended MSS Network.",
+     "Delays in the delivery or launch of new satellites could negatively impact our future operations and financial results, including the obligations under the Updated Services Agreements, which could result in a decrease in expected revenue or termination."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the balance sheet, the earnings release and the 10-K MD&A.",
-    "claim": "Customer prepayments for the Extended MSS Network are building deferred revenue. Non-current deferred revenue, net, was 1,168,695 against 806,930 at year-end (table in thousands), and the release reports $209.6 million of Infrastructure Prepayment receipts in the first nine months of 2026.",
+    "basis": "Schedule stated in P4; its importance to sustaining revenue is inferred.",
+    "claim": "Continuity of existing service depends on the replacement satellites, with the first set launched in August and the second set scheduled for launch in December 2026.",
     "facts": [
-     "F1",
-     "P6",
-     "P3"
-    ],
-    "quotes": [
-     "these receipts are recorded as deferred revenue and used to fund capital expenditures for the Extended MSS Network, typically in the quarter following the receipt of funds."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-K MD&A and risk factors.",
-    "claim": "Revenue from the prepaid build depends on completing the Extended MSS Network and starting services. Deferred revenue is recognized only as services are performed, so growth from it must wait for that point.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "We will continue to incur these costs until we complete construction and begin providing services over the Extended MSS Network."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the earnings release; the 2026 expectation is stated in the 10-K MD&A.",
-    "claim": "Commercial IoT is the growing subscriber-driven line: nine-month service revenue was $22,656 against $20,498 (table in thousands), and average subscribers were 576,532 against 531,559.",
-    "facts": [
-     "P6",
-     "P3"
-    ],
-    "quotes": [
-     "We achieved record high Commercial IoT subscriber activations on a last twelve-months basis, resulting in a 25% increase in gross activations over the same period."
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "Stated in the earnings release and the operating metrics table.",
-    "claim": "For subscriber revenue to grow overall, Commercial IoT gains must outweigh declines in SPOT and Duplex. Nine-month SPOT service revenue was $25,853 against $28,047, and Duplex was $8,574 against $11,855 (table in thousands).",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "partially offset by lower service revenue due to fewer Duplex and SPOT subscribers"
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "Stated in the earnings release and the income statement.",
-    "claim": "Subscriber equipment sales are a second growth driver, at $13,654 for nine months against $11,107 (table in thousands), up 23%. The release attributes this to higher Commercial IoT device volume.",
-    "facts": [
-     "P6",
-     "F2"
-    ],
-    "quotes": [
-     "Revenue from subscriber equipment sales increased 23% for the first nine months of 2026, compared to the same period in 2025, due to a higher volume of Commercial IoT device sales."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the earnings release and the operating metrics table.",
-    "claim": "Government services contribute a small increase: nine-month Government and other services revenue was $4,018 against $3,078 (table in thousands), which the release links to the Parsons service agreement.",
-    "facts": [
-     "P6"
-    ],
-    "quotes": [
-     "higher revenue from governmental service contracts, including our service agreement with Parsons as we moved beyond the proof of concept phase and into the first year of service"
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "Stated in the 10-Q MD&A and the earnings release.",
-    "claim": "Network continuity and expansion require the replacement satellites to be delivered and launched on schedule. The first set was launched in August 2026 and the second is scheduled for December 2026.",
-    "facts": [
-     "P4",
-     "P6",
-     "P5"
+     "P4"
     ],
     "quotes": [
      "The launch of the first set of replacement satellites occurred in August 2026, and the launch of the second set of replacement satellites is scheduled in December 2026."
@@ -651,72 +769,127 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the income statement, the cash flow statement and the earnings release.",
-    "claim": "Growth has not reached net income. The nine-month net loss was (57,039) against net income of 2,967, with net interest expense of (64,384) against (26,402) (table in thousands). Durable growth requires revenue gains to outrun this interest cost.",
+    "basis": "Figures are stated in the P6 tables.",
+    "claim": "Commercial IoT service revenue rose from $20,498 to $22,656 (table in thousands) over nine months as average subscribers rose from 531,559 to 576,532.",
     "facts": [
-     "F2",
      "P6"
     ],
     "quotes": [
-     "Net loss was impacted primarily by higher interest expense resulting from our recognition of non-cash imputed interest related to the 2024 Prepayment Agreement."
+     "We achieved record high Commercial IoT subscriber activations on a last twelve-months basis, resulting in a 25% increase in gross activations over the same period."
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Product focus and demand risk are stated; the activation condition is inferred.",
+    "claim": "Continued IoT growth requires activations to keep outpacing losses, demand for satellite data services and successful new two-way products against competitors.",
+    "facts": [
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "Our current initiatives are focused in part on further investment and development of Commercial IoT-enabled devices, including a two-way reference design module and finished products with satellite only and multimode capabilities.",
+     "A lack of demand could impair our ability to sell our services or products, could exert downward pressure on prices, or both."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the cash flow statement, the balance sheet and the 10-K liquidity discussion; the adjusted free cash flow figures are in the earnings release.",
-    "claim": "Funding of the build must hold. Operating cash flow of 296,873 was below investing outflows of (414,226), and cash fell to 329,935 from 447,471 (table in thousands).",
+    "basis": "Growth is stated in P6; the dependence on demand is inferred.",
+    "claim": "Subscriber equipment sales rose from 11,107 to 13,654 (table in thousands) over nine months on more Commercial IoT device sales, so continuation depends on sustained device demand.",
     "facts": [
-     "F3",
-     "F1",
+     "P6"
+    ],
+    "quotes": [
+     "Revenue from subscriber equipment sales increased 23% for the first nine months of 2026, compared to the same period in 2025, due to a higher volume of Commercial IoT device sales."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The increase and Parsons contribution are stated; the continuation condition is inferred.",
+    "claim": "Government and other services revenue rose from $3,078 to $4,018 (table in thousands) over nine months, helped by the Parsons agreement entering its first year of service, and further growth depends on that service and other government contracts continuing.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "including our service agreement with Parsons as we moved beyond the proof of concept phase and into the first year of service."
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "The opportunity is management's stated belief; the conversion requirement is inferred.",
+    "claim": "Terrestrial spectrum and XCOM RAN private networks are a potential growth source that still requires partners and customers to turn development spending into significant revenue.",
+    "facts": [
+     "P4",
+     "P6"
+    ],
+    "quotes": [
+     "We believe our portfolio of terrestrial spectrum represents a substantial opportunity for us.",
+     "we have incurred costs, primarily for personnel, in advance of significant revenue."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The declines are stated; the offset condition is inferred.",
+    "claim": "Declining SPOT and Duplex service revenue offsets growth, so overall service growth requires other lines to outweigh these losses.",
+    "facts": [
+     "P6",
      "P3"
     ],
     "quotes": [
-     "We expect these liquidity sources to meet our short-term and long-term liquidity needs"
+     "Declines in Duplex and SPOT service revenue, primarily due to subscriber churn over the last twelve months, also contributed to the decrease in service revenue."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-Q and the earnings release.",
-    "claim": "The pending Amazon merger conditions the independent growth path. Closing is expected in 2027 and is subject to approvals and milestones, and a termination fee of approximately $420 million could be owed under certain circumstances.",
+    "basis": "Restrictions are stated in P5; the effect on growth is inferred.",
+    "claim": "The pending Amazon merger agreement restricts business conduct and may prevent some capital expenditures or new agreements, so some growth options may need Amazon's consent.",
     "facts": [
-     "P4",
-     "P5",
-     "P6"
+     "P5"
     ],
     "quotes": [
-     "The Mergers are expected to close in 2027, subject to satisfaction of certain closing conditions in the Merger Agreement, including required regulatory approvals; however, no assurance can be given as to when, or if, the Mergers will occur.",
-     "the Company could owe a termination fee of approximately $420 million to Amazon under certain circumstances;"
+     "the Merger Agreement places certain restrictions on the conduct of the Company's business prior to completion of the Mergers"
     ],
     "support": "supported"
    }
   ],
   "material_events": [
    {
-    "basis": "stated in the cited items (10-Q MD&A and the Q3 earnings release)",
-    "claim": "Globalstar signed a merger agreement under which Amazon and its acquisition subsidiaries will acquire the company; closing is expected in 2027 and remains subject to closing conditions, including regulatory approvals.",
+    "basis": "Stated in the cited items.",
+    "claim": "Globalstar entered into a merger agreement under which Amazon has agreed to acquire it, with closing expected in 2027 subject to conditions including regulatory approvals.",
     "facts": [
-     "P4",
-     "P6"
+     "P7",
+     "P4"
     ],
     "quotes": [
-     "The Mergers are expected to close in 2027"
+     "On April 13, 2026, Globalstar, Inc. (\u201cGlobalstar\u201d or the \u201cCompany\u201d) entered into an Agreement and Plan of Merger (the \u201cMerger Agreement\u201d) with Amazon.com, Inc., a Delaware corporation",
+     "The Mergers are expected to close in 2027, subject to satisfaction of certain closing conditions in the Merger Agreement, including required regulatory approvals;"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (Q3 2026 earnings release)",
-    "claim": "Because of the pending Amazon transaction, Globalstar will not hold earnings conference calls or update forward-looking guidance. The release calls this a continued suspension.",
+    "basis": "Stated in the cited item.",
+    "claim": "The merger condition requiring stockholder approval was satisfied through delivery of a written consent.",
     "facts": [
-     "P6"
+     "P5"
     ],
     "quotes": [
-     "In connection with the pending transaction with Amazon, Globalstar does not intend to hold future earnings conference calls or provide updates to forward-looking guidance."
+     "(a) the receipt of stockholder approval (which was satisfied through the delivery of the Written Consent as described above)"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item; the year is not printed next to 'October', so it is inferred from the release date",
-    "claim": "The FCC Space Bureau approved Amazon's application to acquire Globalstar's FCC licensing, a step toward completing the merger.",
+    "basis": "Stated in the cited item.",
+    "claim": "The HSR Act waiting period for the mergers expired.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "(which waiting period expired on July 17, 2026)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Approval stated in the cited item; the year is inferred from the release date.",
+    "claim": "The FCC Space Bureau approved Amazon's application relating to Globalstar's FCC licensing, a step toward completing the merger.",
     "facts": [
      "P6"
     ],
@@ -726,104 +899,204 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the cited item (10-Q risk factors)",
-    "claim": "The HSR Act waiting period for the Amazon merger expired, which satisfied that closing condition.",
+    "basis": "The amendment is referenced in the cited item; its timing and materiality are inferred from its inclusion in the filing dated April 13, 2026.",
+    "claim": "Globalstar amended the 2024 Prepayment Agreement in connection with the merger agreement filing.",
     "facts": [
-     "P5"
+     "P7"
     ],
     "quotes": [
-     "which waiting period expired on July 17, 2026"
+     "as modified by the information set forth in Item 1.01 above with respect to the Amendment to 2024 Prepayment Agreement"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited items (10-Q MD&A and the Q3 earnings release)",
-    "claim": "Globalstar launched the first set of HIBLEO-4 replacement satellites. The second set is scheduled for launch in December 2026.",
+    "basis": "Stated in the cited item; the heading describes the suspension as continued.",
+    "claim": "Globalstar continues to suspend its financial outlook and does not intend to update forward-looking guidance or hold future earnings calls because of the pending Amazon transaction.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "In connection with the pending transaction with Amazon, Globalstar does not intend to hold future earnings conference calls or provide updates to forward-looking guidance."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Launch stated in the cited items.",
+    "claim": "The first set of replacement satellites was launched.",
     "facts": [
      "P4",
      "P6"
     ],
     "quotes": [
-     "The launch of the first set of replacement satellites occurred in August 2026"
-    ],
-    "support": "number_not_listed"
-   }
-  ],
-  "risks": [
-   {
-    "basis": "stated in P5 (risk factor and conditions) and P4 (expected 2027 close); the likelihood of failure is not stated.",
-    "claim": "The pending Amazon merger may not close. Failure would leave the company exposed to a termination fee of about $420 million under certain circumstances, and to negative market, customer and employee reactions.",
-    "facts": [
-     "P5",
-     "P4"
-    ],
-    "quotes": [
-     "the Company could owe a termination fee of approximately $420 million to Amazon under certain circumstances;",
-     "The Mergers are expected to close in 2027, subject to satisfaction of certain closing conditions in the Merger Agreement, including required regulatory approvals"
+     "The launch of the first set of replacement satellites occurred in August 2026, and the launch of the second set of replacement satellites is scheduled in December 2026."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P4 (concentration) and P2 (termination rights); likelihood is inferred as unknown.",
-    "claim": "Revenue is concentrated in one customer, Apple, which was responsible for 64% of total revenue in the nine months to September 30, 2026. The customer agreements can be terminated by the customer on advance notice.",
+    "basis": "Stated in the cited item.",
+    "claim": "The FCC granted a key regulatory authorization for Globalstar's third-generation satellite constellation.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "Globalstar achieved a significant milestone in the development of its third-generation C-3 satellite constellation, receiving a key regulatory authorization from the U.S. Federal Communications Commission (\"FCC\")."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The loss is stated in the cited items; treating it as material is a judgement.",
+    "claim": "Globalstar recorded a $7.0 million loss on disposal after a power control anomaly rendered one second-generation satellite inoperable.",
+    "facts": [
+     "P2",
+     "P3"
+    ],
+    "quotes": [
+     "This loss reflected the net book value of one of the our second-generation satellites that experienced a power control anomaly which rendered the satellite inoperable."
+    ],
+    "support": "supported"
+   }
+  ],
+  "risks": [
+   {
+    "basis": "Stated in P5.",
+    "claim": "The pending Amazon mergers may not close, which the company says could hurt its stock price and business, and it could owe Amazon a termination fee of approximately $420 million in certain circumstances.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "If the Mergers are not completed for any reason, the Company's ongoing business may be adversely affected",
+     "the Company could owe a termination fee of approximately $420 million to Amazon under certain circumstances;"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5 and P6.",
+    "claim": "Outstanding antitrust, foreign investment, and satellite and telecommunications approvals could be refused, delayed or granted with conditions, which could delay or stop the mergers.",
+    "facts": [
+     "P5",
+     "P6"
+    ],
+    "quotes": [
+     "Failure to obtain these approvals, consents or clearances could prevent completion of the Mergers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The condition and possible adjustment are stated; the effect of a late or failed launch is inferred.",
+    "claim": "Closing requires the company to achieve certain replacement satellite launch and operations milestones, and failing certain milestones could also adjust the merger consideration.",
+    "facts": [
+     "P5",
+     "P6",
+     "P4"
+    ],
+    "quotes": [
+     "avoid the potential adjustment of the Merger Consideration if we fail to meet certain milestones based on the Company's agreements with the Customer",
+     "the launch of the second set of replacement satellites is scheduled in December 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5.",
+    "claim": "If closing conditions are not met or waived by April 13, 2027, subject to extensions as late as April 13, 2028 in certain circumstances, the Merger Agreement may be terminated.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "The failure to satisfy all of the required conditions could delay the completion of the Mergers for a signi"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2 and P4; the counterargument draws on P4 and P3.",
+    "claim": "The Customer, Apple, accounted for 64% of revenue in the first nine months of 2026 and may terminate the Updated Services Agreements at any time upon advance notice.",
     "facts": [
      "P4",
      "P2"
     ],
     "quotes": [
-     "the Customer under the Updated Services Agreements was responsible for 64% and 63%, respectively, of our total revenue",
-     "are terminable by the Customer at any time upon advance notice or force majeure event, or by either party upon the occurrence of certain events of default."
+     "are terminable by the Customer at any time upon advance notice or force majeure event, or by either party upon the occurrence of certain events of default.",
+     "The loss of the Customer may have an adverse impact on our financial condition, results of operations and cash flows."
     ],
     "support": "supported"
    },
    {
-    "basis": "figures stated in F1, F3 and P6; the rupture risk itself is inferred from the cash trend.",
-    "claim": "Cash fell to 329,935 from 447,471 (table in thousands) over nine months. Investing outflows of 414,226 exceeded operating inflows of 296,873, and the operating inflow included $209.6 million of Infrastructure Prepayment receipts.",
+    "basis": "Stated in P2, with launch status from P4.",
+    "claim": "Satellite delivery delays, launch or deployment failures and in-orbit anomalies could impair service and the company's obligations to the Customer.",
     "facts": [
-     "F1",
-     "F3",
+     "P2",
+     "P4"
+    ],
+    "quotes": [
+     "Delays in the delivery or launch of new satellites could negatively impact our future operations and financial results, including the obligations under the Updated Services Agreements, which could result in a decrease in expected revenue or termination."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Competition is stated in P2; the counterargument draws on P6, which is not cited because it concerns a different service line.",
+    "claim": "The company's direct-to-cellular service faces competition from other satellite providers, including SpaceX's Starlink, which could increase pricing pressure.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "SpaceX has launched its Starlink constellation and has announced a partnership with a major U.S. wireless network operator to provide direct-to-cellular service."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P6.",
+    "claim": "SPOT and Duplex service revenue is declining, which the company attributes primarily to subscriber churn.",
+    "facts": [
      "P6"
     ],
     "quotes": [
-     "Operating cash flows during the first nine months of 2026 included $209.6 million received in connection with the Infrastructure Prepayment"
+     "Declines in Duplex and SPOT service revenue, primarily due to subscriber churn over the last twelve months, also contributed to the decrease in service revenue."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in F2, F3 and P6; the effect on equity is inferred from F1.",
-    "claim": "Earnings have swung to a loss as interest expense rose sharply: net loss of $57.0 million for nine months against net income of $3.0 million a year earlier, with net interest expense of 64,384 against 26,402 (table in thousands).",
+    "basis": "Loss and drivers are stated in F2 and P6; the equity effect is inferred.",
+    "claim": "The company swung to a net loss of $(57,039) (table in thousands) for the first nine months of 2026, driven in part by higher interest expense, foreign exchange changes and higher operating costs.",
     "facts": [
      "F2",
      "P6"
     ],
     "quotes": [
-     "Net loss was $57.0 million for the first nine months of 2026, compared to net income of $3.0 million during the same period in 2025."
+     "Net loss was impacted primarily by higher interest expense resulting from our recognition of non-cash imputed interest related to the 2024 Prepayment Agreement."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P6; the effect on disclosure is inferred.",
-    "claim": "The company has suspended forward-looking guidance and earnings calls during the pending merger. This reduces visibility into its outlook.",
+    "basis": "Cash and spending are stated; the strain scenario is inferred. No item reports a liquidity shortfall.",
+    "claim": "Cash fell to $329,935 from $447,471 (table in thousands) as heavy network spending, which relies partly on Customer prepayments, exceeded operating cash flow.",
     "facts": [
-     "P6"
+     "F1",
+     "F3",
+     "P3"
     ],
     "quotes": [
-     "Globalstar does not intend to hold future earnings conference calls or provide updates to forward-looking guidance."
+     "As of December 31, 2025, we have incurred $708.6 million of the $1.5 billion projected spend for the Extended MSS Network, all of which to date has been funded with prepayments from the Customer."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P4, P1, P5 and P6; the impact on the merger price or timing is inferred, and its size is not stated.",
-    "claim": "Satellite replacement schedule risk: the first replacement set was delivered in April 2026, later than the early-2026 expectation in the 10-K, and the second set's delivery and launch are both scheduled for December 2026. Milestone failure could affect the merger and the customer agreements.",
+    "basis": "Suspension is stated; the information effect is inferred.",
+    "claim": "The company has continued to suspend its financial outlook and earnings calls because of the pending Amazon transaction.",
     "facts": [
-     "P4",
-     "P1",
-     "P5",
      "P6"
     ],
     "quotes": [
-     "The second set is scheduled for delivery in December 2026.",
-     "avoid the potential adjustment of the Merger Consideration if we fail to meet certain milestones based on the Company's agreements with the Customer"
+     "In connection with the pending transaction with Amazon, Globalstar does not intend to hold future earnings conference calls or provide updates to forward-looking guidance."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5.",
+    "claim": "Merger Agreement restrictions may stop the company from pursuing acquisitions, capital expenditures or new material agreements while the mergers are pending.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "the Merger Agreement places certain restrictions on the conduct of the Company's business prior to completion of the Mergers"
     ],
     "support": "supported"
    }
@@ -831,25 +1104,12 @@
   "thesis_change": [],
   "unresolved_questions": [
    {
-    "basis": "stated in the cited items; the open status is inferred from the 'remaining closing conditions' language",
-    "claim": "Will the Amazon Mergers close in 2027 as expected, given the outstanding regulatory approvals and unmet HIBLEO-4 milestones, and could the roughly $420 million termination fee become payable?",
+    "basis": "Inferred: the items mention a potential adjustment, but the visible text does not give the consideration or the adjustment formula.",
+    "claim": "What consideration would Globalstar stockholders receive in the Amazon mergers, and how could it be adjusted if milestones are missed?",
     "facts": [
+     "P6",
      "P4",
-     "P5",
-     "P6"
-    ],
-    "quotes": [
-     "The Mergers are expected to close in 2027, subject to satisfaction of certain closing conditions in the Merger Agreement, including required regulatory approvals",
-     "the Company could owe a termination fee of approximately $420 million to Amazon under certain circumstances;"
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "inferred: the items mention the consideration and its possible adjustment but give no amount",
-    "claim": "The per-share Merger Consideration and how a milestone-based adjustment would work are not in the evidence, so the screener price of 86.32 cannot be related to the deal terms.",
-    "facts": [
-     "S0",
-     "P6"
+     "P7"
     ],
     "quotes": [
      "avoid the potential adjustment of the Merger Consideration if we fail to meet certain milestones based on the Company's agreements with the Customer"
@@ -857,24 +1117,82 @@
     "support": "supported"
    },
    {
-    "basis": "stated in P4 and P5 for the schedule; the link to the closing conditions comes from P5 and P6",
-    "claim": "Will the second set of HIBLEO-4 replacement satellites be delivered and launched on the December 2026 schedule, and will the satellite milestones tied to the merger be met?",
+    "basis": "Stated schedule in the 10-Q; no item reports the outcome by the decision time.",
+    "claim": "Was the second set of replacement satellites delivered and launched as scheduled in December 2026?",
     "facts": [
-     "P4",
+     "P4"
+    ],
+    "quotes": [
+     "The second set is scheduled for delivery in December 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated that only some milestones had been achieved; the remaining ones are not identified.",
+    "claim": "Which replacement-satellite launch and operating milestones required to close the mergers remain unmet, and are the launched satellites performing well enough to meet them?",
+    "facts": [
      "P5",
+     "P6",
+     "P4"
+    ],
+    "quotes": [
+     "the achievement of the Company of certain milestones relating to the launch and operations of the HIBLEO-4 replacement satellites (some of which have already been achieved as of the date of this Report)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: approvals remain outstanding and timing is not assured.",
+    "claim": "Which regulatory approvals and government authorizations are still outstanding, what conditions might they carry, and when will the mergers close, if at all?",
+    "facts": [
+     "P5",
+     "P4",
      "P6"
     ],
     "quotes": [
-     "the launch of the second set of replacement satellites is scheduled in December 2026"
+     "The Mergers are expected to close in 2027, subject to satisfaction of certain closing conditions in the Merger Agreement, including required regulatory approvals; however, no assurance can be given as to when, or if, the Mergers will occur."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated fee; the triggering circumstances are not shown.",
+    "claim": "Under what circumstances would Globalstar owe Amazon the termination fee of approximately $420 million?",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "the Company could owe a termination fee of approximately $420 million to Amazon under certain circumstances;"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: both amendments are referenced, but their terms are cut or not included.",
+    "claim": "How do the SOW Amendment and the amendment to the 2024 Prepayment Agreement change Globalstar's obligations, payments and milestones with the Customer?",
+    "facts": [
+     "P4",
+     "P7"
+    ],
+    "quotes": [
+     "For additional information about the Updated Services Agreements, including the SOW Amendment, see Note 2: The Merger Agreement and Note 3: Special Purpose Entity to our condensed consolidated financial statements."
     ],
     "support": "number_not_listed"
    },
    {
-    "basis": "inferred from the cash decline and the stated funding structure; the total remaining prepayment is not in the evidence",
-    "claim": "Can the remaining Extended MSS Network spend be funded as cash and equivalents fell to 329,935 (table in thousands) from 447,471, and how much customer prepayment remains to be received?",
+    "basis": "Concentration and the Customer's right to terminate are stated; the likelihood of termination is not.",
+    "claim": "If the mergers fail, how secure is the revenue from the Customer, which was 64% of total revenue in the nine months to September 30, 2026?",
     "facts": [
-     "F1",
-     "F3",
+     "P4",
+     "P2",
+     "P5"
+    ],
+    "quotes": [
+     "The loss of the Customer may have an adverse impact on our financial condition, results of operations and cash flows."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from a projected total and incomplete construction.",
+    "claim": "What will the Extended MSS Network finally cost against the $1.5 billion projection, and will Customer prepayments continue to cover it?",
+    "facts": [
      "P3",
      "P6"
     ],
@@ -884,12 +1202,23 @@
     "support": "supported"
    },
    {
-    "basis": "stated in P6 for the cause; the future path is not in the evidence",
-    "claim": "How large will the non-cash imputed interest on the Infrastructure Prepayment become, given that noncash interest and accretion expense was 72,840 for nine months versus 30,681 a year earlier and drove the net loss?",
+    "basis": "Stated as under discussion in the 10-K; no resolution appears in the visible items.",
+    "claim": "How much will Globalstar recover in liquidated damages from MDA Space for missed satellite delivery milestones?",
     "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "We are contractually entitled to receive liquidated damages from MDA Space based upon the terms of the satellite procurement agreement due to MDA Space's failure to meet delivery milestones and the parties are discussing this matter."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: the cause is stated, but no forward schedule is shown.",
+    "claim": "How long will imputed non-cash interest on the prepayments keep weighing on earnings, and how large will it be?",
+    "facts": [
+     "P6",
      "F2",
-     "F3",
-     "P6"
+     "F3"
     ],
     "quotes": [
      "Net loss was impacted primarily by higher interest expense resulting from our recognition of non-cash imputed interest related to the 2024 Prepayment Agreement."
@@ -897,38 +1226,14 @@
     "support": "supported"
    },
    {
-    "basis": "inferred: the risk language is stated, but the contract terms and any Customer response are not in the evidence",
-    "claim": "Will the Customer, responsible for 64% of revenue for nine months, consent to or amend its contracts on a change of control to Amazon?",
+    "basis": "Stated that costs precede significant revenue; no revenue outlook is given, and guidance is suspended.",
+    "claim": "Will XCOM RAN products produce significant revenue relative to the costs being incurred ahead of it?",
     "facts": [
-     "P4",
-     "P6"
-    ],
-    "quotes": [
-     "the ability of certain of our customers to terminate or amend contracts upon a change of control, or to withhold consent to such change of control"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred from the balance sheet and cash flow supplemental lines; the transition entry is not shown",
-    "claim": "What was the full accounting effect of derecognising the 114,461 embedded derivative asset on equity and on future income?",
-    "facts": [
-     "F1",
-     "F3"
-    ],
-    "quotes": [
-     "Derecognition of embedded derivative asset within the 2024 Debt Repayment upon adoption of ASU 2025-07"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3 as of the 10-K; no later update appears in the evidence",
-    "claim": "How much, if anything, will MDA Space owe in liquidated damages for the delayed replacement satellites, and when would it reduce amounts owed?",
-    "facts": [
-     "P3",
+     "P6",
      "P4"
     ],
     "quotes": [
-     "We are contractually entitled to receive liquidated damages from MDA Space based upon the terms of the satellite procurement agreement due to MDA Space's failure to meet delivery milestones and the parties are discussing this matter."
+     "Specifically, while we continue to enhance and develop our XCOM RAN product and service offerings, we have incurred costs, primarily for personnel, in advance of significant revenue."
     ],
     "support": "supported"
    }
