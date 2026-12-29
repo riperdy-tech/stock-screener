@@ -126,6 +126,18 @@ export function valueLabel(r: Pick<DeskRow, 'geminiC' | 'opus'>, price: number |
     return { label: pct >= -FAIR_PCT ? 'fairly_valued' : 'overvalued', gap };
 }
 
+/** The reader's two valuation runs further apart than this are said on the page (rs2-local's SEED_GAP_MAX). A different answer about the company's
+ *  situation at nearly the same value (`seeds_agree` false for that alone) changes nothing the visitor sees and is not said. */
+export const RUNS_APART_SHOWN = 0.2;
+
+/** How far apart the two runs' middle values are, as a share of their mean; null without two values. */
+export function runsApart(seeds: Record<string, number | null> | null | undefined): number | null {
+    const v = Object.values(seeds ?? {}).filter(num);
+    if (v.length !== 2) return null;
+    const mean = (Math.abs(v[0]) + Math.abs(v[1])) / 2;
+    return mean === 0 ? null : Math.abs(v[0] - v[1]) / mean;
+}
+
 // ── The comparison strip's scale ────────────────────────────────────────────
 
 export interface StripScale { lo: number; hi: number }

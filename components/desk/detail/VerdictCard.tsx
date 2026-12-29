@@ -14,7 +14,7 @@ import { labelWhy } from '@/lib/desk/labelText';
 import { opusMoney, opusNoCallText } from '@/lib/desk/opusText';
 import { plainNoValueReason } from '@/lib/desk/qwenText';
 import { fill } from '@/lib/desk/text';
-import { ourValue, stripPos, stripScale, upside, valueLabel, type AnalystTarget, type StripScale } from '@/lib/desk/yardstick';
+import { ourValue, RUNS_APART_SHOWN, runsApart, stripPos, stripScale, upside, valueLabel, type AnalystTarget, type StripScale } from '@/lib/desk/yardstick';
 import { LabelChip } from '../rankings/DeskParts';
 import { Up } from '../rankings/ListRow';
 import { DASH } from './stockParts';
@@ -80,7 +80,8 @@ export function VerdictCard({ geminiC, opus, live, target, doors }: {
     const m = ai && ai.source !== 'claude' ? t(SRC_KEY[ai.source]) : '';
     const warnings: string[] = [];
     if (read && geminiC?.valued && geminiC.far_from_price) warnings.push(t('pgQwFar'));
-    if (read && geminiC?.valued && geminiC.seeds_agree === false) warnings.push(fill(t('pgGcSeeds'), { m }));
+    const apart = read && geminiC?.valued ? runsApart(geminiC.seed_base) : null;
+    if (apart != null && apart > RUNS_APART_SHOWN) warnings.push(fill(t('pgGcSeeds'), { m, x: `${Math.round(apart * 100)}%` }));
     if (read && geminiC?.valued && geminiC.verdict_depends_on_rate) warnings.push(t('pgGcRate'));
     if (ai?.source === 'claude' && opus?.sensitivity && !opus.sensitivity.holds_across_band) warnings.push(t('opRateShifts'));
     if (geminiC?.family === 'commodity' && !geminiC?.decided && ours?.kind === 'scenarios') warnings.push(t('stCyclical'));

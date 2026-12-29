@@ -5,7 +5,7 @@ import assert from 'node:assert/strict';
 import type { DeskRow } from './rankings';
 import { labelWhy } from './labelText';
 import { plainNoValueReason } from './qwenText';
-import { aiCounts, analystTarget, ourValue, stripPos, stripScale, upside, valueLabel } from './yardstick';
+import { aiCounts, analystTarget, ourValue, runsApart, stripPos, stripScale, upside, valueLabel } from './yardstick';
 
 type Opus = NonNullable<DeskRow['opus']>;
 type Gem = NonNullable<DeskRow['geminiC']>;
@@ -153,4 +153,11 @@ test('aiCounts: every row given, by label; a name nobody read is not valued, so 
     const none = { significantly_undervalued: 0, undervalued: 0, fairly_valued: 0, overvalued: 0, not_valued: 0 };
     assert.deepEqual(aiCounts(rows), { all: 6, labels: { ...none, significantly_undervalued: 2, undervalued: 1, overvalued: 1, not_valued: 2 }, valued: 4 });
     assert.deepEqual(aiCounts([]), { all: 0, labels: none, valued: 0 });
+});
+
+test('how far apart the two runs are is a share of their mean', () => {
+    assert.equal(runsApart({ 1000: 90, 3000: 110 }), 0.2);
+    assert.equal(runsApart({ 1000: 0, 3000: 10 }), 2);
+    const nones: (Record<string, number | null> | null | undefined)[] = [undefined, null, {}, { 1000: 90 }, { 1000: 90, 3000: null }, { 1000: 0, 3000: 0 }];
+    for (const none of nones) assert.equal(runsApart(none), null);
 });

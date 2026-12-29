@@ -151,7 +151,7 @@ export function EnglishHelpBody() {
                 <ul className="list-disc space-y-1 pl-5">
                     <li>
                         <b>Significantly undervalued</b> — undervalued, and it passes a stricter test: the gap is large, most of the
-                        cases are above the price too, and two separate valuation runs agree. The AI book holds these stocks.
+                        cases are above the price too, and so are two separate valuation runs. The AI book holds these stocks.
                     </li>
                     <li><b>Undervalued</b> — our value is more than 15% above the price.</li>
                     <li><b>Fairly valued</b> — our value is within 15% of the price.</li>
