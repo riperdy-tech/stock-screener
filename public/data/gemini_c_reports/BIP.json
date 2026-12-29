@@ -3,24 +3,26 @@
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
-  "accepted": "2026-11-06T23:54:49.000Z",
-  "accepted_utc": "2026-11-07T04:54:49Z",
-  "accession": "0001406234-26-000009",
-  "decision_time": "2026-12-23T04:22:09Z",
-  "form": "6-K/A",
+  "accepted": "2026-11-06T22:00:45.000Z",
+  "accepted_utc": "2026-11-07T03:00:45Z",
+  "accession": "0001406234-26-000008",
+  "decision_time": "2026-12-29T03:42:25Z",
+  "form": "6-K",
   "period": "2026-09-30"
  },
  "chance_above_price": null,
- "claims": 68,
- "claims_supported": 59,
- "date": "2026-12-23T04:22:09Z",
+ "claims": 118,
+ "claims_supported": 107,
+ "date": "2026-12-29T03:42:25Z",
  "family": "commodity",
  "flags": [
-  "Brookfield Infrastructure completed its corporate simplification. The new Brookfield Infrastructure Partners Inc. combines the partnership (BIP) and Brookfield Infrastructure Corporation (BIPC) into one corporation. Existing BIP and BIPC holders received BIP Inc. class A subordinate voting shares one-for-one. The shares were expected to trade under \"BIP\" on the NYSE and TSX from the next trading date stated in the release."
+  "The corporate simplification was completed, combining Brookfield Infrastructure Partners L.P. and Brookfield Infrastructure Corporation into Brookfield Infrastructure Partners Inc., with securityholders receiving class A shares on a one-for-one basis.",
+  "The board of BIP Inc. declared a quarterly dividend of US$0.455 per class A share.",
+  "BIP Inc. announced that the TSX accepted its notice to renew a normal course issuer bid allowing repurchase of up to 58,055,072 shares."
  ],
  "in_code_book": false,
  "ke": null,
- "model": "claude-sonnet-5-5",
+ "model": "claude-sonnet-5-6",
  "news": [
   {
    "day": "2026-12-27",
@@ -230,306 +232,206 @@
  "qwen_book": null,
  "rate_band_verdicts": null,
  "reading": {
-  "date": "2026-12-23T04:22:09Z",
-  "model": "claude-sonnet-5-5 via the Claude Code command line",
+  "date": "2026-12-29T03:42:25Z",
+  "model": "claude-sonnet-5-6 via the Claude Code command line",
   "reused": false,
-  "run_dir": "cache/m3m_sonnet/runs/BIP_20261223T042209Z_00247fdc6361_1"
+  "run_dir": "cache/m3m_sonnet/runs/BIP_20261229T034225Z_e95733de3f5f_1"
  },
- "release_truncated": [],
- "screener_commit": "5cb6ea88450c7289b0cbd47c4435228fbb2aa450",
+ "release_truncated": [
+  "0001406234-26-000008"
+ ],
+ "screener_commit": "0b5ea61e2dbded11e61cea09e3b9fc54170da9e5",
  "share_jump": null,
  "share_worth_nothing": null,
- "source": "screener list refresh",
+ "source": "new filing (new_filing:6-K:0001406234-26-000008)",
  "tasks": {
   "business_model": [
    {
-    "basis": "stated in P1 (20-F Item 4 overview)",
-    "claim": "Brookfield Infrastructure owns and operates long-life infrastructure assets in four sectors (utilities, transport, midstream and data) across the Americas, Asia Pacific and Europe. It earns money from the cash flows those assets generate.",
+    "basis": "stated in the cited items",
+    "claim": "The company owns and operates long-life infrastructure assets in utilities, transport, midstream and data across the Americas, Asia Pacific and Europe, focusing on contracted and regulated revenues.",
     "facts": [
+     "P5",
      "P1"
     ],
     "quotes": [
-     "Brookfield Infrastructure is a leading global infrastructure company that owns and operates high-quality, essential, long-life assets in the utilities, transport, midstream and data sectors across the Americas, Asia Pacific and Europe."
+     "It is focused on assets that have contracted and regulated revenues that generate predictable and stable cash flows."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P1 and P2",
-    "claim": "The company targets assets with contracted and regulated revenues, which it presents as the source of predictable, stable cash flow. Customer contracts use minimum guaranteed volumes and take-or-pay terms to limit volume risk.",
+    "basis": "stated in the cited item",
+    "claim": "Approximately 90% of Adjusted EBITDA is supported by regulated or contracted revenues.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "We have a stable cash flow profile with approximately 90% of our Adjusted EBITDA supported by regulated or contracted revenues."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "Results are reported in utilities, transport, midstream, data and corporate segments, and the chief decision maker assesses them using Funds from Operations (FFO), a non-IFRS measure.",
+    "facts": [
+     "P5",
+     "P3"
+    ],
+    "quotes": [
+     "The Chief Operating Decision Maker (\u201cCODM\u201d) uses Funds from Operations (\u201cFFO\u201d) in assessing performance and in making resource allocation decisions, which enable the determination of return on the equity deployed."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Utilities earns returns on a rate base or under concessions, contracts or price controls, through regulated gas and electricity transmission and through electricity, gas and water distribution and connections.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "These include our regulated transmission (natural gas and electricity) and commercial and residential distribution operations (electricity, natural gas and water connections)."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item; the regulatory risk is also listed in P2",
+    "claim": "Utilities revenue is driven by capital invested into the rate base and by inflation, and approximately 90% of the segment's Adjusted EBITDA is regulated or long-term contractual.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Our rate base increases with capital that we invest to upgrade and expand our systems.",
+     "Approximately 90% of our utilities segment\u2019s Adjusted EBITDA is supported by regulated or long-term contractual revenues."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Transport is paid access or transportation fees to move, store and handle goods, commodities and passengers through rail, toll roads and terminals, so volume and price drive profit.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Profitability is based on the volume and price achieved for the provision of access and associated services."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "The approximately 85% contractual or regulated share of transport Adjusted EBITDA sits alongside greater sensitivity to market prices and volume than the other operating segments.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Approximately 85% of our transport segment\u2019s Adjusted EBITDA is supported by contractual or regulated revenues."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Midstream sells natural gas transportation, gathering, processing and storage and also owns a U.S. refined products pipeline, with volume and price driving profit and approximately 75% of Adjusted EBITDA contracted or regulated.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Profitability is based on the volume and price achieved for the provision of these services.",
+     "Approximately 75% of our midstream segment\u2019s Adjusted EBITDA is supported by contractual or regulated revenues."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Data sells transmission, distribution and storage infrastructure to telecom companies, technology and cloud providers and enterprises, mostly on contracts of up to over 25 years with inflation escalators.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "The majority of these services and access to infrastructure are contracted on a medium to long-term basis (up to over 25 years) with inflation escalation mechanisms, leading to predictable recurring revenues and cash flows."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "For the nine months to September 30, 2026, the company's share of revenue (table in US$ millions) was $2,263 in utilities, $1,859 in transport, $1,446 in midstream and $1,001 in data.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Revenues | $2,263 | $1,859 | $1,446 | $1,001 | $\u2014 | $6,569 | $(1,567) | $14,337 | $19,339"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item; the table prints these values without repeating the currency sign",
+    "claim": "Over the same nine months, FFO (table in US$ millions) was $909 in transport, $597 in utilities, $551 in midstream, $475 in data and $(404) in corporate.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "FFO | 597 | 909 | 551 | 475 | (404) | 2,128"
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "stated in the cited item's reconciliation",
+    "claim": "A large part of consolidated revenue belongs to other investors: of $19,339 for the nine months to September 30, 2026, $14,337 was attributable to non-controlling interests (table in US$ millions).",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Revenues | $2,263 | $1,859 | $1,446 | $1,001 | $\u2014 | $6,569 | $(1,567) | $14,337 | $19,339"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Consolidated revenue for the nine months to September 30, 2026 was $19,339 million, up $2,543 million, with midstream up $2,242 million mainly from the U.S. refined products pipeline acquisition and stronger Canadian midstream performance.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Revenues from our midstream segment increased by $2,242 million primarily driven by the acquisition of our U.S. refined products pipeline system operation and stronger performance at our Canadian diversified midstream operation."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "In the same period, utilities revenue rose $204 million on inflation and commissioned capital, and data rose $261 million on a U.S. fiber acquisition and organic growth, partly offset by a data center asset sale.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Revenues from our utilities segment increased by $204 million primarily driven by inflation indexation and capital commissioned into rate base across the segment."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Asset sales reduce revenue: transport revenue fell $384 million in the same period, mainly from disposals, partly offset by a North American railcar leasing acquisition.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Revenues from our transport segment decreased by $384 million primarily as a result of the partial disposition of our U.K. port operation, the partial disposition of stabilized assets at our global intermodal logistics operation and the disposition of a subsidiary at our U.K. rail operation, partially offset by contributions from our acquisitions of a North American railcar leasing platform."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Exchange rates move reported U.S. dollar revenue, adding $220 million in the nine months to September 30, 2026.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Foreign exchange increased our U.S. dollar revenues by $220 million across our segments, as the average exchange rate of the majority of the currencies in which we operate increased relative to the prior year."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items; the counterpoint is from P2",
+    "claim": "Growth also comes from asset rotation: acquiring and actively managing assets, then recycling capital from mature, de-risked businesses into assets expected to earn more.",
     "facts": [
      "P1",
-     "P2"
-    ],
-    "quotes": [
-     "It is focused on assets that have contracted and regulated revenues that generate predictable and stable cash flows.",
-     "structuring our contracts in a way that minimizes volume risk (e.g. minimum guaranteed volumes and \u2018take-or-pay\u2019 arrangements)"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2 risk factors",
-    "claim": "Some operations depend on commodity demand. The Australian rail operation relies on iron ore demand for steel production, and the American gas transmission operations rely on natural gas demand.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "our Australian rail operation relies on demand for iron ore for steel production and our American gas transmission operations rely on demand for natural gas and benefits from higher gas prices"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3; the four segment names appear in P1 and P3",
-    "claim": "Segment results are presented on a proportionate basis. This includes the company's share of equity-accounted investments and excludes the share of consolidated investments held by others, so segment line items differ from IFRS statements. The segments named in the MD&A revenue discussion are utilities, transport, midstream and data.",
-    "facts": [
-     "P3",
-     "P1"
-    ],
-    "quotes": [
-     "When we discuss the results of our operating segments, we present Brookfield Infrastructure\u2019s share of results for operations accounted for using consolidation and the equity method, in order to demonstrate the impact of key value drivers of each of these operating segments on our partnership\u2019s overall performance."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3",
-    "claim": "Consolidated revenue was $23,100 million in 2025, up $2,061 million from 2024.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Revenues for the year ended December 31, 2025 were $23,100 million, which represents an increase of $2,061 million compared to the year ended December 31, 2024."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3",
-    "claim": "Utilities revenue rose by $760 million, driven by inflation indexation and capital commissioned into rate base.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Revenues from our utilities segment increased by $760 million primarily driven by inflation indexation and capital commissioned into rate base across the segment."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3",
-    "claim": "Data segment revenue rose by $1,036 million, driven by acquisitions and organic growth across the data center platform.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Revenues from our data segment increased by $1,036 million, predominately due to our acquisition of an Indian telecom tower operation in September 2024, our current year acquisition of a U.S. bulk fiber network, and organic growth across our data center platform."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3",
-    "claim": "Midstream revenue rose by $779 million, mainly from the acquisition of a U.S. refined products pipeline system.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Revenues from our midstream segment contributed additional revenues of $779 million primarily driven by the acquisition of our U.S. refined products pipeline system operation"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3",
-    "claim": "Transport revenue fell by $390 million, mainly because partial disposals deconsolidated businesses. This shows that asset sales can reduce reported revenue.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Revenues from our transport segment decreased by $390 million primarily as a result of the partial disposition of our U.K. port operation that resulted in the deconsolidation of the business"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3",
-    "claim": "Direct operating costs were the largest expense line, at $16,876 million in 2025, up $1,200 million. The filing attributes the rise to recent acquisitions and organic growth initiatives.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Direct operating costs for the year ended December 31, 2025 were $16,876 million, which represents an increase of $1,200 million compared to the year ended December 31, 2024."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3",
-    "claim": "Interest expense was $3,868 million in 2025, up $481 million. It rises with acquisitions and with incremental financings on existing investments and growth projects.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Interest expense for the year ended December 31, 2025 was $3,868 million, an increase of $481 million compared to the same period in 2024."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in F1 (balance sheet) and P4 (liquidity note)",
-    "claim": "The business is heavily debt-funded. Non-recourse borrowings of 53,538 (table in millions) were the largest non-current liability at year-end 2025. The net debt to capitalization ratio was 63%.",
-    "facts": [
-     "F1",
-     "P4"
-    ],
-    "quotes": [
-     "Our non-recourse borrowings have increased due to recently completed acquisitions while our consolidated net debt to capitalization ratio has increased to 63% at December 31, 2025 (2024: 62%)."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3 and P1",
-    "claim": "General and administrative expense was $426 million in 2025. It is mainly the annual base management fee paid to Brookfield, set at 1.25% of market value plus preferred units and net recourse debt, so it moves with the company's market value.",
-    "facts": [
-     "P3",
-     "P1"
-    ],
-    "quotes": [
-     "This line item primarily consists of the annual base management fee that is paid to Brookfield, which is equal to 1.25% of our partnership\u2019s market value plus preferred units outstanding and net recourse debt.",
-     "Our group has appointed the Service Providers to provide certain management, administrative and advisory services for a fee under the Master Services Agreement."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1 (strategy), F3 (cash flows) and P3 (other income); the link between sales and funding new deals is inferred from the strategy text",
-    "claim": "The company recycles capital: it buys assets, then sells stakes in mature ones and reinvests. In 2025 the cash flow statement shows acquisitions of 10,032 (table in millions) against disposals of subsidiaries and assets held for sale of 2,761 (table in millions). Gains on sales lifted other income in 2025.",
-    "facts": [
-     "P1",
-     "F3",
-     "P3"
-    ],
-    "quotes": [
-     "As the businesses mature and cash flows have been de-risked, we seek to recycle capital and re-invest in assets that are expected to generate higher returns.",
-     "Other income was $1,112 million for the year ended December 31, 2025, compared to expenses of $31 million during the year ended December 31, 2024."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P3; the explanation via non-controlling interests is inferred from F1",
-    "claim": "Only part of consolidated net income belongs to the partnership. Net income was $2,532 million in 2025, of which $1,091 million was attributable to the partnership. This is because many operating subsidiaries are held with outside investors.",
-    "facts": [
-     "P3",
-     "F1"
-    ],
-    "quotes": [
-     "we reported net income of $2,532 million, of which $1,091 million ($0.90 per unit) was attributable to our partnership."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1 and P3",
-    "claim": "Management steers the business by FFO, with a target total return of 12% to 15%+ per year and a payout of 60-70% of FFO. The 2025 FFO payout ratio was 66%.",
-    "facts": [
-     "P1",
-     "P3"
-    ],
-    "quotes": [
-     "We target a total return of 12% to 15%+ per annum on the infrastructure assets that we own, measured over the long-term.",
-     "Our partnership has set its target payout ratio at 60-70% of FFO."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "stated in P3 and P1",
-    "claim": "The distribution is set to rise by 6% to $0.455 per unit quarterly. Management cites capital projects commissioned, inflation and the cash yield on acquisitions.",
-    "facts": [
-     "P3",
-     "P1"
-    ],
-    "quotes": [
-     "This increase reflects the forecasted contribution from our recently commissioned capital projects, continued levels of elevated inflation as well as the expected cash yield on acquisitions that we closed in the past year."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P9 and P8",
-    "claim": "On November 19, 2026 the structure changed. The partnership (BIP) and its exchangeable-share affiliate (BIPC) were combined into a single corporation, Brookfield Infrastructure Partners Inc., whose class A shares trade as BIP. The first dividend declared on those shares was $0.455 per share.",
-    "facts": [
-     "P9",
-     "P8"
-    ],
-    "quotes": [
-     "BIP Inc. combines Brookfield Infrastructure Partners L.P. (\u201cBIP\u201d) and Brookfield Infrastructure Corporation (\u201cBIPC\u201d) into a single corporate entity."
-    ],
-    "support": "supported"
-   }
-  ],
-  "competitive_position": [
-   {
-    "basis": "Stated in the 20-F Item 4 as management's own description. It is a self-characterisation, not independent evidence of market position.",
-    "claim": "Brookfield Infrastructure describes itself as a global owner-operator of essential, long-life infrastructure in four sectors: utilities, transport, midstream and data. It operates across the Americas, Asia Pacific and Europe and focuses on contracted and regulated revenues.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "Brookfield Infrastructure is a leading global infrastructure company that owns and operates high-quality, essential, long-life assets in the utilities, transport, midstream and data sectors across the Americas, Asia Pacific and Europe."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 20-F MD&A results table and the statement of financial position.",
-    "claim": "The group has large scale. 2025 revenues were $23,100 (table in millions), up from $21,039 (table in millions) in 2024, and total assets at December 31, 2025 were 128,150 (table in millions).",
-    "facts": [
-     "P3",
-     "F1"
-    ],
-    "quotes": [],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "Stated in MD&A.",
-    "claim": "Utilities revenue grew on inflation indexation and capital commissioned into the rate base. This points to a regulated, inflation-linked earnings base.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Revenues from our utilities segment increased by $760 million primarily driven by inflation indexation and capital commissioned into rate base across the segment."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in MD&A and the Item 4 event table.",
-    "claim": "Data-segment revenue grew by acquisition and organic growth. The drivers were an Indian telecom tower operation bought in September 2024, a U.S. bulk fiber network bought in 2025, and the data center platform.",
-    "facts": [
-     "P3",
-     "P1"
-    ],
-    "quotes": [
-     "Revenues from our data segment increased by $1,036 million, predominately due to our acquisition of an Indian telecom tower operation in September 2024, our current year acquisition of a U.S. bulk fiber network, and organic growth across our data center platform."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the MD&A payout table. Interpretation of the mechanism is inferred from the cited text.",
-    "claim": "Cash earnings are growing and the payout stays within target. FFO was 2,627 (table in millions) in 2025 versus 2,468 in 2024, and AFFO was 1,964. The FFO payout ratio was 66%, within the 60-70% target. Management cites 8% organic growth.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Organic growth was 8% capturing annual rate increases, volume growth across the majority of our critical infrastructure networks, and earnings associated with capital commissioned over the last 12 months"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in MD&A. Net income also appears in the income statement F2.",
-    "claim": "Net income attributable to the partnership rose to $1,091 (table in millions) in 2025 from $391 in 2024. Management attributes part of the 2025 result to gains on disposals, so reported earnings reflect capital recycling as well as operations.",
-    "facts": [
-     "P3",
-     "F2"
-    ],
-    "quotes": [
-     "Current year results benefited from contributions associated with recent acquisitions, organic growth across our base business, and gains recognized on the dispositions of our Australian export terminal operation and Australian container terminal operation, disposition of our U.S. gas pipeline and the partial dispositions of our U.K. port operation, stabilized assets at our global intermodal logistics operation, and our European hyperscale data center platform."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "Strategy is stated in Item 4. The amounts come from the cash flow statement and MD&A.",
-    "claim": "Capital recycling is a stated strategy and was active in 2025. The cash flow statement shows large acquisition outflows alongside disposal proceeds. Transport revenue fell by $390 million (table in millions) because of partial disposals and deconsolidation.",
-    "facts": [
-     "P1",
-     "F3",
-     "P3"
+     "P5"
     ],
     "quotes": [
      "As the businesses mature and cash flows have been de-risked, we seek to recycle capital and re-invest in assets that are expected to generate higher returns."
@@ -537,83 +439,273 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in Item 4 and the Item 3.D summary.",
-    "claim": "The relationship with Brookfield is both a source of advantage and a dependency. Brookfield-sponsored deal flow and a stated 26.5% economic interest support the model. The risk factors name dependence on Brookfield, conflicts of interest and limited access to Brookfield's deals.",
+    "basis": "stated in the cited item",
+    "claim": "Direct operating costs were $16,876 million in 2025, up $1,200 million, with $1,225 million of incremental costs, including depreciation, from recent acquisitions and organic growth initiatives.",
     "facts": [
-     "P1",
-     "P2"
+     "P3"
     ],
     "quotes": [
-     "The Brookfield Holders\u2019 collective economic interest in our partnership is approximately 26.5% on a fully-exchanged basis.",
-     "Risks relating to our dependence on Brookfield and the Service Providers, and conflicts of interests therewith."
+     "The current period includes $1,225 million of incremental costs (including depreciation) attributable to recent acquisitions and incremental costs associated with organic growth initiatives."
     ],
     "support": "supported"
    },
    {
-    "basis": "Ratios and interest expense are stated. The covenant link is from the Item 3.D summary.",
-    "claim": "Leverage is a named threat and has been rising. Net debt to capitalization was 63% at December 31, 2025 versus 62% a year earlier, and interest expense rose to $3,868 (table in millions) from $3,387.",
+    "basis": "stated in the cited item; calling it major is inferred from its size",
+    "claim": "Interest is a major cost: it was $3,868 million in 2025, up $481 million, driven mainly by acquisitions and by new financing for existing investments and growth projects.",
     "facts": [
-     "P4",
-     "P3",
-     "P2"
+     "P3"
     ],
     "quotes": [
-     "Our non-recourse borrowings have increased due to recently completed acquisitions while our consolidated net debt to capitalization ratio has increased to 63% at December 31, 2025 (2024: 62%)."
+     "Interest expense increased by $333 million due to recent acquisitions and $192 million related to incremental financings added to existing investments and organic growth projects."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items; the table prints the value without a currency sign",
+    "claim": "Depreciation and amortization is a large non-cash cost, at $3,177 (table in US$ millions) for the nine months to September 30, 2026.",
+    "facts": [
+     "P5",
+     "P3"
+    ],
+    "quotes": [
+     "Depreciation and amortization expense | 8,9,15 | 1,007 | 1,050 | 3,177 | 2,951"
     ],
     "support": "number_not_found"
    },
    {
-    "basis": "Stated in the risk factors.",
-    "claim": "Competition for acquisitions is a named threat. Many competitors are larger and may have a lower cost of capital, and growth depends on winning deals at acceptable returns.",
+    "basis": "stated in the cited items, which predate or describe the pre-simplification structure",
+    "claim": "General and administrative expense is mainly Brookfield's annual base management fee of 1.25% of market value plus preferred units and net recourse debt, so it moves with market value.",
+    "facts": [
+     "P3",
+     "P5"
+    ],
+    "quotes": [
+     "Pursuant to our Master Services Agreement, we pay Brookfield an annual base management fee equal to 1.25% of the combined market value of our partnership and BIPC plus preferred units outstanding and net recourse debt."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item's risk factors",
+    "claim": "Some operations depend on commodity demand, such as iron ore for Australian rail and natural gas for American gas transmission, and a sustained downturn could hurt them despite take-or-pay style contracts.",
     "facts": [
      "P2"
     ],
     "quotes": [
-     "We operate in a highly competitive market for acquisition opportunities.",
+     "Some of our operations are critically linked to the transport or production of key commodities."
+    ],
+    "support": "supported"
+   }
+  ],
+  "competitive_position": [
+   {
+    "basis": "Stated in P5 and P9; this is the company's self-description, not an independent ranking.",
+    "claim": "The company describes itself as a leading global infrastructure owner and operator of essential, long-life assets in utilities, transport, midstream and data across the Americas, Asia Pacific and Europe.",
+    "facts": [
+     "P5",
+     "P9"
+    ],
+    "quotes": [
+     "It is focused on assets that have contracted and regulated revenues that generate predictable and stable cash flows."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5.",
+    "claim": "The company reports that approximately 90% of its Adjusted EBITDA is supported by regulated or contracted revenues.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "We have a stable cash flow profile with approximately 90% of our Adjusted EBITDA supported by regulated or contracted revenues."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5.",
+    "claim": "In utilities, the company says franchise frameworks and economies of scale often give it significant advantages in competing for rate base expansion projects.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Due to the franchise frameworks and economies of scale of our utilities businesses, we often have significant competitive advantages in competing for projects to expand our rate base and earn incremental revenues."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5.",
+    "claim": "Transport businesses typically have high barriers to entry and often few local substitutes, with approximately 85% of segment Adjusted EBITDA supported by contractual or regulated revenues.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Transport businesses typically have high barriers to entry and, in many instances, have very few substitutes in their local markets."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5.",
+    "claim": "Midstream businesses typically have high barriers to entry from fixed costs and scale or strong local positions, with approximately 75% of segment Adjusted EBITDA contractual or regulated.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Midstream businesses typically have high barriers to entry as a result of significant fixed costs combined with economies of scale or strong positions in their local markets."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5.",
+    "claim": "Over 90% of data segment Adjusted EBITDA is supported by contractual or regulated revenues, with most services contracted for medium to long terms of up to over 25 years with inflation escalators.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Over 90% of our Data segment\u2019s Adjusted EBITDA is supported by contractual or regulated revenues."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Strategy stated in P1 and P5; treating it as a competitive asset is inferred.",
+    "claim": "The company's strategy includes investing alongside institutional investors in Brookfield-sponsored infrastructure funds, focusing where Brookfield has enough influence or control to take an operations-oriented approach.",
+    "facts": [
+     "P1",
+     "P5"
+    ],
+    "quotes": [
+     "An integral part of our strategy is to participate along with institutional investors in Brookfield-sponsored infrastructure funds that target acquisitions that suit our profile."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5.",
+    "claim": "Latest-quarter FFO rose to $717 million from $654 million a year earlier, which the company attributes to organic growth and new investments.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "The increase reflects strong organic growth at the high end of our target range, supported by inflationary increases, strong asset utilization and the commissioning of approximately $1.4 billion of capital projects from our backlog."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5.",
+    "claim": "Data segment FFO grew to $172 million from $138 million in the latest quarter, driven by commissioned data center capacity and a foundry joint venture.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Results benefited from strong organic growth, driven by the commissioning of additional megawatts across our global data center platform and incremental contribution from our recently constructed foundry joint venture in Arizona."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures stated in P5; the reading of the change is inferred.",
+    "claim": "Total capital to be commissioned in the data segment was $3,640 (table in millions) at the latest quarter end, down from $7,123 at the prior year end.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Total capital to be commissioned | $3,640 | $3,640 | $7,123"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1 and P3; it is a track record, not direct proof of competitive advantage.",
+    "claim": "The company reports distribution growth at a compound annual rate of 9% over the last 15 years.",
+    "facts": [
+     "P1",
+     "P3"
+    ],
+    "quotes": [
+     "Distributions have grown at a compound annual growth rate of 9% over the last 15 years."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2.",
+    "claim": "The company faces acquisition competition from investment funds, strategic buyers, construction companies, banks and finance companies, many substantially larger and better resourced.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
      "Many of these competitors are substantially larger and have considerably greater financial, technical and marketing resources than are available to us."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the risk factors.",
-    "claim": "Operating risks named in the filing include commodity demand, regulation, construction and capital expenditure. Contract protections such as take-or-pay and minimum volumes are described as finite.",
+    "basis": "Stated in P2.",
+    "claim": "A sustained fall in demand for or price of key commodities could hurt linked operations and in extreme cases strand assets.",
     "facts": [
      "P2"
     ],
     "quotes": [
-     "Some of our operations depend on continued strong demand for commodities, such as natural gas or minerals, for their financial performance.",
-     "Our operating entities may be exposed to higher levels of regulation than in other sectors and breaches of such regulations could expose our operating entities to claims for financial compensation and adverse regulatory consequences.",
-     "We currently have a significant amount of committed backlog."
+     "Material reduction in demand for these key commodities can potentially result in reduced value for assets, or in extreme cases, a stranded asset."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the November 19, 2026 release. The prior $0.455 quarterly distribution is stated in the 20-F MD&A. The Amendment in P7 is consistent with the arrangement.",
-    "claim": "On November 19, 2026 the group completed a corporate simplification. BIP Inc. combined the partnership (BIP) and BIPC into one corporation, and holders received Class A shares one-for-one. A quarterly dividend of US$0.455 per Class A Share was declared, equal to the quarterly distribution approved in early 2026.",
+    "basis": "Listed in the P2 risk summary.",
+    "claim": "Other named threats include alternative technologies, cyber-security incidents, supply chain disruption, climate and environmental legislation, natural disasters, foreign currency and changes in U.S. trade policy and tariffs.",
     "facts": [
-     "P9",
-     "P7",
-     "P3"
+     "P2"
     ],
     "quotes": [
-     "BIP Inc. combines Brookfield Infrastructure Partners L.P. (\u201cBIP\u201d) and Brookfield Infrastructure Corporation (\u201cBIPC\u201d) into a single corporate entity."
+     "\u2022Risks relating to impact of alternative technologies on our business.",
+     "\u2022Risks relating to supply chain disruptions."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Ratio stated in P4 and risks in P2; framing it as a competitive constraint is inferred.",
+    "claim": "Leverage is a constraint: consolidated net debt to capitalization rose to 63% from 62% at the latest year end, with non-recourse borrowings higher after acquisitions.",
+    "facts": [
+     "P4",
+     "P2"
+    ],
+    "quotes": [
+     "Our non-recourse borrowings have increased due to recently completed acquisitions while our consolidated net debt to capitalization ratio has increased to 63% at December 31, 2025 (2024: 62%)."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2.",
+    "claim": "The company expects significant net proceeds from asset sales but gives no assurance they will be completed on time or at all.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Although we expect to generate significant net proceeds from asset sales in the next 12 to 18 months, we can provide no assurance that those sales will be completed on the anticipated time frame, or at all."
     ],
     "support": "supported"
    }
   ],
   "financial_health": [
    {
-    "basis": "Stated in the 20-F balance sheet; the comparison is my reading of the printed totals.",
-    "claim": "Liquidity is adequate on cash but thin on working capital. Cash and cash equivalents rose to 3,201 from 2,071 (table in millions). Current liabilities of 15,260 exceed current assets of 11,978, and the prior year also had current liabilities (10,903) above current assets (9,607).",
+    "basis": "Stated in the interim balance sheet.",
+    "claim": "Cash and cash equivalents were $2,672 at the latest interim balance sheet date, down from $3,201 at the prior year-end (table in millions).",
     "facts": [
-     "F1"
+     "P5"
     ],
-    "quotes": [],
+    "quotes": [
+     "Cash and cash equivalents | 7 | $2,672 | $3,201"
+    ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 20-F capital management note.",
-    "claim": "Leverage is high and rose slightly. The consolidated net debt to capitalization ratio was 63% against 62% a year earlier, and management attributes the rise in non-recourse borrowings to recent acquisitions.",
+    "basis": "Inferred by comparing two balance sheet lines.",
+    "claim": "Current liabilities of 12,289 exceeded current assets of 9,613 at the latest interim date (table in millions).",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Current liabilities | 12,289 | 15,260",
+     "Current assets | 9,613 | 11,978"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item.",
+    "claim": "Consolidated net debt to capitalization rose to 63% at the last year-end from 62% a year earlier, which the filing links to higher non-recourse borrowings from acquisitions.",
     "facts": [
      "P4"
     ],
@@ -623,36 +715,88 @@
     "support": "supported"
    },
    {
-    "basis": "Figures are stated in the balance sheet; the ring-fencing reading is inferred from the 'non-recourse' label.",
-    "claim": "Most debt is asset-level non-recourse borrowing, not corporate debt. Non-current non-recourse borrowings were 53,538 (prior year 43,714) against non-current corporate borrowings of 4,212 (prior year 3,692) (table in millions). Total assets were 128,150.",
+    "basis": "Inferred from the balance sheet lines.",
+    "claim": "Debt is mostly non-recourse, with non-current non-recourse borrowings of 52,453 against non-current corporate borrowings of 4,254 (table in millions).",
     "facts": [
-     "F1"
+     "P5"
     ],
-    "quotes": [],
+    "quotes": [
+     "Non-recourse borrowings | 7,11 | 52,453 | 53,538",
+     "Corporate borrowings | 7,11 | 4,254 | 4,212"
+    ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the cash flow statement.",
-    "claim": "Operating cash generation is large and growing. Cash from operating activities was 5,971, up from 4,653 and 4,078 (table in millions), against net income of 2,532. Depreciation and amortization of 4,024 is the main non-cash add-back.",
+    "basis": "Stated in the interim operating results; the currency sign follows the table's US dollar basis.",
+    "claim": "Interest expense rose to $3,169 in the first nine months from $2,822 in the comparable period (table in millions).",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Interest expense | (1,049) | (1,014) | (3,169) | (2,822)"
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Stated in the annual cash flow statement.",
+    "claim": "Annual cash from operating activities grew over the last three fiscal years, from $4,078 to $4,653 and then $5,971 (table in millions).",
     "facts": [
      "F3"
     ],
-    "quotes": [],
+    "quotes": [
+     "Cash from operating activities | 5,971 | 4,653 | 4,078"
+    ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the MD&A; the quality assessment is inferred.",
-    "claim": "Reported net income of 2,532 is flattered by disposal gains and cut by mark-to-market losses. Other income was $1,112 million against an expense of $31 million a year earlier, and mark-to-market losses were $548 million. Interest expense was $3,868 million, up $481 million.",
+    "basis": "Stated in the interim cash flow statement.",
+    "claim": "Operating cash flow was essentially flat in the latest nine months at $3,925 against $3,927, and the latest quarter was lower at $1,539 against $1,870 (table in millions).",
     "facts": [
-     "F2",
+     "P5"
+    ],
+    "quotes": [
+     "Cash from operating activities | 1,539 | 1,870 | 3,925 | 3,927"
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Inferred from the cash flow reconciliation.",
+    "claim": "Operating cash flow far exceeded net income in the latest nine months, helped by a large non-cash depreciation and amortization add-back of 3,177, while working capital absorbed (511) (table in millions).",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Depreciation and amortization expense | 8,9,15 | 1,007 | 1,050 | 3,177 | 2,951",
+     "Changes in non-cash working capital, net | 135 | 63 | (511) | (585)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Gains are stated in the cited item; the effect on earnings quality is inferred.",
+    "claim": "Last year's net income included other income of $1,112, which the filing attributes in part to gains on asset sales, so part of those earnings came from disposals (table in millions).",
+    "facts": [
      "P3"
     ],
-    "quotes": [],
+    "quotes": [
+     "Other income in the current period benefited from gains recognized on the partial sales of our U.K. port operation and stabilized assets at our global intermodal logistics operation and our European hyperscale data center platform, in addition to the sale of our Mexican regulated natural gas transmission pipelines, U.S. gas pipeline and our Australian export terminal operation."
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Inferred by comparing two cash flow lines.",
+    "claim": "Purchases of long-lived assets of (4,673) exceeded operating cash flow of 3,925 in the latest nine months (table in millions).",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Purchase of long-lived assets | 8,9 | (1,269) | (2,105) | (4,673) | (3,995)",
+     "Cash from operating activities | 1,539 | 1,870 | 3,925 | 3,927"
+    ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the MD&A; FFO and AFFO are non-IFRS measures defined by the company.",
-    "claim": "On the company's own non-IFRS measures, distributions are covered but with less room than before. FFO was 2,627 and AFFO 1,964 against distributions of 1,743 (US$ millions). The AFFO payout ratio was 89%, against 88% and 82% in the two prior years, and the FFO payout ratio was 66%.",
+    "basis": "Ratios are stated; the margin remark is inferred from the AFFO definition.",
+    "claim": "The partnership's own non-IFRS measures showed distributions at 66% of FFO and 89% of AFFO last year, leaving a thinner margin after maintenance capital spending.",
     "facts": [
      "P3"
     ],
@@ -662,39 +806,209 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the cash flow statement; the funding interpretation is inferred.",
-    "claim": "Operating cash flow does not cover investment, so growth depends on outside funding. Cash used by investing was (12,661), including acquisitions of (10,032) and purchases of long-lived assets of (6,024), against operating cash flow of 5,971. Financing supplied 7,818, helped by 16,157 of non-recourse borrowings proceeds and 5,078 of capital from non-controlling interest (table in millions). Disposals of subsidiaries and assets held for sale returned 2,761.",
+    "basis": "Inferred from their classification as current liabilities.",
+    "claim": "Borrowings classified as current were 1,043 corporate and 3,314 non-recourse at the latest interim date (table in millions).",
     "facts": [
-     "F3"
+     "P5"
     ],
-    "quotes": [],
+    "quotes": [
+     "Corporate borrowings | 7,11 | 1,043 | 735",
+     "Non-recourse borrowings | 7,11 | 3,314 | 6,013"
+    ],
     "support": "supported"
    },
    {
-    "basis": "Stated balances; the partial coverage is my comparison of printed figures. The maturity ladder beyond one year is not in the excerpts.",
-    "claim": "Near-term debt falls due in sizable amounts. Current non-recourse borrowings were 6,013 (prior year 2,838) and current corporate borrowings 735 (prior year 850) (table in millions). Cash of 3,201 covers only part of these amounts.",
+    "basis": "Flows are stated; the rollover reading is inferred.",
+    "claim": "Debt has been actively rolled over, with non-recourse borrowing proceeds of 12,473 against repayments of (11,386) in the latest nine months (table in millions).",
     "facts": [
-     "F1"
+     "P5"
     ],
-    "quotes": [],
+    "quotes": [
+     "Proceeds from non-recourse borrowings | 11 | 4,419 | 6,285 | 12,473 | 11,151",
+     "Repayment of non-recourse borrowings | 11 | (5,250) | (1,967) | (11,386) | (5,762)"
+    ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the cash flow statement and the Item 4 event table.",
-    "claim": "Debt refinancing has been done in the markets. In the year the company drew 16,157 of non-recourse borrowings and repaid 8,230, and drew 2,539 on the corporate credit facility and repaid 2,839 (table in millions). Alberta Finco issued C$700 million of medium-term notes in September 2025.",
+    "basis": "Stated in the interim cash flow statement; its role as funding is inferred.",
+    "claim": "Asset sales are a funding source, with disposals of subsidiaries bringing in 2,388 in the latest nine months (table in millions).",
     "facts": [
-     "F3",
+     "P5"
+    ],
+    "quotes": [
+     "Disposal of subsidiaries, net of cash disposed | 5 | 244 | 1,719 | 2,388 | 2,150"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item.",
+    "claim": "At the annual report date the partnership expected significant further asset sale proceeds within 12 to 18 months but gave no assurance the sales would be completed.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Although we expect to generate significant net proceeds from asset sales in the next 12 to 18 months, we can provide no assurance that those sales will be completed on the anticipated time frame, or at all."
+    ],
+    "support": "supported"
+   }
+  ],
+  "growth_thesis": [
+   {
+    "basis": "Stated in P5.",
+    "claim": "Driver: organic growth lifted quarterly FFO to $717 (table in millions) from $654, with inflation increases, asset utilization and commissioned backlog projects cited as support.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "The increase reflects strong organic growth at the high end of our target range, supported by inflationary increases, strong asset utilization and the commissioning of approximately $1.4 billion of capital projects from our backlog."
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Inferred from the drivers named in P5; P3 cites similar factors for the distribution increase.",
+    "claim": "Condition: for organic growth to continue, inflation-linked price increases and high asset utilization need to persist, and backlog projects need to keep entering service.",
+    "facts": [
+     "P5",
+     "P3"
+    ],
+    "quotes": [
+     "This increase reflects the forecasted contribution from our recently commissioned capital projects, continued levels of elevated inflation as well as the expected cash yield on acquisitions that we closed in the past year."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5.",
+    "claim": "Driver: utilities benefited from inflation indexation and approximately $600 million of capital commissioned into the rate base over twelve months.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Results benefited from inflation indexation and approximately $600 million of capital commissioned into the rate base over the last twelve months."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Mechanism stated in P5; the condition is inferred from it and the P2 risk list.",
+    "claim": "Condition: utilities growth needs continued investment in the rate base and adequate regulated returns; total capital to be commissioned was $1,412 (table in millions).",
+    "facts": [
+     "P5",
+     "P2"
+    ],
+    "quotes": [
+     "Our rate base increases with capital that we invest to upgrade and expand our systems.",
+     "The return that we earn is typically determined by a regulator for prescribed periods of time."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5.",
+    "claim": "Driver: the data segment grew by commissioning additional data center megawatts and from a foundry joint venture in Arizona, with FFO of $172 (table in millions) against $138.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Results benefited from strong organic growth, driven by the commissioning of additional megawatts across our global data center platform and incremental contribution from our recently constructed foundry joint venture in Arizona."
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Inferred from the P5 backlog roll-forward.",
+    "claim": "Condition: data growth needs the project pipeline to be delivered and replenished, as total capital to be commissioned was $3,640 (table in millions) against $7,123 in the year-end column.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "The majority of these services and access to infrastructure are contracted on a medium to long-term basis (up to over 25 years) with inflation escalation mechanisms, leading to predictable recurring revenues and cash flows."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5.",
+    "claim": "Driver: transport benefited from port volumes, toll road volumes and tariffs, and the acquired North American railcar leasing platform.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Results benefited from strong base business performance, driven by volume strength at our port operations in addition to increased volumes and tariffs at our toll roads ."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the stated profit basis of the segment.",
+    "claim": "Condition: transport growth needs port and toll road volumes and achievable tariffs to hold.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Profitability is based on the volume and price achieved for the provision of access and associated services."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5; P1 records the pipeline acquisition.",
+    "claim": "Driver: midstream benefited from higher utilization, higher market-sensitive revenues driven by elevated commodity prices, and a full quarter of the U.S. refined products pipeline system.",
+    "facts": [
+     "P5",
      "P1"
     ],
-    "quotes": [],
+    "quotes": [
+     "Results benefited from higher utilization rates and higher market sensitive revenues across the segment, driven by elevated commodity prices."
+    ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the risk factors and the balance sheet.",
-    "claim": "Asset sales are a second source for meeting obligations, but the company says they are not assured. Management expects significant net proceeds from sales in the next 12 to 18 months. Assets held for sale were 2,346 and the related liabilities 1,289 (table in millions).",
+    "basis": "Inferred from the P5 commentary and the P2 risk factor.",
+    "claim": "Condition: the midstream gain needs commodity demand, commodity prices and utilization to stay supportive.",
+    "facts": [
+     "P5",
+     "P2"
+    ],
+    "quotes": [
+     "Some of our operations depend on continued strong demand for commodities, such as natural gas or minerals, for their financial performance."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5 and P1.",
+    "claim": "Driver: acquisitions, including the refined products pipeline, the U.S. bulk fiber network and the railcar leasing platform, added revenue, with nine-month revenues of $19,339 (table in millions) against $16,796.",
+    "facts": [
+     "P5",
+     "P1"
+    ],
+    "quotes": [
+     "Revenues from our midstream segment increased by $2,242 million primarily driven by the acquisition of our U.S. refined products pipeline system operation and stronger performance at our Canadian diversified midstream operation."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated as a dependency and risk in P2.",
+    "claim": "Condition: acquisition-led growth needs Brookfield to keep identifying suitable targets and the acquired businesses to perform as expected.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Our acquisition strategy is dependent to a significant extent on the ability of Brookfield to identify acquisition opportunities that are suitable for us."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Management statement in P5; the returns are not quantified in the evidence.",
+    "claim": "Driver: capital recycling, in which management says new investments generate returns above the yield lost from asset sales.",
+    "facts": [
+     "P5",
+     "P3"
+    ],
+    "quotes": [
+     "Results also benefited from the strong cash contribution from new investments, which continue to generate returns above the lost yield from asset sales"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Completion risk stated in P2; the return condition is inferred from P5.",
+    "claim": "Condition: recycling needs asset sales to complete on acceptable terms and timing, and reinvestment returns to stay above the yield given up.",
     "facts": [
      "P2",
-     "F1"
+     "P5"
     ],
     "quotes": [
      "Although we expect to generate significant net proceeds from asset sales in the next 12 to 18 months, we can provide no assurance that those sales will be completed on the anticipated time frame, or at all."
@@ -702,123 +1016,34 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the Item 4 event table and the 6-K releases; the funding role is inferred.",
-    "claim": "Equity-side funding options exist. BIPC launched an at-the-market program for up to $400 million of exchangeable shares in November 2025. After the corporate simplification closed, BIP Inc. holds a normal course issuer bid to repurchase shares.",
+    "basis": "Inferred from the borrowing flows in P5 and the risk in P2; leverage figure stated in P4.",
+    "claim": "Condition: funding growth needs continued access to debt and equity, including non-recourse borrowing and partner capital, while nine-month interest expense rose to $3,169 (table in millions) from $2,822.",
     "facts": [
-     "P1",
-     "P9",
-     "P8"
-    ],
-    "quotes": [],
-    "support": "supported"
-   }
-  ],
-  "growth_thesis": [
-   {
-    "basis": "Stated in the MD&A (P3). The conditions are inferred from the stated drivers.",
-    "claim": "Organic growth of 8% is a driver, from annual rate increases, volume growth and newly commissioned capital. Utilities revenue rose $760 million on inflation indexation and capital commissioned into rate base. For it to continue, indexation and rate-base additions must keep flowing and volumes must hold.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Organic growth was 8% capturing annual rate increases, volume growth across the majority of our critical infrastructure networks, and earnings associated with capital commissioned over the last 12 months"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Figures are stated in F3, P1 and P3. The causal link to revenue growth is partly stated in P3. The continuation conditions come from P2.",
-    "claim": "Acquisitions are a driver. Cash used to acquire subsidiaries was $10,032 (table in millions), against $2,523 (table in millions) the year before. Colonial (about $900 million) and Hotwire (about $800 million) closed in the year. Revenues reached $23,100 million, up $2,061 million. For this to continue, Brookfield must keep identifying and allocating deals, the deals must integrate and earn their expected returns, and equity and debt capital must stay available.",
-    "facts": [
-     "F3",
-     "P1",
-     "P3",
-     "P2"
-    ],
-    "quotes": [
-     "A key part of Brookfield Infrastructure\u2019s strategy involves seeking acquisition opportunities upon Brookfield\u2019s recommendation and allocation of opportunities to us."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P3. The continuation condition is inferred.",
-    "claim": "Data segment growth is a driver. Data revenues rose $1,036 million, from an Indian telecom tower acquisition, a U.S. bulk fiber network acquisition and organic growth across the data center platform. For it to continue, further acquisitions or organic expansion must be funded and delivered, and demand for data infrastructure must persist.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Revenues from our data segment increased by $1,036 million, predominately due to our acquisition of an Indian telecom tower operation in September 2024, our current year acquisition of a U.S. bulk fiber network, and organic growth across our data center platform."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "The strategy is stated in P1. The figures are stated in F3 and P3. That gains are one-off is inferred.",
-    "claim": "Capital recycling is a driver. Disposals of subsidiaries and assets held for sale brought in $2,761 (table in millions), and other income was $1,112 million, helped by gains on partial sales. For it to continue, sales must close on schedule and the proceeds must be reinvested at higher returns.",
-    "facts": [
-     "F3",
-     "P3",
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "As the businesses mature and cash flows have been de-risked, we seek to recycle capital and re-invest in assets that are expected to generate higher returns."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Figures are stated in F3, P3 and P4. The condition is inferred from them and from the risk summary in P2.",
-    "claim": "Leverage-funded expansion is a condition. Proceeds from non-recourse borrowings were $16,157 (table in millions) against repayments of $8,230 (table in millions). Interest expense was $3,868 million, up $481 million. Net debt to capitalization rose to 63% from 62%. Growth must be matched by continued access to debt markets and by interest costs staying serviceable.",
-    "facts": [
-     "F3",
-     "P3",
+     "P5",
+     "P2",
      "P4"
     ],
     "quotes": [
-     "our consolidated net debt to capitalization ratio has increased to 63% at December 31, 2025 (2024: 62%)."
+     "Risks relating to access to debt or equity markets, our ability to access credit markets and changes in our credit ratings."
     ],
-    "support": "supported"
+    "support": "number_not_found"
    },
    {
-    "basis": "Figures are stated in F1 and F3. The strategy is stated in P1. The condition is inferred.",
-    "claim": "Co-investor capital is a condition for growth. Capital provided by non-controlling interest was an inflow of $5,078 (table in millions), against an outflow of $(1,724) (table in millions) the year before. Interest of others in operating subsidiaries rose to $26,086 (table in millions). For growth to continue, institutional partners must keep co-investing in Brookfield-sponsored deals.",
+    "basis": "Effect stated in P5; the condition is inferred.",
+    "claim": "Driver: foreign exchange added $220 million to nine-month revenues, and continuing this would need operating currencies to keep strengthening against the U.S. dollar.",
     "facts": [
-     "F3",
-     "F1",
-     "P1"
+     "P5"
     ],
     "quotes": [
-     "An integral part of our strategy is to participate along with institutional investors in Brookfield-sponsored infrastructure funds that target acquisitions that suit our profile."
+     "Foreign exchange increased our U.S. dollar revenues by $220 million across our segments, as the average exchange rate of the majority of the currencies in which we operate increased relative to the prior year."
     ],
     "support": "supported"
-   },
-   {
-    "basis": "Figures are stated in F3. The backlog and risks are stated in P2. The link to organic growth is inferred.",
-    "claim": "Internally funded capital projects are a driver. Purchases of long lived assets were $6,024 (table in millions), against $4,975 (table in millions) the year before. Cash from operating activities was $5,971 (table in millions). For this to continue, projects must be completed on time and within budget, and the committed backlog must convert into earning assets.",
-    "facts": [
-     "F3",
-     "P2"
-    ],
-    "quotes": [
-     "We currently have a significant amount of committed backlog."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P3 and P1. The conditions are inferred from the stated payout policy.",
-    "claim": "Growth in funds from operations (FFO) supports distribution growth. FFO was $2,627 (table in US$ millions), against $2,468 (table in US$ millions) the year before. The board approved a 6% increase in the quarterly distribution to $0.455 per unit, and the stated target is 5% to 9% a year. For this to continue, FFO per unit must keep growing and the payout must stay within the 60-70% target.",
-    "facts": [
-     "P3",
-     "P1"
-    ],
-    "quotes": [
-     "We target 5% to 9% annual distribution increase in light of the per unit growth we foresee in our operations."
-    ],
-    "support": "number_not_listed"
    }
   ],
   "material_events": [
    {
-    "basis": "stated in the company's Nov. 19, 2026 news release (P9), filed on a 6-K and effective Nov. 20, 2026; the amendment is described in P7.",
-    "claim": "Brookfield Infrastructure completed its corporate simplification. The new Brookfield Infrastructure Partners Inc. combines the partnership (BIP) and Brookfield Infrastructure Corporation (BIPC) into one corporation. Existing BIP and BIPC holders received BIP Inc. class A subordinate voting shares one-for-one. The shares were expected to trade under \"BIP\" on the NYSE and TSX from the next trading date stated in the release.",
+    "basis": "stated in the cited items",
+    "claim": "The corporate simplification was completed, combining Brookfield Infrastructure Partners L.P. and Brookfield Infrastructure Corporation into Brookfield Infrastructure Partners Inc., with securityholders receiving class A shares on a one-for-one basis.",
     "facts": [
      "P9",
      "P7"
@@ -827,15 +1052,333 @@
      "BIP Inc. combines Brookfield Infrastructure Partners L.P. (\u201cBIP\u201d) and Brookfield Infrastructure Corporation (\u201cBIPC\u201d) into a single corporate entity."
     ],
     "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item; the payment date falls after the decision time",
+    "claim": "The board of BIP Inc. declared a quarterly dividend of US$0.455 per class A share.",
+    "facts": [
+     "P9"
+    ],
+    "quotes": [
+     "The Board of Directors of BIP Inc. declared a quarterly dividend on the BIP Inc. Class A Shares in the amount of US$0.455 per Class A Share, payable on December 31, 2026 to shareholders of record as at the close of business on November 30, 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "BIP Inc. announced that the TSX accepted its notice to renew a normal course issuer bid allowing repurchase of up to 58,055,072 shares.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "Under BIP Inc.\u2019s normal course issuer bid, the Board of Directors of BIP Inc. authorized it to repurchase up to 10% of the total public float of the Shares, or up to 58,055,072 Shares."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "The board of the General Partner approved a 6% increase in the quarterly distribution to $0.455 per unit.",
+    "facts": [
+     "P1",
+     "P3"
+    ],
+    "quotes": [
+     "On January 29, 2026, the board of directors of our General Partner approved a 6% increase in our quarterly distribution to $0.455 per unit (or $1.82 per unit annualized)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Brookfield Infrastructure completed the acquisition of Colonial Enterprises, a U.S. refined products pipeline system, for approximately $900 million.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "On July 31, 2025, Brookfield Infrastructure completed the acquisition of Colonial Enterprises Inc (\u201cColonial\u201d), the largest refined products pipeline system in the U.S., for total consideration of approximately $900 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Brookfield Infrastructure completed the acquisition of Hotwire Communications for approximately $800 million.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "On September 3, 2025, Brookfield Infrastructure completed the acquisition of Hotwire Communications (\u201cHotwire\u201d)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Brookfield Infrastructure sold its remaining 25% interest in its U.S. gas pipeline for net proceeds of approximately $400 million.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "On May 9, 2025, Brookfield Infrastructure completed the sale of the remaining 25% interest in its U.S. gas pipeline for net proceeds of approximately $400 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Brookfield Infrastructure sold its remaining 26% interest in its Australian export terminal operation for net proceeds of approximately $350 million.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "On September 12, 2025, Brookfield Infrastructure completed the sale of the remaining 26% interest in its Australian export terminal operation for net proceeds of approximately $350 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Brookfield Infrastructure sold its 33.5% interest in its Australian container terminal operation for net proceeds of approximately $495 million.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "On September 24, 2025, Brookfield Infrastructure completed the sale of its 33.5% interest in its Australian container terminal operation for net proceeds of approximately $495 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Brookfield Infrastructure sold a 34% interest in its U.K. port operation for net proceeds of approximately $380 million.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "On October 1, 2025, Brookfield Infrastructure sold a 34% interest in its U.K port operation for net proceeds of approximately $380 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Brookfield Infrastructure acquired a North American railcar leasing platform, which now contributes to transport results.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "FFO includes contribution from the acquisition of our North American railcar leasing platform"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Brookfield Infrastructure acquired a New Zealand energy infrastructure platform and a South Korean industrial gas business.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Results included contribution from the acquisitions of our New Zealand energy infrastructure platform and South Korean industrial gas business"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Brookfield Infrastructure sold the largest of four concessions within its Brazilian electricity transmission operation.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "including the sale of the largest of four concessions within our Brazilian electricity transmission operation"
+    ],
+    "support": "supported"
    }
   ],
   "risks": [
    {
-    "basis": "Ratio and interest expense are stated in the cited items. The refinancing mechanism is inferred from the leverage risk factor listed in P2.",
-    "claim": "Leverage is rising: consolidated net debt to capitalization reached 63% at year-end 2025 (62% a year earlier), and interest expense rose by $481 million in 2025, so debt service takes a growing share of operating cash flow.",
+    "basis": "The ratio is stated in P4 and market access risk in P2; the link between them is inferred.",
+    "claim": "Consolidated net debt to capitalization rose to 63% from 62% at year-end 2025, with non-recourse borrowings up after acquisitions.",
     "facts": [
      "P4",
+     "P2"
+    ],
+    "quotes": [
+     "Our non-recourse borrowings have increased due to recently completed acquisitions while our consolidated net debt to capitalization ratio has increased to 63% at December 31, 2025 (2024: 62%).",
+     "\u2022Risks relating to access to debt or equity markets, our ability to access credit markets and changes in our credit ratings."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Balances are stated; the funding reliance is inferred.",
+    "claim": "At September 30, 2026, current liabilities of $12,289 exceeded current assets of $9,613 (table in US$ millions).",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Current liabilities | 12,289 | 15,260",
+     "Current assets | 9,613 | 11,978"
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Figures are stated; the effect and the explanation are inferred.",
+    "claim": "Interest expense was $3,169 for the first nine months of 2026 against $2,822 a year earlier (table in US$ millions).",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Interest expense | (1,049) | (1,014) | (3,169) | (2,822)"
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Figures are stated; the thesis implication is inferred.",
+    "claim": "Third-quarter net income fell to $302 from $750, and limited partners recorded a loss of $(11) (table in US$ millions).",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Net income | $302 | $750 | $939 | $1,528"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Ratios are stated; the sustainability concern is inferred.",
+    "claim": "Distributions were 89% of AFFO in 2025, up from 88% and 82% in the two prior years, leaving a narrowing margin on that measure.",
+    "facts": [
      "P3"
+    ],
+    "quotes": [
+     "AFFO payout ratio(4) | 89% | 88% | 82%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The risk is stated in P2; the funding effect is inferred.",
+    "claim": "Planned asset sales may not complete on the expected timetable or at all.",
+    "facts": [
+     "P2",
+     "P5"
+    ],
+    "quotes": [
+     "Although we expect to generate significant net proceeds from asset sales in the next 12 to 18 months, we can provide no assurance that those sales will be completed on the anticipated time frame, or at all."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated as a risk factor in P2.",
+    "claim": "Acquisitions that return less than anticipated could keep distribution growth below stated goals.",
+    "facts": [
+     "P2",
+     "P5"
+    ],
+    "quotes": [
+     "In addition, if returns are lower than anticipated from acquisitions, we may not be able to achieve growth in our distributions in line with our stated goals and the market value of our units may decline."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the risk factors in P2; the mitigant is stated in P5.",
+    "claim": "A sustained fall in demand or price for key commodities could lead to termination, suspension or default under key contracts at commodity-linked operations.",
+    "facts": [
+     "P2",
+     "P5"
+    ],
+    "quotes": [
+     "Some of our operations are critically linked to the transport or production of key commodities."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The risk is stated in P2; the rate-setting mechanism and diversification are described in P5.",
+    "claim": "Adverse economic regulation, nationalization or new taxes in countries of operation could harm the business.",
+    "facts": [
+     "P2",
+     "P5"
+    ],
+    "quotes": [
+     "\u2022Risks relating to economic regulation and adverse regulatory decisions in the countries we operate, including nationalization or the imposition of new taxes."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Dependence and the fee are stated; the incentive concern is inferred.",
+    "claim": "The business depends on Brookfield as service provider, with stated conflicts of interest and a management fee tied to market value plus preferred units and net recourse debt.",
+    "facts": [
+     "P2",
+     "P5"
+    ],
+    "quotes": [
+     "\u2022Risks relating to our dependence on Brookfield and the Service Providers, and conflicts of interests therewith.",
+     "Pursuant to our Master Services Agreement, we pay Brookfield an annual base management fee equal to 1.25% of the combined market value of our partnership and BIPC plus preferred units outstanding and net recourse debt."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The risk is stated in P2; the translation effect is described in P3 and P5.",
+    "claim": "Operations across several regions expose US dollar results to foreign currency movements.",
+    "facts": [
+     "P2",
+     "P3",
+     "P5"
+    ],
+    "quotes": [
+     "\u2022Risks relating to foreign currency."
+    ],
+    "support": "supported"
+   }
+  ],
+  "thesis_change": [
+   {
+    "basis": "Stated in P3; no item became effective after the earlier analysis time.",
+    "claim": "No newer item alters the point that organic growth of 8% and a $760 million rise in utilities revenue were driven partly by rate increases or indexation and commissioned capital.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Revenues from our utilities segment increased by $760 million primarily driven by inflation indexation and capital commissioned into rate base across the segment."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Revenue figures are stated in P3; the link to acquisitions is inferred from F3, P1 and P3, and the conditions from P2.",
+    "claim": "No newer item alters the point that acquisitions drove growth, with revenues of $23,100 million, up $2,061 million.",
+    "facts": [
+     "F3",
+     "P1",
+     "P3",
+     "P2"
+    ],
+    "quotes": [
+     "Revenues for the year ended December 31, 2025 were $23,100 million, which represents an increase of $2,061 million compared to the year ended December 31, 2024."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3; the conditions for continuation are inferred.",
+    "claim": "No newer item alters the point that data revenues rose $1,036 million on acquisitions and organic growth.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Revenues from our data segment increased by $1,036 million, predominately due to our acquisition of an Indian telecom tower operation in September 2024, our current year acquisition of a U.S. bulk fiber network, and organic growth across our data center platform."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated in F3 and P3; reinvestment at higher returns is an aim stated in P1, not a shown result.",
+    "claim": "No newer item alters the point that capital recycling is a driver, with disposals of 2,761 (table in millions) and other income of $1,112 million.",
+    "facts": [
+     "F3",
+     "P3",
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "Disposal of subsidiaries and assets held for sale, net of cash disposed | 2,761 | 77 | 602"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P4; the condition on debt market access is inferred from F3 and P3.",
+    "claim": "No newer item alters the point that expansion relies on borrowing, with net debt to capitalization at 63% against 62%.",
+    "facts": [
+     "F3",
+     "P3",
+     "P4"
     ],
     "quotes": [
      "Our non-recourse borrowings have increased due to recently completed acquisitions while our consolidated net debt to capitalization ratio has increased to 63% at December 31, 2025 (2024: 62%)."
@@ -843,20 +1386,58 @@
     "support": "supported"
    },
    {
-    "basis": "Figures are from the cash flow statement. The dependence on external funding is inferred from the gap between operating and investing flows.",
-    "claim": "Operating cash flow of 5,971 (table in millions) did not cover investing outflows of 12,661 (table in millions) in 2025. The gap was bridged by financing inflows of 7,818 (table in millions), so growth depends on continued access to debt and outside capital.",
+    "basis": "The inflow is stated in F3 and the co-investment strategy in P1; the dependence is inferred.",
+    "claim": "No newer item alters the point that growth relies on co-investor capital, with a non-controlling interest inflow of 5,078 (table in millions).",
+    "facts": [
+     "F3",
+     "F1",
+     "P1"
+    ],
+    "quotes": [
+     "Capital provided by (to) non-controlling interest | 5,078 | (1,724) | 8,195"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated in F3; the role as a driver and its conditions are inferred.",
+    "claim": "No newer item alters the point that capital projects are a driver, with purchases of long lived assets of 6,024 (table in millions) against 4,975.",
     "facts": [
      "F3",
      "P2"
     ],
     "quotes": [
-     "Risks relating to access to debt or equity markets, our ability to access credit markets and changes in our credit ratings."
+     "Purchase of long lived assets | (6,024) | (4,975) | (2,487)"
     ],
     "support": "supported"
    },
    {
-    "basis": "Ratios are stated in the MD&A table. The mechanism is inferred.",
-    "claim": "The AFFO payout ratio has risen from 82% in 2023 to 88% in 2024 and 89% in 2025, leaving a thin retained cushion while the quarterly distribution was raised 6% to $0.455 per unit.",
+    "basis": "Leverage and interest are stated in P4 and P3; the comparison with operating cash flow is inferred from F3 and P3.",
+    "claim": "No newer item alters the evidence that leverage rose, with net debt to capitalization at 63% and interest expense up $481 million.",
+    "facts": [
+     "P4",
+     "P3",
+     "F3"
+    ],
+    "quotes": [
+     "Interest expense for the year ended December 31, 2025 was $3,868 million, an increase of $481 million compared to the same period in 2024."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated in F3; the dependence on outside capital is inferred.",
+    "claim": "No newer item alters the point that operating cash flow of 5,971 did not cover investing outflows of 12,661, while financing brought in 7,818 (table in millions).",
+    "facts": [
+     "F3",
+     "P2"
+    ],
+    "quotes": [
+     "Cash used by investing activities | (12,661) | (6,901) | (12,990)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Ratios and the increase are stated in P3; the thin cushion is inferred.",
+    "claim": "No newer item alters the point that the AFFO payout ratio rose from 82% to 88% and then 89% while the quarterly distribution was raised 6% to $0.455 per unit.",
     "facts": [
      "P3"
     ],
@@ -866,8 +1447,8 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the risk factor. The counter uses the cash flow statement and the transaction history in P1.",
-    "claim": "Management expects significant net proceeds from asset sales over the next 12 to 18 months but gives no assurance they will complete on time or at all. The capital-recycling plan and its funding could slip.",
+    "basis": "Stated in P2.",
+    "claim": "No newer item alters the point that asset sales expected over 12 to 18 months carry no assurance of completion.",
     "facts": [
      "P2"
     ],
@@ -877,8 +1458,8 @@
     "support": "supported"
    },
    {
-    "basis": "Other income and the gain drivers are stated in the MD&A. The run-rate implication is inferred.",
-    "claim": "2025 net income of $2,532 million was boosted by gains: other income was $1,112 million versus an expense of $31 million in 2024. Reported earnings may therefore overstate the recurring run-rate.",
+    "basis": "Figures are stated in P3; the effect on the recurring run-rate is inferred.",
+    "claim": "No newer item alters the point that net income of $2,532 million was helped by other income of $1,112 million, against an expense of $31 million a year earlier.",
     "facts": [
      "P3",
      "F2"
@@ -889,102 +1470,126 @@
     "support": "supported"
    },
    {
-    "basis": "Balances and cash flows are from the statements. The impairment mechanism is inferred from the risk factor text.",
-    "claim": "Acquisition-driven growth leaves large goodwill (19,210, up from 14,101, table in millions) after 10,032 (table in millions) of acquisitions in 2025. Underperformance or hidden liabilities in acquired businesses could cause write-downs or other charges.",
+    "basis": "Goodwill is stated in F1 and acquisition risk in P2; the possibility of write-downs is inferred.",
+    "claim": "No newer item alters the point that goodwill was 19,210, up from 14,101 (table in millions), with acquired businesses carrying risk of underperformance or hidden liabilities.",
     "facts": [
      "F1",
      "F3",
      "P2"
     ],
     "quotes": [
-     "The discovery of any material liabilities subsequent to an acquisition, as well as the failure of an acquisition to perform according to expectations, could have a material adverse effect on Brookfield Infrastructure\u2019s business, financial condition and results of operations."
+     "Goodwill | 19,210 | 14,101"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated as a general risk factor. The counter is from the MD&A.",
-    "claim": "Many operations are regulated or concession-based, so new or reinterpreted laws, permit non-renewal or regulatory restrictions could hit specific operating businesses.",
+    "basis": "Stated in the P2 risk summary.",
+    "claim": "No newer item alters the point that economic regulation and adverse regulatory decisions are a risk to operations.",
     "facts": [
      "P2"
     ],
     "quotes": [
-     "The risk that a governmental agency will repeal, amend, enact or promulgate a new law or regulation or that a governmental authority will issue a new interpretation of the law or regulations, could affect our operating entities substantially."
+     "Risks relating to economic regulation and adverse regulatory decisions in the countries we operate, including nationalization or the imposition of new taxes."
     ],
     "support": "supported"
    },
    {
-    "basis": "Fee terms and risk bullets are stated in the cited items. The conflict mechanism is from the risk summary.",
-    "claim": "The business depends on Brookfield and a Master Services Agreement it cannot terminate. The base management fee is 1.25% of market value plus preferred units and net recourse debt, so fees grow with market value rather than performance.",
+    "basis": "Stated in P2 and P3; that fees do not track performance is inferred from the fee base.",
+    "claim": "No newer item alters the point of dependence on Brookfield under an agreement the partnership cannot terminate, with a base fee of 1.25% on a market-value-based measure.",
     "facts": [
      "P2",
      "P3"
     ],
     "quotes": [
-     "Risks relating to our inability to terminate our Master Services Agreement."
+     "Risks relating to our inability to terminate our Master Services Agreement.",
+     "This line item primarily consists of the annual base management fee that is paid to Brookfield, which is equal to 1.25% of our partnership\u2019s market value plus preferred units outstanding and net recourse debt."
     ],
     "support": "supported"
-   },
+   }
+  ],
+  "unresolved_questions": [
    {
-    "basis": "Transaction facts are stated in the 6-K releases. The effect on comparability is inferred.",
-    "claim": "A corporate simplification closed on November 19, 2026, merging the partnership and BIPC into BIP Inc. and exchanging units one-for-one for Class A shares. The structural change means the 2025 annual financials describe a pre-merger entity, and the evidence does not show how the new structure affects the earnings base.",
+    "basis": "Inferred from comparing the screener row with the share count in the issuer bid release; the screener does not state how it calculates market value.",
+    "claim": "What share count underlies the screener market value of 57360324558 at a price of 50.94, given that 789,480,066 Class A Shares were reported outstanding and the two do not reconcile on their face?",
     "facts": [
-     "P9",
-     "P7",
+     "S0",
      "P8"
     ],
     "quotes": [
-     "BIP Inc. combines Brookfield Infrastructure Partners L.P. (\u201cBIP\u201d) and Brookfield Infrastructure Corporation (\u201cBIPC\u201d) into a single corporate entity."
-    ],
-    "support": "number_not_listed"
-   }
-  ],
-  "thesis_change": [],
-  "unresolved_questions": [
-   {
-    "basis": "stated in the cited items: the interim report exists but its figures are not reproduced. The screener packet also lists no 10-Q or 8-K Item 2.02 release.",
-    "claim": "How did operations, FFO, AFFO and leverage develop during 2026, and what financial statements does the combined BIP Inc. report after the corporate simplification? The packet holds only the 6-K/A cover note, not the interim report's content.",
-    "facts": [
-     "P5",
-     "P9"
-    ],
-    "quotes": [
-     "Brookfield Infrastructure Partners L.P.\u2019s interim report for the quarter ended September 30, 2026",
-     "BIP Inc. combines Brookfield Infrastructure Partners L.P. (\u201cBIP\u201d) and Brookfield Infrastructure Corporation (\u201cBIPC\u201d) into a single corporate entity."
+     "marketCap: 57360324558",
+     "At the close of business on November 23, 2026, there were 789,480,066 Shares issued and outstanding and 580,550,723 Shares in the public float as calculated using the System for Electronic Disclosure by Insiders."
     ],
     "support": "supported"
    },
    {
-    "basis": "inferred from the 20-F payout table and the dividend announcement; no 2026 data in the packet",
-    "claim": "Can the AFFO payout ratio, which rose from 82% in 2023 to 89% in 2025, stay sustainable alongside the stated 5% to 9% annual distribution increase target and the US$0.455 quarterly dividend declared for the new Class A Shares? The packet does not show 2026 FFO or AFFO.",
+    "basis": "Inferred: the latest interim statements in the evidence predate completion and are presented on a partnership basis.",
+    "claim": "How will the corporate simplification change the presentation of equity, non-controlling interests and per-share earnings compared with the partnership's statements?",
+    "facts": [
+     "P9",
+     "P7",
+     "P5"
+    ],
+    "quotes": [
+     "The court-approved plan of arrangement became effective today and existing securityholders of BIP and BIPC received class A subordinate voting shares (\u201cClass A Shares\u201d) of BIP Inc. on a one-for one basis."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The old fee basis is stated; its treatment after the arrangement does not appear in the visible evidence.",
+    "claim": "How is Brookfield's base management fee, previously 1.25% of the combined market value of the partnership and BIPC plus preferred units and net recourse debt, calculated and paid under the BIP Inc. structure?",
+    "facts": [
+     "P5",
+     "P7",
+     "P9"
+    ],
+    "quotes": [
+     "Pursuant to our Master Services Agreement, we pay Brookfield an annual base management fee equal to 1.25% of the combined market value of our partnership and BIPC plus preferred units outstanding and net recourse debt."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: the policy is stated for the partnership, and the visible BIP Inc. release does not restate it.",
+    "claim": "Do the partnership's 60-70% of FFO target payout ratio and distribution growth target carry over to BIP Inc.'s dividends?",
     "facts": [
      "P3",
      "P9"
     ],
     "quotes": [
-     "Our 2025 FFO and AFFO payout ratios finished within our targeted range at 66% and 89%, respectively.",
-     "in the amount of US$0.455 per Class A Share"
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "figures stated in the balance sheet and the liquidity note; maturity profile and refinancing outcomes are not in the packet",
-    "claim": "How will the current non-recourse borrowings, which rose to 6,013 from 2,838 (table in millions), be refinanced or repaid? Will the net debt to capitalization ratio of 63% rise further or fall as asset sales close?",
-    "facts": [
-     "F1",
-     "P4"
-    ],
-    "quotes": [
-     "our consolidated net debt to capitalization ratio has increased to 63% at December 31, 2025 (2024: 62%)"
+     "Our partnership has set its target payout ratio at 60-70% of FFO.",
+     "The Board of Directors of BIP Inc. declared a quarterly dividend on the BIP Inc. Class A Shares in the amount of US$0.455 per Class A Share, payable on December 31, 2026 to shareholders of record as at the close of business on November 30, 2026."
     ],
     "support": "supported"
    },
    {
-    "basis": "inferred from the risk factor and balance sheet; the Mantiqueira closing text is cut off in P1",
-    "claim": "Did the pending disposals close on the expected timeline and at what proceeds? Examples are the Brazilian transmission asset sale agreed in November 2025 and the assets classified as held for sale of 2,346 (table in millions).",
+    "basis": "Figures are stated in the interim report; the explanatory passages are largely omitted.",
+    "claim": "What specific items drove nine-month net income down to $939 from $1,528 (table in millions), including the total mark-to-market and other charge of (717)?",
     "facts": [
-     "F1",
-     "P1",
-     "P2"
+     "P5"
+    ],
+    "quotes": [
+     "Mark-to-market and other(3) | (717) | 342 | (8) | (383)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Balances are stated; the borrowings note is omitted from the evidence.",
+    "claim": "What are the maturity schedule, rates and covenant headroom of the non-recourse borrowings, shown at $3,314 current and $52,453 non-current (table in millions)?",
+    "facts": [
+     "P5",
+     "P4"
+    ],
+    "quotes": [
+     "Our non-recourse borrowings have increased due to recently completed acquisitions while our consolidated net debt to capitalization ratio has increased to 63% at December 31, 2025 (2024: 62%)."
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "The expectation is stated in the risk factors; the visible evidence gives no remaining proceeds target.",
+    "claim": "How much of the asset sale program that was expected to generate significant net proceeds over 12 to 18 months remains to be completed, and on what terms?",
+    "facts": [
+     "P2",
+     "P5",
+     "P1"
     ],
     "quotes": [
      "Although we expect to generate significant net proceeds from asset sales in the next 12 to 18 months, we can provide no assurance that those sales will be completed on the anticipated time frame, or at all."
@@ -992,64 +1597,38 @@
     "support": "supported"
    },
    {
-    "basis": "inferred; the screener row gives no share count and the two figures use unstated bases",
-    "claim": "What share count underlies the screener market capitalization of 54736662178 at a price of 48.61? The 6-K reports 789,480,066 Class A Shares outstanding, and the evidence does not reconcile the two.",
+    "basis": "Backlog figures are stated; project-level timing and returns are not visible.",
+    "claim": "What earnings will the data segment's commissioned capital produce, and when will the remaining $3,640 to be commissioned (table in millions), down from $7,123, enter service?",
     "facts": [
-     "S0",
-     "P8"
+     "P5"
     ],
     "quotes": [
-     "there were 789,480,066 Shares issued and outstanding"
+     "Total capital to be commissioned | $3,640 | $3,640 | $7,123"
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the exhibit that it was adopted; the substantive changes and the reason are omitted from the packet",
-    "claim": "What changed in the Amended and Restated Bye-Laws of Brookfield Infrastructure Partners Limited, which is the general partner of the partnership, and why were they adopted after the simplification closed? The packet shows only the table of contents and the adoption certificate.",
+    "basis": "The authorization is stated; no repurchases under the renewal are reported.",
+    "claim": "How much of the renewed authorization to repurchase up to 58,055,072 Class A Shares will BIP Inc. actually use?",
     "facts": [
-     "P6",
+     "P8",
      "P9"
     ],
     "quotes": [
-     "adopted by the Shareholder of the Company on December 17, 2026"
+     "Under BIP Inc.\u2019s normal course issuer bid, the Board of Directors of BIP Inc. authorized it to repurchase up to 10% of the total public float of the Shares, or up to 58,055,072 Shares."
     ],
     "support": "supported"
    },
    {
-    "basis": "inferred; the fee formula and ownership figure are stated for 2025, and the amended terms are cut off",
-    "claim": "Does the simplification change Brookfield's economic interest of approximately 26.5% on a fully-exchanged basis, or the base management fee of 1.25% of market value that sits in the $426 million of general and administrative expenses? The packet shows the LP agreement amendment only in part.",
+    "basis": "Adoption is stated; most of the bye-law text is omitted and no prior version is provided.",
+    "claim": "What substantive changes do the amended and restated bye-laws of Brookfield Infrastructure Partners Limited make, and what is that company's role after the simplification?",
     "facts": [
-     "P1",
-     "P3",
-     "P7",
-     "P9"
+     "P6"
     ],
     "quotes": [
-     "The Brookfield Holders\u2019 collective economic interest in our partnership is approximately 26.5% on a fully-exchanged basis.",
-     "which is equal to 1.25% of our partnership\u2019s market value plus preferred units outstanding and net recourse debt"
+     "The undersigned HEREBY CERTIFIES that the attached Amended and Restated Bye-Laws are a true copy of the Bye-Laws of Brookfield Infrastructure Partners Limited (Company) adopted by the Shareholder of the Company on December 17, 2026."
     ],
     "support": "supported"
-   },
-   {
-    "basis": "stated in the cash flow statement; the future funding mix is not stated",
-    "claim": "How much of the 2025 capital deployment relied on non-controlling interest capital and new borrowings rather than operating cash, and will that mix recur? Cash from operating activities of 5,971 (table in millions) compares with cash used by investing activities of (12,661) and capital provided by non-controlling interest of 5,078.",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "stated for 2025; the size of the revaluation share and its future path are not given in the excerpts",
-    "claim": "Will further revaluation of the non-controlling interests in the Indian telecom tower operation continue to drive mark-to-market losses? Capital of $1.8 billion from non-controlling shareholders there is classified as a liability, and the 2025 mark-to-market loss was 548.",
-    "facts": [
-     "F1",
-     "P3"
-    ],
-    "quotes": [
-     "current period losses also reflect the revaluation of non-controlling interests in our Indian telecom tower operation"
-    ],
-    "support": "number_not_listed"
    }
   ]
  },
