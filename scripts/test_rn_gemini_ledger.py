@@ -1,7 +1,8 @@
-"""rn_gemini: the interim Gemini paper book (operator decision 2026-10-13).
+"""rn_gemini: the interim Gemini paper book (operator decision 2026-10-13), stopped 2026-12-29: its history is kept, no run advances it
+(test_ai_book_ledger.py).
 
 Pins two things:
-  * its targets come from the Gemini overlay through the same gate as rn_depth;
+  * the gate of rn_depth, on verdicts of its kind;
   * the KIS target loader refuses to mirror it, so it can never reach a real account.
 
 No network, no files. Run: python scripts/test_rn_gemini_ledger.py
