@@ -3,26 +3,26 @@
  "analysis": "complete",
  "authority": "diagnostic: paper only, not investment advice",
  "based_on": {
-  "accepted": "2026-04-16T23:05:49.000Z",
-  "accepted_utc": "2026-04-17T03:05:49Z",
-  "accession": "0001104659-26-044493",
-  "decision_time": "2026-11-29T03:57:56Z",
-  "form": "20-F",
-  "period": "2025-12-31"
+  "accepted": "2026-11-13T23:39:57.000Z",
+  "accepted_utc": "2026-11-14T04:39:57Z",
+  "accession": "0000950103-26-017502",
+  "decision_time": "2026-12-29T03:30:45Z",
+  "form": "6-K",
+  "period": "2026-09-30"
  },
  "chance_above_price": null,
- "claims": 70,
- "claims_supported": 58,
- "date": "2026-11-29T03:57:56Z",
- "family": "operating",
+ "claims": 113,
+ "claims_supported": 103,
+ "date": "2026-12-29T03:30:45Z",
+ "family": "financial",
  "flags": [
-  "Banco de Bogot\u00e1's sale of its Panama subsidiary MFG to BAC was completed after regulatory authorizations were received. MFG is presented as a discontinued operation.",
-  "Banco de Bogot\u00e1 announced the acquisition of Ita\u00fa's retail banking operations in Colombia and Panama. The 20-F describes it as pending regulatory approval.",
-  "A press report says Gerardo Hern\u00e1ndez, a former financial superintendent who previously headed AV Villas, is the new president of Grupo Aval, replacing Mar\u00eda Lorena."
+  "The Board accepted the resignation of Mar\u00eda Lorena Guti\u00e9rrez Botero as President of Grupo Aval and appointed Gerardo Hern\u00e1ndez Correa to replace her with immediate effect.",
+  "The Board also appointed Jorge Casta\u00f1o Guti\u00e9rrez as Executive Vice President of Grupo Aval.",
+  "The sale of 99.57% of Multi Financial Group, the parent of Multibank, by a Banco de Bogot\u00e1 subsidiary to BAC International Corporation was completed."
  ],
  "in_code_book": false,
  "ke": null,
- "model": "claude-sonnet-5-5",
+ "model": "claude-sonnet-5-6",
  "news": [
   {
    "day": "2026-12-20",
@@ -62,38 +62,235 @@
    "why": "It is a distribution expansion that reinforces the group's leadership in consumer banking and its deposit funding base, neither of which changes the missing-history reason for no verdict."
   }
  ],
- "news_read": {
-  "evidence_file": "AVAL_20261129T035756Z.json",
-  "in_value": {
-   "inputs": [],
-   "runs": 2,
-   "runs_citing": 0,
-   "value_before": null
-  },
-  "rows": 1,
-  "rows_left_out": 0,
-  "text_from": [
-   "headline_and_snippet"
-  ],
-  "warnings": [
-   "27f2e7697f9b"
-  ]
- },
  "no_value_reason": "too little filed history (fewer than 3 fiscal years, or no revenue in SEC's company facts)",
  "pending_offer": null,
  "price_at_buy_chance": null,
  "qwen_book": null,
  "rate_band_verdicts": null,
- "release_truncated": [],
- "screener_commit": "3ebbc76b4d9fe42482cdca2ea6cf41b29e6517dc",
+ "reading": {
+  "date": "2026-12-29T03:30:45Z",
+  "model": "claude-sonnet-5-6 via the Claude Code command line",
+  "reused": false,
+  "run_dir": "cache/m3m_sonnet/runs/AVAL_20261229T033045Z_ad7868c59a96_1"
+ },
+ "release_truncated": [
+  "0000950103-26-017502"
+ ],
+ "screener_commit": "0b5ea61e2dbded11e61cea09e3b9fc54170da9e5",
  "share_jump": null,
  "share_worth_nothing": null,
- "source": "news warning (news:2026-11-25:27f2e7697f9b:6-K:0000950103-26-018136)",
+ "source": "new filing (new_filing:6-K:0000950103-26-017502)",
  "tasks": {
   "business_model": [
    {
-    "basis": "stated in the cited item (20-F Item 4)",
-    "claim": "Grupo Aval is a Colombian financial holding company. It describes itself as the country's largest banking group by consumer loans and a leader in payroll loans, and it also manages pension and severance funds.",
+    "basis": "stated in P5",
+    "claim": "Grupo Aval is a Colombian financial conglomerate that operates through four commercial banks, a pension and severance fund manager (Porvenir), a financial corporation (Corficolombiana), and trust, brokerage and investment banking entities.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "the largest private pension and severance fund manager in Colombia (Porvenir); the largest financial corporation in Colombia (Corficolombiana)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P1 and P2",
+    "claim": "Its services range from lending and deposit-taking to pension and severance fund management, and most of its operations and customers are in Colombia.",
+    "facts": [
+     "P1",
+     "P2"
+    ],
+    "quotes": [
+     "We provide a comprehensive range of financial services and products from traditional banking services, such as making loans and taking deposits, to pension and severance fund management.",
+     "the majority of our operations, properties and customers are located in Colombia."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P5",
+    "claim": "It reports four operating segments: banking services, financial corporation (merchant banking), pension and severance fund management, and holding.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Grupo Aval is organized into four operating segments, which comprise the types of business detailed below:"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P5; 'by far the largest' is inferred from the segment table",
+    "claim": "Banking services is by far the largest segment by lending, with gross loans of Ps 206,168.8 (table in billions) against a consolidated Ps 207,104.5 at the end of the third quarter.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Banking services | 206,168.8 | 196,748.7 | 187,036.8 | 4.8% | 10.2%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P5",
+    "claim": "The loan book it earns interest on is mainly commercial loans of Ps 114,062.3, consumer loans of Ps 66,488.8 and mortgages of Ps 26,552.7 (table in billions).",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Commercial loans | 114,062.3 | 112,709.5 | 107,103.7 | 1.2% | 6.5%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F2; 'largest' is inferred by comparing income lines",
+    "claim": "Interest income is the largest revenue line shown, at COP 25,919,198 (table in millions), of which the loan portfolio gave 22,463,395 and debt securities 2,949,838.",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [
+     "Total interest income | 25,919,198 | 26,971,902 | 27,651,699"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F2",
+    "claim": "Funding cost is interest expense on deposits of 13,089,554 and on financial obligations of 4,958,313, leaving net interest income of 7,871,331 (COP, table in millions).",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [
+     "Net interest income | 7,871,331 | 6,927,411 | 5,895,250"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the P5 fee table",
+    "claim": "Fee income comes from banking services, pension and severance fund management, trust and portfolio management, and bonded warehousing.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Pension and severance fund management | 321.3 | 313.3 | 335.8 | 2.5 | (4.3)",
+     "Trust activities and portfolio management services | 164.2 | 154.9 | 148.7 | 6.0 | 10.4"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in F2",
+    "claim": "It also sells non-financial goods and services, which produced income of 10,396,794 against costs of 8,309,074 (COP, table in millions).",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [
+     "Income from sales of goods and services | 10,396,794 | 11,048,600 | 11,223,556"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P5; attribution to the financial corporation segment is inferred from its segment definition",
+    "claim": "The non-financial gross profit comes mainly from energy and gas and from infrastructure, within a financial corporation segment that also includes hotels and agribusiness.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Energy & Gas | 355.2 | 281.5 | 294.3 | 26.2 | 20.7",
+     "Infrastructure | 305.7 | 392.8 | 251.0 | (22.2) | 21.8"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P5",
+    "claim": "The merchant banking segment structurally has a negative net interest margin because its income comes mainly from sales of goods and services while it carries funding costs.",
+    "facts": [
+     "P5",
+     "P3"
+    ],
+    "quotes": [
+     "The merchant banking segment, given the investment nature of its business, structurally presents a negative NIM, since its income is mainly captured through gross income from sales of goods and services, and not through interest income."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P2; the counterpoint is from P5",
+    "claim": "Benchmark interest rates drive margins: retail loans are mostly fixed rate while part of the deposit base reprices quickly with benchmark rates.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "On the other hand, our deposit structure continues to be sensitive to benchmark interest rate movements, where 35.7% of our local currency deposits come from institutional clients (financial institutions and government entities) and have a higher pass-through of movements in benchmark rates."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3",
+    "claim": "Net interest income rose in the last annual period mainly because funding costs fell by more than interest income did.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Total interest expense decreased 10.0% or Ps 1,996.6 billion, more than total interest income, resulting from a 156-basis points reduction in interest rates paid on interest-bearing liabilities, partially offset by a 9.3% or Ps 20,991.2 billion increase in the average balance of interest-bearing liabilities."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P5",
+    "claim": "Credit losses are a major cost driven by asset quality; net impairment rose to Ps 1,257.6 (table in billions) in the third quarter from Ps 908.3 in the second.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Net impairment loss on financial assets | (1,257.6) | (908.3) | (921.7) | 38.5 | 36.4"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P5; 'volatile' is inferred from the quarterly swing",
+    "claim": "Trading and investment returns are a volatile driver: NIM on investments including trading income fell to -0.1% from 8.7% in the prior quarter.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "NIM on investments, including trading income, was -0.1% versus 8.7% in 2Q26."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the P5 expense table",
+    "claim": "Other operating expenses, mainly general and administrative costs, personnel, and depreciation and amortization, are a further major cost.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "General and administrative expenses | (1,388.8) | (1,235.2) | (1,116.8) | 12.4 | 24.4",
+     "Personnel expenses | (865.2) | (838.7) | (815.7) | 3.2 | 6.1"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P3",
+    "claim": "The exchange rate affects results and balances because part of loans and deposits, and most foreign long-term debt, are in U.S. dollars.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "At December 31, 2025, 8.7% of our loans and 7.8% of our deposits were denominated in foreign currency."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in P5",
+    "claim": "Acquiring Ita\u00fa's Colombian retail banking business added to loan volume, with loans of Ps 6,668.5 billion and deposits of Ps 3,984.9 billion at closing.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "In August, Banco de Bogot\u00e1 completed the transfer of certain assets and liabilities of Ita\u00fa\u2019s retail banking business in Colombia, adding loans of Ps 6,668.5 billion and deposits of Ps 3,984.9 billion as of the closing date."
+    ],
+    "support": "supported"
+   }
+  ],
+  "competitive_position": [
+   {
+    "basis": "Stated in P1 as the company's own description; the counter rests on P3.",
+    "claim": "The company describes itself as Colombia's largest banking group based on consumer loans and as the leader in payroll loans.",
     "facts": [
      "P1"
     ],
@@ -103,229 +300,88 @@
     "support": "supported"
    },
    {
-    "basis": "stated in the 3Q26 report excerpt; the merchant banking segment's full description was cut from the excerpt, and the name is taken from later text in the same item",
-    "claim": "Grupo Aval reports four operating segments. The latest quarterly report names banking services, merchant banking (Corficolombiana), pension and severance fund management, and a holding segment.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "Grupo Aval is organized into four operating segments, which comprise the types of business detailed below:",
-     "Holding segment, which is composed of Grupo Aval (Separate Financial Statements) and Grupo Aval Limited."
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "stated in the consolidated income statement",
-    "claim": "The core earnings engine is net interest income, the spread between interest earned on loans and investments and interest paid on deposits and borrowings. Total interest income was 25,919,198 and total interest expense was 18,047,867, which left net interest income of 7,871,331, up from 6,927,411 (table in millions of COP).",
-    "facts": [
-     "F2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the balance sheet and income statement",
-    "claim": "The company sells credit mainly to commercial and retail borrowers. Gross loans were 192,655,943, made up of commercial and interbank 110,086,500, consumer 60,456,213 and mortgages 22,111,710 (table in millions of COP). Interest on the loan portfolio was 22,463,395, the largest interest income line.",
-    "facts": [
-     "F1",
-     "F2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the balance sheet and income statement; the mechanism is inferred from the structure",
-    "claim": "Funding comes mostly from customer deposits of 207,405,238, split across checking, savings and time deposits, plus financial obligations of 68,671,586 (table in millions of COP). Deposit interest of 13,089,554 is the largest cost line in interest expense.",
-    "facts": [
-     "F1",
-     "F2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited item",
-    "claim": "In the latest year margin expanded because funding costs fell faster than asset yields. The average yield on interest-earning assets fell 123 basis points while the average rate paid on interest-bearing liabilities fell 156 basis points.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Total interest income decreased 3.9% or Ps 1,052.7 billion driven by a 123 basis points decrease in the average yield of interest-earning assets, offset by a 6.2% or Ps 13,063.5 billion increase in the average balance of interest-earning assets.",
-     "Total interest expense decreased 10.0% or Ps 1,996.6 billion, more than total interest income, resulting from a 156-basis points reduction in interest rates paid on interest-bearing liabilities, partially offset by a 9.3% or Ps 20,991.2 billion increase in the average balance of interest-bearing liabilities."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "stated in the risk factors",
-    "claim": "The balance sheet is sensitive to rate moves in both directions. Retail products are mostly fixed rate and make up 43.3% of loans, while 35.7% of local currency deposits come from institutional clients whose rates track the benchmark. The company says this makes funding cost rise faster than loan income when rates rise.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "This balance sheet structure results in the cost of interest-bearing liabilities increasing faster than interest income on loans."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the income statement and Item 5",
-    "claim": "Credit cost is the second major driver. Net impairment losses fell to 3,538,900 from 4,046,323 (table in millions of COP), and net cost of risk fell 38 basis points as consumer asset quality improved.",
-    "facts": [
-     "F2",
-     "P3"
-    ],
-    "quotes": [
-     "Net cost of risk decreased 38 basis points in 2025 mainly driven by an improvement in the asset quality of consumer portfolio, while commercial loans slightly deteriorated."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the income statement and Item 5",
-    "claim": "Fee income is a second revenue stream. Net commission and fee income was 3,660,045 (table in millions of COP). Item 5 says it grew 5.3%, led by pension and severance fund management fees (up 9.1%) and banking and other fees (up 3.9%).",
-    "facts": [
-     "F2",
-     "P3"
-    ],
-    "quotes": [
-     "Net income from commissions and fees grew 5.3% during the year, driven by a strong fees performance of pension and severance fund management and banking and other fees, which increased 9.1% and 3.9%, respectively."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the income statement and Item 5; the 3Q26 report excerpt confirms the structurally negative margin",
-    "claim": "The merchant banking segment (Corficolombiana) runs non-financial businesses that earn revenue from sales of goods and services. This line was 10,396,794 against costs of 8,309,074, for a gross profit of 2,087,720, down from 2,477,355 (table in millions of COP). The segment carries more interest-bearing liabilities than interest-earning assets, so its net interest margin is structurally negative.",
-    "facts": [
-     "F2",
-     "P3",
-     "P7"
-    ],
-    "quotes": [
-     "The merchant banking segment inherently has significantly more interest-bearing liabilities than interest-earning assets, as a result of a substantial portion of funding used to finance both the ordinary course of non-financial businesses and Corficolombiana\u2019s investment portfolio in debt and equity securities."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the income statement and Item 5",
-    "claim": "Operating costs are a large drag. Other expenses were 8,899,891 (table in millions of COP), and cost to income improved to 52.2% from 53.2%, a decrease of 101 bps.",
-    "facts": [
-     "F2",
-     "P3"
-    ],
-    "quotes": [
-     "cost to income decreasing 101 bps to 52.2% for 2025 compared to 53.2% for 2024"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the income statement and Item 5; the mechanism is inferred",
-    "claim": "Much of consolidated profit belongs to minority holders of the subsidiary banks. Net income for the year was 3,215,172, of which 1,721,872 went to owners of the parent and 1,493,300 to non-controlling interests (table in millions of COP). Return on average equity was 9.6%.",
-    "facts": [
-     "F2",
-     "P3"
-    ],
-    "quotes": [
-     "Return on average equity for 2025 was 9.6% as compared to 6.0% in 2024."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 3Q26 report excerpt",
-    "claim": "The latest quarter shows margin pressure. Total NIM was 3.6%, which was 191 bps below the prior quarter and 101 bps below the same quarter a year earlier. NIM on loans rose to 4.9%, but NIM on investments including trading income fell to -0.1% from 8.7%.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "Grupo Aval\u2019s total NIM was 3.6%, 191 and 101 bps below 2Q26 and 3Q25, respectively, and the banking segment\u2019s NIM was 4.5%, 155 bps below 2Q26."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "stated in Item 4 and Item 5",
-    "claim": "The business mix is changing. The sale of the Panama unit MFG was completed after year-end, and its results are shown as discontinued operations. Banco de Bogot\u00e1 also agreed to acquire Ita\u00fa's retail banking operations in Colombia and Panama, pending regulatory approval.",
-    "facts": [
-     "P1",
-     "P3"
-    ],
-    "quotes": [
-     "On March 18, 2026, following the receipt of all required regulatory authorizations, the sale of MFG to BIC was completed."
-    ],
-    "support": "supported"
-   }
-  ],
-  "competitive_position": [
-   {
-    "basis": "Stated in the 20-F Item 4 (self-reported).",
-    "claim": "The company describes itself as Colombia's largest banking group by consumer loans, a leader in payroll loans, and first in term deposits and checking accounts.",
+    "basis": "Stated in P1; the passage shown gives no share figures for this ranking.",
+    "claim": "The company says it ranks first in term deposits and checking accounts.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "As of December 31, 2025, we are Colombia\u2019s largest banking group based on consumer loans and leading in payroll loans.",
      "Additionally, we rank first in term deposits and checking accounts."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in 20-F Item 5.",
-    "claim": "Market share in total loans was 25.0%, down 28 basis points, and consumer-loan share was 28.9%, down 53 basis points. The leadership is large but slightly eroding.",
+    "basis": "The structure and rankings are stated in P5; the diversification effect is inferred from it.",
+    "claim": "The group reaches banking, pensions and merchant banking through four Colombian commercial banks, Porvenir (described as the largest private pension and severance fund manager) and Corficolombiana (described as the largest financial corporation).",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "the largest private pension and severance fund manager in Colombia (Porvenir); the largest financial corporation in Colombia (Corficolombiana)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3.",
+    "claim": "Total loan market share was 25.0% in 2025, 28 basis points lower than in 2024.",
     "facts": [
      "P3"
     ],
     "quotes": [
-     "As a result of the abovementioned, we closed our market share in total loans at 25.0%, 28 basis points lower than in 2024.",
-     "Overall, our market share for consumer loans closed at 28.9%, with a 53 basis points decrease."
+     "As a result of the abovementioned, we closed our market share in total loans at 25.0%, 28 basis points lower than in 2024."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in 20-F Item 5.",
-    "claim": "The company holds 42.2% of payroll lending but gave up 127 bps of share in the year as it diversified toward higher-yielding, shorter-term consumer loans.",
+    "basis": "Stated in P3.",
+    "claim": "Consumer loan market share closed at 28.9%, down 53 basis points, and payroll lending share was 42.2% after falling 127 bps.",
     "facts": [
      "P3"
     ],
     "quotes": [
-     "All of this, while maintaining our leadership position in payroll lending, where we have a 42.2% market share, where we reduced our share by 127 bps."
+     "Overall, our market share for consumer loans closed at 28.9%, with a 53 basis points decrease.",
+     "where we have a 42.2% market share, where we reduced our share by 127 bps."
     ],
     "support": "supported"
    },
    {
-    "basis": "Figures from the 20-F income statement; the explanation is stated in Item 5.",
-    "claim": "Profitability recovered: net income attributable to owners of the parent rose to 1,721,872 (table in millions COP) from 1,015,087 the prior year, and return on average equity was 9.6% against 6.0%.",
+    "basis": "Stated in P3.",
+    "claim": "In commercial lending, the company lost 204 basis points of share in large corporate loans amid aggressive price competition but gained 131 basis points in other peso commercial loans.",
     "facts": [
-     "F2",
      "P3"
     ],
     "quotes": [
-     "Return on average equity for 2025 was 9.6% as compared to 6.0% in 2024.",
-     "This improvement was mainly based on a recovery in our net interest margin, which in turn was captured through a decrease in the cost of funding."
+     "We are selective in large corporate commercial loans, given the aggressive pricing competition present throughout the year, where we lost 204 basis points.",
+     "However, we gained 131 basis points of market share in local currency denominated commercial loans other than large corporates."
     ],
     "support": "supported"
    },
    {
-    "basis": "Computed from statement lines as printed in F2; the direction is also stated in Item 5.",
-    "claim": "Net interest income rose to 7,871,331 (table in millions COP) from 6,927,411 the prior year, while total interest income fell, so the margin gain came from funding costs rather than asset yields.",
+    "basis": "Stated in P3.",
+    "claim": "Share gains in under-weight products included factoring, up 543 bps to 24.2%, and government loans, up 219 bps to 23.0%.",
     "facts": [
-     "F2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in Item 5 and shown in the balance sheet.",
-    "claim": "Asset quality improved: loans past due more than 90 days were 3.3%, 77 basis points lower, and the loss allowance on the balance sheet fell to (8,429,970) (table in millions COP) from (10,006,639).",
-    "facts": [
-     "P3",
-     "F1"
+     "P3"
     ],
     "quotes": [
-     "Loans past due more than 90 days were 3.3% at December 31, 2025, 77 basis points lower compared to December 31, 2024."
+     "such as factoring (where we gained 543 bps to 24.2%) and government loans (where we gained 219 bps to 23.0%)."
     ],
     "support": "supported"
    },
    {
-    "basis": "Balance sheet figures as printed; the share gain is management's statement.",
-    "claim": "Scale and funding base: total assets were 348,936,677 (table in millions COP) and customer deposits 207,405,238 against 200,872,177 the prior year. The company reports a market-share gain of +71bp in individuals' deposits.",
+    "basis": "Stated in P3.",
+    "claim": "Mortgage market share rose by 117 basis points in 2025.",
     "facts": [
-     "F1",
+     "P3"
+    ],
+    "quotes": [
+     "Moving on to mortgages, we continued gaining market share, with a 117 basis points increase in the year."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P1.",
+    "claim": "The company reports a +71bp gain in individuals' deposit market share across banks, supported by term deposits and savings accounts.",
+    "facts": [
      "P1"
     ],
     "quotes": [
@@ -334,52 +390,98 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in 20-F Item 5.",
-    "claim": "The pension and severance fund unit (Porvenir) is cited as a strong performer, with assets under management of Ps 271.2 trillion and ROAE of 21.2%.",
+    "basis": "Stated in P5.",
+    "claim": "The consolidated loan portfolio grew 10.1% year over year to September 2026, or 6.5% excluding the acquired Ita\u00fa business.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Grupo Aval\u2019s consolidated loan portfolio grew 4.7% in the quarter and 10.1% year over year; excluding Ita\u00fa, it grew 1.4% and 6.5% respectively."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The transfer is stated in P5; the affluent focus is in P1 and the risk in P2.",
+    "claim": "Banco de Bogot\u00e1 added Ita\u00fa's Colombian retail banking business, with loans of Ps 6,668.5 billion and deposits of Ps 3,984.9 billion.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "adding loans of Ps 6,668.5 billion and deposits of Ps 3,984.9 billion as of the closing date."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3.",
+    "claim": "Porvenir's assets under management rose 14.9% to Ps 271.2 trillion in 2025, with a ROAE of 21.2%.",
     "facts": [
      "P3"
     ],
     "quotes": [
-     "Porvenir delivered its strongest annual performance to date"
+     "Assets under management reached Ps 271.2 trillion and increased 14.9% and a ROAE reached 21.2%."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in 20-F Item 4.",
-    "claim": "The company is expanding retail scale through the announced purchase of Ita\u00fa's retail banking operations in Colombia and Panama, which is subject to regulatory approval.",
+    "basis": "Stated in P5.",
+    "claim": "Loans more than 90 days past due were 3.1% at September 30, 2026, down from 3.4% a year earlier.",
     "facts": [
-     "P1"
+     "P5"
     ],
     "quotes": [
-     "adding 277,000 clients with Ps. $6.5 trillion in loans and Ps. $4.1 trillion in deposits"
+     "Loans past due more than 90 days were 3.1% as of September 30, 2026, stable versus June 30, 2026 and down from 3.4% as of September 30, 2025."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in 20-F Item 5.",
-    "claim": "Competition in large corporate lending is a named pressure: the company chose to be selective and lost share there.",
+    "basis": "Stated in P5.",
+    "claim": "Profitability weakened in the latest quarter, with attributable net income of Ps 368.3 billion and ROAE of 7.9% against 11.5% a year earlier.",
     "facts": [
-     "P3"
+     "P5"
     ],
     "quotes": [
-     "We are selective in large corporate commercial loans, given the aggressive pricing competition present throughout the year, where we lost 204 basis points."
+     "reported a consolidated attributable net income to shareholders of Ps 368.3 billion (Ps 15.5 per share) for 3Q2026."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 20-F risk factor summary; the detail is omitted from the packet.",
-    "claim": "The risk factors list competition and consolidation in Colombian banking, and high competition in credit cards, as threats.",
+    "basis": "The figures are stated in P5; treating the rise as a threat is inferred, consistent with the asset quality risk in P2.",
+    "claim": "Threat: net cost of risk reached 2.5% in the latest quarter, up 64 bps from the previous one, or 2.1% excluding initial Ita\u00fa provisions.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Cost of risk, net, for the quarter reached 2.5%, increasing 64 bps versus the previous quarter and 51 bps versus the same quarter of 2025.",
+     "Excluding Ita\u00fa initial provisions, it was 2.1%."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The figures are stated in P5; treating the rise as a threat to the position is inferred.",
+    "claim": "Threat: cost to income rose to 52.6%, 231 bps higher than a year earlier.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Cost to income reached 52.6%, 330 bps and 231 bps higher compared to 2Q26 and 3Q25, respectively."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2.",
+    "claim": "Threat: the company names competition and consolidation in Colombian banking and finance, and high competition in credit cards, as risks.",
     "facts": [
      "P2"
     ],
     "quotes": [
-     "we are exposed to competition and consolidation in the Colombian banking and financial industry"
+     "we are exposed to competition and consolidation in the Colombian banking and financial industry;",
+     "we are exposed to high competition in the credit card industry;"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in 20-F Item 3.D.",
-    "claim": "The balance sheet structure is a structural threat to margins: fixed-rate retail loans make up 43.3% of loans, and 35.7% of local-currency deposits come from institutional clients that reprice faster.",
+    "basis": "Stated in P2.",
+    "claim": "Threat: consumer and mortgage loans, 43.3% of total loans and mostly fixed rate, reprice slowly, while institutional deposits pass through benchmark rate moves more strongly.",
     "facts": [
      "P2"
     ],
@@ -389,19 +491,554 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the quarterly report furnished on a 6-K; only excerpts are in the packet.",
-    "claim": "The latest quarterly report shows the margin gain reversing: total NIM fell to 3.6%, and NIM on investments swung negative, though NIM on loans rose.",
+    "basis": "Stated in P2.",
+    "claim": "Threat: results depend heavily on Colombian economic, political and social conditions, and S&P downgraded the sovereign's long-term foreign currency rating to 'BB-' in April 2026.",
     "facts": [
-     "P7"
+     "P2"
     ],
     "quotes": [
-     "Grupo Aval\u2019s total NIM was 3.6%, 191 and 101 bps below 2Q26 and 3Q25, respectively"
+     "our results of operations and financial condition are materially affected by economic, political and social conditions in Colombia."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in Item 3.D and Item 5; the transmission to the company is partly inferred from the risk factor list.",
-    "claim": "Colombian macro and sovereign conditions are a named threat: S&P Global Ratings downgraded Colombia's sovereign ratings, and the fiscal deficit is described as the main challenge of the economy.",
+    "basis": "Stated in P2.",
+    "claim": "Threat: the company warns that potential government-mandated investment requirements could limit operational flexibility and hurt regulated entities.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Additionally, the potential implementation of government-mandated investment requirements could limit operational flexibility and adversely affect the financial performance of regulated entities."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the P2 risk summary.",
+    "claim": "Threat: in merchant banking, the company flags Corficolombiana's concentration in five industries and its relatively illiquid assets.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "we are exposed to the concentration of Corficolombiana\u2019s investments in five industries; and"
+    ],
+    "support": "supported"
+   }
+  ],
+  "financial_health": [
+   {
+    "basis": "stated in the cited item",
+    "claim": "Liquidity: consolidated cash and cash equivalents were Ps 20,090.2 at September 30, 2026 (table in billions), down from 22,525.6 at the end of the prior quarter and up from 18,657.3 a year earlier on a pro forma basis.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Cash and cash equivalents | 20,090.2 | 22,525.6 | 18,657.3 | -10.8% | 7.7%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Liquidity: the group also held trading assets of 32,451.0 and investment securities of 38,019.2 at September 30, 2026 (table in Ps billions).",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Trading assets | 32,451.0 | 35,176.9 | 27,937.2 | -7.7% | 16.2%",
+     "Investment securities | 38,019.2 | 38,831.3 | 39,139.3 | -2.1% | -2.9%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Funding rests mainly on customer deposits, which were 224,259.4 out of total funding of 293,507.0 at September 30, 2026 (tables in Ps billions).",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Customer deposits | 224,259.4 | 221,470.3 | 200,283.9 | 1.3% | 12.0%",
+     "Total funding | 293,507.0 | 291,894.1 | 272,137.0 | 0.6% | 7.9%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "ratio stated; the link to relative growth is inferred from the loan and deposit growth in the same report",
+    "claim": "Deposits were 1.13 x net loans in the third quarter of 2026, compared with 1.17 x in the second quarter, as loans grew faster than deposits in the quarter.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Deposits /Net Loans | 1.13 x | 1.17 x | 1.11 x | -0.04 x | 0.02 x",
+     "Grupo Aval\u2019s consolidated loan portfolio grew 4.7% in the quarter and 10.1% year over year; excluding Ita\u00fa, it grew 1.4% and 6.5% respectively."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Consolidated leverage: at September 30, 2026 total liabilities were 316,989.6 against total equity of 35,310.2 (table in Ps billions), of which 16,475.7 belonged to non-controlling interests.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Total liabilities | 316,989.6 | 315,971.3 | 309,204.8 | 0.3% | 2.5%",
+     "Total equity | 35,310.2 | 34,769.9 | 34,636.0 | 1.6% | 1.9%",
+     "Non-controlling interest | 16,475.7 | 16,194.9 | 16,224.8 | 1.7% | 1.5%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "The tangible equity ratio was 8.5% in the third quarter of 2026, against 8.4% in the prior quarter and 8.8% a year earlier.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Tangible equity ratio (7) | 8.5% | 8.4% | 8.8% | 8.5% | 8.8%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Holding-company leverage: in the third quarter of 2026 double leverage was 1.18x, net debt to core earnings 3.58x and core earnings to interest expense 3.71x.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Double Leverage (1) | 1.21x | 1.19x | 1.18x | -0.01 | -0.03",
+     "Net debt / Core earnings (2)(3) | 4.72x | 3.59x | 3.58x | -0.02 | -1.14",
+     "Core Earnings / Interest Expense (2) | 3.14x | 3.69x | 3.71x | 0.02 | 0.57"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Cash generation: operating cash flow was 7,384,970 in 2025, after 782,289 in 2024 and 6,005,501 in 2023 (table in COP millions).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Net cash provided by operating activities | 7,384,970 | 782,289 | 6,005,501"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "figures stated; the quality judgement is inferred from the cash flow composition",
+    "claim": "Quality of cash flow: the 2025 operating figure depends heavily on balance-sheet movements, with customer deposits adding 24,820,228 while loans absorbed (17,695,997) and trading assets (6,792,442) (table in COP millions).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Customer deposits | 24,820,228 | 14,344,651 | 14,085,593",
+     "Loans | (17,695,997) | (13,161,784) | (7,710,154)",
+     "Trading assets | (6,792,442) | (5,570,819) | (2,778,438)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Earnings quality weakened in the third quarter of 2026: attributable net income was Ps 368.3 billion against 577.5 in the prior quarter, with NIM on investments including trading income at -0.1% versus 8.7% and net cost of risk at 2.5%.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Attributable net income (in Ps. billion) | $ 368.3 | $ 577.5 | $ 521.0 | -36.2% | -29.3%",
+     "NIM on loans was 4.9%, up 44 bps versus 2Q26, supported by the repricing of the commercial and retail portfolios, while NIM on investments, including trading income, was -0.1% versus 8.7% in 2Q26.",
+     "Cost of risk, net, for the quarter reached 2.5%, increasing 64 bps versus the previous quarter and 51 bps versus the same quarter of 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "In 2025 debt securities issued were 528,863 while repayments of outstanding debt securities were (1,513,644), and dividends to shareholders and non-controlling interests were (625,826) and (662,266) (table in COP millions).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Issuance of debt securities | 528,863 | 2,224,164 | 1,111,819",
+     "Payment of outstanding debt securities | (1,513,644) | (1,725,323) | (3,934,469)",
+     "Dividends paid to shareholders | (625,826) | (728,181) | (766,537)",
+     "Dividends paid to non-controlling interest | (662,266) | (667,330) | (915,933)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Refinancing: consolidated balances at September 30, 2026 included interbank and overnight borrowings of 25,056.5, borrowings from banks and others of 20,799.2 and bonds of 19,067.1 (table in Ps billions), with bonds down from 22,368.5 a year earlier.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Interbank borrowings and overnight funds | 25,056.5 | 26,518.2 | 24,923.5 | -5.5% | 0.5%",
+     "Borrowings from banks and others | 20,799.2 | 19,999.4 | 20,205.5 | 4.0% | 2.9%",
+     "Bonds issued | 19,067.1 | 19,455.2 | 22,368.5 | -2.0% | -14.8%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "The international notes listed for the holding structure are US$1,000 million at 4.375%, issued in 2020 with a 10-year term and due 2030.",
+    "facts": [
+     "P1",
+     "P5"
+    ],
+    "quotes": [
+     "Only Senior Notes due 2030 are outstanding:",
+     "2020 Issuance \u2013 10 years | US 1,000 | 4.375% | Ba2 / Stable (Moody\u2019s) BB / Stable (Fitch)"
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "amounts stated; the 2027 maturity is inferred from the issue year and term",
+    "claim": "Local bonds listed at September 30, 2026 total 1,200,000 (table in millions), including a 2024 three-year series of 100,000 that would fall due in 2027.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "2024 Issuance \u2013 Series C \u2013 3 years | 100,000 | 10.08%"
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "stated in the cited items; attribution of the liquid assets to the holding company is inferred from the report's contents and surrounding holding ratios",
+    "claim": "Means to meet holding-level obligations: the liquid assets shown for September 30, 2026 are cash and cash equivalents of 707.7, and recent filings report interest payments on local notes in November and December 2026.",
+    "facts": [
+     "P5",
+     "P6",
+     "P9"
+    ],
+    "quotes": [
+     "Total liquid assets | 707.7",
+     "the Company made the payment of interest with respect to its Eighth Issuance of Notes (made in Pesos in the Colombian market)",
+     "the Company made the payment of interest with respect to its Fifth Issuance of Notes (made in Pesos in the Colombian market)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "amount stated; the effect is inferred",
+    "claim": "Currency exposure affects refinancing, as long-term debt denominated in U.S. dollars was U.S.$ 3.4 billion on a consolidated basis at December 31, 2025.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "On a consolidated basis, we had U.S.$ 3.4 billion (Ps 12.9 trillion) of long-term debt denominated in U.S. dollars as of December 31, 2025."
+    ],
+    "support": "number_not_found"
+   }
+  ],
+  "growth_thesis": [
+   {
+    "basis": "Growth is stated in P5; the condition is inferred.",
+    "claim": "Loan growth is a current driver: gross loans grew 10.1% year over year to September 2026, or 6.5% excluding Ita\u00fa, so sustaining it without further acquisitions depends on the underlying book continuing to expand.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Grupo Aval\u2019s consolidated loan portfolio grew 4.7% in the quarter and 10.1% year over year; excluding Ita\u00fa, it grew 1.4% and 6.5% respectively."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The transfer is stated; the retention and credit conditions are inferred.",
+    "claim": "The Ita\u00fa retail business transfer added loans of Ps 6,668.5 billion and deposits of Ps 3,984.9 billion, and its contribution to growth depends on retaining those balances and on their credit performance.",
+    "facts": [
+     "P5",
+     "P1"
+    ],
+    "quotes": [
+     "In August, Banco de Bogot\u00e1 completed the transfer of certain assets and liabilities of Ita\u00fa\u2019s retail banking business in Colombia, adding loans of Ps 6,668.5 billion and deposits of Ps 3,984.9 billion as of the closing date."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Growth is stated; the conditions are inferred.",
+    "claim": "Mortgages are the fastest-growing loan category, up 24.8% year over year, and continuing this depends on housing credit demand and on mortgage credit cost staying contained.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "On a quarterly and annual basis, the commercial portfolio grew 1.2% and 6.5%, the consumer portfolio 8.2% and 11.3%, and the mortgage portfolio 12.8% and 24.8% respectively."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated in P5; the condition is inferred.",
+    "claim": "Consumer lending grew 11.3% year over year, led by personal loans at 35.6%, and continuing it profitably requires consumer credit losses not to keep rising.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Personal loans | 20,586.5 | 17,239.5 | 15,182.7 | 19.4% | 35.6%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Growth is stated; the condition is inferred from P2 and the income statement in P5.",
+    "claim": "Customer deposits grew 12.0% year over year, and funding further lending this way depends on keeping deposit inflows at a cost that preserves the spread.",
+    "facts": [
+     "P5",
+     "P2"
+    ],
+    "quotes": [
+     "Total deposits grew 1.3% quarterly and 12.0% annually.",
+     "This balance sheet structure results in the cost of interest-bearing liabilities increasing faster than interest income on loans."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Repricing is stated in P5; the condition is inferred.",
+    "claim": "Loan margin recovered in the latest quarter, with NIM on loans at 4.9%, and holding it requires loan repricing to keep pace with funding costs.",
+    "facts": [
+     "P5",
+     "P2"
+    ],
+    "quotes": [
+     "NIM on loans was 4.9%, up 44 bps versus 2Q26, supported by the repricing of the commercial and retail portfolios"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The driver is stated; the condition is inferred.",
+    "claim": "The 2025 profit growth of 69.6% rested mainly on a margin recovery through cheaper funding, so repeating it requires a supportive rate environment.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "This improvement was mainly based on a recovery in our net interest margin, which in turn was captured through a decrease in the cost of funding."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures and the margin effect are stated; the recovery condition is inferred.",
+    "claim": "Investment and trading returns swing results heavily, with NIM on investments at -0.1% against 8.7% in the previous quarter, so earnings growth requires these returns to recover.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "The 3Q26 results reflect a more challenging quarter for the banking segment, where lower returns on investments weighted on net interest margin across our banks."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Both movements are stated; the condition is inferred.",
+    "claim": "Earnings growth depends on credit cost being contained, as better asset quality helped in 2025 but net cost of risk rose to 2.5% in the latest quarter.",
+    "facts": [
+     "P3",
+     "P5"
+    ],
+    "quotes": [
+     "Net cost of risk decreased 38 basis points in 2025 mainly driven by an improvement in the asset quality of consumer portfolio, while commercial loans slightly deteriorated.",
+     "Cost of risk, net, for the quarter reached 2.5%, increasing 64 bps versus the previous quarter and 51 bps versus the same quarter of 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Growth is stated; the condition is inferred from the sector table.",
+    "claim": "The non-financial businesses are a growth driver, with nine-month gross profit up 22.4%, and continuing it depends on energy and gas and infrastructure earnings holding up.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "In the first nine months of 2026, it totaled Ps 2,002.1 billion, up 22.4% versus the same period of 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated; the condition is inferred.",
+    "claim": "Fee income is a slower driver, up 3.7% over nine months, and its continuation depends on pension fund management and banking fees growing again.",
+    "facts": [
+     "P5",
+     "P3"
+    ],
+    "quotes": [
+     "In the first nine months of 2026, it totaled Ps 2,795.2 billion, up 3.7% versus the same period of 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated; the condition is inferred.",
+    "claim": "Turning revenue growth into profit growth requires expense control, since other expenses rose 17.6% year over year in the latest quarter.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Cost to income reached 52.6%, 330 bps and 231 bps higher compared to 2Q26 and 3Q25, respectively."
+    ],
+    "support": "number_not_listed"
+   }
+  ],
+  "material_events": [
+   {
+    "basis": "stated in the cited item",
+    "claim": "The Board accepted the resignation of Mar\u00eda Lorena Guti\u00e9rrez Botero as President of Grupo Aval and appointed Gerardo Hern\u00e1ndez Correa to replace her with immediate effect.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "its Board of Directors accepted the resignation submitted by Mar\u00eda Lorena Guti\u00e9rrez Botero from her position as President of the Company and unanimously appointed Gerardo Hern\u00e1ndez Correa as the new President of Grupo Aval, who will assume his duties immediately."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "The Board also appointed Jorge Casta\u00f1o Guti\u00e9rrez as Executive Vice President of Grupo Aval.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "The Board of Directors also appointed Jorge Casta\u00f1o Guti\u00e9rrez as Executive Vice President of Grupo Aval."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited items",
+    "claim": "The sale of 99.57% of Multi Financial Group, the parent of Multibank, by a Banco de Bogot\u00e1 subsidiary to BAC International Corporation was completed.",
+    "facts": [
+     "P5",
+     "P1"
+    ],
+    "quotes": [
+     "On March 18, 2026, after obtaining the regulatory approvals and satisfying the conditions precedent, the transaction was completed."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Banco de Bogot\u00e1 completed the transfer of certain assets and liabilities of Ita\u00fa's retail banking business in Colombia, adding loans of Ps 6,668.5 billion and deposits of Ps 3,984.9 billion.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "In August, Banco de Bogot\u00e1 completed the transfer of certain assets and liabilities of Ita\u00fa\u2019s retail banking business in Colombia, adding loans of Ps 6,668.5 billion and deposits of Ps 3,984.9 billion as of the closing date."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "announcement stated in P1; pending status of Panama inferred from P5 reporting only the Colombian transfer",
+    "claim": "Banco de Bogot\u00e1 announced an acquisition of Ita\u00fa's retail banking operations that covered Panama as well as Colombia, and the items do not report completion of the Panama part.",
+    "facts": [
+     "P1",
+     "P5"
+    ],
+    "quotes": [
+     "On December 23, 2025, Banco de Bogot\u00e1 announced the acquisition of Ita\u00fa\u2019s retail banking operations in Colombia and Panama"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Aval merged Fiduciaria Bogot\u00e1, Fiduciaria de Occidente and Fiduciaria Popular into Aval Fiduciaria.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "On January 2, 2026, Aval merged Fiduciaria Bogot\u00e1, Fiduciaria de Occidente, and Fiduciaria Popular into Aval Fiduciaria"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Corficolombiana secured a 51% stake in Sencia to redevelop Bogot\u00e1's stadium complex through a public-private partnership project of Ps. $2.4 trillion.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "securing a 51% stake in Sencia to redevelop Bogot\u00e1\u2019s Nemesio Camacho stadium complex through a Ps. $2.4 trillion PPP project"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item; completion not explicit",
+    "claim": "Promigas advanced the acquisition of Zelestra's renewable energy platform, adding solar and storage projects in Colombia, Chile and Peru.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "Promigas acquiring Zelestra\u2019s renewable energy platform, adding over 19 solar and storage projects across Colombia, Chile, and Peru"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "event stated in the cited item; relevance to the company inferred from the risk-factor context",
+    "claim": "S&P Global Ratings downgraded Colombia's long-term sovereign credit ratings, an external event affecting the company's main market.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "On April 8, 2026, S&P Global Ratings downgraded Colombia\u2019s long-term foreign currency sovereign credit rating to \u2018BB-\u2019 from \u2018BB\u2019, and its long-term local currency rating to \u2018BB\u2019 from \u2018BB+\u2019."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Grupo Aval reported third-quarter attributable net income of Ps 368.3 billion, down -29.3% from the same quarter a year earlier.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "reported a consolidated attributable net income to shareholders of Ps 368.3 billion (Ps 15.5 per share) for 3Q2026."
+    ],
+    "support": "supported"
+   }
+  ],
+  "risks": [
+   {
+    "basis": "Figures stated in P5 and P3; reading this as a threat to the recovery is inferred.",
+    "claim": "Quarterly profitability fell sharply in the third quarter, with attributable net income of Ps 368.3 billion, down -36.2% on the prior quarter, and ROAE of 7.9%.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "ROAE was 7.9% and ROAA was 0.7% for the quarter."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5; that the effect may be temporary is inferred.",
+    "claim": "Net interest margin is exposed to swings in investment returns: total NIM was 3.6%, and NIM on investments including trading income was -0.1% against 8.7% in the prior quarter.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "NIM on investments, including trading income, was -0.1% versus 8.7% in 2Q26."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5.",
+    "claim": "Credit costs rose, with net cost of risk at 2.5% in the third quarter, up 64 bps on the previous quarter, and consumer net cost of risk at 5.7% against 4.1%.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Cost of risk, net, for the quarter reached 2.5%, increasing 64 bps versus the previous quarter and 51 bps versus the same quarter of 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Ratios stated in P5 and P3; the role of income in the ratio is inferred.",
+    "claim": "Expenses grew faster than the prior year's base, taking cost to income to 52.6%, 231 bps above the same quarter a year earlier.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Cost to income reached 52.6%, 330 bps and 231 bps higher compared to 2Q26 and 3Q25, respectively."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5 and P2.",
+    "claim": "The merchant banking segment carries a structurally negative NIM, which widened to -14.0% from -10.5% on higher funding rates at Corficolombiana.",
+    "facts": [
+     "P5",
+     "P2"
+    ],
+    "quotes": [
+     "Its NIM was -14.0%, versus -10.5% in 2Q26, reflecting higher funding rates in Corficolombiana."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Downgrade stated in P2; transmission to the group partly stated in P2 and partly inferred.",
+    "claim": "Colombia's fiscal weakness and sovereign downgrade expose the group, whose operations are mostly in Colombia; S&P cut the long-term foreign currency rating to 'BB-' from 'BB'.",
     "facts": [
      "P2",
      "P3"
@@ -412,8 +1049,8 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in 20-F Item 3.D.",
-    "claim": "Regulatory and government policy are named threats, including possible mandated investment requirements for financial institutions.",
+    "basis": "Stated in P2 as a risk factor.",
+    "claim": "The company flags that government-mandated investment requirements, if implemented, could limit operational flexibility and hurt the performance of regulated entities.",
     "facts": [
      "P2"
     ],
@@ -423,487 +1060,349 @@
     "support": "supported"
    },
    {
-    "basis": "Secondary press report; the effect on competitive position is not stated.",
-    "claim": "A press report says Gerardo Hern\u00e1ndez, a former financial superintendent who ran AV Villas, has become head of Grupo Aval, replacing Mar\u00eda Lorena.",
+    "basis": "Debt amount stated in P3; depreciation effect inferred.",
+    "claim": "Dollar-denominated debt leaves the group exposed to peso depreciation, with U.S.$ 3.4 billion of long-term dollar debt at the end of 2025.",
     "facts": [
-     "N1"
-    ],
-    "quotes": [
-     "El exsuperintendente financiero que pas\u00f3 de presidir AV Villas a liderar el Grupo Aval"
-    ],
-    "support": "supported"
-   }
-  ],
-  "financial_health": [
-   {
-    "basis": "stated in the balance sheet and cash flow statement",
-    "claim": "Cash and cash equivalents were COP 19,354,710 (table in millions) at year-end, up from 16,998,859 a year earlier, so reported cash rose over the year.",
-    "facts": [
-     "F1",
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "balances stated in the balance sheet; the growth rate is stated in the MD&A; the funding-shift reading is inferred",
-    "claim": "Funding rests mainly on customer deposits of 207,405,238 (table in millions), up from 200,872,177. Financial obligations fell to 68,671,586 from 72,823,775, and bonds issued fell to 21,456,986 from 26,215,847. Management says total deposits grew 11.2%.",
-    "facts": [
-     "F1",
-     "P3"
-    ],
-    "quotes": [
-     "Total deposits grew 11.2% in 2025"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "balances stated in the balance sheet; the reading of the minority split is inferred",
-    "claim": "The group is highly leveraged, as is typical for a bank. Total liabilities were 314,193,836 (table in millions) against total equity of 34,742,841 and total assets of 348,936,677. Of that equity, 18,445,905 belongs to the parent's owners and 16,296,936 to non-controlling interests.",
-    "facts": [
-     "F1"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "figures stated in the cash flow statement; the quality reading is inferred",
-    "claim": "Operating cash flow was 7,384,970 (table in millions), against 782,289 the year before and 6,005,501 two years before. The year-to-year swings are driven by balance-sheet items: deposits brought in 24,820,228 and loan growth used (17,695,997).",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "figures stated in the cash flow statement; the mechanism is inferred",
-    "claim": "Interest actually received was 23,419,517 (table in millions) against interest paid of (17,720,295), so cash interest received exceeded cash interest paid.",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "figures stated in the income statement and MD&A; the recurrence concern is inferred",
-    "claim": "Reported profit is the base for internal cash generation. Net interest income was 7,871,331 (table in millions) against 6,927,411, after impairment charges of (3,538,900). Net income for the year was 3,215,172, of which 1,721,872 is attributable to owners of the parent. Management reports return on average equity of 9.6%.",
-    "facts": [
-     "F2",
-     "P3"
-    ],
-    "quotes": [
-     "return on average equity was 9.6%"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the balance sheet and MD&A",
-    "claim": "Asset quality improved. The loss allowance fell to 8,429,970 (table in millions) from 10,006,639, and loans past due more than 90 days were 3.3% of the portfolio.",
-    "facts": [
-     "F1",
-     "P3"
-    ],
-    "quotes": [
-     "Loans past due more than 90 days were 3.3% at December 31, 2025, 77 basis points lower compared to December 31, 2024."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "figures stated in the cash flow statement; the link to the balance sheet is inferred",
-    "claim": "Financing outflows went mostly to dividends and debt repayment. Dividends to shareholders were (625,826) (table in millions) and to non-controlling interests (662,266). Debt securities issued were 528,863 against repayments of (1,513,644), so net financing cash flow was (2,664,592).",
-    "facts": [
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the Item 4 text",
-    "claim": "At the parent level, the only international bond outstanding is the Senior Notes due 2030, issued at U.S.$1.0 billion with a 4.375% coupon. Local peso issuances outstanding were Ps 1,208.6 billion at the latest year-end, against Ps 1,208.5 billion a year earlier.",
-    "facts": [
+     "P3",
      "P1"
     ],
     "quotes": [
-     "Only Senior Notes due 2030 are outstanding:"
+     "On a consolidated basis, we had U.S.$ 3.4 billion (Ps 12.9 trillion) of long-term debt denominated in U.S. dollars as of December 31, 2025."
     ],
     "support": "number_not_found"
    },
    {
-    "basis": "stated in the MD&A; the exchange-rate sensitivity is inferred",
-    "claim": "Consolidated long-term debt in U.S. dollars was U.S.$ 3.4 billion (Ps 12.9 trillion), so the value of this debt in pesos moves with the exchange rate.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "we had U.S.$ 3.4 billion (Ps 12.9 trillion) of long-term debt denominated in U.S. dollars as of December 31, 2025."
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "stated in the 6-K notices",
-    "claim": "Recent filings show the group is current on interest payments on its local peso notes. Two November 6-K notices report interest paid on the Fifth and Seventh Issuances.",
+    "basis": "Transfer stated in P5 and acquisition risk in P2; applying that risk to Ita\u00fa is inferred.",
+    "claim": "The Ita\u00fa retail business, which added loans of Ps 6,668.5 billion, brings integration and performance risk.",
     "facts": [
      "P5",
-     "P6"
-    ],
-    "quotes": [
-     "the Company made the payment of interest with respect to its Fifth Issuance of Notes (made in Pesos in the Colombian market)",
-     "the Company made the payment of interest with respect to its Seventh Issuance of Notes (made in Pesos in the Colombian market)"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in Item 4 and the balance sheet; the effect on funding needs is inferred",
-    "claim": "Cash flows from the sale of the Panama unit (MFG) and the planned Ita\u00fa acquisition are not quantified in the evidence. MFG assets of 18,256,613 (table in millions) and associated liabilities of 16,459,367 were held for sale at year-end, and the sale closed after year-end. The Ita\u00fa purchase, with Ps. $6.5 trillion of loans and Ps. $4.1 trillion of deposits, was pending regulatory approval.",
-    "facts": [
-     "F1",
-     "P1",
-     "P3"
-    ],
-    "quotes": [
-     "On March 18, 2026, following the receipt of all required regulatory authorizations, the sale of MFG to BIC was completed.",
-     "pending regulatory approval"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 6-K excerpt; most of the report is omitted",
-    "claim": "The latest quarterly report (third quarter) shows the net interest margin on loans at 4.9% and total group margin at 3.6%, with the banking segment at 4.5%. The excerpt gives no balance sheet or cash flow for the quarter.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "NIM on loans was 4.9%, up 44 bps versus 2Q26, supported by the repricing of the commercial and retail portfolios"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "the downgrade is stated in the risk factors; the link to funding is inferred",
-    "claim": "Risk factors flag liquidity risk and weak sovereign finances as exposures. S&P downgraded Colombia's long-term foreign currency rating to BB- from BB, which could affect the group's funding conditions.",
-    "facts": [
      "P2"
     ],
     "quotes": [
-     "On April 8, 2026, S&P Global Ratings downgraded Colombia"
-    ],
-    "support": "number_not_found"
-   }
-  ],
-  "growth_thesis": [
-   {
-    "basis": "Stated in the cited items (F2 income statement and P3 management discussion).",
-    "claim": "Net interest income is the main earnings driver. It rose to 7,871,331 from 6,927,411 (table in millions of COP), up 13.6%, because interest expense fell faster than interest income.",
-    "facts": [
-     "F2",
-     "P3"
-    ],
-    "quotes": [
-     "Net interest income increased 13.6% or Ps 943.9 billion to Ps 7,871.3 billion in 2025.",
-     "Cost of funds decreased in line with an improvement in benchmark interest rates."
+     "In August, Banco de Bogot\u00e1 completed the transfer of certain assets and liabilities of Ita\u00fa\u2019s retail banking business in Colombia, adding loans of Ps 6,668.5 billion and deposits of Ps 3,984.9 billion as of the closing date."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in P3; the condition itself is inferred from that description of the mechanism.",
-    "claim": "For the margin gain to continue, assets must keep repricing against a funding cost that stays low. The filing says asset and liability repricing, together with a shift toward individuals' and low-cost deposits, drove the wider spread.",
+    "basis": "Change stated in P8; the risk is inferred.",
+    "claim": "The group's president resigned and was replaced with immediate effect, creating leadership transition risk.",
     "facts": [
-     "P3"
+     "P8"
     ],
     "quotes": [
-     "The gradual repricing of assets and liabilities reflecting both the pass-through of lower reference rates on variable-rate instruments and the rollover of fixed-rate instruments at current market rates."
+     "its Board of Directors accepted the resignation submitted by Mar\u00eda Lorena Guti\u00e9rrez Botero from her position as President of the Company"
     ],
     "support": "supported"
    },
    {
-    "basis": "Rate figures are stated in P3 and P2; the link to margin pressure is inferred from the funding-structure description in P2.",
-    "claim": "The rate backdrop is a condition that could undercut the margin driver. The Central Bank stopped easing after a 25 basis point cut to 9.25%, and year-end 2026 rate expectations rose by 5.25 percentage points to 11.75%.",
+    "basis": "Ratios stated in P5; dependence on subsidiary dividends is inferred.",
+    "claim": "The holding company relies on leverage, with double leverage of 1.18x and net debt to cash dividends of 5.90x, up from 5.57x in the prior quarter.",
     "facts": [
-     "P3",
-     "P2"
+     "P5"
     ],
     "quotes": [
-     "the year-end 2026 Central Bank rate expectations began to increase in tandem, shifting 5.25 percentage points to 11.75% in 12 months"
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "Stated in F2 and P3. The condition that consumer asset quality keeps improving is inferred.",
-    "claim": "Lower credit costs added to profit. Net impairment losses were 3,538,900 versus 4,046,323 (table in millions), helped by better consumer asset quality, and loans past due more than 90 days were 3.3%.",
-    "facts": [
-     "F2",
-     "P3"
-    ],
-    "quotes": [
-     "Loans past due more than 90 days were 3.3% at December 31, 2025, 77 basis points lower compared to December 31, 2024.",
-     "Net cost of risk decreased 38 basis points in 2025 mainly driven by an improvement in the asset quality of consumer portfolio, while commercial loans slightly deteriorated."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Growth rates are stated in P3 and balances in F1. The percentage growth and balance-sheet totals may differ in basis, and I have not reconciled them.",
-    "claim": "Balance-sheet growth in deposits and loans supports the base. Total deposits grew 11.2% and the consolidated loan portfolio grew 4.6%. Customer deposits stood at 207,405,238 versus 200,872,177 (table in millions).",
-    "facts": [
-     "P3",
-     "F1"
-    ],
-    "quotes": [
-     "Total deposits grew 11.2% in 2025"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in F2 and P3. The conditions are inferred from the risk-factor summary in P2.",
-    "claim": "Fee income is a second, steadier driver. Net income from commissions and fees rose to 3,660,045 from 3,475,979 (table in millions), up 5.3%, led by pension and severance fund management, which grew 9.1%.",
-    "facts": [
-     "F2",
-     "P3"
-    ],
-    "quotes": [
-     "Net income from commissions and fees grew 5.3% during the year"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P1. The condition on approval is stated; the capital-reallocation link is the company's own description.",
-    "claim": "Acquisitions and portfolio reshaping are a potential driver, conditional on approval. Banco de Bogot\u00e1 announced the acquisition of Ita\u00fa's retail operations in Colombia and Panama, adding 277,000 clients, Ps. $6.5 trillion in loans and Ps. $4.1 trillion in deposits.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "adding 277,000 clients with Ps. $6.5 trillion in loans and Ps. $4.1 trillion in deposits"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Figures are stated in F2 and P3. Whether the other-income gain is non-recurring is inferred and not confirmed.",
-    "claim": "Reported profit growth also included non-core items that may not repeat. Other income rose to 1,415,753 from 646,177 (table in millions), and net income attributable to owners of the parent rose to 1,721,872 from 1,015,087.",
-    "facts": [
-     "F2",
-     "P3"
-    ],
-    "quotes": [
-     "Return on average equity for 2025 was 9.6% as compared to 6.0% in 2024."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P7, whose full text is mostly omitted from the packet; the interpretation is limited to the visible bullet.",
-    "claim": "The most recent quarterly report in the packet shows loan margins still improving through repricing, while the investment margin swung sharply lower.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "NIM on loans was 4.9%, up 44 bps versus 2Q26, supported by the repricing of the commercial and retail portfolios"
-    ],
-    "support": "number_not_found"
-   }
-  ],
-  "material_events": [
-   {
-    "basis": "stated in the 20-F Item 4 passage. The item names the buyer as BIC in one place and BAC elsewhere.",
-    "claim": "Banco de Bogot\u00e1's sale of its Panama subsidiary MFG to BAC was completed after regulatory authorizations were received. MFG is presented as a discontinued operation.",
-    "facts": [
-     "P1",
-     "P3"
-    ],
-    "quotes": [
-     "On March 18, 2026, following the receipt of all required regulatory authorizations, the sale of MFG to BIC was completed."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 20-F Item 4 passage, effective 2026-04-20. Status after that date is not shown.",
-    "claim": "Banco de Bogot\u00e1 announced the acquisition of Ita\u00fa's retail banking operations in Colombia and Panama. The 20-F describes it as pending regulatory approval.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "Banco de Bogot\u00e1 announced the acquisition of Ita\u00fa\u2019s retail banking operations in Colombia and Panama"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "press report (secondary source, msn.com), published 2026-11-25. No company filing in the packet confirms the change, and the snippet is truncated.",
-    "claim": "A press report says Gerardo Hern\u00e1ndez, a former financial superintendent who previously headed AV Villas, is the new president of Grupo Aval, replacing Mar\u00eda Lorena.",
-    "facts": [
-     "N1"
-    ],
-    "quotes": [
-     "La hoja de vida del nuevo presidente del Grupo Aval"
+     "Net debt / Cash dividends (2)(3) | 8.05x | 5.57x | 5.90x | 0.33 | -2.16"
     ],
     "support": "supported"
    }
   ],
-  "risks": [
+  "thesis_change": [
    {
-    "basis": "stated in P7 (3Q26 report excerpt); persistence is inferred, not stated",
-    "claim": "The latest quarterly report (3Q26) shows total net interest margin at 3.6%, with margin on investments at -0.1% versus 8.7% in 2Q26, so the earnings recovery shown in 2025 may not be steady.",
+    "basis": "Stated in P5.",
+    "claim": "The sharp annual earnings rise did not carry into the third quarter, when attributable net income was Ps 368.3 billion against 521.0 (table in Ps billions) a year earlier.",
     "facts": [
-     "P7"
+     "P5"
     ],
     "quotes": [
-     "NIM on investments, including trading income, was -0.1% versus 8.7% in 2Q26"
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "stated in P2 as a risk factor; the rate-expectation link is stated in P3; the counter is stated in F2 and P3",
-    "claim": "A mismatch between mostly fixed-rate retail loans and benchmark-sensitive institutional deposits could push funding costs up faster than loan yields if rates rise.",
-    "facts": [
-     "P2",
-     "P3",
-     "F2"
-    ],
-    "quotes": [
-     "This balance sheet structure results in the cost of interest-bearing liabilities increasing faster than interest income on loans."
+     "reported a consolidated attributable net income to shareholders of Ps 368.3 billion (Ps 15.5 per share) for 3Q2026."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in P2 (risk factor) and P3 (commentary); figures from F1 and F2",
-    "claim": "Asset quality deterioration remains a stated risk. Net impairment losses were 3,538,900 in 2025 and the loss allowance was 8,429,970 against gross loans of 192,655,943 (table in millions).",
+    "basis": "Stated in P5's income statement; the change in driver is inferred from it.",
+    "claim": "Net interest income still grew, to 2,032.9 from 1,830.7 (table in Ps billions), but interest expense now rose, by 25.6 percent, rather than fell.",
     "facts": [
-     "F1",
-     "F2",
-     "P2",
-     "P3"
+     "P5"
     ],
     "quotes": [
-     "we are exposed to a deterioration in asset quality, including the loan portfolios of our banking subsidiaries;",
-     "Net cost of risk decreased 38 basis points in 2025 mainly driven by an improvement in the asset quality of consumer portfolio, while commercial loans slightly deteriorated."
+     "Net interest income | 2,032.9 | 1,856.7 | 1,830.7 | 9.5 | 11.0",
+     "Interest expense | 5,825.4 | 5,540.5 | 4,639.8 | 5.1 | 25.6"
     ],
-    "support": "supported"
+    "support": "quote_not_found"
    },
    {
-    "basis": "risk factor stated in P2; balances in F1; the absence of observed stress is inferred from the packet content",
-    "claim": "Liquidity risk is listed as a risk factor. The group relies on customer deposits of 207,405,238 and on interbank and overnight funds, which rose to 22,655,425 from 18,509,769 (table in millions).",
+    "basis": "Stated in P5.",
+    "claim": "Total net interest margin fell to 3.6% from 4.6% a year earlier, while the margin on loans rose to 4.9% as commercial and retail portfolios repriced.",
     "facts": [
-     "F1",
-     "P2"
-    ],
-    "quotes": [
-     "we are exposed to liquidity risk;"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2 risk factors",
-    "claim": "Tax and regulatory changes could weigh on earnings: financial institutions face a temporarily higher 40% income tax rate, and the filing flags possible government-mandated investment requirements.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "the potential implementation of government-mandated investment requirements could limit operational flexibility and adversely affect the financial performance of regulated entities"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P2 and P3",
-    "claim": "Sovereign and macro risk: the filing reports that S&P downgraded Colombia's sovereign ratings after year-end and describes fiscal, inflation and political pressures that could hit the company's results.",
-    "facts": [
-     "P2",
-     "P3"
-    ],
-    "quotes": [
-     "On April 8, 2026, S&P Global Ratings downgraded Colombia",
-     "The outlooks on both ratings are stable."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in P1; the risk-factor reference to failed approvals is in the P2 summary; the outcome is unknown",
-    "claim": "Acquisition and integration risk: Banco de Bogot\u00e1's announced purchase of Ita\u00fa's retail operations in Colombia and Panama was still pending regulatory approval when the 20-F was filed.",
-    "facts": [
-     "P1",
-     "P2"
-    ],
-    "quotes": [
-     "pending regulatory approval"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in N1 (secondary press excerpt); impact is inferred and unsupported by the packet",
-    "claim": "A leadership transition may be under way: a secondary press report says Gerardo Hern\u00e1ndez, former financial superintendent and head of AV Villas, is the new president of Grupo Aval, replacing the previous head.",
-    "facts": [
-     "N1"
-    ],
-    "quotes": [
-     "El exsuperintendente financiero que pas\u00f3 de presidir AV Villas a liderar el Grupo Aval"
-    ],
-    "support": "supported"
-   }
-  ],
-  "thesis_change": [],
-  "unresolved_questions": [
-   {
-    "basis": "Figures stated in the cited 6-K excerpt; the driver and its persistence are inferred as unanswered because the surrounding report text was omitted.",
-    "claim": "Is the 3Q26 collapse in NIM on investments (-0.1% versus 8.7% in 2Q26) a one-quarter fixed-income effect or a lasting change in earnings power?",
-    "facts": [
-     "P7"
+     "P5"
     ],
     "quotes": [
      "NIM on loans was 4.9%, up 44 bps versus 2Q26, supported by the repricing of the commercial and retail portfolios, while NIM on investments, including trading income, was -0.1% versus 8.7% in 2Q26."
     ],
-    "support": "number_not_listed"
+    "support": "supported"
    },
    {
-    "basis": "2025 figure stated in the 20-F statement; the absence of 2026 profit figures is inferred from the omitted portions of the 3Q26 report.",
-    "claim": "What were 2026 year-to-date and 3Q26 net income attributable to owners, and are they holding the 2025 level?",
+    "basis": "Stated in P5.",
+    "claim": "Net impairment losses rose to 1,257.6 from 921.7 (table in Ps billions) a year earlier, reversing the earlier relief to profit.",
     "facts": [
-     "F2",
+     "P5"
+    ],
+    "quotes": [
+     "Net impairment loss on financial assets | 1,257.6 | 908.3 | 921.7 | 38.5 | 36.4"
+    ],
+    "support": "quote_not_found"
+   },
+   {
+    "basis": "Figures stated in P5; the conclusion about persistence is inferred.",
+    "claim": "Long past-due loans stayed low at 3.1%, down from 3.4% a year earlier, yet net cost of risk rose to 2.5%, so lower credit costs did not persist in the quarter.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Loans past due more than 90 days were 3.1% as of September 30, 2026, stable versus June 30, 2026 and down from 3.4% as of September 30, 2025.",
+     "Cost of risk, net, for the quarter reached 2.5%, increasing 64 bps versus the previous quarter and 51 bps versus the same quarter of 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5.",
+    "claim": "Customer deposits continued to grow, to 224,259.4 (table in Ps billions), up 12.0% year over year.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Customer deposits | 224,259.4 | 221,470.3 | 200,283.9 | 1.3% | 12.0%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5.",
+    "claim": "Quarterly net fee income slipped to 931.6 from 948.1 (table in Ps billions) and pension and severance fees fell to 321.3 from 335.8, although nine-month net fee income was up 3.7%.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Net income from commissions and fees | 931.6 | 906.9 | 948.1 | 2.7 | (1.7)",
+     "Pension and severance fund management | 321.3 | 313.3 | 335.8 | 2.5 | (4.3)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5.",
+    "claim": "The Colombian part of the Ita\u00fa retail purchase was completed in August, adding loans of Ps 6,668.5 billion and deposits of Ps 3,984.9 billion.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "In August, Banco de Bogot\u00e1 completed the transfer of certain assets and liabilities of Ita\u00fa\u2019s retail banking business in Colombia, adding loans of Ps 6,668.5 billion and deposits of Ps 3,984.9 billion as of the closing date."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of macroeconomic data in the visible text of P5 to P9.",
+    "claim": "The newer items report loan growth of 10.1% year over year but the visible text gives no updated GDP or household consumption data to test the dependence on economic recovery.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Grupo Aval\u2019s consolidated loan portfolio grew 4.7% in the quarter and 10.1% year over year; excluding Ita\u00fa, it grew 1.4% and 6.5% respectively."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5.",
+    "claim": "Cost to income worsened to 52.6% from 50.3% a year earlier, with other expenses at 2,544.5 against 2,163.1 (table in Ps billions).",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Cost to income reached 52.6%, 330 bps and 231 bps higher compared to 2Q26 and 3Q25, respectively.",
+     "Total other expenses | 2,544.5 | 2,356.9 | 2,163.1 | 8.0 | 17.6"
+    ],
+    "support": "quote_not_found"
+   },
+   {
+    "basis": "Figures stated in P5; the heavier risk is inferred from them.",
+    "claim": "Credit losses grew heavier, with consumer cost of risk before recoveries at 6.4% against 4.8% a year earlier.",
+    "facts": [
+     "P5",
+     "P2"
+    ],
+    "quotes": [
+     "Consumer | (1,025.4) | (772.3) | (711.0) | 32.8 | 44.2 | 6.4% | 5.1% | 4.8%",
+     "Excluding Ita\u00fa initial provisions, it was 2.1%."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of any update in the visible text of P5 to P9.",
+    "claim": "The visible text of the newer items does not update the risk from government-mandated investment requirements or policy and tax changes.",
+    "facts": [
+     "P2",
+     "P5"
+    ],
+    "quotes": [
+     "Additionally, the potential implementation of government-mandated investment requirements could limit operational flexibility and adversely affect the financial performance of regulated entities."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Exposure stated in P2; P7 as supplied concerns a dividend payment.",
+    "claim": "Anti-corruption exposure is a listed risk, and the visible text of the newer items does not address it or any Corficolombiana agreement with the U.S. DOJ.",
+    "facts": [
+     "P2",
      "P7"
     ],
     "quotes": [
-     "Owners of the parent | 1,721,872 | 1,015,087 | 739,003"
+     "we are exposed to legal claims about violations of anti-corruption laws and other laws in the jurisdictions in which we operate;",
+     "the payment of dividends scheduled for December 2026, was made"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Completion stated in P5; the shift in risk is inferred with P2.",
+    "claim": "The Colombian Ita\u00fa retail transfer is complete, so for that part the exposure has moved from approval to integration and the performance of the acquired business.",
+    "facts": [
+     "P5",
+     "P2"
+    ],
+    "quotes": [
+     "In August, Banco de Bogot\u00e1 completed the transfer of certain assets and liabilities of Ita\u00fa\u2019s retail banking business in Colombia",
+     "we are exposed to risks derived from acquisitions and strategic partnerships not performing in accordance with expectations, failing to receive required regulatory approvals or disrupting our operations;"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Balances stated in P5 and the risk in P2; continued relevance is inferred.",
+    "claim": "Liquidity risk remains relevant to a deposit-funded balance sheet, with customer deposits at 224,259.4 out of total funding of 293,507.0 (table in Ps billions).",
+    "facts": [
+     "P5",
+     "P2"
+    ],
+    "quotes": [
+     "we are exposed to liquidity risk;",
+     "Total funding | 293,507.0 | 291,894.1 | 272,137.0 | 0.6% | 7.9%"
+    ],
+    "support": "supported"
+   }
+  ],
+  "unresolved_questions": [
+   {
+    "basis": "The figures are stated in P5. Whether the effect persists is not addressed in the visible text.",
+    "claim": "Was the fall in NIM on investments, including trading income, to -0.1% from 8.7% in the prior quarter a temporary market effect or a lasting drag on earnings?",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "NIM on loans was 4.9%, up 44 bps versus 2Q26, supported by the repricing of the commercial and retail portfolios, while NIM on investments, including trading income, was -0.1% versus 8.7% in 2Q26."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from P5, which gives the total excluding Ita\u00fa provisions but shows no split by loan category in the visible text.",
+    "claim": "How much of the rise in net cost of risk to 2.5% is a one-time charge for the Ita\u00fa acquisition, and how much is weaker underlying consumer and mortgage credit?",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Excluding Ita\u00fa initial provisions, it was 2.1%.",
+     "Consumer | (1,025.4) | (772.3) | (711.0) | 32.8 | 44.2 | 6.4% | 5.1% | 4.8%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The amounts are stated in P5. No explanation appears in the visible text.",
+    "claim": "What makes up the 340.6 (table in Ps billions) in the 'Other' line of other income, compared with 80.5 in the prior quarter, and will it recur?",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Other | 340.6 | 80.5 | 66.4 | 322.9 | 413.1"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred. P1 reports acquisitions advanced by Corficolombiana, but no visible item links them to these balance changes.",
+    "claim": "Which transactions or reclassifications explain own-use and operating-lease property, plant and equipment rising to 10,055.1 from a pro forma 4,284.3, and goodwill rising to 2,715.9 from 2,063.0 (table in Ps billions)?",
+    "facts": [
+     "P5",
+     "P1"
+    ],
+    "quotes": [
+     "Own-use property, plant and equipment for own-use and given in operating lease, net | 10,055.1 | 9,864.9 | 4,284.3 | 1.9% | 134.7%",
+     "Goodwill | 2,715.9 | 2,716.1 | 2,063.0 | 0.0% | 31.6%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "P5 states that the process was ongoing. No later item reports its completion.",
+    "claim": "Will the reported third-quarter figures change once the statutory auditor's review of the financial statements is complete?",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "As of the date of this quarterly call, this process is still ongoing."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "P8 announces the resignation and replacement but gives no reason for the resignation.",
+    "claim": "Why did the company's President resign, and will the new leadership change strategy or capital allocation?",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "\u201cWith Gerardo Hern\u00e1ndez assuming the presidency, we are taking the next step in the Group\u2019s leadership transition and beginning a new phase in which we will refine our direction where necessary, with focus and disciplined execution, to grow in an orderly and profitable manner.\u201d"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the reference to capital in P8 and the loan additions in P5. The visible text gives no regulatory capital ratios.",
+    "claim": "How much capital headroom do the banks and the conglomerate have after the Ita\u00fa acquisition and loan growth, and does the capital position need strengthening?",
+    "facts": [
+     "P8",
+     "P5"
+    ],
+    "quotes": [
+     "His deep understanding of macroeconomic dynamics, corporate governance and prudent risk management represents a significant strategic asset for strengthening the Group\u2019s capital position."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the holding company indicators in P5. No maturity coverage plan is visible.",
+    "claim": "How will the holding company service and refinance its debt, including the US$ 1,000 million international issuance, given liquid assets of 707.7 and net debt to cash dividends of 5.90x?",
+    "facts": [
+     "P5",
+     "P1"
+    ],
+    "quotes": [
+     "Total liquid assets | 707.7",
+     "Net debt / Cash dividends (2)(3) | 8.05x | 5.57x | 5.90x | 0.33 | -2.16",
+     "Only Senior Notes due 2030 are outstanding:"
     ],
     "support": "number_not_listed"
    },
    {
-    "basis": "Announcement and pending status stated in the 20-F Item 4; the later status is unknown from the evidence.",
-    "claim": "Has the acquisition of Ita\u00fa's retail banking operations in Colombia and Panama received regulatory approval and closed, and how is it funded and what is its effect on capital?",
+    "basis": "Inferred from the growth rates in P5 and the structural exposure described in P2. No current sensitivity figure is visible.",
+    "claim": "How exposed is the net interest margin to further increases in funding rates, given interest expense grew 25.6% year on year against 21.4% for interest income?",
     "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "On December 23, 2025, Banco de Bogot\u00e1 announced the acquisition of Ita\u00fa\u2019s retail banking operations in Colombia and Panama, adding 277,000 clients with Ps. $6.5 trillion in loans and Ps. $4.1 trillion in deposits, reinforcing its affluent segment focus and competitive positioning, pending regulatory approval."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "The change is inferred from a headline in a secondary press source only; the company's own disclosure is absent from the packet.",
-    "claim": "When did the leadership change at Grupo Aval take effect, why did it occur, and does it alter the 2026-2031 strategic framework?",
-    "facts": [
-     "N1",
-     "P1"
-    ],
-    "quotes": [
-     "La hoja de vida del nuevo presidente del Grupo Aval"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Balance sheet and deal terms stated in the 20-F; the post-closing effect is inferred as unknown because no 2026 financial statements are in the packet.",
-    "claim": "What was the financial effect on Grupo Aval of the completed MFG sale, including gain, capital released and use of proceeds?",
-    "facts": [
-     "F1",
-     "P1",
+     "P5",
+     "P2",
      "P3"
     ],
     "quotes": [
-     "On March 18, 2026, following the receipt of all required regulatory authorizations, the sale of MFG to BIC was completed."
+     "This balance sheet structure results in the cost of interest-bearing liabilities increasing faster than interest income on loans."
     ],
-    "support": "number_not_found"
+    "support": "number_not_listed"
    },
    {
-    "basis": "2025 metrics stated in the 20-F; 2026 trend is inferred as unknown because the relevant 3Q26 sections were omitted.",
-    "claim": "Did the 2025 improvement in loan asset quality and cost of risk continue through 2026, given higher inflation expectations and a 23.7% minimum wage increase?",
+    "basis": "P2 names the risk in its summary. The visible text gives no details.",
+    "claim": "Which government enforcement actions or investigations involve the group, and what is the possible financial effect?",
     "facts": [
-     "P3",
-     "P7"
+     "P2"
     ],
     "quotes": [
-     "Loans past due more than 90 days were 3.3% at December 31, 2025, 77 basis points lower compared to December 31, 2024."
+     "we are exposed to risks related to our partaking in government enforcement actions and/or ongoing governmental investigations;"
     ],
     "support": "supported"
    }
