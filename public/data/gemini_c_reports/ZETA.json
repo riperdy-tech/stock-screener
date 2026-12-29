@@ -6,31 +6,58 @@
   "accepted": "2026-11-09T21:30:44.000Z",
   "accepted_utc": "2026-11-10T02:30:44Z",
   "accession": "0001193125-26-453696",
-  "decision_time": "2026-12-05T04:10:35Z",
+  "decision_time": "2026-12-29T13:03:22Z",
   "form": "10-Q",
   "period": "2026-09-30"
  },
  "chance_above_price": null,
- "claims": 92,
- "claims_supported": 86,
- "date": "2026-12-05T04:10:35Z",
+ "claims": 128,
+ "claims_supported": 127,
+ "date": "2026-12-29T13:03:22Z",
  "family": "operating",
  "flags": [
-  "Zeta signed a merger agreement to acquire Tealium for $525 million in aggregate consideration plus potential stock earnouts of up to $200 million. The evidence does not show that the deal has closed.",
-  "On the same day as the Tealium deal, Zeta announced updated guidance for the fourth quarter and full year of 2026, and initial guidance for the first quarter and full year of 2027. A press report says the fourth-quarter revenue guidance was raised.",
-  "With third-quarter 2026 results, Zeta raised its full-year 2026 revenue guidance, adding $37 million at the midpoint to reach $1,855 million. It also raised its adjusted EBITDA, free cash flow and GAAP EPS guidance."
+  "Zeta completed its acquisition of Tealium for a purchase price of $525 million, of which $175 million was paid in cash and $350 million in approximately 10.2 million Zeta shares, subject to customary adjustments and holdbacks, plus potential stock earnout payments of up to $200 million.",
+  "Zeta announced that it was updating guidance for the fourth quarter and full fiscal year, and was providing initial guidance for the following first quarter and fiscal year.",
+  "Zeta reported third-quarter revenue of $493 million and GAAP net income of $38 million, and raised full-year revenue guidance to $1,855 million at the midpoint."
  ],
  "in_code_book": false,
- "interest_from_filing": {
-  "fy0": "2025-12-31",
-  "kd_tagged": 0.0018862600445889504,
-  "status": "cannot_tell",
-  "tagged_value": 371000.0,
-  "version": "interest_from_filing.v1 2026-11-18 WO_NC8",
-  "why": "The tagged 371 (thousands) is 'Interest expenses, net', which the 10-K says fell 'primarily due to higher interest income earned on our money market accounts and short-term deposits', so it is net of interest income and is not the gross interest on borrowings, which the evidence does not show."
- },
  "ke": null,
- "model": "claude-sonnet-5-5",
+ "loss_record": {
+  "cause": "operating_losses",
+  "explanation": "Continuing operations lost money at the operating line in 2024 (-$67.9M) and only roughly broke even in 2025 (+$5.4M), so most of the 2024 pretax loss was operating, while 2025's loss came mainly from other expenses. Operations turned profitable in the first nine months of 2026, and the operating detail for 2019\u20132023 is not shown in the evidence, so the attribution for those earlier losses is less certain.",
+  "label": "the continuing operations themselves lose money",
+  "loss_year_notes": [],
+  "loss_years_read": [
+   {
+    "accession": "0000950170-24-021671",
+    "form": "10-K",
+    "id": "L1",
+    "period": "2023-12-31"
+   },
+   {
+    "accession": "0000950170-23-004243",
+    "form": "10-K",
+    "id": "L2",
+    "period": "2022-12-31"
+   }
+  ],
+  "quotes": [
+   {
+    "id": "P3",
+    "quote": "Income / (loss) from operations | 5,372 | (67,915)"
+   },
+   {
+    "id": "P3",
+    "quote": "Loss before income taxes: | (33,087) | (74,947)"
+   },
+   {
+    "id": "F2",
+    "quote": "Income / (loss) from operations | 45,948 | 8,752 | 44,033 | (12,466)"
+   }
+  ],
+  "version": "why_losses.v2 2026-12-06 loss years"
+ },
+ "model": "claude-sonnet-5-6",
  "news": [
   {
    "day": "2026-12-24",
@@ -101,42 +128,30 @@
    "why": "It broadens the distribution and AI capability of the just-bought Tealium asset and ties growth to platform usage, touching the points the analysis named, but it does not change the borrowing-cost figure that blocks a verdict."
   }
  ],
- "news_read": {
-  "evidence_file": "ZETA_20261205T041035Z.json",
-  "in_value": {
-   "inputs": [],
-   "runs": 2,
-   "runs_citing": 0,
-   "value_before": null
-  },
-  "rows": 2,
-  "rows_left_out": 0,
-  "text_from": [
-   "headline_and_snippet",
-   "article"
-  ],
-  "warnings": [
-   "408b1f3db3a8",
-   "2c2e9dbba033"
-  ]
- },
- "no_value_reason": "implied borrowing cost outside the allowed range",
+ "no_value_reason": "the filings show the continuing operations themselves losing money, so no value is given",
  "pending_offer": null,
  "price_at_buy_chance": null,
  "qwen_book": null,
  "rate_band_verdicts": null,
+ "reading": {
+  "date": "2026-12-29T13:03:22Z",
+  "model": "claude-sonnet-5-6 via the Claude Code command line",
+  "reused": false,
+  "run_dir": "cache/m3m_sonnet/runs/ZETA_20261229T130322Z_4f9ca9c12358_1"
+ },
  "release_truncated": [],
- "screener_commit": "8023b1dbd138b7ffac80a322966b7460820cb8a8",
+ "screener_commit": "0b5ea61e2dbded11e61cea09e3b9fc54170da9e5",
  "share_jump": null,
  "share_worth_nothing": null,
- "source": "news warning (news:2026-12-02:408b1f3db3a8:8-K:0001193125-26-485185)",
+ "source": "on request (method_changed)",
  "tasks": {
   "business_model": [
    {
-    "basis": "Stated in the cited 10-K Item 1.",
-    "claim": "Zeta sells an AI-powered, data-driven cloud marketing platform to enterprises. It offers consumer intelligence and marketing automation software used to reach consumers across channels such as email, social, web, chat and Connected TV.",
+    "basis": "Stated in the cited items.",
+    "claim": "Zeta sells a cloud platform of consumer intelligence and marketing automation software to enterprises, which use it to target and engage consumers across digital channels.",
     "facts": [
-     "P1"
+     "P1",
+     "P5"
     ],
     "quotes": [
      "Zeta is a leading AI-powered omnichannel data-driven cloud platform that provides enterprises with consumer intelligence and marketing automation software."
@@ -144,32 +159,55 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the cited 10-K Item 1.",
-    "claim": "The platform is built from core products (an email service provider, a customer data platform and a demand-side platform) plus modules and the Zeta Answers intelligence suite. Customers can buy them individually or in combination.",
+    "basis": "Stated in the cited item.",
+    "claim": "The Zeta Marketing Platform has three core products (email service provider, CDP+ data management and a demand-side platform for paid media), which customers can buy individually or in combination.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "The platform consists of three core products (Email Service Provider (\u201cESP\u201d), CDP+, and DSP) with modules that can be activated to meet our customers\u2019 specific business needs."
+     "The platform consists of three core products (Email Service Provider (\u201cESP\u201d), CDP+, and DSP) with modules that can be activated to meet our customers\u2019 specific business needs.",
+     "Our customers can purchase our products individually or in combination based on their evolving needs."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K MD&A and risk factors.",
-    "claim": "Revenue comes from subscription fees, volume-based utilization fees and professional services fees. The 10-K says a substantial portion is usage-based, which it calls less stable than subscription pricing.",
+    "basis": "Stated in the cited item.",
+    "claim": "The Zeta Answers intelligence suite is offered for a licensing fee and/or an incremental fee based on how much the customer uses the platform, under agreements that are typically quarterly or annual.",
     "facts": [
-     "P3",
+     "P1"
+    ],
+    "quotes": [
+     "We offer the Zeta Answers suite for a licensing fee and/or an incremental fee based on customers\u2019 utilization of the ZMP.",
+     "The terms of our subscription agreements are typically quarterly or annual."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited items.",
+    "claim": "Revenue comes primarily from subscription fees, volume-based utilization fees and professional services fees for use of the platform.",
+    "facts": [
+     "P5",
+     "P3"
+    ],
+    "quotes": [
+     "Our revenue primarily arises from use of our technology platform via subscription fees, volume-based utilization fees and fees for professional services."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item.",
+    "claim": "A substantial portion of revenue is usage-based, so it depends on how much customers choose to use the platform.",
+    "facts": [
      "P2"
     ],
     "quotes": [
-     "Our revenue primarily arises from use of our technology platform via subscription fees, volume-based utilization fees and fees for professional services.",
      "A substantial portion of our revenue is derived from usage-based pricing, which is less stable than subscription-based pricing."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-Q MD&A. The definitions of direct and integrated platform are in the earnings release.",
-    "claim": "Revenue is split between direct platform revenue and integrated platform revenue, which uses API integrations with third parties. In the latest nine months the integrated share rose to 28% from 25%, and the direct share fell to 72% from 75%.",
+    "basis": "Stated in the cited items.",
+    "claim": "In the nine months to September 30, 2026, direct platforms produced 72% of revenue and integrated platforms, which use connections to third parties, produced 28%, compared with 75% and 25% a year earlier.",
     "facts": [
      "P5",
      "P7"
@@ -180,8 +218,20 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K MD&A. The $1,000,000 threshold is the 10-K definition of a super-scaled customer.",
-    "claim": "Customers are mainly large enterprises, and a small group of super-scaled customers (at least $1,000,000 of trailing-twelve-month revenue) produces most of the revenue. At year-end 2025 there were 184 of them, representing 87% of total revenue.",
+    "basis": "Stated in the cited items.",
+    "claim": "The company reports a single reportable segment, with the Chief Executive Officer as chief operating decision maker.",
+    "facts": [
+     "P3",
+     "P5"
+    ],
+    "quotes": [
+     "The Company\u2019s CODM is the Chief Executive Officer."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item.",
+    "claim": "Revenue is concentrated in super-scaled customers (at least $1.0 million of trailing twelve-month revenue), which represented 87% of 2025 revenue.",
     "facts": [
      "P3"
     ],
@@ -191,8 +241,8 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K risk factors.",
-    "claim": "Customer concentration is notable. The top ten customers were more than one-third of total revenue in the prior fiscal year, and one customer was more than 10% of total revenue.",
+    "basis": "Stated in the cited item.",
+    "claim": "In 2025 the top ten customers provided more than one-third of revenue, and one customer provided more than 10%.",
     "facts": [
      "P2"
     ],
@@ -202,44 +252,32 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-Q MD&A.",
-    "claim": "Zeta reports as a single segment. The Chief Executive Officer is the chief operating decision maker, so there are no separate segment results in the evidence.",
-    "facts": [
-     "P5"
-    ],
-    "quotes": [
-     "We operate as a single reportable segment to reflect the way our Chief Operating Decision Maker (\u201cCODM\u201d) reviews and assesses the performance of the business."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-Q MD&A and the earnings release.",
-    "claim": "Two drivers move revenue. The super-scaled customer count rose 18% to 212, and super-scaled customer average revenue per user rose 22% to $2.0 million for the quarter. The filing attributes the count increase to higher platform usage and new additions.",
+    "basis": "Stated in the cited items.",
+    "claim": "Customer count is one revenue driver: super-scaled customers rose 18% to 212 as of September 30, 2026.",
     "facts": [
      "P5",
      "P7"
     ],
     "quotes": [
-     "Super-scaled customers increased 18% to 212 as of September 30, 2026, compared to 180 as of September 30, 2025, primarily due to higher usage of our platform among our customers and new additions to our super-scaled customer base.",
+     "Super-scaled customers increased 18% to 212 as of September 30, 2026, compared to 180 as of September 30, 2025, primarily due to higher usage of our platform among our customers and new additions to our super-scaled customer base."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited items.",
+    "claim": "Spend per customer is another driver: quarterly super-scaled ARPU rose 22% to $2.0 million in the quarter to September 30, 2026.",
+    "facts": [
+     "P5",
+     "P7"
+    ],
+    "quotes": [
      "Super-scaled customer Average Revenue Per User (\u201cARPU\u201d) increased 22% to $2.0 million (across 212 customers) for the three months ended September 30, 2026, compared to $1.6 million (across 180 customers) for the three months ended September 30, 2025."
     ],
     "support": "supported"
    },
    {
-    "basis": "Statement figures come from the 10-Q income statement. The growth percentages are stated in the earnings release and are the company's own non-GAAP framing.",
-    "claim": "Quarterly revenue was 492,658 against 337,169 a year earlier (table in thousands). The company cites 46% growth, or 30% excluding Marigold and political candidate revenue, so acquired revenue contributes materially to reported growth.",
-    "facts": [
-     "F2",
-     "P7"
-    ],
-    "quotes": [
-     "Delivered revenue of $493 million for the third quarter, an increase of 46% Y/Y or 30% Y/Y excluding Marigold and political candidate revenue, an acceleration from 28% growth excluding Marigold last quarter."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-K MD&A.",
-    "claim": "In the prior fiscal year, revenue growth came from both existing customers and new customers, including acquisitions. Of the revenue increase, $190.9 million came from existing customers and $108.0 million from new customers, which included approximately $84.2 million from acquisitions.",
+    "basis": "Stated in the cited item.",
+    "claim": "Existing customers supplied most of the 2025 revenue increase, $190.9 million against $108.0 million from new customers, of which about $84.2 million came from acquisitions.",
     "facts": [
      "P3"
     ],
@@ -249,73 +287,30 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K MD&A.",
-    "claim": "Existing customers expand their spend. The company's net revenue retention rate (political and advocacy customers excluded) was 128.0%, up from 113.6% the year before.",
+    "basis": "Stated in the cited item.",
+    "claim": "Acquisitions also move revenue: Marigold's Enterprise Business contributed $48.0 million of the $492.7 million of revenue in the third quarter of 2026.",
     "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Our annual NRR rate was 128.0% and 113.6% for the years ended December 31, 2025 and 2024, respectively."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Statement figures come from the 10-Q. The explanation of the cost increase is stated in the 10-K MD&A.",
-    "claim": "The largest cost is cost of revenues (excluding depreciation and amortization), mainly media and marketing costs paid to publishers and partners plus employee costs. It rises with revenue: 195,633 against 133,224 a year earlier for the quarter (table in thousands).",
-    "facts": [
-     "F2",
-     "P3"
-    ],
-    "quotes": [
-     "Cost of revenues excludes depreciation and amortization and consists primarily of media and marketing costs and certain employee-related costs.",
-     "This increase was primarily driven by $89.9 million of incremental media costs related to incremental revenues, higher technology expenses of $22.8 million and employee-related costs of $1.3 million."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Figures come from the 10-Q income statement. The expense descriptions are stated in the MD&A.",
-    "claim": "Operating costs beyond cost of revenues are selling and marketing, general and administrative, and research and development. For the nine months these were 315,884, 224,288 and 128,724 (table in thousands). Management says it expects to keep increasing research and development spending.",
-    "facts": [
-     "F2",
-     "P3"
-    ],
-    "quotes": [
-     "We expect to continue to invest in research and development in order to develop our technology platform to drive incremental value and growth, and as a result we expect research and development expenses to increase in absolute dollars in future periods."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-Q cash flow statement and the earnings release.",
-    "claim": "Stock-based compensation is a large non-cash cost that is spread across operating lines. It was 155,125 for the nine months against 134,090 a year earlier (table in thousands).",
-    "facts": [
-     "F3",
      "P7"
     ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-Q income statement.",
-    "claim": "Reported profitability turned positive. For the nine months, income from operations was 44,033 against a loss of (12,466), and net income was 33,199 against a net loss of (38,048) (table in thousands).",
-    "facts": [
-     "F2"
+    "quotes": [
+     "Reflects the removal of Marigold\u2019s Enterprise Business contribution to revenue of $48.0 million and political candidate revenue of $7.4 million from total GAAP revenue of $492.7 million."
     ],
-    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Operating cash flow is stated in the 10-Q cash flow statement. Free cash flow comes from the company's earnings release reconciliation.",
-    "claim": "The business converts revenue to cash. Nine-month net cash from operations was 210,260 against 134,767 a year earlier, and company-defined free cash flow was 181,169 (table in thousands).",
+    "basis": "Company statement in a press release.",
+    "claim": "Tealium, an enterprise data infrastructure company whose acquisition closed on December 8, 2026, is described as adding approximately $170 million in predominantly recurring revenue.",
     "facts": [
-     "F3",
-     "P7"
+     "P8"
     ],
-    "quotes": [],
+    "quotes": [
+     "Tealium adds approximately $170 million in predominantly recurring revenue"
+    ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K MD&A and risk factors.",
-    "claim": "Revenue is seasonal and cyclical. The fourth quarter is usually stronger because of holiday shopping, the first quarter is weaker, and political customers lift revenue in election years.",
+    "basis": "Stated in the cited items.",
+    "claim": "Revenue is seasonal, with marketing activity historically higher in the fourth quarter for holiday shopping than in the first quarter.",
     "facts": [
      "P3",
      "P2"
@@ -326,34 +321,88 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K MD&A.",
-    "claim": "The sales motion starts with Zeta Answers, an intelligence module the company uses to win customers and then expand them across products and channels.",
+    "basis": "Stated in the cited items.",
+    "claim": "Election cycles affect revenue, which is generally higher in presidential and, to a lesser extent, midterm election years.",
     "facts": [
-     "P3"
+     "P3",
+     "P2"
     ],
     "quotes": [
-     "We adhere to a \u201cland, expand, extend\u201d sales model.",
-     "Zeta Answers suite has been a proven way to land scaled customers, with minimal cost of implementation and high value adoption."
+     "In addition, political and advocacy customers are impacted by political cycles, with generally higher activity in presidential and, to a lesser extent, midterm election years."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 8-K. The Marigold reference is in the 10-K MD&A.",
-    "claim": "Acquisitions are part of how Zeta grows. It closed the Marigold Enterprise Business purchase in the prior year. After the quarter it agreed to acquire Tealium for aggregate consideration of $525 million, plus potential earnout payments of up to $200 million in stock.",
+    "basis": "Stated in the cited item.",
+    "claim": "Cost of revenues consists mainly of media and marketing fees paid to publishers, media owners and partners, plus certain employee costs, and varies with revenue mix.",
     "facts": [
-     "P8",
+     "P5"
+    ],
+    "quotes": [
+     "Media and marketing costs consist primarily of fees paid to third-party publishers, media owners or managers, and strategic partners that are directly related to revenue-generating events."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item.",
+    "claim": "The 2025 rise in cost of revenues was driven primarily by $89.9 million of added media costs tied to higher revenue, with higher technology expenses of $22.8 million.",
+    "facts": [
      "P3"
     ],
     "quotes": [
-     "aggregate consideration of $525 million (the \u201cPurchase Price\u201d) plus potential earnout payments of up to $200 million in stock based on the achievement of certain performance targets"
+     "This increase was primarily driven by $89.9 million of incremental media costs related to incremental revenues, higher technology expenses of $22.8 million and employee-related costs of $1.3 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures from the income statement; the ranking is inferred by comparing its expense lines.",
+    "claim": "For the nine months to September 30, 2026, the largest operating expenses were cost of revenues of $539,076, selling and marketing of $315,884 and general and administrative of $224,288 (table in thousands).",
+    "facts": [
+     "F2",
+     "P7"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "The amount is in the cash flow statement and the release; calling it significant is inferred from its size relative to the expense lines.",
+    "claim": "Stock-based compensation is a significant non-cash cost spread across the expense lines, totaling $155,125 (table in thousands) in the nine months to September 30, 2026.",
+    "facts": [
+     "F3",
+     "P7"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited items.",
+    "claim": "General, selling and research expenses are driven largely by employee costs, and general and administrative expense also includes technology and infrastructure costs.",
+    "facts": [
+     "P5",
+     "P3"
+    ],
+    "quotes": [
+     "Selling and marketing expenses primarily consist of employee-related costs, including salaries, bonuses, employee benefits costs, stock-based compensation and commission costs for our sales and marketing personnel."
     ],
     "support": "supported"
    }
   ],
   "competitive_position": [
    {
-    "basis": "Stated in the 10-K Item 1 business section.",
-    "claim": "Zeta presents itself as an AI-powered omnichannel marketing platform whose edge is a proprietary identity data set covering more than 245 million individuals in the U.S. and more than 535 million globally.",
+    "basis": "Stated in the cited items; this is the company's own description.",
+    "claim": "Zeta describes itself as an AI-powered marketing cloud whose platform has identity data at its core and provides consumer intelligence and marketing automation software across channels.",
+    "facts": [
+     "P1",
+     "P5"
+    ],
+    "quotes": [
+     "Our Zeta Marketing Platform, or ZMP, is an AI-powered marketing platform with identity data at its core."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K; not independently verified in the evidence.",
+    "claim": "The company reports a proprietary, partner and public data set covering more than 245 million individuals in the U.S. and more than 535 million globally.",
     "facts": [
      "P1"
     ],
@@ -363,20 +412,63 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the income statement and the earnings release.",
-    "claim": "Revenue in the latest quarter was 492,658 (table in thousands) against 337,169 a year earlier. Management cites 46% growth, or 30% excluding Marigold and political candidate revenue.",
+    "basis": "Stated in the 10-K as the company's view.",
+    "claim": "Zeta offers messaging (ESP), CDP+ and DSP products on a single platform, which it says gives customers an incentive to allocate more budget to it and commit long term.",
     "facts": [
-     "F2",
-     "P7"
+     "P1"
     ],
     "quotes": [
-     "Delivered revenue of $493 million for the third quarter, an increase of 46% Y/Y or 30% Y/Y excluding Marigold and political candidate revenue, an acceleration from 28% growth excluding Marigold last quarter."
+     "As a result, our customers are incentivized to allocate an increasing percentage of their marketing budgets to our platform and to enter long-term contractual commitments."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-Q MD&A and the earnings release.",
-    "claim": "The customer base that matters most is growing. Super-scaled customers rose 18% to 212 from 180, and the company reports quarterly super-scaled ARPU up 22% to $2.0 million.",
+    "basis": "Stated as management's belief; no competitor comparison is given.",
+    "claim": "Management believes competitors do not offer a comparable all-in-one marketing automation platform, although some offer point solutions that compete with specific tools.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "While we do not believe our competitors offer a comparable all-in-one platform solution for marketing automation, certain competitors offer point solutions that compete with specific tools and products we offer as part of the ZMP."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K; the analyst reports themselves are not in the evidence.",
+    "claim": "The company cites third-party recognition, including being named a \"Leader\" in a 2024 Forrester Wave for email marketing service providers and a \"Strong Performer\" for customer data platforms.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "In 2024, we were also recognized as a \u201cStrong Performer\u201d in The Forrester Wave\u2122: Customer Data Platforms for B2C, with the highest possible scores across six criteria, and as a \u201cChallenger\u201d in Gartner\u2019s Magic Quadrant\u2122: Multi-Channel Marketing Hubs, Q4, 2024."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K, on the company's own metric definition.",
+    "claim": "Annual net revenue retention, excluding political and advocacy customers, was 128.0% for 2025 against 113.6% for 2024.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Our annual NRR rate was 128.0% and 113.6% for the years ended December 31, 2025 and 2024, respectively."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K tenure table; reading it as a sign of loyalty follows the company's framing.",
+    "claim": "Customers with 5+ years of tenure supplied 68.2% of super-scaled customer revenue in 2025.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "5+ Years | 90 | 49.0% | 68.2%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q and earnings release.",
+    "claim": "Super-scaled customers rose 18% to 212 at September 30, 2026, and quarterly revenue per super-scaled customer rose 22% to $2.0 million.",
     "facts": [
      "P5",
      "P7"
@@ -387,391 +479,344 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K MD&A; the tenure shares come from its table.",
-    "claim": "Existing customers expanded their spend strongly, with annual net revenue retention of 128.0% against 113.6% the year before. Long-tenured super-scaled customers carry most of that segment's revenue: 90 of 184 have been customers for 5+ years and produce 68.2% of super-scaled revenue.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Our annual NRR rate was 128.0% and 113.6% for the years ended December 31, 2025 and 2024, respectively."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "Stated in the financial statements and the earnings release.",
-    "claim": "Zeta has moved to GAAP profitability and strong cash generation. Quarterly net income was 38,273 against a net loss of (3,634) a year earlier, and nine-month operating cash flow was 210,260 against 134,767 (tables in thousands). Management says this funds its investment plans.",
+    "basis": "Revenue is from the financial statement; the adjusted growth rate is the company's own non-GAAP presentation.",
+    "claim": "Third-quarter revenue was $492,658 against $337,169 a year earlier (table in thousands), and the company reports 30% growth excluding Marigold and political candidate revenue.",
     "facts": [
      "F2",
-     "F3",
      "P7"
     ],
     "quotes": [
-     "We have the free cash flow to fund this next chapter and believe our opportunity is greater than ever."
+     "Delivered revenue of $493 million for the third quarter, an increase of 46% Y/Y or 30% Y/Y excluding Marigold and political candidate revenue, an acceleration from 28% growth excluding Marigold last quarter."
     ],
     "support": "supported"
    },
    {
-    "basis": "Management statements in the earnings release and a company press release carried by a secondary outlet.",
-    "claim": "Management links growth to Athena, its AI interface. The CFO attributes accelerating growth to Athena adoption, and a company press release reports client Athena usage up 371% year over year over the holiday weekend, with overall platform usage up 132%.",
+    "basis": "Figures are stated; treating them as capacity to fund competition is an inference.",
+    "claim": "Nine-month results moved to net income of $33,199 from a loss of $(38,048), with operating cash flow of $210,260 (table in thousands).",
     "facts": [
-     "P7",
-     "N2"
+     "F2",
+     "F3"
     ],
     "quotes": [
-     "Our third-quarter results demonstrate the strength of our business, with accelerating revenue growth driven by increased Athena adoption and usage"
+     "Net cash provided by operating activities | 210,260 | 134,767"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K risk factors and MD&A.",
-    "claim": "The 10-K names intense competition as a threat. Management believes no competitor offers a comparable all-in-one platform, but acknowledges that competitors' point solutions compete with specific tools, and that larger consolidating rivals have an advantage.",
+    "basis": "Completion is stated in the 8-K; the strategic benefit is the company's expectation.",
+    "claim": "Zeta completed the acquisition of Tealium on December 8, 2026, which it says strengthens its AI infrastructure and adds real-time customer data, identity and consent capabilities.",
     "facts": [
-     "P2",
-     "P3"
+     "P8"
     ],
     "quotes": [
-     "While we do not believe our competitors offer a comparable all-in-one platform solution for marketing automation, certain competitors offer point solutions that compete with specific tools and products we offer as part of the ZMP.",
+     "Tealium helps enterprises collect and connect customer data in real time, manage identity and consent, and control how their data is used."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Company statement in a press release; no Tealium financial statements are in the evidence.",
+    "claim": "The company says Tealium adds approximately $170 million in predominantly recurring revenue, which it expects to improve long-term revenue visibility.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "Tealium adds approximately $170 million in predominantly recurring revenue"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K risk factors.",
+    "claim": "Threat: the industry is intensely competitive, and flexible master services agreements let customers change spend or terminate with limited notice.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Such agreements allow our customers to change the amount of spend through our platform or terminate our services with limited notice."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K risk factors.",
+    "claim": "Threat: customers, especially super-scaled ones, typically use numerous providers and can use competitors without significant cost or disruption.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Our customers, in particular our super-scaled customers, typically have relationships with numerous providers and can use both our platform and those of our competitors without incurring significant costs or disruption."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K risk factors.",
+    "claim": "Threat: consolidation in marketing technology favours larger companies with more assets to buy emerging companies or technologies.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
      "Larger companies typically have more assets to purchase emerging companies or technologies, which gives them a competitive edge."
     ],
     "support": "supported"
    },
    {
     "basis": "Stated in the 10-K risk factors.",
-    "claim": "Customer lock-in is weak. Customers can use rival platforms alongside Zeta at low cost, and master agreements let them change spend or terminate with limited notice. A substantial portion of revenue is usage-based.",
+    "claim": "Threat: without timely new products and enhancements, rapid technological change could make Zeta's offerings obsolete.",
     "facts": [
      "P2"
     ],
     "quotes": [
-     "Our customers, in particular our super-scaled customers, typically have relationships with numerous providers and can use both our platform and those of our competitors without incurring significant costs or disruption.",
-     "Such agreements allow our customers to change the amount of spend through our platform or terminate our services with limited notice."
+     "Without the timely introduction of new products, solutions and enhancements, our offerings could become technologically or commercially obsolete over time"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K.",
-    "claim": "Revenue is concentrated. The top ten customers made up more than one-third of revenue and one customer made up more than 10%. The 184 super-scaled customers produced 87% of revenue.",
+    "basis": "Stated in the 10-K risk factors.",
+    "claim": "Threat: revenue is concentrated, with the top ten customers above one-third of 2025 revenue and one customer above 10%.",
     "facts": [
-     "P2",
-     "P3"
+     "P2"
     ],
     "quotes": [
      "In 2025, our top ten customers accounted for more than one-third of our total revenue, and one customer accounted for more than 10% of our total revenue."
     ],
-    "support": "number_not_found"
+    "support": "supported"
    },
    {
-    "basis": "Stated in the earnings release, the 8-K and the 10-K risk factors.",
-    "claim": "Zeta is widening its position through acquisitions. Marigold's Enterprise Business contributed $48.0 million of revenue in the latest quarter, and Zeta has signed an agreement to buy Tealium for $525 million plus earnout payments of up to $200 million in stock, with $175 million in cash and $350 million in stock.",
+    "basis": "Stated in the 10-K risk factors.",
+    "claim": "Threat: a substantial portion of revenue is usage-based, which is less stable than subscription pricing.",
     "facts": [
-     "P7",
-     "P8",
      "P2"
     ],
     "quotes": [
-     "$175 million of the Purchase Price will be paid in the form of cash consideration, and $350 million of the Purchase Price will be paid in the form of shares of Class A common stock of Zeta"
+     "A substantial portion of our revenue is derived from usage-based pricing, which is less stable than subscription-based pricing."
     ],
     "support": "supported"
    },
    {
-    "basis": "Risk named in the 10-K; the mitigation is management's own claim.",
-    "claim": "The platform depends on access to consumer data, which regulation, browsers and operating-system changes could restrict. The company says its identity approach has minimal reliance on third-party cookies.",
+    "basis": "Stated in the 10-K risk factor summary.",
+    "claim": "Threat: new consumer tools, regulation and browser or mobile operating system changes could limit data collection and reduce demand for Zeta's products.",
     "facts": [
-     "P2",
-     "P1"
+     "P2"
     ],
     "quotes": [
-     "Our business and the effectiveness of our platform depends on our ability to collect and use data online.",
-     "anchored by people-based identifiers with minimal reliance on third-party cookies"
+     "New consumer tools, regulatory restrictions and potential changes to web browsers and mobile operating systems all threaten our ability to collect such data"
     ],
     "support": "supported"
    },
    {
-    "basis": "Balance sheet figures are stated; the covenant risk comes from the 10-K.",
-    "claim": "Borrowing has risen alongside acquisition spending. Long-term borrowings were 243,949 against 197,083 at the prior year-end, with cash of 340,085 (table in thousands). The credit facility carries financial maintenance covenants, which limit flexibility if breached.",
+    "basis": "Stated in the 10-K risk factor summary.",
+    "claim": "Threat: privacy, data security and evolving AI rules, or breaches of them, could harm the business.",
     "facts": [
-     "F1",
-     "P4"
+     "P2"
     ],
     "quotes": [
-     "In addition, our Senior Secured Credit Facility contains customary minimum quarterly financial maintenance covenants."
+     "Actual or perceived failures to comply with applicable data protection, privacy and security laws, regulations, standards and other requirements could adversely affect our business, results of operations and financial condition."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-K risk factor summary.",
+    "claim": "Threat: the platform depends on third parties such as data centers, and on email delivery standards set by private entities and inbox providers.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "The standards that private entities and inbox service providers adopt in the future to regulate the use and delivery of email may interfere with the effectiveness of our platform and our ability to conduct business."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the 10-Q.",
+    "claim": "The latest 10-Q reports no material changes to the risk factors in the 2025 annual report.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "There have been no material changes to the risk factors previously disclosed in Part I, Item 1A \u201cRisk Factors\u201d in our 2025 Annual Report."
     ],
     "support": "supported"
    }
   ],
   "financial_health": [
    {
-    "basis": "stated in the balance sheet",
-    "claim": "Cash and cash equivalents were 340,085 at September 30, 2026, up from 319,764 at December 31, 2025 (table in thousands). Cash is the main liquid asset on the balance sheet, and no short-term investments are listed.",
+    "basis": "Both totals are stated in F1; the comparison is inferred from them.",
+    "claim": "At September 30, 2026, total current assets of 764,503 exceeded total current liabilities of 331,850 (table in thousands).",
     "facts": [
      "F1"
     ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the balance sheet; the reason for the fall is inferred from the line items",
-    "claim": "Short-term liquidity looks comfortable: total current assets of 764,503 exceed total current liabilities of 331,850 (table in thousands). Current liabilities were 429,481 at year-end 2025, and the fall is mostly the current acquisition-related liabilities, which dropped from 149,036 to 25,169.",
-    "facts": [
-     "F1"
+    "quotes": [
+     "Total current assets | 764,503 | 685,783",
+     "Total current liabilities | 331,850 | 429,481"
     ],
-    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in the balance sheet and cash flow statement",
-    "claim": "Financial debt rose over the nine months: long-term borrowings were 243,949 against 197,083 at year-end (table in thousands). The cash flow statement shows proceeds from credit facilities of 255,799 and repayments of 210,000 in the nine months.",
+    "basis": "Stated in F1 and P7.",
+    "claim": "Cash and cash equivalents were $340,085 at September 30, 2026, against $319,764 at December 31, 2025 (table in thousands).",
     "facts": [
      "F1",
-     "F3"
+     "P7"
     ],
-    "quotes": [],
+    "quotes": [
+     "Cash and cash equivalents | $340,085 | $319,764"
+    ],
     "support": "supported"
    },
    {
-    "basis": "stated in the balance sheet; the observation on asset composition is inferred from the line items",
-    "claim": "Leverage on the balance sheet is moderate: total liabilities of 632,431 compare with total assets of 1,630,563 and stockholders' equity of 998,132 (table in thousands). Equity includes an accumulated deficit of (1,026,618), and goodwill of 532,466 and intangibles of 161,930 make up a large part of the assets.",
+    "basis": "The balance is stated in F1; its importance to liquidity is inferred from F1 and P2.",
+    "claim": "Accounts receivable of 370,252 was the largest listed component of current assets, so near-term liquidity also depends on collecting from customers (table in thousands).",
+    "facts": [
+     "F1",
+     "P2"
+    ],
+    "quotes": [
+     "If we are unable to collect customers\u2019 fees on a timely basis or at all, we could incur write-offs for bad debt, which could have a material adverse effect on our business, operating results and financial condition for the periods in which the write-offs occur."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Balances are stated in F1; the comparison with cash is inferred.",
+    "claim": "Long-term borrowings rose to 243,949 from 197,083 at December 31, 2025, and remained below the cash balance (table in thousands).",
     "facts": [
      "F1"
     ],
-    "quotes": [],
+    "quotes": [
+     "Long-term borrowings | 243,949 | 197,083"
+    ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cash flow statement and the earnings release reconciliation",
-    "claim": "Cash generation strengthened. Net cash provided by operating activities was 210,260 in the nine months against 134,767 a year earlier (table in thousands). The company reports free cash flow of 181,169 against 108,881, and 81,523 for the third quarter.",
+    "basis": "Stated in F1.",
+    "claim": "Total liabilities were 632,431 and total stockholders' equity was 998,132 at September 30, 2026, with equity net of an accumulated deficit of (1,026,618) (table in thousands).",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Total liabilities | 632,431 | 698,935",
+     "Accumulated deficit | (1,026,618) | (1,059,817)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated in F2; the comparison is inferred, and the rate sensitivity is stated in P5.",
+    "claim": "Net interest expense for the nine months to September 30, 2026 was 2,568, small beside income from operations of 44,033 (table in thousands).",
+    "facts": [
+     "F2"
+    ],
+    "quotes": [
+     "Interest expenses / (income), net | 909 | (180) | 2,568 | 317"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in F3 and P7.",
+    "claim": "Net cash provided by operating activities was $210,260 in the first nine months of 2026, up from $134,767 a year earlier (table in thousands).",
     "facts": [
      "F3",
      "P7"
     ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "figures stated in the statements; the dilution link is inferred",
-    "claim": "Quality of cash generation: stock-based compensation of 155,125 is a large non-cash add-back against net income of 33,199 (table in thousands). Receivables absorbed 48,516 of cash, and the company spent 85,513 on share repurchases, which is a use of the cash generated.",
-    "facts": [
-     "F2",
-     "F3"
+    "quotes": [
+     "Net cash provided by operating activities | $210,260 | $134,767"
     ],
-    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in the cash flow statement; the link between the loan advances and the rise in other non-current assets is inferred and the filing excerpt does not say it",
-    "claim": "Investing used 151,282 of cash in the nine months (table in thousands), including loan advances of 70,000 and acquisitions and other investments of 51,061. Other non-current assets rose to 91,768 from 4,687. Cash used in investing was therefore much larger than capital expenditures of 10,862.",
+    "basis": "Figures and definition are stated in P7; the list of items not deducted is inferred from that definition and F3.",
+    "claim": "Company-defined free cash flow, a non-GAAP measure, was $181,169 for the nine months against $108,881 a year earlier (table in thousands).",
     "facts": [
-     "F1",
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the balance sheet and the 10-K passage; the sources available to meet the obligations are inferred",
-    "claim": "Debt-like obligations that fall due include acquisition-related liabilities of 25,169 current and 28,020 non-current (table in thousands). The credit facility carries minimum quarterly financial maintenance covenants, and a breach not waived could accelerate the debt.",
-    "facts": [
-     "F1",
-     "P4"
+     "P7"
     ],
     "quotes": [
-     "In addition, our Senior Secured Credit Facility contains customary minimum quarterly financial maintenance covenants."
+     "Free cash flow | $81,523 | $47,126 | $181,169 | $108,881"
     ],
     "support": "supported"
    },
    {
-    "basis": "consideration terms are stated in the 8-K; how the cash portion would be met is inferred",
-    "claim": "A new cash need was announced on December 2, 2026: the Tealium acquisition has a purchase price of $525 million, of which $175 million is cash and $350 million is Zeta Class A stock. Earnout payments of up to $200 million are payable in stock.",
+    "basis": "Figures are stated in F3; the quality judgement is inferred.",
+    "claim": "Operating cash flow relies heavily on adding back non-cash stock-based compensation of 155,125, which compares with net income of $33,199 (table in thousands).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Stock-based compensation | 155,125 | 134,090",
+     "Net income / (loss) | $ 33,199 | $ (38,048)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in F3.",
+    "claim": "Working capital movements included cash absorbed by higher receivables (48,516) and lower accounts payable (18,824), partly offset by a 38,270 increase in accrued expenses and other current liabilities (table in thousands).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Account receivable | (48,516) | (40,314)",
+     "Accounts payable | (18,824) | (14,929)",
+     "Accrued expenses and other current liabilities | 38,270 | 38,848"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in F3.",
+    "claim": "Share repurchases of (85,513), loan advances of (70,000) and acquisitions and other investments of (51,061) were major uses of cash in the nine months (table in thousands).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Repurchase of shares | (85,513) | (85,964)",
+     "Loan advances | (70,000)",
+     "Acquisitions and other investments, net of cash acquired | (51,061) | (1,202)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in F3.",
+    "claim": "In the nine months the company drew 255,799 from credit facilities, net of issuance costs, and repaid (210,000) (table in thousands).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Proceeds from credit facilities, net of issuance costs | 255,799 | 6,250",
+     "Repayments against the credit facilities | (210,000) | (6,250)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in F1.",
+    "claim": "Acquisition-related liabilities at September 30, 2026 were 25,169 current and 28,020 non-current, with the current portion down from 149,036 at December 31, 2025 (table in thousands).",
+    "facts": [
+     "F1"
+    ],
+    "quotes": [
+     "Acquisition-related liabilities | 25,169 | 149,036",
+     "Acquisition-related liabilities | 28,020 | 39,447"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P8.",
+    "claim": "After the balance sheet date, the Tealium acquisition closed on December 8, 2026, with $175 million of the price paid in cash and $350 million in Zeta stock.",
     "facts": [
      "P8"
     ],
     "quotes": [
-     "$175 million of the Purchase Price will be paid in the form of cash consideration"
-    ],
-    "support": "supported"
-   }
-  ],
-  "growth_thesis": [
-   {
-    "basis": "Figures are stated in the cited items. The usage-based mechanism is stated in the 10-K risk factors.",
-    "claim": "Platform usage growth is the main driver. Q3 2026 revenue was 492,658 against 337,169 a year earlier (table in thousands). Management puts growth at 46% reported, or 30% excluding Marigold and political candidate revenue. For this to continue, customers must keep expanding spend on a platform that is largely usage-based.",
-    "facts": [
-     "F2",
-     "P7",
-     "P2"
-    ],
-    "quotes": [
-     "Delivered revenue of $493 million for the third quarter, an increase of 46% Y/Y or 30% Y/Y excluding Marigold and political candidate revenue, an acceleration from 28% growth excluding Marigold last quarter."
+     "$175 million of the Purchase Price was paid in cash consideration and $350 million of the Purchase Price was paid in the form of approximately 10.2 million shares of Zeta Stock"
     ],
     "support": "supported"
    },
    {
-    "basis": "Counts and growth rates are stated in the 10-Q and the release. The conditions are inferred from the 10-K risk factors.",
-    "claim": "Super-scaled customers are adding both count and spend. The count was 212 against 180 a year earlier, up 18%. Super-scaled ARPU rose 22% to $2.0 million for the quarter. For this to continue, Zeta must keep landing and expanding customers who reach the $1.0 million trailing-twelve-month threshold, and retain them.",
+    "basis": "Terms are stated in P8; the dilution effect is inferred.",
+    "claim": "The Tealium deal also carries potential earnout payments of up to $200 million, payable in stock and tied to targets for fiscal years 2027 to 2029.",
     "facts": [
-     "P5",
-     "P7",
-     "P2"
+     "P8"
     ],
     "quotes": [
-     "Super-scaled customers increased 18% to 212 as of September 30, 2026, compared to 180 as of September 30, 2025, primarily due to higher usage of our platform among our customers and new additions to our super-scaled customer base."
-    ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "Stated in the 10-K MD&A. The 2026 NRR is not in the evidence.",
-    "claim": "Expansion within existing customers drove most of 2025 revenue growth. Existing customers contributed $190.9 million of the increase, against $108.0 million from new customers. Net revenue retention was 128.0%, up from 113.6%. For this to continue, existing customers must keep increasing spend per account and channels per account.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Our annual NRR rate was 128.0% and 113.6% for the years ended December 31, 2025 and 2024, respectively."
+     "plus potential earnout payments of up to $200 million based on the achievement of certain revenue and adjusted EBITDA performance targets for fiscal years 2027, 2028 and 2029, payable in shares of Class A common stock of Zeta"
     ],
     "support": "supported"
    },
    {
-    "basis": "Amounts are stated in the release and the 8-K. The integration conditions are inferred from the 10-K risk factor.",
-    "claim": "Acquisitions add revenue on top of the underlying growth. Marigold's Enterprise Business contributed $48.0 million of Q3 2026 revenue. A Tealium acquisition is announced for $525 million, of which $175 million is cash and $350 million is Zeta Class A stock, plus up to $200 million of earnout in stock. For this to continue, integration must succeed and Zeta must be able to fund the cash and stock components.",
+    "basis": "Stated in P4.",
+    "claim": "The Senior Secured Credit Facility has quarterly financial maintenance covenants, and an unwaived default could make all outstanding debt under it immediately due.",
     "facts": [
-     "P7",
-     "P8",
-     "P2",
-     "N1"
-    ],
-    "quotes": [
-     "$175 million of the Purchase Price will be paid in the form of cash consideration, and $350 million of the Purchase Price will be paid in the form of shares of Class A common stock of Zeta"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated by the CFO in the release. The link to revenue is inferred.",
-    "claim": "Management attributes the acceleration to adoption of its AI layer, Athena, and the AthenaOS product built on it. For this to continue, Athena usage must keep converting into billed platform revenue.",
-    "facts": [
-     "P7",
-     "P1"
-    ],
-    "quotes": [
-     "Our third-quarter results demonstrate the strength of our business, with accelerating revenue growth driven by increased Athena adoption and usage"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the cash flow statement and the release. The funding role is inferred.",
-    "claim": "Internally generated cash funds the investment. Q3 operating cash flow was $91 million, up 58%, and free cash flow was $82 million, up 73%. Nine-month operating cash flow was 210,260 against 134,767 (table in thousands). This must continue for the company to fund growth and acquisitions from cash flow and avoid relying on new financing.",
-    "facts": [
-     "P7",
-     "F3"
-    ],
-    "quotes": [
-     "Generated net cash provided by operating activities of $91 million, an increase of 58% Y/Y, and free cash flow of $82 million, an increase of 73% Y/Y."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Balances are stated in the statements. The covenant condition is stated in the 10-K.",
-    "claim": "Debt capacity is part of the growth path and carries conditions. Long-term borrowings rose to 243,949 from 197,083 (table in thousands). Nine-month proceeds from credit facilities were 255,799 against repayments of 210,000. For this to continue, Zeta must stay within the facility's maintenance covenants.",
-    "facts": [
-     "F1",
-     "F3",
-     "P4"
-    ],
-    "quotes": [
-     "In addition, our Senior Secured Credit Facility contains customary minimum quarterly financial maintenance covenants."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Guidance is stated in the November 9 release. A December 2 update is announced in the 8-K but its figures are not in the evidence.",
-    "claim": "Management guidance implies growth continues but slows organically. Full-year 2026 revenue guidance is $1,853 million to $1,857 million, and Q4 guidance is $521 million to $525 million. Q4 growth excluding M&A and political candidate revenue is guided at 22% to 24%, against 30% in Q3 on a similar basis. For this to hold, Q4 holiday-season activity must come in at the guided level.",
-    "facts": [
-     "P7",
-     "P2"
-    ],
-    "quotes": [
-     "Increasing revenue guidance to a range of $1,853 million to $1,857 million, up $37 million at the midpoint from the prior guidance of $1,818 million."
-    ],
-    "support": "supported"
-   }
-  ],
-  "material_events": [
-   {
-    "basis": "Stated in the 8-K body (P8). The press report (N1) is secondary and is consistent with it.",
-    "claim": "Zeta signed a merger agreement to acquire Tealium for $525 million in aggregate consideration plus potential stock earnouts of up to $200 million. The evidence does not show that the deal has closed.",
-    "facts": [
-     "P8",
-     "N1"
-    ],
-    "quotes": [
-     "On December 2, 2026, Zeta entered into an Agreement and Plan of Merger and Reorganization"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "The guidance update is stated in the 8-K (P8). The raise to fourth-quarter revenue guidance comes from a press report (N1), which is a secondary source.",
-    "claim": "On the same day as the Tealium deal, Zeta announced updated guidance for the fourth quarter and full year of 2026, and initial guidance for the first quarter and full year of 2027. A press report says the fourth-quarter revenue guidance was raised.",
-    "facts": [
-     "P8",
-     "N1"
-    ],
-    "quotes": [
-     "is updating its guidance for the quarter ending December 31, 2026 and fiscal year 2026 and is providing initial guidance for the quarter ending March 31, 2027 and fiscal year 2027."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 8-K earnings release (P7).",
-    "claim": "With third-quarter 2026 results, Zeta raised its full-year 2026 revenue guidance, adding $37 million at the midpoint to reach $1,855 million. It also raised its adjusted EBITDA, free cash flow and GAAP EPS guidance.",
-    "facts": [
-     "P7"
-    ],
-    "quotes": [
-     "Increasing full year 2026 revenue guidance by $37 million to $1,855 million at the midpoint, up from prior guidance of $1,818 million, reflecting Y/Y growth of 42%."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-K MD&A (P3).",
-    "claim": "Zeta closed its acquisition of Marigold's Enterprise Business, which drove higher acquisition-related expenses in 2025.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "This increase was primarily driven by expenses incurred in connection with our acquisition of Marigold\u2019s Enterprise Business, which was closed on November 24, 2025."
-    ],
-    "support": "supported"
-   }
-  ],
-  "risks": [
-   {
-    "basis": "Deal terms are stated in the 8-K [P8]; the integration risk is stated in the 10-K risk factors [P2]; the harm mechanism is inferred.",
-    "claim": "The pending Tealium acquisition (a $525 million purchase price, of which $175 million is cash, $350 million is Zeta stock, plus up to $200 million of earnout in stock) adds integration, cash-use and dilution risk. This sits on top of the still-recent Marigold integration.",
-    "facts": [
-     "P8",
-     "P2"
-    ],
-    "quotes": [
-     "plus potential earnout payments of up to $200 million in stock based on the achievement of certain performance targets",
-     "Acquisitions or strategic investments could be difficult to identify and integrate (including the integration of our recent acquisition of Marigold\u2019s Enterprise Business), divert the attention of management and disrupt our business, dilute stockholder value and adversely affect our business, operating results and financial condition."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the 10-K risk factors [P2]; the 'no change' counter is stated in P6.",
-    "claim": "Revenue is concentrated: in 2025 one customer exceeded 10% of revenue and the top ten exceeded one-third. Customer agreements allow spend to be cut or services ended on limited notice, and much of revenue is usage-based.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "In 2025, our top ten customers accounted for more than one-third of our total revenue, and one customer accounted for more than 10% of our total revenue.",
-     "Such agreements allow our customers to change the amount of spend through our platform or terminate our services with limited notice."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Covenant language is stated in the 10-K [P4]; the borrowing figures are in the 10-Q statements [F1, F3]; the link to a rupture is inferred.",
-    "claim": "Debt has increased and is subject to financial maintenance covenants. Long-term borrowings were 243,949 at Sep. 30, 2026 versus 197,083 at Dec. 31, 2025 (table in thousands). A covenant default could accelerate the debt.",
-    "facts": [
-     "F1",
-     "F3",
      "P4"
     ],
     "quotes": [
@@ -779,295 +824,653 @@
      "If not waived, future defaults could cause all of the outstanding indebtedness under the Senior Secured Credit Facility to become immediately due and payable, and our access to further credit under the Senior Secured Credit Facility may terminate."
     ],
     "support": "supported"
-   },
+   }
+  ],
+  "growth_thesis": [
    {
-    "basis": "Growth figures are stated in the earnings release [P7]; the thesis-break reading is inferred.",
-    "claim": "Headline growth leans on acquisitions and political revenue. Q3 revenue grew 46% year over year but 30% excluding Marigold and political candidate revenue. Q4 guidance implies 22% to 24% growth excluding M&A and political candidate revenue.",
+    "basis": "Stated in P7.",
+    "claim": "Driver: third-quarter revenue rose 46% year over year, or 30% excluding Marigold and political candidate revenue.",
     "facts": [
      "P7",
-     "P2"
+     "F2"
     ],
     "quotes": [
-     "The revised guidance represents a year-over-year growth rate of 32% to 33%, and 22% to 24% when excluding M&A and political candidate revenue.",
-     "We may experience fluctuations in our operating results, including during presidential and, to a lesser extent, midterm election years where we generally generate higher revenues, which could make our future operating results difficult to compare and predict."
+     "Delivered revenue of $493 million for the third quarter, an increase of 46% Y/Y or 30% Y/Y excluding Marigold and political candidate revenue, an acceleration from 28% growth excluding Marigold last quarter."
     ],
     "support": "supported"
    },
    {
-    "basis": "Figures are stated in the 10-Q statements [F2, F3]; the interpretation as a risk is inferred.",
-    "claim": "GAAP profitability is thin relative to stock-based compensation and share issuance. Nine-month net income was 33,199 against stock-based compensation of 155,125, with 85,513 spent on share repurchases and 87,192 of shares issued for acquisitions (table in thousands).",
+    "basis": "Stated in P5.",
+    "claim": "Driver: the super-scaled customer count rose 18% to 212, which the company attributes to higher platform usage and new additions.",
     "facts": [
-     "F2",
-     "F3",
-     "P2"
+     "P5"
     ],
     "quotes": [
-     "We have incurred substantial stock-based compensation expense and will continue to incur stock-based compensation expense in future years as a result of our equity compensation plan under which we grant time-based and performance-based restricted stock awards."
+     "Super-scaled customers increased 18% to 212 as of September 30, 2026, compared to 180 as of September 30, 2025, primarily due to higher usage of our platform among our customers and new additions to our super-scaled customer base."
     ],
     "support": "supported"
    },
    {
-    "basis": "Guidance and the disclaimer are stated in the release [P7]; the shortfall risk is inferred.",
-    "claim": "Guidance has been raised repeatedly, including full-year revenue to $1,855 million at the midpoint (up 42%), and the company says there is no assurance it will be achieved. A Q4 shortfall would break the 'beat and raise' pattern. The company updated guidance again on Dec 2.",
+    "basis": "Inferred from the risk factors in P2.",
+    "claim": "Condition: for the customer-count driver to continue, Zeta must keep winning and retaining super-scaled customers, many of whom have no automatic renewal or exclusivity obligation and can also use competitors.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Many of our contracts and relationships with customers do not include automatic renewal or exclusive obligations requiring them to use our platform or maintain or increase their use of our platform."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P5.",
+    "claim": "Driver: super-scaled customer quarterly ARPU rose 22% to $2.0 million.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "Super-scaled customer Average Revenue Per User (\u201cARPU\u201d) increased 22% to $2.0 million (across 212 customers) for the three months ended September 30, 2026, compared to $1.6 million (across 180 customers) for the three months ended September 30, 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from P2.",
+    "claim": "Condition: ARPU growth requires customers to keep or raise their usage and marketing spend, because a substantial part of revenue is usage-based.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "A substantial portion of our revenue is derived from usage-based pricing, which is less stable than subscription-based pricing."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3.",
+    "claim": "Driver: existing customers supplied $190.9 million of the last full year's revenue increase, against $108.0 million from new customers, of which approximately $84.2 million came from acquisitions.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "The increase in revenues is attributable to incremental revenues of $108.0 million from new customers (including approximately $84.2 million from acquisitions) and $190.9 million from existing customers."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Metrics and strategy stated in P3; their role as a condition is inferred.",
+    "claim": "Condition: continued expansion depends on existing customers adopting more products and channels; channels per super-scaled customer rose to 3.3 from 3.0 and annual net revenue retention to 128.0% from 113.6%.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "As part of this strategy, we expect to drive expansion in the number of channels per super-scaled customer.",
+     "Our annual NRR rate was 128.0% and 113.6% for the years ended December 31, 2025 and 2024, respectively."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Management statement in P7.",
+    "claim": "Driver: management says increased Athena adoption and usage is accelerating revenue growth.",
     "facts": [
      "P7",
+     "P1"
+    ],
+    "quotes": [
+     "\u201cOur third-quarter results demonstrate the strength of our business, with accelerating revenue growth driven by increased Athena adoption and usage,\u201d said Chris Greiner, Zeta\u2019s CFO."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from P2.",
+    "claim": "Condition: the AI-driven growth requires Zeta to keep innovating against intense competition and rapid technology change.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Without the timely introduction of new products, solutions and enhancements, our offerings could become technologically or commercially obsolete over time, or we may be required to make unanticipated and costly changes to our platform or business model, in which case our revenue and operating results would suffer."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P7.",
+    "claim": "Driver: the acquired Marigold Enterprise Business contributed $48.0 million of third-quarter revenue of $492.7 million.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "Reflects the removal of Marigold\u2019s Enterprise Business contribution to revenue of $48.0 million and political candidate revenue of $7.4 million from total GAAP revenue of $492.7 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P8.",
+    "claim": "Driver: the Tealium acquisition adds approximately $170 million in predominantly recurring revenue.",
+    "facts": [
      "P8"
     ],
     "quotes": [
-     "Increasing full year 2026 revenue guidance by $37 million to $1,855 million at the midpoint, up from prior guidance of $1,818 million, reflecting Y/Y growth of 42%.",
-     "There can be no assurance that the Company will achieve the results expressed by this guidance or the targets."
+     "Tealium adds approximately $170 million in predominantly recurring revenue, and acost of revenue margin below 30%, which is expected to increase Zeta's long-term revenue visibility."
     ],
-    "support": "number_not_listed"
+    "support": "supported"
    },
    {
-    "basis": "Stated in the 10-K risk factors [P2] and the 10-Q [P6]; no concrete action is shown.",
-    "claim": "The platform depends on collecting and using consumer data, which privacy rules, browser changes and AI regulation could restrict.",
+    "basis": "Inferred from P2; the risk factor predates the Tealium deal.",
+    "claim": "Condition: acquisition-led growth requires the acquired businesses to be integrated successfully without disrupting operations.",
     "facts": [
      "P2",
-     "P6"
+     "P8"
     ],
     "quotes": [
-     "Our business and the effectiveness of our platform depends on our ability to collect and use data online.",
-     "There have been no material changes to the risk factors previously disclosed in Part I, Item 1A \u201cRisk Factors\u201d in our 2025 Annual Report."
+     "\u2022 Acquisitions or strategic investments could be difficult to identify and integrate (including the integration of our recent acquisition of Marigold\u2019s Enterprise Business), divert the attention of management and disrupt our business, dilute stockholder value and adversely affect our business, operating results and financial condition."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Amount stated in P7 and cyclicality in P2; the condition is inferred.",
+    "claim": "Driver: political candidate revenue added $7.4 million in the third quarter, and it depends on election cycles recurring at similar strength.",
+    "facts": [
+     "P7",
+     "P2"
+    ],
+    "quotes": [
+     "Our revenues are also impacted by political cycles in which we generally generate higher revenues in congressional elections years, and particularly presidential election years and, to a lesser extent, midterm election years."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated as a dependency in P2.",
+    "claim": "Condition: the data-driven platform must remain able to collect and use consumer data despite browser, device and privacy-regulation changes.",
+    "facts": [
+     "P2",
+     "P1"
+    ],
+    "quotes": [
+     "Our business and the effectiveness of our platform depends on our ability to collect and use data online."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures stated in F3; the funding condition is inferred.",
+    "claim": "Condition: continued investment and acquisitions need funding; nine-month operating cash flow was $210,260 against $134,767 a year earlier (table in thousands).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Net cash provided by operating activities | $ 210,260 | $ 134,767"
+    ],
+    "support": "quote_not_found"
+   }
+  ],
+  "material_events": [
+   {
+    "basis": "stated in the cited items",
+    "claim": "Zeta completed its acquisition of Tealium for a purchase price of $525 million, of which $175 million was paid in cash and $350 million in approximately 10.2 million Zeta shares, subject to customary adjustments and holdbacks, plus potential stock earnout payments of up to $200 million.",
+    "facts": [
+     "P8",
+     "P9"
+    ],
+    "quotes": [
+     "On December 8, 2026, Zeta completed its previously announced acquisition of Tealium, pursuant to an Agreement and Plan of Merger and Reorganization, dated as of December 2, 2026 (the \u201cMerger Agreement\u201d).",
+     "$175 million of the Purchase Price was paid in cash consideration and $350 million of the Purchase Price was paid in the form of approximately 10.2 million shares of Zeta Stock"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item; the updated figures are not shown in the visible text",
+    "claim": "Zeta announced that it was updating guidance for the fourth quarter and full fiscal year, and was providing initial guidance for the following first quarter and fiscal year.",
+    "facts": [
+     "P9"
+    ],
+    "quotes": [
+     "is updating its guidance for the quarter ending December 31, 2026 and fiscal year 2026 and is providing initial guidance for the quarter ending March 31, 2027 and fiscal year 2027."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Zeta reported third-quarter revenue of $493 million and GAAP net income of $38 million, and raised full-year revenue guidance to $1,855 million at the midpoint.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "Delivered revenue of $493 million for the third quarter",
+     "Achieved positive GAAP net income of $38 million, and diluted GAAP earnings per share of $0.14 for the third quarter.",
+     "Increasing full year 2026 revenue guidance by $37 million to $1,855 million at the midpoint, up from prior guidance of $1,818 million, reflecting Y/Y growth of 42%."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item; dates and terms are not given",
+    "claim": "Zeta made acquisitions of Senso Agentic Inc. and Social Audience B.V., which its third-quarter release calls recent.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "the expected benefits of our recent acquisitions of Senso Agentic Inc. and Social Audience B.V."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "Zeta closed its acquisition of Marigold\u2019s Enterprise Business.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "our acquisition of Marigold\u2019s Enterprise Business, which was closed on November 24, 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "amount stated in F2; nature inferred from the general description of restructuring expenses in P5",
+    "claim": "Zeta recorded internal restructuring expenses of 9,375 (table in thousands) in the nine months ended in September of the current year; this is not a bankruptcy.",
+    "facts": [
+     "F2",
+     "P5"
+    ],
+    "quotes": [
+     "Restructuring expenses | 2,623 | 0 | 9,375 | 3,152",
+     "Restructuring expenses primarily consist of employee termination costs due to internal restructuring."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item",
+    "claim": "In the nine-month period Zeta drew 255,799 net of issuance costs from credit facilities and repaid 210,000 (table in thousands).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Proceeds from credit facilities, net of issuance costs | 255,799 | 6,250",
+     "Repayments against the credit facilities | (210,000) | (6,250)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item; materiality is inferred from the size of the cash outflow",
+    "claim": "Zeta made loan advances of 70,000 (table in thousands) in the nine-month period.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Loan advances | (70,000)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "stated in the cited item; materiality is inferred from the size of the cash outflow",
+    "claim": "Zeta repurchased shares for 85,513 (table in thousands) in the nine-month period.",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Repurchase of shares | (85,513) | (85,964)"
+    ],
+    "support": "supported"
+   }
+  ],
+  "risks": [
+   {
+    "basis": "Stated in P2 as a 10-K risk factor.",
+    "claim": "Revenue is concentrated: in 2025 the top ten customers supplied more than one-third of total revenue, and one customer supplied more than 10%.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "In 2025, our top ten customers accounted for more than one-third of our total revenue, and one customer accounted for more than 10% of our total revenue."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2; the counterargument is inferred from P3 and P5.",
+    "claim": "Master services agreements let customers change their spend or end services with limited notice, and a substantial portion of revenue is usage-based.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Such agreements allow our customers to change the amount of spend through our platform or terminate our services with limited notice.",
+     "A substantial portion of our revenue is derived from usage-based pricing, which is less stable than subscription-based pricing."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2; the counterargument is from P1.",
+    "claim": "Regulatory restrictions, consumer tools and browser or mobile operating system changes threaten the company's ability to collect the online data its platform depends on.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "New consumer tools, regulatory restrictions and potential changes to web browsers and mobile operating systems all threaten our ability to collect such data, which could harm our operating results and financial condition and adversely affect the demand for our products and solutions."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2 and in the forward-looking risk list in P7.",
+    "claim": "An actual or perceived failure to comply with evolving AI and machine learning rules may expose the company to legal and regulatory risk.",
+    "facts": [
+     "P2",
+     "P7"
+    ],
+    "quotes": [
+     "Any actual or perceived failure to comply with evolving regulatory frameworks around the development and use of machine learning and AI technologies and our use of artificial intelligence technologies may expose us to technical, legal, and regulatory risks, which could adversely affect our business, results of operations, and financial condition."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Risk stated in P2; the link to the data set size is inferred from P1.",
+    "claim": "A security breach or inadvertent disclosure of personal or confidential information could harm the company's reputation and financial results.",
+    "facts": [
+     "P2",
+     "P1"
+    ],
+    "quotes": [
+     "A significant inadvertent disclosure or breach of confidential and/or personal information we process, or a security breach of our or our customers\u2019, suppliers\u2019 or other partners\u2019 IT Systems could be detrimental to our business, reputation, financial performance and results of operations."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures stated in P7; the slowdown risk is inferred from P7 and the cyclicality described in P2.",
+    "claim": "Part of reported growth comes from acquisitions and political revenue: third-quarter growth was 46% year over year, or 30% excluding Marigold and political candidate revenue.",
+    "facts": [
+     "P7",
+     "P2"
+    ],
+    "quotes": [
+     "Delivered revenue of $493 million for the third quarter, an increase of 46% Y/Y or 30% Y/Y excluding Marigold and political candidate revenue, an acceleration from 28% growth excluding Marigold last quarter."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "General risk stated in P2; its application to Tealium is inferred from P8.",
+    "claim": "The Marigold and Tealium acquisitions bring a risk of difficult integration, management distraction and weaker results than expected.",
+    "facts": [
+     "P2",
+     "P8"
+    ],
+    "quotes": [
+     "Acquisitions or strategic investments could be difficult to identify and integrate (including the integration of our recent acquisition of Marigold\u2019s Enterprise Business), divert the attention of management and disrupt our business, dilute stockholder value and adversely affect our business, operating results and financial condition."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Issuance stated in P8 and dilution risk in P2; the resale effect is inferred.",
+    "claim": "Tealium consideration adds share dilution: approximately 10.2 million shares were issued, with potential stock earnouts of up to $200 million.",
+    "facts": [
+     "P8",
+     "P2"
+    ],
+    "quotes": [
+     "Additional issuances of equity securities would dilute the investment of our current stockholders and could cause the market price of our Class A Common Stock to decline."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures stated in F2 and F3; the risk is inferred.",
+    "claim": "GAAP profit is small relative to stock-based compensation: nine-month net income was $33,199 against stock-based compensation of 155,125 (table in thousands).",
+    "facts": [
+     "F2",
+     "F3"
+    ],
+    "quotes": [
+     "Stock-based compensation | 155,125 | 134,090"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P4; the cushion assessment is inferred from F1, F3 and P8.",
+    "claim": "A breach of the Senior Secured Credit Facility covenants could, if not waived, make all outstanding debt under it immediately due and end access to further credit.",
+    "facts": [
+     "P4",
+     "F1"
+    ],
+    "quotes": [
+     "If not waived, future defaults could cause all of the outstanding indebtedness under the Senior Secured Credit Facility to become immediately due and payable, and our access to further credit under the Senior Secured Credit Facility may terminate."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Risk stated in P2; the receivables comparison is inferred from F1 and F2.",
+    "claim": "The company may have to pay for media inventory bought for customer campaigns even if customers pay late or not at all.",
+    "facts": [
+     "P2",
+     "F1"
+    ],
+    "quotes": [
+     "Even if we are not paid by our customers on time or at all, we may still be obligated to pay for the inventory we have purchased for our customers\u2019 marketing campaigns, and consequently, our results of operations and financial condition would be adversely impacted."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Cash outflow stated in F3; its link to the balance sheet increase and the recovery risk are inferred.",
+    "claim": "The company advanced loans of (70,000) (table in thousands) in the first nine months of 2026, which creates a possible recovery risk.",
+    "facts": [
+     "F3",
+     "F1"
+    ],
+    "quotes": [
+     "Loan advances | (70,000)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2; the counterarguments are company statements.",
+    "claim": "Intense competition and rapid technology change could make the company's offerings obsolete or force price cuts.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Without the timely introduction of new products, solutions and enhancements, our offerings could become technologically or commercially obsolete over time, or we may be required to make unanticipated and costly changes to our platform or business model, in which case our revenue and operating results would suffer."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2; the diversification point is inferred from P1.",
+    "claim": "Standards adopted by inbox service providers and private bodies for email could interfere with the platform's effectiveness.",
+    "facts": [
+     "P2",
+     "P1"
+    ],
+    "quotes": [
+     "The standards that private entities and inbox service providers adopt in the future to regulate the use and delivery of email may interfere with the effectiveness of our platform and our ability to conduct business."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P2.",
+    "claim": "The company depends heavily on its Co-Founder and CEO, David Steinberg, and holds no key person insurance on senior management.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "We do not maintain \u201ckey person\u201d insurance for any member of our senior management team or any of our other key employees."
     ],
     "support": "supported"
    }
   ],
   "thesis_change": [
    {
-    "basis": "inferred: the newer items contain no customer-count data",
-    "claim": "The newer items (the merger 8-K and two press reports) do not address super-scaled customer counts or their revenue share.",
-    "facts": [
-     "P8"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: not covered in the newer items",
-    "claim": "The newer items say nothing about contract terms, sales cycles or sales-staff retention.",
-    "facts": [
-     "P8"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: not covered in the newer items",
-    "claim": "The newer items give no figures on existing-customer revenue expansion, net revenue retention or ARPU.",
+    "basis": "inferred from the absence of growth results in the text shown of P8 and P9",
+    "claim": "The Tealium items give no newer reading of reported or organic revenue growth.",
     "facts": [
      "P8",
-     "N1"
+     "P9"
     ],
     "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "inferred: not covered in the newer items",
-    "claim": "The newer items do not address customers' ability to cut spend or terminate agreements, or their view of ROI.",
-    "facts": [
-     "P8"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in a press report of a company release; the link to revenue is not stated",
-    "claim": "A company press release reported by the press says client Athena usage rose sharply year over year over the holiday weekend. This is consistent with the point that Athena adoption is increasing. It gives no revenue-growth figure.",
-    "facts": [
-     "N2"
-    ],
-    "quotes": [
-     "client usage of Athena increased 371% year over year"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: not covered in the newer items",
-    "claim": "The newer items mention AthenaOS but do not address market acceptance, online data collection or privacy and AI regulation.",
-    "facts": [
-     "N2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in a press report and in the 8-K",
-    "claim": "The historical acquisition-contribution figures are untouched. The newer items add a further pending acquisition, Tealium, at an upfront price shown in the press report.",
-    "facts": [
-     "N1",
-     "P8"
-    ],
-    "quotes": [
-     "it has entered into a definitive agreement to acquire enterprise data infrastructure company Tealium for upfront consideration of $525 million"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the 8-K; the integration burden is inferred",
-    "claim": "The merger agreement with Tealium adds another acquisition to integrate beyond Marigold, Senso and Social Audience. The consideration is cash, stock and a possible earnout, and closing is still pending.",
+    "basis": "inferred from the absence of these measures in the text shown of P8 and P9",
+    "claim": "The newer items do not address revenue from existing customers or net revenue retention.",
     "facts": [
      "P8",
-     "N1"
-    ],
-    "quotes": [
-     "aggregate consideration of $525 million (the \u201cPurchase Price\u201d) plus potential earnout payments of up to $200 million in stock based on the achievement of certain performance targets"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: not covered in the newer items",
-    "claim": "The newer items do not address political-cycle revenue or secular digital-marketing shifts.",
-    "facts": [
-     "P8"
+     "P9"
     ],
     "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "inferred: not covered in the newer items",
-    "claim": "The newer items do not address enterprise marketing budgets under macro pressure or the cyclicality of political revenue.",
-    "facts": [
-     "P8"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: not covered in the newer items",
-    "claim": "The newer items do not address European expansion, B2B capabilities or the partnership ecosystem.",
+    "basis": "inferred from the absence of these measures in the text shown of P8 and P9",
+    "claim": "The newer items do not address super-scaled customer count or ARPU.",
     "facts": [
      "P8",
-     "N1"
+     "P9"
     ],
     "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "inferred: not covered in the newer items",
-    "claim": "The newer items do not address infrastructure, India engineering talent or wage and currency effects.",
-    "facts": [
-     "P8"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated for the cash amount; funding source not stated",
-    "claim": "The cash-flow figures are not updated by the newer items. The deal adds a cash payment, but the newer items do not say how it will be funded, so the effect on internal funding of AI investment is not shown.",
+    "basis": "expectation stated in P8; lack of adoption data inferred from the text shown",
+    "claim": "The company expects the Tealium combination to speed adoption of AthenaOS, but the newer items report no actual Athena adoption, usage or revenue.",
     "facts": [
      "P8"
     ],
     "quotes": [
-     "$175 million of the Purchase Price will be paid in the form of cash consideration"
+     "By connecting Zeta\u2019s intelligence and AI with the data and systems enterprises already rely on, the combination is expected to accelerate adoption of AthenaOS."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the 8-K for amounts; the effect on covenants is inferred and not stated",
-    "claim": "The Tealium deal adds a cash consideration and a possible stock earnout to the obligations Zeta must manage alongside its borrowings and acquisition-related liabilities. Covenant headroom and the financing plan are not stated.",
+    "basis": "stated in P8",
+    "claim": "Zeta has completed the acquisition of Tealium, which the company says adds approximately $170 million in predominantly recurring revenue.",
     "facts": [
      "P8"
     ],
     "quotes": [
-     "$175 million of the Purchase Price will be paid in the form of cash consideration"
+     "Tealium adds approximately $170 million in predominantly recurring revenue, and acost of revenue margin below 30%, which is expected to increase Zeta's long-term revenue visibility."
     ],
     "support": "supported"
    },
    {
-    "basis": "inferred: not covered in the newer items",
-    "claim": "The newer items do not address customer concentration or contract terms.",
+    "basis": "cash payment stated in P8; the gap on funding is inferred from the text shown",
+    "claim": "Tealium's price included $175 million paid in cash, but the newer items shown do not say how it was funded or what remains available under any credit facility.",
     "facts": [
      "P8"
     ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: not covered in the newer items",
-    "claim": "The newer items do not discuss covenant compliance, default risk or going-concern liquidity, and do not say how the cash portion of the Tealium price will be financed.",
-    "facts": [
-     "P8"
+    "quotes": [
+     "$175 million of the Purchase Price was paid in cash consideration"
     ],
-    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "inferred: not covered in the newer items",
-    "claim": "The newer items do not address data privacy, AI regulation or tracking restrictions.",
+    "basis": "inferred from the text shown of P8 and P9",
+    "claim": "The newer items report no new actual margin or operating income for Zeta.",
     "facts": [
      "P8",
-     "N2"
+     "P9"
     ],
     "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated for the deal in a press report and the 8-K; the added risk is inferred",
-    "claim": "Integration risk now extends to Tealium, a new pending acquisition. This enlarges the set of acquired businesses whose integration could divert management and fall short of expected benefits.",
+    "basis": "inferred from the text shown of P8 and P9",
+    "claim": "The newer items report no new operating cash flow or free cash flow results.",
     "facts": [
      "P8",
-     "N1"
-    ],
-    "quotes": [
-     "it has entered into a definitive agreement to acquire enterprise data infrastructure company Tealium for upfront consideration of $525 million"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "inferred: not covered in the newer items",
-    "claim": "The newer items do not address competition or technological obsolescence.",
-    "facts": [
-     "P8"
+     "P9"
     ],
     "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "stated in a press report headline; no figures in the excerpt",
-    "claim": "A press report says Q4 revenue guidance was raised, but the excerpt gives no detail on seasonality, cost rigidity or election-cycle effects.",
+    "basis": "update stated in P9; replacement of the earlier range inferred from it",
+    "claim": "Zeta said it was updating its fourth-quarter and full-year guidance alongside the Tealium agreement, so the earlier guidance range is no longer the latest, and the new figures are not shown.",
     "facts": [
-     "N1"
+     "P9"
     ],
     "quotes": [
-     "raises Q4 revenue guidance"
+     "is updating its guidance for the quarter ending December 31, 2026 and fiscal year 2026 and is providing initial guidance for the quarter ending March 31, 2027 and fiscal year 2027"
     ],
     "support": "supported"
    },
    {
-    "basis": "inferred: not covered in the newer items",
-    "claim": "The newer items do not address customer payment risk or receivables.",
+    "basis": "Tealium's functions stated in P8; the gap is inferred from the text shown",
+    "claim": "Tealium brings identity and consent management tools, but the newer items do not update the size of Zeta's data set or its ability to collect data.",
     "facts": [
      "P8"
+    ],
+    "quotes": [
+     "Tealium helps enterprises collect and connect customer data in real time, manage identity and consent, and control how their data is used."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred from the text shown of P8 and P9",
+    "claim": "The newer items give no updated customer concentration or usage-based revenue share.",
+    "facts": [
+     "P8",
+     "P9"
     ],
     "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "inferred: not covered in the newer items",
-    "claim": "The newer items do not address breaches, outages or inbox-provider standards. N2 cites 99.999% uptime, but only for the holiday weekend.",
-    "facts": [
-     "N2"
-    ],
-    "quotes": [],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "stated in the 8-K",
-    "claim": "The Tealium deal adds equity dilution beyond ongoing grants. Part of the price will be paid in new Class A shares, and unvested Tealium options will be converted into Zeta options.",
+    "basis": "cash payment stated in P8; the gap is inferred from the text shown",
+    "claim": "The newer items shown do not give updated borrowings, cash balance or leverage covenant status, although $175 million of cash consideration was paid for Tealium.",
     "facts": [
      "P8"
     ],
     "quotes": [
-     "$350 million of the Purchase Price will be paid in the form of shares of Class A common stock of Zeta"
+     "$175 million of the Purchase Price was paid in cash consideration"
     ],
     "support": "supported"
    },
    {
-    "basis": "inferred: not covered in the newer items",
-    "claim": "The newer items do not address sales cycles or upfront sales expense.",
+    "basis": "deal terms stated in P8; added integration exposure inferred",
+    "claim": "Acquisition exposure has grown with the completed Tealium deal, paid with $175 million in cash and $350 million in approximately 10.2 million shares.",
     "facts": [
      "P8"
+    ],
+    "quotes": [
+     "$175 million of the Purchase Price was paid in cash consideration"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "share issuance and earnout stated in P8",
+    "claim": "Dilution has increased through approximately 10.2 million shares issued for Tealium, with potential stock earnout payments of up to $200 million; the newer items shown do not update GAAP profit or stock-based compensation.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "plus potential earnout payments of up to $200 million based on the achievement of certain revenue and adjusted EBITDA performance targets for fiscal years 2027, 2028 and 2029, payable in shares of Class A common stock of Zeta"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred from the text shown of P8 and P9",
+    "claim": "The newer items shown do not address seasonality or political-cycle revenue.",
+    "facts": [
+     "P8",
+     "P9"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred from the text shown of P8 and P9",
+    "claim": "The newer items shown do not address receivables, bad debt or agency sequential liability.",
+    "facts": [
+     "P8",
+     "P9"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "guidance update stated in P9; its bearing on the risk is inferred",
+    "claim": "The guidance exposed to forecasting risk has been updated and now extends to the following quarter and fiscal year, though the new figures are not shown.",
+    "facts": [
+     "P9"
+    ],
+    "quotes": [
+     "is updating its guidance for the quarter ending December 31, 2026 and fiscal year 2026 and is providing initial guidance for the quarter ending March 31, 2027 and fiscal year 2027"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "inferred from the text shown of P8 and P9",
+    "claim": "The newer items shown do not report any change in privacy, data-collection or AI regulation.",
+    "facts": [
+     "P8",
+     "P9"
     ],
     "quotes": [],
     "support": "supported"
@@ -1075,103 +1478,149 @@
   ],
   "unresolved_questions": [
    {
-    "basis": "Stated in the 8-K body; the closing date, conditions and adjustments are not in the packet.",
-    "claim": "What will the Tealium deal finally cost in cash and new shares, and will the earnout be paid? The consideration is $525 million ($175 million cash, $350 million in Zeta Class A shares), plus an earnout of up to $200 million in stock. The share count depends on a market price set near closing, and closing date and conditions are not shown.",
-    "facts": [
-     "P8"
-    ],
-    "quotes": [
-     "$175 million of the Purchase Price will be paid in the form of cash consideration"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Inferred from the balance sheet, cash flow statement and covenant language; the funding plan is not stated in the packet.",
-    "claim": "How will the $175 million cash part of the Tealium price be funded, and do the credit facility covenants limit that? Cash was 340,085 (table in thousands) at September 30, 2026, and long-term borrowings were 243,949 (table in thousands).",
-    "facts": [
-     "F1",
-     "F3",
-     "P4",
-     "P8"
-    ],
-    "quotes": [
-     "our Senior Secured Credit Facility contains customary minimum quarterly financial maintenance covenants"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Inferred from matching line items in the balance sheet and cash flow statement; no note text is provided.",
-    "claim": "What are the 70,000 (table in thousands) of loan advances, and are they the reason other non-current assets rose from 4,687 to 91,768 (table in thousands)? The borrower, terms, collateral, maturity and any link to a transaction are not shown in the packet.",
+    "basis": "Inferred: the balance sheet and cash flow statement show the amounts, and the evidence shown does not describe the loan.",
+    "claim": "Who received the loan advances of 70,000 (table in thousands), on what terms and with what repayment prospects, and how much of the rise in other non-current assets from 4,687 to 91,768 do they explain?",
     "facts": [
      "F1",
      "F3"
     ],
-    "quotes": [],
+    "quotes": [
+     "Other non-current assets | 91,768 | 4,687",
+     "Loan advances | (70,000)"
+    ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the earnings release and risk factors; the 2027 guidance referred to in the 8-K is not in the packet.",
-    "claim": "How fast is the underlying business growing once acquisitions and political revenue are removed, and how will 2027 compare with a political-cycle year? Third-quarter growth was 46%, or 30% excluding Marigold and political candidate revenue. Fourth-quarter guidance implies 22% to 24% excluding M&A and political candidate revenue. Political candidate revenue was 7.4 (table in millions) in the third quarter.",
+    "basis": "Inferred: share issuance and cash payments both appear, but no item shown allocates them to the reduction.",
+    "claim": "How were acquisition-related liabilities in current liabilities reduced from 149,036 to 25,169 (table in thousands), and how much of that was settled in shares rather than cash?",
     "facts": [
-     "P2",
+     "F1",
+     "F3"
+    ],
+    "quotes": [
+     "Acquisition-related liabilities | 25,169 | 149,036",
+     "Shares issued in connection with acquisitions and other agreements | 87,192 | 4,833"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: covenants are mentioned, but their terms are not in the evidence shown.",
+    "claim": "What are the maturity, interest rate, covenant levels and remaining capacity of the credit facility behind long-term borrowings of $243,949 (table in thousands)?",
+    "facts": [
+     "F1",
+     "F3",
+     "P4",
      "P7"
     ],
     "quotes": [
-     "an increase of 46% Y/Y or 30% Y/Y excluding Marigold and political candidate revenue"
+     "In addition, our Senior Secured Credit Facility contains customary minimum quarterly financial maintenance covenants."
     ],
-    "support": "number_not_listed"
+    "support": "supported"
    },
    {
-    "basis": "Stated in the 10-Q MD&A and the earnings release; no amount is given.",
-    "claim": "Will a portion of the U.S. deferred tax valuation allowance be released, and when and by how much? The company says there is a reasonable possibility within 12 months, and the full-year GAAP EPS guidance excludes it.",
+    "basis": "Inferred: the text shown gives a revenue figure and a cost of revenue ceiling but no historical statements.",
+    "claim": "What are Tealium's historical revenue growth, profitability, cash flow and balance sheet behind the stated approximately $170 million of predominantly recurring revenue?",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "Tealium adds approximately $170 million in predominantly recurring revenue, and acost of revenue margin below 30%, which is expected to increase Zeta's long-term revenue visibility."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: the item names the measures; the thresholds are not given in the text shown.",
+    "claim": "What revenue and adjusted EBITDA thresholds must Tealium meet for the earnout of up to $200 million in stock to be paid?",
+    "facts": [
+     "P8",
+     "P9"
+    ],
+    "quotes": [
+     "plus potential earnout payments of up to $200 million based on the achievement of certain revenue and adjusted EBITDA performance targets"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: the latest balance sheet shown predates the closing, and the text shown does not name a funding source.",
+    "claim": "How was the $175 million cash part of the Tealium price funded, and what are cash and borrowings after closing?",
+    "facts": [
+     "P8",
+     "F1"
+    ],
+    "quotes": [
+     "$175 million of the Purchase Price was paid in cash consideration"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated that guidance was updated; its figures are not in the evidence shown.",
+    "claim": "How did the guidance issued with the Tealium agreement change the earlier quarterly and full-year outlook, and how much of the new outlook comes from Tealium?",
+    "facts": [
+     "P9",
+     "P7"
+    ],
+    "quotes": [
+     "is updating its guidance for the quarter ending December 31, 2026 and fiscal year 2026 and is providing initial guidance for the quarter ending March 31, 2027 and fiscal year 2027."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: the release shows the revenue contribution but no profit or retention figure for the business.",
+    "claim": "How durable and profitable is the revenue from Marigold's Enterprise Business, which contributed $48.0 million in the third quarter?",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "Reflects the removal of Marigold\u2019s Enterprise Business contribution to revenue of $48.0 million and political candidate revenue of $7.4 million from total GAAP revenue of $492.7 million."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The attribution is stated by management; no item shown measures it.",
+    "claim": "How much of the revenue growth is due to Athena adoption and usage, as the CFO states?",
+    "facts": [
+     "P7",
+     "P5"
+    ],
+    "quotes": [
+     "\u201cOur third-quarter results demonstrate the strength of our business, with accelerating revenue growth driven by increased Athena adoption and usage,\u201d said Chris Greiner, Zeta\u2019s CFO."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated for the last full year; the text shown gives no current figure.",
+    "claim": "How concentrated is current revenue, given that one customer exceeded 10% of total revenue in the last full year reported?",
+    "facts": [
+     "P2",
+     "P6"
+    ],
+    "quotes": [
+     "In 2025, our top ten customers accounted for more than one-third of our total revenue, and one customer accounted for more than 10% of our total revenue."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred: both schedules are shown, but the grants behind the change are not; the excerpts do not print the table scale.",
+    "claim": "What new awards account for unrecognized stock-based compensation of $334,371 at the third quarter end against $254,362 at the prior year end, and what dilution could they bring?",
+    "facts": [
+     "P5",
+     "P3"
+    ],
+    "quotes": [
+     "$47,700 | $122,494 | $70,101 | $40,376 | $53,700 | $334,371",
+     "$151,174 | $70,221 | $29,295 | $3,672 | $254,362"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated: the filing says timing and amount are subject to change.",
+    "claim": "When will part of the valuation allowance on U.S. deferred tax assets be released, and how large will the tax benefit be?",
     "facts": [
      "P5",
      "P7"
     ],
     "quotes": [
-     "there is a reasonable possibility that within the next 12 months"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Inferred from balance sheet footnotes and the cash flow statement; the share issuance split is not given.",
-    "claim": "How much net dilution is the company carrying after stock-based compensation, acquisition share issuance and buybacks? Nine-month stock-based compensation was 155,125 (table in thousands) and share repurchases were 85,513 (table in thousands). Outstanding Class A shares were 226,704,999 against 214,394,747 at the prior year-end, and the Tealium deal would add more shares.",
-    "facts": [
-     "F1",
-     "F3",
-     "P8"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Inferred from matching balance sheet and cash flow lines; no explanation is provided.",
-    "claim": "How was the drop in current acquisition-related liabilities, from 149,036 to 25,169 (table in thousands), settled, and what contingent amounts remain? Cash payments in the cash flow statement were small (4,820 and 8,382, table in thousands), while shares issued in connection with acquisitions were 87,192 (table in thousands).",
-    "facts": [
-     "F1",
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Inferred from the three quarterly figures in the release table; no commentary on the trend is provided.",
-    "claim": "Is Marigold Enterprise Business revenue stable or declining after the acquisition? It was 55.6, 48.1 and 48.0 (table in millions) in the last three quarters, and the integration risk remains.",
-    "facts": [
-     "P7",
-     "P2"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated for 2025 in the 10-K risk factors; no 2026 concentration data are in the packet.",
-    "claim": "Does one customer still account for more than 10% of revenue, and how concentrated are the top customers after Marigold? In 2025 the top ten customers were more than one-third of revenue.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "one customer accounted for more than 10% of our total revenue"
+     "However, the exact timing and amount of the valuation allowance release are subject to change on the basis of the level of profitability that we are able to actually achieve."
     ],
     "support": "supported"
    }
@@ -1183,5 +1632,5 @@
  "valued": false,
  "verdict": "NO_CALL",
  "verdict_depends_on_rate": null,
- "verdict_reason": "implied borrowing cost outside the allowed range"
+ "verdict_reason": "the filings show the continuing operations themselves losing money, so no value is given"
 }
