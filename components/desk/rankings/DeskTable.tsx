@@ -20,7 +20,7 @@ const COLUMNS = [
     { key: 'value', label: 'uiColValue', cls: 'w-[92px] px-2.5 text-right' },
     { key: 'upside', label: 'uiColUp', cls: 'w-[82px] px-2.5 text-right' },
     { key: null, label: 'uiColLabel', cls: 'w-[132px] xl:w-[192px] px-2.5 text-left' },
-    { key: 'target', label: 'uiColTarget', cls: 'hidden w-[88px] px-2.5 text-right md:table-cell' },
+    { key: 'target', label: 'uiColTarget', cls: 'w-[88px] px-2.5 text-right' },
     { key: 'targetUpside', label: 'uiColUp', cls: 'hidden w-[82px] px-2.5 text-right md:table-cell' },
     { key: 'mcap', label: 'uiColCap', cls: 'hidden w-[108px] px-2.5 text-right lg:table-cell' },
     { key: 'sector', label: 'flSector', cls: 'hidden w-[146px] px-2.5 text-left lg:table-cell' },

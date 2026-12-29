@@ -79,7 +79,7 @@ export function TableRow({ r, sources }: { r: DeskRow; sources: TargetSources })
             <td className={`${NUM} text-ink`}>{x.ours}</td>
             <td className={NUM}><Up u={x.f.up} far={x.f.ours?.far} /></td>
             <td className="px-2.5"><LabelChip label={x.label} /></td>
-            <td className={`${NUM} hidden text-ink md:table-cell`}>{x.target}</td>
+            <td className={`${NUM} text-ink`}>{x.target}</td>
             <td className={`${NUM} hidden md:table-cell`}><Up u={x.f.targetUp} /></td>
             <td className={`${NUM} hidden text-ink lg:table-cell`}>{x.f.mcap ? fmtMcap(x.f.mcap) : DASH}</td>
             <td className="hidden px-2.5 text-[13px] text-ink-2 lg:table-cell">{x.sector}</td>
@@ -90,23 +90,37 @@ export function TableRow({ r, sources }: { r: DeskRow; sources: TargetSources })
     );
 }
 
+/** One figure of a card: what it is, the amount, and its upside against the price. */
+function CardFigure({ label, value, up }: { label: string; value: string; up: React.ReactNode }) {
+    return (
+        <span className="block min-w-0">
+            <span className="block text-[12px] text-ink-3">{label}</span>
+            <span className="block text-[14px] text-ink">{value}{value !== DASH && <span className="ml-1.5 text-[13px]">{up}</span>}</span>
+        </span>
+    );
+}
+
 export function RowCard({ r, sources }: { r: DeskRow; sources: TargetSources }) {
     const { t } = useLanguage();
     const stockLink = useStockHref();
     const x = useRow(r, sources);
     return (
-        <Link href={stockLink(r.ticker)} className="flex items-start justify-between gap-3 border-b border-rule-10 px-3 py-3 hover:bg-hover">
-            <span className="min-w-0">
-                <span className="block text-[15px] font-semibold text-accent">{r.ticker}</span>
-                <span className="block truncate text-[13px] text-ink-2">{r.info?.name || DASH}</span>
-                <span className="mt-1.5 block"><LabelChip label={x.label} /></span>
-                {x.note && <span className="mt-1 block text-[12px] text-warn">{x.note}</span>}
+        <Link href={stockLink(r.ticker)} className="block border-b border-rule-10 px-3 py-3 tabular-nums hover:bg-hover">
+            <span className="flex items-baseline justify-between gap-3 text-[15px] font-semibold">
+                <span className="text-accent">{r.ticker}</span>
+                <span className="text-ink">{x.price}</span>
             </span>
-            <span className="shrink-0 text-right tabular-nums">
-                <span className="block text-[15px] font-semibold text-ink">{x.price}</span>
-                {x.f.ours && <span className="mt-0.5 block text-[13px] text-ink-2">{t('stOurs')} {x.ours}</span>}
-                {x.f.ours && <span className="block text-[13px]"><Up u={x.f.up} far={x.f.ours.far} /></span>}
+            <span className="mt-0.5 flex items-center justify-between gap-3">
+                <span className="min-w-0 truncate text-[13px] text-ink-2">{r.info?.name || DASH}</span>
+                <span className="shrink-0"><LabelChip label={x.label} /></span>
             </span>
+            {x.note && <span className="mt-0.5 block text-[12px] text-warn">{x.note}</span>}
+            {(x.f.ours || x.f.target) && (
+                <span className="mt-2 grid grid-cols-2 gap-3">
+                    <CardFigure label={t('stOurs')} value={x.ours} up={<Up u={x.f.up} far={x.f.ours?.far} />} />
+                    <CardFigure label={t('stAnalysts')} value={x.target} up={<Up u={x.f.targetUp} />} />
+                </span>
+            )}
         </Link>
     );
 }
