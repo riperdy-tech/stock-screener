@@ -6,23 +6,23 @@
   "accepted": "2026-11-04T22:22:23.000Z",
   "accepted_utc": "2026-11-05T03:22:23Z",
   "accession": "0001628280-26-070295",
-  "decision_time": "2026-11-30T03:39:56Z",
+  "decision_time": "2026-12-30T03:49:40Z",
   "form": "6-K",
   "period": "2026-09-30"
  },
  "chance_above_price": null,
- "claims": 63,
- "claims_supported": 50,
- "date": "2026-11-30T03:39:56Z",
+ "claims": 111,
+ "claims_supported": 102,
+ "date": "2026-12-30T03:49:40Z",
  "family": "commodity",
  "flags": [
-  "Allied Gold and Zijin Gold terminated their agreement under which Zijin Gold was to buy Allied Gold, so the takeover did not proceed.",
-  "Allied Gold announced that first gold was poured at the Kurmuk Mine in Ethiopia.",
-  "Allied Gold raised 298,944 (table in thousands of US dollars) from share offerings, issuing 12,800,000 shares during the third quarter. Cash and share capital rose as a result."
+  "Allied announced a definitive agreement for Zijin Gold to acquire all of its shares for C$44 per share in cash; shareholders approved it, and the latest status the evidence states is that regulatory and final court approvals were still required.",
+  "Allied issued shares in a private placement, with proceeds of $298,944 (table in thousands) in the quarter ended in September of this year.",
+  "Allied announced that first gold was poured at its Kurmuk Mine in Ethiopia."
  ],
  "in_code_book": false,
  "ke": null,
- "model": "claude-sonnet-5-5",
+ "model": "claude-sonnet-5-6",
  "news": [
   {
    "day": "2026-12-24",
@@ -75,60 +75,91 @@
    "why": "Kurmuk is the main growth lever and the update reports further start-up progress rather than restating the first-gold announcement."
   }
  ],
- "news_read": {
-  "evidence_file": "AAUC_20261130T033956Z.json",
-  "in_value": {
-   "inputs": [],
-   "runs": 2,
-   "runs_citing": 0,
-   "value_before": null
-  },
-  "rows": 1,
-  "rows_left_out": 0,
-  "text_from": [
-   "article"
-  ],
-  "warnings": [
-   "182ba58f053e"
-  ]
- },
  "no_value_reason": "too little filed history (fewer than 3 fiscal years, or no revenue in SEC's company facts)",
- "pending_offer": null,
+ "pending_offer": {
+  "claim": "Allied announced a definitive agreement for Zijin Gold to acquire all of its shares for C$44 per share in cash; shareholders approved it, and the latest status the evidence states is that regulatory and final court approvals were still required.",
+  "date": "January 26, 2026"
+ },
  "price_at_buy_chance": null,
  "qwen_book": null,
  "rate_band_verdicts": null,
+ "reading": {
+  "date": "2026-12-30T03:49:40Z",
+  "model": "claude-sonnet-5-6 via the Claude Code command line",
+  "reused": false,
+  "run_dir": "cache/m3m_sonnet/runs/AAUC_20261230T034940Z_402fe27a8ad1_1"
+ },
  "release_truncated": [
   "0001628280-26-070295"
  ],
- "screener_commit": "3ebbc76b4d9fe42482cdca2ea6cf41b29e6517dc",
+ "screener_commit": "197527c4f13043a0ec111723a6b2c4556f76d2d5",
  "share_jump": null,
  "share_worth_nothing": null,
- "source": "news warning (news:2026-11-29:182ba58f053e:6-K:0001171843-26-007546)",
+ "source": "screener list refresh",
  "tasks": {
   "business_model": [
    {
-    "basis": "Stated in the revenue table of the Q3 financial statements. The by-product treatment is stated in the cash cost reconciliation, which shows a 'Silver by-Product credit'.",
-    "claim": "Allied Gold mines and sells gold. Silver is a small by-product. Revenue for the latest nine months was $1,118,480, of which gold was $1,116,021 and silver $2,459 (table in thousands of US dollars).",
+    "basis": "Stated in the annual information form.",
+    "claim": "Allied makes substantially all of its revenue from gold, which its Sadiola, Bonikro and Agbaou open pit mines produce as dor\u00e9.",
     "facts": [
      "P1"
     ],
-    "quotes": [],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "Figures are stated in the MD&A table. The price-versus-volume attribution is inferred from those figures.",
-    "claim": "Revenue moves with ounces sold and the gold price realised. In the third quarter, average revenue per ounce for at-market sales was $4,293 against $3,468 a year earlier. Ounces sold barely changed, at 92,532 against 92,099, while revenue rose to $358,072 from $305,618 (revenue in thousands of US dollars). Most of the revenue growth therefore came from price.",
-    "facts": [
-     "P1"
+    "quotes": [
+     "The Company\u2019s principal product is gold, with gold production forming substantially all of the Company\u2019s revenues.",
+     "The Company produces gold dor\u00e9 across its Sadiola, Bonikro and Agbaou mines, all of which are open pit operations."
     ],
-    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Stated in the operating segments note. Calling Sadiola the largest is a comparison of the printed figures.",
-    "claim": "The company reports each operating mine as its own segment. Sadiola is in Mali, and Bonikro and Agbaou are in C\u00f4te d'Ivoire. Nine-month revenue was $537,105 for Sadiola, $339,794 for Bonikro and $241,581 for Agbaou (table in thousands of US dollars). Sadiola is the largest contributor.",
+    "basis": "Stated in the interim financial statements.",
+    "claim": "In the first nine months of 2026, gold brought in $1,116,021 and silver $2,459 of total sales revenue of $1,118,480 (table in thousands).",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Gold(1) | $357,438 | $304,889 | $1,116,021 | $902,226",
+     "Total sales revenue | $358,072 | $305,618 | $1,118,480 | $904,004"
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Stated in the annual information form.",
+    "claim": "The company sells into a global gold market and says it does not depend on any particular counterparty to refine or buy its gold.",
     "facts": [
      "P1"
+    ],
+    "quotes": [
+     "There is a global gold market into which Allied can sell its gold and, as a result, the Company is not dependent on any particular counterparty for either the refining or sale of its gold."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Terms are stated; the effect on price upside is inferred from the price cap.",
+    "claim": "A stream on Bonikro requires the sale of 6% of its gold, until total mine production reaches 650,000 ounces, at the lower of the market price and $400 per ounce, with the percentage stepping down later.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "The gold will be purchased at the lower of the prevailing market price and $400 per ounce."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the annual MD&A.",
+    "claim": "The company has also taken a gold prepay advance of $125.0 million, to be settled by delivering 4,035 ounces of gold per month over twelve months from October 2026.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Under these arrangements, the Company will deliver to the Prepay Lenders an aggregate of 4,035 ounces of gold per month over a period of twelve months, starting in October 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the segment note.",
+    "claim": "Each operating mine is its own reporting segment, while corporate legal entities are aggregated as \"other\".",
+    "facts": [
+     "P4"
     ],
     "quotes": [
      "The Company considers each of its operational mines to be a separate segment."
@@ -136,364 +167,237 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the company releases. The absence of Kurmuk revenue is inferred from the revenue segment tables listing only three mines.",
-    "claim": "Kurmuk in Ethiopia is a fourth asset that is still moving from construction to production. It carries its own segment balances but has no revenue yet in the segment tables. First gold was poured, and production is targeted to ramp up toward commercial production by year-end.",
+    "basis": "Stated in the segment note.",
+    "claim": "In the first nine months of 2026, segment revenue was $537,105 at Sadiola in Mali, $339,794 at Bonikro and $241,581 at Agbaou, both in C\u00f4te d\u2019Ivoire (table in thousands).",
     "facts": [
-     "P1",
-     "P2",
-     "P3"
+     "P4"
     ],
     "quotes": [
-     "first gold was poured at its Kurmuk Mine",
-     "Commercial production is expected by year-end."
+     "Revenue | $537,105 | $339,794 | $241,581 | $1,118,480"
     ],
     "support": "supported"
    },
    {
-    "basis": "Cost components are stated in the cost of sales note. The link between royalties and revenue is inferred from the two moving together; the royalty basis is not stated in the evidence.",
-    "claim": "Costs are mainly mine production costs and royalties. Nine-month cost of sales excluding DDA was $583,625, made up of mine production costs of $402,624, royalties of $178,089 and refining of $2,912 (table in thousands of US dollars). Royalties were $119,281 a year earlier, so they grew with revenue.",
+    "basis": "Figures are stated; attributing the revenue increase to price is inferred from higher revenue on fewer ounces.",
+    "claim": "A higher gold price was a key revenue driver: average revenue per at-market ounce was $4,480 in the first nine months of 2026 against $3,146 a year earlier, while ounces sold fell to 286,380 from 304,722.",
     "facts": [
-     "P1"
+     "P4"
     ],
-    "quotes": [],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "Figures are stated. The link between recovery and unit cost is inferred from the two metrics moving together; the filing excerpts do not state the cause.",
-    "claim": "Unit costs rose year over year in the third quarter. Cash costs were $2,181 per ounce sold against $1,911, and AISC was $2,378 against $2,092. Sadiola drove this: its cash cost was $2,756 against $2,092 as its recovery rate fell to 79.8% from 88.3%.",
-    "facts": [
-     "P1"
+    "quotes": [
+     "Average revenue per ounce for at-market sales(1)* | $4,293 | $3,468 | $4,480 | $3,146",
+     "Sales(8) | 92,532 | 92,099 | 286,380 | 304,722"
     ],
-    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Balances are stated in the deferred revenue note. The delivery mechanism is inferred from the 'Amount recognized as revenue' lines.",
-    "claim": "Part of the revenue base is financed by stream arrangements and gold prepays. Deferred revenue was $417,229 at the latest balance sheet date, split between stream arrangements of $246,858 and gold prepays and advance sales of $170,371 (table in thousands of US dollars). The prior-year cash flow shows proceeds from streaming arrangements of 181,250 (table in thousands of US dollars).",
+    "basis": "Stated in the cost of sales note.",
+    "claim": "Cost of sales excluding depreciation consists of mine production costs, royalties and refining, which in the first nine months of 2026 were $402,624, $178,089 and $2,912 (table in thousands).",
     "facts": [
-     "P1",
-     "F3"
+     "P4"
     ],
-    "quotes": [],
-    "support": "supported"
+    "quotes": [
+     "Mine production costs | $145,215 | $140,834 | $402,624 | $426,325",
+     "Royalties | 53,957 | 33,607 | 178,089 | 119,281",
+     "Refining | 1,363 | 586 | 2,912 | 2,115"
+    ],
+    "support": "number_not_listed"
    },
    {
-    "basis": "Figures are stated. The excerpts do not say what is hedged, so the link to gold sales is not confirmed.",
-    "claim": "Hedging derivatives affect reported earnings and equity. The derivative financial liability fell to $31,506 from $167,260 at year-end. Nine-month cash-flow hedge losses of $171,057 were reclassified from other comprehensive income into earnings (table in thousands of US dollars).",
+    "basis": "The price link is stated in the annual MD&A; applying it to the 2026 increase is inferred.",
+    "claim": "Royalty costs rise with the gold price, and were 178,089 in the first nine months of 2026 against 119,281 a year earlier (table in thousands).",
     "facts": [
-     "P1",
-     "F1"
-    ],
-    "quotes": [],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "Stated in the income statement and cash flow statements.",
-    "claim": "Income taxes absorb much of operating profit. Full-year net earnings were only 3,307 on pre-tax earnings of 237,353, after current income tax of 175,001 (table in thousands of US dollars). For the latest nine months, current tax was $185,363 against pre-tax earnings of $281,469, and cash income tax paid was $180,297 against $33,321 a year earlier.",
-    "facts": [
-     "F2",
-     "P1"
-    ],
-    "quotes": [],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "Guidance and capital spending are stated. The effect on cash flow is management's statement, not demonstrated in results.",
-    "claim": "Growth depends on Kurmuk. The company guides to Kurmuk contributing an additional 240,000 to 270,000 ounces next year, which would lift consolidated production to 615,000 to 670,000 ounces. Nine-month capital spending on Kurmuk and Ethiopia was $256,806 (table in thousands of US dollars).",
-    "facts": [
-     "P1",
      "P3",
      "P4"
     ],
     "quotes": [
-     "Kurmuk is expected to contribute an additional 240,000 to 270,000 ounces in 2027."
+     "despite higher royalties driven by higher average gold prices",
+     "Royalties | 53,957 | 33,607 | 178,089 | 119,281"
     ],
-    "support": "number_not_found"
-   },
-   {
-    "basis": "Stated in the cash flow statement and MD&A liquidity table.",
-    "claim": "Operations funded little of the build-out in the latest nine months, so the company raised equity. Net cash from operating activities was $2,227 against $325,878 a year earlier, after a working capital outflow of $(228,778) and higher tax paid. Shares were issued in offerings for $298,944, and cash ended at $379,143 against $479,777 at year-end (table in thousands of US dollars).",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [],
     "support": "supported"
    },
    {
-    "basis": "Settlement amounts are stated in the cash flow statement. The nature of the matters is not given in the evidence.",
-    "claim": "The company has exposure to Mali, where Sadiola is its largest revenue segment. Prior-year cash flow includes settlements of Mali matters of 42,198 in the latest fiscal year and 68,000 the year before (table in thousands of US dollars).",
+    "basis": "Figures are stated; the link between recovery and unit cost is inferred.",
+    "claim": "Sadiola's all-in sustaining cost per ounce sold rose to $2,759 from $2,067 over the nine-month periods, as recovery fell to 80.6% from 88.9%.",
     "facts": [
-     "F3",
+     "P4"
+    ],
+    "quotes": [
+     "AISC per ounce sold(1) | $2,876 | $2,224 | $2,759 | $2,067",
+     "Recovery rate (%) | 79.8% | 88.3% | 80.6% | 88.9%"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures and the expected effect of stripping are stated; linking them to the 2026 results is inferred.",
+    "claim": "Ore grade and waste stripping affect output and cost: at Bonikro, nine-month feed grade rose to 1.64 g/t from 1.14, waste mined fell to 4.69 M tonnes from 16.80, and production rose to 89,126 ounces from 67,399.",
+    "facts": [
+     "P4",
+     "P3"
+    ],
+    "quotes": [
+     "Feed grade (g/t) | 1.53 | 1.08 | 1.64 | 1.14",
+     "Waste mined (M tonnes) | 1.51 | 6.52 | 4.69 | 16.80",
+     "Stripping activities conducted in 2025, will improve production and costs for upcoming years, as high grade ore will be exposed while significantly lower waste removal will be required."
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Stated in the annual information form.",
+    "claim": "The company says its costs are driven mainly by deposit location, grade and nature, the price of equipment, labour, fuel, power and other inputs, infrastructure, external factors and operating skill.",
+    "facts": [
      "P1"
     ],
-    "quotes": [],
+    "quotes": [
+     "Costs are driven principally by location, grade and nature of mineral deposits; costs of equipment, labour, fuel, power and other inputs; costs of transport and other infrastructure; political, socioeconomic and environmental factors outside of the Company\u2019s control; and by operating and management skill."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "First gold and guidance are stated by the company.",
+    "claim": "Kurmuk in Ethiopia, which poured first gold in November 2026, is the next volume driver, expected to produce 240,000 to 270,000 ounces in 2027.",
+    "facts": [
+     "P7",
+     "P8"
+    ],
+    "quotes": [
+     "With Kurmuk expected to contribute an additional 240,000 to 270,000 ounces in 2027, total production is forecast to increase to 615,000 to 670,000 ounces, approximately 54% above the midpoint of the 2026 production outlook."
+    ],
     "support": "supported"
    }
   ],
   "competitive_position": [
    {
-    "basis": "Stated in P1 and P4 production tables and segment note.",
-    "claim": "Allied Gold runs three producing gold mines (Sadiola in Mali, Bonikro and Agbaou in C\u00f4te d'Ivoire). Q3 2026 production was 91,195 ounces, up from 87,020 a year earlier.",
-    "facts": [
-     "P1",
-     "P4"
-    ],
-    "quotes": [
-     "The Company produced 91,195 ounces of gold during the quarter, representing a 5% increase over the comparable prior-year period"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the P1 per-ounce table; the margin reading is inferred from it.",
-    "claim": "Realised gold prices rose faster than unit costs, so the operating mines kept a positive margin. Q3 AISC was $2,378 per ounce against $2,092 a year earlier, while average revenue per ounce for at-market sales was $4,293 against $3,468. Unit costs are rising, though.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in P1 mine tables; the link to portfolio cost is inferred.",
-    "claim": "Cost position differs sharply by mine. Q3 AISC per ounce was $1,670 at Bonikro, $2,384 at Agbaou and $2,876 at Sadiola. Sadiola's recovery rate fell to 79.8% from 88.3%, which weakens the largest asset's cost standing.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in company releases P3 and P4; the competitive benefit is management's view.",
-    "claim": "Kurmuk in Ethiopia is the main growth lever. First gold was poured in November, and management describes it as the lowest-cost operation in the portfolio. Guidance is 615,000 to 670,000 ounces in 2027 across the company, about 54% above the 2026 midpoint.",
+    "basis": "Stated in the cited items.",
+    "claim": "Allied is an Africa-focused gold producer with operating mines at Sadiola in Mali and Bonikro and Agbaou in C\u00f4te d\u2019Ivoire, and its Kurmuk mine in Ethiopia poured first gold in November 2026.",
     "facts": [
      "P3",
-     "P4"
+     "P4",
+     "P7"
     ],
     "quotes": [
-     "As the lowest-cost operation in the portfolio, Kurmuk is expected to drive a disproportionate increase in cash flow relative to production."
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "Stated in P1 capital expenditure and balance sheet tables.",
-    "claim": "Capital is concentrated in Kurmuk. Nine-month 2026 spending in Kurmuk and Ethiopia was 256,806 of 397,282 total (table in thousands of US dollars). Mineral property, plant and equipment rose to 1,605,515 from 1,240,630 at year-end.",
-    "facts": [
-     "P1",
-     "F1"
-    ],
-    "quotes": [],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "Stated in the P1 reserves table; the interpretation is inferred.",
-    "claim": "The mineral base supports the production plan. Total Mineral Reserves are 11,302 thousand ounces, of which Sadiola holds 6,811 and Kurmuk 2,706 (table in thousand ounces).",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "Stated in P1 financial statements and the liquidity table.",
-    "claim": "The company raised new equity in 2026 and the balance sheet improved, but cash fell. A private placement of 12,800,000 shares brought in 298,944 (table in thousands of US dollars). Total equity was 954,724 against 504,679 at year-end, and cash was 379,143 against 479,777.",
-    "facts": [
-     "P1",
-     "F1"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the P1 cash flow table; the causes are inferred from the line items.",
-    "claim": "Cash conversion is weak at present. Nine-month net cash from operating activities was 2,227 against 325,878 a year earlier (table in thousands of US dollars). Income tax paid was 180,297 against 33,321, and working-capital movement was an outflow of 228,778.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the P1 cost of sales and income statement tables; the mechanism is inferred.",
-    "claim": "State take is a heavy and rising burden. In Q3 2026 royalties were 53,957 against 33,607, and current income tax expense was 65,271 against 33,291 (table in thousands of US dollars).",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Revenue split and cash flow lines are stated; the concentration risk is inferred.",
-    "claim": "The portfolio is concentrated in Mali and then in Ethiopia. Sadiola, in Mali, contributed 164,381 of Q3 revenue of 358,072 (table in thousands of US dollars). In 2025 the cash flow statement showed 42,198 for settlement of Mali matters, after 68,000 in 2024.",
-    "facts": [
-     "P1",
-     "F3"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in the P1 deferred revenue note; the effect on future cash is inferred.",
-    "claim": "Streaming and gold prepay obligations tie up future production. Deferred revenue was 417,229 at September 30, 2026, of which current 175,261, including gold prepays and advance sales of 170,371 (table in thousands of US dollars). At December 31, 2025 the current portion was 67,427.",
-    "facts": [
-     "P1",
-     "F1"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Taken from a secondary press report, not a filing, so the weight is lower.",
-    "claim": "A large takeover fell through. A press report (secondary source) says Zijin Gold agreed to buy Allied Gold for close to four billion dollars and the agreement was terminated in July. The report also says Allied's shares were nearly a third below their 52-week high.",
-    "facts": [
-     "N1"
-    ],
-    "quotes": [
-     "The two companies terminated the agreement on July 29, concluding that its remaining conditions were unlikely to be met within a reasonable period."
-    ],
-    "support": "number_not_listed"
-   }
-  ],
-  "financial_health": [
-   {
-    "basis": "stated in the cited interim balance sheet and MD&A table",
-    "claim": "Liquidity is thinner on a working-capital basis. At September 30, 2026 current assets of 774,173 were below current liabilities of 985,571, and the company reports net working capital of (58,149) (table in thousands of US dollars). The deficit is smaller than the (70,543) at December 31, 2025.",
-    "facts": [
-     "P1",
-     "F1"
-    ],
-    "quotes": [
-     "Total current liabilities | $985,571 | $988,564"
+     "first gold was poured at its Kurmuk Mine (\u201cKurmuk\u201d) in Ethiopia."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited cash flow statement",
-    "claim": "Cash fell over nine months of 2026. It was 379,143 at September 30, 2026 against 479,777 at December 31, 2025, a nine-month net decrease of (90,005) (table in thousands). Q3 alone saw an increase of 189,439, driven by the 298,944 raised in offerings.",
-    "facts": [
-     "P1",
-     "F1"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited statements and notes; the fair-value mechanism is read from the borrowings roll-forward",
-    "claim": "Reported leverage is modest relative to cash. Borrowings were 153,249 at September 30, 2026 (154,312 at year-end 2025), against cash of 379,143. Total liabilities were 1,597,213 against total equity of 954,724 (table in thousands). Equity rose from 504,679 at year-end 2025 after the share issuance.",
-    "facts": [
-     "P1",
-     "F1"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the cited cash flow statement and MD&A reconciliation",
-    "claim": "Operating cash generation weakened sharply in 2026. Net cash from operating activities was 2,227 for nine months (325,878 a year earlier) and 12,294 for Q3 (182,130 a year earlier) (table in thousands). The nine-month figure before working capital was 231,005 against 334,379.",
+    "basis": "Stated in the cited item.",
+    "claim": "Allied itself says its competitive position depends on costs and asset quality relative to other gold producers, and on keeping financial capacity through gold price and currency cycles.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "Net cash generated from operating activities | $12,294 | $182,130 | $2,227 | $325,878"
+     "Allied\u2019s competitive position is also determined by its costs and asset quality compared to other gold producers, and by its ability to maintain its financial capacity through gold price cycles and currency fluctuations."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cash flow statements; the liability treatment is inferred from the deferred revenue roll-forward",
-    "claim": "The quality of 2025 operating cash flow is affected by stream proceeds. Full-year 2025 operating cash flow of 513,979 includes proceeds from streaming arrangements of 181,250, which are recorded as deferred revenue liabilities. Nine-month 2025 operating cash flow included 137,500 of such proceeds, against none in nine months of 2026 (table in thousands).",
-    "facts": [
-     "F3",
-     "P1"
-    ],
-    "quotes": [
-     "Proceeds from streaming arrangements | 181,250 | 170,950"
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "stated in the cash flow statements and capex table",
-    "claim": "Operating cash flow does not cover investment. In 2025 operating cash of 513,979 compared with investing outflows of (432,067), and in nine months of 2026 operating cash of 2,227 compared with (363,787) (table in thousands). The gap was financed by share issuance, which brought in 206,390 in 2025 and 298,944 in 2026.",
-    "facts": [
-     "F3",
-     "P1"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "stated in the contractual obligations table; the coverage comparison is inferred from the figures",
-    "claim": "Scheduled debt repayment is not due within a year. The contractual obligations table shows debt principal of $107.3 (table in millions) in years 2 and 3 and nothing within 1 year, with interest of 9.4 (table in millions) within 1 year. Other obligations due within 1 year include accounts payable and accrued liabilities of 394.5, the derivative financial liability of 31.5, deferred and contingent consideration of 29.2, and capital and other commitments of 50.8 (table in millions).",
+    "basis": "Stated in the cited item.",
+    "claim": "Gold is sold into a global market, so Allied says it does not depend on any particular refiner or buyer.",
     "facts": [
      "P1"
     ],
     "quotes": [
-     "Repayment of principal | $\u2014 | $107.3 | $\u2014 | $\u2014 | $107.3"
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "stated as company guidance in the 6-K releases",
-    "claim": "Management expects cash generation to improve. First gold was poured at Kurmuk on November 9, 2026, and the company targets gold sales in December and commercial production by year-end. It guides to consolidated production of 400,000 to 435,000 ounces in 2026 and 615,000 to 670,000 ounces in 2027, and describes a period of significantly increased free cash flow.",
-    "facts": [
-     "P2",
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "Commercial production is expected by year-end."
+     "There is a global gold market into which Allied can sell its gold and, as a result, the Company is not dependent on any particular counterparty for either the refining or sale of its gold."
     ],
     "support": "supported"
    },
    {
-    "basis": "stated in the cited income statement and finance cost note",
-    "claim": "Earnings cover finance costs but taxes absorb much of the profit. For nine months of 2026 net earnings before finance costs and income tax were 302,922 against finance costs of 21,453, and Adjusted EBITDA was 479,928. Current income tax expense was 185,363 (table in thousands).",
+    "basis": "Stated in the cited item.",
+    "claim": "Proven and Probable Mineral Reserves were reported at 11.2 million ounces of gold at 1.41 g/t as of December 31, 2025.",
     "facts": [
-     "P1"
-    ],
-    "quotes": [],
-    "support": "supported"
-   }
-  ],
-  "growth_thesis": [
-   {
-    "basis": "Stated in the company releases as targets; the outcome is not evidenced.",
-    "claim": "Kurmuk, the new mine in Ethiopia, is the largest stated growth driver. The company targets 240,000 to 270,000 gold ounces in 2027 and about 300,000 in 2028, after first gold was poured.",
-    "facts": [
-     "P3",
-     "P4"
-    ],
-    "quotes": [
-     "Kurmuk is targeting production of 25,000 to 35,000 gold ounces in 2026, increasing sequentially month over month to 55,000 to 65,000 gold ounces in the first quarter of 2027, 240,000 to 270,000 gold ounces for full-year 2027 and approximately 300,000 gold ounces in 2028."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated by the company in the 6-K releases; timing is an expectation.",
-    "claim": "For Kurmuk to ramp up, the remaining power infrastructure and the haulage fleet must be completed, and commercial production must be reached. The company expects commercial production by year-end and aims to start gold sales in December.",
-    "facts": [
-     "P2",
      "P3"
     ],
     "quotes": [
-     "Commercial production is expected by year-end."
+     "As of December 31, 2025, Proven and Probable Mineral Reserves were reported at 11.2 million ounces of gold, contained within 247.1 million tonnes at a grade of 1.41 g/t."
     ],
     "support": "supported"
    },
    {
-    "basis": "Guidance is stated in P4; the Sadiola counter is read from the P1 tables.",
-    "claim": "Group production is guided to rise to 615,000 to 670,000 ounces in 2027, about 54% above the midpoint of the 2026 outlook. This requires the existing mines to hold 375,000 to 400,000 ounces.",
+    "basis": "Stated in the cited items.",
+    "claim": "Production for the first nine months of 2026 was 284,640 gold ounces, against 262,077 in the comparable 2025 period.",
+    "facts": [
+     "P4",
+     "P8"
+    ],
+    "quotes": [
+     "Production for the nine months ended September 30, 2026 was 284,640 gold ounces, a 9% increase over the comparable prior-year period"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Company statement; not yet shown by reported operating results.",
+    "claim": "Kurmuk is described as the lowest-cost operation in the portfolio.",
+    "facts": [
+     "P7",
+     "P8"
+    ],
+    "quotes": [
+     "the Company's newest producing mine and its lowest-cost operation."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited items.",
+    "claim": "The company forecasts total production of 615,000 to 670,000 ounces in 2027, including 240,000 to 270,000 from Kurmuk.",
+    "facts": [
+     "P8",
+     "P4"
+    ],
+    "quotes": [
+     "With Kurmuk expected to contribute an additional 240,000 to 270,000 ounces in 2027, total production is forecast to increase to 615,000 to 670,000 ounces"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated company target.",
+    "claim": "The company targets approximately 800,000 ounces of sustainable annual production by 2029, driven by Sadiola\u2019s expansion.",
+    "facts": [
+     "P7",
+     "P8"
+    ],
+    "quotes": [
+     "Beyond 2027, the Company is targeting approximately 800,000 gold ounces per year of sustainable production by 2029 driven by Sadiola\u2019s expansion."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures stated in the cited item; calling it a strength is inferred from comparison with the other mines. AISC is a non-GAAP measure.",
+    "claim": "Bonikro is a cost strength, with nine-month 2026 AISC per ounce sold of $1,570 against $1,647 a year earlier.",
     "facts": [
      "P4"
     ],
     "quotes": [
-     "With Kurmuk expected to contribute an additional 240,000 to 270,000 ounces in 2027, total production is forecast to increase to 615,000 to 670,000 ounces, approximately 54% above the midpoint of the 2026 production outlook.",
-     "Annual production from the Company\u2019s current operating mines is expected to remain consistent through 2027 at the previously disclosed level of 375,000 to 400,000 ounces, excluding Kurmuk."
+     "AISC per ounce sold(1) | $1,570 | $1,755 | $1,570 | $1,647"
+    ],
+    "support": "quote_not_found"
+   },
+   {
+    "basis": "Stated in the cited item; reading it as a competitive weakness is inferred.",
+    "claim": "Sadiola\u2019s nine-month AISC per ounce sold rose to $2,759 from $2,067, while its recovery rate fell to 80.6% from 88.9%.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Recovery rate (%) | 79.8% | 88.3% | 80.6% | 88.9%"
     ],
     "support": "supported"
    },
    {
-    "basis": "Inferred from comparing the revenue, ounces sold and price rows in P1.",
-    "claim": "Revenue growth so far has come from the gold price rather than volume. Nine-month revenue was $1,118,480 (table in thousands) against $904,004, while ounces sold fell to 286,380 from 304,722. Average revenue per ounce for at-market sales was $4,480 against $3,146. For revenue growth to continue, prices must stay high or volumes must rise.",
+    "basis": "Figures stated; the interpretation is inferred.",
+    "claim": "Consolidated nine-month AISC per ounce sold rose to $2,277 from $2,037, so overall unit costs moved against the company.",
     "facts": [
-     "P1"
+     "P4"
+    ],
+    "quotes": [
+     "AISC(1) | $2,378 | $2,092 | $2,277 | $2,037"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Prices stated; their support for results is inferred from higher revenue on fewer ounces sold.",
+    "claim": "Higher gold prices supported recent results, with average at-market revenue per ounce of $4,480 in the first nine months of 2026 against $3,146 a year earlier.",
+    "facts": [
+     "P4"
     ],
     "quotes": [
      "Average revenue per ounce for at-market sales(1)* | $4,293 | $3,468 | $4,480 | $3,146"
@@ -501,95 +405,499 @@
     "support": "supported"
    },
    {
-    "basis": "The Kurmuk cost claim is stated by the company; the cost-pressure counter is read from the P1 tables.",
-    "claim": "Margin conversion of growth is not yet shown. Unit costs rose, with Q3 AISC of $2,378 per ounce sold against $2,092. The company says low-cost Kurmuk should lift cash flow disproportionately to production, so Kurmuk's costs must come in low enough to offset the rising costs elsewhere.",
+    "basis": "Figures stated; the link to financial capacity is inferred from the company's own competitive factors.",
+    "claim": "Cash was $379,143 (table in thousands) at September 30, 2026, after a private placement that raised $298,944 (table in thousands).",
     "facts": [
-     "P1",
      "P4"
     ],
     "quotes": [
-     "As the lowest-cost operation in the portfolio, Kurmuk is expected to drive a disproportionate increase in cash flow relative to production.",
-     "AISC(1) | $2,378 | $2,092 | $2,277 | $2,037"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in a secondary press report only.",
-    "claim": "A fixed-price power supply at Kurmuk, reported by a secondary news source, supports the mine's low-cost economics. The Ethiopian utility is to supply grid power under a long-term agreement at a fixed rate of about four US cents per kilowatt-hour.",
-    "facts": [
-     "N1"
-    ],
-    "quotes": [
-     "Under a 20-year agreement, EEP will supply the mine at a fixed rate of about four US cents a kilowatt-hour, giving Allied Gold rare certainty over one of its highest operating costs."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "The target is stated by the company; the Mali settlement and spending figures are read from the filings.",
-    "claim": "The company targets about 800,000 ounces per year by 2029, driven by Sadiola's expansion. This requires the Sadiola expansion to proceed in Mali, where the company has previously paid settlements.",
-    "facts": [
-     "P3",
-     "F3"
-    ],
-    "quotes": [
-     "Beyond 2027, the Company is targeting approximately 800,000 gold ounces per year of sustainable production by 2029 driven by Sadiola\u2019s expansion.",
-     "Settlement of Mali matters | (42,198) | (68,000)"
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated by the company as plans and expectations.",
-    "claim": "Exploration at the Tsenge Trend near Kurmuk is meant to extend mine life and sustain higher-grade production. An initial resource estimate for two zones is expected by the first half of 2027, and permitting still has to begin.",
-    "facts": [
-     "P2"
-    ],
-    "quotes": [
-     "The Tsenge Trend is a priority exploration and development area that the Company is advancing to increase production and extend the mine life."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Read directly from the P1 cash flow statement and notes.",
-    "claim": "Funding the growth requires cash generation to recover. Nine-month operating cash flow was only $2,227 (table in thousands) against $325,878, after income tax paid and a working-capital outflow. A $298,944 (table in thousands) share offering funded the build-out in the meantime.",
-    "facts": [
-     "P1"
-    ],
-    "quotes": [
-     "Net cash generated from operating activities | $12,294 | $182,130 | $2,227 | $325,878",
      "Proceeds from offerings | 19 | $298,944 | $\u2014 | $298,944 | $66,784"
     ],
     "support": "supported"
    },
    {
-    "basis": "Read directly from the 40-F statements.",
-    "claim": "Past growth is shown in the 2025 annual statements. Revenue rose to $1,331,824 (table in thousands) from $730,382, and net earnings were $3,307 against a loss of $119,551, with heavy capital spending of $408,136 on property, plant and equipment.",
+    "basis": "Stated in the cited item.",
+    "claim": "Allied competes with other companies and individuals to acquire precious metal properties, and with other companies for goods, services and skilled workers.",
     "facts": [
-     "F2",
-     "F3"
+     "P1"
     ],
     "quotes": [
-     "Revenue | $ 1,331,824 | $ 730,382"
-    ],
-    "support": "number_not_listed"
-   }
-  ],
-  "material_events": [
-   {
-    "basis": "The source is a press report (addisfortune.news), a secondary source, not a company filing. The statement is explicit in the article text.",
-    "claim": "Allied Gold and Zijin Gold terminated their agreement under which Zijin Gold was to buy Allied Gold, so the takeover did not proceed.",
-    "facts": [
-     "N1"
-    ],
-    "quotes": [
-     "The two companies terminated the agreement on July 29, concluding that its remaining conditions were unlikely to be met within a reasonable period."
+     "The gold and other precious metal exploration, development and mining business is a competitive business."
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the company release dated Nov. 09, 2026.",
-    "claim": "Allied Gold announced that first gold was poured at the Kurmuk Mine in Ethiopia.",
+    "basis": "Stated in the cited item.",
+    "claim": "A fall in the gold price is a named threat to profitability, mineral reserves, project financing and liquidity.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "The Company\u2019s profitability and long-term viability depend, in large part, upon the market price of gold."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Risk stated in the cited item; the Kurmuk offset is inferred from later releases.",
+    "claim": "Dependence on a few mines is a named risk: the annual filing tied all operating revenue to Sadiola, Bonikro and Agbaou.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "The Company is currently dependent on production from its operating mines, being Sadiola, Bonikro and Agbaou, in order to generate revenue and cash flow."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item.",
+    "claim": "Operating in Mali, C\u00f4te d\u2019Ivoire and Ethiopia exposes Allied to named risks including conflict, expropriation, changes to taxes and royalties, and currency restrictions.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "The Company holds mining, development and exploration properties in Mali, C\u00f4te d\u2019Ivoire and Ethiopia, exposing it to the socioeconomic conditions, as well as the laws governing the mining industry in those countries."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item.",
+    "claim": "Mining hazards such as pit wall failure, flooding, equipment failure or tailings dam failure could cause prolonged interruption of operations.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "Mining operations are inherently dangerous and generally involve a high degree of risk."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures stated; the $ sign follows the table's US dollar heading, and the price link comes from the annual MD&A's discussion of 2025.",
+    "claim": "Royalties rose to $178,089 in the first nine months of 2026 from $119,281 a year earlier (table in thousands), adding to costs.",
+    "facts": [
+     "P4",
+     "P3"
+    ],
+    "quotes": [
+     "Royalties | 53,957 | 33,607 | 178,089 | 119,281"
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Terms stated; the effect is inferred.",
+    "claim": "A stream on Bonikro requires selling 6% of its gold at the lower of market price and $400 per ounce until a cumulative production threshold is reached.",
+    "facts": [
+     "P1"
+    ],
+    "quotes": [
+     "The gold will be purchased at the lower of the prevailing market price and $400 per ounce."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item; treating it as a ramp-up risk is inferred.",
+    "claim": "Kurmuk still needed its remaining power infrastructure as of November 18, 2026, to run normal plant load without generators.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "the completion of the full power system will enable the grid to meet the full load requirements of normal plant operation at the Kurmuk Mine without relying on generators."
+    ],
+    "support": "supported"
+   }
+  ],
+  "financial_health": [
+   {
+    "basis": "Stated in the interim balance sheet in P4.",
+    "claim": "Cash and cash equivalents were $379,143 at the end of the third quarter of 2026, down from $479,777 at the end of 2025 (table in thousands).",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Cash and cash equivalents | $379,143 | $479,777"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Proceeds are stated; the reading of their effect is inferred from the cash flow statement.",
+    "claim": "The quarter-end cash balance followed a private placement that brought in $298,944 during the third quarter (table in thousands).",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Proceeds from offerings | 19 | $298,944 | $\u2014 | $298,944 | $66,784"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Balances are stated; the settlement point is inferred from the deferred revenue classification and the prepay and stream arrangements.",
+    "claim": "Current liabilities of $985,571 exceeded current assets of $774,173, with net working capital reported at $(58,149), compared with $(70,543) at the end of 2025 (table in thousands).",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Net Working Capital(3) | $(58,149) | $(70,543)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the annual MD&A.",
+    "claim": "An undrawn revolving credit facility offered $50.0 million of immediately available credit, including a $10.0 million accordion, as at the end of 2025.",
     "facts": [
      "P3"
+    ],
+    "quotes": [
+     "The Company has immediately available credit of $50.0 million (inclusive of a $10.0 million accordion) under its revolving credit facility, which remains undrawn."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Balances are stated; the drivers are inferred from the statement of changes in equity.",
+    "claim": "Total liabilities were $1,597,213 against total equity of $954,724 at the third-quarter end, compared with $1,619,000 and $504,679 at the end of 2025 (table in thousands).",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Total Liabilities | $1,597,213 | $1,619,000",
+     "Total Equity | $954,724 | $504,679"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated; that cash exceeds borrowings is inferred by comparing them.",
+    "claim": "Borrowings were $153,249, all shown as current, while cash net of borrowings remained positive, with the company's table showing $(379,143) of cash deducted against equity plus borrowings of $1,107,973 (table in thousands).",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Current and Non-Current Borrowings | 153,249 | 154,312",
+     "Less: Cash and cash equivalents | (379,143) | (479,777)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Balances are stated; the mechanism is inferred from the streaming and prepay disclosures.",
+    "claim": "Advance sales are a further obligation beyond borrowings: deferred revenue was $175,261 current and $241,968 non-current (table in thousands).",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Deferred revenue | 16 | 175,261 | 67,427",
+     "Deferred revenue | 16 | 241,968 | 329,373"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Terms are stated in the annual MD&A; the cash effect is inferred.",
+    "claim": "Gold prepay arrangements with a total advance of $125.0 million require delivery of 4,035 ounces per month for twelve months starting in October 2026.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Under these arrangements, the Company will deliver to the Prepay Lenders an aggregate of 4,035 ounces of gold per month over a period of twelve months, starting in October 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the interim cash flow statement.",
+    "claim": "Operating cash flow for the first nine months of 2026 was only $2,227, against $325,878 a year earlier (table in thousands).",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Net cash generated from operating activities | $12,294 | $182,130 | $2,227 | $325,878"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the interim cash flow statement.",
+    "claim": "Income tax paid of $(180,297) and a working capital movement of $(228,778) absorbed much of the nine-month operating cash flow (table in thousands).",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Income tax paid | $(40,137) | $(11,259) | $(180,297) | $(33,321)",
+     "Working capital movement(6) | (63,199) | (2,949) | (228,778) | (8,501)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Amounts are stated; the effect on comparability is inferred.",
+    "claim": "The prior-year nine-month operating cash flow included $137,500 of streaming arrangement proceeds, with none in the current nine months (table in thousands).",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Proceeds from streaming arrangements | \u2014 | 93,750 | \u2014 | 137,500"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "Amounts are stated; the quality assessment is inferred.",
+    "claim": "Full-year 2025 operating cash flow of $513,979 included $181,250 of proceeds from streaming arrangements (table in thousands).",
+    "facts": [
+     "F3"
+    ],
+    "quotes": [
+     "Proceeds from streaming arrangements | 181,250 | 170,950",
+     "Net cash generated from operating activities | 513,979 | 110,814"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P4; the comparison is inferred.",
+    "claim": "Nine-month investing outflows of $(363,787) far exceeded operating cash flow, with Kurmuk and Ethiopia accounting for $256,806 of capital expenditures (table in thousands).",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Net cash used in investing activities | (95,554) | (134,531) | (363,787) | (335,754)",
+     "Kurmuk and Ethiopia | \u2014 | \u2014 | 251,487 | 187,428 | 5,319 | \u2014 | 256,806 | 187,428"
+    ],
+    "support": "number_not_found"
+   },
+   {
+    "basis": "Stated in the contractual obligations table.",
+    "claim": "Contractual obligations due within one year totalled $515.4, including $394.5 of payables and accrued liabilities (table in millions).",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Total contractual obligations and commitments(iii) | $515.4 | $185.3 | $19.0 | $226.8 | $946.5",
+     "Accounts payable and accrued liabilities(i) | 394.5 | \u2014 | \u2014 | \u2014 | 394.5"
+    ],
+    "support": "number_not_listed"
+   },
+   {
+    "basis": "The schedule is stated; linking the principal to the convertible debentures is inferred.",
+    "claim": "The contractual table shows no debt principal due within one year and $107.3 due in years two and three (table in millions).",
+    "facts": [
+     "P4",
+     "P3"
+    ],
+    "quotes": [
+     "Repayment of principal | $\u2014 | $107.3 | $\u2014 | $\u2014 | $107.3",
+     "The debentures will either be settled in cash at their face value at maturity, or converted at the pre-determined conversion ratio."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated company outlook.",
+    "claim": "The company expects a period of increased free cash flow, supported by Kurmuk, with consolidated production forecast at 615,000 to 670,000 ounces in 2027.",
+    "facts": [
+     "P7",
+     "P5"
+    ],
+    "quotes": [
+     "As the Company expects to enter a period of increased free cash flow generation, its capital allocation priorities include continued investment in growth, while preserving a strong balance sheet and providing returns to shareholders."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the company releases; the cash-use reading is inferred.",
+    "claim": "Planned shareholder returns add possible cash uses: a buyback of up to 9,335,606 shares from January 2027 and an expected base dividend starting in 2027.",
+    "facts": [
+     "P5",
+     "P7"
+    ],
+    "quotes": [
+     "Returns are expected to include a base dividend starting in 2027 and a normal course issuer bid for up to 10% of the public float, subject to TSX approval, as previously disclosed."
+    ],
+    "support": "supported"
+   }
+  ],
+  "growth_thesis": [
+   {
+    "basis": "Stated in the cited items as company guidance.",
+    "claim": "Kurmuk is the main near-term volume driver, with guidance of 25,000 to 35,000 ounces in 2026, 240,000 to 270,000 ounces in 2027 and approximately 300,000 ounces in 2028.",
+    "facts": [
+     "P7",
+     "P4"
+    ],
+    "quotes": [
+     "Kurmuk is a cornerstone of Allied\u2019s production and cash flow growth, enhancing the scale, quality, and longevity of the Company\u2019s portfolio, and is expected to drive a significant increase in production and free cash flow."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited items.",
+    "claim": "For the Kurmuk ramp-up to hold, full grid power and the full haulage fleet must be in place so that commercial production is reached by the end of 2026 and nameplate capacity early in 2027.",
+    "facts": [
+     "P7",
+     "P6"
+    ],
+    "quotes": [
+     "As the installation of the remaining power supply infrastructure completes this month, providing full power thereafter, and the full haulage fleet mobilizes (also expected this month), the Company anticipates a significant ramp-up to reach commercial production by the end of the year and nameplate capacity early in 2027.",
+     "Commercial production is expected by year-end."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited item.",
+    "claim": "Kurmuk output also depends on recoveries rising to design levels by early 2027.",
+    "facts": [
+     "P7"
+    ],
+    "quotes": [
+     "Recoveries are expected to increase progressively through the end of 2026 and reach design levels by early 2027."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The objective is stated; the dependence on permitting is inferred from the same item.",
+    "claim": "Sustaining Kurmuk at approximately 300,000 ounces a year beyond its early years requires exploration, including at the Tsenge Trend, to add higher-grade material that can be permitted and developed.",
+    "facts": [
+     "P6",
+     "P7"
+    ],
+    "quotes": [
+     "The new high-grade gold zones and ongoing exploration at the Tsenge Trend align with the corporate objective of finding and developing additional sources of higher-grade material to sustain a long-term production profile of 300,000 ounces per year."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cited items.",
+    "claim": "Sadiola's phased expansion is the stated driver toward approximately 800,000 ounces of sustainable annual production by 2029.",
+    "facts": [
+     "P7",
+     "P3"
+    ],
+    "quotes": [
+     "Beyond 2027, the Company is targeting approximately 800,000 gold ounces per year of sustainable production by 2029 driven by Sadiola\u2019s expansion."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the annual MD&A; the visible later items do not update this estimate.",
+    "claim": "The Sadiola step to 7 Mt/y requires the planned plant additions, estimated at approximately $200 million, to be built between late 2026 and late 2028.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "The total capital expenditures for the 7 Mt/y step of the processing plant are estimated at approximately $200 million, including engineering and construction of a permanent two-stage crushing plant and a grinding mill in the second line of the Sadiola plant, which are planned to be developed between late 2026 and late 2028."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Recovery figures are stated; their importance to growth is inferred.",
+    "claim": "Sadiola's contribution also depends on restoring recovery, which was 79.8% in the third quarter of 2026 against 88.3% a year earlier.",
+    "facts": [
+     "P4",
+     "P8"
+    ],
+    "quotes": [
+     "a return to more normalized operations at Sadiola and continued momentum at the CDI Complex"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated; the condition is inferred.",
+    "claim": "Bonikro has been a source of volume growth, with nine-month production of 89,126 ounces against 67,399 and feed grade of 1.64 g/t against 1.14, so keeping that contribution requires grades and ore supply to hold.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Guidance is stated; the reliance on Kurmuk is inferred from it.",
+    "claim": "The current operating mines are guided to stay at 375,000 to 400,000 ounces through 2027, so consolidated growth to 2027 rests on Kurmuk while these mines hold their output.",
+    "facts": [
+     "P8"
+    ],
+    "quotes": [
+     "Annual production from the Company\u2019s current operating mines is expected to remain consistent through 2027 at the previously disclosed level of 375,000 to 400,000 ounces, excluding Kurmuk."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated; attribution to price is inferred from revenue rising as ounces sold fell.",
+    "claim": "Higher gold prices drove recent revenue growth: nine-month revenue rose to $1,118,480 from $904,004 (table in thousands) even though ounces sold fell to 286,380 from 304,722.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Price dependence and figures are stated.",
+    "claim": "For price-driven growth to continue, gold prices must hold up; the third-quarter average market price of $4,262 per ounce was below the nine-month average of $4,545.",
+    "facts": [
+     "P4",
+     "P2"
+    ],
+    "quotes": [
+     "The Company\u2019s profitability and long-term viability depend, in large part, upon the market price of gold."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the reported costs and the company's expectation for Kurmuk.",
+    "claim": "For volume growth to raise profit, unit costs must come down from third-quarter AISC of $2,378 per ounce sold, which was above $2,092 a year earlier.",
+    "facts": [
+     "P4",
+     "P8"
+    ],
+    "quotes": [
+     "As the lowest-cost operation in the portfolio, Kurmuk is expected to drive a disproportionate increase in cash flow relative to production."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Cash flows are stated; the funding condition is inferred.",
+    "claim": "Funding the growth plan requires operating cash flow to recover, since nine-month operating cash flow was $2,227 against $325,878 (table in thousands) and cash was supported by a private placement.",
+    "facts": [
+     "P4",
+     "P5"
+    ],
+    "quotes": [
+     "As the Company expects to enter a period of increased free cash flow generation, its capital allocation priorities include continued investment in growth, while preserving a strong balance sheet and providing returns to shareholders."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Risk is stated; its role as a growth condition is inferred.",
+    "claim": "All of these drivers require stable operating, fiscal and regulatory conditions in Mali, C\u00f4te d\u2019Ivoire and Ethiopia.",
+    "facts": [
+     "P2"
+    ],
+    "quotes": [
+     "The Company holds mining, development and exploration properties in Mali, C\u00f4te d\u2019Ivoire and Ethiopia, exposing it to the socioeconomic conditions, as well as the laws governing the mining industry in those countries."
+    ],
+    "support": "supported"
+   }
+  ],
+  "material_events": [
+   {
+    "basis": "Announcement and shareholder approval are stated in P3. The pending status is as of that filing and is not confirmed by any later item shown.",
+    "claim": "Allied announced a definitive agreement for Zijin Gold to acquire all of its shares for C$44 per share in cash; shareholders approved it, and the latest status the evidence states is that regulatory and final court approvals were still required.",
+    "facts": [
+     "P3",
+     "P2"
+    ],
+    "quotes": [
+     "had agreed to acquire all of the issued and outstanding shares of Allied Gold",
+     "With the requisite Allied shareholder approval having been obtained on March 31, 2026 and regulatory approvals in progress, the goal remains to close as soon as possible"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the interim financial statements in P4. The investor and terms are not shown.",
+    "claim": "Allied issued shares in a private placement, with proceeds of $298,944 (table in thousands) in the quarter ended in September of this year.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Shares issued in private placement | 298,944 | \u2014 | \u2014 | \u2014 | 298,944 | \u2014 | 298,944",
+     "Proceeds from offerings | 19 | $298,944 | $\u2014 | $298,944 | $66,784"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P7. The date given is the release date.",
+    "claim": "Allied announced that first gold was poured at its Kurmuk Mine in Ethiopia.",
+    "facts": [
+     "P7",
+     "P4"
     ],
     "quotes": [
      "first gold was poured at its Kurmuk Mine (\u201cKurmuk\u201d) in Ethiopia"
@@ -597,33 +905,114 @@
     "support": "supported"
    },
    {
-    "basis": "Stated in the interim financial statements (6-K) for the period ended September 30, 2026. The equity statement labels it a private placement.",
-    "claim": "Allied Gold raised 298,944 (table in thousands of US dollars) from share offerings, issuing 12,800,000 shares during the third quarter. Cash and share capital rose as a result.",
+    "basis": "Stated in P5.",
+    "claim": "The TSX accepted Allied's notice for a normal course issuer bid to buy back up to 9,335,606 common shares, with purchases not yet started at the decision time.",
     "facts": [
-     "P1"
+     "P5"
     ],
     "quotes": [
-     "Shares issued in offerings | 12,800,000 | $298,944"
+     "Under the NCIB, the Company may purchase for cancellation up to 9,335,606 of its common shares",
+     "The NCIB will commence on January 7, 2027"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated in the company release of Nov. 09, 2026. The words 'expected to include' make it a plan, not a completed action.",
-    "claim": "Allied Gold announced planned shareholder returns: a base dividend starting in 2027 and a normal course issuer bid for up to 10% of the public float, subject to TSX approval.",
+    "basis": "Stated in P7.",
+    "claim": "Allied announced that shareholder returns are expected to include a base dividend starting in 2027.",
+    "facts": [
+     "P7",
+     "P5"
+    ],
+    "quotes": [
+     "Returns are expected to include a base dividend starting in 2027"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P8 as a forecast.",
+    "claim": "Allied published a production outlook of 615,000 to 670,000 ounces for 2027, including 240,000 to 270,000 ounces from Kurmuk.",
+    "facts": [
+     "P8",
+     "P4"
+    ],
+    "quotes": [
+     "total production is forecast to increase to 615,000 to 670,000 ounces"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3. The date given is the announcement date.",
+    "claim": "Allied announced that the Sadiola Mine began processing ore through the fresh ore comminution circuit installed in its first expansion phase.",
     "facts": [
      "P3"
     ],
     "quotes": [
-     "Returns are expected to include a base dividend starting in 2027 and a normal course issuer bid for up to 10% of the public float, subject to TSX approval, as previously disclosed."
+     "the Company announced that it commenced operations and began processing ore through the fresh ore comminution circuit"
     ],
     "support": "supported"
    },
    {
-    "basis": "Stated as a line item in the 40-F cash flow statement. The same 2025 figure appears in the interim report as 'Settlement of claim matters'.",
-    "claim": "Allied Gold paid 42,198 (table in thousands of US dollars) in cash to settle Mali matters in 2025. A settlement of 68,000 (table in thousands) was paid in 2024.",
+    "basis": "Stated in P3. The date given is the prospectus supplement filing date.",
+    "claim": "Allied filed a prospectus supplement for an overnight marketed equity offering, under which it issued shares for gross proceeds of approximately $139.6 million.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "7,143,200 common shares were issued at a price of C$27.35 per share for gross proceeds of approximately $139.6 million (CAD$195.3 million)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3.",
+    "claim": "Allied closed a bought deal public offering for aggregate gross proceeds of $66.8 million.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "the Company successfully closed on a bought deal public offering"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The arrangement is stated in P3. The pending status reflects the delivery schedule; actual deliveries are not shown.",
+    "claim": "Allied entered into gold prepaid forward arrangements with a total advance of $125.0 million, with monthly gold deliveries scheduled over a year starting in October 2026.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "for a total advance amount of $125.0 million",
+     "over a period of twelve months, starting in October 2026"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3.",
+    "claim": "Allied's common shares began trading on the NYSE.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Allied began trading on the NYSE under the ticker symbol AAUC on June 9, 2025."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P3.",
+    "claim": "Allied consolidated its shares, giving one new share for every three previously outstanding.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "the Company completed a share consolidation on the basis of one post-consolidation common share for every three pre-consolidation common shares outstanding"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the cash flow statement in F3.",
+    "claim": "Allied paid 42,198 (table in thousands of US dollars) in 2025 to settle Mali matters.",
     "facts": [
      "F3",
-     "P1"
+     "P4"
     ],
     "quotes": [
      "Settlement of Mali matters | (42,198) | (68,000)"
@@ -633,48 +1022,299 @@
   ],
   "risks": [
    {
-    "basis": "Stated in the 6-K releases and the interim balance sheet note; the delay mechanism is inferred.",
-    "claim": "Kurmuk carries a large capital base (1,159,793 in assets under construction, table in thousands) but has not yet declared commercial production. Full-power grid infrastructure is still being completed.",
+    "basis": "Targets are stated in the cited items; the risk of missing them is inferred from the ramp-up being incomplete.",
+    "claim": "The growth case depends on Kurmuk ramping up to produce 240,000 to 270,000 gold ounces in 2027, and commercial production and nameplate capacity were still ahead in the November releases.",
     "facts": [
-     "P1",
+     "P7",
+     "P6"
+    ],
+    "quotes": [
+     "the Company anticipates a significant ramp-up to reach commercial production by the end of the year and nameplate capacity early in 2027.",
+     "Commercial production is expected by year-end."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The system status is stated; the effect of a delay is inferred.",
+    "claim": "Kurmuk's full grid power depended on an automated stabilization system that was still being assembled, installed and commissioned on Nov. 18, 2026.",
+    "facts": [
+     "P6",
+     "P7"
+    ],
+    "quotes": [
+     "the completion of the full power system will enable the grid to meet the full load requirements of normal plant operation at the Kurmuk Mine without relying on generators."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Outlook and weighting are stated; the miss risk is inferred.",
+    "claim": "The 2026 outlook of 400,000 to 435,000 gold ounces is weighted to the fourth quarter, with nine-month production at 284,640 ounces, so a weak quarter could cause a miss.",
+    "facts": [
+     "P8",
+     "P7"
+    ],
+    "quotes": [
+     "Consolidated production is expected to be 400,000 to 435,000 gold ounces in 2026, weighted to the fourth quarter"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated; the effect on margins is inferred.",
+    "claim": "Sadiola's third-quarter recovery rate fell to 79.8% from 88.3% a year earlier, and its AISC per ounce sold rose to $2,876 from $2,224.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Recovery rate (%) | 79.8% | 88.3% | 80.6% | 88.9%",
+     "AISC per ounce sold(1) | $2,876 | $2,224 | $2,759 | $2,067"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in the annual risk factors.",
+    "claim": "The company states that its profitability and long-term viability depend in large part on the market price of gold.",
+    "facts": [
+     "P2",
+     "P4"
+    ],
+    "quotes": [
+     "The Company\u2019s profitability and long-term viability depend, in large part, upon the market price of gold."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Figures are stated; the liquidity pressure is inferred and no default or covenant breach is shown.",
+    "claim": "Nine-month operating cash flow fell to $2,227 from $325,878 (table in thousands), and net working capital was $(58,149) at September 30, 2026.",
+    "facts": [
+     "P4"
+    ],
+    "quotes": [
+     "Net cash generated from operating activities | $12,294 | $182,130 | $2,227 | $325,878",
+     "Net Working Capital(3) | $(58,149) | $(70,543)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The delivery terms are stated; the cash-flow effect is inferred.",
+    "claim": "Gold prepay arrangements require delivery of 4,035 ounces per month over twelve months starting in October 2026, against a total advance of $125.0 million.",
+    "facts": [
+     "P3"
+    ],
+    "quotes": [
+     "Under these arrangements, the Company will deliver to the Prepay Lenders an aggregate of 4,035 ounces of gold per month over a period of twelve months, starting in October 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The risk is stated in the annual risk factors; past Mali settlements are shown in the cash flow statement.",
+    "claim": "Operations in Mali, C\u00f4te d\u2019Ivoire and Ethiopia are exposed to changes in taxes, royalties and mining terms, expropriation and retroactive government claims.",
+    "facts": [
+     "P2",
+     "F3",
+     "P4"
+    ],
+    "quotes": [
+     "Operating in emerging markets can increase the risk that contractual and/or mineral rights may be disregarded or unilaterally altered.",
+     "Settlement of Mali matters | (42,198) | (68,000)"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The risk is stated in the annual filing; its current relevance cannot be determined from the evidence.",
+    "claim": "The annual filing listed a risk that the Zijin Gold acquisition might not complete, with a termination fee of C$220 million payable by the company in certain circumstances.",
+    "facts": [
      "P2",
      "P3"
     ],
     "quotes": [
+     "a termination fee of C$220 million is payable by the Company in the event the Arrangement Agreement is terminated in certain circumstances;"
+    ],
+    "support": "supported"
+   }
+  ],
+  "thesis_change": [
+   {
+    "basis": "Inferred: P6 reports continued ramp-up, and no visible text in P5 or P6 changes the targets.",
+    "claim": "Kurmuk was still ramping up, with gold sales targeted to start in December and commercial production expected by year-end; the visible newer text does not restate or revise the Kurmuk ounce targets.",
+    "facts": [
+     "P6",
+     "P5"
+    ],
+    "quotes": [
+     "In parallel, the Company continues to ramp up operations and is targeting further production growth, with the goal of commencing gold sales in December.",
+     "Commercial production is expected by year-end."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P6 for power; the absence of fleet and recovery updates is from the visible text only.",
+    "claim": "Full power was still a ramp-up requirement, as installation and commissioning of the automated grid stabilization system had begun but was not reported complete; the haulage fleet and recoveries are not addressed in the visible text.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "has begun assembling, installing and commissioning the required equipment and materials for the automated grid stabilization system",
+     "the completion of the full power system will enable the grid to meet the full load requirements of normal plant operation at the Kurmuk Mine without relying on generators"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of this guidance in the visible text of P5 and P6.",
+    "claim": "The visible newer text does not address company-wide production guidance or the operating mines' expected output.",
+    "facts": [
+     "P5",
+     "P6"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of operating-mine data in the visible text of P5 and P6.",
+    "claim": "The visible newer text gives no update on production at Sadiola, Bonikro or Agbaou.",
+    "facts": [
+     "P5",
+     "P6"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of these items in the visible text of P5 and P6.",
+    "claim": "The visible newer text does not address the Sadiola expansion or the longer-term company-wide production target.",
+    "facts": [
+     "P5",
+     "P6"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of financial results in the visible text of P5 and P6.",
+    "claim": "The visible newer text gives no new revenue, gross profit or realized gold price data.",
+    "facts": [
+     "P5",
+     "P6"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "The buyback and priorities are stated in P5; the effect on the earlier point is inferred.",
+    "claim": "The newer evidence gives no new funding data, though it adds TSX acceptance of a share buyback as a prospective use of cash alongside continued growth investment.",
+    "facts": [
+     "P5"
+    ],
+    "quotes": [
+     "As the Company expects to enter a period of increased free cash flow generation, its capital allocation priorities include continued investment in growth, while preserving a strong balance sheet and providing returns to shareholders."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P6.",
+    "claim": "Tsenge exploration still aims to support a long-term profile of 300,000 ounces per year, with an initial resource estimate for two zones expected by the first half of 2027.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
+     "The new high-grade gold zones and ongoing exploration at the Tsenge Trend align with the corporate objective of finding and developing additional sources of higher-grade material to sustain a long-term production profile of 300,000 ounces per year."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of these data in the visible text of P5 and P6.",
+    "claim": "The visible newer text gives no new data on earnings, costs or taxes.",
+    "facts": [
+     "P5",
+     "P6"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of balance sheet data in the visible text of P5 and P6.",
+    "claim": "The visible newer text gives no balance sheet figures on current assets or current liabilities.",
+    "facts": [
+     "P5",
+     "P6"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Stated in P6 for the timing; the continued dependence is inferred.",
+    "claim": "The growth case still depends on the Kurmuk ramp-up, with commercial production expected by year-end and the full power system not yet reported complete.",
+    "facts": [
+     "P6"
+    ],
+    "quotes": [
      "Commercial production is expected by year-end.",
-     "The system will ensure a stable, full-power draw from the grid, enabling sustainable increases in throughput."
+     "The achievement of these milestones will further support the Kurmuk Mine\u2019s transition into a significant, low-cost gold-producing operation and Allied Gold\u2019s broader production growth objectives."
     ],
     "support": "supported"
    },
    {
-    "basis": "Figures are stated in the interim statements; the liquidity inference is mine.",
-    "claim": "Net working capital was negative at $(58,149) (table in thousands). Cash fell to 379,143 from 479,777 at year-end. Nine-month operating cash flow was only 2,227 against investing outflows of 363,787.",
+    "basis": "Inferred from the absence of these figures in the visible text of P5 and P6.",
+    "claim": "The visible newer text gives no new unit cost or realized price figures.",
     "facts": [
-     "P1",
-     "F1"
+     "P5",
+     "P6"
+    ],
+    "quotes": [],
+    "support": "supported"
+   },
+   {
+    "basis": "Inferred from the absence of these items in the visible text of P5 and P6.",
+    "claim": "The visible newer text does not address streaming proceeds, operating cash flow or deferred revenue.",
+    "facts": [
+     "P5",
+     "P6"
+    ],
+    "quotes": [],
+    "support": "supported"
+   }
+  ],
+  "unresolved_questions": [
+   {
+    "basis": "Inferred: P3 describes a pending transaction, while the later P4 and P5 show continued independent operation; no visible text states the outcome.",
+    "claim": "What happened to the Zijin Gold acquisition at C$44 per share, which the annual filing expected to close at the end of April, given that the company was still reporting and announcing its own share buyback in December?",
+    "facts": [
+     "P3",
+     "P4",
+     "P5",
+     "S0"
     ],
     "quotes": [
-     "Net cash generated from operating activities | $12,294 | $182,130 | $2,227 | $325,878"
+     "With the requisite Allied shareholder approval having been obtained on March 31, 2026 and regulatory approvals in progress, the goal remains to close as soon as possible and before the outside date in the Agreement, with the continuing objective of closing at the end of April, subject to the satisfaction of customary closing conditions, including the receipt of all required regulatory approvals and final court approval."
     ],
     "support": "supported"
    },
    {
-    "basis": "The payments are stated; whether the Mali matters are ongoing is inferred, and the evidence does not say.",
-    "claim": "The company has paid for Mali-related claim settlements before: 42,198 in 2025 and 68,000 in 2024 (table in thousands). Contingencies and other legal matters cost 10,598 in the nine months of 2026, so further legal or government outflows cannot be ruled out.",
+    "basis": "Inferred: the fee is stated in P2, and no visible later item says whether the agreement ended or any fee applied.",
+    "claim": "Has any termination fee, including the C$220 million fee payable by the company in certain circumstances, been paid or claimed by either party in connection with the Arrangement?",
     "facts": [
-     "F3",
-     "P1"
+     "P2",
+     "P4"
     ],
     "quotes": [
-     "Settlement of Mali matters"
+     "a termination fee of C$220 million is payable by the Company in the event the Arrangement Agreement is terminated in certain circumstances"
     ],
     "support": "supported"
    },
    {
-    "basis": "The metrics are stated; the margin-squeeze mechanism is inferred.",
-    "claim": "Unit costs are rising and Sadiola recovery has dropped. Third-quarter AISC was $2,378 per ounce against $2,092 a year earlier, and Sadiola recovery was 79.8% against 88.3%.",
+    "basis": "The amount is stated in P4; the investor and terms are not in the visible text.",
+    "claim": "Who bought the private placement that added $298,944 (table in thousands) to share capital, at what price, and with what rights or conditions?",
     "facts": [
-     "P1",
+     "P4"
+    ],
+    "quotes": [
+     "Shares issued in private placement | 298,944 | \u2014 | \u2014 | \u2014 | 298,944 | \u2014 | 298,944"
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The rates are stated in P4; no explanation appears in the visible text.",
+    "claim": "Why did Sadiola's recovery rate fall to 79.8% from 88.3% in the third quarter, and will it recover?",
+    "facts": [
      "P4"
     ],
     "quotes": [
@@ -683,128 +1323,76 @@
     "support": "supported"
    },
    {
-    "basis": "The outlook and production figures are stated; the shortfall risk is inferred.",
-    "claim": "The 2026 production outlook of 400,000 to 435,000 ounces depends on a heavily fourth-quarter-weighted year. Nine-month production was 284,640 and third-quarter production was 91,195, so the outlook requires a strong fourth quarter that includes Kurmuk ramp-up.",
+    "basis": "Inferred from the cash flow and balance sheet figures in P4.",
+    "claim": "How much of the working capital build that left nine-month operating cash flow at $2,227 versus $325,878 (table in thousands) will reverse, including the higher VAT receivables and stockpiles?",
     "facts": [
-     "P3",
-     "P4",
-     "P1"
+     "P4"
     ],
     "quotes": [
-     "weighted to the fourth quarter"
-    ],
-    "support": "number_not_listed"
-   },
-   {
-    "basis": "The deal termination comes from a secondary press report; the cost figures are stated in the 6-K. The link between costs and the deal is inferred.",
-    "claim": "The roughly four-billion-dollar Zijin Gold takeover collapsed, leaving shareholders without the buyout. Transaction and business development costs were 18,296 in the nine months (table in thousands), of which 13,467 fell in the third quarter.",
-    "facts": [
-     "N1",
-     "P1"
-    ],
-    "quotes": [
-     "The two companies terminated the agreement on July 29, concluding that its remaining conditions were unlikely to be met within a reasonable period."
+     "Net cash generated from operating activities | $12,294 | $182,130 | $2,227 | $325,878"
     ],
     "support": "supported"
-   }
-  ],
-  "thesis_change": [],
-  "unresolved_questions": [
+   },
    {
-    "basis": "Stated in the cited items as expectations. Delivery is not yet reported.",
-    "claim": "Will Kurmuk declare commercial production by year-end and produce its targeted 25,000 to 35,000 ounces in the partial first year? Full grid power and the haulage fleet were still pending as of the latest updates.",
+    "basis": "Delivery volume is stated in P3; the cash effect is inferred and not quantified.",
+    "claim": "How much will the prepay delivery of 4,035 ounces per month reduce the cash received from gold production over its twelve-month term?",
     "facts": [
-     "P2",
      "P3",
      "P4"
     ],
     "quotes": [
+     "Under these arrangements, the Company will deliver to the Prepay Lenders an aggregate of 4,035 ounces of gold per month over a period of twelve months, starting in October 2026."
+    ],
+    "support": "supported"
+   },
+   {
+    "basis": "The targets are stated in P6; the text of the December ramp-up update in P5 is omitted.",
+    "claim": "Did Kurmuk begin gold sales in December and reach commercial production by year-end?",
+    "facts": [
+     "P5",
+     "P6",
+     "P7"
+    ],
+    "quotes": [
+     "In parallel, the Company continues to ramp up operations and is targeting further production growth, with the goal of commencing gold sales in December.",
      "Commercial production is expected by year-end."
     ],
     "support": "supported"
    },
    {
-    "basis": "Inferred from the cash flow table. The drivers are not explained in the excerpted text.",
-    "claim": "Will the large nine-month working capital outflow and income tax payments reverse? Operating cash flow was only 2,227 (table in thousands) for the nine months, after a working capital movement of (228,778) (table in thousands). Cash fell to 379,143 (table in thousands) from 479,777 (table in thousands) at the prior year-end, even though a private placement was completed in the period.",
+    "basis": "Outlook and year-to-date output are stated in P8; the outcome is not yet reported.",
+    "claim": "Will consolidated production reach the outlook of 400,000 to 435,000 gold ounces, given 284,640 ounces produced in the first nine months?",
     "facts": [
-     "P1",
-     "F1"
+     "P4",
+     "P8"
     ],
-    "quotes": [],
+    "quotes": [
+     "For 2026, the Company\u2019s operating mines are expected to produce 375,000 to 400,000 gold ounces, consistent with their historical production profile, and Kurmuk is expected to contribute 25,000 to 35,000 gold ounces in its partial first year, for a total of 400,000 to 435,000 gold ounces."
+    ],
     "support": "supported"
    },
    {
-    "basis": "Inferred. The line item is stated in the table but its cause is not.",
-    "claim": "What do the 13,467 (table in thousands) of third-quarter corporate development and transaction costs relate to, and will they recur? Total other losses were 28,826 (table in thousands) in the quarter. A secondary report says a sale agreement was terminated, but the filings excerpted do not link the costs to it.",
+    "basis": "The plans are stated in P5 and P7; no dividend amount or buyback budget is visible.",
+    "claim": "What will the base dividend be, and how will it and buybacks of up to 9,335,606 shares be funded alongside continued growth spending?",
     "facts": [
-     "P1",
-     "N1"
+     "P4",
+     "P5",
+     "P7"
     ],
-    "quotes": [],
+    "quotes": [
+     "As previously disclosed, these returns are expected to include a base dividend along with the NCIB."
+    ],
     "support": "supported"
    },
    {
-    "basis": "Metrics are stated in the cited items. The cause and the pace of recovery are not given.",
-    "claim": "Will Sadiola recover from lower recoveries and higher unit costs? Third-quarter recovery was 79.8% against 88.3% a year earlier, and cost of sales per ounce was $2,889 against $2,166. Management expects a return to more normal operations.",
+    "basis": "The charge is stated in P4; its underlying matters are not described in the visible text.",
+    "claim": "What matters lie behind the third-quarter contingencies and legal charge of 8,370 (table in thousands), and is further exposure expected?",
     "facts": [
-     "P1",
      "P4"
     ],
     "quotes": [
-     "a return to more normalized operations at Sadiola"
+     "Contingencies and other legal matters | 8,370 | 1,387 | 10,598 | 11,303"
     ],
-    "support": "supported"
-   },
-   {
-    "basis": "Inferred from recurring line items. The content of the contingencies is not in the evidence.",
-    "claim": "Are further Mali-related or other legal settlements likely? Cash flow shows settlement payments of (42,198) and (68,000) (table in thousands) in the two years reported, and contingencies and legal costs of 8,370 (table in thousands) were booked in the third quarter. The contingencies section is not in the packet.",
-    "facts": [
-     "F3",
-     "P1"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated as an expectation. Amounts and approval are not stated.",
-    "claim": "What size and timing will the planned base dividend and share buyback have? Only the intent and the 10% float limit are given.",
-    "facts": [
-     "P3"
-    ],
-    "quotes": [
-     "Returns are expected to include a base dividend starting in 2027 and a normal course issuer bid for up to 10% of the public float, subject to TSX approval, as previously disclosed."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "Inferred from the deferred revenue roll-forward. Delivery terms are not in the excerpts.",
-    "claim": "How will the 170,371 (table in thousands) of current gold prepays and advance sales be delivered, and what share of future gold sales will they cover? Total current deferred revenue was 175,261 (table in thousands).",
-    "facts": [
-     "P1",
-     "F1"
-    ],
-    "quotes": [],
-    "support": "supported"
-   },
-   {
-    "basis": "Stated in a secondary press report, not a primary filing.",
-    "claim": "Why was the takeover agreement terminated, and what does that mean for strategy? A secondary report gives only a general explanation and names no regulator or government.",
-    "facts": [
-     "N1"
-    ],
-    "quotes": [
-     "Allied Gold attributed the decision to broader external factors affecting large cross-border transactions."
-    ],
-    "support": "supported"
-   },
-   {
-    "basis": "The target is stated. Expansion cost and financing are not in the evidence.",
-    "claim": "What capital, timing and funding does the Sadiola expansion need to support the targeted approximately 800,000 ounces a year by 2029?",
-    "facts": [
-     "P3",
-     "P1"
-    ],
-    "quotes": [],
     "support": "supported"
    }
   ]
@@ -815,5 +1403,5 @@
  "valued": false,
  "verdict": "NO_CALL",
  "verdict_depends_on_rate": null,
- "verdict_reason": "too little filed history (fewer than 3 fiscal years, or no revenue in SEC's company facts)"
+ "verdict_reason": "an offer to acquire the company is announced and pending: the price follows the offer's terms, not the company's standalone value"
 }
