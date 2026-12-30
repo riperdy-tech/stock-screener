@@ -3,6 +3,17 @@
 User-facing changes are mirrored in the header version button (Cockpit), sourced
 from `lib/changelog.ts` — keep the two in sync.
 
+## [0.6.1] — 2026-12-30
+
+### The AI analyst looks beyond the list
+
+- Each week about 40 stocks from the rest of the market get a look as well. The
+  AI analyst reads them in full, unless a short check shows the price is above
+  our value, and they appear on the Stocks page with a label.
+- Why: the Significantly undervalued stocks were mostly consumer, financial and
+  technology companies, and none was in energy, materials, real estate or
+  utilities.
+
 ## [0.6.0] — 2026-12-29
 
 ### A simpler site

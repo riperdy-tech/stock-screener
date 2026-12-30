@@ -265,6 +265,11 @@ export function ChineseHelpBody() {
                     已在名單上的名稱，要明顯掉出才會被移除。這稱為 <Term term="hysteresis" />：排名在 60 名以內時留在
                     Research now，排名在 150 名以內時留在名單上。沒有這個緩衝，卡在切線上的股票會隨著每次小幅價格波動進進出出。
                 </p>
+                <SubHeading>名單以外的股票</SubHeading>
+                <p>
+                    每週會從市場其餘股票中，再挑約 40 檔交易活絡的股票來看：依申報數字簡單估算，其價值高於股價的公司。估算結果不夠明確時，AI
+                    分析師先做一次簡短檢查，這一步只能淘汰股票；其餘的會完整閱讀，並附上標籤出現在「股票」頁面。銀行、保險公司與房地產公司目前尚未涵蓋。
+                </p>
                 <SubHeading>公平的比較</SubHeading>
                 <ul className="list-disc space-y-2 pl-5">
                     <li>

@@ -298,6 +298,13 @@ export function EnglishHelpBody() {
                     while its rank is 150 or better. Without that buffer, stocks sitting on the cut line would hop in and
                     out with every small price move.
                 </p>
+                <SubHeading>Beyond the list</SubHeading>
+                <p>
+                    Each week about 40 more well-traded stocks from the rest of the market get a look: those that a simple
+                    calculation from their filed figures puts above their price. Where that calculation is unsure, the AI
+                    analyst first makes a short check, which can only drop a stock. It reads the others in full, and they
+                    appear on the Stocks page with a label. Banks, insurers and real estate companies are not covered yet.
+                </p>
                 <SubHeading>Fair comparisons</SubHeading>
                 <ul className="list-disc space-y-2 pl-5">
                     <li>

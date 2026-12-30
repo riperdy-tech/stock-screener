@@ -2,7 +2,7 @@
 // version button (left of the "?" help button in the Cockpit). Newest first.
 // Keep this in sync with the root CHANGELOG.md.
 
-export const APP_VERSION = '0.6.0';
+export const APP_VERSION = '0.6.1';
 
 export interface ChangelogEntry {
     version: string;
@@ -12,6 +12,15 @@ export interface ChangelogEntry {
 }
 
 export const CHANGELOG: ChangelogEntry[] = [
+    {
+        version: '0.6.1',
+        date: '2026-12-30',
+        title: 'The AI analyst looks beyond the list',
+        changes: [
+            'Each week about 40 stocks from the rest of the market get a look as well. The AI analyst reads them in full, unless a short check shows the price is above our value, and they appear on the Stocks page with a label.',
+            'Why: the Significantly undervalued stocks were mostly consumer, financial and technology companies, and none was in energy, materials, real estate or utilities.',
+        ],
+    },
     {
         version: '0.6.0',
         date: '2026-12-29',
