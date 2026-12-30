@@ -79,10 +79,11 @@ export function VerdictCard({ geminiC, opus, live, target, doors }: {
 
     const m = ai && ai.source !== 'claude' ? t(SRC_KEY[ai.source]) : '';
     const warnings: string[] = [];
-    if (read && geminiC?.valued && geminiC.far_from_price) warnings.push(t('pgQwFar'));
-    const apart = read && geminiC?.valued ? runsApart(geminiC.seed_base) : null;
+    const shown = read && ours != null && geminiC?.valued;      // notes on a value only beside one: a value held back after a deal had them too
+    if (shown && geminiC.far_from_price) warnings.push(t('pgQwFar'));
+    const apart = shown ? runsApart(geminiC.seed_base) : null;
     if (apart != null && apart > RUNS_APART_SHOWN) warnings.push(fill(t('pgGcSeeds'), { m, x: `${Math.round(apart * 100)}%` }));
-    if (read && geminiC?.valued && geminiC.verdict_depends_on_rate) warnings.push(t('pgGcRate'));
+    if (shown && geminiC.verdict_depends_on_rate) warnings.push(t('pgGcRate'));
     if (ai?.source === 'claude' && opus?.sensitivity && !opus.sensitivity.holds_across_band) warnings.push(t('opRateShifts'));
     if (geminiC?.family === 'commodity' && !geminiC?.decided && ours?.kind === 'scenarios') warnings.push(t('stCyclical'));
     if (notReadAgain(doors, ai?.verdict)) warnings.push(t(ai ? 'stNotReadAgain' : 'stNotRead'));
