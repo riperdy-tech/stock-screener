@@ -2,7 +2,7 @@
 
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { BENCHMARKS, SIXTY_FORTY, buildCurve, sixtyForty } from './nav';
+import { BENCHMARKS, BOOKS, SIXTY_FORTY, buildCurve, sixtyForty } from './nav';
 
 const close = (a: number, b: number) => Math.abs(a - b) < 1e-9;
 
@@ -38,4 +38,17 @@ test('the curve carries 60/40 beside the ETFs when SPY and AGG closes are stored
     assert.ok(close(withAgg.series[SIXTY_FORTY][1] as number, 106) && close(withAgg.series.QQQ[1] as number, 105));
     const without = buildCurve({ ledgers: { equal: { nav_series: nav(null) } } }, null);
     assert.equal(without.series[SIXTY_FORTY], undefined);
+});
+
+test('BOOKS carries ai_book_conviction and buildCurve plots it when present', () => {
+    assert.ok(BOOKS.some((b) => b.key === 'ai_book_conviction'));
+    const curve = buildCurve({
+        ledgers: {
+            ai_book_conviction: {
+                nav_series: [{ date: '2026-12-30', nav: 100 }, { date: '2026-12-31', nav: 102.5 }],
+                trades: [],
+            },
+        },
+    }, null);
+    assert.deepEqual(curve.series.ai_book_conviction, [100, 102.5]);
 });

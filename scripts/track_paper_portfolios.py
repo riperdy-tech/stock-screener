@@ -10,6 +10,8 @@ record what happens. Live books:
              "undervalued" RS2 depth verdict (depth_overlay.json). The AI book.
   ai_book  — equal-weight basket of every stock the AI analyst's filings read gives BUY
   ai_book_limits — the AI book under the limits set for real money (operator 2026-12-25); paper only
+  ai_book_conviction — portfolioized AI book: tiered 2.5-6% conviction sizing, WATCH hold band,
+             swap hysteresis, split-safe value-cut guard and upside-ordered trimming (2026-12-31); paper only
              (gemini_c_overlay.json), whether or not it is on the screener list today.
              It changes when a verdict changes. Started 2026-11-27 (operator). Paper only.
   mine     — the user's actual holdings (public/data/my_portfolio.json, written
@@ -302,6 +304,458 @@ def limits_targets(targets: dict, read_tk: dict, stocks: dict, held=frozenset())
             taken.append(t)
             count.update(g for g, _ in groups if g)
     return {t: 100.0 / LIMIT_NAMES for t in taken}, left
+
+
+# ── ai_book_conviction: portfolioized AI book, PAPER ONLY (operator 2026-12-31) ─────────────────────────────
+# Reads ONLY gemini_c_overlay.json + stocks.json + cik_map.json (zero rs2-local changes). Never on any KIS
+# real-money allow-list. See stocks-workspace/docs/SPEC_portfolioized_ai_book_2026-12-31.md.
+CONVICTION_LEDGER = "ai_book_conviction"
+CONV_TIER1_W, CONV_TIER2_W, CONV_TIER3_W = 5.5, 4.0, 2.5
+CONV_MIN_W, CONV_MAX_W = 2.5, 6.0
+CONV_TIER1_CHANCE, CONV_TIER2_CHANCE = 0.80, 0.70
+CONV_RUN_GAP_MAX = 0.10
+CONV_WATCH_MIN_UPSIDE = 0.15
+CONV_SWAP_BUY_MARGIN = 0.05
+CONV_SWAP_WATCH_CHANCE = 0.75
+CONV_VALUE_CUT_RATIO = 0.80
+CONV_DRIFT_RATIO, CONV_DRIFT_ADD_PCT, CONV_HARD_MAX_W = 1.35, 1.5, 7.5
+CONV_TOPUP_RATIO, CONV_IDLE_CASH_PCT, CONV_MIN_TRADE_PCT = 0.70, 3.0, 0.5
+CONV_SECTOR_CAP_PCT, CONV_PAYMENTS_CAP_PCT, CONV_CLUSTER_CAP_PCT = 24.0, 12.0, 8.0
+
+
+def _fin_num(val):
+    """Finite float value or None (0.0 is valid; bools rejected)."""
+    return float(val) if isinstance(val, (int, float)) and not isinstance(val, bool) and math.isfinite(val) else None
+
+
+def _seed_run_gap(read_row: dict):
+    """Relative gap |a - b| / mean(|a|, |b|) between the two seed base values, or None if unavailable."""
+    sb = (read_row or {}).get("seed_base")
+    raw = list(sb.values()) if isinstance(sb, dict) else (sb if isinstance(sb, list) else [])
+    vals = [x for x in (_fin_num(v) for v in raw) if x is not None]
+    if len(vals) < 2:
+        return None
+    denom = (abs(vals[0]) + abs(vals[1])) / 2.0
+    return 0.0 if denom == 0.0 else abs(vals[0] - vals[1]) / denom
+
+
+def _conv_group_caps(rec: dict, read_row: dict):
+    """Return [(group_name, max_slots, max_weight_pct)] for sector/payments and optional risk cluster."""
+    sec, sec_slots = limit_sector(rec, read_row)
+    sec_cap = CONV_PAYMENTS_CAP_PCT if sec == "payments" else CONV_SECTOR_CAP_PCT
+    out = [(sec, sec_slots, sec_cap)]
+    clu = limit_cluster(rec, read_row)
+    if clu:
+        out.append((clu, LIMIT_CLUSTER, CONV_CLUSTER_CAP_PCT))
+    return out
+
+
+def _update_high_water(state: dict, read_tk: dict) -> frozenset:
+    """Update per-holding high-water value_base and equity_value inside ledger['state'] (rewound cleanly
+    on same-day reruns by rewind_or_advance). Returns the set of held tickers with a >=20% valuation cut
+    in BOTH value_base and equity_value (immune to stock splits and share buybacks)."""
+    hw_v = state.setdefault("hw_value", {})
+    hw_e = state.setdefault("hw_equity", {})
+    held = set(state.get("holdings") or ())
+    for t in list(hw_v):
+        if t not in held:
+            hw_v.pop(t, None)
+    for t in list(hw_e):
+        if t not in held:
+            hw_e.pop(t, None)
+    cuts = set()
+    for t in held:
+        row = read_tk.get(t)
+        if not isinstance(row, dict) or row.get("analysis") == "not run":
+            continue
+        vb = _fin_num(row.get("value_base"))
+        ev = _fin_num(row.get("equity_value"))
+        if vb is not None and vb > 0 and (t not in hw_v or vb > hw_v[t]):
+            hw_v[t] = vb
+        if ev is not None and ev > 0 and (t not in hw_e or ev > hw_e[t]):
+            hw_e[t] = ev
+        if (vb is not None and ev is not None and t in hw_v and t in hw_e
+                and hw_v[t] > 0 and hw_e[t] > 0
+                and vb <= CONV_VALUE_CUT_RATIO * hw_v[t]
+                and ev <= CONV_VALUE_CUT_RATIO * hw_e[t]):
+            cuts.add(t)
+    return frozenset(cuts)
+
+
+def _normalize_conviction_weights(selected: list, raw_w: dict, group_caps: dict) -> dict:
+    """Project raw tier weights onto [CONV_MIN_W, CONV_MAX_W], group % caps, and sum <= 100.0."""
+    if not selected:
+        return {}
+    w = {t: min(CONV_MAX_W, max(CONV_MIN_W, float(raw_w[t]))) for t in selected}
+    # Collect unique (group_name, cap_pct) -> member tickers
+    grp_members = {}
+    grp_cap = {}
+    for t in selected:
+        for g, _slots, cap in group_caps[t]:
+            grp_members.setdefault(g, []).append(t)
+            grp_cap[g] = cap
+
+    for _ in range(40):
+        prev = dict(w)
+        # 1. Enforce group % caps (respecting CONV_MIN_W floor; feasible by slot caps)
+        for g, members in grp_members.items():
+            cap = grp_cap[g]
+            s = sum(w[t] for t in members)
+            if s > cap + 1e-9:
+                avail = s - len(members) * CONV_MIN_W
+                if avail > 1e-12:
+                    keep = max(0.0, 1.0 - (s - cap) / avail)
+                    for t in members:
+                        w[t] = CONV_MIN_W + (w[t] - CONV_MIN_W) * keep
+        # 2. Clamp single-stock bounds
+        for t in selected:
+            w[t] = min(CONV_MAX_W, max(CONV_MIN_W, w[t]))
+        # 3. Scale total toward 100.0%
+        total = sum(w.values())
+        if total > 100.0 + 1e-7:
+            avail = total - len(selected) * CONV_MIN_W
+            if avail > 1e-12:
+                keep = max(0.0, 1.0 - (total - 100.0) / avail)
+                for t in selected:
+                    w[t] = CONV_MIN_W + (w[t] - CONV_MIN_W) * keep
+        elif total < 100.0 - 1e-7:
+            g_sum = {g: sum(w[t] for t in members) for g, members in grp_members.items()}
+            free = [t for t in selected if w[t] < CONV_MAX_W - 1e-9
+                    and all(g_sum[g] < grp_cap[g] - 1e-9 for g, _, _ in group_caps[t])]
+            if not free:
+                break
+            deficit = 100.0 - total
+            rsum = sum(raw_w[t] for t in free)
+            adds = {}
+            for t in free:
+                room = min([CONV_MAX_W - w[t]] + [grp_cap[g] - g_sum[g] for g, _, _ in group_caps[t]])
+                want = deficit * (raw_w[t] / rsum if rsum > 0 else 1.0 / len(free))
+                adds[t] = min(room, want)
+            # Prevent simultaneous overshoot within any shared group
+            for g, members in grp_members.items():
+                add_g = sum(adds.get(t, 0.0) for t in members)
+                rem_g = max(0.0, grp_cap[g] - g_sum[g])
+                if add_g > rem_g + 1e-12 and add_g > 0:
+                    scale = rem_g / add_g
+                    for t in members:
+                        if t in adds:
+                            adds[t] *= scale
+            for t, a in adds.items():
+                w[t] = min(CONV_MAX_W, w[t] + a)
+        if max(abs(w[t] - prev[t]) for t in selected) < 1e-8:
+            break
+    return {t: round(w[t], 6) for t in selected}
+
+
+def conviction_targets(read_raw: dict, stocks: dict, cik=None, held=frozenset(), value_cut=frozenset()) -> tuple:
+    """({ticker: weight_pct}, {ticker left out: why}, {ticker: meta}) for ai_book_conviction.
+    Uses only gemini_c_overlay.json + stocks.json + cik_map.json:
+      - BUY to enter; held stocks stay through WATCH while upside >= +15% and not value_cut;
+      - swap hysteresis (+5pp chance vs held BUY, >=75% BUY vs held WATCH) prevents slot-#25 churn;
+      - 3-tier conviction weights (5.5 / 4.0 / 2.5) projected onto [2.5%, 6.0%] and 24/12/8% group caps."""
+    read_tk = (read_raw or {}).get("tickers") if isinstance(read_raw, dict) else None
+    if not isinstance(read_tk, dict) or not read_tk:
+        return {}, {}, {}
+
+    # Deduplicate share classes across all potentially eligible names (held classes take priority)
+    cand_pool = [t for t, r in read_tk.items() if isinstance(r, dict) and r.get("analysis") != "not run"
+                 and (r.get("verdict") == "BUY" or (t in held and r.get("verdict") == "WATCH"))]
+    cand_pool = one_per_company(cand_pool, read_tk, cik or {}, held)
+
+    def _chance(t):
+        c = _fin_num(read_tk[t].get("chance_above_price"))
+        return -1.0 if c is None else c
+
+    def _alpha(t):
+        a = _fin_num(read_tk[t].get("alpha_pts"))
+        return -1e9 if a is None else a
+
+    def _upside(t):
+        return _fin_num(read_tk[t].get("upside"))
+
+    incumbents, challengers, left = [], [], {}
+    groups_of = {}
+    for t in cand_pool:
+        r = read_tk[t]
+        rec = stocks.get(t) or {}
+        groups_of[t] = _conv_group_caps(rec, r)
+        mcap = _fin_num(rec.get("marketCap"))
+        adv = _fin_num((rec.get("metrics") or {}).get("adv_20d_usd"))
+        is_held = t in held
+        if is_held:
+            if r.get("pending_offer"):
+                left[t] = "pending offer"
+                continue
+            if mcap is None or mcap < LIMIT_MARKET_CAP_HELD:
+                left[t] = "market value"
+                continue
+            if adv is None or adv < LIMIT_DAILY_VALUE_HELD:
+                left[t] = "trading value"
+                continue
+            if r.get("verdict") == "WATCH":
+                up = _upside(t)
+                if t in value_cut:
+                    left[t] = "watch value cut"
+                    continue
+                if up is None or up < CONV_WATCH_MIN_UPSIDE:
+                    left[t] = "watch upside"
+                    continue
+            incumbents.append(t)
+        else:
+            if r.get("under_review"):
+                left[t] = "under review"
+                continue
+            if r.get("pending_offer"):
+                left[t] = "pending offer"
+                continue
+            if FIRST_READER in (r.get("model") or ""):
+                left[t] = "second read"
+                continue
+            if mcap is None or mcap < LIMIT_MARKET_CAP:
+                left[t] = "market value"
+                continue
+            if adv is None or adv < LIMIT_DAILY_VALUE:
+                left[t] = "trading value"
+                continue
+            challengers.append(t)
+
+    inc_rank = lambda t: (0 if read_tk[t].get("verdict") == "BUY" else 1, -_chance(t), -_alpha(t), t)      # noqa: E731
+    ch_rank = lambda t: (-_chance(t), -_alpha(t), t)                                                       # noqa: E731
+
+    selected, count = [], collections.Counter()
+    slot_max = {}
+    for t in cand_pool:
+        for g, slots, _cap in groups_of[t]:
+            slot_max[g] = slots
+
+    def _can_add(t, cnt):
+        return all(cnt[g] + 1 <= slots for g, slots, _cap in groups_of[t])
+
+    # 1. Keep eligible incumbents first
+    for t in sorted(incumbents, key=inc_rank):
+        if len(selected) >= LIMIT_NAMES:
+            left[t] = "rank"
+        elif not _can_add(t, count):
+            full = next(g for g, slots, _ in groups_of[t] if count[g] >= slots)
+            left[t] = full
+        else:
+            selected.append(t)
+            count.update(g for g, _, _ in groups_of[t])
+
+    # 2. Fill open slots up to LIMIT_NAMES with top challengers
+    remaining_ch = []
+    for t in sorted(challengers, key=ch_rank):
+        if len(selected) < LIMIT_NAMES and _can_add(t, count):
+            selected.append(t)
+            count.update(g for g, _, _ in groups_of[t])
+        else:
+            remaining_ch.append(t)
+
+    # 3. Swap hysteresis when book is full: only displace an incumbent on a clear margin
+    for c in remaining_ch:
+        if len(selected) < LIMIT_NAMES:
+            if _can_add(c, count):
+                selected.append(c)
+                count.update(g for g, _, _ in groups_of[c])
+            else:
+                left[c] = next(g for g, slots, _ in groups_of[c] if count[g] >= slots)
+            continue
+        c_ch = _chance(c)
+        replaceable = []
+        for inc in selected:
+            if inc not in held:
+                continue  # newly filled challengers already ranked above c
+            v_inc = read_tk[inc].get("verdict")
+            inc_ch = _chance(inc)
+            ok_margin = (v_inc == "WATCH" and c_ch >= CONV_SWAP_WATCH_CHANCE) or (
+                v_inc == "BUY" and c_ch >= inc_ch + CONV_SWAP_BUY_MARGIN
+            )
+            if not ok_margin:
+                continue
+            trial = count.copy()
+            for g, _, _ in groups_of[inc]:
+                trial[g] -= 1
+            if _can_add(c, trial):
+                replaceable.append(inc)
+        if replaceable:
+            weakest = min(replaceable, key=lambda x: (0 if read_tk[x].get("verdict") == "WATCH" else 1, _chance(x), _alpha(x), x))
+            selected.remove(weakest)
+            for g, _, _ in groups_of[weakest]:
+                count[g] -= 1
+            left[weakest] = f"swapped:{c}"
+            selected.append(c)
+            count.update(g for g, _, _ in groups_of[c])
+        else:
+            full = next((g for g, slots, _ in groups_of[c] if count[g] >= slots), None)
+            left[c] = full or "hysteresis"
+
+    # 4. Assign 3-tier conviction weights and project onto [2.5%, 6.0%] + group % caps
+    raw_w, meta = {}, {}
+    for t in selected:
+        r = read_tk[t]
+        rg = _seed_run_gap(r)
+        ch = _chance(t)
+        is_watch = r.get("verdict") == "WATCH"
+        caution = bool(r.get("verdict_depends_on_rate")) or (rg is not None and rg > CONV_RUN_GAP_MAX) or (t in value_cut)
+        if is_watch or caution or ch < CONV_TIER2_CHANCE:
+            tier, rw = 3, CONV_TIER3_W
+        elif ch >= CONV_TIER1_CHANCE:
+            tier, rw = 1, CONV_TIER1_W
+        else:
+            tier, rw = 2, CONV_TIER2_W
+        raw_w[t] = rw
+        meta[t] = {"tier": tier, "caution": caution, "watch_hold": is_watch, "chance": ch, "upside": _upside(t), "run_gap": rg}
+
+    targets = _normalize_conviction_weights(selected, raw_w, {t: groups_of[t] for t in selected})
+    return targets, left, meta
+
+
+def run_conviction_ledger(ledger, read_raw, stocks, cik, prices, as_of):
+    """Run one session for ai_book_conviction:
+      1. Rewind/advance & credit dividends (idempotent same-day reruns, including hw_value/hw_equity);
+      2. Update high-water value_base & equity_value -> compute conviction_targets;
+      3. Execute 2-run exit grace (cleaning high-water state on exit);
+      4. Trim runaway overweights (> max(1.35*target, target+1.5) or > 7.5% NAV);
+      5. Enter new targets up to open slots (no 26-stock overshoot during Day-1 exit grace), raising
+         any shortfall by trimming overweight incumbents in LOWEST remaining upside order (never alphabetical);
+      6. Top up deeply underweight BUY incumbents (< 0.70*target) when idle cash > 3% of NAV."""
+    rewind_or_advance(ledger, as_of)
+    credit_dividends(ledger, as_of)
+    read_tk = (read_raw or {}).get("tickers") if isinstance(read_raw, dict) else {}
+    held = set(ledger["state"]["holdings"])
+    unknown = {t for t in held if t not in read_tk}
+    value_cut = _update_high_water(ledger["state"], read_tk)
+    targets, left, meta = conviction_targets(read_raw, stocks, cik=cik, held=frozenset(held), value_cut=value_cut)
+
+    ok_t, reason_t = targets_healthy(CONVICTION_LEDGER, targets, ledger)
+    if not ok_t:
+        nav, stale = portfolio_value(ledger, prices)
+        return nav, stale, targets, left, reason_t, unknown
+
+    target_set = set(targets)
+    leavers = held - target_set - unknown
+
+    # 1. Exit grace: 2 consecutive evaluated misses
+    pending = ledger.setdefault("exit_pending", {})
+    for t in sorted(leavers):
+        first = pending.get(t)
+        if first is None or first == as_of:
+            pending.setdefault(t, as_of)
+            continue
+        p, _ = mark_price(t, prices, ledger)
+        sell(ledger, t, p, as_of, "left_conviction")
+        ledger["state"].get("hw_value", {}).pop(t, None)
+        ledger["state"].get("hw_equity", {}).pop(t, None)
+    for t in list(pending):
+        if t in target_set or t in unknown:
+            pending.pop(t, None)
+
+    # 2. Overweight drift trims & Tier step-downs (e.g. Core BUY -> 2.5% WATCH)
+    nav, _ = portfolio_value(ledger, prices)
+    min_trade = nav * (CONV_MIN_TRADE_PCT / 100.0)
+    for t in sorted(set(ledger["state"]["holdings"]) & target_set):
+        p, stale = mark_price(t, prices, ledger)
+        if p is None or stale:
+            continue
+        h = ledger["state"]["holdings"][t]
+        val = h["shares"] * p
+        actual_pct = (val / nav * 100.0) if nav > 0 else 0.0
+        tgt_w = targets[t]
+        tgt_val = tgt_w / 100.0 * nav
+        if actual_pct > max(tgt_w * CONV_DRIFT_RATIO, tgt_w + CONV_DRIFT_ADD_PCT) or actual_pct > CONV_HARD_MAX_W:
+            excess = val - tgt_val
+            if excess >= min_trade:
+                trim(ledger, t, p, excess, as_of, "rebalance_conviction")
+
+    # 3. Entrants — capped by currently open slots so Day-1 exit_pending never causes a 26-stock overshoot
+    nav, _ = portfolio_value(ledger, prices)
+    cur_held = set(ledger["state"]["holdings"])
+    open_slots = max(0, LIMIT_NAMES - len(cur_held))
+    cand_entrants = sorted(target_set - cur_held, key=lambda t: (-(meta[t]["chance"]), t))
+    entrants = []
+    for t in cand_entrants:
+        if len(entrants) >= open_slots:
+            break
+        p, stale = mark_price(t, prices, ledger)
+        if p is None or stale:
+            continue
+        entrants.append(t)
+
+    # Raise shortfall by trimming overweight incumbents sorted by LOWEST remaining upside first (never alphabetical)
+    need = sum(targets[t] / 100.0 * nav for t in entrants)
+    shortfall = need - ledger["state"]["cash"]
+    if entrants and shortfall > 0:
+        overweights = []
+        for t in (cur_held & target_set):
+            p, stale = mark_price(t, prices, ledger)
+            if p is None or stale:
+                continue
+            h = ledger["state"]["holdings"].get(t)
+            if not h:
+                continue
+            excess = h["shares"] * p - targets[t] / 100.0 * nav
+            if excess > 0:
+                up = meta[t]["upside"]
+                up_key = 1e9 if up is None else up
+                overweights.append((up_key, -excess, t, p, excess))
+        overweights.sort()
+        for _up, _neg_ex, t, p, excess in overweights:
+            if shortfall <= 0:
+                break
+            take = min(excess, shortfall / cost_factor())
+            if take > 0:
+                trim(ledger, t, p, take, as_of, "rebalance_conviction")
+                shortfall -= take * cost_factor()
+
+    deferred = []
+    hw_v = ledger["state"].setdefault("hw_value", {})
+    hw_e = ledger["state"].setdefault("hw_equity", {})
+    for t in entrants:
+        p, _ = mark_price(t, prices, ledger)
+        target_spend = targets[t] / 100.0 * nav
+        if p is None or ledger["state"]["cash"] < target_spend * ENTRY_FUND_TOL:
+            deferred.append(t)
+            continue
+        buy(ledger, t, p, target_spend, as_of, "entered_conviction")
+        row = read_tk.get(t) or {}
+        vb, ev = _fin_num(row.get("value_base")), _fin_num(row.get("equity_value"))
+        if vb is not None and vb > 0:
+            hw_v[t] = vb
+        if ev is not None and ev > 0:
+            hw_e[t] = ev
+    if deferred:
+        ledger["underfunded_entrants"] = {"date": as_of, "tickers": sorted(deferred)}
+    else:
+        ledger.pop("underfunded_entrants", None)
+
+    # 4. Idle-cash top-up on deeply underweight BUY holdings (< 70% of target) when cash > 3% of NAV
+    nav, _ = portfolio_value(ledger, prices)
+    min_trade = nav * (CONV_MIN_TRADE_PCT / 100.0)
+    if nav > 0 and ledger["state"]["cash"] > nav * (CONV_IDLE_CASH_PCT / 100.0):
+        underweights = []
+        for t in (set(ledger["state"]["holdings"]) & target_set):
+            row = read_tk.get(t) or {}
+            if row.get("verdict") != "BUY" or row.get("under_review") or t in value_cut:
+                continue
+            p, stale = mark_price(t, prices, ledger)
+            if p is None or stale:
+                continue
+            val = ledger["state"]["holdings"][t]["shares"] * p
+            tgt_val = targets[t] / 100.0 * nav
+            if val < tgt_val * CONV_TOPUP_RATIO:
+                short = tgt_val - val
+                if short >= min_trade:
+                    underweights.append((-meta[t]["chance"], t, p, short))
+        underweights.sort()
+        for _neg_ch, t, p, short in underweights:
+            avail_cash = ledger["state"]["cash"]
+            spend = min(short, avail_cash)
+            if spend < min_trade:
+                continue
+            top_up(ledger, t, p, spend, as_of, "topup_conviction")
+
+    nav, stale = portfolio_value(ledger, prices)
+    return nav, stale, targets, left, "", unknown
 
 
 def depth_targets(factor: dict, depth: dict) -> dict:
@@ -1468,7 +1922,7 @@ def main():
     # history (setdefault never removes). The live books are `equal` + `rn_depth`.
     # code_book / qwen_book (the monthly formation books) stopped 2026-11-27 (operator): history kept, no longer advanced. So did rn_gemini
     # (2026-12-29): its verdict file was removed 2026-11-16, and the missing file raised an error at every run, which kept the site's health dot red.
-    for _k in ("rn_depth", "rn_opus", "rn_opus_watch", "ai_book", LIMITS_LEDGER, "rn_v4", "rn_v4_low", "rn_v4_abs", DIAL_LEDGER):
+    for _k in ("rn_depth", "rn_opus", "rn_opus_watch", "ai_book", LIMITS_LEDGER, CONVICTION_LEDGER, "rn_v4", "rn_v4_low", "rn_v4_abs", DIAL_LEDGER):
         book["ledgers"].setdefault(_k, empty_ledger())  # add to pre-existing books
     book["ledgers"].pop("mine", None)  # mine is per-user now (user_mine_ledgers)
     book.setdefault("config", {})["benchmarks"] = BENCHMARKS
@@ -1675,6 +2129,43 @@ def main():
             backfill_benches(led)
             print(f"  · {LIMITS_LEDGER}: {len(targets_l)} of {len(wanted)} BUY name(s); left out: {left}", file=sys.stderr)
 
+        # ── ai_book_conviction: portfolioized AI book, PAPER ONLY (operator 2026-12-31) ──
+        if as_of >= AI_BOOK_START:
+            led_c = ledgers[CONVICTION_LEDGER]
+            stocks_by_sym = {s["symbol"]: s for s in stocks if isinstance(s, dict) and s.get("symbol")}
+            cik_map = (load_json(CIK_MAP_JSON, {}) or {}).get("map")
+            if not read_tk:
+                reason_c = "gemini_c_overlay.json missing or empty"
+                print(f"  ! {CONVICTION_LEDGER}: holding book unchanged — {reason_c}", file=sys.stderr)
+                alerts.append({"date": as_of, "severity": "error", "scope": CONVICTION_LEDGER,
+                               "kind": "held", "detail": reason_c})
+                if reason_c not in guard_tripped:
+                    guard_tripped.append(reason_c)
+                nav_c, stale_c = hold_ledger(led_c, prices, as_of)
+                targets_c, left_c = {}, {}
+            else:
+                nav_c, stale_c, targets_c, left_c, held_reason_c, unknown_c = run_conviction_ledger(
+                    led_c, read_raw, stocks_by_sym, cik_map, prices, as_of)
+                if held_reason_c:
+                    print(f"  ! {CONVICTION_LEDGER}: holding book unchanged — {held_reason_c}", file=sys.stderr)
+                    alerts.append({"date": as_of, "severity": "error", "scope": CONVICTION_LEDGER,
+                                   "kind": "held", "detail": held_reason_c})
+                    if held_reason_c not in guard_tripped:
+                        guard_tripped.append(held_reason_c)
+                else:
+                    uf_c = led_c.get("underfunded_entrants")
+                    if uf_c and uf_c.get("date") == as_of:
+                        alerts.append({"date": as_of, "severity": "warn", "scope": CONVICTION_LEDGER,
+                                       "kind": "underfunded", "detail": f"deferred: {uf_c['tickers']}"})
+                    if unknown_c & set(led_c["state"]["holdings"]):
+                        carried_c = sorted(unknown_c & set(led_c["state"]["holdings"]))
+                        alerts.append({"date": as_of, "severity": "info", "scope": CONVICTION_LEDGER,
+                                       "kind": "unevaluated_held", "detail": f"carried: {carried_c}"})
+            rows = led_c["nav_series"]
+            finalize_ledger(led_c, nav_c, stale_c, benches, as_of, rows[0]["date"] if rows else as_of)
+            backfill_benches(led_c)
+            print(f"  · {CONVICTION_LEDGER}: {len(targets_c)} target(s), sum={sum(targets_c.values()):.1f}%; left out: {len(left_c)}", file=sys.stderr)
+
         # ── plan3 · bold (momentum sleeve): RETIRED 2026-08-27 ──────────────────
         # No longer computed. run_plan3_ledger + the kill-switch machinery stay defined
         # (still exercised by test_plan3_guards.py); main() simply no longer advances the
@@ -1721,7 +2212,7 @@ def main():
 
     print(f"Paper ledgers @ {as_of}{' (--mine-only)' if args.mine_only else ''}:")
     if not args.mine_only:
-        for name in ("equal", DIAL_LEDGER, "rn_depth", "rn_opus", "rn_opus_watch", "ai_book", LIMITS_LEDGER, "rn_v4", "rn_v4_low", "rn_v4_abs"):
+        for name in ("equal", DIAL_LEDGER, "rn_depth", "rn_opus", "rn_opus_watch", "ai_book", LIMITS_LEDGER, CONVICTION_LEDGER, "rn_v4", "rn_v4_low", "rn_v4_abs"):
             if not ledgers.get(name, {}).get("nav_series"):
                 continue
             s = ledgers[name]["summary"]

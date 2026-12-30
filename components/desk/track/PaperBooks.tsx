@@ -74,6 +74,7 @@ export function PaperBooks({ ledgers, loggedIn }: {
     const books = ledgers.ledgers ?? {};
     const aiBook = bookStats(books.ai_book);     // operator 2026-11-27: every BUY stock, equal weight; absent until its first run
     const limits = bookStats(books.ai_book_limits);   // operator 2026-12-25: the AI book under the limits set for real money, paper only; absent until its first run
+    const conviction = bookStats(books.ai_book_conviction);   // operator 2026-12-31: portfolioized AI book (tiered 2.5-6% weights, hold band, hysteresis), paper only; absent until its first run
     const v4 = bookStats(books.rn_v4);           // engine v2.1, paper-only, experimental and unpromoted (failed gate 2b); absent until its first run
     // Newest first; error-severity alerts from the last 7 days only (older ones are history).
     const alerts = recentErrorAlerts(ledgers.alerts, Date.now()).sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''));
@@ -93,6 +94,7 @@ export function PaperBooks({ ledgers, loggedIn }: {
                     <tbody>
                         {aiBook && <BookRow title={t('trkAiBookTitle')} note={t('trkAiBookNote')} since={bookStart(books.ai_book)} s={aiBook} />}
                         {limits && <BookRow title={t('trkAiLimitsTitle')} note={t('uiLimitsNote')} rules={t('trkAiLimitsNote')} since={bookStart(books.ai_book_limits)} s={limits} />}
+                        {conviction && <BookRow title={t('trkAiConvictionTitle')} note={t('uiConvictionNote')} rules={t('trkAiConvictionNote')} since={bookStart(books.ai_book_conviction)} s={conviction} />}
                         {v4 && <BookRow title={t('uiBaseline')} note={t('uiBaselineNote')} rules={t('trkV4Note')} since={bookStart(books.rn_v4)} s={v4} />}
                         <BookRow title={t('trkControl')} note={t('trkControlNote')} since={bookStart(books.equal)} s={bookStats(books.equal)} />
                         <BookRow title={t('trkMyBook')} note={t('trkMyBookNote')} s={loggedIn ? bookStats(books.mine) : null} empty={t(loggedIn ? 'trkMyBookEmpty' : 'uiMyBookOut')} />
