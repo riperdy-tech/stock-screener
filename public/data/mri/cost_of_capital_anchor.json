@@ -1,19 +1,19 @@
 {
   "anchor_id": "cost_of_capital",
-  "asof": "2026-12-29",
-  "built_at": "2026-12-29T21:34:50.606901+00:00",
+  "asof": "2026-12-30",
+  "built_at": "2026-12-30T21:35:10.120308+00:00",
   "degraded": false,
   "equity_aggregate": {
     "basis": "universe",
-    "coverage_share": 0.7877,
+    "coverage_share": 0.7875,
     "path": "data/anchors/equity_aggregate.json",
     "source": "Screener corpus (public/data): market caps from financials/*.json, owner earnings NI+D&A-capex and revenue CAGR from fundamentals_history.json. US-dollar reporters only; share classes collapsed by CIK.",
     "universe_stats": {
-      "collapsed_market_cap_usd_t": 82.55,
-      "constituent_market_cap_usd_t": 65.02,
+      "collapsed_market_cap_usd_t": 82.34,
+      "constituent_market_cap_usd_t": 64.84,
       "constituents": 1861,
-      "corpus_market_cap_usd_t": 87.55,
-      "coverage_share": 0.7877,
+      "corpus_market_cap_usd_t": 87.29,
+      "coverage_share": 0.7875,
       "excluded_non_usd_reporters": 508,
       "names_with_market_cap": 5080,
       "share_classes_collapsed": 165
@@ -36,8 +36,8 @@
   "erp_history_source": "Damodaran implied ERP (FCFE), annual 1961-2025",
   "erp_percentile_vs_history": 0.8,
   "erp_source": "implied",
-  "implied_cost_of_equity": 0.1033,
-  "implied_erp": 0.0529,
+  "implied_cost_of_equity": 0.1035,
+  "implied_erp": 0.0528,
   "inflation": {
     "cpi_yoy": 0.0373,
     "pce_yoy": 0.0375
@@ -50,57 +50,57 @@
   "loading_source": "beta_vs_SPY_5y",
   "market_implied_coe": null,
   "market_implied_erp": null,
-  "oldest_leg_age_days": 58,
+  "oldest_leg_age_days": 59,
   "provenance": {
     "degradation_reasons": [],
     "input_dates": {
       "CPIAUCSL": "2026-11-01",
-      "DFII10": "2026-12-28",
-      "DGS10": "2026-12-28",
+      "DFII10": "2026-12-29",
+      "DGS10": "2026-12-29",
       "PCEPI": "2026-11-01",
-      "T10YIE": "2026-12-28",
+      "T10YIE": "2026-12-29",
       "THREEFYTP10": "2026-12-24",
-      "sector_proxy_prices": "2026-12-29"
+      "sector_proxy_prices": "2026-12-30"
     },
     "notes": [
       "Cost of EQUITY, not WACC: the downstream cash flow (NI + D&A - capex) is levered and is compared against market cap, so a firm-level WACC would double-count the debt claim.",
-      "erp: solved over a universe aggregate (0.7877 of the collapsed universe's capitalisation), NOT an index. Published as implied_erp / implied_cost_of_equity; market_implied_* stays null.",
+      "erp: solved over a universe aggregate (0.7875 of the collapsed universe's capitalisation), NOT an index. Published as implied_erp / implied_cost_of_equity; market_implied_* stays null.",
       "erp: implied from 1861 constituents covering 79% of the aggregate's own capitalisation"
     ],
     "regime_leg": null,
     "scoring_mode": "point_in_time"
   },
   "risk_free": {
-    "breakeven_10y": 0.0217,
-    "nominal_10y": 0.0504,
-    "real_10y": 0.0287,
+    "breakeven_10y": 0.0218,
+    "nominal_10y": 0.0507,
+    "real_10y": 0.0289,
     "term_premium": 0.008966
   },
   "sector_loadings": {
-    "banks": 0.969,
+    "banks": 0.97,
     "biotech": 1.131,
     "communication_services": 0.979,
-    "consumer_discretionary": 1.195,
-    "consumer_staples": 0.333,
+    "consumer_discretionary": 1.194,
+    "consumer_staples": 0.334,
     "energy": 0.525,
     "financials": 0.818,
     "health_care": 0.516,
     "homebuilders": 1.088,
     "industrials": 0.866,
     "information_technology": 1.41,
-    "materials": 0.834,
+    "materials": 0.835,
     "oil_gas_ep": 0.748,
     "real_estate": 0.666,
     "semiconductors": 1.811,
-    "software": 1.297,
+    "software": 1.296,
     "utilities": 0.424
   },
   "sector_loadings_adjusted": {
-    "banks": 0.979,
+    "banks": 0.98,
     "biotech": 1.088,
     "communication_services": 0.986,
-    "consumer_discretionary": 1.131,
-    "consumer_staples": 0.553,
+    "consumer_discretionary": 1.13,
+    "consumer_staples": 0.554,
     "energy": 0.682,
     "financials": 0.878,
     "health_care": 0.676,
@@ -111,7 +111,7 @@
     "oil_gas_ep": 0.831,
     "real_estate": 0.776,
     "semiconductors": 1.543,
-    "software": 1.199,
+    "software": 1.198,
     "utilities": 0.614
   },
   "source_files": [
