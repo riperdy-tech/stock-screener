@@ -3,17 +3,17 @@
     "stocks": 7105
   },
   "fetch_run": {
-    "newest_last_updated_age_days": 0.42,
+    "newest_last_updated_age_days": 0.49,
     "processed": 6506,
     "refreshed": 6506,
     "scan_logged_at": "2027-01-01 00:55:34",
     "skipped": 0,
     "skipped_share": 0.0
   },
-  "finished_at": "2027-01-01T02:05:35Z",
+  "finished_at": "2027-01-01T03:39:59Z",
   "invariants": [
     {
-      "detail": "newest row Last_Updated is 0.4 days old (max 8)",
+      "detail": "newest row Last_Updated is 0.5 days old (max 8)",
       "level": "soft",
       "name": "stocks_json_fresh",
       "ok": true
@@ -61,7 +61,7 @@
       "ok": true
     },
     {
-      "detail": "2753 stocks carry a Factor Lab score (min 500)",
+      "detail": "2752 stocks carry a Factor Lab score (min 500)",
       "level": "hard",
       "name": "factor_scored",
       "ok": true
@@ -91,7 +91,7 @@
       "ok": true
     },
     {
-      "detail": "2729/2753 scored names carry momentum (99.1%, min 95.0%)",
+      "detail": "2728/2752 scored names carry momentum (99.1%, min 95.0%)",
       "level": "soft",
       "name": "momentum_coverage",
       "ok": true
@@ -109,7 +109,7 @@
       "ok": true
     },
     {
-      "detail": "paper ledger latest row 2026-12-30 (expect >= price session 2026-12-30)",
+      "detail": "paper ledger latest row 2026-12-31 (expect >= price session 2026-12-31)",
       "level": "soft",
       "name": "paper_ledger_updated",
       "ok": true
@@ -122,41 +122,41 @@
     }
   ],
   "ok": true,
-  "price_asof": "2026-12-30",
-  "run_id": "20270101T020432Z",
+  "price_asof": "2026-12-31",
+  "run_id": "20270101T033741Z",
   "steps": [
     {
-      "duration_s": 2.9,
+      "duration_s": 2.3,
       "name": "fetch_macro_state",
       "returncode": 0
     },
     {
-      "duration_s": 2.2,
+      "duration_s": 3.0,
       "name": "score_reverse",
       "returncode": 0
     },
     {
-      "duration_s": 1.0,
+      "duration_s": 1.3,
       "name": "filter_tier1_hygiene",
       "returncode": 0
     },
     {
-      "duration_s": 21.8,
+      "duration_s": 33.7,
       "name": "build_daily_price_history",
       "returncode": 0
     },
     {
-      "duration_s": 0.4,
+      "duration_s": 0.6,
       "name": "build_stock_driver_flags",
       "returncode": 0
     },
     {
-      "duration_s": 0.6,
+      "duration_s": 0.9,
       "name": "build_momentum_state",
       "returncode": 0
     },
     {
-      "duration_s": 3.6,
+      "duration_s": 3.9,
       "name": "score_factors_dual_door",
       "returncode": 0
     },
@@ -166,7 +166,7 @@
       "returncode": 0
     },
     {
-      "duration_s": 0.9,
+      "duration_s": 1.2,
       "name": "build_valuation_models",
       "returncode": 0
     },
@@ -176,7 +176,7 @@
       "returncode": 0
     },
     {
-      "duration_s": 27.6,
+      "duration_s": 88.5,
       "name": "track_paper_portfolios",
       "returncode": 0
     }
