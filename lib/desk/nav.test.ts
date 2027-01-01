@@ -2,7 +2,7 @@
 
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { BENCHMARKS, BOOKS, SIXTY_FORTY, buildCurve, sixtyForty } from './nav';
+import { BENCHMARKS, BOOKS, SIXTY_FORTY, buildCurve, commonBase, sixtyForty } from './nav';
 
 const close = (a: number, b: number) => Math.abs(a - b) < 1e-9;
 
@@ -51,4 +51,13 @@ test('BOOKS carries ai_book_conviction and buildCurve plots it when present', ()
         },
     }, null);
     assert.deepEqual(curve.series.ai_book_conviction, [100, 102.5]);
+});
+
+test('commonBase ignores a brand-new 1-point series so Day-1 books do not flatten the chart to 0.0%', () => {
+    const ai = [100, 101, 102, 98.5];
+    const lim = [null, 100, 99, 97.8];
+    const convDay1 = [null, null, null, 99.75];
+    assert.equal(commonBase([ai, lim, convDay1], 0), 1);
+    const convDay2 = [null, null, 99.75, 101.0];
+    assert.equal(commonBase([ai, lim, convDay2], 0), 2);
 });

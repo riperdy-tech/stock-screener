@@ -191,13 +191,21 @@ export function windowReturn(arr: (number | null)[] | undefined, from: number, t
 /**
  * The index every shown series is re-based to: the first one at or after `from` where ALL of them
  * have a value. Without it a book that starts later than the benchmarks would be re-based on its
- * own first day and look level with lines that began weeks earlier. Falls back to `from`.
+ * own first day and look level with lines that began weeks earlier. Ignores brand-new 1-point
+ * series (which cannot draw a line yet) so a Day-1 book never pins the entire chart to 0.0%.
+ * Falls back to `from`.
  */
 export function commonBase(arrs: ((number | null)[] | undefined)[], from: number): number {
     const live = arrs.filter((a): a is (number | null)[] => !!a);
     if (live.length === 0) return from;
-    const len = Math.max(...live.map((a) => a.length));
-    for (let i = from; i < len; i++) if (live.every((a) => a[i] != null)) return i;
+    const multi = live.filter((a) => {
+        let count = 0;
+        for (let i = from; i < a.length; i++) if (a[i] != null && ++count >= 2) return true;
+        return false;
+    });
+    const used = multi.length > 0 ? multi : live;
+    const len = Math.max(...used.map((a) => a.length));
+    for (let i = from; i < len; i++) if (used.every((a) => a[i] != null)) return i;
     return from;
 }
 
