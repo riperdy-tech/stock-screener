@@ -4,15 +4,15 @@
 // than a chart library, because the
 // spec needs an editorial crosshair, an HTML gridline overlay, square everything
 // and a range-slider window control, none of which a generic chart gives cheaply.
-// Every shown series is re-based to 100 on the same day (lib/desk/nav.ts commonBase), so a book
-// that starts later than the benchmarks is not drawn level with lines that began weeks earlier.
+// Each series starts at 100 on the window's start date r0 (or on its own first day if it launched
+// later), so adding a newer book never shifts or resets the older lines' base date.
 
 import React, { useMemo, useRef, useState } from 'react';
 import clsx from 'clsx';
 import { Micro } from '../primitives';
 import { WhyButton } from '../detail/stockParts';
 import {
-    BENCHMARKS, BENCH_DASH, BENCH_STYLE, BOOKS, commonBase, growthAt, windowReturn,
+    BENCHMARKS, BENCH_DASH, BENCH_STYLE, BOOKS, growthAt, windowReturn,
     type Curve,
 } from '@/lib/desk/nav';
 import { fmtDateShort, fmtIndex, fmtSignedPct } from '@/lib/desk/format';
@@ -73,8 +73,8 @@ export function NavChart({ curve, start, visible, onToggle, commission, costBps,
     const chips = all.filter((s) => !EXTRA_BENCHES.includes(s.key) || showMore || visible[s.key]);
     const hasExtras = all.some((s) => EXTRA_BENCHES.includes(s.key));
     const shown = all.filter((s) => visible[s.key]);
-    // One base day for every shown series; each value is that series' level relative to it.
-    const base = commonBase(shown.map((s) => curve.series[s.key]), r0);
+    // Anchor the chart to the selected window's start date so newer books never re-base older lines.
+    const base = r0;
 
     // y-domain over the visible series inside the window only, +7% padding.
     const [lo, hi] = useMemo(() => {
