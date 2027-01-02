@@ -3,6 +3,18 @@
 User-facing changes are mirrored in the header version button (Cockpit), sourced
 from `lib/changelog.ts` — keep the two in sync.
 
+## [0.6.2] — 2027-01-02
+
+### A stricter top label
+
+- Significantly undervalued now also needs a cautious test: the value of a share
+  must stay above the price even if profits only come in as they usually did at
+  companies with a similar record and price.
+- Why: from 2010 to 2025, the companies that looked cheapest went on to earn
+  clearly less than their own past suggested, and our forecasts did not allow
+  for that.
+- The result of the test is on the Valuation tab of each stock.
+
 ## [0.6.1] — 2026-12-30
 
 ### The AI analyst looks beyond the list

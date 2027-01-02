@@ -130,6 +130,12 @@ test('labelWhy: the gap in words, and what kept an undervalued stock from the st
     assert.equal(why({ verdict: 'BUY', value_base: 130 }), 'lbWhySig 30%');
     assert.equal(why({ verdict: 'WATCH', value_base: 130, alpha_pts: 9, chance_above_price: 0.59 }), 'lbWhySpread 30%');
     assert.equal(why({ verdict: 'WATCH', value_base: 130, alpha_pts: 9, chance_above_price: 0.7 }), 'lbWhyRuns 30%');
+    const passed = { verdict: 'WATCH', value_base: 130, alpha_pts: 9, chance_above_price: 0.7, price_at_publish: 100 } as const;
+    assert.equal(why({ ...passed, stress_value: 99 }), 'lbWhyStress 30%');
+    assert.equal(why({ ...passed, stress_value: 101 }), 'lbWhyRuns 30%');
+    assert.equal(why({ ...passed, stress_missing: 'years' }), 'lbWhyThin 30%');
+    assert.equal(why({ ...passed, stress_missing: 'kind' }), 'lbWhyRuns 30%');
+    assert.equal(why({ verdict: 'BUY', value_base: 130, stress_value: 101 }), 'lbWhySigTest 30%');
     assert.equal(why({ verdict: 'AVOID', value_base: 100 }), 'lbWhyFair');
     assert.equal(why({ verdict: 'AVOID', value_base: 60 }), 'lbWhyOver 40%');
     assert.equal(why({ verdict: 'NO_CALL' }), null);

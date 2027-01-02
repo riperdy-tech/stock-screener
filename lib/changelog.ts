@@ -2,7 +2,7 @@
 // version button (left of the "?" help button in the Cockpit). Newest first.
 // Keep this in sync with the root CHANGELOG.md.
 
-export const APP_VERSION = '0.6.1';
+export const APP_VERSION = '0.6.2';
 
 export interface ChangelogEntry {
     version: string;
@@ -12,6 +12,16 @@ export interface ChangelogEntry {
 }
 
 export const CHANGELOG: ChangelogEntry[] = [
+    {
+        version: '0.6.2',
+        date: '2027-01-02',
+        title: 'A stricter top label',
+        changes: [
+            'Significantly undervalued now also needs a cautious test: the value of a share must stay above the price even if profits only come in as they usually did at companies with a similar record and price.',
+            'Why: from 2010 to 2025, the companies that looked cheapest went on to earn clearly less than their own past suggested, and our forecasts did not allow for that.',
+            'The result of the test is on the Valuation tab of each stock.',
+        ],
+    },
     {
         version: '0.6.1',
         date: '2026-12-30',

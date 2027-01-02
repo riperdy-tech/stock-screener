@@ -518,6 +518,9 @@ export interface QwenReport {
     /** Decided v4.0 (2026-12-24): the share of similar companies' cases worth more than the price at publish, the price at which that share is 65%, and the
      *  share worth nothing. With these, value_bear and value_bull are the 25th and 75th percentile; an older report without them holds the read's bear and bull. */
     chance_above_price?: number | null; price_at_buy_chance?: number | null; share_worth_nothing?: number | null;
+    /** Decided v5.10 (2027-01-02): a share's worth at the profit companies with this record and this price went on to earn; the top label needs it above the price.
+     *  stress_missing: why there is none (kind, years, profit; old: valued before the test). */
+    stress_value?: number | null; stress_missing?: string | null;
     tasks: Record<string, QwenClaim[]>;
     valuation: { annotations?: string[]; unknowns?: string[] | null; departures?: { input: string; driver: string; evidence: string[] }[];
                  evidence?: Record<string, { text: string; kind: string; period: string | null }> } | null;

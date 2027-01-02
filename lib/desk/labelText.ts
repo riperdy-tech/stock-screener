@@ -3,6 +3,7 @@
 import type { TRANSLATIONS } from '@/lib/i18n';
 import type { DeskRow } from './rankings';
 import { aiVerdict } from './aiVerdict';
+import { fmtMoney } from './format';
 import { fill } from './text';
 import { TONE_COLORS } from './tone';
 import type { ValueLabel, valueLabel } from './yardstick';
@@ -23,15 +24,17 @@ export function labelWhy(t: (k: Key) => string, r: Pick<DeskRow, 'geminiC' | 'op
     if (v.gap === null) return null;
     const x = `${Math.abs(v.gap * 100).toFixed(0)}%`;
     switch (v.label) {
-        case 'significantly_undervalued': return fill(t('lbWhySig'), { x });
+        case 'significantly_undervalued': return fill(t(r.geminiC?.stress_value != null ? 'lbWhySigTest' : 'lbWhySig'), { x });
         case 'fairly_valued': return t('lbWhyFair');
         case 'overvalued': return fill(t('lbWhyOver'), { x });
         case 'undervalued': {
             if (aiVerdict(r)?.source === 'claude') return fill(t('lbWhyUnder'), { x });
             const g = r.geminiC;
-            // The read's test is 4 points a year and 65% of the cases (rs2-local tools/site/gemini_ondemand.py); past both, only its two runs can have held it back.
+            // The read's tests (rs2-local tools/site/gemini_ondemand.py): 4 points a year, 65% of the cases, the two runs close, and the value at cheap companies' usual profit.
             const passed = (g?.alpha_pts ?? 0) >= 4 && (g?.chance_above_price ?? 0) >= 0.65;
-            return fill(t(passed ? 'lbWhyRuns' : 'lbWhySpread'), { x });
+            if (!passed) return fill(t('lbWhySpread'), { x });
+            if (g?.stress_value != null && g.price_at_publish != null && g.stress_value <= g.price_at_publish) return fill(t('lbWhyStress'), { x, y: fmtMoney(g.stress_value) });
+            return fill(t(['years', 'profit'].includes(g?.stress_missing ?? '') ? 'lbWhyThin' : 'lbWhyRuns'), { x });
         }
         default: return null;
     }

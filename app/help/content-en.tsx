@@ -151,7 +151,11 @@ export function EnglishHelpBody() {
                 <ul className="list-disc space-y-1 pl-5">
                     <li>
                         <b>Significantly undervalued</b> — undervalued, and it passes a stricter test: the gap is large, most of the
-                        cases are above the price too, and so are two separate valuation runs. The AI book holds these stocks.
+                        cases are above the price too, and so are two separate valuation runs. Since 2 January 2027 it must
+                        also pass a cautious test: what a share would be worth if profits come in as they usually did at
+                        companies with a similar record and price must still be above the price. A company whose past
+                        profits are too low or too few for the test does not get this label; banks, insurers, real estate
+                        and biotech companies are not tested and can. The AI book holds these stocks.
                     </li>
                     <li><b>Undervalued</b> — our value is more than 15% above the price.</li>
                     <li><b>Fairly valued</b> — our value is within 15% of the price.</li>

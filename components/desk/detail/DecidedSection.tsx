@@ -289,6 +289,12 @@ export function DecidedSection({ q, d }: { q: AiReport; d: DecidedValuation }) {
                     <dl>
                         <Fact label={t('stOurs')}><b className="font-semibold">{money(q.value_base)}</b></Fact>
                         {q.value_bear != null && q.value_bull != null && <Fact label={t(pct ? 'uiMiddleHalf' : 'uiBearBull')}>{money(q.value_bear)} – {money(q.value_bull)}</Fact>}
+                        {(q.stress_value != null || q.stress_missing) && q.stress_missing !== 'old' && (
+                            <Fact label={t('uiStress')}>
+                                {q.stress_value != null ? money(q.stress_value) : t(q.stress_missing === 'kind' ? 'uiStressKind' : 'uiStressThin')}
+                                <Why label={t('uiStressWhat')}><p className="text-left">{t('uiStressNote')}</p></Why>
+                            </Fact>
+                        )}
                         {q.ke != null && <Fact label={t('uiKe')}>{pct1(q.ke)}</Fact>}
                         <Fact label={t('uiRunGap')}>{pct1(d.run_gap)}</Fact>
                         <Fact label={t('uiReadBy')}>{m}, {q.date.slice(0, 10)}</Fact>
