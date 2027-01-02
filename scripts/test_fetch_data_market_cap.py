@@ -66,3 +66,26 @@ def test_process_stock_carries_through_the_yahoo_path(monkeypatch):
     monkeypatch.setattr(fd, "sec_fundamentals", lambda t, m: (None, None, None))
     d, _ = fd.process_stock("AAA")
     assert d.market_cap == 1_100_000_000 and d.market_cap_carried
+
+
+KNOWN = {**PREV, "sector": "Healthcare", "industry": "Biotechnology", "country": "United States", "description": "Makes a drug."}
+
+
+def test_a_quote_without_a_profile_keeps_the_last_known_one(monkeypatch):
+    class T:
+        info = {"currentPrice": 55.0, "longName": "A", "sector": None, "industry": ""}
+    monkeypatch.setattr(fd.yf, "Ticker", lambda s: T())
+    monkeypatch.setattr(fd, "EXISTING_DATA_REF", {"AAA": KNOWN})
+    monkeypatch.setattr(fd, "sec_fundamentals", lambda t, m: (None, None, None))
+    d, _ = fd.process_stock("AAA")
+    assert (d.sector, d.industry, d.country, d.description) == ("Healthcare", "Biotechnology", "United States", "Makes a drug.")
+
+
+def test_a_profile_that_is_sent_wins_and_an_unknown_one_stays_unknown():
+    d = row(55.0)
+    d.sector, d.industry, d.country, d.description = "Technology", "Software", "Canada", "Writes software."
+    fd.carry_profile(d, KNOWN)
+    assert (d.sector, d.industry, d.country, d.description) == ("Technology", "Software", "Canada", "Writes software.")
+    e = row(55.0)
+    fd.carry_profile(e, {})
+    assert (e.sector, e.industry, e.country) == ("Unknown",) * 3

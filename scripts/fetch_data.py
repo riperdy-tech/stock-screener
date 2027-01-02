@@ -280,6 +280,15 @@ _CARRY_INFO_KEYS = {
     "payoutRatio": "Payout_Ratio",
 }
 
+def carry_profile(data, prev_row):
+    """What the company is keeps its last known answer where Yahoo sends a quote without it: a lost sector took a stock's value off the site (2027-01-01)."""
+    for field in ("sector", "industry", "country"):
+        if getattr(data, field) in (None, "", "Unknown"):
+            setattr(data, field, prev_row.get(field) or "Unknown")
+    if data.description == "No description available.":
+        data.description = prev_row.get("description") or data.description
+
+
 def carry_market_cap(data, prev_row):
     """A quote that arrives without a market value never overwrites a known one with 0 (2026-12-23: 91 names in one run).
     The previous figure is kept, moved by the price since, and stamped on the row (`marketCapCarried`); P/S moves with it.
@@ -504,6 +513,7 @@ def process_stock(ticker_symbol):
         data.price_to_sales = safe_float(info.get('priceToSalesTrailing12Months'), 100.0)
         prev_row = EXISTING_DATA_REF.get(ticker_symbol) or {}
         carry_market_cap(data, prev_row)
+        carry_profile(data, prev_row)
         mcap = data.market_cap
         data.insider_ownership = safe_float(info.get('heldPercentInsiders'), 0.0) 
         data.float_shares = safe_float(info.get('floatShares'), float('inf'))
